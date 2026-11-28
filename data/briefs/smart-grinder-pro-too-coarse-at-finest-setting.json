@@ -1,0 +1,100 @@
+{
+  "thesis": "If your Smart Grinder Pro runs out of fine settings, it's almost always a free fix: fresh beans, a single-wall basket, clean burrs, then the upper burr one number finer. Only when it used to reach your shot and no longer does, even after all of that, is it time to spend, and then a better grinder beats new burrs.",
+  "reader": "An owner of a Breville Smart Grinder Pro (Sage in the UK) who makes espresso, often on a Bambino, Bambino Plus or another Breville machine. Their shots run fast, thin or bitter at or near dial setting 1. It usually starts after a bean change or after a year or more of use.",
+  "readerDecision": "Keep the grinder and fix it (beans, basket, cleaning, upper burr), replace the burrs, or retire it for a better entry espresso grinder.",
+  "whatCompetitorsMiss": [
+    "None of them puts the free checks first. A dual-wall (pressurised) basket hides grind problems: Breville's US manual says to start at setting 30 with dual-wall baskets. Bambino owners often use one, and none of the pages mentions it.",
+    "None ties bean age to a dial that keeps creeping finer. Breville's 5–20 days from roast and 'don't store beans in the hopper' never appear in the setting guides.",
+    "They disagree on the factory upper-burr position (CoffeeGeek says 5, Breville's manual and Roasty say 6), and nobody tells the reader to check and write down their own before moving it.",
+    "Nobody gives a stopping rule. No page says when to stop adjusting and replace, or why a new grinder makes more sense than a burr kit, given clumping and retention and that US/UK burr kits are hard to find.",
+    "None covers the tight-dial fix (run the grinder while turning the dial), or cleaning the burrs as a check before blaming wear.",
+    "Owner fixes jump two or more upper-burr steps at once. No one explains why to move one at a time and re-test with the same beans and dose."
+  ],
+  "ourContribution": "diagnosis",
+  "contributionDetail": "A five-step diagnosis order with a stop at the first step that slows the shot. (1) Beans: check the 'roasted on' date (Breville US: 5–20 days) and whether the beans live in the hopper. If they are stale, buy a fresh bag and re-test. (2) Basket: if a dual-wall or pressurised basket is fitted, switch to single-wall before judging the grinder. Breville's US manual says to start at 30 with dual-wall baskets, so 'fast at setting 1' only means something with a single-wall basket. (3) Clean and free the dial: empty the hopper, grind it out, remove the upper burr and brush both burrs and the outlet. If the dial is tight, run the grinder while turning it. (4) Upper burr: write down the current number (don't assume 6 or 5), move it one number finer (lower), refit and lock it, then pull a shot with the same beans and dose. Repeat one step at a time. An owner went from 6 to 4 and fixed exactly this problem. Listen for any change in sound at the finest positions and back off one step if it changes. This is a cautious owner habit, not Breville guidance. (5) Decision rule, with no numbers: if the grinder used to make your shot at a given setting with these beans and this basket, and now can't even with the upper burr moved finer, suspect wear. Because burr kits are hard to find in the US and UK and the grinder clumps and retains grounds for espresso, put the money toward a better espresso grinder rather than a burr kit, unless a kit for your PDC date is easy to get. The troubleshooter asks: basket type, bean roast date, whether the burrs have been cleaned, whether you have already moved the upper burr and how far, and whether it used to work at a coarser setting. It returns one next step.",
+  "mustInclude": [
+    "The recommendation in the first paragraph: don't buy anything yet, do the free checks in order and stop at the first one that slows the shot.",
+    "What 'finest' means on this grinder: espresso range 1–30 on the dial, Breville's suggested start at 12, plus the upper burr with 10 positions where lower is finer.",
+    "A test the reader can run tonight on what they own: one shot with a single-wall basket, fresh beans and the same dose, timed. Then the upper burr moved one number finer and the same shot again.",
+    "Tell readers to check and write down their upper-burr number before moving it. The factory default is disputed (6 in Breville's manual, 5 per CoffeeGeek), so don't state one as fact.",
+    "The upper-burr procedure from the manual, condensed, with 'one number at a time, then check the extraction'.",
+    "The basket point for Bambino and Bambino Plus owners. Say plainly that the dual-wall start-at-30 advice comes from Breville's US manual and the UK quick-start doesn't include it. The rule (diagnose with a single-wall basket) holds in both markets.",
+    "Bean freshness as the first check (5–20 days from the roast date, not stored in the hopper), cited to Breville's US tips.",
+    "The tight-dial note (run the grinder while turning the dial) and cleaning the burrs as free checks before blaming wear.",
+    "A 'listen at the finest positions' caution, worded as our advice, not Breville's. Burr contact is unsourced.",
+    "The wear decision rule with no numbers: it used to reach your shot with the same beans and basket and no longer does, even after cleaning and the upper burr. Say plainly that Breville publishes no burr life or wear sign.",
+    "The burr-kit reality in both markets: an upper burr part exists and differs by PDC date (sticker under the grinder, split at 2019 week 26), but we couldn't confirm US/UK part numbers or prices. Check the PDC and ask Breville/Sage support before ordering. No part numbers, no prices.",
+    "A 'When I'd choose differently' section. Buy a better espresso grinder now if you're single dosing, if clumping or retention bothers you (CoffeeGeek's review), or if you've used up the upper burr. Name {{product:turin-df54}} and {{product:baratza-encore-esp}} as the smallest sensible step up, using only card facts (DF54: 54 mm flat, stepless; Encore ESP: 40 mm M2 conical, espresso range 1–20).",
+    "A keep-yours ending: most readers stop at step 1, 2 or 4 and spend nothing.",
+    "Name products with {{product:<id>}} so 'Breville' and 'Sage' resolve per market. No prices, retailers or market-specific brands in the text.",
+    "Link {{guide:barista-express-pro-grinder-too-fast-at-setting-1|our built-in grinder guide}} for Barista Express/Pro owners who reached this page with the wrong grinder, and {{guide:barista-express-pro-sour-bitter-what-to-change-first|what to change first for fast, sour shots}} for recipe-side fixes. At most 2 inline links.",
+    "A collapsed 'How this guide was put together' section listing the manuals, CoffeeGeek, Roasty and the CoffeeSnobs owner report. No 'we tested'."
+  ],
+  "leaveOut": [
+    "Spec tables, the 60-settings marketing, Dosing iQ and timer programming, portafilter cradles beyond one line if needed.",
+    "The history of the burr group and whether it matches the Barista Express or Pro burrs.",
+    "Any burr life in months or kilos, burr-kit part numbers or prices, or a claim that Breville warns about burr contact.",
+    "Shimming, aftermarket burrs or mods.",
+    "Generic espresso tips (tamping technique, WDT, puck screens) not tied to the diagnosis.",
+    "Forum insults ('grinder of last resort', 'one of the poorest') and grinder roundups beyond the two card-backed alternatives.",
+    "Any statement that the default is definitely 5 or 6.",
+    "Australian prices or retailers."
+  ],
+  "assets": [
+    "smart-grinder-pro-too-coarse-troubleshooter"
+  ],
+  "offerTouchpoints": [
+    {
+      "productId": "breville-smart-grinder-pro",
+      "role": "dont-buy"
+    },
+    {
+      "productId": "turin-df54",
+      "role": "alternative"
+    },
+    {
+      "productId": "baratza-encore-esp",
+      "role": "alternative"
+    }
+  ],
+  "claimIds": [
+    "breville-smart-grinder-pro/espresso-range-and-start",
+    "breville-smart-grinder-pro/basket-guidance-us",
+    "breville-smart-grinder-pro/upper-burr-extends-range",
+    "breville-smart-grinder-pro/upper-burr-ten-positions",
+    "breville-smart-grinder-pro/owner-upper-burr-6-to-4",
+    "breville-smart-grinder-pro/tight-dial-run-while-turning",
+    "breville-smart-grinder-pro/clean-burrs-for-consistency",
+    "breville-smart-grinder-pro/bean-freshness-us",
+    "breville-smart-grinder-pro/upper-burr-kit-pdc-split",
+    "breville-smart-grinder-pro/espresso-limitations-review",
+    "breville-smart-grinder-pro/sixty-settings-conical",
+    "breville-smart-grinder-pro/portafilter-cradles",
+    "sage-bambino/us-basket-use",
+    "bambino-plus/us-included-baskets",
+    "turin-df54/burrs-54mm-flat-stepless",
+    "baratza-encore-esp/burrs-40mm-m2",
+    "baratza-encore-esp/espresso-settings"
+  ],
+  "competitorsReviewed": [
+    {
+      "url": "https://www.roastycoffee.com/breville-smart-grinder-pro-settings/",
+      "summary": "Explains the top burr's positions 1–10 (lower is finer), says most units ship at 6, and says to adjust only when the dial can't reach your shot. Misses pressurised baskets, bean age, cleaning, wear, and when to stop fixing and replace."
+    },
+    {
+      "url": "https://coffeegeek.com/reviews/fullreview/breville-smart-grinder-pro-full-review/",
+      "summary": "A full review. It says the burr carrier ships at 5 with 10 steps, which contradicts Breville's manual, and is blunt that the grinder clumps and retains a lot for espresso. It offers no troubleshooting order for an owner who can't grind fine enough, and no keep-or-replace rule."
+    },
+    {
+      "url": "https://www.seattlecoffeegear.com/pages/product-resources/breville-smart-grinder-pro-coffee-grinder-product-guide",
+      "summary": "A retailer product guide: move finer in 1–2 setting steps, the upper burr can be repositioned to extend the range, and how to clean. Nothing on baskets, bean age, wear, burr replacement or when a new grinder makes sense."
+    }
+  ],
+  "titleOptions": [
+    "{{product:breville-smart-grinder-pro}} still fast at setting 1? Start here",
+    "{{product:breville-smart-grinder-pro}} too coarse? Fix it before buying burrs",
+    "Out of fine settings on your {{product:breville-smart-grinder-pro}}? Do this"
+  ],
+  "slug": "smart-grinder-pro-too-coarse-at-finest-setting",
+  "metaDescription": "{{product:breville-smart-grinder-pro}} still fast at setting 1? Check beans, basket and burrs in order, move the upper burr, and know when to replace it."
+}
