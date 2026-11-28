@@ -3,13 +3,14 @@
   "id": "smart-grinder-pro-too-coarse-at-finest-setting",
   "type": "new-post",
   "niche": "coffee",
-  "status": "idea",
+  "status": "idea_approved",
   "attempts": 0,
   "revisions": 0,
   "createdAt": "2026-11-28T20:34:50.096Z",
-  "updatedAt": "2026-11-28T20:34:50.096Z",
+  "updatedAt": "2026-11-28T21:07:03.732Z",
   "artifacts": {
-    "idea": "data/ideas/smart-grinder-pro-too-coarse-at-finest-setting.json"
+    "idea": "data/ideas/smart-grinder-pro-too-coarse-at-finest-setting.json",
+    "idea-judge": "data/idea-scores/smart-grinder-pro-too-coarse-at-finest-setting.json"
   },
   "history": [
     {
@@ -18,6 +19,13 @@
       "to": "idea",
       "by": "idea",
       "reason": "generated"
+    },
+    {
+      "at": "2026-11-28T21:07:03.732Z",
+      "from": "idea",
+      "to": "idea_approved",
+      "by": "idea-judge",
+      "reason": "This is a focus-cluster grinder with a verified, specific owner problem, and a diagnosis order (beans and basket, then the upper burr, then wear, then replace) beats the scattered forum answers. Demand is only one independent source, all on CoffeeSnobs in AU, so research should find a US or UK signal and treat the claims about the upper burr's settings and default as unconfirmed until it reads the manual."
     }
   ]
 }

@@ -1,0 +1,28 @@
+{
+  "scores": {
+    "demandEvidence": {
+      "score": 2,
+      "reason": "I opened ozbargain.com.au/node/972664 (comments 2026-08-26 to 2026-08-28): phoir says the clean can't be bypassed 'despite what the manual says', wombok2 says the hold-steam and power-cycle tricks fail on a 2025 unit, and 1cent2much suggests a manual routine, so the card is accurate. But linx8 says the bypass works, every signal is OzBargain (one AU source, market mismatch), and none is a direct question."
+    },
+    "competitorGap": {
+      "score": 3,
+      "reason": "Searching 'Bambino Plus cleaning cycle keeps coming on skip bypass' brings up the Breville manual (via ManualsLib) and Breville and Sage cleaning-cycle tutorials, which say pressing STEAM bypasses the alert until the next power-on, plus coffeeblog.co.uk's backflushing page. That answer exists; it's only wrong if the newer-unit claim holds."
+    },
+    "valueAddWithoutExperience": {
+      "score": 3,
+      "reason": "A 'run the clean early on a routine' rule is useful, but separating behaviour by unit version needs facts we can't check without the hardware."
+    },
+    "evidenceFeasibility": {
+      "score": 2,
+      "reason": "I opened Breville's BEP501 'how to perform a cleaning cycle' page: it only says the 1- and 2-cup buttons flash, with nothing on the trigger count, bypass or a manual start. Support article ka0QU000002WDFVYA4 is unavailable, so the firmware difference is undocumented."
+    },
+    "commercialFit": {
+      "score": 3,
+      "reason": "The main answer is to buy nothing. Cleaning tablets are a thin, honest add-on, and the 'plain Bambino instead' line for would-be buyers is minor."
+    },
+    "overlap": {
+      "score": 3,
+      "reason": "It partly overlaps the archived bambino-plus-cleaning-vs-descaling draft, which already explains the cleaning alert lights."
+    }
+  }
+}
