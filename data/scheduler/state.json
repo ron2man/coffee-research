@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "agents": {
     "idea": {
-      "lastRunAt": "2026-11-28T15:55:19.759Z",
-      "outcome": "completed"
+      "lastRunAt": "2026-11-28T19:41:19.997Z",
+      "outcome": "failed"
     }
   },
   "scheduler": {
