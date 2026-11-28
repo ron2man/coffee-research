@@ -3,14 +3,15 @@
   "id": "smart-grinder-pro-too-coarse-at-finest-setting",
   "type": "new-post",
   "niche": "coffee",
-  "status": "idea_approved",
+  "status": "researched",
   "attempts": 0,
   "revisions": 0,
   "createdAt": "2026-11-28T20:34:50.096Z",
-  "updatedAt": "2026-11-28T21:07:03.732Z",
+  "updatedAt": "2026-11-28T22:10:36.166Z",
   "artifacts": {
     "idea": "data/ideas/smart-grinder-pro-too-coarse-at-finest-setting.json",
-    "idea-judge": "data/idea-scores/smart-grinder-pro-too-coarse-at-finest-setting.json"
+    "idea-judge": "data/idea-scores/smart-grinder-pro-too-coarse-at-finest-setting.json",
+    "research": "data/research/smart-grinder-pro-too-coarse-at-finest-setting.json"
   },
   "history": [
     {
@@ -26,6 +27,13 @@
       "to": "idea_approved",
       "by": "idea-judge",
       "reason": "This is a focus-cluster grinder with a verified, specific owner problem, and a diagnosis order (beans and basket, then the upper burr, then wear, then replace) beats the scattered forum answers. Demand is only one independent source, all on CoffeeSnobs in AU, so research should find a US or UK signal and treat the claims about the upper burr's settings and default as unconfirmed until it reads the manual."
+    },
+    {
+      "at": "2026-11-28T22:10:36.166Z",
+      "from": "idea_approved",
+      "to": "researched",
+      "by": "research",
+      "reason": "The diagnosis order can be built from supported claims. Breville's manuals give the espresso range (1–30), the starting point (12), the single-wall-basket rule, the dual-wall start at 30, the upper-burr procedure (one number at a time) and the advice on burr cleaning. A professional review, an editorial guide and an owner report agree that the upper burr has 10 positions and that lower numbers grind finer. One owner fixed the exact problem by moving it from 6 to 4. The factory default is recorded as disputed: the manual says 6 and CoffeeGeek says 5. The writer should tell readers to note their own position before moving it, not assume a number. Gaps are recorded as unknown claims: signs of burr wear, burr rub at the finest positions, and US/UK burr-kit part numbers and prices. Because of these, the 'replace the burrs or the grinder' step has to be a decision rule without numbers. The idea judge asked for a US or UK demand signal, and none could be fetched. Reddit is blocked, Home-Barista returns 403 and CoffeeForums UK redirects."
     }
   ]
 }

@@ -1,6 +1,6 @@
 # Breville / Sage Smart Grinder Pro
 
-Researched for the standalone-grinder guide for Barista Express and Pro owners. Manufacturer pages give settings, cradles and dosing. The burr-group comparison with the Barista Express comes from a professional review and a retailer comparison.
+First researched for the standalone-grinder guide for Barista Express and Pro owners. Updated 2026-11-28 for the 'too coarse at the finest setting' troubleshooter. The espresso range, baskets, upper-burr procedure and cleaning come from Breville's manuals. The number of upper-burr positions and the factory default come from a review, an editorial guide and an owner report. The default is disputed.
 
 ```json
 {
@@ -8,7 +8,7 @@ Researched for the standalone-grinder guide for Barista Express and Pro owners. 
   "id": "breville-smart-grinder-pro",
   "name": "Smart Grinder Pro",
   "category": "grinders",
-  "updatedAt": "2026-11-24",
+  "updatedAt": "2026-11-28",
   "variants": [
     {"id": "bcg820-us", "sku": "BCG820BSSXL", "markets": ["US"], "name": "Breville Smart Grinder Pro", "brand": "Breville"},
     {"id": "bcg820-gb", "sku": "BCG820BSSUK", "markets": ["GB"], "name": "Sage Smart Grinder Pro", "brand": "Sage"}
@@ -16,10 +16,19 @@ Researched for the standalone-grinder guide for Barista Express and Pro owners. 
   "sources": [
     {"id": "breville-us-bcg820", "url": "https://www.breville.com/en-us/product/bcg820", "type": "manufacturer", "accessedAt": "2026-11-24"},
     {"id": "sage-uk-bcg820", "url": "https://www.sageappliances.com/en-gb/product/BCG820", "type": "manufacturer", "accessedAt": "2026-11-24"},
-    {"id": "coffeegeek-sgp-review", "url": "https://coffeegeek.com/reviews/fullreview/breville-smart-grinder-pro-full-review/", "type": "professional-test", "accessedAt": "2026-11-24"},
+    {"id": "coffeegeek-sgp-review", "url": "https://coffeegeek.com/reviews/fullreview/breville-smart-grinder-pro-full-review/", "type": "professional-test", "accessedAt": "2026-11-28"},
     {"id": "scg-express-vs-sgp", "url": "https://www.seattlecoffeegear.com/blogs/scg-blog/crew-comparison-breville-barista-express-vs-smart-grinder-pro", "type": "merchant", "accessedAt": "2026-11-24"},
     {"id": "ozbargain-899121", "url": "https://www.ozbargain.com.au/node/899121", "type": "owner-report", "accessedAt": "2026-11-24"},
-    {"id": "breville-us-bes878", "url": "https://www.breville.com/en-us/product/bes878", "type": "manufacturer", "accessedAt": "2026-11-24"}
+    {"id": "breville-us-bes878", "url": "https://www.breville.com/en-us/product/bes878", "type": "manufacturer", "accessedAt": "2026-11-24"},
+    {"id": "breville-na-manual-l26", "url": "https://assets.breville.com/BCG820/BCG820_USCM_IB_L26_LR.pdf", "type": "manufacturer", "accessedAt": "2026-11-28"},
+    {"id": "sage-uk-manual-b22", "url": "https://assets.sageappliances.com/BCG820/SCG820_UK_UG1_B22_LR.pdf", "type": "manufacturer", "accessedAt": "2026-11-28"},
+    {"id": "breville-us-adjust-burrs-page", "url": "https://www.breville.com/en-us/my-products/producthub/bcg820/customizing-your-machine/how-to-adjust-the-conical-burrs", "type": "manufacturer", "accessedAt": "2026-11-28"},
+    {"id": "breville-us-grinder-parts", "url": "https://www.breville.com/en-us/shop/coffee-grinders/parts/bcg820", "type": "manufacturer", "accessedAt": "2026-11-28"},
+    {"id": "sage-uk-grinder-parts", "url": "https://www.sageappliances.com/en-gb/shop/coffee-grinders/parts", "type": "manufacturer", "accessedAt": "2026-11-28"},
+    {"id": "coffeesnobs-1007258", "url": "https://coffeesnobs.com.au/forum/equipment/grinders/1007258-breville-smart-grinder-pro-grind-too-course", "type": "owner-report", "accessedAt": "2026-11-28"},
+    {"id": "roasty-sgp-settings", "url": "https://www.roastycoffee.com/breville-smart-grinder-pro-settings/", "type": "professional-test", "accessedAt": "2026-11-28"},
+    {"id": "ricambi-sp0027464", "url": "https://www.ricambi.com.au/breville-barista-express-upper-burr-from-pdc-1926", "type": "merchant", "accessedAt": "2026-11-28"},
+    {"id": "home-barista-used-sgp", "url": "https://www.home-barista.com/grinders/problems-with-used-breville-smart-grinder-pro-t48957-20.html", "type": "owner-report", "accessedAt": "2026-11-28"}
   ],
   "claims": [
     {
@@ -92,6 +101,146 @@ Researched for the standalone-grinder guide for Barista Express and Pro owners. 
         {"sourceId": "ozbargain-899121", "locator": "laydownyourtongs, 28/03/2025 16:37; voo123, 25/03/2025 15:33 (DF54); laydownyourtongs, 25/03/2025 14:33 ('Eureka Mignon Manual, or DF54')"}
       ],
       "note": "This is owner opinion, not a measurement. It is the only comment in the thread that directly says the Smart Grinder Pro is no upgrade."
+    },
+    {
+      "id": "espresso-range-and-start",
+      "statement": "Breville's coffee chart puts espresso at grind settings 1–30 and recommends grind size setting 12 as the starting point for espresso, moving coarser or finer to adjust the flow together with the dose.",
+      "status": "supported",
+      "verifiedAt": "2026-11-28",
+      "evidence": [
+        {"sourceId": "breville-na-manual-l26", "locator": "p. 10, Coffee Chart 'GRIND SETTING 1 – 30' (Espresso) and Step 3: 'we recommend selecting Grind Size setting 12 as a starting point'"},
+        {"sourceId": "sage-uk-manual-b22", "locator": "p. 6, chart 'GRIND SIZE 1-30'; p. 7, 'we recommend selecting Grind Size setting 12 as a starting point'"}
+      ]
+    },
+    {
+      "id": "basket-guidance-us",
+      "variantId": "bcg820-us",
+      "statement": "Breville's North American manual says to use single-wall filter baskets when grinding fresh beans and the 1–30 espresso settings, and, with dual-wall filters, to start at grind setting 30 and go finer only if needed.",
+      "status": "supported",
+      "verifiedAt": "2026-11-28",
+      "evidence": [
+        {"sourceId": "breville-na-manual-l26", "locator": "p. 9, 'Use single wall filter baskets when grinding fresh coffee beans. Use the finer 1–30 settings in the ESPRESSO range.'; p. 10, chart: 'If using Dual Wall Filters, we recommend starting at grind setting 30 and moving to a finer grind if needed.'"}
+      ],
+      "note": "The UK quick-start (B22, p. 6) carries the single-wall sentence but not the dual-wall starting point."
+    },
+    {
+      "id": "upper-burr-extends-range",
+      "statement": "Breville says some coffees need a wider grind range and the adjustable upper burr extends it. The procedure is to empty the hopper and grind out, remove the upper burr, move it one number coarser or finer, refit and lock it, then check the extraction, making only one adjustment at a time.",
+      "status": "supported",
+      "verifiedAt": "2026-11-28",
+      "evidence": [
+        {"sourceId": "breville-na-manual-l26", "locator": "p. 14, Adjusting Conical Burrs: 'the ability to extend this range with an adjustable upper burr. We recommend making only one adjustment at a time.'; step 9 'Move adjustable top burr, 1 number, coarser or finer'; step 16 'Check your extraction'"},
+        {"sourceId": "sage-uk-manual-b22", "locator": "p. 10, Adjusting Conical Burrs, same text and steps 1–15"},
+        {"sourceId": "breville-us-adjust-burrs-page", "locator": "'Some coffees require a wider grind range to achieve optimal flavor. The adjustable upper burr lets you extend that range'"}
+      ]
+    },
+    {
+      "id": "upper-burr-ten-positions",
+      "statement": "The upper burr carrier has 10 numbered positions, and a lower number moves the grind range finer.",
+      "status": "supported",
+      "verifiedAt": "2026-11-28",
+      "evidence": [
+        {"sourceId": "coffeegeek-sgp-review", "locator": "'can be adjusted in 10 different steps'; 'rotate the burr carrier counter clockwise half a centimeter (it's all well marked)'"},
+        {"sourceId": "roasty-sgp-settings", "locator": "'a set of numbers (1-10) on the top burr's inside ring'; 'the lower the number, the finer the grind range'"},
+        {"sourceId": "coffeesnobs-1007258", "locator": "Volante, 3 Feb 2025 10:24: 'The top burr has ten fixed settings'; moving from 6 to 4 made it finer"}
+      ],
+      "note": "Breville's manuals show the numbered ring with FINE and COARSE arrows (NA p. 14) but don't state the count in text. Roasty Coffee is an editorial guide, not a lab test."
+    },
+    {
+      "id": "upper-burr-factory-default",
+      "statement": "The factory position of the upper burr: Breville's North American manual says 6, but CoffeeGeek's reviewer says 5.",
+      "status": "disputed",
+      "verifiedAt": "2026-11-28",
+      "evidence": [
+        {"sourceId": "breville-na-manual-l26", "locator": "p. 14, step 8 caption: 'Default setting is 6'"},
+        {"sourceId": "coffeegeek-sgp-review", "locator": "'Out of the factory, it's set at 5, but can be adjusted in 10 different steps.'"},
+        {"sourceId": "roasty-sgp-settings", "locator": "'Most machines come set to 6.'"},
+        {"sourceId": "coffeesnobs-1007258", "locator": "Volante, 3 Feb 2025: theirs came at 6"}
+      ],
+      "note": "The manufacturer, an editorial guide and one owner say 6. CoffeeGeek's 2023 review says 5. The UK B22 quick-start shows the steps without the 'Default setting' panel. Tell readers to note their own position before moving it rather than assume a number."
+    },
+    {
+      "id": "owner-upper-burr-6-to-4",
+      "statement": "An owner of about 18 months whose shots ran 'too quick and weak' at the finest dial setting with new beans moved the upper burr from 6 to 4, re-tuned grind time and size, and kept that setup.",
+      "status": "supported",
+      "verifiedAt": "2026-11-28",
+      "evidence": [
+        {"sourceId": "coffeesnobs-1007258", "locator": "Volante, 27 Jan 2025 15:59 (problem, asks about adjusting the 'zero' point); 3 Feb 2025 10:24 (moved 6 to 4)"}
+      ],
+      "note": "A single owner report from Australia. They moved two steps at once, against the manual's one-step advice."
+    },
+    {
+      "id": "tight-dial-run-while-turning",
+      "statement": "If the grind size dial is tight, Breville says to run the grinder while turning the dial to release coffee grounds caught between the burrs.",
+      "status": "supported",
+      "verifiedAt": "2026-11-28",
+      "evidence": [
+        {"sourceId": "breville-na-manual-l26", "locator": "p. 10, Note: 'If the Grind Size Dial is tight, run the grinder ... while turning the Grind Size Dial. This will release coffee grounds caught between the burrs.'"},
+        {"sourceId": "sage-uk-manual-b22", "locator": "p. 7, same note"}
+      ]
+    },
+    {
+      "id": "clean-burrs-for-consistency",
+      "statement": "Breville says regular burr cleaning helps the burrs grind consistently, 'especially important when grinding for espresso coffee'. The procedure is to remove the upper burr and brush the upper burr, lower burr and grind outlet.",
+      "status": "supported",
+      "verifiedAt": "2026-11-28",
+      "evidence": [
+        {"sourceId": "breville-na-manual-l26", "locator": "p. 15, Cleaning Conical Burrs, steps 1–13"},
+        {"sourceId": "sage-uk-manual-b22", "locator": "p. 11, Cleaning Conical Burrs"}
+      ]
+    },
+    {
+      "id": "bean-freshness-us",
+      "variantId": "bcg820-us",
+      "statement": "Breville's US coffee tips recommend beans between 5 and 20 days after the 'roasted on' date, storing them in an airtight container rather than the hopper, and a 2-second purge before each use.",
+      "status": "supported",
+      "verifiedAt": "2026-11-28",
+      "evidence": [
+        {"sourceId": "breville-na-manual-l26", "locator": "p. 16, Coffee Making Tips: 'Use coffee beans between 5 and 20 days after the ‘roasted on’ date'; 'Do not store beans in the bean hopper'; 'Run grinder for 2 seconds to purge'"}
+      ]
+    },
+    {
+      "id": "upper-burr-kit-pdc-split",
+      "statement": "An Australian Breville parts retailer lists upper burr SP0027464 'from 1926 PDC (2019 Week 26 onwards)' for several Breville machines and the Smart Grinder Pro BCG820BTR4JAN1. It says the PDC batch date is on the model sticker under the machine.",
+      "status": "supported",
+      "verifiedAt": "2026-11-28",
+      "evidence": [
+        {"sourceId": "ricambi-sp0027464", "locator": "Product page 'Breville Barista Express Upper Burr FROM PDC 1926 - SP0027464': compatibility list includes 'BCG820BTR4JAN1'; 'MAKE SURE ITS FROM 1926 PDC (2019 Week 26 onwards)'"}
+      ],
+      "note": "Merchant listing in AU only, so use it for the PDC split and part identity, not price. The older pre-1926 part is listed elsewhere as SP0001801 (not fetched). Breville US lists an 'upper burr kit' among grinder parts but showed no BCG820 entry."
+    },
+    {
+      "id": "burr-wear-signs",
+      "statement": "How long the Smart Grinder Pro burrs last and how to tell worn burrs from a range that needs the upper-burr adjustment.",
+      "status": "unknown",
+      "verifiedAt": "2026-11-28",
+      "evidence": [
+        {"sourceId": "breville-na-manual-l26", "locator": "pp. 14–17: adjustment, cleaning and troubleshooting, with nothing on wear"},
+        {"sourceId": "coffeegeek-sgp-review", "locator": "No burr-life figure; unit 'still working great today after about 400lbs through it' (overall durability)"}
+      ],
+      "note": "Checked all catalog manuals (NA L26, UK B22, IE 2021, EU F23, SE A21, PL E23, AU B23), the US and UK product pages and the US and UK parts pages. None gives a burr life or wear sign. Owner threads on wear (Home-Barista) returned 403."
+    },
+    {
+      "id": "burr-contact-at-finest-upper",
+      "statement": "Whether the finest upper-burr positions combined with the finest dial settings can make the burrs touch.",
+      "status": "unknown",
+      "verifiedAt": "2026-11-28",
+      "evidence": [
+        {"sourceId": "breville-na-manual-l26", "locator": "p. 14: no warning about burr contact"},
+        {"sourceId": "home-barista-used-sgp", "locator": "Thread not readable (HTTP 403); a search snippet mentions noise when set fully fine without beans"}
+      ],
+      "note": "Breville gives no warning. The only lead is an unread owner thread, so the writer may advise listening for burr contact but must not state it as Breville guidance."
+    },
+    {
+      "id": "burr-kit-us-gb-availability",
+      "statement": "The part number, price and availability of a Smart Grinder Pro burr kit from Breville US or Sage UK.",
+      "status": "unknown",
+      "verifiedAt": "2026-11-28",
+      "evidence": [
+        {"sourceId": "breville-us-grinder-parts", "locator": "Grinder parts lists 'Upper burr kit' with no model, part number or price"},
+        {"sourceId": "sage-uk-grinder-parts", "locator": "Category page; no SCG820 parts or SKUs shown"}
+      ],
+      "note": "PartSelect (US) returned 403. Retailer naming for SP0008611 conflicts ('inner' vs 'outer' burr). A separate lower burr part was not confirmed."
     }
   ]
 }
