@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "smart-grinder-pro-too-coarse-at-finest-setting",
+  "type": "new-post",
+  "niche": "coffee",
+  "status": "idea",
+  "attempts": 0,
+  "revisions": 0,
+  "createdAt": "2026-11-28T20:34:50.096Z",
+  "updatedAt": "2026-11-28T20:34:50.096Z",
+  "artifacts": {
+    "idea": "data/ideas/smart-grinder-pro-too-coarse-at-finest-setting.json"
+  },
+  "history": [
+    {
+      "at": "2026-11-28T20:34:50.096Z",
+      "from": null,
+      "to": "idea",
+      "by": "idea",
+      "reason": "generated"
+    }
+  ]
+}

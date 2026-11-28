@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "bambino-plus-forced-cleaning-cycle-lockout",
+  "type": "new-post",
+  "niche": "coffee",
+  "status": "idea",
+  "attempts": 0,
+  "revisions": 0,
+  "createdAt": "2026-11-28T20:34:50.094Z",
+  "updatedAt": "2026-11-28T20:34:50.094Z",
+  "artifacts": {
+    "idea": "data/ideas/bambino-plus-forced-cleaning-cycle-lockout.json"
+  },
+  "history": [
+    {
+      "at": "2026-11-28T20:34:50.094Z",
+      "from": null,
+      "to": "idea",
+      "by": "idea",
+      "reason": "generated"
+    }
+  ]
+}
