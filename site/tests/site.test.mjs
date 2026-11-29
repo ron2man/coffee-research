@@ -16,7 +16,7 @@ const builds = new Map();
 function build(mode) {
   if (builds.has(mode)) return builds.get(mode);
   const outDir = mkdtempSync(join(tmpdir(), `site-${mode}-`));
-  const env = { ...process.env, SITE_MODE: mode, PUBLIC_GTM_ID: 'GTM-TEST0001', ASTRO_TELEMETRY_DISABLED: '1' };
+  const env = { ...process.env, SITE_MODE: mode, PUBLIC_GA4_ID: 'G-TEST0001', ASTRO_TELEMETRY_DISABLED: '1' };
   delete env.WORKERS_CI_BRANCH;
   execFileSync(astro, ['build', '--root', 'site', '--outDir', outDir], { cwd: repoRoot, env, stdio: 'pipe' });
   const read = (path) => readFileSync(join(outDir, path), 'utf8');
@@ -47,7 +47,7 @@ test('preview build renders both markets, the picker, a pricebox and collapsed s
   assert.match(us, /Quality reference · not published/);
 });
 
-test('preview builds never load GTM and block crawlers', () => {
+test('preview builds never load analytics and block crawlers', () => {
   const { read } = build('preview');
   assert.doesNotMatch(read('en-us/index.html'), /googletagmanager/);
   assert.match(read('robots.txt'), /Disallow: \//);
@@ -127,14 +127,16 @@ test('home: the setup finder speaks each market\'s product names, and the guide 
   }
 });
 
-test('production build: published guides only, indexable, GTM with consent defaults', () => {
+test('production build: published guides only, indexable, GA4 directly with consent defaults', () => {
   const { read, has } = build('production');
   const home = read('en-us/index.html');
   assert.doesNotMatch(home, /name="robots"/);
   assert.doesNotMatch(home, /Preview build/);
-  assert.match(home, /googletagmanager\.com\/gtm\.js\?id=GTM-TEST0001/);
-  assert.doesNotMatch(home, /gtag\/js/);
-  assert.ok(home.indexOf("gtag('consent', 'default'") < home.indexOf('gtm.js?id='), 'consent defaults are set before GTM loads');
+  assert.match(home, /googletagmanager\.com\/gtag\/js\?id=/);
+  assert.match(home, /"id":"G-TEST0001"|id = "G-TEST0001"|G-TEST0001/);
+  assert.doesNotMatch(home, /gtm\.js/, 'no Tag Manager container');
+  assert.ok(home.indexOf("gtag('consent', 'default'") < home.indexOf('gtag/js?id='), 'consent defaults are set before gtag.js loads');
+  assert.ok(home.indexOf("localStorage.getItem('no-track')") < home.indexOf("gtag('consent', 'default'"), 'an opted-out browser stops before anything is sent');
   assert.match(home, /analytics_storage: 'denied', region: regions/);
   assert.match(home, /<link rel="canonical" href="https:\/\/yourcoffeesetup\.com\/en-us\/">/);
   assert.match(home, /hreflang="en-GB" href="https:\/\/yourcoffeesetup\.com\/en-gb\/"/);
@@ -303,7 +305,7 @@ test('home hero: one headline without the market, then a quieter line (as on the
   assert.match(read('en-gb/index.html'), /<title>[^<]*in the UK<\/title>/, 'the market stays in the page title for search');
 });
 
-test('consent banner: production pages with GTM carry it hidden, previews do not', () => {
+test('consent banner: production pages with GA4 carry it hidden, previews do not', () => {
   const home = build('production').read('en-gb/index.html');
   assert.match(home, /<section class="consent" id="consent" aria-label="Cookie choice" hidden>/);
   assert.match(home, /<button type="button" id="consent-accept">Accept<\/button>/);
@@ -311,7 +313,8 @@ test('consent banner: production pages with GTM carry it hidden, previews do not
   assert.match(home, /id="consent-settings" hidden>Cookie settings<\/button>/, 'a way back to the choice in the footer');
   assert.match(home, /<script src="\/assets\/consent\.js\?v=[0-9a-f]{10}" defer><\/script>/);
   const saved = home.indexOf("localStorage.getItem('analytics-consent')");
-  assert.ok(saved > home.indexOf("gtag('consent', 'default'") && saved < home.indexOf('gtm.js?id='), 'a saved choice is applied after the defaults and before GTM loads');
+  assert.ok(saved > home.indexOf("gtag('consent', 'default'") && saved < home.indexOf('gtag/js?id='), 'a saved choice is applied after the defaults and before gtag.js loads');
+  assert.match(home, /id="notrack-note" hidden>/, 'an opted-out browser is told so in the footer');
   const preview = build('preview').read('en-gb/index.html');
   assert.doesNotMatch(preview, /id="consent"|consent\.js|Cookie settings/);
 });
@@ -329,7 +332,7 @@ test('production with no published guides: holding homes and no guide list', (t)
   symlinkSync(join(repoRoot, 'node_modules'), join(root, 'node_modules'), 'dir');
   rmSync(join(root, 'content/published'), { recursive: true, force: true });
   mkdirSync(join(root, 'content/published'));
-  const env = { ...process.env, SITE_MODE: 'production', PUBLIC_GTM_ID: 'GTM-TEST0001', ASTRO_TELEMETRY_DISABLED: '1' };
+  const env = { ...process.env, SITE_MODE: 'production', PUBLIC_GA4_ID: 'G-TEST0001', ASTRO_TELEMETRY_DISABLED: '1' };
   delete env.WORKERS_CI_BRANCH;
   execFileSync(astro, ['build', '--root', 'site', '--outDir', outDir], { cwd: root, env, stdio: 'pipe' });
   const read = (path) => readFileSync(join(outDir, path), 'utf8');

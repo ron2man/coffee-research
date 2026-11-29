@@ -115,6 +115,7 @@ figcaption, .photo-credit { margin-top: .5rem; font-size: 13px; color: var(--mut
 .list-page .meta { margin-bottom: 1.5rem; }
 .foot-links { display: flex; flex-wrap: wrap; gap: .5rem 1.5rem; align-items: baseline; }
 .foot-links .brand-inline { margin-right: auto; }
+.foot-note { margin-top: .75rem; font-size: 13px; color: var(--ink-2); }
 
 /* Post: title beside summary, shorter photo, reading column (~70 characters) + sticky sidebar */
 .post { padding-top: 2rem; padding-bottom: 5rem; }
