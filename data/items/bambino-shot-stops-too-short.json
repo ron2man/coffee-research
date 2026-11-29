@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "bambino-shot-stops-too-short",
+  "type": "new-post",
+  "niche": "coffee",
+  "status": "idea",
+  "attempts": 0,
+  "revisions": 0,
+  "createdAt": "2026-11-29T03:08:37.209Z",
+  "updatedAt": "2026-11-29T03:08:37.209Z",
+  "artifacts": {
+    "idea": "data/ideas/bambino-shot-stops-too-short.json"
+  },
+  "history": [
+    {
+      "at": "2026-11-29T03:08:37.209Z",
+      "from": null,
+      "to": "idea",
+      "by": "idea",
+      "reason": "generated"
+    }
+  ]
+}
