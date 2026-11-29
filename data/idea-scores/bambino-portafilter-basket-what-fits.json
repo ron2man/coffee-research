@@ -1,0 +1,28 @@
+{
+  "scores": {
+    "demandEvidence": {
+      "score": 2,
+      "reason": "Verified: coffeesnobs.com.au thread 967932 (2023-10-30, AU market), where the poster wants a twin-spout upgrade that fits ('I don't want a bottomless') and replies name Pesado and Matow 54mm handles. The two YouTube signals (Lrjy6bFsQ18, 2026-05-13; QphuZdvKdvo, 2025-02-20) redirected to a Google captcha and couldn't be read, so no verified signal is recent or US."
+    },
+    "competitorGap": {
+      "score": 2,
+      "reason": "The search for 'Bambino bottomless portafilter which fits 54mm' returned completehomebarista.com's Bambino bottomless guide. It covers lug geometry, says bottomless doesn't promise better flavour and covers keeping a spouted handle. Crema, ECS and Pullman listings name the Bambino and Bambino Plus outright. What's missing is 18g/20g basket-depth figures and hybrid handles."
+    },
+    "valueAddWithoutExperience": {
+      "score": 3,
+      "reason": "A fit-plus-decision rule (mount, basket depth versus dose, puck prep before buying a handle) can be built from specs, but it mostly restates what the ranking guide already says."
+    },
+    "evidenceFeasibility": {
+      "score": 3,
+      "reason": "The retailer compatibility lists (Crema, ECS, Pullman) are readable in search results, but I opened no Breville source on basket depth or dose. Breville manuals are unreadable PDFs here, so the cap is 3."
+    },
+    "commercialFit": {
+      "score": 4,
+      "reason": "It's an honest choice between buying a portafilter or basket and keeping the stock handle while spending on WDT and a levelling tamper."
+    },
+    "overlap": {
+      "score": 4,
+      "reason": "It's a different question from the archived best-grinder-for-bambino draft. The only overlap is the shared Bambino puck-prep advice."
+    }
+  }
+}

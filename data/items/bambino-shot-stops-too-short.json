@@ -3,13 +3,14 @@
   "id": "bambino-shot-stops-too-short",
   "type": "new-post",
   "niche": "coffee",
-  "status": "idea",
+  "status": "rejected",
   "attempts": 0,
   "revisions": 0,
   "createdAt": "2026-11-29T03:08:37.209Z",
-  "updatedAt": "2026-11-29T03:08:37.209Z",
+  "updatedAt": "2026-11-29T04:06:37.153Z",
   "artifacts": {
-    "idea": "data/ideas/bambino-shot-stops-too-short.json"
+    "idea": "data/ideas/bambino-shot-stops-too-short.json",
+    "idea-judge": "data/idea-scores/bambino-shot-stops-too-short.json"
   },
   "history": [
     {
@@ -18,6 +19,13 @@
       "to": "idea",
       "by": "idea",
       "reason": "generated"
+    },
+    {
+      "at": "2026-11-29T04:06:37.153Z",
+      "from": "idea",
+      "to": "rejected",
+      "by": "idea-judge",
+      "reason": "Demand rests on one YouTube comment I couldn't open, and the Home-Barista threads on short Bambino shots returned 403. Breville's own volume-programming tutorials and Home-Barista manual-shot threads likely cover the fix already. Re-score with two openable, recent signals from different sites."
     }
   ]
 }
