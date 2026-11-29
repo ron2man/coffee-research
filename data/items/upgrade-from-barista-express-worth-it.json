@@ -3,11 +3,11 @@
   "id": "upgrade-from-barista-express-worth-it",
   "type": "new-post",
   "niche": "coffee",
-  "status": "passed",
+  "status": "published",
   "attempts": 0,
   "revisions": 0,
   "createdAt": "2026-11-23T15:58:57.539Z",
-  "updatedAt": "2026-11-25T20:01:27.037Z",
+  "updatedAt": "2026-11-29T05:05:51.448Z",
   "artifacts": {
     "idea": "data/ideas/upgrade-from-barista-express-worth-it.json",
     "idea-judge": "data/idea-scores/upgrade-from-barista-express-worth-it.json",
@@ -59,6 +59,13 @@
       "to": "passed",
       "by": "post-judge",
       "reason": "The draft answers the owner's question in the first paragraph with a clear opinion: a grinder first, a dual boiler only for back-to-back milk drinks, an Oracle only to cut the work, otherwise keep the machine. It gives a test the reader runs on the machine they already own, and it splits Express owners from Pro owners. It also separates the Oracle Jet from the Oracle Dual Boiler. None of the top three results does any of this; they are lineup guides or ranked lists written for new buyers. The claims back every factual statement, the honesty section is plain and specific, the text has no market-specific prices or retailers, the offers match the advice (the reader's own machines aren't offered), and the ending names the smallest sensible purchase. No blocking checks. A few small fixes are listed as optional."
+    },
+    {
+      "at": "2026-11-29T05:05:51.448Z",
+      "from": "passed",
+      "to": "published",
+      "by": "scheduler",
+      "reason": "content/published/upgrade-from-barista-express-worth-it.md is on main"
     }
   ]
 }
