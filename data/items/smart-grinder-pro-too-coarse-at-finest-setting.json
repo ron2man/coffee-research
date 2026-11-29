@@ -4,10 +4,10 @@
   "type": "new-post",
   "niche": "coffee",
   "status": "briefed",
-  "attempts": 0,
+  "attempts": 1,
   "revisions": 0,
   "createdAt": "2026-11-28T20:34:50.096Z",
-  "updatedAt": "2026-11-28T23:07:03.225Z",
+  "updatedAt": "2026-11-29T00:06:27.643Z",
   "artifacts": {
     "idea": "data/ideas/smart-grinder-pro-too-coarse-at-finest-setting.json",
     "idea-judge": "data/idea-scores/smart-grinder-pro-too-coarse-at-finest-setting.json",
@@ -43,5 +43,6 @@
       "by": "angle",
       "reason": "There is a clear, supported contribution here. No competitor turns the Smart Grinder Pro's \"still fast at the finest setting\" problem into a diagnosis order with a stopping point. Roasty and CoffeeGeek explain the upper burr but disagree on the default position. Neither covers pressurised baskets, bean age or cleaning. Seattle Coffee Gear covers only cleaning and dial steps, and Breville's page is a one-line video landing page. The research supports every free step: beans, basket, cleaning, the tight dial and the upper burr one number at a time. It also supports a replacement path from a professional review and existing grinder cards. Burr wear and burr contact are unknown, so they become a decision rule and a caution, not numbers. I couldn't read the Tom's Guide article past its navigation, so the third competitor reviewed is Seattle Coffee Gear's product guide."
     }
-  ]
+  ],
+  "lastError": "tool smart-grinder-pro-too-coarse-troubleshooter: /results/worn/text must NOT have more than 400 characters"
 }

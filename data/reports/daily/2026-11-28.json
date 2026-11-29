@@ -1,0 +1,110 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-11-28",
+  "ticks": 5,
+  "agents": {
+    "idea": {
+      "runs": 3,
+      "failed": 1,
+      "minutes": 11.9,
+      "costUsd": 2.86
+    },
+    "idea-judge": {
+      "runs": 2,
+      "failed": 0,
+      "minutes": 2.6,
+      "costUsd": 1.32
+    },
+    "research": {
+      "runs": 1,
+      "failed": 0,
+      "minutes": 4.8,
+      "costUsd": 1.99
+    },
+    "angle": {
+      "runs": 1,
+      "failed": 0,
+      "minutes": 1.3,
+      "costUsd": 0.67
+    }
+  },
+  "failures": [
+    {
+      "at": "2026-11-28T19:41:19.998Z",
+      "workflow": "agent:idea",
+      "agent": "idea",
+      "itemId": null,
+      "error": "claude -p reported an error (success): You've hit your 5-hour limit · resets 10:10pm (Asia/Jerusalem)"
+    }
+  ],
+  "runnerUnavailable": 0,
+  "transitions": [
+    {
+      "itemId": null,
+      "from": null,
+      "to": "84bd55738eba4742ba433b5d7d82913d86fa5310",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": null,
+      "from": "84bd55738eba4742ba433b5d7d82913d86fa5310",
+      "to": "a1ea25db3f8dbc61be888056913e4b005c36e268",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": "bambino-plus-forced-cleaning-cycle-lockout",
+      "from": null,
+      "to": "idea",
+      "by": "idea"
+    },
+    {
+      "itemId": "smart-grinder-pro-too-coarse-at-finest-setting",
+      "from": null,
+      "to": "idea",
+      "by": "idea"
+    },
+    {
+      "itemId": null,
+      "from": "a1ea25db3f8dbc61be888056913e4b005c36e268",
+      "to": "fed786f0b1b5b354612b9ff033256b23fffa5956",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": "smart-grinder-pro-too-coarse-at-finest-setting",
+      "from": "idea",
+      "to": "idea_approved",
+      "by": "idea-judge"
+    },
+    {
+      "itemId": "bambino-plus-forced-cleaning-cycle-lockout",
+      "from": "idea",
+      "to": "rejected",
+      "by": "idea-judge"
+    },
+    {
+      "itemId": null,
+      "from": "fed786f0b1b5b354612b9ff033256b23fffa5956",
+      "to": "23f17c2b4876201cd5421bf4b914a8fed0eb5582",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": "smart-grinder-pro-too-coarse-at-finest-setting",
+      "from": "idea_approved",
+      "to": "researched",
+      "by": "research"
+    },
+    {
+      "itemId": null,
+      "from": "23f17c2b4876201cd5421bf4b914a8fed0eb5582",
+      "to": "3c4fd704a724cf85e4dc1df1360f1825eb5f7181",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": "smart-grinder-pro-too-coarse-at-finest-setting",
+      "from": "researched",
+      "to": "briefed",
+      "by": "angle"
+    }
+  ],
+  "focus": []
+}
