@@ -74,6 +74,11 @@
       "categories": ["machines", "grinders"]
     }
   },
+  "reporting": {
+    "ga4Property": "565463071",
+    "searchConsoleSite": "sc-domain:yourcoffeesetup.com",
+    "lagDays": 3
+  },
   "catalog": {
     "repo": "git@github.com:ron2man/coffee-catalog.git",
     "branch": "main",

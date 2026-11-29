@@ -97,6 +97,20 @@ npm run focus -- allow <id> --commit
 
 The tick commits a digest of each finished day's runs to `data/reports/daily/<date>.json` (runs, failures, ticks, estimated cost and status changes; the run log itself stays on the scheduler's machine). `npm run report -- week` turns the digests and the committed state into the week's report: ideas created and approved, guides drafted, passed and published, every rejection with its reason, what is stuck, failures, cost per agent, focus changes, prompt proposals and which demand sources worked. A scheduled weekly review session reads it on Sunday morning and writes up what worked, what didn't and what to change.
 
+**Readers.** Each day the tick also commits what readers did, for the day three days back (Search Console's numbers settle after two to three days): GA4 page views, users, engaged sessions and engagement time per page, sessions by channel and event counts, and Search Console clicks, impressions and position per page and query (`data/reports/traffic/<date>.json`, `engine/report/traffic.mjs`). The week's report has a **Readers** section: per guide (both markets together), channels, the top queries and the site's own events. It reads `niche.json` `reporting` (`ga4Property`, `searchConsoleSite`) and the same service account as the GA4 settings (`GOOGLE_SERVICE_ACCOUNT_JSON`, docs/deploy.md), which also needs:
+
+1. In its Google Cloud project, **APIs & Services > Enable APIs**: *Google Analytics Data API* and *Google Search Console API*.
+2. Search Console, the `yourcoffeesetup.com` property: **Settings > Users and permissions > Add user**, the service account's email, permission **Restricted** (read only).
+
+Then, on the scheduler's machine, fill the last weeks at once (otherwise the tick adds a week back and one day a day):
+
+```sh
+(. ~/.config/yourcoffeesetup/bws; export BWS_ACCESS_TOKEN
+ bws run --project-id "$BWS_PROJECT_ID" -- npm run report -- traffic --days 28 --commit)
+```
+
+It prints each day's views and impressions, or what Google refused and what to grant. A refused fetch is retried every six hours at most and never stops a tick.
+
 ```sh
 npm run report -- week                 # the last 7 days
 npm run report -- week --to 2026-12-06 --json

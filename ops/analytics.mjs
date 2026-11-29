@@ -11,7 +11,8 @@
 // the GA4 property (docs/deploy.md). Without it, --if-changed does nothing and says why.
 // Existing dimensions are never changed or archived here: GA4 keeps their data, and renaming one is
 // a decision for a person.
-import { createHash, createSign } from 'node:crypto';
+import { createHash } from 'node:crypto';
+import { SCOPES, accessToken as googleAccessToken } from '../engine/report/google.mjs';
 import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { dirname, join, resolve } from 'node:path';
 import { parseArgs } from 'node:util';
@@ -21,24 +22,9 @@ const root = resolve(fileURLToPath(new URL('..', import.meta.url)));
 const CONFIG = join(root, 'site', 'analytics.json');
 const SYNCED = join(root, '.backoffice', 'analytics-synced.json');
 const ADMIN = 'https://analyticsadmin.googleapis.com/v1beta';
-const SCOPE = 'https://www.googleapis.com/auth/analytics.edit';
 
-const b64url = (value) => Buffer.from(value).toString('base64url');
-
-/** An OAuth access token for a service account key (JWT bearer grant). */
-export async function accessToken(key, { fetchImpl = fetch, now = Date.now() } = {}) {
-  const iat = Math.floor(now / 1000);
-  const unsigned = `${b64url(JSON.stringify({ alg: 'RS256', typ: 'JWT' }))}.${b64url(JSON.stringify({ iss: key.client_email, scope: SCOPE, aud: key.token_uri ?? 'https://oauth2.googleapis.com/token', iat, exp: iat + 3600 }))}`;
-  const signature = createSign('RSA-SHA256').update(unsigned).sign(key.private_key).toString('base64url');
-  const response = await fetchImpl(key.token_uri ?? 'https://oauth2.googleapis.com/token', {
-    method: 'POST',
-    headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
-    body: new URLSearchParams({ grant_type: 'urn:ietf:params:oauth:grant-type:jwt-bearer', assertion: `${unsigned}.${signature}` }),
-  });
-  const data = await response.json().catch(() => ({}));
-  if (!response.ok || !data.access_token) throw new Error(`Google sign-in for ${key.client_email} failed: ${data.error_description ?? data.error ?? response.status}`);
-  return data.access_token;
-}
+/** Admin API token (analytics.edit). Kept as the export the tests and callers use. */
+export const accessToken = (key, options = {}) => googleAccessToken(key, { ...options, scopes: [SCOPES.analyticsEdit] });
 
 async function api(fetchImpl, token, path, options = {}) {
   const response = await fetchImpl(`${ADMIN}/${path}`, { ...options, headers: { Authorization: `Bearer ${token}`, 'Content-Type': 'application/json', ...(options.headers ?? {}) } });
