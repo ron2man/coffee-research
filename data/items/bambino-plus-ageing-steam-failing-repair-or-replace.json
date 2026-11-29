@@ -3,14 +3,15 @@
   "id": "bambino-plus-ageing-steam-failing-repair-or-replace",
   "type": "new-post",
   "niche": "coffee",
-  "status": "idea_approved",
+  "status": "researched",
   "attempts": 0,
   "revisions": 0,
   "createdAt": "2026-11-29T20:11:50.641Z",
-  "updatedAt": "2026-11-29T21:07:51.370Z",
+  "updatedAt": "2026-11-29T22:10:07.980Z",
   "artifacts": {
     "idea": "data/ideas/bambino-plus-ageing-steam-failing-repair-or-replace.json",
-    "idea-judge": "data/idea-scores/bambino-plus-ageing-steam-failing-repair-or-replace.json"
+    "idea-judge": "data/idea-scores/bambino-plus-ageing-steam-failing-repair-or-replace.json",
+    "research": "data/research/bambino-plus-ageing-steam-failing-repair-or-replace.json"
   },
   "history": [
     {
@@ -26,6 +27,13 @@
       "to": "idea_approved",
       "by": "idea-judge",
       "reason": "The only card that clears the bar (22/30), and it fits the focus cluster: a real repair-or-replace decision that current guides leave at 'clear the tip, call Breville'. Research must confirm the fixes and part costs from sources beyond OzBargain, which is the card's only source and is AU-only; keep AU prices and the 40%-off replacement offer out of the US text."
+    },
+    {
+      "at": "2026-11-29T22:10:07.980Z",
+      "from": "idea_approved",
+      "to": "researched",
+      "by": "research",
+      "reason": "The decision can be answered from supported claims. The free-fix diagnosis order (purge, clear and soak the tip, check the tank, descale, seat the jug) comes from the US and UK manuals. The 'steam manually and carry on' path is also in the manual: manual texturing still works and turns off auto-milk. After the warranty ends, Breville US's official route is to buy parts or use an authorised servicer. Owner reports show which deeper faults turn up in older machines, but all of them are Australian. Two things remain unknown and the writer should say so plainly: US part numbers and prices (the steam tip and the milk temperature sensor), and whether Breville US or Sage UK offer discounted replacements out of warranty. Neither changes the decision rule. The US warranty length is disputed among retailers and must not be stated."
     }
   ]
 }
