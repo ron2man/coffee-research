@@ -1,0 +1,94 @@
+{
+  "id": "2026-11-29T07-06-48-189Z-critic",
+  "agent": "writer",
+  "source": "critic",
+  "at": "2026-11-29T07:06:48.189Z",
+  "itemIds": [
+    "barista-express-pro-sour-bitter-what-to-change-first",
+    "barista-pro-stops-after-seconds-three-beeps"
+  ],
+  "findings": [
+    {
+      "severity": "major",
+      "itemIds": [
+        "barista-express-pro-sour-bitter-what-to-change-first"
+      ],
+      "problem": "The Lemmy owner story is changed to fit the post's order. The post puts temperature last as \"the smallest lever\" and says the owner's shots \"got better once they changed more than the grind dial\". In the thread, what helped was raising the temperature from 93°C to 95°C, and some channeling remained. The draft hides evidence that cuts against its own ranking.",
+      "evidence": "https://lemmy.sdf.org/post/35664971/20386535: the edit says \"I increased the temperature to 95°C from the defualt 93°C … the espresso shot is better now but there's still sone slight channeling.\" The draft says: \"It got better once they changed more than the grind dial.\"",
+      "suggestion": "When you use an owner report, state the owner's actual outcome. If it doesn't fit the thesis, either say so (\"for one owner, the temperature bump was what helped\") and adjust the advice, or leave the story out. Never paraphrase an outcome vaguely to hide a fix that points elsewhere."
+    },
+    {
+      "severity": "major",
+      "itemIds": [
+        "barista-express-pro-sour-bitter-what-to-change-first"
+      ],
+      "problem": "The OzBargain story is told as a success, but the owner's shot still ran far too fast. By the post's own rule (under 20 s means under-extracted), the problem wasn't solved. Only the needle moved.",
+      "evidence": "https://ozbargain.com.au/node/883614: the owner reports the shot time stayed short, around 10 seconds, after the changes. The draft says: \"the needle moved… and they kept it. That's one owner, but it's the pattern the booklet's own tables predict.\"",
+      "suggestion": "Report the whole outcome: the gauge moved, but the shots still ran about 10 s. That is actually useful evidence for the post's own \"inner burr / grinder limit\" branch. Check every owner anecdote against its thread for the final result, not just the step that fits."
+    },
+    {
+      "severity": "major",
+      "itemIds": [
+        "barista-express-pro-sour-bitter-what-to-change-first"
+      ],
+      "problem": "The body names a market and market-only brands, which the shared prompt and the niche guidance both forbid. The reason also says the temperature steps are \"labelled\" as US, so the agent knew it was doing this. It passed to drafted anyway, so the lint missed it too.",
+      "evidence": "Body: \"The US booklet allows up to 4°F either way in 2°F steps\" and \"Contact Breville or Sage support while the machine is under warranty\". The second post does this correctly with \"{{brand:barista-pro}} support\".",
+      "suggestion": "Use {{brand:<product-id>}} for support. For figures that exist in only one edition, write \"one edition of the manual allows…\" and put the regional source in the sources section. If a unit (°F) only appears in one edition, say what the reader will see on their display rather than naming a country."
+    },
+    {
+      "severity": "major",
+      "itemIds": [
+        "barista-express-pro-sour-bitter-what-to-change-first"
+      ],
+      "problem": "There is a token misuse and an unsupported product fact. \"{{product:barista-express}} Impress\" will render as an odd hybrid in a market whose name is longer. The claim that the Impress \"has an assisted tamp, so steps 2 and 4 may not apply\" has no claim ID, and the Impress isn't in productIds. The reason still says \"Every product fact maps to a supported claim.\"",
+      "evidence": "Body: \"The {{product:barista-express}} Impress doses differently (it has an assisted tamp)…\". No entry in claims; productIds is [barista-express, barista-pro]. The title also says \"or Pro\" without a token.",
+      "suggestion": "Never glue extra words onto a token to name a different product. If a product has no card, describe it generically or leave it out, and note the missing card in reason. Before returning, scan the body for every sentence about a product and confirm each one has a claim."
+    },
+    {
+      "severity": "major",
+      "itemIds": [
+        "barista-pro-stops-after-seconds-three-beeps"
+      ],
+      "problem": "The post applies one market's warranty process to every market. It tells all readers to go to manufacturer support \"not the shop you bought it from\", but that rests on a US-only claim. In some markets the retailer is the first port of call under consumer law, so the advice can mislead readers there. Several warranty sentences also have no claim behind them.",
+      "evidence": "Claim ID \"barista-pro/warranty-claim-process-us\" backs the steps \"Contact {{brand:barista-pro}} support… not the shop you bought it from\". \"If the claim qualifies, they arrange shipping and the repair. A covered repair costs you nothing\" has no claim ID at all.",
+      "suggestion": "When the only supporting claim has a market suffix (-us, -sage, -gb), don't state it as universal. Either scope it (\"the manufacturer's warranty page for one market says…\") or keep only what holds everywhere (\"contact the manufacturer or the shop, with your receipt and model number\"). Ask in reason for the other market's version to be researched."
+    },
+    {
+      "severity": "minor",
+      "itemIds": [
+        "barista-pro-stops-after-seconds-three-beeps"
+      ],
+      "problem": "Small explanatory facts slip into the prose with no claim. The repair-shop source checks out (flow meter, not an air lock; avoid generic copies; turbine and magnets). But the explanation and one causal statement aren't in claims.",
+      "evidence": "\"The flow meter is a small turbine the machine counts to confirm water is moving\" and \"[the filter causing it] is common right after fitting a new one\" have no claim IDs. The repair page at homecoffeemachinerepairs.com.au supports the turbine detail, but no card claim backs it.",
+      "suggestion": "Treat explanatory asides and \"this is common\" statements as factual claims: map each one to a supported claim or cut it. A word like \"common\" needs evidence or a softer wording (\"sometimes\")."
+    },
+    {
+      "severity": "minor",
+      "itemIds": [
+        "barista-express-pro-sour-bitter-what-to-change-first"
+      ],
+      "problem": "Some entries in claims are not in the body, and some opinions are presented without being marked as opinion. \"Grind should be fine but not too fine…\" is listed in claims but never stated. The light-roast bullet is framed as \"My expectation\", which is honest, but it is the only real exception the section gives.",
+      "evidence": "Claim \"Grind should be fine but not too fine, and the factors should be adjusted one at a time\" has no matching sentence. \"You mostly drink very light roasts. My expectation is…\"",
+      "suggestion": "Keep claims in exact sync with the body: one claim entry per factual sentence, and nothing extra. An opinion is fine in \"When I'd choose differently\", but tie it to evidence where some exists (for example, the OzBargain owner stuck at about 10 s at grind 1–2)."
+    }
+  ],
+  "addressedBy": null,
+  "summary": "Both drafts are strong on the things that matter most: the recommendation comes first, each has a clear diagnostic order, and each has an honest keep-yours path and a clear stop rule. The main problem is owner stories that get tidied up. In both spot-checked threads behind the dial-in post, the owner's actual outcome undercuts the post's argument, and the draft hides that. The same post also names markets and market brands in the body (\"US booklet\", \"Breville or Sage support\"), and both posts add small facts that have no claim behind them.",
+  "keep": [
+    "The recommendation and the free-first order are in the first paragraph, in a human voice (\"Your machine is almost certainly fine\", \"Leave the grind dial alone for now\").",
+    "A cheap split test the reader can run tonight (the hot water / 1 CUP test with no portafilter, and the manual-shot test), followed by the tool.",
+    "A clear stop rule that refuses to invent a fault test (\"we won't invent one\") and sends the reader to support with a checklist.",
+    "Honest notes on what we did not do, including an unreadable support article that is named and explicitly not used.",
+    "An empty offerIds with the reason spelled out, naming the missing card or guide (breville-claroswiss-water-filter, standalone-grinder-for-barista-express-pro).",
+    "Edition differences written as \"one edition of the manual says 2 months, the other 3\" (Barista Pro post).",
+    "Repair-or-replace guidance as an opinion with an explicit \"I can't give you a number\", with no invented costs.",
+    "Cross-links between the two posts using {{guide:…}}, with short summaries instead of repeating the other post."
+  ],
+  "promptChanges": [
+    "Add to Hard rules: \"When you retell an owner or reviewer report, state the outcome they actually reported, including what fixed it and whether the problem fully went away. If the outcome cuts against your recommendation, say so or drop the story; never paraphrase it into support for the thesis.\"",
+    "Add to Hard rules: \"Write support contacts as {{brand:<product-id>}} support, never a brand name. A claim ID with a market suffix (e.g. -us) supports a sentence only when the sentence is scoped to that edition ('one edition of the manual…'). Never state it as advice for every reader.\"",
+    "Add before Outcome: \"Self-check before returning: (1) every sentence that states a product fact, a cause or 'this is common' has a supported claim ID; (2) every entry in claims has a matching sentence in the body; (3) every product mention is a bare token with nothing glued on, and is in productIds; (4) no market or market-only brand appears outside the sources section. Your reason must not claim a check passed unless you did it.\"",
+    "[niche] Add to coffee writer guidance: \"Warranty and returns differ by market (manufacturer-first in some, retailer-first under consumer law in others). Unless the cards hold a claim for each market, write 'contact the manufacturer or the shop you bought it from' and keep the details to what the manual says.\"",
+    "[niche] Add to coffee writer guidance: \"The Barista Express Impress and other sibling models need their own card token. Never write '{{product:barista-express}} Impress'. If there's no card, say 'the manufacturer's assisted-tamp model' or leave it out.\""
+  ]
+}
