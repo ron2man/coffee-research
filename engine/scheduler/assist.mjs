@@ -34,8 +34,27 @@ export function buildAssistInput({ root, niche, agent, candidate }) {
     missingTools: candidate.missing,
     artifacts: Object.fromEntries((agent.inputArtifacts ?? []).map((name) => [name, read(root, item, name)]).filter(([, v]) => v)),
     exampleTool: listTools(root)[0] ?? null,
+    ...previousFailuresField(item, agent.name),
   };
 }
+
+/**
+ * Why this agent's earlier output for the item was rejected: the current error (while attempts
+ * count up) and the last time the scheduler blocked the item for it (a resume clears the error).
+ * Without it a retry repeats the same mistake.
+ */
+export function previousFailures(item, agentName) {
+  const out = [];
+  if (item.lastError && item.attempts > 0) out.push(item.lastError);
+  const blocked = [...(item.history ?? [])].reverse().find((h) => h.to === 'blocked' && h.by === 'scheduler' && h.reason?.startsWith(`${agentName} failed`));
+  if (blocked && !out.some((e) => blocked.reason.includes(e))) out.push(blocked.reason);
+  return out.map((e) => e.slice(0, 1500));
+}
+
+export const previousFailuresField = (item, agentName) => {
+  const failures = previousFailures(item, agentName);
+  return failures.length ? { previousFailures: failures } : {};
+};
 
 /** Returns a problem string, or null. */
 export function checkAssistArtifact(artifact, input, { cards, markets }) {

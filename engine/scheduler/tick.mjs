@@ -21,7 +21,7 @@ import { categoryIds } from '../state/niche.mjs';
 import { loadCardsSync, validateCard } from '../state/knowledge.mjs';
 import { runChecks } from '../feedback/checks.mjs';
 import { addFeedback, openFeedback, readReviewState } from '../feedback/store.mjs';
-import { applyAssist, assistCandidates, buildAssistInput, checkAssistArtifact } from './assist.mjs';
+import { applyAssist, assistCandidates, buildAssistInput, checkAssistArtifact, previousFailuresField } from './assist.mjs';
 import { listTools } from '../state/tools.mjs';
 import { libraryCatalog } from '../library/library.mjs';
 import { catalogListing, syncCatalog } from '../catalog/catalog.mjs';
@@ -192,7 +192,7 @@ function buildInput(root, niche, agent, chosenItems, allItems) {
   const entries = chosenItems.map((item) => {
     const artifacts = loadArtifacts(root, item, agent.inputArtifacts);
     const automatedChecks = recheck(item, artifacts);
-    return { item, artifacts, humanNotes: notes(item), ...(automatedChecks ? { automatedChecks } : {}) };
+    return { item, artifacts, humanNotes: notes(item), ...previousFailuresField(item, agent.name), ...(automatedChecks ? { automatedChecks } : {}) };
   });
   const today = new Date().toISOString().slice(0, 10);
   const existingContent = contentIndex(root);

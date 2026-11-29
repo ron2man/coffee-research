@@ -368,7 +368,10 @@ test('toolsmith builds missing tools for briefed items before the writer, and th
   assert.equal(bad.ran, 'toolsmith');
   assert.deepEqual(input.missingTools, ['fast-shot-check']);
   assert.match(bad.error, /default "nope" is not a result/);
-  const good = await tick({ root, agents: withSmith, runner: fakeRunner({ toolsmith: () => ({ artifact: { tools: [tool], skipped: [] } }) }) });
+  assert.equal(input.previousFailures, undefined, 'first attempt: nothing to fix');
+  let retryInput;
+  const good = await tick({ root, agents: withSmith, runner: fakeRunner({ toolsmith: (i) => { retryInput = i; return { artifact: { tools: [tool], skipped: [] } }; } }) });
+  assert.match(retryInput.previousFailures[0], /default "nope" is not a result/, 'the retry is told why the last output failed');
   assert.deepEqual(good.assist, { target: 'x', built: ['fast-shot-check'], skipped: [] });
   assert.equal(loadItems(root).items[0].status, 'briefed', 'status unchanged');
   // Now the writer runs; naming a tool that doesn't exist fails the lint.
@@ -376,6 +379,14 @@ test('toolsmith builds missing tools for briefed items before the writer, and th
   const missing = await tick({ root, agents: withSmith, runner: fakeRunner({ writer: (i) => { input = i; return draft('Use it:\n\n{{tool other-tool}}\n\nThen', ['other-tool']); } }) });
   assert.ok(input.availableTools.some((x) => x.id === 'fast-shot-check'));
   assert.match(missing.error, /uses tool other-tool, which doesn't exist/);
+});
+
+test('previous failures: the current error, and the last block for this agent after a resume', async () => {
+  const { previousFailures } = await import('../scheduler/assist.mjs');
+  const history = [{ at: 't', from: 'briefed', to: 'blocked', by: 'scheduler', reason: 'toolsmith failed 2 times: names the US market' }, { at: 't2', from: 'blocked', to: 'briefed', by: 'ron', reason: 'resume' }];
+  assert.deepEqual(previousFailures({ attempts: 0, history }, 'toolsmith'), ['toolsmith failed 2 times: names the US market']);
+  assert.deepEqual(previousFailures({ attempts: 0, history }, 'writer'), []);
+  assert.deepEqual(previousFailures({ attempts: 1, lastError: 'bad default', history: [] }, 'writer'), ['bad default']);
 });
 
 test('each run leaves a log with its trace; seed notes say why a seed did not become a card', async (t) => {

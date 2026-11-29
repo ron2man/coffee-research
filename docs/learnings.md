@@ -233,3 +233,8 @@ The project lead set the goal: one guide a day, built around equipment, with "my
 - Only one checkout ticks: the committed schedule state names it, each checkout has its own id in `.backoffice/machine.json`, and a tick elsewhere stops with the reason. `claim` moves it with a fresh id. The first tick after this ships claims the job for the Mac.
 - `npm run schedule -- doctor` checks Node, branch, local edits, dependencies, push without a prompt, catalog access, Claude subscription sign-in, `gh` sign-in and Bitwarden secrets, each with its fix.
 - Not tested on a real systemd user session here (the container has none): the first install on the NUC is the real test.
+
+### 2026-11-29 · Retries are told why they failed
+- First night on the NUC: an idea went idea → approved → researched → briefed, then the toolsmith failed twice the same way and blocked it: its troubleshooter said "the US manual" and "hard to find in the US and UK" (tools are shown in every market). The retry never saw the first error, so it repeated it.
+- Agents now get `previousFailures` on a retry, and after a human resumes an item they get the scheduler's last block reason for them. The toolsmith prompt also says outright never to name a market or a country.
+- The same night, one manual run hit the Pro plan's 5-hour limit (the bot shares the subscription with interactive use). Watch the weekly report's "runner could not start" count before raising the pace.
