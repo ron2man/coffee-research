@@ -1,0 +1,161 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-11-29",
+  "pages": [
+    {
+      "url": "https://yourcoffeesetup.com/en-us/guides/barista-express-pro-clean-descale-routine/",
+      "slug": "barista-express-pro-clean-descale-routine",
+      "locale": "en-us",
+      "verdict": "NEUTRAL",
+      "coverage": "URL is unknown to Google",
+      "indexing": "INDEXING_STATE_UNSPECIFIED",
+      "fetch": "PAGE_FETCH_STATE_UNSPECIFIED",
+      "robots": "ROBOTS_TXT_STATE_UNSPECIFIED",
+      "lastCrawl": null,
+      "googleCanonical": null
+    },
+    {
+      "url": "https://yourcoffeesetup.com/en-gb/guides/barista-express-pro-clean-descale-routine/",
+      "slug": "barista-express-pro-clean-descale-routine",
+      "locale": "en-gb",
+      "verdict": "NEUTRAL",
+      "coverage": "URL is unknown to Google",
+      "indexing": "INDEXING_STATE_UNSPECIFIED",
+      "fetch": "PAGE_FETCH_STATE_UNSPECIFIED",
+      "robots": "ROBOTS_TXT_STATE_UNSPECIFIED",
+      "lastCrawl": null,
+      "googleCanonical": null
+    },
+    {
+      "url": "https://yourcoffeesetup.com/en-us/guides/barista-express-pro-grinder-too-fast-at-setting-1/",
+      "slug": "barista-express-pro-grinder-too-fast-at-setting-1",
+      "locale": "en-us",
+      "verdict": "NEUTRAL",
+      "coverage": "URL is unknown to Google",
+      "indexing": "INDEXING_STATE_UNSPECIFIED",
+      "fetch": "PAGE_FETCH_STATE_UNSPECIFIED",
+      "robots": "ROBOTS_TXT_STATE_UNSPECIFIED",
+      "lastCrawl": null,
+      "googleCanonical": null
+    },
+    {
+      "url": "https://yourcoffeesetup.com/en-gb/guides/barista-express-pro-grinder-too-fast-at-setting-1/",
+      "slug": "barista-express-pro-grinder-too-fast-at-setting-1",
+      "locale": "en-gb",
+      "verdict": "NEUTRAL",
+      "coverage": "URL is unknown to Google",
+      "indexing": "INDEXING_STATE_UNSPECIFIED",
+      "fetch": "PAGE_FETCH_STATE_UNSPECIFIED",
+      "robots": "ROBOTS_TXT_STATE_UNSPECIFIED",
+      "lastCrawl": null,
+      "googleCanonical": null
+    },
+    {
+      "url": "https://yourcoffeesetup.com/en-us/guides/barista-express-pro-sour-bitter-what-to-change-first/",
+      "slug": "barista-express-pro-sour-bitter-what-to-change-first",
+      "locale": "en-us",
+      "verdict": "NEUTRAL",
+      "coverage": "URL is unknown to Google",
+      "indexing": "INDEXING_STATE_UNSPECIFIED",
+      "fetch": "PAGE_FETCH_STATE_UNSPECIFIED",
+      "robots": "ROBOTS_TXT_STATE_UNSPECIFIED",
+      "lastCrawl": null,
+      "googleCanonical": null
+    },
+    {
+      "url": "https://yourcoffeesetup.com/en-gb/guides/barista-express-pro-sour-bitter-what-to-change-first/",
+      "slug": "barista-express-pro-sour-bitter-what-to-change-first",
+      "locale": "en-gb",
+      "verdict": "NEUTRAL",
+      "coverage": "URL is unknown to Google",
+      "indexing": "INDEXING_STATE_UNSPECIFIED",
+      "fetch": "PAGE_FETCH_STATE_UNSPECIFIED",
+      "robots": "ROBOTS_TXT_STATE_UNSPECIFIED",
+      "lastCrawl": null,
+      "googleCanonical": null
+    },
+    {
+      "url": "https://yourcoffeesetup.com/en-us/guides/grinder-for-barista-express-and-pro/",
+      "slug": "grinder-for-barista-express-and-pro",
+      "locale": "en-us",
+      "verdict": "NEUTRAL",
+      "coverage": "URL is unknown to Google",
+      "indexing": "INDEXING_STATE_UNSPECIFIED",
+      "fetch": "PAGE_FETCH_STATE_UNSPECIFIED",
+      "robots": "ROBOTS_TXT_STATE_UNSPECIFIED",
+      "lastCrawl": null,
+      "googleCanonical": null
+    },
+    {
+      "url": "https://yourcoffeesetup.com/en-gb/guides/grinder-for-barista-express-and-pro/",
+      "slug": "grinder-for-barista-express-and-pro",
+      "locale": "en-gb",
+      "verdict": "NEUTRAL",
+      "coverage": "URL is unknown to Google",
+      "indexing": "INDEXING_STATE_UNSPECIFIED",
+      "fetch": "PAGE_FETCH_STATE_UNSPECIFIED",
+      "robots": "ROBOTS_TXT_STATE_UNSPECIFIED",
+      "lastCrawl": null,
+      "googleCanonical": null
+    },
+    {
+      "url": "https://yourcoffeesetup.com/en-us/guides/upgrade-from-barista-express-worth-it/",
+      "slug": "upgrade-from-barista-express-worth-it",
+      "locale": "en-us",
+      "verdict": "NEUTRAL",
+      "coverage": "URL is unknown to Google",
+      "indexing": "INDEXING_STATE_UNSPECIFIED",
+      "fetch": "PAGE_FETCH_STATE_UNSPECIFIED",
+      "robots": "ROBOTS_TXT_STATE_UNSPECIFIED",
+      "lastCrawl": null,
+      "googleCanonical": null
+    },
+    {
+      "url": "https://yourcoffeesetup.com/en-gb/guides/upgrade-from-barista-express-worth-it/",
+      "slug": "upgrade-from-barista-express-worth-it",
+      "locale": "en-gb",
+      "verdict": "NEUTRAL",
+      "coverage": "URL is unknown to Google",
+      "indexing": "INDEXING_STATE_UNSPECIFIED",
+      "fetch": "PAGE_FETCH_STATE_UNSPECIFIED",
+      "robots": "ROBOTS_TXT_STATE_UNSPECIFIED",
+      "lastCrawl": null,
+      "googleCanonical": null
+    },
+    {
+      "url": "https://yourcoffeesetup.com/en-us/",
+      "slug": null,
+      "locale": "en-us",
+      "verdict": "NEUTRAL",
+      "coverage": "Duplicate, Google chose different canonical than user",
+      "indexing": "INDEXING_ALLOWED",
+      "fetch": "SUCCESSFUL",
+      "robots": "ALLOWED",
+      "lastCrawl": "2026-11-22T16:48:24Z",
+      "googleCanonical": "https://yourcoffeesetup.com/",
+      "canonicalMismatch": true
+    },
+    {
+      "url": "https://yourcoffeesetup.com/en-gb/",
+      "slug": null,
+      "locale": "en-gb",
+      "verdict": "PASS",
+      "coverage": "Submitted and indexed",
+      "indexing": "INDEXING_ALLOWED",
+      "fetch": "SUCCESSFUL",
+      "robots": "ALLOWED",
+      "lastCrawl": "2026-11-22T20:48:30Z",
+      "googleCanonical": "https://yourcoffeesetup.com/en-gb/"
+    }
+  ],
+  "sitemaps": [
+    {
+      "path": "https://yourcoffeesetup.com/sitemap-index.xml",
+      "lastSubmitted": "2026-11-22T15:29:49.200Z",
+      "lastDownloaded": "2026-11-27T06:57:23.165Z",
+      "pending": false,
+      "errors": 0,
+      "warnings": 0
+    }
+  ]
+}
