@@ -12,6 +12,7 @@ import { loadItems, readJson, readRuns, writeJsonAtomic } from '../state/store.m
 import { listProposals } from '../feedback/store.mjs';
 import { readFocus } from '../focus/focus.mjs';
 import { TRAFFIC_DIR, readersSummary } from './traffic.mjs';
+import { indexSummary } from './indexing.mjs';
 
 export const DAILY_DIR = 'data/reports/daily';
 const dayMs = 86_400_000;
@@ -162,6 +163,7 @@ export function weekReport(root, { to = new Date(), days = 7 } = {}) {
     },
     demand: { collections: demand.length, sources },
     readers: readersSummary(traffic),
+    index: indexSummary(root),
   };
 }
 
@@ -200,6 +202,9 @@ export function weekMarkdown(r) {
     '## Readers',
     ...readersMarkdown(r.readers),
     '',
+    '## Google index',
+    ...indexMarkdown(r.index),
+    '',
     '## Demand sources',
     `- ${r.demand.collections} collections`,
     ...Object.entries(r.demand.sources).map(([name, s]) => `- ${name}: ${s.ok} ok, ${s.failed} failed${s.skipped ? `, skipped: ${s.skipped}` : ''}${s.error ? `, last error: ${s.error}` : ''}`),
@@ -226,5 +231,17 @@ function readersMarkdown(r) {
     for (const q of r.queries) lines.push(`  - "${q.query}": ${q.impressions}, ${q.clicks}, ${q.position ?? '-'}`);
   }
   for (const e of r.errors.slice(0, 5)) lines.push(`- Fetch problem: ${e}`);
+  return lines;
+}
+
+function indexMarkdown(x) {
+  if (!x) return ['- No index check yet (data/reports/index/: weekly, with the service account; npm run report -- index).'];
+  const lines = [
+    `- Checked ${x.date}: ${x.indexed} of ${x.pages} pages indexed`,
+    `- By state: ${Object.entries(x.byCoverage).map(([state, n]) => `${state} ${n}`).join(', ')}`,
+  ];
+  for (const p of x.notIndexed.slice(0, 20)) lines.push(`  - ${p.url}: ${p.coverage}${p.lastCrawl ? `, last crawled ${p.lastCrawl.slice(0, 10)}` : ', never crawled'}${p.canonicalMismatch ? ', Google chose another canonical' : ''}`);
+  if (Array.isArray(x.sitemaps)) for (const m of x.sitemaps) lines.push(`- Sitemap ${m.path}: last read ${m.lastDownloaded?.slice(0, 10) ?? 'never'}${m.errors ? `, ${m.errors} errors` : ''}${m.warnings ? `, ${m.warnings} warnings` : ''}${m.pending ? ', pending' : ''}`);
+  else if (x.sitemaps?.error) lines.push(`- Sitemaps: ${x.sitemaps.error}`);
   return lines;
 }

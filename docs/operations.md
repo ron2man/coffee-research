@@ -111,6 +111,13 @@ Then, on the scheduler's machine, fill the last weeks at once (otherwise the tic
 
 It prints each day's views and impressions, or what Google refused and what to grant. A refused fetch is retried every six hours at most and never stops a tick.
 
+**Google index.** Once a week the tick asks Search Console's URL Inspection API about every published guide in every market and the market homes, and reads the sitemaps Search Console has (`data/reports/index/<date>.json`, `engine/report/indexing.mjs`; URLs from `niche.json` `reporting.siteUrl`, `guidePath`, `homePath`). The week's report has a **Google index** section: how many pages are indexed, and for each one that isn't, why ("Discovered – currently not indexed", "Crawled – currently not indexed", another canonical, robots, fetch errors) and when Google last crawled it; plus when each sitemap was last read. Same service account and permission as Readers. To check now:
+
+```sh
+(. ~/.config/yourcoffeesetup/bws; export BWS_ACCESS_TOKEN
+ bws run --project-id "$BWS_PROJECT_ID" -- npm run report -- index --commit)
+```
+
 ```sh
 npm run report -- week                 # the last 7 days
 npm run report -- week --to 2026-12-06 --json
