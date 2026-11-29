@@ -75,6 +75,9 @@
     }
   },
   "reporting": {
+    "siteUrl": "https://yourcoffeesetup.com",
+    "guidePath": "/{locale}/guides/{slug}/",
+    "homePath": "/{locale}/",
     "ga4Property": "565463071",
     "searchConsoleSite": "sc-domain:yourcoffeesetup.com",
     "lagDays": 3

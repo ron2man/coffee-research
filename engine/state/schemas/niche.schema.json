@@ -211,6 +211,9 @@
       "additionalProperties": false,
       "description": "Readers for the weekly report (engine/report/traffic.mjs): a daily GA4 and Search Console snapshot, read with GOOGLE_SERVICE_ACCOUNT_JSON.",
       "properties": {
+        "siteUrl": { "type": "string", "pattern": "^https://" },
+        "guidePath": { "type": "string", "pattern": "\\{slug\\}" },
+        "homePath": { "type": "string", "pattern": "^/" },
         "ga4Property": { "type": "string", "pattern": "^(properties/)?[0-9]+$" },
         "searchConsoleSite": { "type": "string", "minLength": 1 },
         "lagDays": { "type": "integer", "minimum": 1, "maximum": 7 }

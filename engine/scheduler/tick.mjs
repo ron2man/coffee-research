@@ -31,6 +31,7 @@ import { autocomplete, collectDemand, demandUsage, reusableDemand } from '../dem
 import { initialFocus, readFocus, reviewDue, reviewFocus, withFocus, writeFocus } from '../focus/focus.mjs';
 import { writeDailyDigests } from '../report/report.mjs';
 import { writeTrafficSnapshots } from '../report/traffic.mjs';
+import { writeIndexSnapshot } from '../report/indexing.mjs';
 import { machineIdentity, schedulerCheck, withScheduler } from './host.mjs';
 import { applyReview, applyTune, buildReviewInput, buildTuneInput, checkTuneArtifact, reviewCandidates, tuneCandidates } from '../feedback/loop.mjs';
 import { newItem, transition } from '../state/machine.mjs';
@@ -393,7 +394,7 @@ function recordFailure(root, agent, chosenItems, error, meta, maxAttempts, writt
  * Run one tick. `runner` overrides per-agent runners (tests and simulation).
  * Returns a summary; throws only for store/config problems, never for agent failures.
  */
-export async function tick({ root = repoRoot, runner, now = new Date(), nicheId, agents = loadAgents(), dryRun = false, maxAttempts = MAX_ATTEMPTS, lock = true, ignoreSchedule = false, demandCollector, catalogSync, focusReview, dailyDigests, trafficSnapshots, maxRunsPerDay = Number(process.env.TICK_MAX_RUNS_PER_DAY ?? 12) } = {}) {
+export async function tick({ root = repoRoot, runner, now = new Date(), nicheId, agents = loadAgents(), dryRun = false, maxAttempts = MAX_ATTEMPTS, lock = true, ignoreSchedule = false, demandCollector, catalogSync, focusReview, dailyDigests, trafficSnapshots, indexSnapshots, maxRunsPerDay = Number(process.env.TICK_MAX_RUNS_PER_DAY ?? 12) } = {}) {
   if (lock && !dryRun) {
     let release;
     try {
@@ -403,7 +404,7 @@ export async function tick({ root = repoRoot, runner, now = new Date(), nicheId,
       throw error;
     }
     try {
-      return await tick({ root, runner, now, nicheId, agents, dryRun, maxAttempts, lock: false, ignoreSchedule, demandCollector, catalogSync, focusReview, dailyDigests, trafficSnapshots, maxRunsPerDay });
+      return await tick({ root, runner, now, nicheId, agents, dryRun, maxAttempts, lock: false, ignoreSchedule, demandCollector, catalogSync, focusReview, dailyDigests, trafficSnapshots, indexSnapshots, maxRunsPerDay });
     } finally {
       release();
     }
@@ -435,6 +436,15 @@ export async function tick({ root = repoRoot, runner, now = new Date(), nicheId,
       focusFiles.push(...(await traffic(root, niche, { now })));
     } catch (error) {
       appendRun(root, { workflow: 'traffic', agent: null, itemId: null, status: 'failed', error: error.message });
+    }
+  }
+  // Is Google indexing the guides? A weekly URL inspection (engine/report/indexing.mjs).
+  const inspector = indexSnapshots === undefined ? (runner ? null : writeIndexSnapshot) : indexSnapshots;
+  if (!dryRun && inspector) {
+    try {
+      focusFiles.push(...(await inspector(root, niche, { now })));
+    } catch (error) {
+      appendRun(root, { workflow: 'index-status', agent: null, itemId: null, status: 'failed', error: error.message });
     }
   }
   const digests = focusFiles.length;
