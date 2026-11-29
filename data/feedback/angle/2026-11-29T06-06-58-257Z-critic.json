@@ -1,0 +1,105 @@
+{
+  "id": "2026-11-29T06-06-58-257Z-critic",
+  "agent": "angle",
+  "source": "critic",
+  "at": "2026-11-29T06:06:58.257Z",
+  "itemIds": [
+    "barista-express-pro-sour-bitter-what-to-change-first",
+    "barista-pro-stops-after-seconds-three-beeps",
+    "smart-grinder-pro-too-coarse-at-finest-setting"
+  ],
+  "findings": [
+    {
+      "severity": "major",
+      "itemIds": [
+        "smart-grinder-pro-too-coarse-at-finest-setting"
+      ],
+      "problem": "A gap the brief says competitors miss is actually covered by one of the competitors it reviewed. The writer will tell readers 'nobody tells you this' when CoffeeGeek does.",
+      "evidence": "whatCompetitorsMiss: \"None covers the tight-dial fix (run the grinder while turning the dial)\". The CoffeeGeek review (coffeegeek.com/reviews/fullreview/breville-smart-grinder-pro-full-review/) says to run the grinder while adjusting the dial, because one click without running it is 'more of a crapshoot'. It also covers the upper burr carrier.",
+      "suggestion": "Before returning, check each whatCompetitorsMiss entry against the competitor summaries and the pages you opened. Drop or reword any gap that a reviewed page fills, for example: 'only CoffeeGeek mentions it, buried in a review'."
+    },
+    {
+      "severity": "major",
+      "itemIds": [
+        "smart-grinder-pro-too-coarse-at-finest-setting"
+      ],
+      "problem": "The brief tells the writer to link a guide slug that doesn't match any guide in this batch or in earlier briefs. It looks invented, and it will be a broken link.",
+      "evidence": "mustInclude: \"{{guide:barista-express-pro-grinder-too-fast-at-setting-1|our built-in grinder guide}}\". The built-in grinder guide's item id is breville-builtin-grinder-wont-grind-fine-enough (it appears in the 2026-11-26 feedback and in item 1's mustInclude).",
+      "suggestion": "Only use {{guide:<slug>}} slugs that appear in existingContent, wantedGuides or a known item id. If you aren't sure, name the item id and let the writer link it only if it exists, as item 1 does."
+    },
+    {
+      "severity": "major",
+      "itemIds": [
+        "smart-grinder-pro-too-coarse-at-finest-setting"
+      ],
+      "problem": "There were more competitor summaries than pages opened in the run, and the agent still searched only once. Both were open findings from 2026-11-26.",
+      "evidence": "recentRuns 2026-11-28T23:07: searches 1, fetches 2, failedFetches 1, yet competitorsReviewed has three pages (Roasty, CoffeeGeek, Seattle Coffee Gear). Only search: \"Breville Smart Grinder Pro finest setting still too coarse espresso fast\". The Roasty and CoffeeGeek summaries checked out mostly accurate, so this is a process gap, and it is probably how the false tight-dial gap above got through.",
+      "suggestion": "Search at least twice (the reader's wording, then forum or Reddit phrasing). Fetch every page you summarise in this run, and label any summary taken from the research artifact."
+    },
+    {
+      "severity": "minor",
+      "itemIds": [
+        "smart-grinder-pro-too-coarse-at-finest-setting"
+      ],
+      "problem": "The run log flags the Seattle Coffee Gear fetch as failed, but the note holds real page content that matches the brief's summary. The failure flag is probably a false negative, so the 'fewer fetches than summaries' count for this run overstates the gap by one page.",
+      "evidence": "failed[0].note: \"**Grinding too coarse / finest setting:** If extraction is weak, the guide says to 'Move to a finer grind setting.' For espresso, adjust in '1–2 setting increme…\". The brief's summary says 'move finer in 1–2 setting steps'.",
+      "suggestion": "Tuner: check the engine's fetch-failure detection, because a fetch that returned content was logged as failed. This isn't a prompt problem."
+    },
+    {
+      "severity": "minor",
+      "itemIds": [
+        "barista-express-pro-sour-bitter-what-to-change-first"
+      ],
+      "problem": "Two parts of the Fluent in Coffee summary are slightly off: it says competitors cover the Express only, and that this page misses the dual-wall basket.",
+      "evidence": "The page lists BES878BSS (the Barista Pro's model number) among the models it covers, though it gives no Pro-specific advice. It also recommends single-wall over dual-wall baskets, in its 'no crema' section. The other claims (2–3 clicks finer, +1–2 g, 30 lb tamp, gauge 'runs high', inner burr 'reset to 6') are accurate.",
+      "suggestion": "Write gaps precisely: 'mentions single-wall baskets only for crema, not as the first dial-in check' and 'lists the Pro's model number but ignores that it has no gauge'. A precise gap survives scrutiny; an absolute one doesn't."
+    },
+    {
+      "severity": "minor",
+      "itemIds": [
+        "barista-express-pro-sour-bitter-what-to-change-first",
+        "smart-grinder-pro-too-coarse-at-finest-setting"
+      ],
+      "problem": "The theses run to two or three sentences and carry the whole checklist. The instructions ask for one sentence the post argues.",
+      "evidence": "Item 1's thesis is three sentences listing basket, dose, grind, temperature and the inner burr. Item 3's thesis is two sentences with four steps plus a buying rule.",
+      "suggestion": "Put the claim in one sentence (e.g. 'Your Barista Express is almost certainly fine: fix the basket and the dose before you touch the grind.') and leave the order to contributionDetail."
+    },
+    {
+      "severity": "minor",
+      "itemIds": [
+        "barista-pro-stops-after-seconds-three-beeps"
+      ],
+      "problem": "The brief calls the hot-water check a '30-second test', but it says the reader runs hot water for 60 seconds. The metaDescription repeats the 30-second figure, so the writer gets two different durations.",
+      "evidence": "whatCompetitorsMiss: \"the 30-second test… It should run for 60 seconds by design\". metaDescription: \"One 30-second test\".",
+      "suggestion": "Check that numbers stay the same across thesis, mustInclude, contributionDetail and metaDescription. Call it 'a one-minute hot-water test', or say it takes seconds to see a fault."
+    },
+    {
+      "severity": "minor",
+      "itemIds": [
+        "barista-express-pro-sour-bitter-what-to-change-first"
+      ],
+      "problem": "The contributionDetail is an eight-step rule, and steps 5–6 (inner burr, bean freshness) restate the built-in grinder guide's diagnosis. It links grind-fault-tree but still writes the steps out, which is partly the duplication flagged on 2026-11-26.",
+      "evidence": "\"Step 5, the inner burr… Link the grind-fault-tree tool here instead of repeating it. Step 6, the beans: is there a Roasted On date 5–20 days old?\"",
+      "suggestion": "Cut owned steps to one line plus the tool or {{guide:}} link. Spend the detail on what only this post adds: the taste trap, the time-based dosing trap, the preset volumes and the Pro's shot clock."
+    }
+  ],
+  "addressedBy": null,
+  "summary": "A strong batch. All three briefs argue an opinion a reader can act on, make keep-yours the default, keep unknowns (bar values, the factory burr position, warranty length, repair costs) out of the post, and two of my three competitor spot-checks matched closely. The main fix is that the agent still writes whatCompetitorsMiss without checking it against the pages: the Smart Grinder Pro brief says no competitor covers a fix that CoffeeGeek covers, and it was written after only one search and one or two successful fetches, the same gap flagged on 2026-11-26.",
+  "keep": [
+    "Every thesis is an actionable opinion with buy-nothing as the default, and each brief plans the smallest sensible purchase (nothing, then support, then a grinder) as the ending.",
+    "Unknowns are named and moved to leaveOut instead of being guessed: gauge bar values, the disputed factory burr position, warranty length, repair costs, and the contents of the support article that couldn't be read.",
+    "The Barista Pro cut-out brief's split test (hot water with no portafilter) is a strong, free diagnosis that rules the puck out. Tests like this are what the 'test on what you own' rule is for.",
+    "Market handling: {{product:}}/{{model:}} tokens, Breville/Sage support wording, per-market filter intervals and the US-only basket guidance noted in mustInclude.",
+    "Titles in this batch stay within 70 characters and make one promise each, so the 2026-11-26 title finding looks fixed. Assets are only troubleshooters and pickers, so the diagram finding looks fixed too.",
+    "Competitor summaries are mostly specific and accurate: the Roasty (default 6, lower is finer, nothing on baskets or beans) and CoffeeGeek (ships at 5, clumpy, retains grounds) summaries checked out.",
+    "Item 2 links item 1's exact slug for the shots-only branch, so sibling guides build on each other."
+  ],
+  "promptChanges": [
+    "Before returning, check each whatCompetitorsMiss entry against what the pages you opened actually say. If any reviewed page covers the point, even in passing, reword the gap precisely or drop it.",
+    "Only use {{guide:<slug>}} slugs that appear in existingContent, wantedGuides or a known item id. Never make up a slug.",
+    "The thesis is one sentence: the claim the post argues. The step order belongs in contributionDetail.",
+    "Keep numbers (durations, ranges, step counts) the same across thesis, contributionDetail, mustInclude, titleOptions and metaDescription.",
+    "Search at least twice: once with the reader's wording and once with forum-style wording. Every page in competitorsReviewed must have been fetched in this run, or be labelled as taken from the research artifact.",
+    "When a step is already owned by an existing guide or shared tool, give it one line plus the link or tool id. Don't write its sub-steps out again."
+  ]
+}
