@@ -426,12 +426,12 @@ export function privacyPage({ site, market, updated }) {
 <div class="prose">
 <p class="lead">${escape(site.name)} has no accounts, no forms and no ads. We measure how the site is used, with your choice where the law asks for it, and nothing else.</p>
 <h2>Analytics (Google Analytics)</h2>
-<p>We use Google Analytics 4, loaded through Google Tag Manager, to count visits and see which guides and checks help. It records the pages you view, your market (US or UK site), and a few events: finishing a guide’s check, how far you scroll, and clicks on links to sellers.</p>
+<p>We use Google Analytics 4, loaded directly from Google, to count visits and see which guides and checks help. It records the pages you view, your market (US or UK site), and a few events: finishing a guide’s check, how far you scroll, and clicks on links to sellers.</p>
 <p>In the UK, the EEA and Switzerland, analytics cookies are off until you choose <strong>Accept</strong> in the cookie banner. Until then, Google receives only cookieless signals that it uses to estimate visits. Elsewhere they are on by default. Wherever you are, <strong>Cookie settings</strong> at the bottom of every page lets you accept or reject. If you accept, Google Analytics sets the <code>_ga</code> cookies. Analytics data is kept for 14 months.</p>
 <h2>Hosting (Cloudflare)</h2>
 <p>The site is served by Cloudflare, which handles each request (including your IP address) to deliver and protect the site. Cloudflare Web Analytics also measures how fast pages load; it sets no cookies.</p>
 <h2>Stored in your browser</h2>
-<p>A few choices are kept in your browser’s local storage and never sent to us: <code>market</code> (whether you chose the US or UK site), <code>analytics-consent</code> (your answer in the cookie banner) and <code>setup</code> (your answers in “Your setup” on the home page, so guide lists can show what fits your machine). Clearing your browser’s site data removes them.</p>
+<p>A few choices are kept in your browser’s local storage and never sent to us: <code>market</code> (whether you chose the US or UK site), <code>analytics-consent</code> (your answer in the cookie banner), <code>no-track</code> (set only if this browser was excluded from analytics, which we do for our own browsers) and <code>setup</code> (your answers in “Your setup” on the home page, so guide lists can show what fits your machine). Clearing your browser’s site data removes them.</p>
 <p>If analytics is on, we count which setup questions are answered or skipped and which answers are chosen, to learn what to write next. Your answers are not linked to your name or email.</p>
 <h2>Links to sellers</h2>
 <p>Some links go to shops and may earn us a commission. When you follow one, the shop and its affiliate network may set their own cookies under their own privacy policies.</p>

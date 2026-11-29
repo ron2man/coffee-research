@@ -238,3 +238,8 @@ The project lead set the goal: one guide a day, built around equipment, with "my
 - First night on the NUC: an idea went idea → approved → researched → briefed, then the toolsmith failed twice the same way and blocked it: its troubleshooter said "the US manual" and "hard to find in the US and UK" (tools are shown in every market). The retry never saw the first error, so it repeated it.
 - Agents now get `previousFailures` on a retry, and after a human resumes an item they get the scheduler's last block reason for them. The toolsmith prompt also says outright never to name a market or a country.
 - The same night, one manual run hit the Pro plan's 5-hour limit (the bot shares the subscription with interactive use). Watch the weekly report's "runner could not start" count before raising the pace.
+
+### 2026-11-29 · GA4 without Tag Manager
+- Every new event used to need a container re-import in GTM and custom dimensions typed into GA4 by hand. The site now loads GA4 directly (gtag.js) with the same Consent Mode defaults, the events call `gtag('event')`, and `site/analytics.json` lists the custom dimensions; `npm run analytics -- sync` registers missing ones through the GA4 Admin API, and the scheduler runs it after a change. One Google service account (Editor on the property, key in Bitwarden) is the only setup in Google's interfaces.
+- `?notrack` keeps a browser out of analytics (a localStorage flag; GA4 never loads, the footer says so). The first week's 53 users were probably mostly the owner's browsers, test tools and bots: compare GA4's source/medium with Search Console clicks before reading anything into it.
+- Open: the same service account can read the GA4 Data API and Search Console for the weekly report (principle 8); not built yet.

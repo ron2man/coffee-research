@@ -19,6 +19,7 @@
     "seed": "node engine/state/seed-cli.mjs",
     "focus": "node engine/focus/cli.mjs",
     "report": "node engine/report/cli.mjs",
+    "analytics": "node ops/analytics.mjs",
     "site:build:production": "SITE_MODE=production astro build --root site",
     "library": "node engine/library/cli.mjs"
   },
