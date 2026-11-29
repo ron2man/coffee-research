@@ -1,0 +1,88 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import { generateKeyPairSync } from 'node:crypto';
+import { existsSync, mkdtempSync, readFileSync, rmSync } from 'node:fs';
+import { tmpdir } from 'node:os';
+import { join } from 'node:path';
+import { TRAFFIC_DIR, readersSummary, trafficSnapshot, writeTrafficSnapshots } from '../report/traffic.mjs';
+
+const { privateKey } = generateKeyPairSync('rsa', { modulusLength: 2048 });
+const key = { client_email: 'bot@p.iam.gserviceaccount.com', private_key: privateKey.export({ type: 'pkcs8', format: 'pem' }) };
+const env = { GOOGLE_SERVICE_ACCOUNT_JSON: JSON.stringify(key) };
+const reporting = { ga4Property: '123', searchConsoleSite: 'sc-domain:example.com', lagDays: 3 };
+
+function fakeGoogle({ gscStatus = 200, gaStatus = 200 } = {}) {
+  const calls = [];
+  const fetchImpl = async (url, options = {}) => {
+    calls.push({ url, body: options.body ? (typeof options.body === 'string' ? options.body : String(options.body)) : null });
+    if (url.includes('oauth2')) return { ok: true, json: async () => ({ access_token: 't' }) };
+    if (url.includes('analyticsdata')) {
+      if (gaStatus !== 200) return { ok: false, status: gaStatus, json: async () => ({ error: { message: 'no access' } }) };
+      const dims = JSON.parse(options.body).dimensions[0].name;
+      const rows = {
+        pagePath: [['/en-us/guides/a-guide/', ['10', '7', '5', '300']], ['/en-gb/guides/a-guide/', ['4', '3', '2', '100']], ['/en-us/', ['6', '5', '1', '20']]],
+        sessionDefaultChannelGroup: [['Organic Search', ['5', '4']], ['Direct', ['9', '8']]],
+        eventName: [['page_view', ['20']], ['tool_complete', ['3']]],
+      }[dims];
+      return { ok: true, json: async () => ({ rows: rows.map(([d, m]) => ({ dimensionValues: [{ value: d }], metricValues: m.map((value) => ({ value })) })) }) };
+    }
+    if (url.includes('searchAnalytics')) {
+      if (gscStatus !== 200) return { ok: false, status: gscStatus, json: async () => ({ error: { message: 'User does not have sufficient permission' } }) };
+      return { ok: true, json: async () => ({ rows: [{ keys: ['https://example.com/en-us/guides/a-guide/', 'why is my shot sour'], clicks: 2, impressions: 40, position: 8.2 }] }) };
+    }
+    return { ok: false, status: 404, json: async () => ({}) };
+  };
+  return { calls, fetchImpl };
+}
+
+test('a snapshot has GA4 pages, channels and events, and Search Console page × query rows', async () => {
+  const { fetchImpl, calls } = fakeGoogle();
+  const s = await trafficSnapshot({ key, reporting, date: '2026-11-26', fetchImpl });
+  assert.equal(s.ga4.pages[0].views, 10);
+  assert.deepEqual(s.ga4.channels.map((c) => c.channel), ['Organic Search', 'Direct']);
+  assert.equal(s.ga4.events.tool_complete, 3);
+  assert.equal(s.searchConsole.rows[0].query, 'why is my shot sour');
+  assert.equal(s.errors, undefined);
+  assert.ok(calls.some((c) => c.url.endsWith('/properties/123:runReport')));
+  assert.ok(calls.some((c) => c.url.includes('/sites/sc-domain%3Aexample.com/searchAnalytics/query')));
+});
+
+test('one source refusing keeps the other, with a message that says what to grant', async () => {
+  const { fetchImpl } = fakeGoogle({ gscStatus: 403 });
+  const s = await trafficSnapshot({ key, reporting, date: '2026-11-26', fetchImpl });
+  assert.ok(s.ga4);
+  assert.equal(s.searchConsole, null);
+  assert.match(s.errors.searchConsole, /add the service account as a user/);
+});
+
+test('the tick writes missing days three days back, once, and waits six hours after a total failure', async (t) => {
+  const root = mkdtempSync(join(tmpdir(), 'traffic-'));
+  t.after(() => rmSync(root, { recursive: true, force: true }));
+  const now = new Date('2026-11-29T10:00:00Z');
+  const niche = { reporting };
+  assert.deepEqual(await writeTrafficSnapshots(root, niche, { now, env: {}, fetchImpl: fakeGoogle().fetchImpl }), [], 'no key: nothing');
+  const written = await writeTrafficSnapshots(root, niche, { now, env, fetchImpl: fakeGoogle().fetchImpl, backfillDays: 2 });
+  assert.deepEqual(written, [`${TRAFFIC_DIR}/2026-11-25.json`, `${TRAFFIC_DIR}/2026-11-26.json`]);
+  assert.deepEqual(await writeTrafficSnapshots(root, niche, { now, env, fetchImpl: fakeGoogle().fetchImpl, backfillDays: 2 }), [], 'already there');
+  const later = new Date('2026-11-30T10:00:00Z');
+  const down = fakeGoogle({ gscStatus: 500, gaStatus: 500 });
+  assert.deepEqual(await writeTrafficSnapshots(root, niche, { now: later, env, fetchImpl: down.fetchImpl }), []);
+  assert.ok(!existsSync(join(root, TRAFFIC_DIR, '2026-11-27.json')), 'a total failure writes no day');
+  const calls = down.calls.length;
+  await writeTrafficSnapshots(root, niche, { now: new Date('2026-11-30T12:00:00Z'), env, fetchImpl: down.fetchImpl });
+  assert.equal(down.calls.length, calls, 'no retry within six hours');
+  assert.match(readFileSync(join(root, '.backoffice', 'traffic-attempt.json'), 'utf8'), /"failed": true/);
+});
+
+test('readers: guides across markets, channels, search queries and the site\'s own events', async () => {
+  const { fetchImpl } = fakeGoogle();
+  const days = await Promise.all(['2026-11-25', '2026-11-26'].map((date) => trafficSnapshot({ key, reporting, date, fetchImpl })));
+  const r = readersSummary(days);
+  assert.equal(r.views, 40);
+  assert.deepEqual(r.guides.map((g) => [g.slug, g.views, g.impressions, g.clicks]), [['a-guide', 28, 80, 4]]);
+  assert.equal(r.guides[0].engagementSecondsPerView, 29);
+  assert.equal(r.channels.Direct, 18);
+  assert.deepEqual(r.queries[0], { query: 'why is my shot sour', clicks: 4, impressions: 80, position: 8.2 });
+  assert.equal(r.events.tool_complete, 6);
+  assert.equal(readersSummary([]), null);
+});

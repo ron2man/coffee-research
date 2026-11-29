@@ -2,14 +2,18 @@
 // Weekly review data (no AI).
 //   npm run report -- week [--to 2026-12-06] [--days 7] [--json]   the week before --to (default now)
 //   npm run report -- digest [--commit]                             write missing daily run digests
+//   npm run report -- traffic [--days 28] [--commit]                fetch missing GA4 + Search Console days now
 // Run digests come from the scheduler's local run log; the tick commits them every day.
-import { resolve } from 'node:path';
+import { existsSync, readFileSync } from 'node:fs';
+import { join, resolve } from 'node:path';
 import { parseArgs } from 'node:util';
 import { fileURLToPath } from 'node:url';
 import { repoRoot } from '../state/niche.mjs';
 import { withLock } from '../scheduler/lock.mjs';
 import { commitInternal, syncMain } from '../scheduler/git.mjs';
 import { weekMarkdown, weekReport, writeDailyDigests } from './report.mjs';
+import { writeTrafficSnapshots } from './traffic.mjs';
+import { defaultNicheId, loadNiche } from '../state/niche.mjs';
 
 if (process.argv[1] && resolve(process.argv[1]) === fileURLToPath(import.meta.url)) {
   try {
@@ -28,8 +32,24 @@ if (process.argv[1] && resolve(process.argv[1]) === fileURLToPath(import.meta.ur
         return paths;
       }, { label: 'report digest' });
       console.log(written.length ? `Wrote ${written.join(', ')}` : 'No missing days.');
+    } else if (command === 'traffic') {
+      const written = await withLock(root, async () => {
+        if (values.commit) syncMain(root);
+        const niche = loadNiche(defaultNicheId(root), root);
+        if (!process.env.GOOGLE_SERVICE_ACCOUNT_JSON) throw new Error('GOOGLE_SERVICE_ACCOUNT_JSON is not set: run it through bws run (docs/operations.md).');
+        const paths = await writeTrafficSnapshots(root, niche, { backfillDays: Number(values.days ?? 7), force: true });
+        if (values.commit && paths.length) commitInternal(root, paths, `report: traffic ${paths.length} days`);
+        return paths;
+      }, { label: 'report traffic' });
+      const attempt = join(root, '.backoffice', 'traffic-attempt.json');
+      if (!written.length && existsSync(attempt)) console.log(readFileSync(attempt, 'utf8'));
+      for (const path of written) {
+        const s = JSON.parse(readFileSync(join(root, path), 'utf8'));
+        console.log(`${s.date}: ${(s.ga4?.pages ?? []).reduce((n, p) => n + p.views, 0)} views, ${(s.searchConsole?.rows ?? []).reduce((n, r) => n + r.impressions, 0)} impressions${s.errors ? ` (problems: ${Object.values(s.errors).join('; ')})` : ''}`);
+      }
+      if (!written.length) console.log('No missing days.');
     } else {
-      throw new Error('Usage: npm run report -- week [--to YYYY-MM-DD] [--json] | digest [--commit]');
+      throw new Error('Usage: npm run report -- week [--to YYYY-MM-DD] [--json] | digest [--commit] | traffic [--days N] [--commit]');
     }
   } catch (error) {
     console.error(error.message);

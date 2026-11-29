@@ -30,6 +30,7 @@ import { autoPullRequests } from '../publish/autopr.mjs';
 import { autocomplete, collectDemand, demandUsage, reusableDemand } from '../demand/collect.mjs';
 import { initialFocus, readFocus, reviewDue, reviewFocus, withFocus, writeFocus } from '../focus/focus.mjs';
 import { writeDailyDigests } from '../report/report.mjs';
+import { writeTrafficSnapshots } from '../report/traffic.mjs';
 import { machineIdentity, schedulerCheck, withScheduler } from './host.mjs';
 import { applyReview, applyTune, buildReviewInput, buildTuneInput, checkTuneArtifact, reviewCandidates, tuneCandidates } from '../feedback/loop.mjs';
 import { newItem, transition } from '../state/machine.mjs';
@@ -392,7 +393,7 @@ function recordFailure(root, agent, chosenItems, error, meta, maxAttempts, writt
  * Run one tick. `runner` overrides per-agent runners (tests and simulation).
  * Returns a summary; throws only for store/config problems, never for agent failures.
  */
-export async function tick({ root = repoRoot, runner, now = new Date(), nicheId, agents = loadAgents(), dryRun = false, maxAttempts = MAX_ATTEMPTS, lock = true, ignoreSchedule = false, demandCollector, catalogSync, focusReview, dailyDigests, maxRunsPerDay = Number(process.env.TICK_MAX_RUNS_PER_DAY ?? 12) } = {}) {
+export async function tick({ root = repoRoot, runner, now = new Date(), nicheId, agents = loadAgents(), dryRun = false, maxAttempts = MAX_ATTEMPTS, lock = true, ignoreSchedule = false, demandCollector, catalogSync, focusReview, dailyDigests, trafficSnapshots, maxRunsPerDay = Number(process.env.TICK_MAX_RUNS_PER_DAY ?? 12) } = {}) {
   if (lock && !dryRun) {
     let release;
     try {
@@ -402,7 +403,7 @@ export async function tick({ root = repoRoot, runner, now = new Date(), nicheId,
       throw error;
     }
     try {
-      return await tick({ root, runner, now, nicheId, agents, dryRun, maxAttempts, lock: false, ignoreSchedule, demandCollector, catalogSync, focusReview, dailyDigests, maxRunsPerDay });
+      return await tick({ root, runner, now, nicheId, agents, dryRun, maxAttempts, lock: false, ignoreSchedule, demandCollector, catalogSync, focusReview, dailyDigests, trafficSnapshots, maxRunsPerDay });
     } finally {
       release();
     }
@@ -427,6 +428,15 @@ export async function tick({ root = repoRoot, runner, now = new Date(), nicheId,
   // Upkeep files committed with this tick: daily run digests (engine/report/report.mjs), focus state.
   const digester = dailyDigests === undefined ? (runner ? null : writeDailyDigests) : dailyDigests;
   const focusFiles = !dryRun && digester ? digester(root, { now }) : [];
+  // Readers: GA4 and Search Console for the day three days ago (engine/report/traffic.mjs).
+  const traffic = trafficSnapshots === undefined ? (runner ? null : writeTrafficSnapshots) : trafficSnapshots;
+  if (!dryRun && traffic) {
+    try {
+      focusFiles.push(...(await traffic(root, niche, { now })));
+    } catch (error) {
+      appendRun(root, { workflow: 'traffic', agent: null, itemId: null, status: 'failed', error: error.message });
+    }
+  }
   const digests = focusFiles.length;
   let focusChange = null;
   let focusState = niche.focus ? readFocus(root) ?? initialFocus(niche, now) : null;
