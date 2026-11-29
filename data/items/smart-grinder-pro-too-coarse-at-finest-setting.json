@@ -3,11 +3,11 @@
   "id": "smart-grinder-pro-too-coarse-at-finest-setting",
   "type": "new-post",
   "niche": "coffee",
-  "status": "briefed",
-  "attempts": 1,
+  "status": "blocked",
+  "attempts": 2,
   "revisions": 0,
   "createdAt": "2026-11-28T20:34:50.096Z",
-  "updatedAt": "2026-11-29T00:06:27.643Z",
+  "updatedAt": "2026-11-29T01:07:18.701Z",
   "artifacts": {
     "idea": "data/ideas/smart-grinder-pro-too-coarse-at-finest-setting.json",
     "idea-judge": "data/idea-scores/smart-grinder-pro-too-coarse-at-finest-setting.json",
@@ -42,7 +42,16 @@
       "to": "briefed",
       "by": "angle",
       "reason": "There is a clear, supported contribution here. No competitor turns the Smart Grinder Pro's \"still fast at the finest setting\" problem into a diagnosis order with a stopping point. Roasty and CoffeeGeek explain the upper burr but disagree on the default position. Neither covers pressurised baskets, bean age or cleaning. Seattle Coffee Gear covers only cleaning and dial steps, and Breville's page is a one-line video landing page. The research supports every free step: beans, basket, cleaning, the tight dial and the upper burr one number at a time. It also supports a replacement path from a professional review and existing grinder cards. Burr wear and burr contact are unknown, so they become a decision rule and a caution, not numbers. I couldn't read the Tom's Guide article past its navigation, so the third competitor reviewed is Seattle Coffee Gear's product guide."
+    },
+    {
+      "at": "2026-11-29T01:07:18.701Z",
+      "from": "briefed",
+      "to": "blocked",
+      "by": "scheduler",
+      "reason": "toolsmith failed 2 times: tool smart-grinder-pro-too-coarse-troubleshooter: names the US market (\"US\": \"…ket hides grind problems; the US manual even says to start at…\"); tools are shown in every market; names the GB market (\"UK\": \"…re hard to find in the US and UK, and this grinder clumps for…\"); tools are shown in every market"
     }
   ],
-  "lastError": "tool smart-grinder-pro-too-coarse-troubleshooter: /results/worn/text must NOT have more than 400 characters"
+  "lastError": "tool smart-grinder-pro-too-coarse-troubleshooter: names the US market (\"US\": \"…ket hides grind problems; the US manual even says to start at…\"); tools are shown in every market; names the GB market (\"UK\": \"…re hard to find in the US and UK, and this grinder clumps for…\"); tools are shown in every market",
+  "resumeStatus": "briefed",
+  "blockedReason": "toolsmith failed 2 times: tool smart-grinder-pro-too-coarse-troubleshooter: names the US market (\"US\": \"…ket hides grind problems; the US manual even says to start at…\"); tools are shown in every market; names the GB market (\"UK\": \"…re hard to find in the US and UK, and this grinder clumps for…\"); tools are shown in every market"
 }
