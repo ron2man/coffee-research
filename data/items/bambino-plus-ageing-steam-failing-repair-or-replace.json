@@ -3,13 +3,14 @@
   "id": "bambino-plus-ageing-steam-failing-repair-or-replace",
   "type": "new-post",
   "niche": "coffee",
-  "status": "idea",
+  "status": "idea_approved",
   "attempts": 0,
   "revisions": 0,
   "createdAt": "2026-11-29T20:11:50.641Z",
-  "updatedAt": "2026-11-29T20:11:50.641Z",
+  "updatedAt": "2026-11-29T21:07:51.370Z",
   "artifacts": {
-    "idea": "data/ideas/bambino-plus-ageing-steam-failing-repair-or-replace.json"
+    "idea": "data/ideas/bambino-plus-ageing-steam-failing-repair-or-replace.json",
+    "idea-judge": "data/idea-scores/bambino-plus-ageing-steam-failing-repair-or-replace.json"
   },
   "history": [
     {
@@ -18,6 +19,13 @@
       "to": "idea",
       "by": "idea",
       "reason": "generated"
+    },
+    {
+      "at": "2026-11-29T21:07:51.370Z",
+      "from": "idea",
+      "to": "idea_approved",
+      "by": "idea-judge",
+      "reason": "The only card that clears the bar (22/30), and it fits the focus cluster: a real repair-or-replace decision that current guides leave at 'clear the tip, call Breville'. Research must confirm the fixes and part costs from sources beyond OzBargain, which is the card's only source and is AU-only; keep AU prices and the 40%-off replacement offer out of the US text."
     }
   ]
 }

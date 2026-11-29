@@ -1,0 +1,28 @@
+{
+  "scores": {
+    "demandEvidence": {
+      "score": 3,
+      "reason": "I verified ozbargain.com.au/node/959258 (2026-05-14): punkel says auto-steam clunks out partway, DJR9000 had a broken thermocouple wire with a part of about $50, Crowmanz had a blocked pressure-sensor dead leg, and bboT had a stuck solenoid fixed free out of warranty. I also verified node/963207 (2026-06-12): wezza got a 5+-year-old unit replaced for $329.40 at 40% off RRP, and CachePC had a temperature issue after 5 years. Both threads are recent, but they are one AU source, not the card's US market, and Home-Barista's 'auto steaming failure' thread showed up in search but wasn't opened."
+    },
+    "competitorGap": {
+      "score": 4,
+      "reason": "My search ('Bambino Plus auto steam stops ... repair or replace out of warranty') brought up completehomebarista.com's Bambino Plus problems guides, baristalife.co and coffeeblog.co.uk's 'unblock the steam wand'. All of them stop at purging, clearing the tip or descaling, and none gives a sensor, solenoid or repair-cost rule or an out-of-warranty path."
+    },
+    "valueAddWithoutExperience": {
+      "score": 4,
+      "reason": "An order from free fixes to cheap parts to 'call Breville', followed by a repair-or-replace rule based on age, part cost against a new machine, and whether they still use auto-milk, would clearly beat the current answers without hands-on testing."
+    },
+    "evidenceFeasibility": {
+      "score": 3,
+      "reason": "I didn't open a Breville support page on steam or auto-milk faults, and the manual PDFs can't be read here, so this is capped at 3. The part-level evidence (thermocouple, pressure-sensor dead leg, solenoid) comes only from AU owner reports."
+    },
+    "commercialFit": {
+      "score": 4,
+      "reason": "An honest fix-or-replace decision where 'keep it and fix it' and 'steam manually' are real outcomes, alongside parts, descaler or a replacement machine."
+    },
+    "overlap": {
+      "score": 4,
+      "reason": "No existing post covers Bambino Plus steam failure. It shares only the Bambino Plus with the cleaning-lockout card, which is a different problem."
+    }
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "scores": {
+    "demandEvidence": {
+      "score": 2,
+      "reason": "I verified ozbargain.com.au/node/962726 (2026-06-10): Discoaus calls the grounds inconsistent and messy, soaringphoenix and Groundbreakingice are weighing it against a DF54 or K6 before buying, and werdplaya58 (10+ yrs) and jwh (7 yrs) are happy owners. That is one recent AU signal, and nobody there asks the card's 'is my grinder the limit?' question. The YouTube comment on gXykS2todPs (2024-12-13) wasn't visible when fetched, so it doesn't count."
+    },
+    "competitorGap": {
+      "score": 3,
+      "reason": "My search ('is Breville Smart Grinder Pro holding back my espresso upgrade or keep') brought up completehomebarista.com's 'Best Grinder Upgrade from Breville Smart Grinder Pro', which I opened. It lists upgrade symptoms but never considers keeping the grinder or checks which machine the reader has; CoffeeGeek's full review also ranks."
+    },
+    "valueAddWithoutExperience": {
+      "score": 3,
+      "reason": "A bottleneck test and a keep-or-replace rule matched to 54mm machines could beat the upgrade lists, but proving that the burrs are the limit leans on testing we can't do."
+    },
+    "evidenceFeasibility": {
+      "score": 3,
+      "reason": "I didn't open a Breville spec or support page for the grinder, so this is capped at 3. Owner reports and review sites exist."
+    },
+    "commercialFit": {
+      "score": 4,
+      "reason": "An honest keep-or-upgrade decision with a first-class 'keep yours' path, inside the focus cluster."
+    },
+    "overlap": {
+      "score": 4,
+      "reason": "Distinct from the published Barista grinder guides and the blocked too-coarse card, though it brushes against the archived best-grinder-for-bambino draft."
+    }
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "scores": {
+    "demandEvidence": {
+      "score": 1,
+      "reason": "youtube.com/watch?v=EaIP2F_jZWM (2026-01-16) loaded without comments, so the 37-like comment couldn't be verified, and jVgF8MXLPSg is the same channel. The coffeesnobs.com.au Sunbeam-to-Bambino-Plus thread (2024-11-12/15) is older and AU, and it doesn't ask what to buy first. The card's claim that 'the stock basket works about as well' overstates it: dischucker said Breville's large basket is as good as the 18g aftermarket one."
+    },
+    "competitorGap": {
+      "score": 2,
+      "reason": "My search ('Breville Bambino Plus accessories beginners need grinder scale what to buy first') brought up completehomebarista.com's 'Best Upgrades for Breville Bambino Plus' and its beginner accessories checklist. They already give a grinder-then-scale order and cover pressurised baskets, so the card's gap claim is weak."
+    },
+    "valueAddWithoutExperience": {
+      "score": 3,
+      "reason": "A decision path from the reader's current setup to one next purchase is useful but only modestly better than the existing checklists."
+    },
+    "evidenceFeasibility": {
+      "score": 3,
+      "reason": "The in-box contents and the 54mm basket size are knowable, but I didn't open Breville's product page to confirm them, so this is capped at 3."
+    },
+    "commercialFit": {
+      "score": 4,
+      "reason": "A real first-purchase decision with an honest 'buy nothing yet' path."
+    },
+    "overlap": {
+      "score": 3,
+      "reason": "It overlaps the archived best-grinder-for-bambino draft and the rejected basket card, and its grinder step would lead into the Smart Grinder Pro card."
+    }
+  }
+}
