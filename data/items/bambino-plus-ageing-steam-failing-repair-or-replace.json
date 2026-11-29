@@ -3,15 +3,16 @@
   "id": "bambino-plus-ageing-steam-failing-repair-or-replace",
   "type": "new-post",
   "niche": "coffee",
-  "status": "researched",
+  "status": "briefed",
   "attempts": 0,
   "revisions": 0,
   "createdAt": "2026-11-29T20:11:50.641Z",
-  "updatedAt": "2026-11-29T22:10:07.980Z",
+  "updatedAt": "2026-11-29T23:07:09.262Z",
   "artifacts": {
     "idea": "data/ideas/bambino-plus-ageing-steam-failing-repair-or-replace.json",
     "idea-judge": "data/idea-scores/bambino-plus-ageing-steam-failing-repair-or-replace.json",
-    "research": "data/research/bambino-plus-ageing-steam-failing-repair-or-replace.json"
+    "research": "data/research/bambino-plus-ageing-steam-failing-repair-or-replace.json",
+    "angle": "data/briefs/bambino-plus-ageing-steam-failing-repair-or-replace.json"
   },
   "history": [
     {
@@ -34,6 +35,13 @@
       "to": "researched",
       "by": "research",
       "reason": "The decision can be answered from supported claims. The free-fix diagnosis order (purge, clear and soak the tip, check the tank, descale, seat the jug) comes from the US and UK manuals. The 'steam manually and carry on' path is also in the manual: manual texturing still works and turns off auto-milk. After the warranty ends, Breville US's official route is to buy parts or use an authorised servicer. Owner reports show which deeper faults turn up in older machines, but all of them are Australian. Two things remain unknown and the writer should say so plainly: US part numbers and prices (the steam tip and the milk temperature sensor), and whether Breville US or Sage UK offer discounted replacements out of warranty. Neither changes the decision rule. The US warranty length is disputed among retailers and must not be stated."
+    },
+    {
+      "at": "2026-11-29T23:07:09.262Z",
+      "from": "researched",
+      "to": "briefed",
+      "by": "angle",
+      "reason": "There is a clear contribution that no competitor offers. One test the reader can run (steam by hand, and see whether real steam comes out) splits a failing auto-steam into three cases. (1) A blockage or scale problem the owner can fix for free. (2) Only the auto-milk side has failed, so the owner can keep the machine and steam by hand. (3) An internal steam fault, which means getting a service quote and deciding whether to repair or replace. The manuals support the free fixes and the hand-steaming fallback, and Breville US documents the after-warranty route. The owner reports from Australia are labelled as such. Competitors stop at \"clear the tip, then call Breville\" and never test whether the auto-milk side alone has failed."
     }
   ]
 }
