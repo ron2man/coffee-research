@@ -3,11 +3,11 @@
   "id": "barista-pro-stops-after-seconds-three-beeps",
   "type": "new-post",
   "niche": "coffee",
-  "status": "passed",
+  "status": "published",
   "attempts": 0,
   "revisions": 0,
   "createdAt": "2026-11-27T11:20:26.781Z",
-  "updatedAt": "2026-11-28T15:48:42.033Z",
+  "updatedAt": "2026-11-29T17:05:50.665Z",
   "artifacts": {
     "idea": "data/ideas/barista-pro-stops-after-seconds-three-beeps.json",
     "idea-judge": "data/idea-scores/barista-pro-stops-after-seconds-three-beeps.json",
@@ -59,6 +59,13 @@
       "to": "passed",
       "by": "post-judge",
       "reason": "This settles the owner's decision better than anything ranking for the query. The opening paragraph gives a one-minute hot-water/1 CUP test that separates a puck problem from a water-path fault. Four free checks follow in order, each tied to its manual row, then a clear stop rule (don't open it; claim the warranty or get a written quote) and a complete ending that says what, if anything, to buy. The claims hold up against the barista-pro card, including the flow-meter 'turbine' line, which comes from the repair-shop claim. It names products with market-neutral tokens, offerIds is empty as the brief intends, and no automated checks are blocking."
+    },
+    {
+      "at": "2026-11-29T17:05:50.665Z",
+      "from": "passed",
+      "to": "published",
+      "by": "scheduler",
+      "reason": "content/published/barista-pro-stops-after-seconds-three-beeps.md is on main"
     }
   ]
 }
