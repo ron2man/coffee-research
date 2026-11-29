@@ -1,0 +1,35 @@
+{
+  "id": "bambino-plus-ageing-steam-failing-repair-or-replace",
+  "question": "My Bambino Plus is four or five years old and the auto-steam has started flashing, cutting out or not heating the milk. Is it worth fixing, can Breville replace it out of warranty, or should I buy a different machine?",
+  "audience": "Owners of a Breville Bambino Plus (Sage Bambino Plus in the UK) that is several years old, out of warranty, and has a failing auto-steam or milk-temperature function. The evidence comes from Australian owners. The fault and the decision apply in every market.",
+  "market": "US",
+  "language": "en",
+  "pain": "The auto-steam that was the reason they bought the Plus now flashes, stops partway or won't heat milk, and they can't tell whether it's a blockage, a cheap sensor or a dead machine.",
+  "decision": "Clear and descale it themselves, replace a cheap part (steam tip, milk temperature sensor), ask Breville about an out-of-warranty fix or replacement, or retire it and buy another machine.",
+  "contentType": "buying-decision",
+  "demand": {
+    "kind": "qualitative",
+    "signals": [
+      {
+        "url": "https://www.ozbargain.com.au/node/959258",
+        "date": "2026-05-14",
+        "note": "Bambino Plus deal thread. Owner punkel says their four-year-old Bambino Plus steamer flashes and clunks out partway through auto-steam, and asks for help. In the same thread, DJR9000 (owner for 3+ years) says the auto-milk temperature thermocouple wire broke and needs a part of about $50. Crowmanz blames a blocked pressure-sensor dead leg for poor or no steam. bboT reports steam going to the group head (a suspected stuck solenoid) that Breville later fixed for free."
+      },
+      {
+        "url": "https://www.ozbargain.com.au/node/963207",
+        "date": "2026-06-12",
+        "note": "Bambino Plus deal thread. Owner wezza says their Bambino Plus started failing after 5+ years and Breville support offered a replacement for $329.40. In the same thread, CachePC says their first unit developed a temperature problem after 5 years. Both signals are from OzBargain: home-barista.com returns 403 and coffeeforums.co.uk redirects to its blocked tollbit subdomain, so the Home-Barista 'auto steaming failure' and 'PCB pressure sensor' threads could not be read."
+      }
+    ]
+  },
+  "competitorGap": "coffeelabadvisor.com's Bambino Plus problems guide (opened) treats flashing froth lights as a purge-and-check-the-tank fix and covers milk running too hot only as a jug-seating problem. It doesn't mention a failed milk temperature sensor, and on repair versus replacement it says only 'call Breville Support'. It says nothing about the out-of-warranty replacement owners report. The fix guides in search results (baristafix, justanswer) also stop at clearing the tip.",
+  "valueAdd": "A diagnosis order that separates the free fixes (purge and clear the tip, descale, seat the jug) from the cheap parts (steam tip and O-ring, milk temperature sensor) and from the faults that end in 'call Breville'. Then a repair-or-replace rule based on the machine's age, the cost of the part against a new machine, and whether they still use auto-milk. 'Keep it and fix it' is a real outcome, and so is 'steam manually and carry on'.",
+  "commercialPath": [
+    "replacement steam tip or milk temperature sensor",
+    "descaler",
+    "replacement entry-level espresso machine"
+  ],
+  "overlapsWith": [
+    "bambino-plus-cleaning-cycle-plan-around-lockout"
+  ]
+}

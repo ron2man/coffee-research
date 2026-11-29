@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "bambino-plus-ageing-steam-failing-repair-or-replace",
+  "type": "new-post",
+  "niche": "coffee",
+  "status": "idea",
+  "attempts": 0,
+  "revisions": 0,
+  "createdAt": "2026-11-29T20:11:50.641Z",
+  "updatedAt": "2026-11-29T20:11:50.641Z",
+  "artifacts": {
+    "idea": "data/ideas/bambino-plus-ageing-steam-failing-repair-or-replace.json"
+  },
+  "history": [
+    {
+      "at": "2026-11-29T20:11:50.641Z",
+      "from": null,
+      "to": "idea",
+      "by": "idea",
+      "reason": "generated"
+    }
+  ]
+}

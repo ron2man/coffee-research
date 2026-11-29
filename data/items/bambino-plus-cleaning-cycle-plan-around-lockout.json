@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "bambino-plus-cleaning-cycle-plan-around-lockout",
+  "type": "new-post",
+  "niche": "coffee",
+  "status": "idea",
+  "attempts": 0,
+  "revisions": 0,
+  "createdAt": "2026-11-29T20:11:50.642Z",
+  "updatedAt": "2026-11-29T20:11:50.642Z",
+  "artifacts": {
+    "idea": "data/ideas/bambino-plus-cleaning-cycle-plan-around-lockout.json"
+  },
+  "history": [
+    {
+      "at": "2026-11-29T20:11:50.642Z",
+      "from": null,
+      "to": "idea",
+      "by": "idea",
+      "reason": "generated"
+    }
+  ]
+}
