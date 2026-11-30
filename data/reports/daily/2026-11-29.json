@@ -1,0 +1,301 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-11-29",
+  "ticks": 26,
+  "agents": {
+    "toolsmith": {
+      "runs": 2,
+      "failed": 2,
+      "minutes": 2.2,
+      "costUsd": 0.83
+    },
+    "idea": {
+      "runs": 6,
+      "failed": 0,
+      "minutes": 28.6,
+      "costUsd": 9.44
+    },
+    "idea-judge": {
+      "runs": 6,
+      "failed": 0,
+      "minutes": 9.6,
+      "costUsd": 4.78
+    },
+    "critic": {
+      "runs": 3,
+      "failed": 0,
+      "minutes": 3.9,
+      "costUsd": 1.67
+    },
+    "research": {
+      "runs": 1,
+      "failed": 0,
+      "minutes": 4.3,
+      "costUsd": 1.68
+    },
+    "angle": {
+      "runs": 1,
+      "failed": 0,
+      "minutes": 1.3,
+      "costUsd": 0.77
+    }
+  },
+  "failures": [
+    {
+      "at": "2026-11-29T00:06:27.644Z",
+      "workflow": "agent:toolsmith",
+      "agent": "toolsmith",
+      "itemId": "smart-grinder-pro-too-coarse-at-finest-setting",
+      "error": "tool smart-grinder-pro-too-coarse-troubleshooter: /results/worn/text must NOT have more than 400 characters"
+    },
+    {
+      "at": "2026-11-29T01:07:18.702Z",
+      "workflow": "agent:toolsmith",
+      "agent": "toolsmith",
+      "itemId": "smart-grinder-pro-too-coarse-at-finest-setting",
+      "error": "tool smart-grinder-pro-too-coarse-troubleshooter: names the US market (\"US\": \"…ket hides grind problems; the US manual even says to start at…\"); tools are shown in every market; names the GB market (\"UK\": \"…re hard to find in the US and UK, and this grinder clumps for…\"); tools are shown in every ma"
+    }
+  ],
+  "runnerUnavailable": 0,
+  "transitions": [
+    {
+      "itemId": null,
+      "from": "3c4fd704a724cf85e4dc1df1360f1825eb5f7181",
+      "to": "f98d9bd716fcf4f4aa979768816570461c22899d",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": null,
+      "from": "f98d9bd716fcf4f4aa979768816570461c22899d",
+      "to": "78c9d91ce9208a45965e22250dc5797d406d14ff",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": "smart-grinder-pro-too-coarse-at-finest-setting",
+      "from": "briefed",
+      "to": "blocked",
+      "by": "toolsmith"
+    },
+    {
+      "itemId": null,
+      "from": "78c9d91ce9208a45965e22250dc5797d406d14ff",
+      "to": "8d17887eedd937ff60bae7e248bfa39b09f88bf4",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": null,
+      "from": "8d17887eedd937ff60bae7e248bfa39b09f88bf4",
+      "to": "f4ef27defd4807f69cde9c2a2728bafa129b3238",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": "bambino-portafilter-basket-what-fits",
+      "from": null,
+      "to": "idea",
+      "by": "idea"
+    },
+    {
+      "itemId": "bambino-shot-stops-too-short",
+      "from": null,
+      "to": "idea",
+      "by": "idea"
+    },
+    {
+      "itemId": null,
+      "from": "f4ef27defd4807f69cde9c2a2728bafa129b3238",
+      "to": "0ed40b021924da80f508db081acb5076a2bb4e41",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": "bambino-portafilter-basket-what-fits",
+      "from": "idea",
+      "to": "rejected",
+      "by": "idea-judge"
+    },
+    {
+      "itemId": "bambino-shot-stops-too-short",
+      "from": "idea",
+      "to": "rejected",
+      "by": "idea-judge"
+    },
+    {
+      "itemId": null,
+      "from": "0ed40b021924da80f508db081acb5076a2bb4e41",
+      "to": "d278952268829f1ebbe9168fc7588a1a8fe6d30f",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": "standalone-grinder-for-barista-express-pro",
+      "from": null,
+      "to": "published",
+      "by": "publish-sync"
+    },
+    {
+      "itemId": "upgrade-from-barista-express-worth-it",
+      "from": null,
+      "to": "published",
+      "by": "publish-sync"
+    },
+    {
+      "itemId": null,
+      "from": "d278952268829f1ebbe9168fc7588a1a8fe6d30f",
+      "to": "34b9843c95a5a1c9d3ca5d76b898d8a9fd4eb414",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": null,
+      "from": "34b9843c95a5a1c9d3ca5d76b898d8a9fd4eb414",
+      "to": "24ecc32b7d13847ebcb127a73ae54eb9aa6f0a2a",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": null,
+      "from": "24ecc32b7d13847ebcb127a73ae54eb9aa6f0a2a",
+      "to": "dfc31051a6179ff2ca7da126bf819e16d1c2ecb1",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": null,
+      "from": "dfc31051a6179ff2ca7da126bf819e16d1c2ecb1",
+      "to": "d05397a83775e29a2c180262c5997dccac035fae",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": null,
+      "from": "d05397a83775e29a2c180262c5997dccac035fae",
+      "to": "d31d442a856f4d215bc9abdf5d33ce0dcede75e7",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": null,
+      "from": "d31d442a856f4d215bc9abdf5d33ce0dcede75e7",
+      "to": "8ebbe7cd977e4f15cd0162efdc102b3eec07318c",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": null,
+      "from": "8ebbe7cd977e4f15cd0162efdc102b3eec07318c",
+      "to": "ad62e1de0357adadfe64a4d79e21b12a573a0650",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": null,
+      "from": "ad62e1de0357adadfe64a4d79e21b12a573a0650",
+      "to": "7cce89683da1472e92f3110c1a1995168062dbbe",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": null,
+      "from": "7cce89683da1472e92f3110c1a1995168062dbbe",
+      "to": "bde30cf6a7fe3bf4a48ba3904e4e72b1d3f07c30",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": null,
+      "from": "bde30cf6a7fe3bf4a48ba3904e4e72b1d3f07c30",
+      "to": "6935d77f61ffa819cea38779cde8bd219fed7c87",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": "barista-pro-stops-after-seconds-three-beeps",
+      "from": null,
+      "to": "published",
+      "by": "publish-sync"
+    },
+    {
+      "itemId": null,
+      "from": "6935d77f61ffa819cea38779cde8bd219fed7c87",
+      "to": "ca6a674c0b2e9816925a65b2177069896a6b5e2a",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": null,
+      "from": "ca6a674c0b2e9816925a65b2177069896a6b5e2a",
+      "to": "7bb64200dd827abae2cb189f70da618a384a269f",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": "bambino-plus-ageing-steam-failing-repair-or-replace",
+      "from": null,
+      "to": "idea",
+      "by": "idea"
+    },
+    {
+      "itemId": "bambino-plus-cleaning-cycle-plan-around-lockout",
+      "from": null,
+      "to": "idea",
+      "by": "idea"
+    },
+    {
+      "itemId": "smart-grinder-pro-keep-or-upgrade",
+      "from": null,
+      "to": "idea",
+      "by": "idea"
+    },
+    {
+      "itemId": "bambino-plus-new-owner-what-to-buy-first",
+      "from": null,
+      "to": "idea",
+      "by": "idea"
+    },
+    {
+      "itemId": null,
+      "from": "7bb64200dd827abae2cb189f70da618a384a269f",
+      "to": "74b0e16f487aa0479889826bc8d393efc534434f",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": "bambino-plus-ageing-steam-failing-repair-or-replace",
+      "from": "idea",
+      "to": "idea_approved",
+      "by": "idea-judge"
+    },
+    {
+      "itemId": "bambino-plus-cleaning-cycle-plan-around-lockout",
+      "from": "idea",
+      "to": "rejected",
+      "by": "idea-judge"
+    },
+    {
+      "itemId": "smart-grinder-pro-keep-or-upgrade",
+      "from": "idea",
+      "to": "rejected",
+      "by": "idea-judge"
+    },
+    {
+      "itemId": "bambino-plus-new-owner-what-to-buy-first",
+      "from": "idea",
+      "to": "rejected",
+      "by": "idea-judge"
+    },
+    {
+      "itemId": "bambino-plus-ageing-steam-failing-repair-or-replace",
+      "from": "idea_approved",
+      "to": "researched",
+      "by": "research"
+    },
+    {
+      "itemId": null,
+      "from": "74b0e16f487aa0479889826bc8d393efc534434f",
+      "to": "a6cfc1021dbb13ba386998aac5d3d108207b7a71",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": "bambino-plus-ageing-steam-failing-repair-or-replace",
+      "from": "researched",
+      "to": "briefed",
+      "by": "angle"
+    }
+  ],
+  "focus": [
+    {
+      "status": "completed",
+      "trigger": "idea queue empty",
+      "added": [],
+      "removed": [
+        "barista-express"
+      ],
+      "error": null
+    }
+  ]
+}
