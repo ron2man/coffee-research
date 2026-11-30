@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "smart-grinder-pro-stopped-grinding-repair-or-replace",
+  "type": "new-post",
+  "niche": "coffee",
+  "status": "idea",
+  "attempts": 0,
+  "revisions": 0,
+  "createdAt": "2026-11-30T04:09:15.163Z",
+  "updatedAt": "2026-11-30T04:09:15.163Z",
+  "artifacts": {
+    "idea": "data/ideas/smart-grinder-pro-stopped-grinding-repair-or-replace.json"
+  },
+  "history": [
+    {
+      "at": "2026-11-30T04:09:15.163Z",
+      "from": null,
+      "to": "idea",
+      "by": "idea",
+      "reason": "generated"
+    }
+  ]
+}

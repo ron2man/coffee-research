@@ -1,0 +1,26 @@
+{
+  "id": "2026-11-30T04-09-15-159Z-check",
+  "agent": "idea",
+  "source": "check",
+  "at": "2026-11-30T04:09:15.159Z",
+  "itemIds": [
+    "bambino-little-or-no-water-through-coffee",
+    "bambino-plus-cleaning-alert-wont-clear",
+    "smart-grinder-pro-stopped-grinding-repair-or-replace"
+  ],
+  "findings": [
+    {
+      "severity": "minor",
+      "problem": "bambino-little-or-no-water-through-coffee: all signals come from one site (youtube.com)",
+      "evidence": "deterministic check",
+      "suggestion": "Address in the prompt if it recurs."
+    },
+    {
+      "severity": "minor",
+      "problem": "bambino-plus-cleaning-alert-wont-clear: signal from 2020-05-25 is older than 24 months (https://www.ozbargain.com.au/node/518494)",
+      "evidence": "deterministic check",
+      "suggestion": "Address in the prompt if it recurs."
+    }
+  ],
+  "addressedBy": null
+}
