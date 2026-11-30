@@ -1,0 +1,113 @@
+{
+  "id": "2026-11-30T07-06-54-585Z-critic",
+  "agent": "idea-judge",
+  "source": "critic",
+  "at": "2026-11-30T07:06:54.585Z",
+  "itemIds": [
+    "barista-pro-stops-after-seconds-three-beeps",
+    "smart-grinder-pro-too-coarse-at-finest-setting",
+    "bambino-plus-forced-cleaning-cycle-lockout",
+    "bambino-portafilter-basket-what-fits",
+    "bambino-shot-stops-too-short",
+    "bambino-plus-ageing-steam-failing-repair-or-replace",
+    "bambino-plus-cleaning-cycle-plan-around-lockout",
+    "smart-grinder-pro-keep-or-upgrade",
+    "bambino-plus-new-owner-what-to-buy-first",
+    "bambino-little-or-no-water-through-coffee"
+  ],
+  "findings": [
+    {
+      "severity": "major",
+      "itemIds": [
+        "barista-pro-stops-after-seconds-three-beeps"
+      ],
+      "problem": "demandEvidence was scored 4 from one opened signal plus search results that weren't opened. This breaks the rules 'only signals you opened count' and 'a 4 needs verified signals from at least two independent sites'.",
+      "evidence": "The demandEvidence reason says: 'iFixit question (2025-03-07...) checked. Search also found independent home-barista threads ... and ProductReview Q&A.' Only iFixit was opened. Home-Barista returns 403 in every run (t99873, t93484, t48957), so those threads can't have been read.",
+      "suggestion": "Count only signals that were actually fetched. With one verified iFixit signal the score should be 3 at most, and the reason should say so. Never let a search snippet or a 'search also found' thread raise the score."
+    },
+    {
+      "severity": "major",
+      "itemIds": [
+        "smart-grinder-pro-too-coarse-at-finest-setting",
+        "bambino-plus-ageing-steam-failing-repair-or-replace"
+      ],
+      "problem": "The judge notes the market mismatch but doesn't act on it. Both advances rest entirely on one AU source (CoffeeSnobs, OzBargain) for a US-market card. demandEvidence stays at 3, and the judge never recommends changing the market, so the research and writing budget goes to demand that hasn't been shown in the target market.",
+      "evidence": "The SGP reason says 'there is one verified signal ... and the market doesn't match the card's US target' yet scores 3. The steam reason says 'they are one AU source, not the card's US market' and also scores 3. The instructions say 'either lower demandEvidence or recommend changing the market'. Afterwards the toolsmith failed twice on the steam item (commit 7839008, 'attempt 2, blocked').",
+      "suggestion": "When every verified signal comes from a different market than the card's, do one of two things. Either cap demandEvidence at 2, or advance only with an explicit market change written in the reason ('advance as AU/UK' or 'research must find a US signal before drafting')."
+    },
+    {
+      "severity": "major",
+      "itemIds": [
+        "smart-grinder-pro-too-coarse-at-finest-setting",
+        "bambino-portafilter-basket-what-fits",
+        "bambino-plus-forced-cleaning-cycle-lockout",
+        "bambino-plus-cleaning-cycle-plan-around-lockout"
+      ],
+      "problem": "Near-identical evidence gets different demand scores across runs. One AU forum thread scored 3 for the SGP card but 2 for the basket card. The same OzBargain source (node/972664, plus node/967280 the second time) scored 2 on 11-28 and 3 on 11-29 for what is effectively the same lockout idea.",
+      "evidence": "The SGP card has one CoffeeSnobs thread from 2025 → 3. The basket card has one CoffeeSnobs thread from 2023 → 2. The forced-lockout card has OzBargain only → 2. The plan-around-lockout card has OzBargain only, 'one AU source' → 3.",
+      "suggestion": "Anchor demandEvidence to explicit counts. 1 = no verified signal. 2 = one verified signal, or only off-market signals. 3 = one recent in-market signal, or two independent signals. 4 = at least two independent recent sites with one in the card's market. 5 = three or more."
+    },
+    {
+      "severity": "minor",
+      "itemIds": [
+        "bambino-little-or-no-water-through-coffee",
+        "bambino-shot-stops-too-short",
+        "bambino-plus-new-owner-what-to-buy-first"
+      ],
+      "problem": "Zero verified signals is scored inconsistently: 2 on one card, 1 on others.",
+      "evidence": "bambino-little-or-no-water says 'leaving zero verified independent signals' but scores 2. bambino-shot-stops-too-short has no verified signal and scores 1.",
+      "suggestion": "Score demandEvidence 1 whenever no signal was opened and verified. The rubric's 1 says 'No real signal'."
+    },
+    {
+      "severity": "minor",
+      "itemIds": [],
+      "problem": "StructuredOutput failed to parse on the first attempt in 2 of 4 recent runs. The reasons regularly run past two sentences, so the payloads get long (4.8 to 8.3 KB).",
+      "evidence": "In recentRuns, the 11-28 and 11-29 runs both have 'StructuredOutput was called with input that could not be parsed as JSON'. Several demandEvidence reasons are three or four long sentences that list commenter handles.",
+      "suggestion": "Hold reasons to two sentences. Drop commenter handles unless a claim depends on them. Avoid double quotes and backslashes inside reason text."
+    },
+    {
+      "severity": "minor",
+      "itemIds": [
+        "bambino-portafilter-basket-what-fits",
+        "bambino-shot-stops-too-short",
+        "smart-grinder-pro-keep-or-upgrade",
+        "bambino-plus-new-owner-what-to-buy-first",
+        "bambino-little-or-no-water-through-coffee"
+      ],
+      "problem": "Fetches are wasted on sources that never work here. YouTube watch pages show no comments (sometimes a captcha), and Home-Barista returns 403. The judge handles both correctly by not counting them, but it keeps trying.",
+      "evidence": "Five cards say the YouTube comments 'couldn't be read' or 'no comments render'. Home-Barista returned 403 three times in recentRuns.",
+      "suggestion": "Add a niche note listing these as known-unreadable so the judge skips them and spends its fetches on readable venues: CoffeeSnobs, OzBargain, coffeeforums.co.uk, iFixit and Breville support HTML."
+    },
+    {
+      "severity": "minor",
+      "itemIds": [
+        "bambino-plus-forced-cleaning-cycle-lockout",
+        "bambino-plus-cleaning-cycle-plan-around-lockout",
+        "bambino-portafilter-basket-what-fits",
+        "smart-grinder-pro-keep-or-upgrade",
+        "bambino-little-or-no-water-through-coffee"
+      ],
+      "problem": "This is what works, and it should be kept. Rejection reasons are specific and actionable, the signal claims are accurate (I spot-checked them), and overstatements are flagged. It isn't a defect.",
+      "evidence": "My checks matched the outputs. ozbargain node/972664 has linx8 recommending the steam-hold bypass and wombok2 saying it fails on a 2025 unit. node/959258 matches the thermocouple/$50, dead-leg and free solenoid fix claims. The new-owner card's 'stock basket' overstatement was correctly caught.",
+      "suggestion": "Keep the 'Re-score if X' endings and the per-signal claim checks."
+    }
+  ],
+  "addressedBy": null,
+  "summary": "The judge's evidence work is careful. Every URL I spot-checked says what it claims: OzBargain node/959258 has all four steam-fault comments as described, node/972664 has phoir, wombok2, 1cent2much and linx8 as quoted, and Breville article ka0QU000002WDFVYA4 really shows 'unavailable'. The main weakness is in how the evidence becomes decisions. Two of the three advances rest on a single Australian source for a US card, and one advance scored demandEvidence 4 from threads the judge never opened. The single most important fix is to enforce the 'only opened signals count' and market-mismatch rules before advancing, not just mention them in the reason.",
+  "keep": [
+    "Naming each opened signal by URL and date, and refusing to count signals that were captcha'd, 403'd or never opened (YouTube, Home-Barista).",
+    "Checking the card's specific claims against the thread and flagging overstatements (the new-owner basket claim, the linx8 counter-claim).",
+    "Capping evidenceFeasibility at 3 and saying why when no primary source was opened or the Breville page was unavailable.",
+    "Rejection reasons that end with a concrete re-score condition ('Re-score if a US or UK thread confirms...').",
+    "One search per card on that card's own question, with a named top result in competitorGap.",
+    "Advancing fewer than three when the bar isn't met, and rejecting the re-proposed lockout card as overlap."
+  ],
+  "promptChanges": [
+    "Before advancing, recount demandEvidence using only the URLs you fetched. If the reason says a thread was 'found in search' or 'showed up but wasn't opened', it adds nothing to the score.",
+    "Use count-based anchors for demandEvidence. 1 = no verified signal. 2 = one verified signal, or all verified signals are from another market. 3 = one recent in-market signal, or two independent verified signals. 4 = two or more independent recent sites, at least one in the card's market. 5 = three or more such sites.",
+    "If every verified signal comes from a different market than the card's, don't advance as-is. Either reject with 'needs an in-market signal', or advance with an explicit market change stated in the reason.",
+    "When an idea re-proposes a rejected one on the same signals, score it consistently with the earlier decision unless new verified evidence exists, and name the earlier item.",
+    "Keep every score reason to two sentences and leave out commenter handles unless a claim depends on them. Long payloads are failing JSON parsing.",
+    "[niche] YouTube watch pages don't render comments here, and home-barista.com returns 403. Don't spend fetches on them. Treat CoffeeSnobs and OzBargain as AU signals, coffeeforums.co.uk and Sage threads as UK signals, and look for US signals on iFixit, r/espresso and Breville support HTML."
+  ]
+}
