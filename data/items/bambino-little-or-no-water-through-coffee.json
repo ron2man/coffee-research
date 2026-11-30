@@ -3,13 +3,14 @@
   "id": "bambino-little-or-no-water-through-coffee",
   "type": "new-post",
   "niche": "coffee",
-  "status": "idea",
+  "status": "rejected",
   "attempts": 0,
   "revisions": 0,
   "createdAt": "2026-11-30T04:09:15.161Z",
-  "updatedAt": "2026-11-30T04:09:15.161Z",
+  "updatedAt": "2026-11-30T05:07:03.887Z",
   "artifacts": {
-    "idea": "data/ideas/bambino-little-or-no-water-through-coffee.json"
+    "idea": "data/ideas/bambino-little-or-no-water-through-coffee.json",
+    "idea-judge": "data/idea-scores/bambino-little-or-no-water-through-coffee.json"
   },
   "history": [
     {
@@ -18,6 +19,13 @@
       "to": "idea",
       "by": "idea",
       "reason": "generated"
+    },
+    {
+      "at": "2026-11-30T05:07:03.887Z",
+      "from": "idea",
+      "to": "rejected",
+      "by": "idea-judge",
+      "reason": "Demand can't be checked: all four counting signals are YouTube comments, and the pages I opened (e.g. 7EPcaTDxtbs) show only the video title, not the comments. Breville's no-flow support article now returns 'unavailable'. The angle is good and in focus, so re-submit with readable signals from Reddit or another forum and a live Breville source."
     }
   ]
 }

@@ -1,0 +1,28 @@
+{
+  "scores": {
+    "demandEvidence": {
+      "score": 2,
+      "reason": "I opened youtube.com/watch?v=7EPcaTDxtbs (comment dated 2026-11-28 on the card): the title 'A Realistic Look at My Daily Breville Bambino Workflow' is on topic, but no comments render, so the two-drips claim can't be checked; the other YouTube comments and the Coffee Forums UK snippet are unverified too, leaving zero verified independent signals."
+    },
+    "competitorGap": {
+      "score": 3,
+      "reason": "I searched 'Breville Bambino no water coming through only drips after descaling': completehomebarista.com's Bambino Plus problems guide and Breville's support article ka0QU000002WDFVYA4 rank, but they stop at tank, descale and contact support, with no ordered tests and no repair-or-replace rule."
+    },
+    "valueAddWithoutExperience": {
+      "score": 4,
+      "reason": "A two-test split (flow with no portafilter, then flow through an empty basket) into coffee-side, blockage or machine-fault branches is a real diagnosis that needs no hands-on testing."
+    },
+    "evidenceFeasibility": {
+      "score": 2,
+      "reason": "I opened breville.com/en-us/support/article/ka0QU000002WDFVYA4 and it shows 'Article is unavailable'; the manual's troubleshooting table appears only in ManualsLib snippets, and pump or thermojet failure signs rest on owner reports I haven't verified."
+    },
+    "commercialFit": {
+      "score": 4,
+      "reason": "A real repair, warranty or replace decision, and most readers will end with buy-nothing fixes such as a coarser grind or a cleared basket."
+    },
+    "overlap": {
+      "score": 3,
+      "reason": "It partly overlaps the archived Bambino Plus cleaning-vs-descaling draft and the related bambino-shot-stops-too-short and descale-cycle-fails cards, but the low-flow diagnosis itself is not yet covered."
+    }
+  }
+}

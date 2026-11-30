@@ -3,13 +3,14 @@
   "id": "bambino-plus-cleaning-alert-wont-clear",
   "type": "new-post",
   "niche": "coffee",
-  "status": "idea",
+  "status": "rejected",
   "attempts": 0,
   "revisions": 0,
   "createdAt": "2026-11-30T04:09:15.162Z",
-  "updatedAt": "2026-11-30T04:09:15.162Z",
+  "updatedAt": "2026-11-30T05:07:03.890Z",
   "artifacts": {
-    "idea": "data/ideas/bambino-plus-cleaning-alert-wont-clear.json"
+    "idea": "data/ideas/bambino-plus-cleaning-alert-wont-clear.json",
+    "idea-judge": "data/idea-scores/bambino-plus-cleaning-alert-wont-clear.json"
   },
   "history": [
     {
@@ -18,6 +19,13 @@
       "to": "idea",
       "by": "idea",
       "reason": "generated"
+    },
+    {
+      "at": "2026-11-30T05:07:03.890Z",
+      "from": "idea",
+      "to": "rejected",
+      "by": "idea-judge",
+      "reason": "The only verified signal is a 2020 OzBargain deal thread (AU, old). The YouTube comments don't render, so they can't be checked. There is no buying decision, and the topic sits close to the archived cleaning-vs-descaling draft and the already rejected lockout cards."
     }
   ]
 }
