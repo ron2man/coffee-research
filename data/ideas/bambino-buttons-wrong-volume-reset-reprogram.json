@@ -1,0 +1,50 @@
+{
+  "id": "bambino-buttons-wrong-volume-reset-reprogram",
+  "question": "The 1-cup and 2-cup buttons on my Bambino (or Bambino Plus) pour the wrong amount: far too much water, or less from the 2-cup than the 1-cup. A factory reset video left it blinking or not pouring at all. How do I reset and reprogram the volumes properly, and when should I just stop the shot by weight?",
+  "audience": "New and recent owners of the Breville Bambino or Bambino Plus (sold as Sage in the UK) who use the volumetric buttons. Some have tried a 'factory reset' from a video and made things worse. The problem applies in every market.",
+  "market": "US",
+  "language": "en",
+  "pain": "The preset buttons pour too much water, or the 2-cup pours less than the 1-cup. Reset instructions online are wrong or don't match the model, which leaves the machine blinking or not pouring.",
+  "decision": "Whether to reset the volumes to factory settings, reprogram each button, or skip the presets and stop shots by hand against a scale. Also when a machine that won't pour after a reset needs a different fix or support, not more button presses.",
+  "contentType": "troubleshooter-tool",
+  "demand": {
+    "kind": "qualitative",
+    "signals": [
+      {
+        "url": "https://www.youtube.com/watch?v=wY-HgPBev_U",
+        "date": "2025-11-08",
+        "note": "Comment on a Bambino factory-reset video from a new owner (machine about a month old). They say they can't get the 2-shot button to pour two shots, and the 2-cup gives less espresso than the 1-cup."
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=wY-HgPBev_U",
+        "date": "2025-05-09",
+        "note": "Comment on the same video from a different owner. They say following the video left their machine stuck, with the 2-cup light blinking non-stop."
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=wY-HgPBev_U",
+        "date": "2026-10-10",
+        "note": "Comment on the same video from a third owner. They say the machine won't dispense water at all after the reset."
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=93xtql-rGgw",
+        "date": "2026-03-11",
+        "note": "Comment on a Bambino Plus workflow video. The commenter says neither the single nor the double button makes good espresso because both pull far too much water, and finds that strange on a machine at this price."
+      },
+      {
+        "url": "https://lemmy.world/post/27432770",
+        "date": "2024-11-30",
+        "note": "Older (page shows only '2 years ago', so this date is approximate): a Bambino owner on lemmy asked why manual shots stopped at the preset double volume. A reply suggested holding the 1-cup button about 3 seconds. The poster's edit says a factory reset fixed it. A fix report, supporting only. All counting signals are YouTube comments. Coffee Forums UK ('Bambino Plus endlessly pumps out water', thread 61070) redirects to its blocked tollbit subdomain, and Home-Barista returns 403."
+      }
+    ]
+  },
+  "competitorGap": "Breville's BES450 manual (as summarised on coffeefixhub.com, which I opened) has one reset: hold 1 CUP and 2 CUP in standby for 10 seconds, which only returns the shot volumes to factory settings. Coffeefixhub says this is the only reset sequence in the BES450 book. It gives no default volumes and doesn't cover the Bambino Plus or a machine that won't pour after a reset. Commenters on the top factory-reset YouTube video call it wrong. Neither source explains why the 2-cup can pour less than the 1-cup, or when to give up on presets and stop by weight. New since the rejected bambino-shot-stops-too-short card: that card was about shots stopping early. These signals are about volumes pouring too much or too little, and about failed resets.",
+  "valueAdd": "A short troubleshooter: pick your model (Bambino or Plus) and symptom (too much, too little, 2-cup under 1-cup, blinking or no water after a reset). It gives the right reset and reprogram sequence for that model and a rule for when presets are worth using. It sends no-water-after-reset cases to the tank, flow and descale checks or to support, not more button presses. Keep-what-you-have: nothing to buy. A scale helps but isn't required.",
+  "commercialPath": [
+    "espresso scale"
+  ],
+  "overlapsWith": [
+    "bambino-shot-stops-too-short",
+    "bambino-little-or-no-water-through-coffee",
+    "bambino-plus-cleaning-vs-descaling"
+  ]
+}

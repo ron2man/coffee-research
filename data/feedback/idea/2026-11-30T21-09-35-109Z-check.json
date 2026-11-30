@@ -1,0 +1,19 @@
+{
+  "id": "2026-11-30T21-09-35-109Z-check",
+  "agent": "idea",
+  "source": "check",
+  "at": "2026-11-30T21:09:35.109Z",
+  "itemIds": [
+    "bambino-buttons-wrong-volume-reset-reprogram",
+    "bambino-leave-pressurized-basket-for-your-grinder"
+  ],
+  "findings": [
+    {
+      "severity": "minor",
+      "problem": "bambino-leave-pressurized-basket-for-your-grinder: signal from 2021-03-23 is older than 24 months (https://coffeesnobs.com.au/forum/equipment/brewing-equipment-midrange-500-1500/860868-tips-and-help-on-my-move-to-a-single-wall-non-pressurised-basket-with-bambino-plus)",
+      "evidence": "deterministic check",
+      "suggestion": "Address in the prompt if it recurs."
+    }
+  ],
+  "addressedBy": null
+}
