@@ -1,0 +1,28 @@
+{
+  "scores": {
+    "demandEvidence": {
+      "score": 2,
+      "reason": "The CoffeeSnobs thread 860868 (2021-03-23, AU market, not recent) is verified and on topic: a Bambino Plus with a Smart Grinder Pro moved to a single-wall basket. youtube.com/watch?v=7cA7a6n7uoM showed no comments, so all four YouTube signals are unverified."
+    },
+    "competitorGap": {
+      "score": 4,
+      "reason": "A search on this question returns generic pressurised-vs-non-pressurised guides (Whole Latte Love, procoffeegear, coffeeblog.co.uk). None ties the switch to the Bambino plus a specific grinder or to bottomless use."
+    },
+    "valueAddWithoutExperience": {
+      "score": 4,
+      "reason": "A grinder-by-basket compatibility rule with a 'stay pressurised' path can beat the generic advice without hands-on testing."
+    },
+    "evidenceFeasibility": {
+      "score": 3,
+      "reason": "I didn't open a primary source (Breville's basket post, grinder specs), so this is capped at 3. The CoffeeSnobs owner reports are readable."
+    },
+    "commercialFit": {
+      "score": 4,
+      "reason": "There is an honest buy-or-keep decision about a basket, a bottomless portafilter or a grinder, and 'keep the pressurised basket' is a valid answer."
+    },
+    "overlap": {
+      "score": 3,
+      "reason": "It partly overlaps the archived best-grinder-for-bambino draft, the bambino-grinder tool and the rejected basket-fit card."
+    }
+  }
+}

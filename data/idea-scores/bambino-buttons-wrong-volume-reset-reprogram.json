@@ -1,0 +1,28 @@
+{
+  "scores": {
+    "demandEvidence": {
+      "score": 2,
+      "reason": "youtube.com/watch?v=wY-HgPBev_U showed no comments, so the comments dated 2025-05-09, 2025-11-08 and 2026-10-10 are unverified. lemmy.world/post/27432770 (about 2 years old, not recent) is about manual shots stopping at the preset, fixed by a reset, not about wrong volumes."
+    },
+    "competitorGap": {
+      "score": 3,
+      "reason": "A search on this question returns Breville's Bambino and Bambino Plus 'how to adjust shot volume' tutorials and Seattle Coffee Gear's Bambino guide, so basic reprogramming is covered. The open gap is only failed resets."
+    },
+    "valueAddWithoutExperience": {
+      "score": 3,
+      "reason": "The core answer is a manual button sequence plus a 'stop by weight' rule, so a troubleshooter adds only modest value."
+    },
+    "evidenceFeasibility": {
+      "score": 2,
+      "reason": "Both Breville tutorial URLs from the search returned 404, and the Breville manual PDFs are unreadable here, so the per-model reset sequence is unconfirmed."
+    },
+    "commercialFit": {
+      "score": 2,
+      "reason": "Mostly an informational fix. The only purchase is an optional scale."
+    },
+    "overlap": {
+      "score": 3,
+      "reason": "It sits close to the rejected bambino-shot-stops-too-short card, and the Lemmy signal is the same issue."
+    }
+  }
+}

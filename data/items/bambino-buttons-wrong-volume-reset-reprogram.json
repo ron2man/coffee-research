@@ -3,13 +3,14 @@
   "id": "bambino-buttons-wrong-volume-reset-reprogram",
   "type": "new-post",
   "niche": "coffee",
-  "status": "idea",
+  "status": "rejected",
   "attempts": 0,
   "revisions": 0,
   "createdAt": "2026-11-30T21:09:35.110Z",
-  "updatedAt": "2026-11-30T21:09:35.110Z",
+  "updatedAt": "2026-11-30T22:07:03.634Z",
   "artifacts": {
-    "idea": "data/ideas/bambino-buttons-wrong-volume-reset-reprogram.json"
+    "idea": "data/ideas/bambino-buttons-wrong-volume-reset-reprogram.json",
+    "idea-judge": "data/idea-scores/bambino-buttons-wrong-volume-reset-reprogram.json"
   },
   "history": [
     {
@@ -18,6 +19,13 @@
       "to": "idea",
       "by": "idea",
       "reason": "generated"
+    },
+    {
+      "at": "2026-11-30T22:07:03.634Z",
+      "from": "idea",
+      "to": "rejected",
+      "by": "idea-judge",
+      "reason": "I couldn't check any of the YouTube comment signals: the fetched video page shows no comments. The only readable signal is an undated Lemmy thread about manual shots stopping early, which is the already-rejected card's topic. Breville's own volume tutorials already rank for this."
     }
   ]
 }
