@@ -1,7 +1,7 @@
 {
   "id": "idea-judge-2026-12-01T08-06-31-952Z",
   "agent": "idea-judge",
-  "status": "open",
+  "status": "rejected",
   "at": "2026-12-01T08:06:31.952Z",
   "summary": "Make the demandEvidence rules something the judge can apply directly. Add count-based score anchors, count unreadable signals as zero (so no verified signal scores 1), cap off-market-only demand at 2, and recount before advancing. Also tighten competitor and overlap claims, add rules for submitting JSON, and update the coffee notes on unreadable sources and the manualslib.mx mirror.",
   "changes": [
@@ -23,5 +23,8 @@
     "2026-12-01T07-06-40-576Z-critic"
   ],
   "notAddressed": [],
-  "niche": "coffee"
+  "niche": "coffee",
+  "rejectionReason": "Written from the text before 6f44bf0 (the judge now reads collectedEvidence); it deletes the collectedEvidence input and rules and would count collected YouTube comments as unreadable again, re-creating the rejections that commit fixed. Its file changed since, so it could never auto-apply; rejecting now unfreezes the tuner for idea-judge. Feedback stays open so the tuner proposes again from the current text.",
+  "rejectedBy": "operator",
+  "rejectedAt": "2026-12-01T09:06:51.213Z"
 }
