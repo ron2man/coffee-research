@@ -302,7 +302,7 @@ th { font-weight: 700; }
 .notfound { padding-top: 4rem; padding-bottom: 6rem; }
 .notfound h1 { font: 800 clamp(2rem, 5vw, 3rem)/1.1 var(--sans); letter-spacing: -.03em; }
 
-.chooser main, .chooser-main { padding-top: 5rem; } .chooser-list { font: 700 1.3rem/2.2 var(--sans); }
+.chooser main, .chooser-main { padding-top: 5rem; } .chooser-list { font: 700 1.3rem/2.2 var(--sans); } .chooser-latest { margin-top: 3rem; } .chooser-latest h2 { font-size: 1rem; } .chooser-latest ul { padding-left: 1.1rem; line-height: 1.6; }
 @media (max-width: 40rem) {
   body { font-size: 17px; }
   .wrap, .wrap-narrow { padding-left: 1.25rem; padding-right: 1.25rem; }
