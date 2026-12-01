@@ -3,17 +3,18 @@
   "id": "smart-grinder-pro-too-coarse-at-finest-setting",
   "type": "new-post",
   "niche": "coffee",
-  "status": "briefed",
+  "status": "drafted",
   "attempts": 0,
   "revisions": 0,
   "createdAt": "2026-11-28T20:34:50.096Z",
-  "updatedAt": "2026-12-01T09:06:30.413Z",
+  "updatedAt": "2026-12-01T23:07:41.671Z",
   "artifacts": {
     "idea": "data/ideas/smart-grinder-pro-too-coarse-at-finest-setting.json",
     "idea-judge": "data/idea-scores/smart-grinder-pro-too-coarse-at-finest-setting.json",
     "research": "data/research/smart-grinder-pro-too-coarse-at-finest-setting.json",
     "angle": "data/briefs/smart-grinder-pro-too-coarse-at-finest-setting.json",
-    "toolsmith": "data/tools/smart-grinder-pro-too-coarse-at-finest-setting.json"
+    "toolsmith": "data/tools/smart-grinder-pro-too-coarse-at-finest-setting.json",
+    "writer": "content/drafts/smart-grinder-pro-too-coarse-at-finest-setting.json"
   },
   "history": [
     {
@@ -57,6 +58,13 @@
       "to": "briefed",
       "by": "human:claude (for ron)",
       "reason": "Toolsmith now gets the length limits up front and declines a tool instead of blocking the item after 2 failed attempts."
+    },
+    {
+      "at": "2026-12-01T23:07:41.671Z",
+      "from": "briefed",
+      "to": "drafted",
+      "by": "writer",
+      "reason": "First draft, written from the brief and the five cards (breville-smart-grinder-pro, sage-bambino, bambino-plus, turin-df54, baratza-encore-esp). Every claim ID used has status supported. The disputed factory upper-burr default, burr wear and life, burr contact at the finest positions, and burr-kit availability in the reader's market appear only as unknowns in prose, with no claim IDs. To keep every market reading the same text, the dual-wall 'start at 30' advice and the bean-freshness tips are attributed to 'the full instruction book', and the regional editions are named only in the sources section. The listening caution is worded as my own habit, not the manufacturer's advice. offerIds are turin-df54 (the pick, because Coffeeblog's retention figures answer the retention complaint in CoffeeGeek's review) and baratza-encore-esp. The grinder the reader owns is not offered. I added sage-bambino/included-baskets and sage-bambino/us-basket-options, alongside the brief's Bambino claim IDs, so the basket point covers both editions. Shot-time targets are left out because the grinder's card has none. The tool smart-grinder-pro-too-coarse-troubleshooter exists and is placed after the opening."
     }
   ]
 }
