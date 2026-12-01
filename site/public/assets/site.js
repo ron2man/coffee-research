@@ -1,6 +1,6 @@
 // Market choice (auto-detect with manual override), the Picker component, and analytics events.
-// Events go to the GTM dataLayer only when the page loaded GTM (production with PUBLIC_GTM_ID set);
-// GA4 event tags in the GTM container forward them (docs/deploy.md).
+// Events go to GA4 (gtag) only when the page loaded it (production builds, not opted out with
+// ?notrack). Their parameters need custom dimensions in site/analytics.json (docs/deploy.md).
 (function () {
   var KEY = 'market';
   function get() { try { return localStorage.getItem(KEY); } catch (e) { return null; } }
@@ -25,13 +25,11 @@
   });
 
   // GA4 custom events (rebuild-spec 9): affiliate_click, tool_complete, scroll_depth.
-  // Pushed as { event, params }: GTM reads params.* as data layer variables, and the nested object
-  // is replaced on every push, so one event's parameters never leak into the next.
   function track(name, params) {
-    if (!window.dataLayer) return;
+    if (!window.gtag) return;
     var page = document.body.getAttribute('data-page');
     if (page) params.page_id = page;
-    window.dataLayer.push({ event: name, params: params });
+    window.gtag('event', name, params);
   }
   var toolState = {};
 

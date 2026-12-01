@@ -191,3 +191,38 @@ test('title rules: measured in the longest market after product names are filled
   assert.ok(problems.some((p) => /add a seoTitle/.test(p)));
   assert.deepEqual(titleProblems({ title: 'Fast {{product:m}} shots? Check these first', seoTitle: 'Fast {{product:m}} shots: what to check', description: 'd' }, { cards, markets }), []);
 });
+
+test('open proposals apply themselves after the veto window unless held, stale or failing the checks', async (t) => {
+  const { autoApplyProposals } = await import('../feedback/auto.mjs');
+  const { holdProposal } = await import('../feedback/cli.mjs');
+  const { sha256 } = await import('../feedback/loop.mjs');
+  const { writeProposal } = await import('../feedback/store.mjs');
+  const root = sandbox(t);
+  const files = ['a', 'b', 'c', 'd', 'e'].map((name) => `niches/coffee/agents/auto-${name}.md`);
+  for (const path of files) writeFileSync(join(root, path), 'old text\n');
+  const now = new Date('2026-12-05T12:00:00Z');
+  const proposal = (name, path, { at = '2026-12-01T00:00:00Z', base = 'old text\n', ...extra } = {}) => writeProposal(root, {
+    id: `idea-${name}`, agent: 'idea', status: 'open', at, summary: name, niche: 'coffee', addresses: [], notAddressed: [],
+    changes: [{ file: 'niche-guidance', path, newText: `new text ${name}`, why: 'test', baseSha256: sha256(base) }], ...extra,
+  });
+  proposal('due', files[0]);
+  proposal('young', files[1], { at: '2026-12-05T00:00:00Z' });
+  proposal('held', files[2]);
+  holdProposal(root, 'idea-held', { reason: 'want to read it first' });
+  proposal('stale', files[3], { base: 'what the tuner saw\n' });
+  proposal('broken', files[4]);
+  const check = (r) => ({ ok: !readFileSync(join(r, files[4]), 'utf8').includes('broken'), output: 'engine check failed' });
+  const { events, written } = autoApplyProposals(root, { now, check });
+  const outcome = Object.fromEntries(events.map((e) => [e.id, e.outcome]));
+  assert.deepEqual(outcome, { 'idea-due': 'applied', 'idea-stale': 'stale', 'idea-broken': 'failed-checks' });
+  const text = (i) => readFileSync(join(root, files[i]), 'utf8');
+  assert.equal(text(0), 'new text due\n');
+  assert.equal(text(1), 'old text\n');
+  assert.equal(text(2), 'old text\n');
+  assert.equal(text(3), 'old text\n');
+  assert.equal(text(4), 'old text\n', 'restored after the failed check');
+  const status = Object.fromEntries(listProposals(root).map((p) => [p.id, p.status]));
+  assert.deepEqual(status, { 'idea-due': 'applied', 'idea-young': 'open', 'idea-held': 'open', 'idea-stale': 'rejected', 'idea-broken': 'rejected' });
+  assert.ok(written.includes(files[0]) && !written.includes(files[4]));
+  assert.match(listProposals(root).find((p) => p.id === 'idea-broken').rejectionReason, /engine check failed/);
+});

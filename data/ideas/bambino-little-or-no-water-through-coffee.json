@@ -1,0 +1,48 @@
+{
+  "id": "bambino-little-or-no-water-through-coffee",
+  "question": "My Bambino (or Bambino Plus) used to pull fine, but now only drips or barely trickles, even after descaling. Is it my grind and tamp, a blockage I can clear, or is the machine done?",
+  "audience": "Owners of a Breville Bambino or Bambino Plus (Sage in the UK). Some have had the machine about two years and shots slowed down. Others are newer owners who get only a few drops with coffee in the basket.",
+  "market": "US",
+  "language": "en",
+  "pain": "Little or no water comes through, and descaling or a factory reset hasn't fixed it. Owners can't tell whether the cause is user error, a clog, or a failed pump or thermojet.",
+  "decision": "Change the grind, dose or tamp; clear the shower screen, basket or scale myself; send it in under warranty; or replace the machine.",
+  "contentType": "troubleshooter-tool",
+  "demand": {
+    "kind": "qualitative",
+    "signals": [
+      {
+        "url": "https://www.youtube.com/watch?v=vamUJ8Nhckk",
+        "date": "2026-08-02",
+        "note": "Commenter on a Bambino low-flow fix video, describing their own machine: they did the video's fix and descaled twice, but output is still very slow after two years of four shots a day. Steaming still works. They ask whether it's time to throw it out."
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=wY-HgPBev_U",
+        "date": "2026-10-10",
+        "note": "Commenter on a Bambino factory-reset video: their machine won't dispense water at all since the reset."
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=wY-HgPBev_U",
+        "date": "2026-10-09",
+        "note": "A different commenter on the same video says, in one line, that their Bambino Plus has no pressure. Short and vague, so it's mainly supporting evidence."
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=7EPcaTDxtbs",
+        "date": "2026-11-28",
+        "note": "Commenter on a Bambino workflow video: holding the double-shot button for over 30 seconds gives two drips, at grind settings from 8 to 25, but water runs with no beans in the basket. They ask whether they are tamping too hard. This is the coffee-side branch of the same symptom. All counting signals are YouTube comments. A Coffee Forums UK thread on a Bambino Plus with coffee not coming through (Feb 2026) was seen only as a search snippet: the site redirects to tollbit and couldn't be read. Home-Barista returns 403."
+      }
+    ]
+  },
+  "competitorGap": "I opened completehomebarista.com's Bambino Plus problems guide. It has the right first split (does water flow without the portafilter?) but then sends owners to 'the manual's checks' or 'contact support'. It gives no order for clearing the shower screen, the basket holes (the pressurized basket's single hole) or scale, no symptoms that point to the pump or thermojet, and no repair-or-replace rule beyond 'compare a written quote'. Breville's own no-flow support article and the Bambino Plus manual's troubleshooting table were seen only in search snippets: tank, blocked basket, descale. Neither helps the owner whose machine still steams but brews slowly after two years.",
+  "valueAdd": "A short troubleshooter built on two tests: water with no portafilter, then water through an empty basket. It leads to one of three branches. Coffee side: grind, dose, pressurized vs non-pressurized basket, tamp. Clearable blockage: shower screen, basket hole, scale or debris after descaling. Machine fault: pump or thermojet, especially if hot water is also slow. It ends with a warranty-first, repair-or-replace rule. Many readers will need to buy nothing: the fix is a coarser grind, a cleared basket or a scrubbed screen.",
+  "commercialPath": [
+    "descaler",
+    "replacement filter basket",
+    "replacement entry espresso machine"
+  ],
+  "overlapsWith": [
+    "bambino-plus-cleaning-vs-descaling",
+    "sage-bambino-descale-cycle-fails-tank-empty",
+    "bambino-shot-stops-too-short",
+    "bambino-plus-cleaning-alert-wont-clear"
+  ]
+}

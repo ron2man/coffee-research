@@ -1,0 +1,25 @@
+{
+  "id": "2026-11-29T03-08-37-206Z-check",
+  "agent": "idea",
+  "source": "check",
+  "at": "2026-11-29T03:08:37.206Z",
+  "itemIds": [
+    "bambino-portafilter-basket-what-fits",
+    "bambino-shot-stops-too-short"
+  ],
+  "findings": [
+    {
+      "severity": "minor",
+      "problem": "bambino-portafilter-basket-what-fits: signal from 2023-10-30 is older than 24 months (https://coffeesnobs.com.au/forum/equipment/brewing-equipment-entry-level-sub-500/967932-breville-bambino-portafilter-upgrade)",
+      "evidence": "deterministic check",
+      "suggestion": "Address in the prompt if it recurs."
+    },
+    {
+      "severity": "minor",
+      "problem": "bambino-shot-stops-too-short: reuses the signal https://www.youtube.com/watch?v=Lrjy6bFsQ18 already used by bambino-portafilter-basket-what-fits",
+      "evidence": "deterministic check",
+      "suggestion": "Address in the prompt if it recurs."
+    }
+  ],
+  "addressedBy": null
+}

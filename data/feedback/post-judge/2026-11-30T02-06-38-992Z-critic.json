@@ -1,0 +1,95 @@
+{
+  "id": "2026-11-30T02-06-38-992Z-critic",
+  "agent": "post-judge",
+  "source": "critic",
+  "at": "2026-11-30T02:06:38.992Z",
+  "itemIds": [
+    "barista-express-pro-sour-bitter-what-to-change-first",
+    "barista-pro-stops-after-seconds-three-beeps"
+  ],
+  "findings": [
+    {
+      "severity": "major",
+      "itemIds": [
+        "barista-express-pro-sour-bitter-what-to-change-first",
+        "barista-pro-stops-after-seconds-three-beeps"
+      ],
+      "problem": "Competitor rows still describe pages the judge didn't read, and the readerValueVsCompetitors score of 5 is argued partly against them. home-barista.com returns 403 to the fetcher every time, but both reviews kept a home-barista thread as a full competitor. The Breville support article was described only from search summaries.",
+      "evidence": "Item 1: 'The thread returned a 403, so I judged it from the search result. It's a repair-forum thread that treats a low gauge as a hardware fault.' Item 2: 'Search summaries say the manufacturer's article lists grind causes…'. Item 2 also says the massage-gun thread 'doesn't explain when to give up and claim'. My own fetch of home-barista.com/…t105337.html returned HTTP 403 Forbidden, so that statement can't come from reading the page. recentRuns is empty, so I can't confirm what was fetched.",
+      "suggestion": "When a page returns 403 or 404, or the judge only has a snippet for it, drop it and open the next search result until three pages have actually been read. Treat home-barista.com as unreadable and skip it. Disclosing the 403 is better than hiding it, but disclosure alone isn't enough to justify the score."
+    },
+    {
+      "severity": "major",
+      "itemIds": [
+        "barista-express-pro-sour-bitter-what-to-change-first"
+      ],
+      "problem": "Market-neutrality and title problems were filed as optional. The instructions make advice tied to one market a blocking action, and a title that reads badly in one market fails the title rule. This repeats an open 11-26 finding.",
+      "evidence": "optionalImprovements: 'Next to the US °F temperature steps, add a note so GB readers aren't left with °F only' and 'With the GB product name, the title reads \"Sage the Barista Express or Pro shots...\", which is awkward.' The temperature step is something the reader acts on, and the title is what GB searchers see.",
+      "suggestion": "Render the title and every step the reader acts on with each market's token values before judging. Units for one market only in an actionable step, or a title that becomes ungrammatical in any market, should be a blocking action, which here means a revise."
+    },
+    {
+      "severity": "minor",
+      "itemIds": [
+        "barista-express-pro-sour-bitter-what-to-change-first"
+      ],
+      "problem": "A problem named in a score reason never reaches the action lists. This repeats an open 11-26 finding.",
+      "evidence": "evidenceIntegrity names two stretches. One is 'It got better once they changed more than the grind dial' (described as 'loose'), and that sentence has no optionalImprovement. Only 'smallest lever' got one.",
+      "suggestion": "Every weakness quoted in a score reason must appear in blockingActions or optionalImprovements, with the sentence quoted."
+    },
+    {
+      "severity": "minor",
+      "itemIds": [
+        "barista-express-pro-sour-bitter-what-to-change-first",
+        "barista-pro-stops-after-seconds-three-beeps"
+      ],
+      "problem": "The scores still don't discriminate. Both drafts score 5/4/5/4-5/5, the same as every output in the previous batch. With the 24-hour auto-merge, the scores carry no signal for a human deciding whether to add `hold`.",
+      "evidence": "Item 1 scores 5,4,5,4,5. Item 2 scores 5,4,5,5,5. Item 1 got a readerValueVsCompetitors of 5 although one of its three competitors was never read.",
+      "suggestion": "Make 5 mean 'clearly better than every competitor actually read, with no blocking issue left'. Cap readerValueVsCompetitors at 4 when fewer than three competitor pages were opened."
+    },
+    {
+      "severity": "minor",
+      "itemIds": [
+        "barista-express-pro-sour-bitter-what-to-change-first"
+      ],
+      "problem": "The competitors may not match the primaryQuery. For a 'sour/bitter, what to change first' post, all three rows are low-pressure or gauge-fault threads, one of them about a different machine (the Dual Boiler). If those really are the top results, it should say so. If not, the comparison was made against easy targets.",
+      "evidence": "I verified that the iFixit 499887 page is about the BES900 Dual Boiler gauge. The row 'It's about a Dual Boiler gauge' is accurate, but the page is a weak competitor for an Express or Pro dial-in query.",
+      "suggestion": "State the primaryQuery that was searched in the competitorComparison. If a top result is about another model or another problem, note that, and add the next result that actually addresses the reader's question."
+    },
+    {
+      "severity": "minor",
+      "itemIds": [
+        "barista-pro-stops-after-seconds-three-beeps"
+      ],
+      "problem": "A possible breach of the link budget was left optional and hedged ('so the body stays clearly within the 2-link budget'), without counting the links.",
+      "evidence": "optionalImprovements: 'The dial-in guide is linked twice…'",
+      "suggestion": "Count the body's inline links and {{guide:}} links and state the number. If it's over 2, make it a blocking action. If it isn't, don't raise it."
+    },
+    {
+      "severity": "minor",
+      "itemIds": [
+        "barista-pro-stops-after-seconds-three-beeps"
+      ],
+      "problem": "The ending check is good, but it doesn't flag that the post's only recommended purchase has no offer. The reader who fixes the problem by changing the filter gets nothing to buy from the layout. This is correctly not blocking, but the reason should state it so a human can decide.",
+      "evidence": "optionalImprovements: 'Once breville-claroswiss-water-filter has a knowledge card, add it as the offer…'",
+      "suggestion": "When the post recommends a purchase that has no card or offer, say so in the reason as well as in optionalImprovements, so the human looking at the PR during the veto window sees it."
+    }
+  ],
+  "addressedBy": null,
+  "summary": "Both verdicts look right. The two drafts seem strong, and the competitor rows I could check are accurate: the iFixit Pro question really does have only a bare video link, and the gauge thread really is about the Dual Boiler. Several weaknesses from the 11-26 critic review are still there, because the prompt hasn't changed. The judge describes pages it didn't open (two home-barista threads that return 403, and a Breville article known only from search summaries). It files market-neutrality problems as optional. It names problems in the reason that never reach the action lists. The most important fix is the same as last time: every competitor row must rest on a page opened in this run, and a blocked page must be swapped for the next result.",
+  "keep": [
+    "Competitor rows say concretely what we add (the hot-water 60-second split test, the GRIND AMOUNT-is-time-based trap, the warranty stop rule), not a vague 'more thorough'. The iFixit rows I checked were accurate.",
+    "It discloses a failed fetch instead of hiding it (item 1, the 403). Keep that, and add the swap to the next result.",
+    "It checks the draft against the brief's leaveOut list and mustInclude items, and names the knowledge-card claims it checked.",
+    "It accepts 'buy nothing' and empty offerIds as the right ending, and checks that the smallest sensible purchase comes last.",
+    "It quotes the draft in score reasons, and doesn't ask for more length or citations."
+  ],
+  "promptChanges": [
+    "In step 2: \"Open each of the top 3 results in this run. If a page returns an error or you only have its snippet, drop it and open the next result. Never describe a page you didn't open, and don't reuse rows from earlier reviews.\"",
+    "In step 3: \"Cap readerValueVsCompetitors at 4 if fewer than three competitor pages were actually opened. A 5 means clearly better than every page read, with nothing blocking.\"",
+    "In step 5: \"Read the title and every step the reader acts on with each market's names and units filled in. Units for one market only in a step the reader acts on, or a title that reads badly in any market, is a blocking action.\"",
+    "Add: \"Every problem you name in a score reason or in `reason` must appear in blockingActions or optionalImprovements, with the sentence quoted.\"",
+    "Add: \"Count the inline links and guide links in the body and state the count. More than 2 is blocking; otherwise don't mention links.\"",
+    "In the competitorComparison: \"State the primaryQuery you searched. If a top result is about a different model or problem, say so and add the next relevant result.\"",
+    "[niche] home-barista.com returns 403 to the fetcher. Skip it and use the next result (for example iFixit, Reddit r/espresso, the manufacturer's support pages if they load)."
+  ]
+}

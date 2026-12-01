@@ -1,0 +1,111 @@
+{
+  "id": "2026-12-01T06-06-58-254Z-critic",
+  "agent": "idea",
+  "source": "critic",
+  "at": "2026-12-01T06:06:58.254Z",
+  "itemIds": [
+    "bambino-plus-cleaning-alert-wont-clear",
+    "smart-grinder-pro-stopped-grinding-repair-or-replace",
+    "bambino-buttons-wrong-volume-reset-reprogram",
+    "bambino-leave-pressurized-basket-for-your-grinder",
+    "bambino-slow-start-steam-preinfusion-is-it-normal"
+  ],
+  "findings": [
+    {
+      "severity": "major",
+      "itemIds": [
+        "bambino-buttons-wrong-volume-reset-reprogram",
+        "bambino-slow-start-steam-preinfusion-is-it-normal",
+        "bambino-little-or-no-water-through-coffee"
+      ],
+      "problem": "Signals are still reused across runs. The buttons card counts the same 'no water after the reset' comment that the rejected bambino-little-or-no-water-through-coffee card counted, without saying so. The video wY-HgPBev_U has now supplied evidence to three cards. The cross-run reuse problem the last critic flagged is unchanged, because its promptChanges haven't been applied.",
+      "evidence": "Buttons card signal: wY-HgPBev_U, 2026-10-10, 'the machine won't dispense water at all after the reset'. The previous critic finding quotes the little-or-no-water card using 'wY-HgPBev_U (2026-10-10, no water since the reset)'. The slow-start card also counts a wY-HgPBev_U comment (2026-08-04).",
+      "suggestion": "Apply the open change: every signal on any `existing` card, including rejected ones, is used. A new card may count a different person's comment from the same video only if the note names the earlier card and says the comment is new."
+    },
+    {
+      "severity": "major",
+      "itemIds": [
+        "bambino-slow-start-steam-preinfusion-is-it-normal",
+        "bambino-buttons-wrong-volume-reset-reprogram",
+        "bambino-plus-cleaning-alert-wont-clear"
+      ],
+      "problem": "The agent keeps slicing the same small pool of Bambino YouTube comments into new framings next to just-rejected ideas: the lockout cards, shot-stops-too-short, little-or-no-water, and basket-what-fits. The slow-start card was rejected within the hour. This spends judge slots on near-repeats instead of other focus products or other sites.",
+      "evidence": "The slow-start card's competitorGap says 'The previously rejected cards were about resetting the button volumes and shots stopping after a few seconds.' Four of its five signals come from one video (zS5n8C0EFbo). The cleaning-alert card counts three comments from Zk4o3g9s82U and is the third card in the cleaning-alert area after two rejected lockout cards. Git log: 'bambino-slow-start-steam-preinfusion-is-it-normal reject→rejected'.",
+      "suggestion": "Once two or more ideas in one sub-area (same product + same symptom family) were rejected recently, leave that sub-area unless there is new evidence from a non-YouTube site. Spend the run on other focus products or angles."
+    },
+    {
+      "severity": "major",
+      "itemIds": [
+        "bambino-slow-start-steam-preinfusion-is-it-normal",
+        "bambino-buttons-wrong-volume-reset-reprogram",
+        "bambino-plus-cleaning-alert-wont-clear"
+      ],
+      "problem": "Cards still bundle different symptoms with different causes and count them together. Slow-start combines a late first drip, steam during preinfusion and variation in when the volumetric shot stops. Buttons combines too much water, a 2-cup pouring less than the 1-cup, blinking after a reset and no water after a reset. In cleaning-alert, the 2026-07-28 comment describes a cycle that aborts at the start (lights on, portafilter full of solution), not an alert that won't clear afterwards.",
+      "evidence": "Slow-start question: 'takes about 13 seconds… puffs steam… stops at slightly different times'. Cleaning-alert signal: 'all the lights come on almost immediately after starting, leaving them with a portafilter full of cleaning solution'.",
+      "suggestion": "Before counting, group signals by likely cause, not by symptom word. Keep the largest group and count only its signals. Drop the rest or note them as support only. Apply the open promptChange on this."
+    },
+    {
+      "severity": "minor",
+      "itemIds": [
+        "bambino-slow-start-steam-preinfusion-is-it-normal",
+        "bambino-leave-pressurized-basket-for-your-grinder"
+      ],
+      "problem": "Some counting signals don't state the card's problem as the poster's own. Several are generic how-to questions or about a different decision.",
+      "evidence": "Slow-start: 'asks how to know whether to adjust shot duration or grind size' is generic, and 'their shot always starts at 13 seconds… 60 ml, which they say is the right amount, and they ask what is wrong' is vague. Basket card: 'asks whether anyone has just cut the bottom off the included portafilter' is a modification question, not whether their grinder supports leaving the pressurised basket.",
+      "suggestion": "Count a signal only when the poster describes this card's problem or decision as their own. A generic technique question or a question about a modification is support only."
+    },
+    {
+      "severity": "minor",
+      "itemIds": [
+        "bambino-plus-cleaning-alert-wont-clear",
+        "smart-grinder-pro-stopped-grinding-repair-or-replace",
+        "bambino-buttons-wrong-volume-reset-reprogram",
+        "bambino-leave-pressurized-basket-for-your-grinder",
+        "bambino-slow-start-steam-preinfusion-is-it-normal"
+      ],
+      "problem": "Every card counts only YouTube comments (the SGP card adds productreview.com.au). Meanwhile each run still spends searches on coffeeforums.co.uk, which always redirects to tollbit. CoffeeGeek, iFixit Answers and retailer Q&A are hardly tried.",
+      "evidence": "The 2026-12-01 run has 4 of 11 searches aimed at coffeeforums.co.uk. The 2026-11-30T21 run has 3 coffeeforums.co.uk queries, including two 'site:coffeeforums.co.uk'. Card notes repeat 'redirects to its blocked tollbit subdomain'.",
+      "suggestion": "[niche] Mark coffeeforums.co.uk as unreachable (www and tollbit). Make CoffeeGeek, iFixit Answers and Whole Latte Love / Seattle Coffee Gear / Amazon Q&A the default second site."
+    },
+    {
+      "severity": "minor",
+      "itemIds": [
+        "bambino-plus-cleaning-alert-wont-clear",
+        "bambino-slow-start-steam-preinfusion-is-it-normal",
+        "bambino-buttons-wrong-volume-reset-reprogram",
+        "bambino-leave-pressurized-basket-for-your-grinder"
+      ],
+      "problem": "The same video URL is listed as several signals on one card, one per commenter. Different commenters are different people, so the counting is defensible. But the deterministic reuse and single-site checks, and the judge, can't tell one comment from another, and it makes one video look like broad demand.",
+      "evidence": "Zk4o3g9s82U appears 3 times on cleaning-alert, zS5n8C0EFbo 4 times on slow-start, wY-HgPBev_U 3 times on buttons, and 9svkfCKH-IE and 7cA7a6n7uoM twice each on the basket card.",
+      "suggestion": "Count at most two commenters from any one video or thread toward the minimum, and treat one video's comment section as one site."
+    },
+    {
+      "severity": "minor",
+      "itemIds": [
+        "bambino-plus-cleaning-alert-wont-clear",
+        "bambino-leave-pressurized-basket-for-your-grinder"
+      ],
+      "problem": "The open 'older than 24 months' check warnings for these cards are harmless. Both old signals start with 'Older:' and say 'Supporting only'. The tuner can close them. The single-site (youtube.com) warning on slow-start is real and is covered above.",
+      "evidence": "OzBargain 518494 (2020-05-25) and CoffeeSnobs 860868 (2021-03-23) are both labelled 'Older: … Supporting only.' I opened 518494: JaxSantiago's 25/05/2020 report and ausdday's steps (hold both buttons until solid, long pauses, drain the drip tray) match the note.",
+      "suggestion": "Have the check skip old signals labelled 'Older:' that aren't needed for the two-signal minimum."
+    }
+  ],
+  "addressedBy": null,
+  "summary": "Notes are still accurate and honest. The three sources I opened (OzBargain 518494, the productreview.com.au Smart Grinder Pro listing and lemmy.world 27432770) say what the cards claim, and every card has a real buy-nothing path. The batch is weak on evidence breadth, though. All five cards count only YouTube comments, mostly from the same few Bambino videos. Those comment sections get cut into new framings next to ideas that were just rejected, and at least one counting comment is reused from a rejected card. The biggest fix is to stop re-mining the same Bambino comment pool and enforce cross-run signal uniqueness. The earlier critic's prompt changes on this are still open and should be applied.",
+  "keep": [
+    "Notes are accurate and attributed. Spot-checks confirmed OzBargain 518494 (BES500, JaxSantiago's report, ausdday's fix with solid lights, pauses and drip tray, 'worked wonders'), productreview Keren J (stopped after 13 months and about 30 uses, paid repair offered, shown only as '10mo') and lemmy 27432770 (manual shot stops at preset volume, a reply about holding the button 3 seconds, an edit saying a factory reset fixed it).",
+    "Approximate dates are disclosed ('page shows only 2 years ago', 'date is approximate') instead of being invented.",
+    "Every card has a real keep-yours or buy-nothing path (empty commercialPath on cleaning-alert, 'Keep the pressurised basket is a valid answer', 'most readers need no purchase').",
+    "competitorGap names the pages that were opened and says when a source was only a snippet or failed (the Breville PDF returned binary, the BES450 URL returned 404).",
+    "Unreachable sources are listed in the last note, so a thin result can be told apart from a lack of demand.",
+    "The SGP repair-or-replace card mixes sites (YouTube + productreview.com.au) and turns the decision into a concrete rule (a part under about a third of replacement cost and DIY-able means repair)."
+  ],
+  "promptChanges": [
+    "Treat every signal on any `existing` card, including rejected and parked ones, as used. A comment from a video or thread an earlier card used may count only if it is from a different person and the note names the earlier card.",
+    "At most two posters from the same video comment section or thread count toward the two-signal minimum, and one video's comments count as one site.",
+    "When two or more `existing` ideas about the same product and symptom family were rejected recently, don't propose another card in that area unless at least two counting signals come from a site other than YouTube comments.",
+    "Before counting, group the signals by likely cause. Count only the largest group and mark the others as support only, or drop them.",
+    "A generic technique question ('grind or shot length?') or a question about a modification counts only if it matches the card's specific problem or decision. Otherwise it is support only.",
+    "[niche] coffeeforums.co.uk always redirects to an unreadable tollbit page, for www too: don't search or fetch it. Use CoffeeGeek forums, iFixit Answers and retailer Q&A (Whole Latte Love, Seattle Coffee Gear, Amazon) as the second site next to YouTube comments, OzBargain and CoffeeSnobs."
+  ]
+}

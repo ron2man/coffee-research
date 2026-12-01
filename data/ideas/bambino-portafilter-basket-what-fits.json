@@ -1,0 +1,46 @@
+{
+  "id": "bambino-portafilter-basket-what-fits",
+  "question": "Which aftermarket portafilters and baskets (bottomless, spouted, bigger-dose) actually fit my Bambino or Bambino Plus, and is one worth buying at all?",
+  "audience": "Owners of a Breville Bambino or Bambino Plus (sold as Sage in the UK) who use the stock 54mm portafilter and keep seeing bottomless portafilters in videos. Most are beginners and unsure what will fit.",
+  "market": "US",
+  "language": "en",
+  "pain": "Listings, reviews and even manufacturer support give conflicting answers on which 54mm portafilters and basket sizes fit the Bambino. Owners can't tell whether a bottomless portafilter fixes anything or only shows the problem.",
+  "decision": "Whether to buy a bottomless, spouted or hybrid 54mm portafilter or a larger basket for the Bambino, which fit to check before ordering, or whether to keep the stock portafilter and spend on puck prep (WDT, levelling tamper) instead.",
+  "contentType": "compatibility-check",
+  "demand": {
+    "kind": "qualitative",
+    "signals": [
+      {
+        "url": "https://www.youtube.com/watch?v=Lrjy6bFsQ18",
+        "date": "2026-05-13",
+        "note": "Comment on a Bambino how-to video. The viewer asks where to get a bottomless basket for the Bambino, saying they have been trying to get one but prices are high and reviews are all over the place."
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=QphuZdvKdvo",
+        "date": "2025-02-20",
+        "note": "Comment on a Bambino plus Encore ESP budget-setup video. A different viewer asks for a link to the bottomless portafilter used on the Bambino. It is short, but it is the viewer's own which-one-to-buy question."
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=LzdKRIaCXpY",
+        "date": "2025-09-20",
+        "note": "Supporting only (a related question, not a fit question): a Bambino Plus owner asks why they got only one portafilter and no spouted one, which shows owners are confused about what portafilter comes with which model."
+      },
+      {
+        "url": "https://coffeesnobs.com.au/forum/equipment/brewing-equipment-entry-level-sub-500/967932-breville-bambino-portafilter-upgrade",
+        "date": "2023-10-30",
+        "note": "Older: a poster wants a twin-spout portafilter upgrade for their parents' Bambino that is known to fit. Replies say 54mm Breville-line parts fit and that Pesado and Matow make 54mm portafilters that fit the Bambino. One reply doubts a basket upgrade makes much difference and suggests a levelling tamper. Both counting signals are YouTube comments. Coffeeforums.co.uk Bambino basket threads redirected to the tollbit subdomain and could not be read, and Reddit was not fetchable."
+      }
+    ]
+  },
+  "competitorGap": "In this run's search summaries, forum threads conflict: one Bambino Plus owner says Sage support first confirmed and then denied 54mm compatibility, and some sites say 18g and 20g baskets don't fit the Plus. I opened the CoffeeSnobs Bambino portafilter upgrade thread (2023). It confirms 54mm fit in general but says nothing on basket depth or dose, or on whether the purchase helps. A second CoffeeSnobs thread I opened (Bambino Plus, Oct 2023) shows an owner who bought a generic Amazon bottomless and got spraying, and the replies diagnose puck prep, not the portafilter. Retailer listings only say \"fits Breville 54mm\".",
+  "valueAdd": "A fit check: 54mm three-ear Breville-family mount, basket depth versus dose, and spouted versus bottomless versus hybrid. Add a decision rule for when a bottomless helps (diagnosing channeling) and when it doesn't (it fixes nothing by itself), with a clear keep-the-stock-portafilter path: spend on WDT and a levelling tamper first.",
+  "commercialPath": [
+    "54mm bottomless or hybrid portafilter",
+    "54mm precision basket",
+    "WDT tool",
+    "54mm levelling tamper"
+  ],
+  "overlapsWith": [
+    "best-grinder-for-bambino"
+  ]
+}

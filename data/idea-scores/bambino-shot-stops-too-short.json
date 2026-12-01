@@ -1,0 +1,28 @@
+{
+  "scores": {
+    "demandEvidence": {
+      "score": 1,
+      "reason": "The only signal (youtube.com/watch?v=Lrjy6bFsQ18, comment dated 2026-10-11) redirected to a Google captcha and couldn't be verified. The Home-Barista threads 'Bambino - Manual shot end too quickly?' (t99873) and 'Bambino Plus - shot size adjustment' (t93484) returned 403, so none count."
+    },
+    "competitorGap": {
+      "score": 2,
+      "reason": "The search for 'Bambino shot stops after a few seconds hold button reprogram' returned Breville's own 'how to adjust shot volume, duration and temperature' tutorials for the Bambino and Bambino Plus. It also returned Home-Barista's 'Pulling a manual shot on Breville Bambino' and a Tom's Guide reset article, so the settings fix already ranks."
+    },
+    "valueAddWithoutExperience": {
+      "score": 3,
+      "reason": "A diagnosis order (blank-shot test, factory reset, manual hold, then grind) separating settings from a too-fast puck from a fault is plausible without testing."
+    },
+    "evidenceFeasibility": {
+      "score": 2,
+      "reason": "The Breville en-us Bambino shot-volume tutorial returned 404 when I opened it. The reset sequence I found comes only from a third-party manual-quote page, and the sources disagree between Bambino and Plus procedures."
+    },
+    "commercialFit": {
+      "score": 3,
+      "reason": "The likely answer is 'buy nothing', which is honest, but there's little real buying decision beyond a possible repair."
+    },
+    "overlap": {
+      "score": 4,
+      "reason": "It doesn't duplicate the archived bambino-plus-cleaning-vs-descaling draft or any published post."
+    }
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "scores": {
+    "demandEvidence": {
+      "score": 2,
+      "reason": "I opened productreview.com.au/listings/breville-the-smart-grinder-pro-bcg820bss: Keren J (VIC, about 10 months ago, roughly 2026-01) says it stopped after 13 months and Breville offered a paid repair, as the card claims, and older reviews (about 4 years) report jams; that is one AU source, and the YouTube comments (7SGDqMTFK6E, 7aZ1RNlbAIE) don't render, so they are unverified."
+    },
+    "competitorGap": {
+      "score": 3,
+      "reason": "I searched 'Breville Smart Grinder Pro stopped grinding motor not turning repair or replace': iFixit's BCG800XL troubleshooting wiki covers worn impellers, stripped drive gears after a stone, and the fact that Breville doesn't sell parts, while RoastyCoffee covers hopper lock and clogs; nobody gives a repair-or-replace rule."
+    },
+    "valueAddWithoutExperience": {
+      "score": 3,
+      "reason": "A symptom tree with a cost rule adds something, but iFixit already supplies most of the diagnosis branches."
+    },
+    "evidenceFeasibility": {
+      "score": 3,
+      "reason": "The iFixit wiki I opened supports the impeller and gear branches, but it says Breville doesn't sell parts, so the 'cheap part' branch rests on third-party or 3D-printed parts and repair prices nobody publishes."
+    },
+    "commercialFit": {
+      "score": 4,
+      "reason": "A real repair-or-replace decision with an honest keep path (clearing a jam, warranty), and replacement grinders are a natural fit for focus-machine owners."
+    },
+    "overlap": {
+      "score": 4,
+      "reason": "It is distinct from smart-grinder-pro-too-coarse-at-finest-setting and the keep-or-upgrade card, with only light overlap on the replacement pointer to best-grinder-for-bambino."
+    }
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 1,
+  "id": "smart-grinder-pro-keep-or-upgrade",
+  "type": "new-post",
+  "niche": "coffee",
+  "status": "rejected",
+  "attempts": 0,
+  "revisions": 0,
+  "createdAt": "2026-11-29T20:11:50.642Z",
+  "updatedAt": "2026-11-29T21:07:51.371Z",
+  "artifacts": {
+    "idea": "data/ideas/smart-grinder-pro-keep-or-upgrade.json",
+    "idea-judge": "data/idea-scores/smart-grinder-pro-keep-or-upgrade.json"
+  },
+  "history": [
+    {
+      "at": "2026-11-29T20:11:50.642Z",
+      "from": null,
+      "to": "idea",
+      "by": "idea",
+      "reason": "generated"
+    },
+    {
+      "at": "2026-11-29T21:07:51.371Z",
+      "from": "idea",
+      "to": "rejected",
+      "by": "idea-judge",
+      "reason": "Demand rests on one OzBargain deal thread where most comments are would-be buyers or happy owners; the YouTube comment couldn't be read. Re-propose with a verified owner thread from r/espresso or coffeegeek asking 'is my SGP the bottleneck?'."
+    }
+  ]
+}

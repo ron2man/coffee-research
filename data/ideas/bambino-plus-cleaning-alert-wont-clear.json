@@ -1,0 +1,49 @@
+{
+  "id": "bambino-plus-cleaning-alert-wont-clear",
+  "question": "I ran the full cleaning cycle on my Bambino Plus, but the 1-cup and 2-cup lights come straight back on, or the next day, and sometimes it's stuck in cleaning mode until I unplug it. How do I make it clear?",
+  "audience": "Bambino Plus owners (Breville in the US, Sage in the UK) who have already run the cleaning cycle and still see the cleaning alert flashing, or who have a machine stuck in cleaning mode.",
+  "market": "US",
+  "language": "en",
+  "pain": "The cleaning alert keeps coming back or won't stop after a completed cycle, so the machine nags or refuses to work normally.",
+  "decision": "Rerun the cycle the right way (button sequence, letting the pauses finish, emptying the drip tray first), reset the machine, or take it to warranty service as a fault.",
+  "contentType": "troubleshooter-tool",
+  "demand": {
+    "kind": "qualitative",
+    "signals": [
+      {
+        "url": "https://www.youtube.com/watch?v=Zk4o3g9s82U",
+        "date": "2026-10-19",
+        "note": "Commenter on a Bambino Plus flashing-lights video: the cleaning alert comes back every day, after a backflush and one coffee. They say they have run full, uninterrupted cycles. They ask what to do."
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=Zk4o3g9s82U",
+        "date": "2026-07-28",
+        "note": "Another commenter on the same video: all the lights come on almost immediately after starting, leaving them with a portafilter full of cleaning solution. They ask what now."
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=Zk4o3g9s82U",
+        "date": "2025-10-22",
+        "note": "A third commenter on the same video: the machine does nothing but the cleaning flash and only stops when unplugged. Holding the 1-cup and steam buttons won't turn it off."
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=EMTRe6sg_0U",
+        "date": "2026-01-25",
+        "note": "Commenter on a 'Bambino Plus stuck in cleaning mode' video: their machine is stuck on two lights. They ask what to do."
+      },
+      {
+        "url": "https://www.ozbargain.com.au/node/518494",
+        "date": "2020-05-25",
+        "note": "Older: in this ozbargain thread, a reply by JaxSantiago says both buttons kept flashing after a cleaning cycle and a descale, and no water came out during the cycle. The original poster (ausdday) suggested pressing both buttons until they stay solid, starting with 1 or 2 cup, waiting through the long pauses, and emptying the drip tray first. JaxSantiago said that worked. Supporting evidence only. Every counting signal here is a YouTube comment. Coffee Forums UK threads on this (a 2026 'how to turn off Bambino Plus' answer page and a 'cleaning cycle design fault' thread) redirect to tollbit and couldn't be read. Home-Barista returns 403."
+      }
+    ]
+  },
+  "competitorGap": "New angle compared with the rejected lockout cards and the archived Bambino Plus cleaning-vs-descaling draft. Those cover what triggers the alert and how to run the cycle on your own schedule. This card is for a cycle that is done but won't clear, or a machine stuck in cleaning mode. I opened completehomebarista.com's Bambino Plus problems guide: for an indicator that won't clear after a completed cycle it only says to follow the manual and contact support. The ozbargain thread holds the practical recovery steps (solid lights before starting, long pauses that look like the end, drip-tray overflow cutting the cycle), but they are buried in a 2020 deal thread. The video comments show owners still stuck in 2025 and 2026.",
+  "valueAdd": "A recovery troubleshooter. Check which pattern is flashing: cleaning (1 and 2 cup) or descale. Find out how the last cycle ended: interrupted by the pauses, a full drip tray, or no water through the group. Then rerun the cycle in the exact sequence, or reset, or call it a warranty fault once a clean, complete cycle still doesn't clear it. Nothing needs buying except, at most, the cleaning tablets the owner already uses.",
+  "commercialPath": [],
+  "overlapsWith": [
+    "bambino-plus-cleaning-vs-descaling",
+    "bambino-plus-forced-cleaning-cycle-lockout",
+    "bambino-plus-cleaning-cycle-plan-around-lockout",
+    "bambino-little-or-no-water-through-coffee"
+  ]
+}

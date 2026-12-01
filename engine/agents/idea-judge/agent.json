@@ -18,6 +18,7 @@
   "inputArtifacts": [
     "idea"
   ],
+  "collectedEvidence": true,
   "artifactDir": "data/idea-scores",
   "runner": {
     "type": "claude",

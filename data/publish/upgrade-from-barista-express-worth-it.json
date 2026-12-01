@@ -1,7 +1,7 @@
 {
   "itemId": "upgrade-from-barista-express-worth-it",
   "slug": "upgrade-from-barista-express-worth-it",
-  "status": "open",
+  "status": "merged",
   "branch": "publish/upgrade-from-barista-express-worth-it",
   "sha": "cbc9b20c30b377783874b6fefccda82c4434c765",
   "prUrl": "https://github.com/ron2man/coffee-research/pull/20",

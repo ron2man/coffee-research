@@ -21,16 +21,22 @@ import { categoryIds } from '../state/niche.mjs';
 import { loadCardsSync, validateCard } from '../state/knowledge.mjs';
 import { runChecks } from '../feedback/checks.mjs';
 import { addFeedback, openFeedback, readReviewState } from '../feedback/store.mjs';
-import { applyAssist, assistCandidates, buildAssistInput, checkAssistArtifact } from './assist.mjs';
+import { applyAssist, assistCandidates, buildAssistInput, checkAssistArtifact, declineAfterFailures, previousFailuresField } from './assist.mjs';
 import { listTools } from '../state/tools.mjs';
 import { libraryCatalog } from '../library/library.mjs';
 import { catalogListing, syncCatalog } from '../catalog/catalog.mjs';
 import { processPublishQueue, syncPublished } from '../publish/publish.mjs';
 import { autoPullRequests } from '../publish/autopr.mjs';
-import { autocomplete, collectDemand, demandUsage } from '../demand/collect.mjs';
+import { mergeOperatorPullRequests } from '../publish/operator-prs.mjs';
+import { autocomplete, collectDemand, demandUsage, reusableDemand } from '../demand/collect.mjs';
+import { collectedEvidence, collectedIndex } from '../demand/evidence.mjs';
 import { initialFocus, readFocus, reviewDue, reviewFocus, withFocus, writeFocus } from '../focus/focus.mjs';
 import { writeDailyDigests } from '../report/report.mjs';
+import { writeTrafficSnapshots } from '../report/traffic.mjs';
+import { writeIndexSnapshot } from '../report/indexing.mjs';
 import { machineIdentity, schedulerCheck, withScheduler } from './host.mjs';
+import { autoApplyProposals } from '../feedback/auto.mjs';
+import { autoResume } from '../state/auto-resume.mjs';
 import { applyReview, applyTune, buildReviewInput, buildTuneInput, checkTuneArtifact, reviewCandidates, tuneCandidates } from '../feedback/loop.mjs';
 import { newItem, transition } from '../state/machine.mjs';
 import { defaultNicheId, loadNiche, repoRoot } from '../state/niche.mjs';
@@ -189,10 +195,16 @@ function buildInput(root, niche, agent, chosenItems, allItems) {
       tools: new Set(listTools(root).map((tool) => tool.id)),
     });
   };
+  // What the demand collector already read for each card's signals (engine/demand/evidence.mjs).
+  const index = agent.collectedEvidence ? collectedIndex(root) : null;
+  const evidence = (artifacts) => {
+    const signals = Object.values(artifacts).flatMap((a) => a?.demand?.signals ?? []);
+    return index && signals.length ? { collectedEvidence: collectedEvidence(index, signals) } : {};
+  };
   const entries = chosenItems.map((item) => {
     const artifacts = loadArtifacts(root, item, agent.inputArtifacts);
     const automatedChecks = recheck(item, artifacts);
-    return { item, artifacts, humanNotes: notes(item), ...(automatedChecks ? { automatedChecks } : {}) };
+    return { item, artifacts, humanNotes: notes(item), ...previousFailuresField(item, agent.name), ...evidence(artifacts), ...(automatedChecks ? { automatedChecks } : {}) };
   });
   const today = new Date().toISOString().slice(0, 10);
   const existingContent = contentIndex(root);
@@ -373,6 +385,20 @@ function recordFailure(root, agent, chosenItems, error, meta, maxAttempts, writt
   }
   return chosenItems.map((original) => {
     let item = { ...original, attempts: original.attempts + 1, lastError: error.message, updatedAt: new Date().toISOString() };
+    if (agent.mode === 'assist' && item.attempts >= maxAttempts) {
+      // Assist agents never block an item: decline the tools and let the item move on.
+      const declined = declineAfterFailures({ root, agentName: agent.name, item, error: error.message, attempts: item.attempts });
+      const { lastError, ...rest } = declined.item;
+      item = { ...rest, attempts: 0 };
+      saveItem(root, item);
+      written.push(declined.path, itemPath(item));
+      written.push(addFeedback(root, {
+        agent: agent.name, source: 'check', itemIds: [item.id],
+        findings: [{ severity: 'major', problem: `${item.id}: declined ${declined.declined.join(', ') || 'its tools'} after ${maxAttempts} failed attempts: ${error.message.slice(0, 600)}`, evidence: 'deterministic check (run rejected)', suggestion: 'Fix in the prompt so the agent stops producing this.' }],
+      }));
+      appendRun(root, { ...meta, itemId: item.id, status: 'failed', error: error.message, attempts: maxAttempts, outcome: 'declined', declined: declined.declined });
+      return { id: item.id, attempts: maxAttempts, blocked: false, declined: declined.declined };
+    }
     const blocked = item.attempts >= maxAttempts;
     if (blocked) {
       item = transition(item, 'blocked', { by: 'scheduler', reason: `${agent.name} failed ${item.attempts} times: ${error.message}` });
@@ -392,7 +418,7 @@ function recordFailure(root, agent, chosenItems, error, meta, maxAttempts, writt
  * Run one tick. `runner` overrides per-agent runners (tests and simulation).
  * Returns a summary; throws only for store/config problems, never for agent failures.
  */
-export async function tick({ root = repoRoot, runner, now = new Date(), nicheId, agents = loadAgents(), dryRun = false, maxAttempts = MAX_ATTEMPTS, lock = true, ignoreSchedule = false, demandCollector, catalogSync, focusReview, dailyDigests, maxRunsPerDay = Number(process.env.TICK_MAX_RUNS_PER_DAY ?? 12) } = {}) {
+export async function tick({ root = repoRoot, runner, now = new Date(), nicheId, agents = loadAgents(), dryRun = false, maxAttempts = MAX_ATTEMPTS, lock = true, ignoreSchedule = false, demandCollector, catalogSync, focusReview, dailyDigests, trafficSnapshots, indexSnapshots, proposalApplier, maxRunsPerDay = Number(process.env.TICK_MAX_RUNS_PER_DAY ?? 12) } = {}) {
   if (lock && !dryRun) {
     let release;
     try {
@@ -402,7 +428,7 @@ export async function tick({ root = repoRoot, runner, now = new Date(), nicheId,
       throw error;
     }
     try {
-      return await tick({ root, runner, now, nicheId, agents, dryRun, maxAttempts, lock: false, ignoreSchedule, demandCollector, catalogSync, focusReview, dailyDigests, maxRunsPerDay });
+      return await tick({ root, runner, now, nicheId, agents, dryRun, maxAttempts, lock: false, ignoreSchedule, demandCollector, catalogSync, focusReview, dailyDigests, trafficSnapshots, indexSnapshots, proposalApplier, maxRunsPerDay });
     } finally {
       release();
     }
@@ -422,11 +448,52 @@ export async function tick({ root = repoRoot, runner, now = new Date(), nicheId,
     ({ items } = loadItems(root));
     for (const path of publishedFiles) appendRun(root, { workflow: 'publish-sync', agent: null, itemId: path.split('/').pop().replace('.json', ''), status: 'completed', outcome: 'published', to: 'published' });
   }
+  // Blocked items get one automatic retry after a cooling-off period (engine/state/auto-resume.mjs).
+  const resumedFiles = [];
+  if (!dryRun) {
+    const resumed = autoResume(root, items, { now });
+    if (resumed.resumed.length) {
+      resumedFiles.push(...resumed.written);
+      for (const id of resumed.resumed) appendRun(root, { workflow: 'auto-resume', agent: null, itemId: id, status: 'completed', outcome: 'resumed', from: 'blocked' });
+      ({ items } = loadItems(root));
+    }
+  }
   // Focus: the products ideas start from. A deterministic review (weekly, or sooner when the idea
   // queue is empty) retires covered products and adds the best candidate (engine/focus/focus.mjs).
   // Upkeep files committed with this tick: daily run digests (engine/report/report.mjs), focus state.
   const digester = dailyDigests === undefined ? (runner ? null : writeDailyDigests) : dailyDigests;
-  const focusFiles = !dryRun && digester ? digester(root, { now }) : [];
+  const focusFiles = [...resumedFiles, ...(!dryRun && digester ? digester(root, { now }) : [])];
+  // Readers: GA4 and Search Console for the day three days ago (engine/report/traffic.mjs).
+  const traffic = trafficSnapshots === undefined ? (runner ? null : writeTrafficSnapshots) : trafficSnapshots;
+  if (!dryRun && traffic) {
+    try {
+      focusFiles.push(...(await traffic(root, niche, { now })));
+    } catch (error) {
+      appendRun(root, { workflow: 'traffic', agent: null, itemId: null, status: 'failed', error: error.message });
+    }
+  }
+  // Is Google indexing the guides? A weekly URL inspection (engine/report/indexing.mjs).
+  const inspector = indexSnapshots === undefined ? (runner ? null : writeIndexSnapshot) : indexSnapshots;
+  if (!dryRun && inspector) {
+    try {
+      focusFiles.push(...(await inspector(root, niche, { now })));
+    } catch (error) {
+      appendRun(root, { workflow: 'index-status', agent: null, itemId: null, status: 'failed', error: error.message });
+    }
+  }
+  // Prompt proposals nobody vetoed within the window apply themselves (engine/feedback/auto.mjs).
+  const applier = proposalApplier === undefined ? (runner ? null : autoApplyProposals) : proposalApplier;
+  let promptEvents = [];
+  if (!dryRun && applier) {
+    try {
+      const applied = applier(root, { now });
+      focusFiles.push(...applied.written);
+      promptEvents = applied.events;
+      for (const event of applied.events) appendRun(root, { workflow: 'prompt-auto-apply', agent: null, itemId: null, status: event.outcome === 'applied' ? 'completed' : 'failed', proposal: event.id, outcome: event.outcome, ...(event.reason ? { error: event.reason } : {}) });
+    } catch (error) {
+      appendRun(root, { workflow: 'prompt-auto-apply', agent: null, itemId: null, status: 'failed', error: error.message });
+    }
+  }
   const digests = focusFiles.length;
   let focusChange = null;
   let focusState = niche.focus ? readFocus(root) ?? initialFocus(niche, now) : null;
@@ -448,7 +515,7 @@ export async function tick({ root = repoRoot, runner, now = new Date(), nicheId,
     }
   }
   niche = withFocus(niche, focusState);
-  const focusNote = { ...(focusChange ? { focus: { added: focusChange.added, removed: focusChange.removed.map((r) => r.productId), trigger: focusChange.trigger } } : {}), ...(digests ? { digests } : {}) };
+  const focusNote = { ...(resumedFiles.length ? { resumed: resumedFiles.map((p) => p.split('/').pop().replace('.json', '')) } : {}), ...(promptEvents.length ? { prompts: promptEvents } : {}), ...(focusChange ? { focus: { added: focusChange.added, removed: focusChange.removed.map((r) => r.productId), trigger: focusChange.trigger } } : {}), ...(digests ? { digests } : {}) };
   const critic = agents.find((agent) => agent.mode === 'review');
   const tuner = agents.find((agent) => agent.mode === 'tune');
   const loop = {
@@ -479,11 +546,19 @@ export async function tick({ root = repoRoot, runner, now = new Date(), nicheId,
   const collector = demandCollector === undefined ? (runner ? null : collectDemand) : demandCollector;
   let demandSignals = null;
   if (agent.acceptsSeeds && collector) {
-    const { cards } = loadCardsSync(join(root, 'knowledge'), categoryIds(niche));
-    demandSignals = await collector(niche, { cards, seeds: openSeeds(root), usage: demandUsage(root) });
-    const path = `data/demand/${new Date().toISOString().replace(/[:.]/g, '-')}.json`;
-    writeJsonAtomic(join(root, path), demandSignals);
-    written.push(path);
+    // Once a day: a later run the same day reuses that collection (no search budget spent) unless
+    // the focus or the open seeds changed since.
+    const reuse = reusableDemand(root, niche, { seeds: openSeeds(root), today: now.toISOString().slice(0, 10) });
+    if (reuse) {
+      demandSignals = reuse.data;
+      summary.demandReused = reuse.path;
+    } else {
+      const { cards } = loadCardsSync(join(root, 'knowledge'), categoryIds(niche));
+      demandSignals = await collector(niche, { cards, seeds: openSeeds(root), usage: demandUsage(root) });
+      const path = `data/demand/${new Date().toISOString().replace(/[:.]/g, '-')}.json`;
+      writeJsonAtomic(join(root, path), demandSignals);
+      written.push(path);
+    }
   }
 
   const started = Date.now();
@@ -655,8 +730,9 @@ if (process.argv[1] && resolve(process.argv[1]) === fileURLToPath(import.meta.ur
         const auto = autoPullRequests(root, loadItems(root).items, { policy });
         const queued = processPublishQueue(root);
         const pr = autoPullRequests(root, loadItems(root).items, { policy }); // a PR for what was just pushed
+        const operator = mergeOperatorPullRequests(root); // the operations agent's PRs (docs/operator.md)
         const more = [...new Set([...auto.written, ...queued, ...pr.written])];
-        if (auto.events.length || pr.events.length) result.publishing = [...auto.events, ...pr.events];
+        if (auto.events.length || pr.events.length || operator.events.length) result.publishing = [...auto.events, ...pr.events, ...operator.events];
         if (more.length) result.changedFiles = [...(result.changedFiles ?? []), ...more];
       }
       if (freshness?.behind > 0) result.warning = `checkout is ${freshness.behind} commit(s) behind the remote; a real tick here would refuse to run`;

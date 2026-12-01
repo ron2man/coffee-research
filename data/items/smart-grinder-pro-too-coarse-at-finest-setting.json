@@ -1,0 +1,62 @@
+{
+  "schemaVersion": 1,
+  "id": "smart-grinder-pro-too-coarse-at-finest-setting",
+  "type": "new-post",
+  "niche": "coffee",
+  "status": "briefed",
+  "attempts": 0,
+  "revisions": 0,
+  "createdAt": "2026-11-28T20:34:50.096Z",
+  "updatedAt": "2026-12-01T09:06:30.413Z",
+  "artifacts": {
+    "idea": "data/ideas/smart-grinder-pro-too-coarse-at-finest-setting.json",
+    "idea-judge": "data/idea-scores/smart-grinder-pro-too-coarse-at-finest-setting.json",
+    "research": "data/research/smart-grinder-pro-too-coarse-at-finest-setting.json",
+    "angle": "data/briefs/smart-grinder-pro-too-coarse-at-finest-setting.json",
+    "toolsmith": "data/tools/smart-grinder-pro-too-coarse-at-finest-setting.json"
+  },
+  "history": [
+    {
+      "at": "2026-11-28T20:34:50.096Z",
+      "from": null,
+      "to": "idea",
+      "by": "idea",
+      "reason": "generated"
+    },
+    {
+      "at": "2026-11-28T21:07:03.732Z",
+      "from": "idea",
+      "to": "idea_approved",
+      "by": "idea-judge",
+      "reason": "This is a focus-cluster grinder with a verified, specific owner problem, and a diagnosis order (beans and basket, then the upper burr, then wear, then replace) beats the scattered forum answers. Demand is only one independent source, all on CoffeeSnobs in AU, so research should find a US or UK signal and treat the claims about the upper burr's settings and default as unconfirmed until it reads the manual."
+    },
+    {
+      "at": "2026-11-28T22:10:36.166Z",
+      "from": "idea_approved",
+      "to": "researched",
+      "by": "research",
+      "reason": "The diagnosis order can be built from supported claims. Breville's manuals give the espresso range (1–30), the starting point (12), the single-wall-basket rule, the dual-wall start at 30, the upper-burr procedure (one number at a time) and the advice on burr cleaning. A professional review, an editorial guide and an owner report agree that the upper burr has 10 positions and that lower numbers grind finer. One owner fixed the exact problem by moving it from 6 to 4. The factory default is recorded as disputed: the manual says 6 and CoffeeGeek says 5. The writer should tell readers to note their own position before moving it, not assume a number. Gaps are recorded as unknown claims: signs of burr wear, burr rub at the finest positions, and US/UK burr-kit part numbers and prices. Because of these, the 'replace the burrs or the grinder' step has to be a decision rule without numbers. The idea judge asked for a US or UK demand signal, and none could be fetched. Reddit is blocked, Home-Barista returns 403 and CoffeeForums UK redirects."
+    },
+    {
+      "at": "2026-11-28T23:07:03.225Z",
+      "from": "researched",
+      "to": "briefed",
+      "by": "angle",
+      "reason": "There is a clear, supported contribution here. No competitor turns the Smart Grinder Pro's \"still fast at the finest setting\" problem into a diagnosis order with a stopping point. Roasty and CoffeeGeek explain the upper burr but disagree on the default position. Neither covers pressurised baskets, bean age or cleaning. Seattle Coffee Gear covers only cleaning and dial steps, and Breville's page is a one-line video landing page. The research supports every free step: beans, basket, cleaning, the tight dial and the upper burr one number at a time. It also supports a replacement path from a professional review and existing grinder cards. Burr wear and burr contact are unknown, so they become a decision rule and a caution, not numbers. I couldn't read the Tom's Guide article past its navigation, so the third competitor reviewed is Seattle Coffee Gear's product guide."
+    },
+    {
+      "at": "2026-11-29T01:07:18.701Z",
+      "from": "briefed",
+      "to": "blocked",
+      "by": "scheduler",
+      "reason": "toolsmith failed 2 times: tool smart-grinder-pro-too-coarse-troubleshooter: names the US market (\"US\": \"…ket hides grind problems; the US manual even says to start at…\"); tools are shown in every market; names the GB market (\"UK\": \"…re hard to find in the US and UK, and this grinder clumps for…\"); tools are shown in every market"
+    },
+    {
+      "at": "2026-12-01T06:46:31.606Z",
+      "from": "blocked",
+      "to": "briefed",
+      "by": "human:claude (for ron)",
+      "reason": "Toolsmith now gets the length limits up front and declines a tool instead of blocking the item after 2 failed attempts."
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "scores": {
+    "demandEvidence": {
+      "score": 3,
+      "reason": "I verified ozbargain.com.au/node/967280 (2026-07-10): mad__llama mentions the lockout after about 200 shots, Grinner76 had to google the flashing lights, and BAHBQ says a 2020 unit could dismiss it. I also verified node/972664 (2026-08-26/28): phoir says the clean can't be cancelled, and wombok2 says on a 2025 unit no trick or power cycle works. Both are recent but count as one AU source, and the card's 'four separate threads' are still OzBargain."
+    },
+    "competitorGap": {
+      "score": 3,
+      "reason": "My search ('Bambino Plus forced cleaning cycle lockout flashing lights') brought up Breville's own cleaning-cycle page, coffeeblog.co.uk's backflushing guide and an OzBargain thread. Together they cover the light pattern, the 200-extraction trigger (manual snippet) and a steam-button skip; the gap left is the newer units' no-skip behaviour and the drip-tray spill."
+    },
+    "valueAddWithoutExperience": {
+      "score": 3,
+      "reason": "A run-it-early routine and an explanation of which units can skip the alert would help, but most of it repeats the manual's 200-shot alert and cycle steps."
+    },
+    "evidenceFeasibility": {
+      "score": 3,
+      "reason": "I opened breville.com/en-us/my-products/producthub/bep501/cleaning-guides/how-to-perform-a-cleaning-cycle: it is readable and confirms the alternating 1-Cup/2-Cup alert, but it gives no shot count, no skip rule and no cycle steps in text. Whether newer units can skip the alert rests on owner reports."
+    },
+    "commercialFit": {
+      "score": 2,
+      "reason": "Mostly informational; cleaning tablets are the only purchase, and 'choose a different machine next time' is a weak buying decision."
+    },
+    "overlap": {
+      "score": 3,
+      "reason": "It partly overlaps the archived bambino-plus-cleaning-vs-descaling draft (what the lights mean) and re-proposes the rejected forced-cleaning-lockout card."
+    }
+  }
+}

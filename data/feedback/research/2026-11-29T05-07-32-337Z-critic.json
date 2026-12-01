@@ -1,0 +1,107 @@
+{
+  "id": "2026-11-29T05-07-32-337Z-critic",
+  "agent": "research",
+  "source": "critic",
+  "at": "2026-11-29T05:07:32.337Z",
+  "itemIds": [
+    "barista-express-pro-sour-bitter-what-to-change-first",
+    "barista-pro-stops-after-seconds-three-beeps",
+    "smart-grinder-pro-too-coarse-at-finest-setting"
+  ],
+  "findings": [
+    {
+      "severity": "major",
+      "itemIds": [
+        "barista-express-pro-sour-bitter-what-to-change-first"
+      ],
+      "problem": "None of the three competitor entries was opened, yet each one criticises what the page gets wrong. The previous critic review raised exactly this, and the prompt still doesn't forbid it, so it happened again.",
+      "evidence": "completehomebarista.com: 'Assessed from the search result and the idea card; the full page was not fetched this run.' fluentincoffee.com: 'Not fetched in full.' home-barista.com t73646: 'Assessed from the search result only.' The other two items did fetch their competitors (e.g. the roastycoffee entry quotes the page and its update date).",
+      "suggestion": "Fetch every competitor in full before saying what it gets wrong. If a page can't be fetched, take the next result. If no readable page is left, list fewer than three and say so in unknowns. Never criticise a page you haven't opened."
+    },
+    {
+      "severity": "minor",
+      "itemIds": [
+        "barista-pro-stops-after-seconds-three-beeps",
+        "smart-grinder-pro-too-coarse-at-finest-setting"
+      ],
+      "problem": "Source types still overstate the evidence. A repair shop's blog post and an editorial settings guide are both typed professional-test, though neither describes a test. The agent's own notes admit the mismatch. This repeats an open finding.",
+      "evidence": "hcmr-stopping-at-5-seconds is typed 'professional-test', and its note says: 'This is a repairer's opinion, not a test... The source type is professional-test for want of a better category.' roasty-sgp-settings is typed 'professional-test', and its note says: 'Roasty Coffee is an editorial guide, not a lab test.'",
+      "suggestion": "Use professional-test only when the page describes a test or measurement. Retailers and repair shops are merchant. Editorial guides and repairer opinions take the closest lower tier, and if the schema has no good fit, record a schema gap in unknowns instead of promoting the source."
+    },
+    {
+      "severity": "minor",
+      "itemIds": [
+        "barista-express-pro-sour-bitter-what-to-change-first",
+        "barista-pro-stops-after-seconds-three-beeps"
+      ],
+      "problem": "Unconfirmed GB SKUs are still on the cards after an open finding on them. The Barista Pro GB variant is still 'SES878', even though sageappliances.com serves the product at /BES878. The Smart Grinder Pro GB SKU 'BCG820BSSUK' has no market page cited for it.",
+      "evidence": "barista-pro.md variants: {\"id\":\"ses878-gb\",\"sku\":\"SES878\"}. The sage-uk-bes878 source URL is .../en-gb/product/BES878. breville-smart-grinder-pro.md: {\"id\":\"bcg820-gb\",\"sku\":\"BCG820BSSUK\"}, and none of its evidence quotes that SKU.",
+      "suggestion": "When a card is touched, check each variant's sku against that market's manufacturer page. Leave out any SKU that can't be confirmed and note the gap in unknowns. Don't guess a prefix."
+    },
+    {
+      "severity": "minor",
+      "itemIds": [
+        "barista-pro-stops-after-seconds-three-beeps"
+      ],
+      "problem": "One owner report is a little overstated. The card says the 2024 owner reported that all three functions stop and beep three times. In the thread, that owner says steaming stops without beeping. A writer building a symptom checklist could repeat the error.",
+      "evidence": "Card owner-reports-three-beep-cutout: 'A third (22 Apr 2024)... said all three functions run \"a few seconds, then stops and beeps 3 times\"'. Fetched CoffeeSnobs thread, garryk 22 Apr 2024: water and shots stop with 3 beeps, steaming stops without beeping.",
+      "suggestion": "When several owners' reports go into one claim, keep each owner's symptom exactly as they wrote it, including differences such as 'no beep on steam'. Those differences often matter for diagnosis."
+    },
+    {
+      "severity": "minor",
+      "itemIds": [
+        "barista-pro-stops-after-seconds-three-beeps"
+      ],
+      "problem": "One learned entry turns an unverified source into advice. The booklet's 5-minute filter soak is a setup step. The idea that a dry filter causes cut-outs comes only from search snippets of Breville's support article, which could not be read, yet learned calls it a plausible free check.",
+      "evidence": "learned: 'A dry, new or refitted filter is therefore a plausible free check after a filter change. (barista-pro/water-filter-soak-5-min)'. The claim's own note says: 'The booklet doesn't link a dry or clogged filter to cut-outs. That link appears only in search summaries...'",
+      "suggestion": "A learned entry may only state what its cited claim supports. Put inferences that rest on unread sources in unknowns, worded as a hypothesis."
+    },
+    {
+      "severity": "minor",
+      "itemIds": [
+        "barista-express-pro-sour-bitter-what-to-change-first"
+      ],
+      "problem": "A manufacturer figure is credited to owners. The 8–12 s flow-start window comes from Breville's own Extraction Guide, not from owners.",
+      "evidence": "learned: 'Owners diagnose with the LCD shot clock... 8–12 s is right, under 7 s means under-extracted' (barista-pro/extraction-guide-fast-shot, a manufacturer claim).",
+      "suggestion": "In learned, credit each figure to the source type of the claim it cites: manufacturer, test or owner."
+    },
+    {
+      "severity": "minor",
+      "itemIds": [
+        "smart-grinder-pro-too-coarse-at-finest-setting"
+      ],
+      "problem": "Searches were wasted on sites that are known to be blocked. 2 of the 8 queries named reddit, and the Reddit domain is refused at the search API. Home-Barista returned 403 again. As a result, the idea judge's request for a US or UK demand signal is still open.",
+      "evidence": "recentRuns searches include 'reddit Smart Grinder Pro finest setting...' and '\"smart grinder pro\" \"upper burr\" reddit...'. Failures: 'domains are not accessible to our user agent: [reddit.com]', and home-barista t100280 returned 403.",
+      "suggestion": "Don't put blocked domains in queries. For US and UK owner signals, try forums and support pages that load (the CoffeeGeek forums, Whole Latte Love and Seattle Coffee Gear Q&A, Amazon or retailer reviews). Record any domain that stays blocked in unknowns."
+    },
+    {
+      "severity": "minor",
+      "itemIds": [],
+      "problem": "Some of the open feedback can now be closed. The output-size and timeout warning from 2026-11-26 no longer applies to this batch: all three runs returned, the latest used 15 fetches, and the beeps run rewrote only the one card it changed. The finding that the agent never names a market's variant for scoping is also handled better now: the Smart Grinder Pro run cites the UK B22 manual next to the US one, and the sour/bitter run lists the GB gap in unknowns.",
+      "evidence": "recentRuns 2026-11-28: status 'returned', 15 fetches, error null. Beeps item cardChanges has only barista-pro.md. Smart Grinder claims cite the sage-uk-manual-b22 pages.",
+      "suggestion": "The tuner can close the output-size finding and the 'only changed cards' and 'budget' prompt changes once they are in the prompt. Keep the competitor-fetch, source-type and SKU findings open."
+    }
+  ],
+  "addressedBy": null,
+  "summary": "This is a strong batch. All three spot-checked sources (CoffeeGeek's Smart Grinder Pro review, the Home Coffee Machine Repairs flow-meter article and the CoffeeSnobs 3-beeps thread) say what the cards claim. The factory-default dispute and the unreadable Breville support article are both recorded honestly, and no run went over its budget. The main fix: the sour/bitter run judged all three competitors from search snippets without opening them, which the last critic review already flagged. Smaller repeat problems: retailer and editorial pages are still typed professional-test, and the unconfirmed SES878 SKU is still on the card.",
+  "keep": [
+    "Disputes are recorded with every source and a practical rule for the writer: the upper-burr default, '6' per the manual against '5' per CoffeeGeek (verified on the live page), with advice to note your own position first.",
+    "Unreadable sources are handled honestly. The Breville support article that renders client-side becomes an unknown claim with 'don't cite it until a human reads the page', and its locators say 'Not read: HTTP 403'.",
+    "Internal inconsistencies in the manufacturer's own documents are surfaced (the Express booklet's 4–7 s versus 8–12 s flow start, and 'bitter' used for both failure modes), which makes a genuinely useful angle for the post.",
+    "The diagnosis is ordered free checks first (tank, descale, reset, basket, beans, cleaning), with warranty and replacement only after that, which keeps the keep-what-you-have path.",
+    "Owner and repairer evidence is labelled as opinion, with dates, usernames and market (AUD, Australia or Hong Kong). The flow-meter article and the CoffeeSnobs thread match the cards.",
+    "The run stopped within budget and returned output instead of timing out.",
+    "The reason fields say exactly what a human could supply: a read of the support article, a repair quote, and the warranty length."
+  ],
+  "promptChanges": [
+    "Never describe what a competitor page says or gets wrong unless you fetched it in full this run. If a top result can't be read, use the next one. If fewer than three readable pages are left, list fewer and note it in unknowns.",
+    "Each learned entry may state only what its cited claims support. Put inferences that rest on unread or snippet-only sources in unknowns, phrased as a hypothesis to check.",
+    "When several owners' reports go into one claim, keep each owner's symptoms exactly as reported, including where they differ.",
+    "In learned, credit each figure to the source type of the claim it cites (manufacturer, test, owner). Don't credit a manufacturer figure to owners.",
+    "Source type follows the publisher and the content: professional-test only when the page describes a test or measurement. Retailers and repair shops are merchant. If nothing fits, use the lower tier and note the gap; don't promote the source.",
+    "When you touch a card, confirm each variant sku against that market's manufacturer page. Remove or leave out any sku you can't confirm, and note it in unknowns.",
+    "Don't name domains the tools block (they show up in failed searches or fetches) in search queries. Look for the same signal on sites that load, and record persistent blocks in unknowns.",
+    "[niche] reddit.com is refused at search and home-barista.com returns 403. For US owner signals, try the CoffeeGeek forums, Seattle Coffee Gear and Whole Latte Love product Q&A. For the UK, coffeeforums.co.uk redirects to tollbit, so try Sage UK support pages and UK retailer reviews.",
+    "[niche] Sage UK product pages use the BES model number (/en-gb/product/BES878). Don't record SES SKUs unless a Sage page prints them."
+  ]
+}

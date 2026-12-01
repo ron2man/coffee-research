@@ -1,0 +1,239 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-11-30",
+  "ticks": 24,
+  "agents": {
+    "toolsmith": {
+      "runs": 2,
+      "failed": 2,
+      "minutes": 1.5,
+      "costUsd": 0.7
+    },
+    "critic": {
+      "runs": 3,
+      "failed": 0,
+      "minutes": 3,
+      "costUsd": 0.98
+    },
+    "idea": {
+      "runs": 5,
+      "failed": 0,
+      "minutes": 15.3,
+      "costUsd": 6.06
+    },
+    "idea-judge": {
+      "runs": 5,
+      "failed": 0,
+      "minutes": 6.5,
+      "costUsd": 3.6
+    },
+    "tuner": {
+      "runs": 2,
+      "failed": 0,
+      "minutes": 1.5,
+      "costUsd": 0.51
+    }
+  },
+  "failures": [
+    {
+      "at": "2026-11-30T00:06:39.934Z",
+      "workflow": "agent:toolsmith",
+      "agent": "toolsmith",
+      "itemId": "bambino-plus-ageing-steam-failing-repair-or-replace",
+      "error": "tool bambino-plus-auto-steam-repair-or-replace: /results/service-quote/text must NOT have more than 400 characters"
+    },
+    {
+      "at": "2026-11-30T01:06:30.667Z",
+      "workflow": "agent:toolsmith",
+      "agent": "toolsmith",
+      "itemId": "bambino-plus-ageing-steam-failing-repair-or-replace",
+      "error": "tool bambino-plus-auto-steam-repair-or-replace: /questions/1/text must NOT have more than 140 characters"
+    }
+  ],
+  "runnerUnavailable": 0,
+  "transitions": [
+    {
+      "itemId": null,
+      "from": "a6cfc1021dbb13ba386998aac5d3d108207b7a71",
+      "to": "d475c49cd65f9dab6e47fe5e8c8b9390bb6d2e43",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": "bambino-plus-ageing-steam-failing-repair-or-replace",
+      "from": "briefed",
+      "to": "blocked",
+      "by": "toolsmith"
+    },
+    {
+      "itemId": null,
+      "from": "d475c49cd65f9dab6e47fe5e8c8b9390bb6d2e43",
+      "to": "49ef3d614fac22110df6c02e7b0205dc4dd99f22",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": null,
+      "from": "49ef3d614fac22110df6c02e7b0205dc4dd99f22",
+      "to": "df551c23f6f70faf93851aceb3e895eb123da870",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": "bambino-little-or-no-water-through-coffee",
+      "from": null,
+      "to": "idea",
+      "by": "idea"
+    },
+    {
+      "itemId": "bambino-plus-cleaning-alert-wont-clear",
+      "from": null,
+      "to": "idea",
+      "by": "idea"
+    },
+    {
+      "itemId": "smart-grinder-pro-stopped-grinding-repair-or-replace",
+      "from": null,
+      "to": "idea",
+      "by": "idea"
+    },
+    {
+      "itemId": null,
+      "from": "df551c23f6f70faf93851aceb3e895eb123da870",
+      "to": "c6a1582bd7afbe5791abc0713bd43febf82eb54d",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": "bambino-little-or-no-water-through-coffee",
+      "from": "idea",
+      "to": "rejected",
+      "by": "idea-judge"
+    },
+    {
+      "itemId": "bambino-plus-cleaning-alert-wont-clear",
+      "from": "idea",
+      "to": "rejected",
+      "by": "idea-judge"
+    },
+    {
+      "itemId": "smart-grinder-pro-stopped-grinding-repair-or-replace",
+      "from": "idea",
+      "to": "rejected",
+      "by": "idea-judge"
+    },
+    {
+      "itemId": null,
+      "from": "c6a1582bd7afbe5791abc0713bd43febf82eb54d",
+      "to": "d90be4ff2136562de9f1ed9d525daa3506ad40da",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": null,
+      "from": "d90be4ff2136562de9f1ed9d525daa3506ad40da",
+      "to": "a10745f280bb6b60cb4a139da107cdfbb49f1746",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": null,
+      "from": "a10745f280bb6b60cb4a139da107cdfbb49f1746",
+      "to": "97b9841770b6554ed77552d745ff805dd308c110",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": null,
+      "from": "97b9841770b6554ed77552d745ff805dd308c110",
+      "to": "32cabd1fe4d0ad2eb8b7b6f6c3f41230a77d9c70",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": null,
+      "from": "32cabd1fe4d0ad2eb8b7b6f6c3f41230a77d9c70",
+      "to": "0554c1d0dd3632a9fa716c7a58bfba644a563e9b",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": null,
+      "from": "0554c1d0dd3632a9fa716c7a58bfba644a563e9b",
+      "to": "dd732e36e62d4460d29ccf96c40b3250a146dd59",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": null,
+      "from": "dd732e36e62d4460d29ccf96c40b3250a146dd59",
+      "to": "545345e8cf545ce1d5c41b29bf4abb3d232614ee",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": null,
+      "from": "545345e8cf545ce1d5c41b29bf4abb3d232614ee",
+      "to": "de376ccb1ce837ebec7bf6590b8403fccf3c8583",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": null,
+      "from": "de376ccb1ce837ebec7bf6590b8403fccf3c8583",
+      "to": "ade7af6053486738b3e993df1fb27f0d4dda6f8e",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": null,
+      "from": "ade7af6053486738b3e993df1fb27f0d4dda6f8e",
+      "to": "bfbd93b52322a7fb3070ff7dffab45bfa68969b1",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": null,
+      "from": "bfbd93b52322a7fb3070ff7dffab45bfa68969b1",
+      "to": "4b4e6b372c1b46e9ef45139af125e9b59da500be",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": null,
+      "from": "4b4e6b372c1b46e9ef45139af125e9b59da500be",
+      "to": "4b9feb7845b5a7f938bf493383e9c799150a278f",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": null,
+      "from": "4b9feb7845b5a7f938bf493383e9c799150a278f",
+      "to": "7314f761633a4dc3ecfac4367b7d4324d8281d23",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": "bambino-buttons-wrong-volume-reset-reprogram",
+      "from": null,
+      "to": "idea",
+      "by": "idea"
+    },
+    {
+      "itemId": "bambino-leave-pressurized-basket-for-your-grinder",
+      "from": null,
+      "to": "idea",
+      "by": "idea"
+    },
+    {
+      "itemId": null,
+      "from": "7314f761633a4dc3ecfac4367b7d4324d8281d23",
+      "to": "12dd6e1b9535c278190e64688168ca44be0a7768",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": "bambino-buttons-wrong-volume-reset-reprogram",
+      "from": "idea",
+      "to": "rejected",
+      "by": "idea-judge"
+    },
+    {
+      "itemId": "bambino-leave-pressurized-basket-for-your-grinder",
+      "from": "idea",
+      "to": "rejected",
+      "by": "idea-judge"
+    }
+  ],
+  "focus": [
+    {
+      "status": "completed",
+      "trigger": "idea queue empty",
+      "added": [],
+      "removed": [],
+      "error": null
+    }
+  ]
+}

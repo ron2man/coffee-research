@@ -1,0 +1,40 @@
+{
+  "id": "bambino-plus-cleaning-cycle-plan-around-lockout",
+  "question": "My Bambino (or Bambino Plus) locks me out with a cleaning cycle every couple of hundred shots, just when I want a coffee, and floods the counter when it runs. What triggers it, and how do I run it before it ambushes me without water everywhere?",
+  "audience": "Owners of a Breville Bambino or Bambino Plus (Sage Bambino in the UK), mostly a year or more in, who are hit by the forced clean-me lockout and don't know what the flashing lights mean. The evidence comes from Australian owners. The machine's behaviour is the same in every market.",
+  "market": "US",
+  "language": "en",
+  "pain": "The machine refuses to brew until a cleaning cycle runs, the skip tricks they find online don't work on newer units, and the cycle can overflow the small drip tray.",
+  "decision": "Run the clean on their own schedule before the lockout, change their routine so it never catches them mid-shot, or decide that the lockout is a reason to choose a different machine next time.",
+  "contentType": "maintenance-guide",
+  "demand": {
+    "kind": "qualitative",
+    "signals": [
+      {
+        "url": "https://www.ozbargain.com.au/node/972664",
+        "date": "2026-08-26",
+        "note": "Bambino Plus deal thread. phoir, an owner of about a year, says the machine forces cleaning cycles after a set number of uses with no way to cancel, despite what the manual says. On 2026-08-28, wombok2 says the forced cycle on their 2025 Breville can't be bypassed by online tricks or a power cycle, and guesses it's linked to hard water. wombok2 doesn't name the model, so this is support only."
+      },
+      {
+        "url": "https://www.ozbargain.com.au/node/967280",
+        "date": "2026-07-10",
+        "note": "Bambino Plus deal thread. Owner mad__llama says the automatic lockout for a system clean after about 200 shots is frustrating and wants a warning first. Grinner76 says they were hit by the lockout for the first time and had to search online to learn what the flashing lights meant. BAHBQ (2020 unit) asks whether the double-shot button can still dismiss the warning."
+      },
+      {
+        "url": "https://www.ozbargain.com.au/node/518494",
+        "date": "2020-02-14",
+        "note": "Older: Bambino Plus deal thread. Owners couldn't enter cleaning mode because the same button hold also programs shot volume. On 2020-05-25, a reply from ausdday says the cycle only starts when the 1- and 2-cup lights alternate, takes about 5 minutes with long pauses, and that the drip tray should be emptied first because the backflushes can overflow it. Support only. Both counting signals are from OzBargain: coffeeforums.co.uk's 'Bambino Plus cleaning cycle design fault' thread redirects to the blocked tollbit subdomain, and the Lemmy (feddit.it, rblind) 'Anybody else with a Bambino Plus experiencing this?' copies were blocked by bot protection."
+      }
+    ]
+  },
+  "competitorGap": "Re-proposal of the rejected bambino-plus-forced-cleaning-cycle-lockout with new demand: four separate 2026 OzBargain deal threads where owners complain about the lockout (two used here, more on the sibling card's threads). The angle has also changed: not 'how do I skip it', which newer units don't allow, but what triggers it, how to run it early, and how to keep the backflush water off the counter. baristafix.com's Bambino Plus error-lights page (opened) covers only the descale alert and never mentions the forced clean. coffeelabadvisor.com (opened) has no lockout guidance at all. The archived bambino-plus-cleaning-vs-descaling draft explains which lights mean which cycle. It doesn't cover the lockout, early cleaning or the spill.",
+  "valueAdd": "A plain explanation of the shot counter (owners report about 200 shots), the light pattern that means the cleaning cycle is due, a pre-emptive routine (run it when the warning first appears, empty the tray, towel or tray under it), which tricks work on older units and which don't on newer ones, and an honest 'this is a design trait, not a fault' verdict. No purchase is needed beyond cleaning tablets they already own.",
+  "commercialPath": [
+    "espresso machine cleaning tablets"
+  ],
+  "overlapsWith": [
+    "bambino-plus-forced-cleaning-cycle-lockout",
+    "bambino-plus-cleaning-vs-descaling",
+    "bambino-plus-ageing-steam-failing-repair-or-replace"
+  ]
+}

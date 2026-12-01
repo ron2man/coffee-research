@@ -147,3 +147,25 @@ test('auto-merge after the veto window, unless held or checks are red', async (t
   autoPullRequests(root, loadItems(root).items, { gh, policy: {}, now: new Date('2026-11-26T00:00:00Z') });
   assert.deepEqual(merges, []);
 });
+
+test('operator PRs merge after the veto window with green checks, never when held or touching the site', async () => {
+  const { mergeOperatorPullRequests } = await import('../publish/operator-prs.mjs');
+  const now = new Date('2026-12-03T12:00:00Z');
+  const ok = [{ conclusion: 'SUCCESS' }];
+  const prs = [
+    { number: 1, labels: [{ name: 'operator' }], statusCheckRollup: ok, createdAt: '2026-12-02T00:00:00Z', files: [{ path: 'engine/x.mjs' }] },
+    { number: 2, labels: [{ name: 'operator' }], statusCheckRollup: ok, createdAt: '2026-12-03T06:00:00Z', files: [{ path: 'engine/x.mjs' }] },
+    { number: 3, labels: [{ name: 'operator' }, { name: 'hold' }], statusCheckRollup: ok, createdAt: '2026-12-01T00:00:00Z', files: [] },
+    { number: 4, labels: [{ name: 'operator' }], statusCheckRollup: ok, createdAt: '2026-12-01T00:00:00Z', files: [{ path: 'site/src/x.astro' }] },
+    { number: 5, labels: [{ name: 'operator' }], statusCheckRollup: [{ conclusion: 'FAILURE' }], createdAt: '2026-12-01T00:00:00Z', files: [] },
+  ];
+  const merged = [];
+  const gh = (root, args) => {
+    if (args[0] === 'pr' && args[1] === 'list') return { ok: true, out: JSON.stringify(prs) };
+    if (args[0] === 'pr' && args[1] === 'merge') { merged.push(Number(args[2])); return { ok: true, out: '' }; }
+    return { ok: true, out: '' };
+  };
+  const { events } = mergeOperatorPullRequests('/tmp', { gh, now });
+  assert.deepEqual(merged, [1]);
+  assert.equal(events.length, 1);
+});

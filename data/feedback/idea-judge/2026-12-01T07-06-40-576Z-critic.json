@@ -1,0 +1,103 @@
+{
+  "id": "2026-12-01T07-06-40-576Z-critic",
+  "agent": "idea-judge",
+  "source": "critic",
+  "at": "2026-12-01T07:06:40.576Z",
+  "itemIds": [
+    "bambino-plus-cleaning-alert-wont-clear",
+    "smart-grinder-pro-stopped-grinding-repair-or-replace",
+    "bambino-buttons-wrong-volume-reset-reprogram",
+    "bambino-leave-pressurized-basket-for-your-grinder",
+    "bambino-slow-start-steam-preinfusion-is-it-normal"
+  ],
+  "findings": [
+    {
+      "severity": "major",
+      "itemIds": [
+        "bambino-slow-start-steam-preinfusion-is-it-normal",
+        "bambino-buttons-wrong-volume-reset-reprogram",
+        "bambino-leave-pressurized-basket-for-your-grinder",
+        "smart-grinder-pro-stopped-grinding-repair-or-replace",
+        "bambino-plus-cleaning-alert-wont-clear"
+      ],
+      "problem": "Every card in the batch leaned on YouTube comment signals, and the judge fetched a YouTube watch page every time only to find no comments. Most of each run's fetch budget goes on a source that can't work here, leaving fewer fetches for an independent check. Both open critic findings already flagged this, and nothing has changed.",
+      "evidence": "All five demandEvidence reasons say the YouTube comments 'don't render' or 'showed no comments' (zS5n8C0EFbo, wY-HgPBev_U, 7cA7a6n7uoM, Zk4o3g9s82U, 7SGDqMTFK6E). On the slow-start card, all signals were YouTube and demandEvidence could not be checked at all.",
+      "suggestion": "Don't open YouTube signals. Treat them as unverifiable on sight. Spend the saved fetches on a single quick search on readable venues (r/espresso, coffeeforums.co.uk, iFixit, CoffeeSnobs, OzBargain) to see whether the question exists anywhere you can read. Separately, the idea agent should stop using YouTube comments as primary signals. Pass that on through the feedback store; it isn't a judge prompt change."
+    },
+    {
+      "severity": "major",
+      "itemIds": [
+        "bambino-slow-start-steam-preinfusion-is-it-normal",
+        "bambino-buttons-wrong-volume-reset-reprogram"
+      ],
+      "problem": "Cards with zero verified on-topic signals still get demandEvidence 2. The open critic finding already flagged this. With 2 here, the same score covers 'nothing verified' and 'one old verified AU thread', so rejection reasons and later re-scores lose their meaning.",
+      "evidence": "Slow-start: 'no comments were visible, so none of the quoted questions could be checked', yet it scores 2. Buttons: the YouTube signals are unverified and the only readable signal, the Lemmy thread, is 'about manual shots stopping at the preset ... not about wrong volumes', yet it scores 2. I opened lemmy.world/post/27432770 and confirmed it is about manual shots stopping early, fixed by a factory reset.",
+      "suggestion": "Score 1 whenever no opened signal is both on topic and as described. Adopt the count-based anchors from the open feedback."
+    },
+    {
+      "severity": "major",
+      "itemIds": [],
+      "problem": "JSON parse failures continue even on small payloads. That rules out length as the only cause, so the 'keep reasons short' advice alone won't fix it.",
+      "evidence": "In recentRuns, the 12-01 run failed once on 2,696 bytes and the 11-30 22:07 run failed twice on about 4.3 KB. The 11-29 run also failed. That is 3 of the last 5 runs with at least one failed StructuredOutput call.",
+      "suggestion": "Pass the decisions as a JSON object, not a serialized string. Write no literal newlines inside strings. Use only straight single quotes inside reason text, and no double quotes, backslashes or typographic quotes. Check that the braces balance before calling the tool."
+    },
+    {
+      "severity": "minor",
+      "itemIds": [
+        "bambino-slow-start-steam-preinfusion-is-it-normal"
+      ],
+      "problem": "The niche guidance is out of date. It says ManualsLib and similar mirrors return 403, but the judge read the Bambino BES450 manual on manualslib.mx and used it to score evidenceFeasibility 4. That was legitimate, because it opened and named the source. The stale note may lead other runs to cap scores without trying.",
+      "evidence": "The evidenceFeasibility reason says: 'Opened the manualslib.mx copy of the Bambino BES450 manual (page 12). It confirms flow should start after 8 to 12 s'. I opened manualslib.mx and it loads as a readable manual library. The niche note says 'ManualsLib and similar mirrors return 403.'",
+      "suggestion": "Update the niche note: manualslib.mx renders manual pages, and manualslib.com and assets.breville.com PDFs don't. Try the .mx copy before capping evidenceFeasibility."
+    },
+    {
+      "severity": "minor",
+      "itemIds": [
+        "bambino-buttons-wrong-volume-reset-reprogram"
+      ],
+      "problem": "The competitorGap and rejection reasons rely on Breville tutorial pages the judge couldn't open. Both returned 404, so 'Breville's own volume tutorials already rank' rests on search snippets for dead URLs.",
+      "evidence": "The reason says 'Breville's own volume tutorials already rank for this.' In recentRuns, both breville.com/inspiration/.../how-to-adjust-shot-volume-duration-and-temperature URLs returned 404 in this run and in the 11-29 run.",
+      "suggestion": "Don't call a competitor strong if its page 404s. Dead official pages are part of the gap. Name a top result you actually opened, or say the competition couldn't be verified."
+    },
+    {
+      "severity": "minor",
+      "itemIds": [
+        "bambino-slow-start-steam-preinfusion-is-it-normal",
+        "bambino-buttons-wrong-volume-reset-reprogram"
+      ],
+      "problem": "The judge describes the status of bambino-shot-stops-too-short differently across runs. One reason calls it rejected, another calls it a planned idea. The overlap scoring depends on getting this right.",
+      "evidence": "Buttons card: 'the rejected bambino-shot-stops-too-short card'. Slow-start card: 'the planned bambino-shot-stops-too-short idea'.",
+      "suggestion": "Take overlap status from the item and existingContent inputs, and state it as given (rejected, in research, published)."
+    },
+    {
+      "severity": "minor",
+      "itemIds": [
+        "bambino-plus-cleaning-alert-wont-clear",
+        "smart-grinder-pro-stopped-grinding-repair-or-replace",
+        "bambino-leave-pressurized-basket-for-your-grinder"
+      ],
+      "problem": "Not a defect. The open critic's market-mismatch finding has been acted on: AU-only demand now caps at 2 and the rejection names what in-market evidence would change it. That part of the open feedback can be closed.",
+      "evidence": "The SGP reason says 'Re-score with verified US or UK owner threads, such as r/espresso'. The basket reason says 'Resubmit with recent r/espresso or other non-AU threads'. Both score demandEvidence 2 on one AU source.",
+      "suggestion": "Keep this behavior. Close the earlier major finding on advancing with off-market signals."
+    }
+  ],
+  "addressedBy": null,
+  "summary": "The judge was right to reject all five cards, and its evidence work holds up. OzBargain node/518494 and lemmy.world/post/27432770 say exactly what the reasons claim, including the 2020 and 2021 dates and that the Lemmy thread is about something else. Two problems remain. The idea agent keeps sending cards whose demand rests on YouTube comments, and the judge keeps spending fetches confirming that those comments don't render. The judge also still scores cards with zero verified signals as 2 and still fails JSON parsing on its first try. The most important fix is a hard rule: an unreadable source counts as zero, and zero verified signals scores 1.",
+  "keep": [
+    "Naming every opened signal by URL and date, and checking the card's specific claims. OzBargain 518494 matched exactly, including the press-until-solid fix and susielion's 2021 follow-up.",
+    "Refusing to count unreadable signals (YouTube, Home-Barista 403s) and saying so plainly.",
+    "Rejection reasons that end with a concrete re-score condition ('Re-score once a readable r/espresso or Home-Barista thread asks...').",
+    "Capping evidenceFeasibility at 3 when no primary source was opened (the basket card), and giving 4 only after opening and naming the manual page.",
+    "Rejecting a strong-looking in-focus card (the basket card: gap 4, value-add 4) when its demand isn't verified, instead of letting focus preference override the demand bar."
+  ],
+  "promptChanges": [
+    "A signal you couldn't read (no comments rendered, 403, captcha, 404) counts as zero. If no opened signal is both on topic and as described, demandEvidence is 1.",
+    "Use count-based anchors for demandEvidence: 1 = no verified signal; 2 = one verified signal, or only off-market or old ones; 3 = one recent in-market signal, or two independent verified ones; 4 = two or more independent recent sites, at least one in the card's market; 5 = three or more.",
+    "If a card's signals are all on sites known to be unreadable, skip fetching them. Run one search on readable venues for the card's question and count only threads from it that you open.",
+    "Never call a competitor result strong unless you opened it. A ranking official page that returns 404 counts toward the gap.",
+    "When calling StructuredOutput, pass `decisions` as a JSON object, not a string. Write no newlines, double quotes, backslashes or curly quotes inside reason text, and use straight single quotes only.",
+    "Take each related item's status (rejected, in progress, published) from the input, and state it the same way every time you cite it for overlap.",
+    "[niche] YouTube watch pages never render comments here and home-barista.com always returns 403. Don't fetch either for demand checks. Readable venues: OzBargain and CoffeeSnobs (AU), coffeeforums.co.uk and Sage threads (UK), iFixit, lemmy.world and r/espresso (mostly US).",
+    "[niche] Replace the ManualsLib line: manualslib.mx renders manual pages and is usable for Breville/Sage manuals. assets.breville.com PDFs and manualslib.com stay unreadable, and the breville.com/inspiration tutorial URLs often return 404."
+  ]
+}

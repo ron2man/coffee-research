@@ -1,0 +1,31 @@
+{
+  "id": "2026-11-28T20-34-50-093Z-check",
+  "agent": "idea",
+  "source": "check",
+  "at": "2026-11-28T20:34:50.093Z",
+  "itemIds": [
+    "bambino-plus-forced-cleaning-cycle-lockout",
+    "smart-grinder-pro-too-coarse-at-finest-setting"
+  ],
+  "findings": [
+    {
+      "severity": "minor",
+      "problem": "bambino-plus-forced-cleaning-cycle-lockout: all signals come from one site (ozbargain.com.au)",
+      "evidence": "deterministic check",
+      "suggestion": "Address in the prompt if it recurs."
+    },
+    {
+      "severity": "minor",
+      "problem": "smart-grinder-pro-too-coarse-at-finest-setting: all signals come from one site (coffeesnobs.com.au)",
+      "evidence": "deterministic check",
+      "suggestion": "Address in the prompt if it recurs."
+    },
+    {
+      "severity": "minor",
+      "problem": "smart-grinder-pro-too-coarse-at-finest-setting: signal from 2023-06-19 is older than 24 months (https://coffeesnobs.com.au/forum/equipment/grinders/954483-smart-grinder-pro-worth-keeping-and-fixing)",
+      "evidence": "deterministic check",
+      "suggestion": "Address in the prompt if it recurs."
+    }
+  ],
+  "addressedBy": null
+}

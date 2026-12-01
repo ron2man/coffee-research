@@ -1,0 +1,47 @@
+{
+  "id": "smart-grinder-pro-stopped-grinding-repair-or-replace",
+  "question": "My Breville Smart Grinder Pro has stopped grinding: the motor won't turn, or it runs but barely any coffee comes out since it hit a stone. Can I fix it with a part, or is it time for a new grinder?",
+  "audience": "Smart Grinder Pro owners (Breville in the US and Australia, Sage in the UK), often just outside the warranty. They usually pair it with an entry espresso machine like the Bambino.",
+  "market": "US",
+  "language": "en",
+  "pain": "The grinder has stopped or slowed badly. Breville offers paid repairs, and owners don't know which part failed or whether fixing it is worth it.",
+  "decision": "Clean and clear a jam, replace a cheap part (impeller, drive gear, burrs), pay for a Breville repair, or replace the grinder and choose what with.",
+  "contentType": "troubleshooter-tool",
+  "demand": {
+    "kind": "qualitative",
+    "signals": [
+      {
+        "url": "https://www.youtube.com/watch?v=7SGDqMTFK6E",
+        "date": "2026-06-28",
+        "note": "Commenter on a 'Breville coffee grinder not working repair' video: their grinder's motor isn't moving at all. They ask whether the video's case was a motor that turned without grinding."
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=7aZ1RNlbAIE",
+        "date": "2025-10-29",
+        "note": "Commenter on a Smart Grinder jam teardown video: their grinder hit a stone about a year ago. They fitted new burrs, but it now takes roughly 40% longer to grind the same amount, and they suspected the gears."
+      },
+      {
+        "url": "https://www.productreview.com.au/listings/breville-the-smart-grinder-pro-bcg820bss",
+        "date": "2026-01-30",
+        "note": "Owner review by Keren J (VIC). The page shows only 'about 10 months ago', so the date is approximate. The grinder stopped working after 13 months and about 30 uses. Breville offered a paid repair, and the reviewer is unsure whether it would just fail again."
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=7SGDqMTFK6E",
+        "date": "2026-05-11",
+        "note": "Supporting only: a repair report, not a question. A different commenter on the same video repaired their grinder with a replacement main gear. Sites used: YouTube and productreview.com.au. Coffee Forums UK threads on jamming and a broken internal gear were seen only as snippets, because the site redirects to tollbit. Home-Barista returns 403."
+      }
+    ]
+  },
+  "competitorGap": "I opened RoastyCoffee's Breville grinder troubleshooting guide. It covers clogging, the hopper lock, overheating and the slipper clutch after a stone. It never mentions the impeller or drive gear, whether parts can be bought, or repair vs replace cost, which are exactly what the commenters ask. The teardown videos show one-off fixes without a diagnosis order. Breville's manual entry ('motor starts but no ground coffee') was seen only in a search snippet.",
+  "valueAdd": "A diagnosis by symptom. Motor silent: hopper lock, thermal cutout, power. Motor hums but doesn't turn: jam. Motor runs with no output: impeller or clutch. Slower after a stone: gear, clutch or burr damage. Each branch gets a decision rule: a part under about a third of the grinder's replacement cost and a DIY-able job means repair. A failed motor, or a second fault on an out-of-warranty unit, means replace. If it's dead anyway, a pointer to what to replace it with for the reader's machine. Clearing a jam needs no purchase.",
+  "commercialPath": [
+    "replacement burr set",
+    "grinder replacement parts",
+    "replacement espresso grinder"
+  ],
+  "overlapsWith": [
+    "smart-grinder-pro-too-coarse-at-finest-setting",
+    "smart-grinder-pro-keep-or-upgrade",
+    "best-grinder-for-bambino"
+  ]
+}

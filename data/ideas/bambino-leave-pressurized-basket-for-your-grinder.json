@@ -1,0 +1,52 @@
+{
+  "id": "bambino-leave-pressurized-basket-for-your-grinder",
+  "question": "Should I take the pressurised (dual-wall) basket out of my Bambino's portafilter, or go bottomless, with the grinder I have? Or will my shots just gush or choke?",
+  "audience": "Bambino and Bambino Plus (Sage in the UK) owners a few weeks or months in. They are thinking about removing the stock pressurised basket or its plastic insert, or cutting or buying a bottomless portafilter, and they use an entry grinder such as a Smart Grinder Pro or Encore ESP.",
+  "market": "US",
+  "language": "en",
+  "pain": "After moving away from the stock pressurised setup, shots gush after pre-infusion or choke when ground finer, and owners can't tell if the grinder, the basket or their technique is the limit.",
+  "decision": "Whether to keep the pressurised basket, switch to a single-wall basket in the stock portafilter, or go bottomless. Which of these their current grinder can support, and whether to switch back.",
+  "contentType": "compatibility-check",
+  "demand": {
+    "kind": "qualitative",
+    "signals": [
+      {
+        "url": "https://www.youtube.com/watch?v=9svkfCKH-IE",
+        "date": "2025-11-29",
+        "note": "Comment on a 'You bought a Bambino, now get these 5 things' video. The commenter asks whether they should take out the plastic insert in the portafilter that comes with the Bambino Plus."
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=9svkfCKH-IE",
+        "date": "2026-07-02",
+        "note": "Comment on the same video from a different person. They ask whether anyone has just cut the bottom off the included portafilter and removed the plastic."
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=7cA7a6n7uoM",
+        "date": "2026-05-15",
+        "note": "Comment on a Bambino tips video. The owner says that with a bottomless portafilter, shots run fast right after pre-infusion, and grinding finer chokes before the flow turns syrupy. They ask whether to avoid bottomless on the Bambino and are hesitant to go back to the stock portafilter."
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=7cA7a6n7uoM",
+        "date": "2026-02-16",
+        "note": "Comment on the same video from a different owner, a cafe barista of six years. They say they are fighting an inconsistent Bambino Plus even with these techniques and wonder whether their new Baratza Encore ESP is the weak link."
+      },
+      {
+        "url": "https://coffeesnobs.com.au/forum/equipment/brewing-equipment-midrange-500-1500/860868-tips-and-help-on-my-move-to-a-single-wall-non-pressurised-basket-with-bambino-plus",
+        "date": "2021-03-23",
+        "note": "Older: a Bambino Plus and Smart Grinder Pro owner on CoffeeSnobs moved from the dual-wall to a single-wall basket. They went from grind 18 to 12, found the shots strong and odd, and asked how to fix it. Replies suggested weighing dose and output and, later, a grinder upgrade. Supporting only. All counting signals are YouTube comments. Coffee Forums UK threads ('Basket for Bambino Plus', 'Union Revelation espresso is choking my Sage Bambino Plus') redirect to the blocked tollbit subdomain, and Home-Barista returns 403."
+      }
+    ]
+  },
+  "competitorGap": "Breville's own 'Pressurized vs non-pressurized' blog post (opened) says only that you 'may want to upgrade' as your skill grows and that you need a premium burr grinder. It names no grinder, no grind range and no sign that you're ready. The CoffeeSnobs thread (opened, 2021) shows owners working it out by trial and error. I saw Crema Coach's Bambino settings page only as a search snippet. That snippet says watery shots usually mean you're still on the pressurised basket, but it doesn't tie the switch to a specific grinder's limits or address bottomless portafilters on the Bambino's short pre-infusion. Partial overlap with the rejected bambino-portafilter-basket-what-fits card, which was about which parts physically fit. This card is about whether the owner's grinder supports leaving the pressurised basket at all.",
+  "valueAdd": "A compatibility check: grinder model (Smart Grinder Pro, Encore ESP, built-in, pre-ground and so on) × basket choice → likely result and what to watch for (gushing after pre-infusion, choking). It gives a decision rule for when to stay pressurised, when a single-wall basket in the stock portafilter is enough, and when bottomless only adds frustration. 'Keep the pressurised basket' is a valid answer for pre-ground or entry grinders, and switching back is presented as fine, not a failure.",
+  "commercialPath": [
+    "single-wall 54mm basket",
+    "bottomless portafilter",
+    "espresso grinder"
+  ],
+  "overlapsWith": [
+    "bambino-portafilter-basket-what-fits",
+    "best-grinder-for-bambino",
+    "bambino-plus-new-owner-what-to-buy-first"
+  ]
+}

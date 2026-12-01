@@ -2,11 +2,6 @@
   "schemaVersion": 1,
   "active": [
     {
-      "productId": "barista-express",
-      "since": "2026-11-28T17:05:14.718Z",
-      "reason": "starting list in niche.json"
-    },
-    {
       "productId": "sage-bambino",
       "since": "2026-11-28T17:05:14.718Z",
       "reason": "starting list in niche.json"
@@ -28,10 +23,16 @@
       "at": "2026-11-28T17:05:14.718Z",
       "guides": 6,
       "reason": "6 guides (covered at 6)"
+    },
+    {
+      "productId": "barista-express",
+      "at": "2026-11-29T17:05:47.149Z",
+      "guides": 5,
+      "reason": "idea queue empty; most covered active product (5 guides)"
     }
   ],
   "excluded": [],
-  "lastReviewAt": "2026-11-28T17:05:14.718Z",
+  "lastReviewAt": "2026-11-30T18:05:44.576Z",
   "history": [
     {
       "at": "2026-11-28T17:05:14.718Z",
@@ -46,6 +47,29 @@
       ],
       "scores": [],
       "probe": null
+    },
+    {
+      "at": "2026-11-29T17:05:47.149Z",
+      "trigger": "idea queue empty",
+      "added": [],
+      "removed": [
+        {
+          "productId": "barista-express",
+          "guides": 5,
+          "reason": "idea queue empty; most covered active product (5 guides)"
+        }
+      ],
+      "scores": [],
+      "probe": null
+    },
+    {
+      "at": "2026-11-30T18:05:44.576Z",
+      "trigger": "idea queue empty",
+      "added": [],
+      "removed": [],
+      "scores": [],
+      "probe": null,
+      "note": "no change"
     }
   ]
 }

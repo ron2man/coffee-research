@@ -1,0 +1,18 @@
+{
+  "id": "2026-12-01T04-08-35-110Z-check",
+  "agent": "idea",
+  "source": "check",
+  "at": "2026-12-01T04:08:35.110Z",
+  "itemIds": [
+    "bambino-slow-start-steam-preinfusion-is-it-normal"
+  ],
+  "findings": [
+    {
+      "severity": "minor",
+      "problem": "bambino-slow-start-steam-preinfusion-is-it-normal: all signals come from one site (youtube.com)",
+      "evidence": "deterministic check",
+      "suggestion": "Address in the prompt if it recurs."
+    }
+  ],
+  "addressedBy": null
+}

@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 1,
+  "id": "bambino-plus-forced-cleaning-cycle-lockout",
+  "type": "new-post",
+  "niche": "coffee",
+  "status": "rejected",
+  "attempts": 0,
+  "revisions": 0,
+  "createdAt": "2026-11-28T20:34:50.094Z",
+  "updatedAt": "2026-11-28T21:07:03.733Z",
+  "artifacts": {
+    "idea": "data/ideas/bambino-plus-forced-cleaning-cycle-lockout.json",
+    "idea-judge": "data/idea-scores/bambino-plus-forced-cleaning-cycle-lockout.json"
+  },
+  "history": [
+    {
+      "at": "2026-11-28T20:34:50.094Z",
+      "from": null,
+      "to": "idea",
+      "by": "idea",
+      "reason": "generated"
+    },
+    {
+      "at": "2026-11-28T21:07:03.733Z",
+      "from": "idea",
+      "to": "rejected",
+      "by": "idea-judge",
+      "reason": "All demand comes from one AU-only source (OzBargain deal-thread comments) for a US card. The core claim, that newer units can't bypass the clean even though the manual's steam-button bypass exists, depends on unpublished firmware behaviour no readable Breville page confirms. Re-score if a US or UK thread (r/espresso, Home-Barista, coffeeforums.co.uk) confirms the no-bypass behaviour by unit version."
+    }
+  ]
+}

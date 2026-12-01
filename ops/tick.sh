@@ -41,6 +41,11 @@ mkdir -p .backoffice
     ${WRAP[@]+"${WRAP[@]}"} node engine/scheduler/tick.mjs --commit "$@"
   fi
   STATUS=$?
+  # GA4 settings from code (site/analytics.json): registers new custom dimensions after a change,
+  # with the same secrets. Quiet and quick when nothing changed; never fails the tick.
+  if [ "$STATUS" = 0 ]; then
+    ${WRAP[@]+"${WRAP[@]}"} node ops/analytics.mjs sync --if-changed || echo "analytics: sync failed (npm run analytics -- check)"
+  fi
   echo "=== exit $STATUS ==="
 } >> .backoffice/tick.log 2>&1
 # Exit 75: the tick's sync brought a new version of this script. Start again with it (once), so a

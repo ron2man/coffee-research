@@ -1,0 +1,95 @@
+{
+  "thesis": "An ageing Bambino Plus whose auto-steam is failing is usually worth keeping. Do the free fixes, then steam by hand once. If proper steam comes out, the machine is fine and only auto-milk is in question. Pay for a repair or a new machine only when hand steaming fails too.",
+  "reader": "Owners of a Breville Bambino Plus (Sage Bambino Plus in the UK) that is several years old and probably out of warranty. The auto-steam flashes its milk lights, stops partway or won't heat the milk, and they can't tell whether it's a blockage, a cheap part or a dying machine.",
+  "readerDecision": "Fix it themselves, keep it and steam by hand, pay for a service repair, or retire it and buy another machine.",
+  "whatCompetitorsMiss": [
+    "None of them gives a test that separates 'the steam path is fine, only auto-milk has failed' from 'the machine can't make steam'. Steaming by hand once does this, and it decides everything that follows.",
+    "None treats hand steaming, which the manual documents and which turns off auto-milk, as a legitimate way to keep the machine when auto-milk fails.",
+    "Most stop at clearing the tip. They skip the manual's other causes of no steam: the tank is empty or not seated, the machine isn't up to temperature, or it needs descaling. And for milk that comes out too hot, they skip jug seating and the temperature setting.",
+    "None gives a repair-or-replace rule. 'Call Breville' is where they stop. They don't say what to ask for (a quote from an authorised servicer, any out-of-warranty options) or what to compare it with.",
+    "None is honest about what can't be known: part numbers and prices for the steam tip and milk sensor aren't published reliably, and there's no documented out-of-warranty replacement policy in the US or UK.",
+    "None names the smallest purchase if the machine really is finished and the owner never relied on auto-milk."
+  ],
+  "ourContribution": "diagnosis",
+  "contributionDetail": "A three-stage diagnosis ending in a decision rule. Stage 1, free fixes in the manual's order (about 15 minutes): fill and reseat the tank and let the machine heat up. With the wand lowered, hold STEAM for 5 seconds to purge. If the lights still flash, unscrew the tip with the tool stored under the water tank, clear the holes, rinse, refit and purge again. If milk runs too hot or won't stop, check that the supplied jug sits on the drip-tray sensor, filled between MIN and MAX, and check the temperature setting. If steam is still weak, descale as the manual describes. Stage 2, the test: lift the wand and steam a jug of milk by hand (STEAM to start and stop, judging heat by touch). Stage 3, the rule. (a) Strong steam by hand, but auto-milk still fails: the steam system works. Keep the machine and steam by hand. Optionally, ask support whether the milk sensor can be replaced. Don't buy anything. (b) Weak or no steam by hand after the tip has been cleared and the machine descaled, or steam coming out of the group head: the fault is internal (owners report a scaled sensor line, a broken sensor wire or a stuck solenoid). Stop using it, as Breville instructs, and contact support or an authorised servicer for a quote. Ask whether they offer anything for out-of-warranty machines, without counting on it. (c) Replace only if the quote comes close to the price of a new machine, the repair is refused, or the espresso side is failing too. If they never relied on auto-milk, the smallest replacement is the plain Bambino, which has a manual wand. The troubleshooter asks four questions: what the lights do, whether the free fixes have been done, what happens when steaming by hand, and whether shots are still fine. It gives one next step.",
+  "mustInclude": [
+    "The recommendation in the first paragraph: do the free fixes, steam by hand once, and let that result decide. Most readers keep the machine.",
+    "The flashing MILK TEMP and MILK FOAM lights explained as the machine's blocked-wand alert, not a sign that the machine is dying (US and UK manuals).",
+    "The free fixes in order, each tied to the manual: tank and heat-up, a 5-second purge with the wand lowered, clearing the tip with the tool under the tank, jug seated on the sensor with the supplied jug filled between MIN and MAX, the temperature setting, and descaling. Note that the troubleshooting table says hold STEAM for 3 seconds while the purging section says 5. Either starts a purge.",
+    "The test the reader can run on the machine they own: steam by hand once and judge whether proper steam comes out. Manual texturing turns off auto-milk and auto shut-off, so hand steaming is a documented way to carry on.",
+    "The deeper faults owners report (a scaled pressure-sensor line, a broken milk-temperature wire, a stuck solenoid sending steam to the group head), clearly labelled as reports from Australian owners, and why none of them is a job for the owner (the case has to be opened, and Breville says to stop using a malfunctioning machine).",
+    "The after-warranty route: Breville US says owners can buy parts or use an authorised servicer. Say plainly that part numbers and prices for the steam tip and milk sensor couldn't be confirmed, and that no out-of-warranty replacement policy is documented in the US or UK. Mention that one Australian owner was offered a discounted replacement only as 'it's worth asking', never as policy, and with no AU price or percentage.",
+    "Per-market note: in the UK, Sage gives a 2-year guarantee, so a machine under 2 years old is a guarantee claim, not a repair decision. In the US, don't state a warranty length. Tell readers to check their receipt or the product page.",
+    "A 'When I'd choose differently' section: replace if the espresso side is also failing, if the repair quote approaches the price of a new machine, or if auto-milk is the only reason they make milk drinks and the sensor can't be replaced.",
+    "A 'Don't buy / keep yours' path: strong steam by hand means keep it. Nothing to buy.",
+    "The ending: if the free fixes fail and steaming by hand fails too, the smallest sensible step is a service quote, not a new machine. If a new machine is needed and they never used auto-milk, the plain {{product:sage-bambino}} with its manual wand is the smallest purchase.",
+    "Internal links: no published guide covers the Bambino Plus yet. The Barista Express/Pro guides are for different machines, so don't link them as if they were Bambino guides.",
+    "Sources (US Y25 manual, UK K25 booklet, Breville US warranty page, Sage guarantee page, OzBargain owner threads) go in the collapsed 'How this guide was put together' section."
+  ],
+  "leaveOut": [
+    "Any price, including AU prices (the A$50 part, the 40% off RRP figure).",
+    "Part numbers (SP0024830/SP0024831 are unverified).",
+    "Any US warranty length.",
+    "Instructions for opening the case or clearing the internal sensor line.",
+    "Spec tables, the machine's history, generic milk-texturing or latte-art tips.",
+    "Comparisons with other replacement machines beyond the single smallest-step suggestion.",
+    "Any 'we tested' wording.",
+    "The cleaning-cycle lockout topic (a separate idea)."
+  ],
+  "assets": [
+    "bambino-plus-auto-steam-repair-or-replace"
+  ],
+  "offerTouchpoints": [
+    {
+      "productId": "bambino-plus",
+      "role": "dont-buy"
+    },
+    {
+      "productId": "sage-bambino",
+      "role": "alternative"
+    }
+  ],
+  "claimIds": [
+    "bambino-plus/us-steam-wand-blocked-alert",
+    "bambino-plus/gb-steam-wand-blocked-alert",
+    "bambino-plus/us-froth-temp-flash-fix",
+    "bambino-plus/us-manual-purge",
+    "bambino-plus/us-steam-tip-cleaning",
+    "bambino-plus/us-no-steam-causes",
+    "bambino-plus/us-milk-too-hot",
+    "bambino-plus/us-auto-milk-jug-on-sensor",
+    "bambino-plus/us-manual-texturing-fallback",
+    "bambino-plus/us-after-warranty-route",
+    "bambino-plus/gb-guarantee-two-years",
+    "bambino-plus/us-malfunction-support",
+    "bambino-plus/us-descale-setup",
+    "bambino-plus/us-descale-alert",
+    "bambino-plus/automatic-milk-texturing",
+    "bambino-plus/owner-auto-steam-cuts-out-au",
+    "bambino-plus/owner-pressure-sensor-line-blocked-au",
+    "bambino-plus/owner-milk-temp-wire-broke-au",
+    "bambino-plus/owner-solenoid-fixed-free-au",
+    "bambino-plus/owner-replacement-offer-au",
+    "sage-bambino/manual-milk-texturing"
+  ],
+  "competitorsReviewed": [
+    {
+      "url": "https://completehomebarista.com/guides/breville-bambino-plus-common-problems-fix/",
+      "summary": "A broad problems list. For auto shut-off failing, it blames a sensor or software, says to stop steaming manually, unplug for 60 seconds, then contact Breville. It doesn't cover the flashing milk lights, and it states a 1-year warranty as fact. It has no test separating an auto-milk fault from a steam fault and no repair-or-replace rule, and it doesn't treat hand steaming as a way to keep the machine."
+    },
+    {
+      "url": "https://coffeeblog.co.uk/?p=16665",
+      "summary": "A good step-by-step guide to clearing the steam tip with the pin tool and purging. If the lights keep flashing, it only says to contact Sage or Breville. Nothing on scale or descaling, jug seating or the sensor, hand steaming as a fallback, deeper faults, or repair versus replace."
+    },
+    {
+      "url": "https://www.home-barista.com/repairs/breville-bambino-plus-auto-steaming-failure-t99079.html",
+      "summary": "The main owner thread on auto-steam failure (it returned 403; snippets only). Owners found a scaled tube to the sensor, and some cases survived purging with no fix. It's forum-only, it assumes you're willing to open the case, and it gives no diagnosis order or decision guidance for a typical owner."
+    }
+  ],
+  "titleOptions": [
+    "{{product:bambino-plus}} auto-steam failing? Fix it before replacing it",
+    "Old {{product:bambino-plus}} steam failing: fix, hand-steam or replace"
+  ],
+  "slug": "bambino-plus-auto-steam-failing-fix-or-replace",
+  "metaDescription": "Bambino Plus auto-steam flashing or cutting out? Free fixes in order, one hand-steaming test, and when to keep, repair or replace it."
+}

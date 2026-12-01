@@ -1,0 +1,42 @@
+{
+  "id": "bambino-plus-new-owner-what-to-buy-first",
+  "question": "I've just got a Bambino Plus. Which tools that aren't in the box do I actually need first, and which can I skip?",
+  "audience": "New owners of a Breville Bambino Plus (Sage Bambino Plus in the UK), often their first espresso machine, who see YouTube setups full of extra tools and want to know what matters. Many are still on the pressurised basket or pre-ground coffee.",
+  "market": "US",
+  "language": "en",
+  "pain": "Every tutorial shows a counter full of extra gear without explaining what each piece does, so new owners risk buying accessories before the one that matters (usually a grinder or scale).",
+  "decision": "What to buy first and in what order (grinder, scale, then optional prep tools), and what to skip for now, including staying on the pressurised basket with pre-ground coffee if that suits them.",
+  "contentType": "buying-decision",
+  "demand": {
+    "kind": "qualitative",
+    "signals": [
+      {
+        "url": "https://www.youtube.com/watch?v=EaIP2F_jZWM",
+        "date": "2026-01-16",
+        "note": "Comment (37 likes) on Home Barista Corner's 'Breville Bambino Plus for Beginners' video. The commenter asks the creator to list all the equipment in their coffee station that is not included with the Bambino Plus."
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=jVgF8MXLPSg",
+        "date": "2024-12-13",
+        "note": "Comment on Home Barista Corner's 'Advanced tips: Breville Bambino Plus (Part 2)' video. A commenter who has just got a Bambino Plus asks the creator to list the tools they use. On 2024-10-27, an older comment on the same video from someone who now has the machine asks about buying the grinder, dosing ring, scale and so on. That comment is Older and support only."
+      },
+      {
+        "url": "https://coffeesnobs.com.au/forum/equipment/brewing-equipment-entry-level-sub-500/1001844-sunbeam-em6910-to-breville-bambino-plus",
+        "date": "2024-11-12",
+        "note": "Older: CoffeeSnobs thread from a would-be Bambino Plus buyer. A reply from owner dischucker says they upgraded to a cheap 54mm portafilter, a puck screen and a magnetic dosing ring. On 2024-11-15 they say the stock basket works about as well as a larger aftermarket one, so the upgrade isn't needed. Support only: the 'skip it' evidence. Both counting signals are YouTube comments on one channel's videos. Reddit's 'Tips for a newbie with a bambino plus, what else to buy?' appeared in demandSignals without a date, so it isn't counted. Home-Barista is blocked."
+      }
+    ]
+  },
+  "competitorGap": "Complete Home Barista's 'Best Breville Bambino Plus Upgrades: What to Buy First' (opened) puts a scale and a bottomless portafilter in the top tier. It leaves the grinder out of its priority tiers even though its own FAQ calls one essential for unpressurised baskets, and it offers no path for owners staying on the pressurised basket with pre-ground coffee. It also doesn't say plainly what to skip. The rejected bambino-portafilter-basket-what-fits card was about baskets and portafilters only. This card is about the whole first-purchase order for a new owner.",
+  "valueAdd": "A short decision path keyed to how they make coffee now (pre-ground and pressurised basket, or grinding fresh) that gives one next purchase, not a shopping list. It says what's already in the box (tamper, jug, razor, both basket types), names the upgrades owners report they didn't need (a larger basket, a second jug), and offers a 'buy nothing yet, use the pressurised basket for milk drinks' path.",
+  "commercialPath": [
+    "espresso grinder",
+    "0.1 g espresso scale",
+    "WDT tool"
+  ],
+  "overlapsWith": [
+    "bambino-portafilter-basket-what-fits",
+    "best-grinder-for-bambino",
+    "smart-grinder-pro-keep-or-upgrade"
+  ]
+}

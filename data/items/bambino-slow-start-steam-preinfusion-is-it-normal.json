@@ -1,0 +1,37 @@
+{
+  "schemaVersion": 1,
+  "id": "bambino-slow-start-steam-preinfusion-is-it-normal",
+  "type": "new-post",
+  "niche": "coffee",
+  "status": "idea",
+  "attempts": 0,
+  "revisions": 0,
+  "createdAt": "2026-12-01T04:08:35.112Z",
+  "updatedAt": "2026-12-01T06:46:31.598Z",
+  "artifacts": {
+    "idea": "data/ideas/bambino-slow-start-steam-preinfusion-is-it-normal.json"
+  },
+  "history": [
+    {
+      "at": "2026-12-01T04:08:35.112Z",
+      "from": null,
+      "to": "idea",
+      "by": "idea",
+      "reason": "generated"
+    },
+    {
+      "at": "2026-12-01T05:06:28.396Z",
+      "from": "idea",
+      "to": "rejected",
+      "by": "idea-judge",
+      "reason": "None of the demand could be verified. Every signal is a YouTube comment on two videos whose comments weren't visible when fetched, so they count as one unverified source. Re-score once a readable r/espresso or Home-Barista thread asks about the delay, the steam or the grind-or-program choice; the manual evidence (8 to 12 s flow window) is readable on manualslib.mx."
+    },
+    {
+      "at": "2026-12-01T06:46:31.598Z",
+      "from": "rejected",
+      "to": "idea",
+      "by": "human:claude (for ron)",
+      "reason": "Re-score: the judge now sees what the demand collector read (YouTube comments, search excerpts). It was rejected because the video pages showed no comments."
+    }
+  ]
+}

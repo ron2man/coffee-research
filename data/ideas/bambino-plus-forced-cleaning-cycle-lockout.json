@@ -1,0 +1,40 @@
+{
+  "id": "bambino-plus-forced-cleaning-cycle-lockout",
+  "question": "My Bambino Plus suddenly locks me out with a cleaning cycle right after I've pulled a shot, and the skip tricks don't work. Can I stop it from interrupting, and how do I run the clean on my own schedule?",
+  "audience": "Owners of a recent Breville Bambino Plus (sold as Sage Bambino Plus in the UK) who make milk drinks and keep getting a forced clean between the shot and steaming. Most are beginner to casual users.",
+  "market": "US",
+  "language": "en",
+  "pain": "The forced clean comes with no warning, right after the shot and before the milk, and takes about 10 minutes. Owners say the skip methods posted online don't work on their newer units.",
+  "decision": "Keep living with the lockout, run a clean early on a fixed routine so it never lands mid-coffee, change habits that bring it on sooner, or (for would-be buyers) pick a machine without forced cleans. In most cases nothing needs buying.",
+  "contentType": "maintenance-guide",
+  "demand": {
+    "kind": "qualitative",
+    "signals": [
+      {
+        "url": "https://www.ozbargain.com.au/node/959258",
+        "date": "2026-05-15",
+        "note": "Bambino Plus owner zainmastron, commenting on a deal thread, says the Plus forces a clean every 100 or so pulls with 'no way to circumvent this', unlike early units, and that they wait about 10 minutes for it when they want a coffee. Crowmanz replies the same day that the forced clean is annoying because it appears right after a shot and before steaming."
+      },
+      {
+        "url": "https://www.ozbargain.com.au/node/963207",
+        "date": "2026-06-12",
+        "note": "Bambino Plus owner scarface, in a deal thread, says the worst thing is grinding in the morning and then seeing the buttons flashing for a cleaning cycle. In the same thread, owner Tohnio (on a Plus since 2021) calls the forced cycles 'a pain'. thedragon replies that the clean prompt can be overridden but the descale warning can't (a reply, not confirmed)."
+      },
+      {
+        "url": "https://www.ozbargain.com.au/node/972664",
+        "date": "2026-08-26",
+        "note": "Bambino Plus owner phoir, in a deal thread, says the main annoyance is that the machine forces its cleaning cycles and they can't be bypassed or cancelled. wombok2 replies that the hold-steam bypass from a video doesn't work on their 2025 unit, and neither do power-cycling tricks. 1cent2much suggests running the clean manually as a routine (a suggestion). All three counting signals come from OzBargain: Coffee Forums UK threads on this ('keeps wanting to enter the cleaning cycle') redirect to a subdomain we don't use, and Reddit and Home-Barista can't be reached from here."
+      }
+    ]
+  },
+  "competitorGap": "Coffeeblog.co.uk's Bambino Plus backflushing page (opened) says pressing steam skips the prompt until next power-on, and that you can only run the auto cycle 'when the machine feels like it'. Owners in 2026 say the skip doesn't work on newer units, and an OzBargain reply says starting the clean manually works, so the page is out of date and contradicts owners. The forum answers are split across skip methods (steam button, holding steam for 5 seconds, power cycling, the shot buttons) and nobody separates unit versions. The archived Bambino Plus cleaning-vs-descaling draft explains what the lights mean. It doesn't cover avoiding the lockout or scheduling the clean.",
+  "valueAdd": "A plain answer per unit version: which prompts can be postponed (cleaning or descale) and which can't. It would give a routine that keeps the forced clean from landing mid-drink, such as starting a clean at a quiet moment on a fixed interval, if the manual supports that. It would also cover what may make the prompt come sooner, based on the manual and owner reports and labelled as such. The keep-yours path is the main answer, with no purchase needed. For would-be buyers, one line on whether the forced clean is a reason to choose the plain Bambino.",
+  "commercialPath": [
+    "cleaning tablets",
+    "puck screen (optional, only if the manual or owner evidence supports it)"
+  ],
+  "overlapsWith": [
+    "bambino-plus-cleaning-vs-descaling",
+    "sage-bambino-descale-cycle-fails-tank-empty"
+  ]
+}

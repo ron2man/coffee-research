@@ -1,0 +1,2460 @@
+{
+  "date": "2026-11-29",
+  "queries": [
+    {
+      "market": "US",
+      "q": "breville barista express",
+      "source": "focus:barista-express",
+      "suggestions": [
+        "breville barista express espresso machine",
+        "breville barista express impress",
+        "breville barista express espresso machine impress",
+        "breville barista express descale",
+        "breville barista express portafilter size",
+        "breville barista express cleaning cycle",
+        "breville barista express manual",
+        "breville barista express review",
+        "breville barista express cleaning"
+      ]
+    },
+    {
+      "market": "US",
+      "q": "breville bambino",
+      "source": "focus:sage-bambino",
+      "suggestions": [
+        "breville bambino plus",
+        "breville bambino black friday",
+        "breville bambino espresso machine",
+        "breville bambino vs bambino plus",
+        "breville bambino sale",
+        "breville bambino plus black friday",
+        "breville bambino plus espresso machine",
+        "breville bambino portafilter size",
+        "breville bambino plus black friday sale"
+      ]
+    },
+    {
+      "market": "US",
+      "q": "breville bambino plus",
+      "source": "focus:bambino-plus",
+      "suggestions": [
+        "breville bambino plus black friday",
+        "breville bambino plus espresso machine",
+        "breville bambino plus black friday sale",
+        "breville bambino plus cleaning cycle",
+        "breville bambino plus manual",
+        "breville bambino plus flashing lights",
+        "breville bambino plus vs bambino",
+        "breville bambino plus descaling",
+        "breville bambino plus review"
+      ]
+    },
+    {
+      "market": "US",
+      "q": "breville smart grinder pro",
+      "source": "focus:breville-smart-grinder-pro",
+      "suggestions": [
+        "breville smart grinder pro review",
+        "breville smart grinder pro vs baratza encore esp",
+        "breville smart grinder pro reddit",
+        "breville smart grinder pro settings for espresso",
+        "breville smart grinder pro coffee grinder",
+        "breville smart grinder pro vs baratza encore",
+        "breville smart grinder pro for espresso",
+        "breville smart grinder pro burr replacement",
+        "breville smart grinder pro grind size chart"
+      ]
+    },
+    {
+      "market": "GB",
+      "q": "sage barista express",
+      "source": "focus:barista-express",
+      "suggestions": [
+        "sage barista express impress",
+        "sage barista express cleaning",
+        "sage barista express descale",
+        "sage barista express neo",
+        "sage barista express review",
+        "sage barista express cleaning cycle",
+        "sage barista express manual",
+        "sage barista express portafilter size",
+        "sage barista express coffee machine"
+      ]
+    },
+    {
+      "market": "GB",
+      "q": "sage bambino",
+      "source": "focus:sage-bambino",
+      "suggestions": [
+        "sage bambino plus",
+        "sage bambino coffee machine",
+        "sage bambino plus flashing lights",
+        "sage bambino vs bambino plus",
+        "sage bambino plus cleaning cycle",
+        "sage bambino cleaning cycle",
+        "sage bambino plus manual",
+        "sage bambino plus coffee machine",
+        "sage bambino plus review"
+      ]
+    },
+    {
+      "market": "GB",
+      "q": "sage bambino plus",
+      "source": "focus:bambino-plus",
+      "suggestions": [
+        "sage bambino plus flashing lights",
+        "sage bambino plus cleaning cycle",
+        "sage bambino plus manual",
+        "sage bambino plus review",
+        "sage bambino plus coffee machine",
+        "sage bambino plus portafilter size",
+        "sage bambino plus descale cycle",
+        "sage bambino plus water filter",
+        "sage bambino plus uk"
+      ]
+    },
+    {
+      "market": "GB",
+      "q": "sage smart grinder pro",
+      "source": "focus:breville-smart-grinder-pro",
+      "suggestions": [
+        "sage smart grinder pro review",
+        "sage smart grinder pro vs baratza encore esp",
+        "sage smart grinder pro vs dose control pro",
+        "sage smart grinder pro reddit",
+        "sage smart grinder pro coffee grinder",
+        "sage smart grinder pro burr upgrade",
+        "sage smart grinder pro manual",
+        "sage smart grinder pro espresso setting",
+        "sage smart grinder pro adjust burr"
+      ]
+    },
+    {
+      "market": "US",
+      "q": "breville barista express problems",
+      "source": "focus:barista-express",
+      "suggestions": [
+        "breville barista express problems and solutions",
+        "breville barista express problems forum",
+        "breville barista express troubleshooting",
+        "breville barista express repair",
+        "breville barista express troubleshooting no pressure",
+        "breville barista express repair near me",
+        "breville barista express not working",
+        "breville barista express troubleshooting manual",
+        "breville barista express repair manual"
+      ]
+    },
+    {
+      "market": "US",
+      "q": "breville bambino problems",
+      "source": "focus:sage-bambino",
+      "suggestions": [
+        "breville bambino troubleshooting",
+        "breville bambino not working",
+        "breville bambino repair",
+        "breville bambino repair near me",
+        "breville bambino troubleshooting pdf",
+        "breville bambino troubleshooting guide",
+        "breville bambino troubleshooting lights flashing",
+        "breville bambino repair manual",
+        "breville bambino repair parts"
+      ]
+    },
+    {
+      "market": "US",
+      "q": "breville bambino plus problems",
+      "source": "focus:bambino-plus",
+      "suggestions": [
+        "breville bambino plus problems forum",
+        "breville bambino plus troubleshooting",
+        "breville bambino plus not working",
+        "breville bambino plus repair",
+        "breville bambino plus error codes",
+        "breville bambino plus troubleshooting guide",
+        "breville bambino plus error lights",
+        "breville bambino plus error reset",
+        "breville bambino plus repair near me"
+      ]
+    },
+    {
+      "market": "US",
+      "q": "breville smart grinder pro problems",
+      "source": "focus:breville-smart-grinder-pro",
+      "suggestions": [
+        "breville smart grinder pro troubleshooting",
+        "breville smart grinder pro repair",
+        "breville smart grinder pro not working",
+        "breville smart grinder not working",
+        "breville smart grinder pro review"
+      ]
+    },
+    {
+      "market": "GB",
+      "q": "sage barista express problems",
+      "source": "focus:barista-express",
+      "suggestions": [
+        "sage barista express problems forum",
+        "breville barista express problems",
+        "breville barista express problems and solutions",
+        "sage barista coffee machine problems",
+        "breville barista express problems forum",
+        "sage barista express troubleshooting",
+        "sage barista express troubleshooting pdf",
+        "sage barista express impress problems",
+        "sage barista express pressure problems"
+      ]
+    },
+    {
+      "market": "GB",
+      "q": "sage bambino problems",
+      "source": "focus:sage-bambino",
+      "suggestions": [
+        "sage bambino troubleshooting",
+        "sage bambino troubleshooting pdf",
+        "sage bambino plus problems",
+        "sage bambino common problems",
+        "breville sage bambino plus problems forum",
+        "sage bambino not working",
+        "sage bambino review",
+        "reset sage bambino"
+      ]
+    },
+    {
+      "market": "GB",
+      "q": "sage bambino plus problems",
+      "source": "focus:bambino-plus",
+      "suggestions": [
+        "sage bambino plus troubleshooting",
+        "sage bambino plus error lights",
+        "sage bambino plus error codes",
+        "sage bambino plus troubleshooting lights flashing",
+        "sage bambino plus error",
+        "sage bambino plus troubleshooting pdf",
+        "breville sage bambino plus problems forum",
+        "sage bambino plus not working",
+        "sage bambino plus review"
+      ]
+    },
+    {
+      "market": "GB",
+      "q": "sage smart grinder pro problems",
+      "source": "focus:breville-smart-grinder-pro",
+      "suggestions": [
+        "sage smart grinder pro troubleshooting",
+        "sage smart grinder pro reviews"
+      ]
+    },
+    {
+      "market": "US",
+      "q": "breville barista express grinder",
+      "source": "focus:barista-express",
+      "suggestions": [
+        "breville barista express grinder not working",
+        "breville barista express grinder replacement",
+        "breville barista express grinder making loud noise",
+        "breville barista express grinder jammed",
+        "breville barista express grinder parts",
+        "breville barista express grinder settings",
+        "breville barista express grinder not working after cleaning",
+        "breville barista express grinder upgrade",
+        "breville barista express grinder cleaning"
+      ]
+    },
+    {
+      "market": "US",
+      "q": "breville bambino grinder",
+      "source": "focus:sage-bambino",
+      "suggestions": [
+        "breville bambino grinder reddit",
+        "breville bambino grinder combo",
+        "breville bambino grinder bundle",
+        "breville bambino grinder pairing",
+        "breville bambino grinder attachment",
+        "breville bambino grinder not working",
+        "breville bambino grinder pro",
+        "breville bambino plus grinder",
+        "breville bambino coffee grinder"
+      ]
+    },
+    {
+      "market": "US",
+      "q": "breville bambino plus grinder",
+      "source": "focus:bambino-plus",
+      "suggestions": [
+        "breville bambino plus grinder bundle",
+        "breville bambino plus grinder combo",
+        "breville bambino plus grinder reddit",
+        "breville bambino plus smart grinder pro",
+        "breville bambino plus best grinder",
+        "breville bambino plus coffee grinder",
+        "breville bambino plus separate grinder",
+        "breville bambino plus df54 grinder",
+        "breville bambino plus smart grinder"
+      ]
+    },
+    {
+      "market": "US",
+      "q": "breville smart grinder pro grinder",
+      "source": "focus:breville-smart-grinder-pro",
+      "suggestions": [
+        "breville smart grinder pro grinding slowly",
+        "breville smart grinder pro coffee grinder",
+        "breville smart grinder pro coffee grinder review",
+        "breville smart grinder pro burr grinder",
+        "breville smart grinder pro coffee grinder stainless steel",
+        "breville smart grinder pro coffee grinder reddit",
+        "breville smart grinder pro burr coffee grinder",
+        "breville smart grinder pro conical burr grinder",
+        "breville smart grinder pro conical burr grinder review"
+      ]
+    },
+    {
+      "market": "GB",
+      "q": "sage barista express grinder",
+      "source": "focus:barista-express",
+      "suggestions": [
+        "sage barista express grinder not working",
+        "sage barista express grinder parts",
+        "sage barista express grinder stuck",
+        "sage barista express grinder replacement",
+        "sage barista express grinder cleaning",
+        "sage barista express grinder settings",
+        "sage barista express grinder noise",
+        "sage barista express grinder button not working",
+        "sage barista express grinder review"
+      ]
+    },
+    {
+      "market": "GB",
+      "q": "sage bambino grinder",
+      "source": "focus:sage-bambino",
+      "suggestions": [
+        "sage bambino grinder bundle",
+        "sage bambino grinder reddit",
+        "sage bambino grinder combo",
+        "sage bambino grinder pro",
+        "sage bambino plus grinder",
+        "sage bambino coffee grinder",
+        "sage bambino plus grinder bundle",
+        "sage bambino plus grinder combo",
+        "sage bambino smart grinder"
+      ]
+    },
+    {
+      "market": "GB",
+      "q": "sage bambino plus grinder",
+      "source": "focus:bambino-plus",
+      "suggestions": [
+        "sage bambino plus grinder bundle",
+        "sage bambino plus grinder combo",
+        "sage bambino plus grinder reddit",
+        "sage bambino plus and grinder deal",
+        "sage bambino plus smart grinder pro",
+        "sage bambino plus coffee grinder",
+        "sage bambino plus df54 grinder",
+        "sage bambino plus best grinder",
+        "sage bambino plus and grinder pro"
+      ]
+    },
+    {
+      "market": "GB",
+      "q": "sage smart grinder pro grinder",
+      "source": "focus:breville-smart-grinder-pro",
+      "suggestions": [
+        "sage smart grinder pro coffee grinder",
+        "sage smart grinder pro coffee grinder brushed stainless steel",
+        "sage smart grinder pro coffee grinder stainless steel",
+        "sage smart grinder pro burr coffee grinder",
+        "sage smart grinder pro not grinding",
+        "sage smart grinder pro not grinding fine enough",
+        "sage the smart grinder pro espresso grinder",
+        "sage the smart grinder pro coffee grinder black truffle",
+        "sage the smart grinder pro coffee grinder review",
+        "sage the smart grinder pro coffee grinder bcg820bss brushed stainless steel"
+      ]
+    },
+    {
+      "market": "US",
+      "q": "breville barista express tips",
+      "source": "focus:barista-express",
+      "suggestions": [
+        "breville barista express tips and tricks",
+        "breville barista express instructions",
+        "breville barista express guide",
+        "breville barista express help",
+        "breville barista express instructions pdf",
+        "breville barista express guide reddit",
+        "breville barista express instructions youtube",
+        "breville barista express instructions video",
+        "breville barista express help line"
+      ]
+    },
+    {
+      "market": "US",
+      "q": "breville bambino tips",
+      "source": "focus:sage-bambino",
+      "suggestions": [
+        "breville bambino tips and tricks",
+        "breville bambino tips reddit",
+        "breville bambino instructions",
+        "breville bambino guide",
+        "breville bambino help",
+        "breville bambino instructions pdf",
+        "breville bambino guide reddit",
+        "breville bambino instructions video",
+        "breville bambino instructions youtube"
+      ]
+    },
+    {
+      "market": "US",
+      "q": "breville bambino plus tips",
+      "source": "focus:bambino-plus",
+      "suggestions": [
+        "breville bambino plus tips and tricks",
+        "breville bambino plus tips reddit",
+        "breville bambino plus instructions",
+        "breville bambino plus help",
+        "breville bambino plus instructions manual pdf",
+        "breville bambino plus tricks",
+        "breville bambino plus milk frother tips",
+        "breville bambino plus steam tip cleaning tool",
+        "breville bambino plus steam tip"
+      ]
+    },
+    {
+      "market": "US",
+      "q": "breville smart grinder pro tips",
+      "source": "focus:breville-smart-grinder-pro",
+      "suggestions": [
+        "breville smart grinder pro instructions",
+        "breville smart grinder pro guide",
+        "breville smart grinder pro cleaning instructions",
+        "breville smart grinder pro user guide",
+        "breville smart grinder pro quick start guide",
+        "breville smart grinder pro review"
+      ]
+    },
+    {
+      "market": "GB",
+      "q": "sage barista express tips",
+      "source": "focus:barista-express",
+      "suggestions": [
+        "sage barista express tips and tricks",
+        "breville barista express tips",
+        "breville barista express tips and tricks",
+        "breville barista express tips reddit",
+        "sage barista express guide",
+        "sage barista express help",
+        "sage barista express impress tips",
+        "sage barista express impress tips and tricks",
+        "breville barista express guide"
+      ]
+    },
+    {
+      "market": "GB",
+      "q": "sage bambino tips",
+      "source": "focus:sage-bambino",
+      "suggestions": [
+        "sage bambino tips reddit",
+        "sage bambino tips and tricks",
+        "sage bambino guide",
+        "sage bambino help",
+        "sage bambino plus tips",
+        "sage bambino plus tips and tricks",
+        "sage bambino plus tips reddit",
+        "sage bambino how to use",
+        "sage bambino not working"
+      ]
+    },
+    {
+      "market": "GB",
+      "q": "sage bambino plus tips",
+      "source": "focus:bambino-plus",
+      "suggestions": [
+        "sage bambino plus tips and tricks",
+        "sage bambino plus tips reddit",
+        "sage bambino plus help",
+        "sage bambino plus steam tip",
+        "sage bambino plus wand tip",
+        "sage bambino plus not working",
+        "how to use sage bambino plus",
+        "sage bambino plus review",
+        "sage bambino plus setup"
+      ]
+    },
+    {
+      "market": "GB",
+      "q": "sage smart grinder pro tips",
+      "source": "focus:breville-smart-grinder-pro",
+      "suggestions": [
+        "sage smart grinder pro guide",
+        "sage smart grinder pro instructions",
+        "sage smart grinder pro review"
+      ]
+    },
+    {
+      "market": "US",
+      "q": "breville barista express upgrade",
+      "source": "focus:barista-express",
+      "suggestions": [
+        "breville barista express upgrades",
+        "breville barista express upgrade kit",
+        "breville barista express upgrade shower screen",
+        "breville barista express upgrade steam wand",
+        "breville barista express upgrade grinder",
+        "breville barista express portafilter upgrade",
+        "breville barista express burr upgrade",
+        "breville barista express impress upgrades",
+        "best breville barista express upgrades",
+        "breville barista express customer service"
+      ]
+    },
+    {
+      "market": "US",
+      "q": "breville bambino upgrade",
+      "source": "focus:sage-bambino",
+      "suggestions": [
+        "breville bambino upgrades",
+        "breville bambino upgrade portafilter",
+        "breville bambino upgrade kit",
+        "breville bambino upgrade parts",
+        "breville bambino upgrade steam wand",
+        "breville bambino upgrade shower screen",
+        "breville bambino plus upgrades",
+        "best breville bambino upgrades",
+        "breville bambino tamper upgrade",
+        "breville bambino plus upgrades reddit"
+      ]
+    },
+    {
+      "market": "US",
+      "q": "breville bambino plus upgrade",
+      "source": "focus:bambino-plus",
+      "suggestions": [
+        "breville bambino plus upgrades",
+        "breville bambino plus upgrades reddit",
+        "breville bambino plus upgrade portafilter",
+        "best breville bambino plus upgrades",
+        "breville bambino plus shower screen upgrade",
+        "breville bambino plus drip tray upgrade",
+        "breville bambino plus problems",
+        "difference between breville bambino and breville bambino plus",
+        "breville bambino plus specs",
+        "breville bambino plus release date"
+      ]
+    },
+    {
+      "market": "US",
+      "q": "breville smart grinder pro upgrade",
+      "source": "focus:breville-smart-grinder-pro",
+      "suggestions": [
+        "breville smart grinder pro update",
+        "breville smart grinder pro burr upgrade",
+        "breville smart grinder pro review",
+        "breville smart grinder pro not working"
+      ]
+    },
+    {
+      "market": "GB",
+      "q": "sage barista express upgrade",
+      "source": "focus:barista-express",
+      "suggestions": [
+        "sage barista express upgrades",
+        "breville barista express upgrades",
+        "breville barista express upgrade shower screen",
+        "breville barista express upgrade steam wand",
+        "breville barista express upgrade grinder",
+        "breville barista express portafilter upgrade",
+        "breville barista express burr upgrade",
+        "best breville barista express upgrades",
+        "sage barista express use",
+        "sage barista express first use"
+      ]
+    },
+    {
+      "market": "GB",
+      "q": "sage bambino upgrade",
+      "source": "focus:sage-bambino",
+      "suggestions": [
+        "sage bambino upgrades",
+        "sage bambino upgrades reddit",
+        "sage bambino upgrade portafilter",
+        "sage bambino plus upgrades",
+        "sage bambino plus portafilter upgrade",
+        "sage bambino steam wand upgrade",
+        "sage bambino shower screen upgrade",
+        "sage bambino plus shower screen upgrade",
+        "sage bambino plus not working",
+        "sage bambino plus review"
+      ]
+    },
+    {
+      "market": "GB",
+      "q": "sage bambino plus upgrade",
+      "source": "focus:bambino-plus",
+      "suggestions": [
+        "sage bambino plus upgrades",
+        "sage bambino plus portafilter upgrade",
+        "sage bambino plus basket upgrade",
+        "sage bambino plus shower screen upgrade",
+        "best upgrades for sage bambino plus",
+        "sage bambino plus not working",
+        "sage bambino plus review",
+        "sage bambino plus setup",
+        "reset sage bambino plus",
+        "sage bambino plus alternative"
+      ]
+    },
+    {
+      "market": "GB",
+      "q": "sage smart grinder pro upgrade",
+      "source": "focus:breville-smart-grinder-pro",
+      "suggestions": [
+        "sage smart grinder pro burr upgrade",
+        "sage smart grinder pro review",
+        "sage smart grinder pro instructions"
+      ]
+    },
+    {
+      "market": "US",
+      "q": "breville barista express not working",
+      "source": "focus:barista-express",
+      "suggestions": [
+        "breville barista express not working after cleaning",
+        "breville barista express grinder not working",
+        "breville barista express pump not working",
+        "breville barista express steamer not working",
+        "breville barista express steam wand not working",
+        "breville barista express pressure gauge not working",
+        "breville barista express milk frother not working",
+        "breville barista express impress auto dose not working",
+        "breville barista express won't turn on"
+      ]
+    },
+    {
+      "market": "US",
+      "q": "breville bambino not working",
+      "source": "focus:sage-bambino",
+      "suggestions": [
+        "breville bambino not working after descaling",
+        "breville bambino frother not working",
+        "breville bambino plus not working",
+        "breville bambino steamer not working",
+        "breville bambino wand not working",
+        "breville bambino steam wand not working",
+        "breville bambino cleaning cycle not working",
+        "breville bambino milk frother not working",
+        "breville bambino factory reset not working"
+      ]
+    },
+    {
+      "market": "US",
+      "q": "breville bambino plus not working",
+      "source": "focus:bambino-plus",
+      "suggestions": [
+        "breville bambino plus not working after descaling",
+        "breville bambino plus not starting cleaning cycle",
+        "breville bambino plus frother not working",
+        "breville bambino plus steamer not working",
+        "breville bambino plus buttons not working",
+        "breville bambino plus wand not working",
+        "breville bambino plus steam not working",
+        "breville bambino plus steam wand not working",
+        "breville bambino plus milk frother not working"
+      ]
+    },
+    {
+      "market": "US",
+      "q": "breville smart grinder pro not working",
+      "source": "focus:breville-smart-grinder-pro",
+      "suggestions": [
+        "breville smart grinder not working",
+        "breville grinder not working"
+      ]
+    },
+    {
+      "market": "GB",
+      "q": "sage barista express not working",
+      "source": "focus:barista-express",
+      "suggestions": [
+        "breville barista express grinder not working",
+        "sage barista express steam wand not working",
+        "breville barista express steam wand not working",
+        "breville barista express pressure gauge not working",
+        "sage barista express pressure not working",
+        "sage barista express problems",
+        "sage barista express not turning on",
+        "sage barista express faults",
+        "sage barista not working"
+      ]
+    },
+    {
+      "market": "GB",
+      "q": "sage bambino not working",
+      "source": "focus:sage-bambino",
+      "suggestions": [
+        "sage bambino not working after descale",
+        "sage bambino plus not working",
+        "sage bambino steamer not working",
+        "sage bambino wand not working",
+        "sage bambino frother not working",
+        "sage bambino steam wand not working",
+        "sage bambino milk frother not working",
+        "sage bambino cleaning cycle not working",
+        "sage bambino coffee machine not working"
+      ]
+    },
+    {
+      "market": "GB",
+      "q": "sage bambino plus not working",
+      "source": "focus:bambino-plus",
+      "suggestions": [
+        "sage bambino plus not working after filter change",
+        "sage bambino plus not working after cleaning cycle",
+        "sage bambino plus steamer not working",
+        "sage bambino plus frother not working",
+        "sage bambino plus buttons not working",
+        "sage bambino plus wand not working",
+        "sage bambino plus pump not working",
+        "sage bambino plus cleaning cycle not working",
+        "sage bambino plus steam wand not working"
+      ]
+    },
+    {
+      "market": "GB",
+      "q": "sage smart grinder pro not working",
+      "source": "focus:breville-smart-grinder-pro",
+      "suggestions": [
+        "sage smart grinder pro instructions",
+        "sage smart grinder pro reviews",
+        "sage grinder not working"
+      ]
+    },
+    {
+      "market": "US",
+      "q": "breville barista express vs",
+      "source": "focus:barista-express",
+      "suggestions": [
+        "breville barista express vs impress",
+        "breville barista express vs pro",
+        "breville barista express vs ninja luxe cafe",
+        "breville barista express vs bambino plus",
+        "breville barista express vs touch",
+        "breville barista express vs bambino",
+        "breville barista express vs delonghi la specialista",
+        "breville barista express vs ninja luxe pro",
+        "breville barista express vs ninja luxe cafe premier",
+        "breville barista express vs impress vs pro"
+      ]
+    },
+    {
+      "market": "US",
+      "q": "breville bambino vs",
+      "source": "focus:sage-bambino",
+      "suggestions": [
+        "breville bambino vs bambino plus",
+        "breville bambino vs barista express",
+        "breville bambino vs delonghi dedica",
+        "breville bambino vs casabrews",
+        "breville bambino vs delonghi classic espresso machine",
+        "breville bambino vs gaggia classic pro",
+        "breville bambino vs bambino plus reddit",
+        "breville bambino vs delonghi",
+        "breville bambino vs casabrews cm5418",
+        "breville bambino vs gaggia classic"
+      ]
+    },
+    {
+      "market": "US",
+      "q": "breville bambino plus vs",
+      "source": "focus:bambino-plus",
+      "suggestions": [
+        "breville bambino plus vs bambino",
+        "breville bambino plus vs barista express",
+        "breville bambino plus vs gaggia classic pro",
+        "breville bambino plus vs regular",
+        "breville bambino plus vs delonghi",
+        "breville bambino plus vs ninja luxe cafe",
+        "breville bambino plus vs gaggia classic pro e24",
+        "breville bambino plus vs barista pro",
+        "breville bambino plus vs barista express impress",
+        "breville bambino plus vs barista touch"
+      ]
+    },
+    {
+      "market": "US",
+      "q": "breville smart grinder pro vs",
+      "source": "focus:breville-smart-grinder-pro",
+      "suggestions": [
+        "breville smart grinder pro vs baratza encore esp",
+        "breville smart grinder pro vs baratza encore",
+        "breville smart grinder pro vs fellow opus 2",
+        "breville smart grinder pro vs df54",
+        "breville smart grinder pro vs baratza virtuoso plus",
+        "breville smart grinder pro vs opus 2",
+        "breville smart grinder pro vs fellow opus",
+        "breville smart grinder pro vs kitchenaid grinder",
+        "breville smart grinder pro vs. fellow ode 2",
+        "breville smart grinder pro vs dose control pro"
+      ]
+    },
+    {
+      "market": "GB",
+      "q": "sage barista express vs",
+      "source": "focus:barista-express",
+      "suggestions": [
+        "sage barista express vs pro",
+        "sage barista express vs impress",
+        "sage barista express vs ninja luxe",
+        "sage barista express vs bambino plus",
+        "sage barista express vs delonghi la specialista arte",
+        "sage barista express vs ninja luxe premier",
+        "sage barista express vs touch",
+        "sage barista express vs ninja luxe pro",
+        "sage barista express vs delonghi la specialista",
+        "sage barista express vs ninja luxe cafe"
+      ]
+    },
+    {
+      "market": "GB",
+      "q": "sage bambino vs",
+      "source": "focus:sage-bambino",
+      "suggestions": [
+        "sage bambino vs bambino plus",
+        "sage bambino vs delonghi dedica",
+        "sage bambino vs breville bambino",
+        "sage bambino vs gaggia classic",
+        "sage bambino vs barista express",
+        "sage bambino vs delonghi dedica duo",
+        "sage bambino vs delonghi",
+        "sage bambino vs duo temp pro",
+        "sage bambino vs breville slimline",
+        "sage bambino vs barista pro"
+      ]
+    },
+    {
+      "market": "GB",
+      "q": "sage bambino plus vs",
+      "source": "focus:bambino-plus",
+      "suggestions": [
+        "sage bambino plus vs bambino",
+        "sage bambino plus vs sage barista express",
+        "sage bambino plus vs delonghi dedica",
+        "sage bambino plus vs breville bambino plus",
+        "sage bambino plus vs gaggia classic pro",
+        "sage bambino plus vs barista pro",
+        "sage bambino plus vs lelit anna",
+        "sage bambino plus vs gaggia classic e24",
+        "sage bambino plus vs gaggia classic",
+        "sage bambino plus vs duo temp pro"
+      ]
+    },
+    {
+      "market": "GB",
+      "q": "sage smart grinder pro vs",
+      "source": "focus:breville-smart-grinder-pro",
+      "suggestions": [
+        "sage smart grinder pro vs baratza encore esp",
+        "sage smart grinder pro vs dose control pro",
+        "sage smart grinder pro vs df54",
+        "sage smart grinder pro vs eureka mignon specialita",
+        "sage smart grinder pro vs fellow opus",
+        "sage smart grinder pro vs niche zero",
+        "sage smart grinder pro vs df64",
+        "sage smart grinder pro vs barista express",
+        "sage smart grinder pro vs baratza encore"
+      ]
+    },
+    {
+      "market": "US",
+      "q": "why is my breville barista express",
+      "source": "focus:barista-express",
+      "suggestions": [
+        "why is my breville barista express not getting enough pressure",
+        "why is my breville barista express not pulling shots",
+        "why is my breville barista express not grinding",
+        "why is my breville barista express not building pressure",
+        "why is my breville barista express grinder not working",
+        "why is my breville barista express leaking",
+        "why is my breville barista express filter size flashing",
+        "why is the breville barista express on sale",
+        "my breville barista express has no pressure"
+      ]
+    },
+    {
+      "market": "US",
+      "q": "why is my breville bambino",
+      "source": "focus:sage-bambino",
+      "suggestions": [
+        "why is my breville bambino plus lights flashing",
+        "why is my breville bambino not pulling a full shot",
+        "why is my breville bambino not working",
+        "why is my breville bambino lights flashing",
+        "why is my breville bambino pulling watery shots",
+        "why is my breville bambino not pulling shots",
+        "why is my breville bambino pulling short shots",
+        "why is my breville bambino flashing",
+        "why is my breville bambino spraying",
+        "why is my breville bambino leaking water"
+      ]
+    },
+    {
+      "market": "US",
+      "q": "why is my breville bambino plus",
+      "source": "focus:bambino-plus",
+      "suggestions": [
+        "why is my breville bambino plus lights flashing",
+        "why is my breville bambino plus not working",
+        "why is my breville bambino plus leaking",
+        "why is the breville bambino plus a top espresso machine",
+        "is the breville bambino plus worth it",
+        "is the breville bambino plus a good espresso machine",
+        "is the breville bambino plus good",
+        "is the breville bambino plus automatic",
+        "is the breville bambino plus easy to clean",
+        "is the breville bambino plus a dual boiler"
+      ]
+    },
+    {
+      "market": "US",
+      "q": "why is my breville smart grinder pro",
+      "source": "focus:breville-smart-grinder-pro",
+      "suggestions": []
+    }
+  ],
+  "web": [
+    {
+      "site": "coffeegeek.com",
+      "q": "breville bambino grinder",
+      "provider": "tavily",
+      "results": [
+        {
+          "title": "Black Friday 2026 Deals for Canadians - CoffeeGeek",
+          "url": "https://coffeegeek.com/blog/deals/black-friday-coffee-and-espresso-deals-2026-for-canadians",
+          "date": null,
+          "age": null,
+          "excerpt": "### Breville Bambino Plus The Bambino Plus packs 3-second ThermoJet heating, PID control, a 3-way solenoid, and auto microfoam steaming, into a compact body. Add a good grinder and you're set. The special $430 price for the almond nougat colour is the lowest price in N. America ("
+        },
+        {
+          "title": "Best Coffee and Espresso Gifts Under $250 - CoffeeGeek",
+          "url": "https://coffeegeek.com/blog/new-products/best-holiday-coffee-espresso-gifts-under-250-for-2025",
+          "date": null,
+          "age": null,
+          "excerpt": "The X-Ultra is also available in three colour choices (we love the slate blue one). It is one of the best manual grinders on the market, and would be a perfect gift for the espresso or coffee geek in your life, and it’s $10 less than last year. Even comes with a nifty case! Brevi"
+        },
+        {
+          "title": "Best Coffee + Espresso Gifts Under $100 for 2025 - CoffeeGeek",
+          "url": "https://coffeegeek.com/blog/new-products/best-coffee-espresso-gifts-under-100-for-2025",
+          "date": null,
+          "age": null,
+          "excerpt": "$88 . In a pinch, it’ll do an espresso grind, and would work well with pressurized baskets like those that come with the Breville Bambini and Bambino Plus, but we cannot recommend this grinder if espresso is your primary requirement. [...] The tamper is the company’s highest mode"
+        },
+        {
+          "title": "News Archives - CoffeeGeek",
+          "url": "https://coffeegeek.com/blog/news",
+          "date": null,
+          "age": null,
+          "excerpt": "Breville Smart Grinder Pro. Breville Bambino coffeegeek. CoffeeGeek has been online for 25 years now, educating, entertaining, and connecting the specialty"
+        },
+        {
+          "title": "Breville Bambino Archives - CoffeeGeek",
+          "url": "https://coffeegeek.com/tag/breville-bambino",
+          "date": null,
+          "age": null,
+          "excerpt": "Title: Breville Bambino Archives - CoffeeGeek Coffee Health Benefits in 2024. ### Up to Date Health Benefits of Coffee. There's been new scientific studies regarding coffee's health benefits. Learn how this complex drink improves brain function and staves off ... MHW-3Bomber F74 "
+        },
+        {
+          "title": "Cyber Monday Coffee and Espresso Deals 2025 - CoffeeGeek",
+          "url": "https://coffeegeek.com/blog/deals/cyber-monday-coffee-and-espresso-deals-2025",
+          "date": null,
+          "age": null,
+          "excerpt": "This is the best machine in Dedica lineup, and is De'longhi's answer to the Breville Bambino Plus. Has an improved portafilter, better cup clearance, full temperature controls, a 3 way solenoid valve, and more. A fantastic entry level machine. Regular Price: $499 Sale Price: $299"
+        },
+        {
+          "title": "Kingrinder P2 Manual Coffee Grinder - CoffeeGeek",
+          "url": "https://coffeegeek.com/reviews/snapshot/kingrinder-p2-manual-grinder-budget-coffee-clarity-that-surprises",
+          "date": null,
+          "age": null,
+          "excerpt": "By submitting this form, you are consenting to receive marketing emails from: CoffeeGeek, 126 - 1644 Hillside Ave., P.O. Box 355, Victoria, BC, V8T 3A0, You can revoke your consent to receive emails at any time by using the SafeUnsubscribe® link, found at the bottom of every emai"
+        },
+        {
+          "title": "Best Espresso Gifts Under $50 for 2025 - CoffeeGeek",
+          "url": "https://coffeegeek.com/blog/new-products/best-espresso-gifts-under-50-for-2025",
+          "date": null,
+          "age": null,
+          "excerpt": "They’ll never see this gift coming, but will come to appreciate your insider knowledge on getting the most out of their Breville Barista line machine (also the Infuser and Bambinos). Breville Knockbox 10 Breville Direct (US/CA) $34 Breville Knock Box 10 In 2024, Breville redesign"
+        },
+        {
+          "title": "Ninja Luxe Café Premier Full Review - CoffeeGeek",
+          "url": "https://coffeegeek.com/reviews/fullreview/ninja-luxe-cafe-premier-full-review",
+          "date": null,
+          "age": null,
+          "excerpt": "However, the Ninja destroys it on features. The Ninja has Cold Brew, Cold Foam, and a more “hands-off” milk workflow with the “Queue Milk” function. The Breville requires you to manually steam the milk; you have to hold the pitcher and learn the technique yourself. The Breville’s"
+        },
+        {
+          "title": "Black Friday Coffee and Espresso Deals for 2026 - CoffeeGeek",
+          "url": "https://coffeegeek.com/blog/deals/black-friday-coffee-and-espresso-deals-for-2026",
+          "date": null,
+          "age": null,
+          "excerpt": "The Breville Barista Touch packs an easy touchscreen, built-in grinder, 3-second ThermoJet heat-up, and hands-free auto milk steaming, plus custom drink presets. At $200 off, this is the lowest price of the year. Regular Price: $1000Sale Price: $800 Braun Multiserve Brewer ### Br"
+        }
+      ]
+    },
+    {
+      "site": "coffeeforums.co.uk",
+      "q": "breville bambino grinder",
+      "provider": "tavily",
+      "results": [
+        {
+          "title": "Baratza Encore ESP grind issues and sour extraction - Coffee Forums",
+          "url": "https://www.coffeeforums.co.uk/threads/baratza-encore-esp-grind-issues-and-sour-extraction.75588",
+          "date": null,
+          "age": null,
+          "excerpt": "I am trying to choose between a Baratza Encore ESP and the Breville Smart Grinder Pro. Every single one comes out extremely sour, my Bambino"
+        },
+        {
+          "title": "Best coffee grinder, expert guide to choose",
+          "url": "https://www.coffeeforums.co.uk/threads/best-coffee-grinder-expert-guide-to-choose.74952",
+          "date": null,
+          "age": null,
+          "excerpt": "Breville BCG820BSS Smart Grinder Pro. I spent hours researching across review sites like Wirecutter, CNET, Good Housekeeping, Consumer Reports, and The Spruce, as well as expert coffee blogs and forums. After that I decided to ask a few coffee experts for their opinion so I could"
+        },
+        {
+          "title": "What's New | Page 2 - Coffee Forums",
+          "url": "https://www.coffeeforums.co.uk/whats-new/posts/1108653/page-2",
+          "date": null,
+          "age": null,
+          "excerpt": "All Grinders & Hand-Grinders. Grinders Kendal, England … 5 C Bambino Plus cleaning cycle design fault. New grinder dilemma."
+        },
+        {
+          "title": "Barista Touch Start Up Error ER05",
+          "url": "https://www.coffeeforums.co.uk/threads/barista-touch-start-up-error-er05.51096",
+          "date": null,
+          "age": null,
+          "excerpt": "Title: Barista Touch Start Up Error ER05 Barista Touch Start Up Error ER05 | Coffee Forums. Just received my Sage Barista Touch machine and was looking forward to having some nice coffee this morning but unfortunately, the machine is not even starting up. Just received my Sage Ba"
+        },
+        {
+          "title": "CASO Design BaristaChef Pro Coffee Grinder",
+          "url": "https://www.coffeeforums.co.uk/threads/caso-design-baristachef-pro-coffee-grinder.76657",
+          "date": null,
+          "age": null,
+          "excerpt": "It's a stepped grinder and reviews suggest you might struggle finding a perfect grind for espresso. Seems one click between too course and too"
+        },
+        {
+          "title": "My observations on the Niche Zero grinder",
+          "url": "https://www.coffeeforums.co.uk/threads/my-observations-on-the-niche-zero-grinder.43609",
+          "date": null,
+          "age": null,
+          "excerpt": "It is fairly quite and does not take too long to grind a dose of coffee, no more time really than single dosing a commercial grinder, except the ek43. The grind quality is questionable (I personally do not think that you should have to do as much prep as you are forced to do with"
+        },
+        {
+          "title": "Oooh what's this ? Compak grinder",
+          "url": "https://www.coffeeforums.co.uk/threads/oooh-whats-this-compak-grinder.25563/post-354141",
+          "date": null,
+          "age": null,
+          "excerpt": "1. J Sold jerome221Mar 5, 2014 Compak K10 Fresh Grinder - Black Compak K10 Fresh Grinder - Black Fast 68mm conical (same as a Robur), 420 rpm, 1 or 2 shot or manual on-demand grinder. 3. T Coffee Accessories thanasisnasOct 22, 2014 Compak K10 fresh Grinder Parts Hi. I m thinking "
+        },
+        {
+          "title": "Rhinowares grinder advice",
+          "url": "https://www.coffeeforums.co.uk/threads/rhinowares-grinder-advice.43829",
+          "date": null,
+          "age": null,
+          "excerpt": "3. L Coffee Accessories LsanvitaleSep 11, 2017 Grinder advice with Simonelli Musica Lux Newbie looking for advice. 4. A Sold alip_93Sep 18, 2017 Rhinowares Coffee Hand Grinder £20 Excellent condition Rhinowares Coffee Grinder. 5. Sold GrimleyOct 22, 2017 Rhinowares Coffee Hand Gr"
+        },
+        {
+          "title": "Oracle grinder issue | Coffee Forums",
+          "url": "https://coffeeforums.co.uk/threads/oracle-grinder-issue.75506",
+          "date": null,
+          "age": null,
+          "excerpt": "Create thread New Forums Login / Join. Having searched through 25 pages of threads, I cannot find the answer to my question. My Oracle had been working fine for many years with the grinder set at around 19 on the grind setting. Just needing a tweak in either direction with a new "
+        },
+        {
+          "title": "Aequator Brasil (rijo42) Grinder issue",
+          "url": "https://www.coffeeforums.co.uk/threads/aequator-brasil-rijo42-grinder-issue.73719",
+          "date": null,
+          "age": null,
+          "excerpt": "Aequator Brasil (rijo42) Grinder issue | Coffee Forums. Tried resetting by means of the power switch, and unplugging it for several minutes, tried clearing the error codes after entering the service password, but still \"blocked grinder1\" message. After checking the white connecto"
+        }
+      ]
+    },
+    {
+      "site": "reddit.com/r/espresso",
+      "q": "breville bambino plus grinder",
+      "provider": "tavily",
+      "results": [
+        {
+          "title": "r/espresso on Reddit: Just picked up a Breville Bambino Plus. Now I ...",
+          "url": "https://www.reddit.com/r/espresso/comments/1y1nydm/just_picked_up_a_breville_bambino_plus_now_im",
+          "date": null,
+          "age": null,
+          "excerpt": "The Bambino Plus is brilliant for convenience, particularly the automatic milk texturing, but I do miss the 58mm portafilter and the more"
+        },
+        {
+          "title": "Need help: [Breville bambino + Breville grinder] : r/espresso - Reddit",
+          "url": "https://www.reddit.com/r/espresso/comments/1xmwdmd/need_help_breville_bambino_breville_grinder",
+          "date": null,
+          "age": null,
+          "excerpt": "Your dose may be too low. Does it clear the razor tool after tamping?"
+        },
+        {
+          "title": "Was in the market for a bambino plus but found this. Help me ...",
+          "url": "https://www.reddit.com/r/espresso/comments/1xu04rr/was_in_the_market_for_a_bambino_plus_but_found",
+          "date": null,
+          "age": null,
+          "excerpt": "Completely agree. It's not a top tier grinder by any means but it's 100% good enough to learn espresso with. Especially for milk drinks. I"
+        },
+        {
+          "title": "Help me justify the bambino plus. It seems overhyped? : r/espresso",
+          "url": "https://www.reddit.com/r/espresso/comments/1x184xj/help_me_justify_the_bambino_plus_it_seems",
+          "date": null,
+          "age": null,
+          "excerpt": "It's so light and flimsy, when I lock in my portafilter the whole machine almost tips over, the steam wand only has two positions (down and up,"
+        },
+        {
+          "title": "Which grinder for the Breville Bambino Plus? [$300] - Reddit",
+          "url": "https://www.reddit.com/r/espresso/comments/1w4y0c4/which_grinder_for_the_breville_bambino_plus_300",
+          "date": null,
+          "age": null,
+          "excerpt": "I am planning on getting the Breville Bambino Plus, and the DF54 v4 grinder has piqued my interest. I have a budget of around 500nzd"
+        },
+        {
+          "title": "First pull from Breville Bambino with Krups blade grinder - Reddit",
+          "url": "https://www.reddit.com/r/espresso/comments/1rvlb5b/first_pull_from_breville_bambino_with_krups_blade",
+          "date": null,
+          "age": null,
+          "excerpt": "The double walled basket is for pre-ground or otherwise espresso-unsuitable grinds (blade ground I suppose) and will never make \"true\" espresso"
+        },
+        {
+          "title": "1:2.5 in 20 seconds [Breville Bambino Plus with DF54 grinder] - Reddit",
+          "url": "https://www.reddit.com/r/espresso/comments/1tjm4ly/125_in_20_seconds_breville_bambino_plus_with_df54",
+          "date": null,
+          "age": null,
+          "excerpt": "TLDR: What settings to adjust on BB+ to fix 1:2.5ish in 20 seconds? Or what else to do? Got a Breville Bambino Plus and DF54 set up going on"
+        },
+        {
+          "title": "Why do I need to grind so coarse? [Breville Bambino Plus/Baratza ...",
+          "url": "https://www.reddit.com/r/espresso/comments/1ubmutx/why_do_i_need_to_grind_so_coarse_breville_bambino",
+          "date": null,
+          "age": null,
+          "excerpt": "It's more likely the grinder than it is the Bambino this grinder is less consistent between makes then it should be."
+        },
+        {
+          "title": "Tips for a newbie with a bambino plus, what else to buy? - Reddit",
+          "url": "https://www.reddit.com/r/espresso/comments/1uwgyu2/tips_for_a_newbie_with_a_bambino_plus_what_else",
+          "date": null,
+          "age": null,
+          "excerpt": "You can buy store ground (fine grind) coffee and use the pressurized 2 cup basket to get a decent shot especially for milk based drinks. Later"
+        }
+      ]
+    },
+    {
+      "site": "reddit.com/r/Coffee",
+      "q": "breville bambino plus grinder",
+      "provider": "tavily",
+      "results": [
+        {
+          "title": "Done with Bambino : r/Coffee - Reddit",
+          "url": "https://www.reddit.com/r/Coffee/comments/1xmxded/done_with_bambino",
+          "date": null,
+          "age": null,
+          "excerpt": "Unpopular opinion: Breville Bambino Plus + Smart Grinder Pro is the best setup (cost, time efficiency, ease of use, shot quality) · r/espresso"
+        }
+      ]
+    },
+    {
+      "site": "home-barista.com",
+      "q": "breville bambino plus grinder",
+      "provider": "tavily",
+      "results": [
+        {
+          "title": "Thoughts on a used espresso machine as a starter?",
+          "url": "https://www.home-barista.com/advice/thoughts-on-used-espresso-machine-as-starter-t104335.html",
+          "date": null,
+          "age": null,
+          "excerpt": "I have no experience with the bambino plus so I can't comment on the comparison - I'll just say that at the time I didn't want to buy a separate grinder so the BBE was the best option for me. Since you have a grinder already your needs may be different. I paid I think $350-$400 f"
+        },
+        {
+          "title": "Fellow Opus - beware for espresso",
+          "url": "https://www.home-barista.com/grinders/fellow-opus-beware-for-espresso-t102453.html",
+          "date": null,
+          "age": null,
+          "excerpt": "A friend was recently the recipient of coffee gear by her adult kids because they knew how much she liked her espresso-milk drinks. After advice from various sales people they decided on an Opus grinder and Bambino machine. I've been over to do some informal help on how to get th"
+        },
+        {
+          "title": "Scale recommendations that will fit on Bambino Plus drip tray?",
+          "url": "https://www.home-barista.com/advice/scale-recommendations-that-will-fit-on-bambino-plus-drip-tray-t104389.html",
+          "date": null,
+          "age": null,
+          "excerpt": "## Scale recommendations that will fit on Bambino Plus drip tray? sandithompson58 Posts: 2 Joined: 5 months ago I'm in the market for a reliable and accurate scale with timer and tare functions that will fit on the drip tray of my Breville Bambino Plus. Any recommendations would "
+        },
+        {
+          "title": "Flair 58 Plus 2 Review - Announcements",
+          "url": "https://www.home-barista.com/announcements/flair-58-plus-2-review-t102476.html",
+          "date": null,
+          "age": null,
+          "excerpt": "lever machine by deuxcv « August 3rd, 2026, 9:02 am Lever Espresso Machines Should I delete my negative review? by AlexAA « February 17th, 2026, 9:23 am Knockbox Izzo Alex Duetto IV - 4 year review by LittleCoffee « January 30th, 2026, 1:27 am Buying Advice Bambino plus PCB press"
+        },
+        {
+          "title": "Flair 58 Plus 2 Review - Announcements",
+          "url": "https://home-barista.com/announcements/flair-58-plus-2-review-t102476.html",
+          "date": null,
+          "age": null,
+          "excerpt": "lever machine by deuxcv « August 3rd, 2026, 9:02 am Lever Espresso Machines Should I delete my negative review? by AlexAA « February 17th, 2026, 9:23 am Knockbox Izzo Alex Duetto IV - 4 year review by LittleCoffee « January 30th, 2026, 1:27 am Buying Advice Bambino plus PCB press"
+        },
+        {
+          "title": "Breville Oracle Review - Months of Testing Reveal Serious Inconsistency Issues",
+          "url": "https://www.home-barista.com/espresso-machines/breville-oracle-review-months-testing-reveal-serious-inconsistency-issues-t102154.html",
+          "date": null,
+          "age": null,
+          "excerpt": "1\\. I reviewed the 2\\. The Oracle BES980 appears to share similar espresso machine components, but differs by adding a built-in grinder, autotamper, and auto milk frother. This makes it likely that the inconsistencies derive from the grinder/tamping mechanism, rather than the vol"
+        },
+        {
+          "title": "Breville Oracle Review - Months of Testing Reveal Serious Inconsistency Issues",
+          "url": "https://home-barista.com/espresso-machines/breville-oracle-review-months-testing-reveal-serious-inconsistency-issues-t102154.html",
+          "date": null,
+          "age": null,
+          "excerpt": "1\\. I reviewed the 2\\. The Oracle BES980 appears to share similar espresso machine components, but differs by adding a built-in grinder, autotamper, and auto milk frother. This makes it likely that the inconsistencies derive from the grinder/tamping mechanism, rather than the vol"
+        },
+        {
+          "title": "Breville Oracle Review - Months of Testing Reveal Serious Inconsistency Issues",
+          "url": "https://www.home-barista.com/forums/viewtopic.php?t=102154",
+          "date": null,
+          "age": null,
+          "excerpt": "1\\. I reviewed the 2\\. The Oracle BES980 appears to share similar espresso machine components, but differs by adding a built-in grinder, autotamper, and auto milk frother. This makes it likely that the inconsistencies derive from the grinder/tamping mechanism, rather than the vol"
+        },
+        {
+          "title": "Lagom Casa vs Varia VS4 - which is the better upgrade from a Breville Smart Grinder Pro?",
+          "url": "https://www.home-barista.com/advice/lagom-casa-vs-varia-vs4-which-is-better-upgrade-from-breville-smart-grinder-pro-t102409.html",
+          "date": null,
+          "age": null,
+          "excerpt": "\\- It has step-less grind size adjustment, great build quality, and no mechanical difference to the more expensive versions of the Kinu grinders (they just have more metal and magnetic components. Burrs are even the same) \\- Price - at $200 it was less than half the price of the "
+        },
+        {
+          "title": "Breville Spiral Luxe automated pourover machine",
+          "url": "https://home-barista.com/brewing/breville-spiral-luxe-automated-pourover-machine-t105039.html",
+          "date": null,
+          "age": null,
+          "excerpt": "Agreed. I think the inclusion of the grinder, which adds to the cost, is going to be a turnoff for a lot of people on this forum, and I do expect this thread to eventually fade into obscurity. Now if they ever came out with a version without the grinder... But that really isn't B"
+        }
+      ]
+    },
+    {
+      "site": "coffeegeek.com",
+      "q": "breville bambino plus grinder",
+      "provider": "tavily",
+      "results": [
+        {
+          "title": "Black Friday 2026 Deals for Canadians - CoffeeGeek",
+          "url": "https://coffeegeek.com/blog/deals/black-friday-coffee-and-espresso-deals-2026-for-canadians",
+          "date": null,
+          "age": null,
+          "excerpt": "### Breville Bambino Plus The Bambino Plus packs 3-second ThermoJet heating, PID control, a 3-way solenoid, and auto microfoam steaming, into a compact body. Add a good grinder and you're set. The special $430 price for the almond nougat colour is the lowest price in N. America ("
+        },
+        {
+          "title": "Best Coffee and Espresso Gifts Under $250 - CoffeeGeek",
+          "url": "https://coffeegeek.com/blog/new-products/best-holiday-coffee-espresso-gifts-under-250-for-2025",
+          "date": null,
+          "age": null,
+          "excerpt": "First, it’s the lowest priced machine to have Breville’s instant on, instant steam thermojet system. That means the Bambino is ready to brew coffee 3 seconds after turning on. Transition from brew to steam also takes less than 3 seconds. Second, there’s a dedicated hot water butt"
+        },
+        {
+          "title": "Cyber Monday Coffee and Espresso Deals 2025 - CoffeeGeek",
+          "url": "https://coffeegeek.com/blog/deals/cyber-monday-coffee-and-espresso-deals-2025",
+          "date": null,
+          "age": null,
+          "excerpt": "This is the best machine in Dedica lineup, and is De'longhi's answer to the Breville Bambino Plus. Has an improved portafilter, better cup clearance, full temperature controls, a 3 way solenoid valve, and more. A fantastic entry level machine. Regular Price: $499 Sale Price: $299"
+        },
+        {
+          "title": "Best Coffee + Espresso Gifts Under $100 for 2025 - CoffeeGeek",
+          "url": "https://coffeegeek.com/blog/new-products/best-coffee-espresso-gifts-under-100-for-2025",
+          "date": null,
+          "age": null,
+          "excerpt": "$88 . In a pinch, it’ll do an espresso grind, and would work well with pressurized baskets like those that come with the Breville Bambini and Bambino Plus, but we cannot recommend this grinder if espresso is your primary requirement. [...] The tamper is the company’s highest mode"
+        },
+        {
+          "title": "breville bambino plus Archives - CoffeeGeek",
+          "url": "https://coffeegeek.com/tag/breville-bambino-plus/feed",
+          "date": null,
+          "age": null,
+          "excerpt": "Title: breville bambino plus Archives - CoffeeGeek breville bambino plus Archives - CoffeeGeek https://coffeegeek.com/tag/breville-bambino-plus/ The World's Most Read Coffee and Espresso Resource Sun, 20 Oct 2024 09:38:48 +0000 en-US hourly 1 https://wordpress.org/? v=6.9.4 https"
+        },
+        {
+          "title": "News Archives - CoffeeGeek",
+          "url": "https://coffeegeek.com/blog/news",
+          "date": null,
+          "age": null,
+          "excerpt": "Breville Smart Grinder Pro. November 1, 2023. Baratza Encore ESP Grinder ... Breville Bambino · a coffeegeek advertiser and supporter. want to reach a"
+        },
+        {
+          "title": "Breville Bambino Archives - CoffeeGeek",
+          "url": "https://coffeegeek.com/tag/breville-bambino",
+          "date": null,
+          "age": null,
+          "excerpt": "Title: Breville Bambino Archives - CoffeeGeek Coffee Health Benefits in 2024. ### Up to Date Health Benefits of Coffee. There's been new scientific studies regarding coffee's health benefits. Learn how this complex drink improves brain function and staves off ... MHW-3Bomber F74 "
+        },
+        {
+          "title": "Black Friday Coffee and Espresso Deals for 2026 - CoffeeGeek",
+          "url": "https://coffeegeek.com/blog/deals/black-friday-coffee-and-espresso-deals-for-2026",
+          "date": null,
+          "age": null,
+          "excerpt": "The Breville Barista Touch packs an easy touchscreen, built-in grinder, 3-second ThermoJet heat-up, and hands-free auto milk steaming, plus custom drink presets. At $200 off, this is the lowest price of the year. Regular Price: $1000Sale Price: $800 Braun Multiserve Brewer ### Br"
+        },
+        {
+          "title": "Best Espresso Gifts Under $50 for 2025 - CoffeeGeek",
+          "url": "https://coffeegeek.com/blog/new-products/best-espresso-gifts-under-50-for-2025",
+          "date": null,
+          "age": null,
+          "excerpt": "They’ll never see this gift coming, but will come to appreciate your insider knowledge on getting the most out of their Breville Barista line machine (also the Infuser and Bambinos). Breville Knockbox 10 Breville Direct (US/CA) $34 Breville Knock Box 10 In 2024, Breville redesign"
+        },
+        {
+          "title": "Ninja Luxe Café Premier Full Review - CoffeeGeek",
+          "url": "https://coffeegeek.com/reviews/fullreview/ninja-luxe-cafe-premier-full-review",
+          "date": null,
+          "age": null,
+          "excerpt": "However, the Ninja destroys it on features. The Ninja has Cold Brew, Cold Foam, and a more “hands-off” milk workflow with the “Queue Milk” function. The Breville requires you to manually steam the milk; you have to hold the pitcher and learn the technique yourself. The Breville’s"
+        }
+      ]
+    },
+    {
+      "site": "coffeeforums.co.uk",
+      "q": "breville bambino plus grinder",
+      "provider": "tavily",
+      "results": [
+        {
+          "title": "Baratza Encore ESP grind issues and sour extraction - Coffee Forums",
+          "url": "https://www.coffeeforums.co.uk/threads/baratza-encore-esp-grind-issues-and-sour-extraction.75588",
+          "date": null,
+          "age": null,
+          "excerpt": "my Bambino Plus seems to have a pressure issue. is coming through in about 5 seconds instead of the 20+ it should be taking."
+        },
+        {
+          "title": "What's New | Page 2 - Coffee Forums",
+          "url": "https://www.coffeeforums.co.uk/whats-new/posts/1108653/page-2",
+          "date": null,
+          "age": null,
+          "excerpt": "All Grinders & Hand-Grinders. Used £2,350.00. Used 5 C Bambino Plus cleaning cycle design fault. New grinder dilemma."
+        },
+        {
+          "title": "Sage Oracle Jet - VERY Slow Extraction",
+          "url": "https://www.coffeeforums.co.uk/threads/sage-oracle-jet-very-slow-extraction.74093",
+          "date": null,
+          "age": null,
+          "excerpt": "3. F Sage Forum fiefsterApr 5, 2024 Help requiredSage Oracle long grind Hi, I have a Sage Oracle and am very happy with it. 4. Z Coffee Machines ZeddJun 27, 2024 SoldSAGE ORACLE TOUCH £600.00 Bradley Stoke, England 0 739Zedd replied Jun 27, 2024. 5. B General Coffee Discussions B"
+        },
+        {
+          "title": "Best coffee grinder, expert guide to choose",
+          "url": "https://www.coffeeforums.co.uk/threads/best-coffee-grinder-expert-guide-to-choose.74952",
+          "date": null,
+          "age": null,
+          "excerpt": "Breville BCG820BSS Smart Grinder Pro. I spent hours researching across review sites like Wirecutter, CNET, Good Housekeeping, Consumer Reports, and The Spruce, as well as expert coffee blogs and forums. After that I decided to ask a few coffee experts for their opinion so I could"
+        },
+        {
+          "title": "Barista Touch Start Up Error ER05",
+          "url": "https://www.coffeeforums.co.uk/threads/barista-touch-start-up-error-er05.51096",
+          "date": null,
+          "age": null,
+          "excerpt": "Title: Barista Touch Start Up Error ER05 Barista Touch Start Up Error ER05 | Coffee Forums. Just received my Sage Barista Touch machine and was looking forward to having some nice coffee this morning but unfortunately, the machine is not even starting up. Just received my Sage Ba"
+        },
+        {
+          "title": "My observations on the Niche Zero grinder",
+          "url": "https://www.coffeeforums.co.uk/threads/my-observations-on-the-niche-zero-grinder.43609",
+          "date": null,
+          "age": null,
+          "excerpt": "It is fairly quite and does not take too long to grind a dose of coffee, no more time really than single dosing a commercial grinder, except the ek43. The grind quality is questionable (I personally do not think that you should have to do as much prep as you are forced to do with"
+        },
+        {
+          "title": "CASO Design BaristaChef Pro Coffee Grinder",
+          "url": "https://www.coffeeforums.co.uk/threads/caso-design-baristachef-pro-coffee-grinder.76657",
+          "date": null,
+          "age": null,
+          "excerpt": "It's a stepped grinder and reviews suggest you might struggle finding a perfect grind for espresso. Seems one click between too course and too"
+        },
+        {
+          "title": "Oooh what's this ? Compak grinder",
+          "url": "https://www.coffeeforums.co.uk/threads/oooh-whats-this-compak-grinder.25563/post-354141",
+          "date": null,
+          "age": null,
+          "excerpt": "1. J Sold jerome221Mar 5, 2014 Compak K10 Fresh Grinder - Black Compak K10 Fresh Grinder - Black Fast 68mm conical (same as a Robur), 420 rpm, 1 or 2 shot or manual on-demand grinder. 3. T Coffee Accessories thanasisnasOct 22, 2014 Compak K10 fresh Grinder Parts Hi. I m thinking "
+        },
+        {
+          "title": "Rhinowares grinder advice",
+          "url": "https://www.coffeeforums.co.uk/threads/rhinowares-grinder-advice.43829",
+          "date": null,
+          "age": null,
+          "excerpt": "3. L Coffee Accessories LsanvitaleSep 11, 2017 Grinder advice with Simonelli Musica Lux Newbie looking for advice. 4. A Sold alip_93Sep 18, 2017 Rhinowares Coffee Hand Grinder £20 Excellent condition Rhinowares Coffee Grinder. 5. Sold GrimleyOct 22, 2017 Rhinowares Coffee Hand Gr"
+        },
+        {
+          "title": "Aequator Brasil (rijo42) Grinder issue",
+          "url": "https://www.coffeeforums.co.uk/threads/aequator-brasil-rijo42-grinder-issue.73719",
+          "date": null,
+          "age": null,
+          "excerpt": "Aequator Brasil (rijo42) Grinder issue | Coffee Forums. Tried resetting by means of the power switch, and unplugging it for several minutes, tried clearing the error codes after entering the service password, but still \"blocked grinder1\" message. After checking the white connecto"
+        }
+      ]
+    },
+    {
+      "site": "reddit.com/r/espresso",
+      "q": "breville smart grinder pro grinder",
+      "provider": "tavily",
+      "results": [
+        {
+          "title": "Is the Breville smart grinder pro worth it? : r/espresso",
+          "url": "https://www.reddit.com/r/espresso/comments/r1wak7/is_the_breville_smart_grinder_pro_worth_it",
+          "date": null,
+          "age": null,
+          "excerpt": "Title: Is the Breville smart grinder pro worth it? : r/espresso Skip to main contentIs the Breville smart grinder pro worth it? Image 1 Go to espresso. # Is the Breville smart grinder pro worth it? I need to know if it's worth for the price (I found it for USD 199), i need a expr"
+        },
+        {
+          "title": "Should I buy this Breville Smart Grinder Pro for $100? [$200] : r/espresso",
+          "url": "https://www.reddit.com/r/espresso/comments/1jfvqq0/should_i_buy_this_breville_smart_grinder_pro_for",
+          "date": null,
+          "age": null,
+          "excerpt": "Title: Should I buy this Breville Smart Grinder Pro for $100? [$200] : r/espresso # Should I buy this Breville Smart Grinder Pro for $100? Skip to main contentShould I buy this Breville Smart Grinder Pro for $100? Open menu Open navigationGo to Reddit Home. Image 1 Go to espresso"
+        },
+        {
+          "title": "Smart Grinder Pro : Coffee Retention : r/espresso",
+          "url": "https://www.reddit.com/r/espresso/comments/n38xxa/smart_grinder_pro_coffee_retention",
+          "date": null,
+          "age": null,
+          "excerpt": "Title: Smart Grinder Pro : Coffee Retention : r/espresso # Smart Grinder Pro : Coffee Retention : r/espresso. Skip to main contentSmart Grinder Pro : Coffee Retention : r/espresso. Open menu Open navigationGo to Reddit Home. Sign UpSign up for RedditLog InLog in to Reddit. Expand"
+        },
+        {
+          "title": "Breville Smart Grinder Pro grinding very coarse after removal of burrs for cleaning (Elaboration in Comments) : r/espresso",
+          "url": "https://www.reddit.com/r/espresso/comments/nlav3x/breville_smart_grinder_pro_grinding_very_coarse",
+          "date": null,
+          "age": null,
+          "excerpt": "Skip to main contentBreville Smart Grinder Pro grinding very coarse after removal of burrs for cleaning (Elaboration in Comments) : r/espresso. # Breville Smart Grinder Pro grinding very coarse after removal of burrs for cleaning (Elaboration in Comments). * : r/espresso - Brevil"
+        },
+        {
+          "title": "Breville Bambino Plus + Smart Grinder Pro is the best setup (cost, time efficiency, ease of use, shot quality) : r/espresso",
+          "url": "https://www.reddit.com/r/espresso/comments/w29wq0/unpopular_opinion_breville_bambino_plus_smart",
+          "date": null,
+          "age": null,
+          "excerpt": "Title: Breville Bambino Plus + Smart Grinder Pro is the best setup (cost, time efficiency, ease of use, shot quality) : r/espresso # Unpopular opinion: Breville Bambino Plus + Smart Grinder Pro is the best setup (cost, time efficiency, ease of use, shot quality) : r/espresso. Ski"
+        },
+        {
+          "title": "Breville Smart Grinder Pro VS Breville Dose Control : r/espresso",
+          "url": "https://www.reddit.com/r/espresso/comments/8zpq50/breville_smart_grinder_pro_vs_breville_dose",
+          "date": null,
+          "age": null,
+          "excerpt": "Title: Breville Smart Grinder Pro VS Breville Dose Control : r/espresso # Breville Smart Grinder Pro VS Breville Dose Control : r/espresso. Skip to main contentBreville Smart Grinder Pro VS Breville Dose Control : r/espresso. Open menu Open navigationGo to Reddit Home. Sign UpSig"
+        },
+        {
+          "title": "Sage/Breville Dose Control Pro consistency issues for Espresso (Smart Grinder Pro) : r/espresso",
+          "url": "https://www.reddit.com/r/espresso/comments/k9airg/sagebreville_dose_control_pro_consistency_issues",
+          "date": null,
+          "age": null,
+          "excerpt": "Title: Sage/Breville Dose Control Pro consistency issues for Espresso (Smart Grinder Pro) : r/espresso # Sage/Breville Dose Control Pro consistency issues for Espresso (Smart Grinder Pro) : r/espresso. Skip to main contentSage/Breville Dose Control Pro consistency issues for Espr"
+        },
+        {
+          "title": "Is the Sage(breville) smart pro grinder a good choice? : r/espresso",
+          "url": "https://www.reddit.com/r/espresso/comments/1aqk7an/is_the_sagebreville_smart_pro_grinder_a_good",
+          "date": null,
+          "age": null,
+          "excerpt": "# Is the Sage(breville) smart pro grinder a good choice? Skip to main contentIs the Sage(breville) smart pro grinder a good choice? Open menu Open navigationGo to Reddit Home. Get App Get the Reddit app Log InLog in to Reddit. Expand user menu Open settings menu. # Is the Sage(br"
+        },
+        {
+          "title": "Breville Smart Grinder Pro , should I buy it or not ? Is there better option in this price range ? : r/espresso",
+          "url": "https://www.reddit.com/r/espresso/comments/129uwh2/breville_smart_grinder_pro_should_i_buy_it_or_not",
+          "date": null,
+          "age": null,
+          "excerpt": "# Breville Smart Grinder Pro , should I buy it or not ? Is there better option in this price range ? Skip to main contentBreville Smart Grinder Pro , should I buy it or not ? Is there better option in this price range ? Open menu Open navigationGo to Reddit Home. Get App Get the "
+        }
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "q": "breville barista express grinder",
+      "questions": [
+        {
+          "question": "What accessories are included with the Breville Barista Express?",
+          "answerSnippet": "",
+          "url": null
+        },
+        {
+          "question": "How good is the Breville grinder?",
+          "answerSnippet": "",
+          "url": null
+        },
+        {
+          "question": "What's the perfect grind size for espresso?",
+          "answerSnippet": "",
+          "url": null
+        },
+        {
+          "question": "My Breville Barista Express grinder isn't working. What could be the problem?",
+          "answerSnippet": "",
+          "url": null
+        }
+      ],
+      "related": []
+    },
+    {
+      "q": "breville bambino grinder",
+      "questions": [
+        {
+          "question": "What grinder to use with Breville bambino?",
+          "answerSnippet": "",
+          "url": null
+        },
+        {
+          "question": "Does the Breville bambino espresso machine have a grinder?",
+          "answerSnippet": "",
+          "url": null
+        },
+        {
+          "question": "Is the Breville grinder any good?",
+          "answerSnippet": "",
+          "url": null
+        },
+        {
+          "question": "What are common problems with Breville grinders?",
+          "answerSnippet": "",
+          "url": null
+        }
+      ],
+      "related": [
+        "Breville Bambino Plus",
+        "Breville Bambino vs Bambino Plus",
+        "Breville Bambino Plus Smart grinder Pro",
+        "Breville Bambino Plus grinder",
+        "Does Breville Bambino have a grinder",
+        "Breville Bambino espresso machine",
+        "Breville Bambino portafilter",
+        "Best grinder for Breville Bambino"
+      ]
+    },
+    {
+      "q": "breville bambino plus grinder",
+      "questions": [
+        {
+          "question": "Which grinder for Breville bambino plus?",
+          "answerSnippet": "",
+          "url": null
+        },
+        {
+          "question": "Does the Breville bambino plus have a built-in grinder?",
+          "answerSnippet": "",
+          "url": null
+        },
+        {
+          "question": "Does Breville bambino grind beans?",
+          "answerSnippet": "",
+          "url": null
+        },
+        {
+          "question": "What is the best app for nannies?",
+          "answerSnippet": "",
+          "url": null
+        }
+      ],
+      "related": [
+        "Bambino login",
+        "Bambino app",
+        "Bambino babysitting app reviews",
+        "Bambino Sitters reviews",
+        "Bambino Sitter login",
+        "Bambino app download",
+        "The Bambino photos",
+        "Bambino Care"
+      ]
+    },
+    {
+      "q": "breville smart grinder pro grinder",
+      "questions": [
+        {
+          "question": "How good is the Breville grinder?",
+          "answerSnippet": "",
+          "url": null
+        },
+        {
+          "question": "Does the Breville espresso machine have a grinder?",
+          "answerSnippet": "",
+          "url": null
+        },
+        {
+          "question": "What should a Breville grinder be set at?",
+          "answerSnippet": "",
+          "url": null
+        },
+        {
+          "question": "Is the Breville Smart Grinder any good?",
+          "answerSnippet": "",
+          "url": null
+        }
+      ],
+      "related": []
+    }
+  ],
+  "youtube": [
+    {
+      "q": "breville barista express tips",
+      "videos": [
+        {
+          "title": "Beginner&#39;s Guide on How To Use the Breville Barista Express Espresso Machine",
+          "url": "https://www.youtube.com/watch?v=BnIzjrVnlgc",
+          "date": "2024-05-18",
+          "channel": "Espresso Doc.",
+          "questions": [
+            {
+              "text": "Can you please help me regarding the inner burr setting",
+              "likes": 1,
+              "replies": 0,
+              "date": "2025-05-16"
+            },
+            {
+              "text": "My setting are the same but my grinder grinds the funnel completely full, twice as much as needed",
+              "likes": 1,
+              "replies": 0,
+              "date": "2024-11-22"
+            },
+            {
+              "text": "I have a problem with pressure, sill very low , brand new , just bought it . Any ideas why ?!",
+              "likes": 1,
+              "replies": 0,
+              "date": "2026-08-15"
+            },
+            {
+              "text": "I just bought my machine - looking forward to getting good at making coffee! Question: I find it quite tough to pull the filter basket out of the portafilter. Any suggestions? Thank you",
+              "likes": 1,
+              "replies": 0,
+              "date": "2025-08-05"
+            },
+            {
+              "text": "Hi. Can you show how to use it with ground coffee, please?",
+              "likes": 0,
+              "replies": 0,
+              "date": "2024-07-22"
+            },
+            {
+              "text": "What is your inner burr settings?",
+              "likes": 0,
+              "replies": 0,
+              "date": "2024-10-05"
+            },
+            {
+              "text": "My pressure never gets that high. It always in the range, but never that high. What temp do you take your milk to?",
+              "likes": 0,
+              "replies": 0,
+              "date": "2025-03-20"
+            },
+            {
+              "text": "My steam wand seems to be taking forever to warm up. Is there something wrong?",
+              "likes": 0,
+              "replies": 0,
+              "date": "2026-02-18"
+            },
+            {
+              "text": "just got mine and locking the brewing handle is extreamly hard, is that normal?",
+              "likes": 0,
+              "replies": 0,
+              "date": "2026-08-16"
+            }
+          ],
+          "error": null
+        },
+        {
+          "title": "Breville Barista Express &amp; the 5 Tips to Great Espresso",
+          "url": "https://www.youtube.com/watch?v=jpP1ZM8wsxI",
+          "date": "2025-06-29",
+          "channel": "Alternative Brewing",
+          "questions": [
+            {
+              "text": "Why do the manual? The auto shot already performs pre infusion. I agree with all the other tips. Just bought my second barista after the one I bought in 2006 finally gave up the ghost. 20 years not bad given it got used at least once a day and often more. I hope the newer model i",
+              "likes": 1,
+              "replies": 0,
+              "date": "2026-08-11"
+            },
+            {
+              "text": "I adjusted to a finer grain bellow the hopper. No water can make it through the puck. Is my adjustment too fine?",
+              "likes": 1,
+              "replies": 0,
+              "date": "2025-07-15"
+            },
+            {
+              "text": "I’m trying to understand why the metal tamper is better than the plastic one. Is it a size difference?",
+              "likes": 1,
+              "replies": 0,
+              "date": "2025-12-31"
+            },
+            {
+              "text": "Hi there ! This video shine light on some things I haven’t seen in other videos or really understood. Thank you for your effort. My question today is how much should a double shot of espresso weigh? I have seen on other channels and demonstrations where they say. For 18 g of coff",
+              "likes": 1,
+              "replies": 0,
+              "date": "2026-01-05"
+            },
+            {
+              "text": "I have the Barista Pro, basically same machine with digital instead of pressure gauge. Is the grind dial also not fine enough on it?",
+              "likes": 1,
+              "replies": 0,
+              "date": "2026-06-02"
+            },
+            {
+              "text": "How tight or loose should the spout under the potarfilter be? Does this make a difference with how fast or slow the coffee comes out?",
+              "likes": 1,
+              "replies": 0,
+              "date": "2026-01-19"
+            },
+            {
+              "text": "I have just changed the internal settings to 2 from 6. What do you recommend for the external grind size to begin? Also aiming for 50g in 28-35secs or what do you recommend?😊",
+              "likes": 1,
+              "replies": 0,
+              "date": "2026-09-28"
+            },
+            {
+              "text": "can you apply the same changes to the volumetrics and pre infusion the the Bambino plus? Any chance of doing a video on it? thanks for the great content",
+              "likes": 0,
+              "replies": 0,
+              "date": "2025-06-29"
+            },
+            {
+              "text": "Can you do a video on the Breville Oracle? And they have a new dual boiler.",
+              "likes": 0,
+              "replies": 0,
+              "date": "2026-01-27"
+            },
+            {
+              "text": "Great to see one video summarising what has been (for me) weeks of searching on how to get the most out of this machine. I've been doing all these and slow feeding the grinder to get great espresso lately. Quick question: How would you rate the Option O Casa vs the Varia VS6, and",
+              "likes": 0,
+              "replies": 0,
+              "date": "2025-06-29"
+            }
+          ],
+          "error": null
+        },
+        {
+          "title": "Breville Barista Express Espresso Machine | Tips and Tricks",
+          "url": "https://www.youtube.com/watch?v=Z0O484KEC4Y",
+          "date": "2019-01-22",
+          "channel": "Seattle Coffee Gear",
+          "questions": [
+            {
+              "text": "This shows exactly what successful instructional videos should be. Clear, straightforward, steady pace. Not slick, excited or shouty. And, importantly, NO background 'music'! When did you ever go to a talk or lecture and find the speaker sharing the stage with a string quartet or",
+              "likes": 1061,
+              "replies": 0,
+              "date": "2019-06-21"
+            },
+            {
+              "text": "This is crazy timing. I literally just got one of these machines yesterday. Are you spying on me?",
+              "likes": 214,
+              "replies": 0,
+              "date": "2019-01-22"
+            },
+            {
+              "text": "My tip is to always flush a shot without any coffee after using the steamer. It's meant to cool itself down before the lights come back on, but in testing the water comes out way too hot at first. Flushing through an empty shot brings it down to the right temperature nice and qui",
+              "likes": 16,
+              "replies": 0,
+              "date": "2019-01-27"
+            },
+            {
+              "text": "My dog went a little bit crazy. Every time I make a coffee I give my dog a treat. So she is used to the sound of the coffee machine. She was like hey! where is my treat!",
+              "likes": 8,
+              "replies": 0,
+              "date": "2021-03-08"
+            },
+            {
+              "text": "Mine just came today after a bit of wrestling with getting it. I have to say it is some of the best coffee I've ever had at my house. It was this video that convinced me to get it. I'm in love right now.",
+              "likes": 5,
+              "replies": 0,
+              "date": "2019-01-31"
+            }
+          ],
+          "error": null
+        }
+      ]
+    },
+    {
+      "q": "breville bambino tips",
+      "videos": [
+        {
+          "title": "Breville Bambino Guide: Pulling Shots &amp; Frothing Milk Like a Pro!",
+          "url": "https://www.youtube.com/watch?v=Lrjy6bFsQ18",
+          "date": "2024-10-02",
+          "channel": "Dylan’s Home Espresso Bar",
+          "questions": [
+            {
+              "text": "What porta filter is that?",
+              "likes": 8,
+              "replies": 0,
+              "date": "2025-03-20"
+            },
+            {
+              "text": "Thnks for vid, just got my bambino whats the diff btwn the steam button & the button w/water drops?",
+              "likes": 3,
+              "replies": 0,
+              "date": "2025-02-09"
+            },
+            {
+              "text": "Exactly why isn’t he showing what buttons to push??",
+              "likes": 3,
+              "replies": 0,
+              "date": "2025-11-02"
+            },
+            {
+              "text": "Where did you get your bottomless basket? I've been trying to get one, but they cost so much, and reviews are all over the place.",
+              "likes": 2,
+              "replies": 0,
+              "date": "2026-05-13"
+            },
+            {
+              "text": "Hey Dylan! Love the video! I'll be picking on of these up soon. If you don't mind me asking, what grinder are you using here in this video? I am on the hunt for a solid single dose espresso grinder!",
+              "likes": 2,
+              "replies": 0,
+              "date": "2025-05-21"
+            },
+            {
+              "text": "Why no mention that you're using a bottomless portafilter and what kind?",
+              "likes": 2,
+              "replies": 0,
+              "date": "2025-06-25"
+            },
+            {
+              "text": "Why did you fake the milk pour?",
+              "likes": 2,
+              "replies": 0,
+              "date": "2025-06-16"
+            },
+            {
+              "text": "Do you use bottomless porta filter and puck thingy?",
+              "likes": 0,
+              "replies": 0,
+              "date": "2026-09-28"
+            },
+            {
+              "text": "Do I need to hold down the button if it doesn't pull that long? Mines doesn't pull for 25-30 seconds",
+              "likes": 0,
+              "replies": 0,
+              "date": "2026-10-11"
+            },
+            {
+              "text": "Why does the Bambino such a high-pitched sound when you turn off the steam wand? It has been bothering me as I have the machine too",
+              "likes": 0,
+              "replies": 0,
+              "date": "2026-04-27"
+            }
+          ],
+          "error": null
+        },
+        {
+          "title": "Breville Bambino Pro Tips and Tricks",
+          "url": "https://www.youtube.com/watch?v=LzdKRIaCXpY",
+          "date": "2020-10-23",
+          "channel": "Seattle Coffee Gear",
+          "questions": [
+            {
+              "text": "Why didnt i get the spouted portafilter with my plus. I only got one portafilter",
+              "likes": 13,
+              "replies": 0,
+              "date": "2025-09-20"
+            },
+            {
+              "text": "Can you recommend a bottomless portafilter and non-pressurized basket to go with the Bambino Plus?",
+              "likes": 3,
+              "replies": 0,
+              "date": "2020-10-31"
+            },
+            {
+              "text": "I have a non pressurized basket and the coffee appears to extract much too quickly and loses the excellent crema found with the pressurized basket. My grinder is at its finest setting. Is there some way for me to improve my shots with the single wall basket? Do I need a different",
+              "likes": 3,
+              "replies": 0,
+              "date": "2020-12-04"
+            },
+            {
+              "text": "Two questions: Do you have any tips on how to remove the steam tip when it gets stuck and isnt able to open anymore? and second, how do you remove the plastic on the low profile portafilter ( the one without the spouts). Thanks!",
+              "likes": 3,
+              "replies": 0,
+              "date": "2020-10-29"
+            },
+            {
+              "text": "Got the machine 2days ago, m using the low profile portafilter, no matter how I adjust, one side is flowing normally but the other coming up in drops, how do I fix that?",
+              "likes": 2,
+              "replies": 0,
+              "date": "2022-11-01"
+            },
+            {
+              "text": "Do you know if it has an opv limited to 9 bar? Or it would pump at 15?",
+              "likes": 2,
+              "replies": 0,
+              "date": "2020-11-01"
+            },
+            {
+              "text": "Can I remove the plastic part in the low pressure portafilter as well?? I called the company and they couldn’t figure if it is BPA free!!",
+              "likes": 2,
+              "replies": 0,
+              "date": "2021-07-07"
+            },
+            {
+              "text": "My portafilter was one piece but had a plastic inner guide. I removed it with difficulty. However when I tried different grinds in the dual wall two cup basket, the puck was left swimming in water and nowhere near dry. The times to complete the process seemed OK, and the coffee h",
+              "likes": 2,
+              "replies": 0,
+              "date": "2021-07-27"
+            },
+            {
+              "text": "Very helpful! Can the Bambino plus take the Swiss Filter?",
+              "likes": 1,
+              "replies": 0,
+              "date": "2021-12-28"
+            },
+            {
+              "text": "great video, thank you. Is this machine ese compatible?",
+              "likes": 1,
+              "replies": 0,
+              "date": "2020-12-13"
+            }
+          ],
+          "error": null
+        },
+        {
+          "title": "ADVANCED TIPS: Breville Bambino Plus | Level up your brewing experience! (PART 2)",
+          "url": "https://www.youtube.com/watch?v=jVgF8MXLPSg",
+          "date": "2024-07-22",
+          "channel": "Home Barista Corner",
+          "questions": [
+            {
+              "text": "This is really helpful! Thank you for sharing the tips & tricks. 😄 Can you please share the links to the accessories you use?",
+              "likes": 0,
+              "replies": 0,
+              "date": "2024-08-31"
+            },
+            {
+              "text": "Great videos part 1 and part 2. There is nothing like a good cup of coffee. And the smell is pure nirvana. Now that I have the espresso machine, I would like to purchase all the tools you use ie grinder, dosing ring, scale etc, to make that perfect cup. Would jt be possible to ha",
+              "likes": 0,
+              "replies": 0,
+              "date": "2024-10-27"
+            },
+            {
+              "text": "Thank you for this great video. Where did you get the mug?",
+              "likes": 0,
+              "replies": 0,
+              "date": "2024-10-30"
+            },
+            {
+              "text": "Hi love the videos as I just got a bambino plus! Can you list the tools that you use?",
+              "likes": 0,
+              "replies": 0,
+              "date": "2024-12-13"
+            }
+          ],
+          "error": null
+        }
+      ]
+    },
+    {
+      "q": "breville bambino plus tips",
+      "videos": [
+        {
+          "title": "ADVANCED TIPS: Breville Bambino Plus | Level up your brewing experience! (PART 2)",
+          "url": "https://www.youtube.com/watch?v=jVgF8MXLPSg",
+          "date": "2024-07-22",
+          "channel": "Home Barista Corner",
+          "questions": [
+            {
+              "text": "This is really helpful! Thank you for sharing the tips & tricks. 😄 Can you please share the links to the accessories you use?",
+              "likes": 0,
+              "replies": 0,
+              "date": "2024-08-31"
+            },
+            {
+              "text": "Great videos part 1 and part 2. There is nothing like a good cup of coffee. And the smell is pure nirvana. Now that I have the espresso machine, I would like to purchase all the tools you use ie grinder, dosing ring, scale etc, to make that perfect cup. Would jt be possible to ha",
+              "likes": 0,
+              "replies": 0,
+              "date": "2024-10-27"
+            },
+            {
+              "text": "Thank you for this great video. Where did you get the mug?",
+              "likes": 0,
+              "replies": 0,
+              "date": "2024-10-30"
+            },
+            {
+              "text": "Hi love the videos as I just got a bambino plus! Can you list the tools that you use?",
+              "likes": 0,
+              "replies": 0,
+              "date": "2024-12-13"
+            }
+          ],
+          "error": null
+        },
+        {
+          "title": "Breville Bambino Plus for Beginners | Step by Step Tutorial for Brewing Espresso/Latte (PART 1)",
+          "url": "https://www.youtube.com/watch?v=EaIP2F_jZWM",
+          "date": "2024-02-09",
+          "channel": "Home Barista Corner",
+          "questions": [
+            {
+              "text": "Can you list all the equipment you have in your coffee station that is *not* included with the Breville Bambino Plus?",
+              "likes": 37,
+              "replies": 0,
+              "date": "2026-01-16"
+            }
+          ],
+          "error": null
+        },
+        {
+          "title": "Breville Bambino Pro Tips and Tricks",
+          "url": "https://www.youtube.com/watch?v=LzdKRIaCXpY",
+          "date": "2020-10-23",
+          "channel": "Seattle Coffee Gear",
+          "questions": [
+            {
+              "text": "Why didnt i get the spouted portafilter with my plus. I only got one portafilter",
+              "likes": 13,
+              "replies": 0,
+              "date": "2025-09-20"
+            },
+            {
+              "text": "Can you recommend a bottomless portafilter and non-pressurized basket to go with the Bambino Plus?",
+              "likes": 3,
+              "replies": 0,
+              "date": "2020-10-31"
+            },
+            {
+              "text": "I have a non pressurized basket and the coffee appears to extract much too quickly and loses the excellent crema found with the pressurized basket. My grinder is at its finest setting. Is there some way for me to improve my shots with the single wall basket? Do I need a different",
+              "likes": 3,
+              "replies": 0,
+              "date": "2020-12-04"
+            },
+            {
+              "text": "Two questions: Do you have any tips on how to remove the steam tip when it gets stuck and isnt able to open anymore? and second, how do you remove the plastic on the low profile portafilter ( the one without the spouts). Thanks!",
+              "likes": 3,
+              "replies": 0,
+              "date": "2020-10-29"
+            },
+            {
+              "text": "Got the machine 2days ago, m using the low profile portafilter, no matter how I adjust, one side is flowing normally but the other coming up in drops, how do I fix that?",
+              "likes": 2,
+              "replies": 0,
+              "date": "2022-11-01"
+            },
+            {
+              "text": "Do you know if it has an opv limited to 9 bar? Or it would pump at 15?",
+              "likes": 2,
+              "replies": 0,
+              "date": "2020-11-01"
+            },
+            {
+              "text": "Can I remove the plastic part in the low pressure portafilter as well?? I called the company and they couldn’t figure if it is BPA free!!",
+              "likes": 2,
+              "replies": 0,
+              "date": "2021-07-07"
+            },
+            {
+              "text": "My portafilter was one piece but had a plastic inner guide. I removed it with difficulty. However when I tried different grinds in the dual wall two cup basket, the puck was left swimming in water and nowhere near dry. The times to complete the process seemed OK, and the coffee h",
+              "likes": 2,
+              "replies": 0,
+              "date": "2021-07-27"
+            },
+            {
+              "text": "Very helpful! Can the Bambino plus take the Swiss Filter?",
+              "likes": 1,
+              "replies": 0,
+              "date": "2021-12-28"
+            },
+            {
+              "text": "great video, thank you. Is this machine ese compatible?",
+              "likes": 1,
+              "replies": 0,
+              "date": "2020-12-13"
+            }
+          ],
+          "error": null
+        }
+      ]
+    },
+    {
+      "q": "breville smart grinder pro tips",
+      "videos": [
+        {
+          "title": "The Smart Grinder™ Pro | How to use your grinder to achieve perfect, precise coffee | Breville USA",
+          "url": "https://www.youtube.com/watch?v=TJgBw0bDT7E",
+          "date": "2021-12-07",
+          "channel": "Breville",
+          "questions": [],
+          "error": "HTTP 403"
+        },
+        {
+          "title": "Breville (Sage) Smart Grinder Pro (Everything You Need to Know)",
+          "url": "https://www.youtube.com/watch?v=gXykS2todPs",
+          "date": "2024-05-02",
+          "channel": "Artisti Coffee Roasters.",
+          "questions": [
+            {
+              "text": "Can you put a link to the manual you mention please. I cannot find it on your site.",
+              "likes": 3,
+              "replies": 0,
+              "date": "2024-10-02"
+            },
+            {
+              "text": "Is this grinder comparable to the one in Barista Touch or Barista Express Pro?",
+              "likes": 3,
+              "replies": 0,
+              "date": "2024-05-02"
+            },
+            {
+              "text": "I bought a La Cimbali coffee machine for my coffee shop. What do you think about this brand?",
+              "likes": 2,
+              "replies": 0,
+              "date": "2024-05-14"
+            },
+            {
+              "text": "19g? I thought the standard wanted dose was 18g.",
+              "likes": 1,
+              "replies": 0,
+              "date": "2025-03-23"
+            },
+            {
+              "text": "I have this grinder, but feel like i can get more out of my beans but grinder is the limiting factor. You think its time for an upgrade? Looking at df64",
+              "likes": 1,
+              "replies": 0,
+              "date": "2024-12-13"
+            },
+            {
+              "text": "Breville portafilter 18gr. How do I know the yield time if we tweak your recipe? Does your coffee guide have this info?",
+              "likes": 1,
+              "replies": 0,
+              "date": "2024-05-03"
+            },
+            {
+              "text": "I read there's a shim washer kit that allows the Breville Smart Grinder BCG800XL to grind finer (it's the model that came out before the \"Pro\"). Do you have a video showing how to install it?",
+              "likes": 1,
+              "replies": 0,
+              "date": "2026-10-24"
+            },
+            {
+              "text": "14:52 WAIT. your telling me this SMART grinder PRO cant automatically account for that when you change the grind setting????",
+              "likes": 1,
+              "replies": 0,
+              "date": "2025-02-23"
+            },
+            {
+              "text": "What have been helpful if we saw the values for the grind size, and how much to reduce or increase the size while dialing in the coffee.",
+              "likes": 0,
+              "replies": 0,
+              "date": "2026-11-24"
+            },
+            {
+              "text": "Wow, great info. But what about noise. I’m in a condo and noise is a concern?",
+              "likes": 0,
+              "replies": 0,
+              "date": "2024-08-16"
+            }
+          ],
+          "error": null
+        },
+        {
+          "title": "the Smart Grinder™ Pro | Learn to use the Grinding Functions on your machine | Breville USA",
+          "url": "https://www.youtube.com/watch?v=Y9uzgeh5JTU",
+          "date": "2024-01-31",
+          "channel": "Breville",
+          "questions": [],
+          "error": "HTTP 403"
+        }
+      ]
+    },
+    {
+      "q": "breville barista express upgrade",
+      "videos": [
+        {
+          "title": "Upgrade Your Breville Espresso Machine",
+          "url": "https://www.youtube.com/watch?v=ZMywUTFL7aw",
+          "date": "2022-12-17",
+          "channel": "Alternative Brewing",
+          "questions": [
+            {
+              "text": "I've just bought the Breville Barista Express and am absolutely loving these videos, learnt so much from them. Would you please be able to do a video showing the best techniques to keep your espresso machine clean?",
+              "likes": 5,
+              "replies": 0,
+              "date": "2023-05-16"
+            },
+            {
+              "text": "The thumbnail shows the grinder having bellows on it instead of a hopper? Is that something you guys will stock aswell? I don't see it anywhere in this video.",
+              "likes": 2,
+              "replies": 0,
+              "date": "2022-12-18"
+            },
+            {
+              "text": "I'm confused: you never reviewed the accordion-looking device sitting atop the hopper/grinder, which is featured prominently in the thumbnail. Why show it if you had no plans to talk about it? What even is that thing?",
+              "likes": 2,
+              "replies": 0,
+              "date": "2023-12-23"
+            },
+            {
+              "text": "Hi Josh, just got a Barista Pro. Considering the 14-18g IMS basket (dosing 17g) however just wondering how the Pesado basket would compare? I was under the impression that Pesado was made by IMS but was a non precision maybe cheaper version of the IMS Precision Basket? Can you pl",
+              "likes": 2,
+              "replies": 0,
+              "date": "2023-06-08"
+            },
+            {
+              "text": "Should I use the new filter baskets on my breville bambino plus? Because I don’t feel like replacing my old ones bc they work perfectly fine",
+              "likes": 1,
+              "replies": 0,
+              "date": "2024-06-26"
+            },
+            {
+              "text": "Hey great video as always! Just a quick question, How snug is the tamper inside the Pesado basket? Have you guys tried it in the IMS? Cheers!",
+              "likes": 1,
+              "replies": 0,
+              "date": "2022-12-17"
+            },
+            {
+              "text": "Is the leaver still available? I can’t find it on the website",
+              "likes": 1,
+              "replies": 0,
+              "date": "2023-03-29"
+            },
+            {
+              "text": "Hi, does the steam lever fit the Barista Pro dial as any photos/videos I have seen it has been fitted on the Barista express steam dial which it’s a smaller size?",
+              "likes": 1,
+              "replies": 0,
+              "date": "2023-01-30"
+            },
+            {
+              "text": "7:00 was tampering with this pressing ok ? It seemed a little too much ? I’m new",
+              "likes": 1,
+              "replies": 0,
+              "date": "2025-03-14"
+            },
+            {
+              "text": "have you reviewed the Breville Barista Pro? because i don't buy anything brew unless i've watched your review, but i can't find an Alternative Brewing review on the Barista Pro. either way if you which machine would you choose between a Barista Express and a Barista Pro (when cos",
+              "likes": 1,
+              "replies": 0,
+              "date": "2023-04-06"
+            }
+          ],
+          "error": null
+        },
+        {
+          "title": "5 Upgrades for the Breville Barista Express 🙌",
+          "url": "https://www.youtube.com/watch?v=Dd1R_BCsC7o",
+          "date": "2025-07-23",
+          "channel": "Alternative Brewing",
+          "questions": [
+            {
+              "text": "WDT or shaker better use of limited funds?",
+              "likes": 4,
+              "replies": 0,
+              "date": "2025-07-23"
+            },
+            {
+              "text": "What I just found out about Breville today is that they do not have anywhere you can take it to. You have to ship it to them, then they will contact you on how much it will cost and then they will ship it back to you. A process that is totally unacceptable for a product that cost",
+              "likes": 2,
+              "replies": 0,
+              "date": "2025-11-19"
+            },
+            {
+              "text": "Which spring did you choose for the Normcore tamper?",
+              "likes": 1,
+              "replies": 0,
+              "date": "2026-01-02"
+            },
+            {
+              "text": "What about the Breville 54 high diffusion expresso shower screen for the Barista Express? Is it really worth getting? Is it only suitable for the double basket and not single basket?",
+              "likes": 1,
+              "replies": 0,
+              "date": "2025-11-13"
+            },
+            {
+              "text": "Got any good baskets I can use?",
+              "likes": 1,
+              "replies": 0,
+              "date": "2025-08-21"
+            },
+            {
+              "text": "Wait it looks like you also upgraded to a bottomless portafilter. Or will that 20g basket fit in the one that comes with the unit?",
+              "likes": 0,
+              "replies": 0,
+              "date": "2026-02-10"
+            },
+            {
+              "text": "The stock basket is 16-19 grams with 18 already being the recommendation... ?",
+              "likes": 0,
+              "replies": 0,
+              "date": "2026-06-01"
+            },
+            {
+              "text": "Why my tamper 53mm wont fit in?????",
+              "likes": 0,
+              "replies": 0,
+              "date": "2025-12-28"
+            },
+            {
+              "text": "Wouldn’t a scale and wdt come first? A scale to be precise, wdt for better puck prep as the grinder really do give out super clumpy grinds. Tamper is nice but not essential, puck screen gives minimal differences in my experience",
+              "likes": 0,
+              "replies": 0,
+              "date": "2026-05-24"
+            },
+            {
+              "text": "Seriously? No. Obviously and by FAR the #1 thing you need to do is buy a grinder that doesn't suck. 😊",
+              "likes": 0,
+              "replies": 0,
+              "date": "2026-10-08"
+            }
+          ],
+          "error": null
+        },
+        {
+          "title": "Breville Finally Updated Their Most Popular Espresso Machine: Barista Express Neo",
+          "url": "https://www.youtube.com/watch?v=UAvl_Psrjjg",
+          "date": "2026-11-13",
+          "channel": "Lance Hedrick",
+          "questions": [
+            {
+              "text": "Wow! The machine I used from 2015 to 2020 finally got an update! Grind by weight, and volumetric extraction?? No way. But they're calling it Neo, so my guess is, the good old original would still be in the line for sale.",
+              "likes": 1,
+              "replies": 0,
+              "date": "2026-11-13"
+            }
+          ],
+          "error": null
+        }
+      ]
+    },
+    {
+      "q": "breville bambino upgrade",
+      "videos": [
+        {
+          "title": "Best budget espresso setup? Taking a look at the bambino and encore esp #coffee #espresso",
+          "url": "https://www.youtube.com/watch?v=QphuZdvKdvo",
+          "date": "2023-06-24",
+          "channel": "Ryantagcoffee",
+          "questions": [
+            {
+              "text": "where are the links?",
+              "likes": 81,
+              "replies": 0,
+              "date": "2023-08-14"
+            },
+            {
+              "text": "Link for the bottomless portafilter?",
+              "likes": 49,
+              "replies": 0,
+              "date": "2025-02-20"
+            },
+            {
+              "text": "Can you do a latte art tutorial on this bambino? Would complete the perfect budget setup then",
+              "likes": 40,
+              "replies": 0,
+              "date": "2023-06-27"
+            },
+            {
+              "text": "Where is the portafilter bought from?",
+              "likes": 8,
+              "replies": 0,
+              "date": "2023-08-25"
+            },
+            {
+              "text": "My Delonghi Stilosa and Hibrew G5 with a bottomless portafilter have been great to me for less than the Bambino alone. Highly recommend.",
+              "likes": 6,
+              "replies": 0,
+              "date": "2026-05-08"
+            },
+            {
+              "text": "Best? is always up for debate. But this is a solid setup, that could make possibly better than cafe quality. Depending on the cafe.",
+              "likes": 4,
+              "replies": 0,
+              "date": "2026-02-09"
+            },
+            {
+              "text": "Mine works great. Comes with both style baskets. ❤",
+              "likes": 1,
+              "replies": 0,
+              "date": "2025-12-23"
+            },
+            {
+              "text": "Cool videos! Which portafilter is this?",
+              "likes": 1,
+              "replies": 0,
+              "date": "2024-03-25"
+            }
+          ],
+          "error": null
+        },
+        {
+          "title": "Sage/Breville Bambino: What Should You Upgrade To?",
+          "url": "https://www.youtube.com/watch?v=PsBfZucLMK4",
+          "date": "2026-10-10",
+          "channel": "Coffee Kev",
+          "questions": [
+            {
+              "text": "I picked up the Gemilai Ele as it was on sale in the U.S. again finally. I remember from your review video of it that Josh was very impressed with the power of the steam wand, but still I was not prepared for the blast that came out of that thing. I typically only do about 2 ounc",
+              "likes": 6,
+              "replies": 0,
+              "date": "2026-10-12"
+            },
+            {
+              "text": "Great video. Could you do a Barista Express upgrade video?",
+              "likes": 2,
+              "replies": 0,
+              "date": "2026-10-10"
+            },
+            {
+              "text": "Hi Kevin, great video (as usual). What about the Quick Mill Pop Up?",
+              "likes": 0,
+              "replies": 0,
+              "date": "2026-10-11"
+            },
+            {
+              "text": "Where do we get Chocolate Brownie blend coffee in the USA? Almost got a Bambino at Homegoods for my first machine but held out to prevent Upgraditis and went with the Gemilai Ele for $640. Just thrilled with the performance and with all the features there is room to grow. Accesso",
+              "likes": 0,
+              "replies": 0,
+              "date": "2026-10-12"
+            },
+            {
+              "text": "@Coffee_Kev: thank you for one more amazing video! May i ask about the reason why you are considering Ele which has temperature and pressure control as a side step in terms of espresso? Cheers",
+              "likes": 0,
+              "replies": 0,
+              "date": "2026-10-10"
+            }
+          ],
+          "error": null
+        },
+        {
+          "title": "Transform Your Breville Bambino: Pro Shower Screen Upgrade for Richer Espresso! | Coffee Gear Mods",
+          "url": "https://www.youtube.com/watch?v=Eh7QHV2vA9g",
+          "date": "2025-02-03",
+          "channel": "Teo's Take",
+          "questions": [
+            {
+              "text": "Does it make a difference? Most ppl say it doesn't.",
+              "likes": 1,
+              "replies": 0,
+              "date": "2026-05-25"
+            }
+          ],
+          "error": null
+        }
+      ]
+    }
+  ],
+  "sources": {
+    "autocomplete": {
+      "ok": 60,
+      "failed": 0
+    },
+    "web": {
+      "ok": 8,
+      "failed": 0,
+      "error": null,
+      "skipped": null,
+      "byProvider": {
+        "tavily": 8
+      }
+    },
+    "questions": {
+      "provider": "serpapi",
+      "ok": 4,
+      "failed": 0,
+      "error": null,
+      "skipped": null
+    },
+    "youtube": {
+      "ok": 6,
+      "failed": 0,
+      "units": 618,
+      "error": null,
+      "skipped": null
+    }
+  }
+}

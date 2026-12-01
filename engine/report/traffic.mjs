@@ -1,0 +1,160 @@
+// Readers: a daily snapshot of what GA4 and Search Console saw, committed so the weekly review
+// (which runs without the scheduler's secrets) can read it. One file per day,
+// data/reports/traffic/<date>.json, for the day `lagDays` ago: Search Console's numbers settle
+// after two to three days, GA4's within one.
+//
+// niche.json reporting: { ga4Property: "<numeric id>", searchConsoleSite: "sc-domain:<domain>",
+// lagDays?: 3 }. Needs GOOGLE_SERVICE_ACCOUNT_JSON (a service account with read access to both).
+// A failed fetch is retried at most every six hours, and never fails the tick.
+import { existsSync, readFileSync } from 'node:fs';
+import { join } from 'node:path';
+import { writeJsonAtomic } from '../state/store.mjs';
+import { SCOPES, accessToken, googleJson, serviceAccountKey } from './google.mjs';
+
+export const TRAFFIC_DIR = 'data/reports/traffic';
+const ATTEMPT = '.backoffice/traffic-attempt.json';
+const dayMs = 86_400_000;
+const RETRY_HOURS = 6;
+const day = (t) => new Date(t).toISOString().slice(0, 10);
+const num = (v) => Number(v ?? 0);
+const round = (n, d = 2) => Math.round(n * 10 ** d) / 10 ** d;
+
+/** GA4 Data API runReport rows as objects keyed by dimension and metric names. */
+async function ga4Report(fetchImpl, token, property, date, dimensions, metrics, extra = {}) {
+  const data = await googleJson(fetchImpl, token, `https://analyticsdata.googleapis.com/v1beta/properties/${property}:runReport`, {
+    method: 'POST',
+    body: { dateRanges: [{ startDate: date, endDate: date }], dimensions: dimensions.map((name) => ({ name })), metrics: metrics.map((name) => ({ name })), limit: 250, ...extra },
+  });
+  return (data.rows ?? []).map((row) => ({
+    ...Object.fromEntries(dimensions.map((name, i) => [name, row.dimensionValues?.[i]?.value ?? ''])),
+    ...Object.fromEntries(metrics.map((name, i) => [name, num(row.metricValues?.[i]?.value)])),
+  }));
+}
+
+/** One day's snapshot. Each source reports its own error, so one failing doesn't lose the other. */
+export async function trafficSnapshot({ key, reporting, date, fetchImpl = fetch }) {
+  const out = { schemaVersion: 1, date, ga4: null, searchConsole: null, errors: {} };
+  if (reporting.ga4Property) {
+    try {
+      const token = await accessToken(key, { scopes: [SCOPES.analyticsRead], fetchImpl });
+      const property = String(reporting.ga4Property).replace(/^properties\//, '');
+      const [pages, channels, events] = await Promise.all([
+        ga4Report(fetchImpl, token, property, date, ['pagePath'], ['screenPageViews', 'activeUsers', 'engagedSessions', 'userEngagementDuration']),
+        ga4Report(fetchImpl, token, property, date, ['sessionDefaultChannelGroup'], ['sessions', 'activeUsers']),
+        ga4Report(fetchImpl, token, property, date, ['eventName'], ['eventCount']),
+      ]);
+      out.ga4 = {
+        pages: pages.map((p) => ({ path: p.pagePath, views: p.screenPageViews, users: p.activeUsers, engagedSessions: p.engagedSessions, engagementSeconds: round(p.userEngagementDuration, 0) })),
+        channels: channels.map((c) => ({ channel: c.sessionDefaultChannelGroup, sessions: c.sessions, users: c.activeUsers })),
+        events: Object.fromEntries(events.map((e) => [e.eventName, e.eventCount])),
+      };
+    } catch (error) {
+      out.errors.ga4 = error.status === 403 ? `GA4 refused (${error.message}): the service account needs Viewer or higher on the property, and the Google Analytics Data API enabled in its project` : error.message;
+    }
+  }
+  if (reporting.searchConsoleSite) {
+    try {
+      const token = await accessToken(key, { scopes: [SCOPES.searchConsoleRead], fetchImpl });
+      const site = encodeURIComponent(reporting.searchConsoleSite);
+      const data = await googleJson(fetchImpl, token, `https://www.googleapis.com/webmasters/v3/sites/${site}/searchAnalytics/query`, {
+        method: 'POST',
+        body: { startDate: date, endDate: date, dimensions: ['page', 'query'], rowLimit: 500 },
+      });
+      out.searchConsole = {
+        rows: (data.rows ?? []).map((r) => ({ page: r.keys[0], query: r.keys[1], clicks: num(r.clicks), impressions: num(r.impressions), position: round(num(r.position), 1) })),
+      };
+    } catch (error) {
+      out.errors.searchConsole = error.status === 403 ? `Search Console refused (${error.message}): add the service account as a user of the property, and enable the Search Console API in its project` : error.message;
+    }
+  }
+  if (!Object.keys(out.errors).length) delete out.errors;
+  return out;
+}
+
+/**
+ * Called by the tick: write the snapshot for the day `lagDays` ago if it's missing (and the
+ * previous missing days, up to `backfillDays`). Returns the paths written. Does nothing without a key or
+ * a reporting config.
+ */
+export async function writeTrafficSnapshots(root, niche, { now = new Date(), env = process.env, fetchImpl = fetch, backfillDays = 7, force = false } = {}) {
+  const reporting = niche.reporting;
+  const key = serviceAccountKey(env);
+  if (!reporting || !key || (!reporting.ga4Property && !reporting.searchConsoleSite)) return [];
+  const attemptPath = join(root, ATTEMPT);
+  if (existsSync(attemptPath)) {
+    try {
+      const last = JSON.parse(readFileSync(attemptPath, 'utf8'));
+      if (!force && last.failed && now.getTime() - Date.parse(last.at) < RETRY_HOURS * 3_600_000) return [];
+    } catch { /* unreadable: try again */ }
+  }
+  const lag = reporting.lagDays ?? 3;
+  const latest = Date.parse(`${day(now.getTime() - lag * dayMs)}T00:00:00Z`);
+  const written = [];
+  let failed = false;
+  for (let t = latest - (backfillDays - 1) * dayMs; t <= latest; t += dayMs) {
+    const date = day(t);
+    const path = `${TRAFFIC_DIR}/${date}.json`;
+    if (existsSync(join(root, path))) continue;
+    const snapshot = await trafficSnapshot({ key, reporting, date, fetchImpl });
+    if (snapshot.errors && !snapshot.ga4 && !snapshot.searchConsole) {
+      failed = true;
+      writeJsonAtomic(attemptPath, { at: now.toISOString(), failed: true, errors: snapshot.errors });
+      break;
+    }
+    writeJsonAtomic(join(root, path), snapshot);
+    written.push(path);
+  }
+  if (!failed) writeJsonAtomic(attemptPath, { at: now.toISOString(), failed: false });
+  return written;
+}
+
+const guideOf = (pathOrUrl) => String(pathOrUrl).replace(/^https?:\/\/[^/]+/, '').match(/^\/[a-z]{2}-[a-z]{2}\/guides\/([a-z0-9-]+)\/?$/)?.[1] ?? null;
+
+/** The readers part of the weekly report, from the snapshots in the window. */
+export function readersSummary(snapshots) {
+  if (!snapshots.length) return null;
+  const guides = {};
+  const channels = {};
+  const events = {};
+  const queries = {};
+  let views = 0;
+  let users = 0;
+  let clicks = 0;
+  let impressions = 0;
+  const errors = [];
+  for (const s of snapshots) {
+    if (s.errors) errors.push(...Object.entries(s.errors).map(([k, v]) => `${s.date} ${k}: ${v}`));
+    for (const p of s.ga4?.pages ?? []) {
+      views += p.views;
+      users += p.users;
+      const slug = guideOf(p.path);
+      if (!slug) continue;
+      const g = (guides[slug] ??= { views: 0, users: 0, engagedSessions: 0, engagementSeconds: 0, clicks: 0, impressions: 0 });
+      g.views += p.views; g.users += p.users; g.engagedSessions += p.engagedSessions; g.engagementSeconds += p.engagementSeconds;
+    }
+    for (const c of s.ga4?.channels ?? []) channels[c.channel] = (channels[c.channel] ?? 0) + c.sessions;
+    for (const [name, count] of Object.entries(s.ga4?.events ?? {})) events[name] = (events[name] ?? 0) + count;
+    for (const r of s.searchConsole?.rows ?? []) {
+      clicks += r.clicks;
+      impressions += r.impressions;
+      const slug = guideOf(r.page);
+      if (slug) {
+        const g = (guides[slug] ??= { views: 0, users: 0, engagedSessions: 0, engagementSeconds: 0, clicks: 0, impressions: 0 });
+        g.clicks += r.clicks; g.impressions += r.impressions;
+      }
+      const q = (queries[r.query] ??= { clicks: 0, impressions: 0, positionSum: 0, n: 0 });
+      q.clicks += r.clicks; q.impressions += r.impressions; q.positionSum += r.position * r.impressions; q.n += r.impressions;
+    }
+  }
+  return {
+    days: snapshots.map((s) => s.date),
+    views,
+    users,
+    channels,
+    events,
+    search: { clicks, impressions },
+    guides: Object.entries(guides).map(([slug, g]) => ({ slug, ...g, engagementSecondsPerView: g.views ? Math.round(g.engagementSeconds / g.views) : 0 })).sort((a, b) => b.views - a.views || b.impressions - a.impressions),
+    queries: Object.entries(queries).map(([query, q]) => ({ query, clicks: q.clicks, impressions: q.impressions, position: q.n ? round(q.positionSum / q.n, 1) : null })).sort((a, b) => b.impressions - a.impressions).slice(0, 15),
+    errors,
+  };
+}

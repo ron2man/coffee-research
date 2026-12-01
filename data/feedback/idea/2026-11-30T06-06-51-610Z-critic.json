@@ -1,0 +1,125 @@
+{
+  "id": "2026-11-30T06-06-51-610Z-critic",
+  "agent": "idea",
+  "source": "critic",
+  "at": "2026-11-30T06:06:51.610Z",
+  "itemIds": [
+    "barista-pro-stops-after-seconds-three-beeps",
+    "bambino-plus-forced-cleaning-cycle-lockout",
+    "smart-grinder-pro-too-coarse-at-finest-setting",
+    "bambino-portafilter-basket-what-fits",
+    "bambino-shot-stops-too-short",
+    "bambino-plus-ageing-steam-failing-repair-or-replace",
+    "bambino-plus-cleaning-cycle-plan-around-lockout",
+    "smart-grinder-pro-keep-or-upgrade",
+    "bambino-plus-new-owner-what-to-buy-first",
+    "bambino-little-or-no-water-through-coffee"
+  ],
+  "findings": [
+    {
+      "severity": "major",
+      "itemIds": [
+        "barista-pro-stops-after-seconds-three-beeps"
+      ],
+      "problem": "The card is labelled `qualitative` but has only one counting signal. Both CoffeeSnobs signals are marked 'Older.' (2023-04-14 and 2024-04-22, both more than 24 months before today). They are also the same URL listed twice, presented as two signals.",
+      "evidence": "The signals are the iFixit question (2025-03-07, confirmed: BES878, stops after 5 seconds, three beeps, one bare video-link answer on 2026-08-08), then coffeesnobs .../948102-bes878bss-3-beeps-sound-issue twice. The notes start with 'Older.' (a full stop, not the required 'Older:').",
+      "suggestion": "Run the before-you-return count literally. If only one signal is recent, own-problem and unique, set `unmeasured` or find a second thread. List each URL once and put extra posts from the same thread in that signal's note."
+    },
+    {
+      "severity": "major",
+      "itemIds": [
+        "bambino-plus-forced-cleaning-cycle-lockout",
+        "bambino-plus-cleaning-cycle-plan-around-lockout",
+        "bambino-plus-ageing-steam-failing-repair-or-replace",
+        "bambino-shot-stops-too-short",
+        "bambino-portafilter-basket-what-fits"
+      ],
+      "problem": "Signals are reused across cards from different runs, so the same evidence is counted twice. The 'never reuse a signal' rule is only applied within a run.",
+      "evidence": "ozbargain node/972664 counts on both lockout cards. node/959258 and node/963207 count on both the forced-lockout card and the ageing-steam card. YouTube Lrjy6bFsQ18 appears on the portafilter card and the shot-stops card (flagged by the check). The re-proposal says there are 'four separate 2026 OzBargain deal threads... two used here, more on the sibling card's threads'.",
+      "suggestion": "Treat every signal URL on an `existing` card, including rejected ones, as used. A re-proposal must rest on new URLs. A different person's comment in a reused deal thread can count only if the card says so and the earlier card didn't use that comment."
+    },
+    {
+      "severity": "major",
+      "itemIds": [
+        "bambino-plus-cleaning-cycle-plan-around-lockout",
+        "bambino-plus-forced-cleaning-cycle-lockout"
+      ],
+      "problem": "A rejected idea was re-proposed a day later with largely the same evidence and a reframed angle. That spends a judge slot on a decision the judge already made. The 'new demand' is one new thread (967280) plus one already used (972664).",
+      "evidence": "The competitorGap reads 'Re-proposal of the rejected bambino-plus-forced-cleaning-cycle-lockout with new demand'. Its counting signals are 972664 (already on the rejected card) and 967280.",
+      "suggestion": "Re-propose a rejected idea only with at least two new counting signals that the rejected card didn't have, ideally from a different site. Name them in competitorGap."
+    },
+    {
+      "severity": "major",
+      "itemIds": [
+        "bambino-plus-new-owner-what-to-buy-first",
+        "bambino-portafilter-basket-what-fits",
+        "smart-grinder-pro-keep-or-upgrade"
+      ],
+      "problem": "Some counting signals don't ask the card's question. They are requests to a creator ('list your tools', 'link to the bottomless portafilter you used') or a reply that gives an opinion. The cards still call them qualitative demand for a decision question.",
+      "evidence": "On the new-owner card, both counting signals ask Home Barista Corner to list their equipment. On the portafilter card, the counting signals are 'where to get a bottomless basket' and 'a link to the bottomless portafilter', and neither is a fit question. On the SGP upgrade card, the second counting signal is Discoaus, 'a short reply in a deal thread' recommending better options.",
+      "suggestion": "A signal counts only if the poster states the card's decision or problem as their own: 'what should I buy first', 'will X fit', 'is my grinder the limit'. Product-link requests and recommendations in replies are support only."
+    },
+    {
+      "severity": "minor",
+      "itemIds": [
+        "bambino-little-or-no-water-through-coffee"
+      ],
+      "problem": "The card merges different problems under one symptom and counts them together. One is slow flow after two years (a machine or scale issue). Another is no water after a factory reset. A third is two drips with coffee but normal flow with an empty basket, which is grind or tamp. The judge rejected the card.",
+      "evidence": "The signals are vamUJ8Nhckk (2026-08-02, slow after 2 years), wY-HgPBev_U (2026-10-10, no water since the reset) and 7EPcaTDxtbs (2026-11-28, 'water runs with no beans'). All are YouTube comments.",
+      "suggestion": "Before counting, check that the signals share a cause and not just a symptom word. If they split into different diagnoses, pick the branch with the strongest evidence."
+    },
+    {
+      "severity": "minor",
+      "itemIds": [
+        "bambino-plus-forced-cleaning-cycle-lockout",
+        "smart-grinder-pro-too-coarse-at-finest-setting",
+        "bambino-plus-cleaning-cycle-plan-around-lockout",
+        "bambino-little-or-no-water-through-coffee"
+      ],
+      "problem": "Cards often rely on a single site (OzBargain, CoffeeSnobs or YouTube). Meanwhile every run spends searches on coffeeforums.co.uk, which the notes say always redirects to tollbit and can't be read. Even the www. address the niche guidance recommends ends up there.",
+      "evidence": "recentRuns include 'coffeeforums.co.uk threads sage bambino 2026', 'coffeeforums.co.uk sage smart grinder pro problem 2025', '\"Bambino Plus\" cleaning cycle design fault coffeeforums' and 'coffeeforums.co.uk Sage Bambino Plus steam wand problem'. Card notes repeat 'redirect to a subdomain we don't use'. Lemmy (feddit.it) failed to fetch, with 'blocked by bot protection' noted.",
+      "suggestion": "[niche] Move coffeeforums.co.uk to the unreachable list, and flag feddit.it Lemmy copies as unreliable. Point the agent at CoffeeGeek forums, retailer Q&A (Whole Latte Love, Seattle Coffee Gear, Amazon) and iFixit Answers, the last of which loaded fine this batch."
+    },
+    {
+      "severity": "minor",
+      "itemIds": [
+        "bambino-shot-stops-too-short"
+      ],
+      "problem": "The card was returned as `unmeasured` with one signal, and that signal is reused from a sibling card. The prompt allows this, but such cards almost always get scored low and just add noise.",
+      "evidence": "demand.kind is 'unmeasured' with a single YouTube comment (Lrjy6bFsQ18), which the portafilter card also uses.",
+      "suggestion": "Drop unmeasured cards unless no other card meets the bar in that run."
+    },
+    {
+      "severity": "minor",
+      "itemIds": [
+        "smart-grinder-pro-too-coarse-at-finest-setting",
+        "bambino-portafilter-basket-what-fits",
+        "bambino-plus-new-owner-what-to-buy-first",
+        "bambino-plus-cleaning-alert-wont-clear"
+      ],
+      "problem": "The open check warnings for 'signal older than 24 months' are mostly harmless. In these cards the old signals are labelled 'Older:' and used as support only, which is what the prompt allows. The tuner can close these as long as the labelling holds. The single-site and reuse warnings are real, and the second and sixth findings cover them.",
+      "evidence": "For example: 'Older: someone who bought a used SGP asks...Supporting only' and 'Older: a poster wants a twin-spout portafilter...'. The check fires on any old date.",
+      "suggestion": "Have the check skip old signals whose note starts with 'Older:' and that aren't needed to reach the two-signal minimum. Keep the warning for cards where an old signal is counted."
+    }
+  ],
+  "addressedBy": null,
+  "summary": "The batch is solid on problem-first framing and honest notes. Every card starts from an owner's problem, keep-yours paths are real, and the three sources I opened say what the notes claim. The biggest fix is making the counting rules hold across runs. Signals get reused between cards from different runs, and the Barista Pro card is labelled qualitative with only one counting signal. A fair share of each run also goes on coffeeforums.co.uk, which always redirects to tollbit and can't be read.",
+  "keep": [
+    "Problem-first cards about specific owners of focus products, with a clear decision and a real keep-yours or buy-nothing path (for example 'moving the upper burr costs nothing' and 'steam manually and carry on').",
+    "Notes are accurate and attribute claims. Spot-checks confirmed ozbargain 972664 (phoir, 1cent2much, and wombok2 not naming the model), the iFixit BES878 three-beep question with its bare video answer, and CoffeeSnobs 1007258 (moving the top burr from 6 to 4 on 2025-02-03).",
+    "Suggestions and guesses are written as such ('a reply, not confirmed', 'a suggestion'), and support-only signals say why they don't count.",
+    "competitorGap names the pages that were opened and says when a page was only seen as a snippet.",
+    "Blocked or unreachable sources are disclosed in the last note, so a thin source can be told apart from a real lack of demand.",
+    "Each card names both Breville and Sage, and the question is phrased so it works in every market."
+  ],
+  "promptChanges": [
+    "Treat every signal URL on any `existing` card, including rejected and parked ones, as already used. A URL may not count on a new card unless you name the earlier card and count only a different person's post from that thread.",
+    "Re-propose a rejected idea only when you have at least two new counting signals that the rejected card did not use. List them in competitorGap.",
+    "List each URL at most once per card. More posts from the same thread go into that signal's note.",
+    "A signal counts only when the poster states this card's decision or problem as their own. Requests for a creator's gear list or product links, and replies that recommend something, are support only.",
+    "Before counting, check that the signals share the same likely cause, not just the same symptom word. If they split into different diagnoses, keep the branch with the strongest evidence and drop or separate the rest.",
+    "Return `unmeasured` cards only when no card in the run meets the two-signal bar. Otherwise drop them.",
+    "[niche] coffeeforums.co.uk (www and tollbit) redirects to an unreadable page from here, so don't search or fetch it. feddit.it Lemmy copies are often blocked by bot protection.",
+    "[niche] iFixit Answers, CoffeeGeek forums and retailer Q&A (Whole Latte Love, Seattle Coffee Gear, Amazon) are good second sites for owner problems alongside OzBargain, CoffeeSnobs and YouTube comments."
+  ]
+}

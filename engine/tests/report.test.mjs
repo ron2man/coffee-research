@@ -58,7 +58,13 @@ test('the week report: distinct items per stage, rejections with reasons, runs a
   assert.deepEqual(r.runs.missingDays, ['2026-11-30', '2026-12-02']);
   assert.equal(r.runs.costUsd, 1.25);
   assert.equal(r.runs.failures.length, 2);
+  mkdirSync(join(root, 'data/reports/traffic'), { recursive: true });
+  writeFileSync(join(root, 'data/reports/traffic/2026-11-30.json'), JSON.stringify({ date: '2026-11-30', ga4: { pages: [{ path: '/en-us/guides/g/', views: 3, users: 2, engagedSessions: 1, engagementSeconds: 90 }], channels: [{ channel: 'Organic Search', sessions: 2, users: 2 }], events: { tool_complete: 1 } }, searchConsole: { rows: [{ page: 'https://x.com/en-us/guides/g/', query: 'q', clicks: 1, impressions: 9, position: 4 }] } }));
+  const withReaders = weekReport(root, { to: new Date('2026-12-03T00:00:00Z'), days: 3 });
+  assert.equal(withReaders.readers.guides[0].slug, 'g');
+  assert.match(weekMarkdown(withReaders), /## Readers\n- Days: 2026-11-30 → 2026-11-30[\s\S]*Organic Search 2[\s\S]*g: 3 views, 2 users, 1 engaged, 30s per view, 9 impressions, 1 clicks[\s\S]*"q": 9, 1, 4/);
   const md = weekMarkdown(r);
   assert.match(md, /Rejected: 1\n  - b \(by idea-judge, from idea\): off focus/);
   assert.match(md, /research on b failed: timed out/);
+  assert.match(md, /## Readers\n- No traffic snapshots yet/);
 });

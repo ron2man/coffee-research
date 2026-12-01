@@ -1,0 +1,36 @@
+{
+  "id": "smart-grinder-pro-keep-or-upgrade",
+  "question": "My Breville Smart Grinder Pro works, but I feel it's holding my espresso back. How do I know the grinder really is the limit, and if it is, what should I upgrade to for my machine?",
+  "audience": "Home espresso owners who already own a working Breville Smart Grinder Pro (Sage Smart Grinder Pro in the UK), often paired with an entry machine such as a Bambino, and are weighing a DF54, DF64 or a similar step up. This is not about a faulty grinder that can't reach espresso fineness.",
+  "market": "US",
+  "language": "en",
+  "pain": "They suspect the grinder is the bottleneck because of inconsistent grounds, mess and shots that vary, but they can't tell whether the upgrade will fix it or whether the problem is technique, beans or the basket.",
+  "decision": "Keep the Smart Grinder Pro and fix workflow, keep it for filter coffee and add an espresso grinder, or replace it outright. If they replace it, choose a grinder that suits a 54mm-basket machine and their budget.",
+  "contentType": "buying-decision",
+  "demand": {
+    "kind": "qualitative",
+    "signals": [
+      {
+        "url": "https://www.youtube.com/watch?v=gXykS2todPs",
+        "date": "2024-12-13",
+        "note": "Comment on the Artisti Coffee Roasters Smart Grinder Pro video. An owner says they have this grinder but feel the grinder is the limiting factor in getting more from their beans, asks whether it's time to upgrade, and says they are looking at a DF64."
+      },
+      {
+        "url": "https://www.ozbargain.com.au/node/962726",
+        "date": "2026-06-10",
+        "note": "Smart Grinder Pro deal thread. Commenter Discoaus describes their own experience of inconsistent grounds and mess and recommends better options for a bit more money. This is a short reply in a deal thread, so the weaker of the two counting signals. Other commenters in the thread are would-be buyers weighing it against a DF54 or K6, and long-time owners happy after 8 to 10 years (support only: the honest keep-it path). The home-barista.com thread 'Lagom Casa vs Varia VS4, which is the better upgrade from a Breville Smart Grinder Pro?' appeared in demandSignals but returns 403, so it isn't counted."
+      }
+    ]
+  },
+  "competitorGap": "Complete Home Barista's 'Best Grinder Upgrade from Breville Smart Grinder Pro' (opened) lists upgrade triggers and matches the Niche Zero, Eureka Mignon Specialita and Sette 270 to priorities. It never considers keeping the Smart Grinder Pro, doesn't check whether technique, beans or basket are the real bottleneck, and never mentions which machine the reader has (54mm Bambino baskets, pressurised baskets). Its uniformity percentages are unsourced. Other top results seen only as search snippets (Roasty, Home Grounds) are generic roundups. Our blocked existing card smart-grinder-pro-too-coarse-at-finest-setting covers a grinder that can't reach espresso grind. This card is for one that works.",
+  "valueAdd": "A bottleneck test before any purchase: same beans and dose, consistent puck prep, compare shot-time spread, check retention and clumping, try a finer burr setting. Then a decision rule: keep it if shots are consistent and the complaint is taste; add an espresso grinder if they also brew filter; replace it if it can't hold a dial-in. Upgrade suggestions are matched to a 54mm entry machine and budget. 'Keep yours' is a first-class outcome, supported by long-time owners who are happy with theirs.",
+  "commercialPath": [
+    "espresso grinder upgrade (single-dose flat or conical)",
+    "WDT tool"
+  ],
+  "overlapsWith": [
+    "smart-grinder-pro-too-coarse-at-finest-setting",
+    "best-grinder-for-bambino",
+    "standalone-grinder-for-barista-express-pro"
+  ]
+}

@@ -9,14 +9,17 @@ You are a separate, skeptical reviewer. The idea agent wants its ideas to advanc
 - `niche`: categories, markets, content types.
 - `today`: today's date.
 - `items`: each pending item with `artifacts.idea`, the idea card.
+- `collectedEvidence` (per item, when present): what the scheduler's demand collector already read for the card's signals, without AI. `found` lists, per signal URL, the collected text: for `youtube`, the video and its comments as the YouTube Data API returned them (text, date, likes); for `web`, the search API's title, date and excerpt of the thread. `collectedOn` is the day it was collected. `notCollected` are signal URLs the collector never saw.
 - `existingContent`: posts that already exist (published or archived).
 
 ## How to judge
 
 For each card:
 
-1. **Verify the demand.** Open one or two of its signals with WebFetch. Does the page exist, is it on topic, and does someone actually ask this? If a signal is missing, off-topic or misdescribed, say so and lower `demandEvidence` sharply.
-   - Only signals you opened count. Name each one by URL and date in the `demandEvidence` reason. Search results you didn't open, and threads you don't name ("several threads ask this"), can't raise the score.
+1. **Verify the demand.** Check each signal against `collectedEvidence` first, then open one or two of the rest with WebFetch. Does the page exist, is it on topic, and does someone actually ask this? If a signal is missing, off-topic or misdescribed, say so and lower `demandEvidence` sharply.
+   - **A signal in `collectedEvidence.found` counts as opened.** The collector read it through an API, so don't refetch it, and don't discount it because a video page shows no comments or a forum redirects or returns 403 when you fetch it: that is how those pages look to your tools, not a sign the signal is fake. Verify it on the collected text instead: find the comment or excerpt the card's note describes (same date, same problem). If it isn't in the collected text, or says less than the note claims, treat it as unverified or overstated and say so.
+   - Comments by different people on videos from different channels are independent signals. YouTube as a whole is still one site for the two-site rule below.
+   - Only signals you opened, or found in `collectedEvidence`, count. Name each one by URL and date in the `demandEvidence` reason. Search results you didn't open, and threads you don't name ("several threads ask this"), can't raise the score.
    - Signals from the same site, or several cards traced back to one thread, count as one independent source. A 4 needs verified signals from at least two independent sites.
    - Signals older than about two years are weak support. Say how many of the verified signals are recent.
    - Check the card's specific claims about each signal (the symptom asked about, what the asker wanted, what fixed it), not only that the page is on topic. Note any overstatement in the reason so research doesn't inherit it.

@@ -1,0 +1,19 @@
+{
+  "$comment": "Google Analytics 4 for the live site, all in code: the measurement ID the pages load (production builds; PUBLIC_GA4_ID overrides it, \"off\" turns analytics off), and the event-scoped custom dimensions the site's events need. `npm run analytics -- sync` registers missing dimensions through the GA4 Admin API (docs/deploy.md); the scheduler runs it after this file changes. Add a dimension here when site.js or finder.js sends a new parameter.",
+  "measurementId": "G-0K16L41GKQ",
+  "propertyName": "Your Coffee Setup",
+  "dimensions": [
+    { "parameterName": "market", "displayName": "Market", "description": "Site market (US or UK) of the page" },
+    { "parameterName": "page_id", "displayName": "Page", "description": "Guide slug" },
+    { "parameterName": "product_id", "displayName": "Product", "description": "Product of an affiliate link" },
+    { "parameterName": "seller", "displayName": "Seller", "description": "Seller of an affiliate link" },
+    { "parameterName": "position", "displayName": "Link position", "description": "Where on the page the affiliate link was" },
+    { "parameterName": "tool_state", "displayName": "Tool state", "description": "Result shown by the page's tool when a link was clicked" },
+    { "parameterName": "tool_id", "displayName": "Tool", "description": "Interactive tool id" },
+    { "parameterName": "result", "displayName": "Tool result", "description": "Result a reader reached in a tool" },
+    { "parameterName": "percent", "displayName": "Scroll percent", "description": "Scroll depth reached" },
+    { "parameterName": "question", "displayName": "Setup question", "description": "Setup finder question id" },
+    { "parameterName": "answer", "displayName": "Setup answer", "description": "Setup finder answer id" },
+    { "parameterName": "folded", "displayName": "Setup folded", "description": "Setup finder folded (yes/no)" }
+  ]
+}

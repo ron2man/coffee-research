@@ -2,6 +2,7 @@
 // The page shell: head (SEO, hreflang, analytics), masthead, footer. Every page uses it.
 import { site } from '../data/load.mjs';
 import Analytics from '../components/Analytics.astro';
+import analytics from '../../analytics.json';
 
 interface Props {
   title: string;
@@ -19,7 +20,9 @@ const { preview, production, markets } = data;
 const siteInfo = data.site;
 const { brandMark, navLabel, shortLabel, spokenName } = t;
 const env = import.meta.env;
-const gtm = production ? (env.PUBLIC_GTM_ID || process.env.PUBLIC_GTM_ID || '') : '';
+// GA4 (site/analytics.json; PUBLIC_GA4_ID overrides the ID, "off" turns it off). Production only.
+const ga4Setting = env.PUBLIC_GA4_ID || process.env.PUBLIC_GA4_ID || analytics.measurementId;
+const ga4 = production && ga4Setting !== 'off' ? ga4Setting : '';
 const gscToken = env.PUBLIC_GSC_VERIFICATION || process.env.PUBLIC_GSC_VERIFICATION || '';
 const robots = preview || noindex ? 'noindex, nofollow' : null;
 
@@ -78,7 +81,7 @@ const siteLd = !market || isHome ? t.siteStructuredData({ site: siteInfo, siteUr
 <link rel="apple-touch-icon" href={t.LOGO.src}>
 <link rel="manifest" href="/manifest.webmanifest">
 {siteLd && <Fragment set:html={siteLd} />}
-{gtm && <Analytics id={gtm} market={market?.id} pageId={pageId} />}
+{ga4 && <Analytics id={ga4} market={market?.id} pageId={pageId} />}
 </head>
 <body class={bodyClass} data-page={pageId}>
 <a class="skip" href="#main">Skip to content</a>
@@ -104,11 +107,12 @@ const siteLd = !market || isHome ? t.siteStructuredData({ site: siteInfo, siteUr
 <footer class="foot">
   <div class="wrap">
     {disclosure && <p class="disclosure">{disclosure}</p>}
-    <p class="foot-links"><span class="brand-inline">{siteInfo.name}</span> <a href={`/${market.locale}/how-we-work/`}>How we work</a> <a href={`/${market.locale}/how-we-work/#disclosure`}>Disclosure</a> <a href={`/${market.locale}/privacy/`}>Privacy</a> {hasGuides && <a href={`/${market.locale}/guides/`}>All guides</a>} <a href="mailto:hello@yourcoffeesetup.com">hello@yourcoffeesetup.com</a>{gtm && <button type="button" class="link-button" id="consent-settings" hidden>Cookie settings</button>}</p>
+    <p class="foot-links"><span class="brand-inline">{siteInfo.name}</span> <a href={`/${market.locale}/how-we-work/`}>How we work</a> <a href={`/${market.locale}/how-we-work/#disclosure`}>Disclosure</a> <a href={`/${market.locale}/privacy/`}>Privacy</a> {hasGuides && <a href={`/${market.locale}/guides/`}>All guides</a>} <a href="mailto:hello@yourcoffeesetup.com">hello@yourcoffeesetup.com</a>{ga4 && <button type="button" class="link-button" id="consent-settings" hidden>Cookie settings</button>}</p>
+    {ga4 && <p class="foot-note" id="notrack-note" hidden>This browser isn’t counted in analytics. To count it again, open any page with <code>?track</code> at the end of the address.</p>}
   </div>
 </footer>
 )}
-{gtm && (
+{ga4 && (
 <section class="consent" id="consent" aria-label="Cookie choice" hidden>
   <div class="wrap consent-inner">
     <p class="consent-text">Can we use analytics cookies? Google Analytics would count visits and show us which guides help. No ads, and nothing is sold. You can change this any time under Cookie settings at the bottom of the page. <a href={`/${market?.locale ?? markets[0].locale}/privacy/`}>Privacy</a></p>
@@ -121,6 +125,6 @@ const siteLd = !market || isHome ? t.siteStructuredData({ site: siteInfo, siteUr
 )}
 <script is:inline src={t.assetUrl('/assets/site.js')} defer></script>
 <script is:inline src={t.assetUrl('/assets/finder.js')} defer></script>
-{gtm && <script is:inline src={t.assetUrl('/assets/consent.js')} defer></script>}
+{ga4 && <script is:inline src={t.assetUrl('/assets/consent.js')} defer></script>}
 </body>
 </html>

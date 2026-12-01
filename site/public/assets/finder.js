@@ -16,10 +16,10 @@
     try { localStorage.setItem(KEY, JSON.stringify(state)); } catch (e) { /* private mode: lasts for this page */ }
   }
   function track(name, params) {
-    if (!window.dataLayer) return;
+    if (!window.gtag) return;
     var page = document.body && document.body.getAttribute('data-page');
     if (page) params.page_id = page;
-    window.dataLayer.push({ event: name, params: params });
+    window.gtag('event', name, params);
   }
 
   // ---- rules (pure, tested) ----

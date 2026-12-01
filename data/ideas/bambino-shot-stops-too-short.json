@@ -1,0 +1,26 @@
+{
+  "id": "bambino-shot-stops-too-short",
+  "question": "My Bambino stops the shot after only a few seconds, well short of 25-30 seconds. Do I hold the button, reprogram the shot volume, or is something wrong with the machine?",
+  "audience": "New owners of a Breville Bambino or Bambino Plus (Sage in the UK) using the 1-cup or 2-cup buttons, who find the shot ends much earlier than the guides they follow.",
+  "market": "US",
+  "language": "en",
+  "pain": "The volumetric shot buttons cut the shot short, so the owner can't follow 25-30 second recipes and doesn't know whether it's settings, grind or a fault.",
+  "decision": "Whether to reprogram or reset the shot volume, switch to manual hold-to-brew, grind finer, clean the shower screen, or contact support for a repair.",
+  "contentType": "troubleshooter-tool",
+  "demand": {
+    "kind": "unmeasured",
+    "signals": [
+      {
+        "url": "https://www.youtube.com/watch?v=Lrjy6bFsQ18",
+        "date": "2026-10-11",
+        "note": "Comment on a Bambino how-to video. The owner asks whether they need to hold the button down, because their machine doesn't pull for 25-30 seconds. This is the only recent counting signal I found. Older coffeeforums.co.uk threads on short Bambino shots redirected to the tollbit subdomain and could not be read, and Reddit was not fetchable."
+      }
+    ]
+  },
+  "competitorGap": "The top results (seen only as search summaries, not opened) mix two problems: a reprogrammed or reset shot volume, and fast flow from coarse grind or a flow meter reaching volume early. Several are JustAnswer pages, which can't be fetched here. None clearly separates the plain Bambino (timed or volumetric buttons) from the Plus.",
+  "valueAdd": "A short diagnosis order: empty-basket flow test, factory volume reset, manual hold-to-brew, then grind and dose. It separates \"settings\" from \"puck too fast\" from \"possible fault\", and buying nothing is the likely answer.",
+  "commercialPath": [],
+  "overlapsWith": [
+    "bambino-plus-cleaning-vs-descaling"
+  ]
+}

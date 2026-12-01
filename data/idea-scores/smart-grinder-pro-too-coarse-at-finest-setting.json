@@ -1,0 +1,28 @@
+{
+  "scores": {
+    "demandEvidence": {
+      "score": 3,
+      "reason": "I opened coffeesnobs.com.au thread 1007258 (posts 2025-01-27 and 2025-02-03), which matches the card: the finest setting was too coarse and moving the top burr from 6 to 4 fixed it, though the owner skipped the manual's one-step advice. The other CoffeeSnobs signals count as the same AU-market source, and a Home-Barista 'Problems with used SGP' thread appeared in search but returned 403, so it doesn't count; there is one verified signal, under two years old, and the market doesn't match the card's US target."
+    },
+    "competitorGap": {
+      "score": 3,
+      "reason": "Searching 'Smart Grinder Pro finest setting still too coarse espresso upper burr' brings up Breville's BCG820 'how to adjust the conical burrs' page, which I opened: one line and a video, with no settings range and nothing about wear. It also brings up Home-Barista threads with conflicting advice and a generic roastycoffee settings page, so no single good diagnosis ranks, but the upper-burr fix is easy to find."
+    },
+    "valueAddWithoutExperience": {
+      "score": 4,
+      "reason": "An ordered check (pressurised vs unpressurised basket, beans, upper burr one step at a time, signs of wear, a rule for when burrs aren't worth buying) can be built from the manual and owner reports without testing."
+    },
+    "evidenceFeasibility": {
+      "score": 3,
+      "reason": "The Breville BCG820 burr-adjustment HTML page I opened has no settings range or default, and the full manual PDF (Breville CA content/dam link) returned 404, with assets.breville.com PDFs known to be unreadable here. The '10 settings, default 6' detail rests on an owner post and a search snippet, so the score is capped at 3."
+    },
+    "commercialFit": {
+      "score": 4,
+      "reason": "There is an honest three-way decision: keep it and adjust for free, buy replacement burrs, or replace the grinder. Keep-yours comes first."
+    },
+    "overlap": {
+      "score": 4,
+      "reason": "The published Barista Express setting-1 guide covers a different built-in grinder, and the archived best-grinder-for-bambino draft is a buying guide, not this diagnosis."
+    }
+  }
+}

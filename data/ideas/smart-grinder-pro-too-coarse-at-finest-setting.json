@@ -1,0 +1,42 @@
+{
+  "id": "smart-grinder-pro-too-coarse-at-finest-setting",
+  "question": "My Breville Smart Grinder Pro is on its finest setting and espresso still runs fast and thin. Do I move the upper burr, replace the burrs, or is it time for a better grinder?",
+  "audience": "Owners of a Breville Smart Grinder Pro (sold as Sage in the UK) who use it for espresso, often with a Bambino, Bambino Plus or another Breville machine. Their shots run fast at or near the finest dial setting, especially after changing beans or after a year or two of use.",
+  "market": "US",
+  "language": "en",
+  "pain": "Even at the finest dial setting the grind is too coarse, so shots run fast, weak or bitter, and the owner can't tell whether it's the beans, the burr setting, wear or the grinder itself.",
+  "decision": "Keep the grinder and move the upper burr finer, replace worn burrs, or retire it for a better entry espresso grinder.",
+  "contentType": "troubleshooter-tool",
+  "demand": {
+    "kind": "qualitative",
+    "signals": [
+      {
+        "url": "https://coffeesnobs.com.au/forum/equipment/grinders/1007258-breville-smart-grinder-pro-grind-too-course",
+        "date": "2025-01-27",
+        "note": "An owner of about 18 months (Volante) says they always ran it very fine, and with new beans even the finest setting is too coarse, giving extraction that is 'too quick and weak'. They ask whether the zero point can be adjusted. Their own follow-up on 2025-02-03 says the top burr has ten fixed settings, came at 6, and moving it to 4 fixed it for them (their own report)."
+      },
+      {
+        "url": "https://coffeesnobs.com.au/forum/equipment/grinders/1010999-upgrade-from-breville-smart-grinder-pro",
+        "date": "2025-03-16",
+        "note": "An owner using the SGP with a Breville Dual Boiler says even fresh beans give thin, fast, bitter shots and the dial keeps going finer as the bag ages. They suspect the grinder and ask what to buy under about A$500. Talk_Coffee replies it is 'one of the poorest espresso capable grinders in production' and several replies suggest a DF54 (opinions). The poster ordered a DF54. Both counting signals are from CoffeeSnobs. Coffee Forums UK has several matching threads ('on finest settings', 'not grinding as fine as usual') but they redirect to a subdomain we don't use, and Reddit and Home-Barista can't be reached from here."
+      },
+      {
+        "url": "https://coffeesnobs.com.au/forum/equipment/grinders/954483-smart-grinder-pro-worth-keeping-and-fixing",
+        "date": "2023-06-19",
+        "note": "Older: someone who bought a used SGP asks whether to replace the burrs (about A$100) or sell it. Replies call it 'barely adequate for good espresso' and a 'grinder of last resort'. Supporting only: older, and the poster doesn't make espresso."
+      }
+    ]
+  },
+  "competitorGap": "Breville's own 'how to adjust the conical burrs' page for the BCG820 (opened) is a video landing page with one line saying the upper burr widens the grind range. It gives no setting range, no order of checks, and nothing about telling a needed adjustment from worn burrs or when replacement makes sense. The forum answers are scattered and contradictory: move the upper burr, it's the beans, the burrs are worn, or 'it's barely adequate, upgrade'. None of them turns this into a diagnosis order with a stopping point. Our published Barista Express built-in grinder guide covers a different grinder with a different burr carrier and part numbers.",
+  "valueAdd": "A diagnosis order for this grinder specifically. Rule out beans and basket first (pressurised vs unpressurised, which matters for Bambino owners), then move the upper burr one step at a time from the factory position and check for burr rub. Then come signs of wear (it used to work at a setting and now needs much finer), and finally a rule for when spending on burrs no longer makes sense compared with replacing the grinder. Keep-yours is the first outcome, and for many owners moving the upper burr costs nothing.",
+  "commercialPath": [
+    "replacement burr set for the Smart Grinder Pro",
+    "entry-level espresso grinder (only when the diagnosis points to replacing it)"
+  ],
+  "overlapsWith": [
+    "breville-builtin-grinder-wont-grind-fine-enough",
+    "barista-express-pro-grinder-too-fast-at-setting-1",
+    "standalone-grinder-for-barista-express-pro",
+    "best-grinder-for-bambino"
+  ]
+}

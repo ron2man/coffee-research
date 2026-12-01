@@ -1,0 +1,88 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-11-27",
+  "ga4": {
+    "pages": [
+      {
+        "path": "/en-gb/",
+        "views": 21,
+        "users": 2,
+        "engagedSessions": 2,
+        "engagementSeconds": 652
+      },
+      {
+        "path": "/en-us/",
+        "views": 11,
+        "users": 2,
+        "engagedSessions": 3,
+        "engagementSeconds": 91
+      },
+      {
+        "path": "/",
+        "views": 6,
+        "users": 3,
+        "engagedSessions": 4,
+        "engagementSeconds": 0
+      },
+      {
+        "path": "/en-gb/guides/barista-express-pro-clean-descale-routine/",
+        "views": 5,
+        "users": 2,
+        "engagedSessions": 2,
+        "engagementSeconds": 136
+      },
+      {
+        "path": "/en-gb/how-we-work/",
+        "views": 3,
+        "users": 2,
+        "engagedSessions": 2,
+        "engagementSeconds": 27
+      },
+      {
+        "path": "/en-us/machines/",
+        "views": 2,
+        "users": 1,
+        "engagedSessions": 1,
+        "engagementSeconds": 87
+      },
+      {
+        "path": "/en-gb/machines/",
+        "views": 1,
+        "users": 1,
+        "engagedSessions": 1,
+        "engagementSeconds": 0
+      },
+      {
+        "path": "/en-us/guides/breville-builtin-grinder-wont-grind-fine-enough/",
+        "views": 1,
+        "users": 1,
+        "engagedSessions": 1,
+        "engagementSeconds": 62
+      }
+    ],
+    "channels": [
+      {
+        "channel": "Referral",
+        "sessions": 3,
+        "users": 1
+      },
+      {
+        "channel": "Direct",
+        "sessions": 2,
+        "users": 2
+      }
+    ],
+    "events": {
+      "page_view": 50,
+      "user_engagement": 33,
+      "scroll": 17,
+      "scroll_depth": 9,
+      "session_start": 6,
+      "tool_complete": 3,
+      "first_visit": 1
+    }
+  },
+  "searchConsole": {
+    "rows": []
+  }
+}

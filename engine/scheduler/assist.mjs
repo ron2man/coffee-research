@@ -34,8 +34,27 @@ export function buildAssistInput({ root, niche, agent, candidate }) {
     missingTools: candidate.missing,
     artifacts: Object.fromEntries((agent.inputArtifacts ?? []).map((name) => [name, read(root, item, name)]).filter(([, v]) => v)),
     exampleTool: listTools(root)[0] ?? null,
+    ...previousFailuresField(item, agent.name),
   };
 }
+
+/**
+ * Why this agent's earlier output for the item was rejected: the current error (while attempts
+ * count up) and the last time the scheduler blocked the item for it (a resume clears the error).
+ * Without it a retry repeats the same mistake.
+ */
+export function previousFailures(item, agentName) {
+  const out = [];
+  if (item.lastError && item.attempts > 0) out.push(item.lastError);
+  const blocked = [...(item.history ?? [])].reverse().find((h) => h.to === 'blocked' && h.by === 'scheduler' && h.reason?.startsWith(`${agentName} failed`));
+  if (blocked && !out.some((e) => blocked.reason.includes(e))) out.push(blocked.reason);
+  return out.map((e) => e.slice(0, 1500));
+}
+
+export const previousFailuresField = (item, agentName) => {
+  const failures = previousFailures(item, agentName);
+  return failures.length ? { previousFailures: failures } : {};
+};
 
 /** Returns a problem string, or null. */
 export function checkAssistArtifact(artifact, input, { cards, markets }) {
@@ -67,4 +86,18 @@ export function applyAssist({ root, agent, candidate, artifact, written }) {
   saveItem(root, item);
   written.push(path, `data/items/${item.id}.json`);
   return { target: item.id, built: artifact.tools.map((t) => t.id), skipped: artifact.skipped.map((s) => s.id) };
+}
+
+/**
+ * An assist agent only adds to an item, so it must never stall it. After repeated failures the
+ * tools it couldn't build are declined (as if it had skipped them) and the item moves on: the
+ * writer writes that part in prose. The error is kept in `why` and goes to the feedback loop.
+ */
+export function declineAfterFailures({ root, agentName, item, error, attempts }) {
+  const missing = missingTools(root, item, { agentName });
+  const path = item.artifacts[agentName] ?? `data/tools/${item.id}.json`;
+  const previous = read(root, item, agentName);
+  const why = `Not built: ${attempts} attempts failed the scheduler's checks (last: ${error.slice(0, 400)}). Write this part as steps in prose.`;
+  writeJsonAtomic(join(root, path), { tools: previous?.tools ?? [], skipped: [...(previous?.skipped ?? []), ...missing.map((id) => ({ id, why }))] });
+  return { path, declined: missing, item: { ...item, artifacts: { ...item.artifacts, [agentName]: path } } };
 }

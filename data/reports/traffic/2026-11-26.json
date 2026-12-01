@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-11-26",
+  "ga4": {
+    "pages": [
+      {
+        "path": "/en-us/",
+        "views": 3,
+        "users": 3,
+        "engagedSessions": 1,
+        "engagementSeconds": 0
+      },
+      {
+        "path": "/",
+        "views": 1,
+        "users": 1,
+        "engagedSessions": 1,
+        "engagementSeconds": 0
+      },
+      {
+        "path": "/en-gb/",
+        "views": 1,
+        "users": 1,
+        "engagedSessions": 1,
+        "engagementSeconds": 0
+      }
+    ],
+    "channels": [
+      {
+        "channel": "Direct",
+        "sessions": 3,
+        "users": 3
+      },
+      {
+        "channel": "Referral",
+        "sessions": 1,
+        "users": 1
+      }
+    ],
+    "events": {
+      "page_view": 5,
+      "session_start": 4,
+      "first_visit": 3,
+      "scroll": 2
+    }
+  },
+  "searchConsole": {
+    "rows": []
+  }
+}

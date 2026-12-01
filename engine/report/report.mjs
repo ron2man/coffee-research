@@ -11,6 +11,8 @@ import { join } from 'node:path';
 import { loadItems, readJson, readRuns, writeJsonAtomic } from '../state/store.mjs';
 import { listProposals } from '../feedback/store.mjs';
 import { readFocus } from '../focus/focus.mjs';
+import { TRAFFIC_DIR, readersSummary } from './traffic.mjs';
+import { indexSummary } from './indexing.mjs';
 
 export const DAILY_DIR = 'data/reports/daily';
 const dayMs = 86_400_000;
@@ -121,6 +123,8 @@ export function weekReport(root, { to = new Date(), days = 7 } = {}) {
     }
   }
 
+  // Readers: the latest `days` traffic snapshots before the end (they lag about three days).
+  const traffic = readDir(root, TRAFFIC_DIR).map((f) => f.data).filter((d) => d.date < day(end)).slice(-days);
   const focus = readFocus(root);
   const proposals = listProposals(root);
   return {
@@ -158,6 +162,8 @@ export function weekReport(root, { to = new Date(), days = 7 } = {}) {
       open: proposals.filter((p) => p.status === 'open').map((p) => p.id),
     },
     demand: { collections: demand.length, sources },
+    readers: readersSummary(traffic),
+    index: indexSummary(root),
   };
 }
 
@@ -193,10 +199,49 @@ export function weekMarkdown(r) {
     ...(r.proposals.opened.length ? r.proposals.opened.map((p) => `- ${p.id} (${p.status}): ${p.summary}`) : ['- None opened this week.']),
     `- Open now: ${r.proposals.open.join(', ') || 'none'}`,
     '',
+    '## Readers',
+    ...readersMarkdown(r.readers),
+    '',
+    '## Google index',
+    ...indexMarkdown(r.index),
+    '',
     '## Demand sources',
     `- ${r.demand.collections} collections`,
     ...Object.entries(r.demand.sources).map(([name, s]) => `- ${name}: ${s.ok} ok, ${s.failed} failed${s.skipped ? `, skipped: ${s.skipped}` : ''}${s.error ? `, last error: ${s.error}` : ''}`),
     '',
   ];
   return lines.join('\n');
+}
+
+function readersMarkdown(r) {
+  if (!r) return ['- No traffic snapshots yet (data/reports/traffic/: the scheduler writes one a day once GOOGLE_SERVICE_ACCOUNT_JSON is set; see docs/operations.md).'];
+  const lines = [
+    `- Days: ${r.days[0]} → ${r.days.at(-1)} (${r.days.length}; snapshots lag about three days)`,
+    `- Page views ${r.views}; users ${r.users} (summed per day, so a returning reader counts each day)`,
+    `- Sessions by channel: ${Object.entries(r.channels).sort((a, b) => b[1] - a[1]).map(([c, n]) => `${c} ${n}`).join(', ') || 'none'}`,
+    `- Google Search: ${r.search.impressions} impressions, ${r.search.clicks} clicks`,
+    `- Events: ${Object.entries(r.events).filter(([n]) => !['page_view', 'session_start', 'first_visit', 'user_engagement', 'scroll'].includes(n)).map(([n, c]) => `${n} ${c}`).join(', ') || 'none of the site\'s own'}`,
+  ];
+  if (r.guides.length) {
+    lines.push('- Guides (views, users, engaged sessions, seconds of engagement per view, search impressions, clicks):');
+    for (const g of r.guides) lines.push(`  - ${g.slug}: ${g.views} views, ${g.users} users, ${g.engagedSessions} engaged, ${g.engagementSecondsPerView}s per view, ${g.impressions} impressions, ${g.clicks} clicks`);
+  }
+  if (r.queries.length) {
+    lines.push('- Top search queries (impressions, clicks, average position):');
+    for (const q of r.queries) lines.push(`  - "${q.query}": ${q.impressions}, ${q.clicks}, ${q.position ?? '-'}`);
+  }
+  for (const e of r.errors.slice(0, 5)) lines.push(`- Fetch problem: ${e}`);
+  return lines;
+}
+
+function indexMarkdown(x) {
+  if (!x) return ['- No index check yet (data/reports/index/: weekly, with the service account; npm run report -- index).'];
+  const lines = [
+    `- Checked ${x.date}: ${x.indexed} of ${x.pages} pages indexed`,
+    `- By state: ${Object.entries(x.byCoverage).map(([state, n]) => `${state} ${n}`).join(', ')}`,
+  ];
+  for (const p of x.notIndexed.slice(0, 20)) lines.push(`  - ${p.url}: ${p.coverage}${p.lastCrawl ? `, last crawled ${p.lastCrawl.slice(0, 10)}` : ', never crawled'}${p.canonicalMismatch ? ', Google chose another canonical' : ''}`);
+  if (Array.isArray(x.sitemaps)) for (const m of x.sitemaps) lines.push(`- Sitemap ${m.path}: last read ${m.lastDownloaded?.slice(0, 10) ?? 'never'}${m.errors ? `, ${m.errors} errors` : ''}${m.warnings ? `, ${m.warnings} warnings` : ''}${m.pending ? ', pending' : ''}`);
+  else if (x.sitemaps?.error) lines.push(`- Sitemaps: ${x.sitemaps.error}`);
+  return lines;
 }

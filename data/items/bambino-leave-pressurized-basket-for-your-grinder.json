@@ -1,0 +1,37 @@
+{
+  "schemaVersion": 1,
+  "id": "bambino-leave-pressurized-basket-for-your-grinder",
+  "type": "new-post",
+  "niche": "coffee",
+  "status": "idea",
+  "attempts": 0,
+  "revisions": 0,
+  "createdAt": "2026-11-30T21:09:35.111Z",
+  "updatedAt": "2026-12-01T06:46:31.601Z",
+  "artifacts": {
+    "idea": "data/ideas/bambino-leave-pressurized-basket-for-your-grinder.json"
+  },
+  "history": [
+    {
+      "at": "2026-11-30T21:09:35.111Z",
+      "from": null,
+      "to": "idea",
+      "by": "idea",
+      "reason": "generated"
+    },
+    {
+      "at": "2026-11-30T22:07:03.635Z",
+      "from": "idea",
+      "to": "rejected",
+      "by": "idea-judge",
+      "reason": "A good in-focus angle with a real gap, but the only verified signal is one AU CoffeeSnobs thread from 2021. The YouTube comments weren't visible. Resubmit with recent r/espresso or other non-AU threads."
+    },
+    {
+      "at": "2026-12-01T06:46:31.601Z",
+      "from": "rejected",
+      "to": "idea",
+      "by": "human:claude (for ron)",
+      "reason": "Re-score: the judge now sees what the demand collector read (YouTube comments, search excerpts). It was rejected because the video pages showed no comments."
+    }
+  ]
+}

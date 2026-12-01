@@ -1,0 +1,956 @@
+{
+  "date": "2026-11-28",
+  "queries": [
+    {
+      "market": "US",
+      "q": "breville barista express",
+      "source": "focus:barista-express",
+      "suggestions": [
+        "breville barista express espresso machine",
+        "breville barista express impress",
+        "breville barista express impress espresso machine",
+        "breville barista express descale",
+        "breville barista express portafilter size",
+        "breville barista express cleaning cycle",
+        "breville barista express manual",
+        "breville barista express review",
+        "breville barista express cleaning"
+      ]
+    },
+    {
+      "market": "US",
+      "q": "breville bambino",
+      "source": "focus:sage-bambino",
+      "suggestions": [
+        "breville bambino plus",
+        "breville bambino black friday",
+        "breville bambino plus black friday",
+        "breville bambino sale",
+        "breville bambino espresso machine",
+        "breville bambino vs bambino plus",
+        "breville bambino plus espresso machine",
+        "breville bambino plus black friday sale",
+        "breville bambino portafilter size"
+      ]
+    },
+    {
+      "market": "US",
+      "q": "breville bambino plus",
+      "source": "focus:bambino-plus",
+      "suggestions": [
+        "breville bambino plus black friday",
+        "breville bambino plus espresso machine",
+        "breville bambino plus black friday sale",
+        "breville bambino plus cleaning cycle",
+        "breville bambino plus manual",
+        "breville bambino plus flashing lights",
+        "breville bambino plus vs bambino",
+        "breville bambino plus descaling",
+        "breville bambino plus review"
+      ]
+    },
+    {
+      "market": "US",
+      "q": "breville smart grinder pro",
+      "source": "focus:breville-smart-grinder-pro",
+      "suggestions": [
+        "breville smart grinder pro review",
+        "breville smart grinder pro vs baratza encore esp",
+        "breville smart grinder pro reddit",
+        "breville smart grinder pro settings for espresso",
+        "breville smart grinder pro coffee grinder",
+        "breville smart grinder pro vs baratza encore",
+        "breville smart grinder pro for espresso",
+        "breville smart grinder pro burr replacement",
+        "breville smart grinder pro grind size chart"
+      ]
+    },
+    {
+      "market": "GB",
+      "q": "sage barista express",
+      "source": "focus:barista-express",
+      "suggestions": [
+        "sage barista express impress",
+        "sage barista express cleaning",
+        "sage barista express descale",
+        "sage barista express neo",
+        "sage barista express review",
+        "sage barista express cleaning cycle",
+        "sage barista express manual",
+        "sage barista express portafilter size",
+        "sage barista express coffee machine"
+      ]
+    },
+    {
+      "market": "GB",
+      "q": "sage bambino",
+      "source": "focus:sage-bambino",
+      "suggestions": [
+        "sage bambino plus",
+        "sage bambino coffee machine",
+        "sage bambino plus flashing lights",
+        "sage bambino vs bambino plus",
+        "sage bambino plus cleaning cycle",
+        "sage bambino cleaning cycle",
+        "sage bambino plus manual",
+        "sage bambino plus coffee machine",
+        "sage bambino plus review"
+      ]
+    },
+    {
+      "market": "GB",
+      "q": "sage bambino plus",
+      "source": "focus:bambino-plus",
+      "suggestions": [
+        "sage bambino plus flashing lights",
+        "sage bambino plus cleaning cycle",
+        "sage bambino plus manual",
+        "sage bambino plus review",
+        "sage bambino plus coffee machine",
+        "sage bambino plus portafilter size",
+        "sage bambino plus descale cycle",
+        "sage bambino plus water filter",
+        "sage bambino plus uk"
+      ]
+    },
+    {
+      "market": "GB",
+      "q": "sage smart grinder pro",
+      "source": "focus:breville-smart-grinder-pro",
+      "suggestions": [
+        "sage smart grinder pro review",
+        "sage smart grinder pro vs baratza encore esp",
+        "sage smart grinder pro vs dose control pro",
+        "sage smart grinder pro reddit",
+        "sage smart grinder pro coffee grinder",
+        "sage smart grinder pro burr upgrade",
+        "sage smart grinder pro manual",
+        "sage smart grinder pro espresso setting",
+        "sage smart grinder pro adjust burr"
+      ]
+    },
+    {
+      "market": "US",
+      "q": "breville barista express problems",
+      "source": "focus:barista-express",
+      "suggestions": [
+        "breville barista express problems and solutions",
+        "breville barista express problems forum",
+        "breville barista express troubleshooting",
+        "breville barista express repair",
+        "breville barista express troubleshooting no pressure",
+        "breville barista express repair near me",
+        "breville barista express not working",
+        "breville barista express troubleshooting manual",
+        "breville barista express repair manual"
+      ]
+    },
+    {
+      "market": "US",
+      "q": "breville bambino problems",
+      "source": "focus:sage-bambino",
+      "suggestions": [
+        "breville bambino troubleshooting",
+        "breville bambino not working",
+        "breville bambino repair",
+        "breville bambino repair near me",
+        "breville bambino troubleshooting pdf",
+        "breville bambino troubleshooting guide",
+        "breville bambino troubleshooting lights flashing",
+        "breville bambino repair manual",
+        "breville bambino repair parts"
+      ]
+    },
+    {
+      "market": "US",
+      "q": "breville bambino plus problems",
+      "source": "focus:bambino-plus",
+      "suggestions": [
+        "breville bambino plus problems forum",
+        "breville bambino plus troubleshooting",
+        "breville bambino plus not working",
+        "breville bambino plus repair",
+        "breville bambino plus error codes",
+        "breville bambino plus troubleshooting guide",
+        "breville bambino plus error lights",
+        "breville bambino plus error reset",
+        "breville bambino plus repair near me"
+      ]
+    },
+    {
+      "market": "US",
+      "q": "breville smart grinder pro problems",
+      "source": "focus:breville-smart-grinder-pro",
+      "suggestions": [
+        "breville smart grinder pro troubleshooting",
+        "breville smart grinder pro repair",
+        "breville smart grinder pro not working",
+        "breville smart grinder not working",
+        "breville smart grinder pro review"
+      ]
+    },
+    {
+      "market": "GB",
+      "q": "sage barista express problems",
+      "source": "focus:barista-express",
+      "suggestions": [
+        "sage barista express problems forum",
+        "breville barista express problems",
+        "breville barista express problems and solutions",
+        "sage barista coffee machine problems",
+        "breville barista express problems forum",
+        "sage barista express troubleshooting",
+        "sage barista express troubleshooting pdf",
+        "sage barista express impress problems",
+        "sage barista express pressure problems"
+      ]
+    },
+    {
+      "market": "GB",
+      "q": "sage bambino problems",
+      "source": "focus:sage-bambino",
+      "suggestions": [
+        "sage bambino troubleshooting",
+        "sage bambino troubleshooting pdf",
+        "sage bambino plus problems",
+        "sage bambino common problems",
+        "breville sage bambino plus problems forum",
+        "sage bambino not working",
+        "sage bambino review",
+        "reset sage bambino"
+      ]
+    },
+    {
+      "market": "GB",
+      "q": "sage bambino plus problems",
+      "source": "focus:bambino-plus",
+      "suggestions": [
+        "sage bambino plus troubleshooting",
+        "sage bambino plus error lights",
+        "sage bambino plus error codes",
+        "sage bambino plus troubleshooting lights flashing",
+        "sage bambino plus error",
+        "sage bambino plus troubleshooting pdf",
+        "breville sage bambino plus problems forum",
+        "sage bambino plus not working",
+        "sage bambino plus review"
+      ]
+    },
+    {
+      "market": "GB",
+      "q": "sage smart grinder pro problems",
+      "source": "focus:breville-smart-grinder-pro",
+      "suggestions": [
+        "sage smart grinder pro troubleshooting",
+        "sage smart grinder pro reviews"
+      ]
+    },
+    {
+      "market": "US",
+      "q": "breville barista express grinder",
+      "source": "focus:barista-express",
+      "suggestions": [
+        "breville barista express grinder not working",
+        "breville barista express grinder replacement",
+        "breville barista express grinder making loud noise",
+        "breville barista express grinder jammed",
+        "breville barista express grinder parts",
+        "breville barista express grinder settings",
+        "breville barista express grinder not working after cleaning",
+        "breville barista express grinder upgrade",
+        "breville barista express grinder cleaning"
+      ]
+    },
+    {
+      "market": "US",
+      "q": "breville bambino grinder",
+      "source": "focus:sage-bambino",
+      "suggestions": [
+        "breville bambino grinder reddit",
+        "breville bambino grinder combo",
+        "breville bambino grinder bundle",
+        "breville bambino grinder pairing",
+        "breville bambino grinder attachment",
+        "breville bambino grinder not working",
+        "breville bambino grinder pro",
+        "breville bambino plus grinder",
+        "breville bambino coffee grinder"
+      ]
+    },
+    {
+      "market": "US",
+      "q": "breville bambino plus grinder",
+      "source": "focus:bambino-plus",
+      "suggestions": [
+        "breville bambino plus grinder bundle",
+        "breville bambino plus grinder combo",
+        "breville bambino plus grinder reddit",
+        "breville bambino plus smart grinder pro",
+        "breville bambino plus best grinder",
+        "breville bambino plus coffee grinder",
+        "breville bambino plus separate grinder",
+        "breville bambino plus df54 grinder",
+        "breville bambino plus smart grinder"
+      ]
+    },
+    {
+      "market": "US",
+      "q": "breville smart grinder pro grinder",
+      "source": "focus:breville-smart-grinder-pro",
+      "suggestions": [
+        "breville smart grinder pro grinding slowly",
+        "breville smart grinder pro coffee grinder",
+        "breville smart grinder pro coffee grinder review",
+        "breville smart grinder pro burr grinder",
+        "breville smart grinder pro coffee grinder stainless steel",
+        "breville smart grinder pro coffee grinder reddit",
+        "breville smart grinder pro burr coffee grinder",
+        "breville smart grinder pro conical burr grinder",
+        "breville smart grinder pro conical burr grinder review"
+      ]
+    },
+    {
+      "market": "GB",
+      "q": "sage barista express grinder",
+      "source": "focus:barista-express",
+      "suggestions": [
+        "sage barista express grinder not working",
+        "sage barista express grinder parts",
+        "sage barista express grinder stuck",
+        "sage barista express grinder replacement",
+        "sage barista express grinder cleaning",
+        "sage barista express grinder settings",
+        "sage barista express grinder noise",
+        "sage barista express grinder button not working",
+        "sage barista express grinder review"
+      ]
+    },
+    {
+      "market": "GB",
+      "q": "sage bambino grinder",
+      "source": "focus:sage-bambino",
+      "suggestions": [
+        "sage bambino grinder bundle",
+        "sage bambino grinder reddit",
+        "sage bambino grinder combo",
+        "sage bambino grinder pro",
+        "sage bambino plus grinder",
+        "sage bambino coffee grinder",
+        "sage bambino plus grinder bundle",
+        "sage bambino plus grinder combo",
+        "sage bambino smart grinder"
+      ]
+    },
+    {
+      "market": "GB",
+      "q": "sage bambino plus grinder",
+      "source": "focus:bambino-plus",
+      "suggestions": [
+        "sage bambino plus grinder bundle",
+        "sage bambino plus grinder combo",
+        "sage bambino plus grinder reddit",
+        "sage bambino plus and grinder deal",
+        "sage bambino plus smart grinder pro",
+        "sage bambino plus coffee grinder",
+        "sage bambino plus df54 grinder",
+        "sage bambino plus best grinder",
+        "sage bambino plus and grinder pro"
+      ]
+    },
+    {
+      "market": "GB",
+      "q": "sage smart grinder pro grinder",
+      "source": "focus:breville-smart-grinder-pro",
+      "suggestions": [
+        "sage smart grinder pro coffee grinder",
+        "sage smart grinder pro coffee grinder brushed stainless steel",
+        "sage smart grinder pro coffee grinder stainless steel",
+        "sage smart grinder pro burr coffee grinder",
+        "sage smart grinder pro not grinding",
+        "sage smart grinder pro not grinding fine enough",
+        "sage the smart grinder pro espresso grinder",
+        "sage the smart grinder pro coffee grinder black truffle",
+        "sage the smart grinder pro coffee grinder review",
+        "sage the smart grinder pro coffee grinder bcg820bss brushed stainless steel"
+      ]
+    },
+    {
+      "market": "US",
+      "q": "breville barista express tips",
+      "source": "focus:barista-express",
+      "suggestions": [
+        "breville barista express tips and tricks",
+        "breville barista express instructions",
+        "breville barista express guide",
+        "breville barista express help",
+        "breville barista express instructions pdf",
+        "breville barista express guide reddit",
+        "breville barista express instructions youtube",
+        "breville barista express instructions video",
+        "breville barista express help line"
+      ]
+    },
+    {
+      "market": "US",
+      "q": "breville bambino tips",
+      "source": "focus:sage-bambino",
+      "suggestions": [
+        "breville bambino tips and tricks",
+        "breville bambino tips reddit",
+        "breville bambino instructions",
+        "breville bambino guide",
+        "breville bambino help",
+        "breville bambino instructions pdf",
+        "breville bambino guide reddit",
+        "breville bambino instructions video",
+        "breville bambino instructions youtube"
+      ]
+    },
+    {
+      "market": "US",
+      "q": "breville bambino plus tips",
+      "source": "focus:bambino-plus",
+      "suggestions": [
+        "breville bambino plus tips and tricks",
+        "breville bambino plus tips reddit",
+        "breville bambino plus instructions",
+        "breville bambino plus help",
+        "breville bambino plus instructions manual pdf",
+        "breville bambino plus tricks",
+        "breville bambino plus milk frother tips",
+        "breville bambino plus steam tip cleaning tool",
+        "breville bambino plus steam tip"
+      ]
+    },
+    {
+      "market": "US",
+      "q": "breville smart grinder pro tips",
+      "source": "focus:breville-smart-grinder-pro",
+      "suggestions": [
+        "breville smart grinder pro instructions",
+        "breville smart grinder pro guide",
+        "breville smart grinder pro cleaning instructions",
+        "breville smart grinder pro user guide",
+        "breville smart grinder pro quick start guide",
+        "breville smart grinder pro review"
+      ]
+    },
+    {
+      "market": "GB",
+      "q": "sage barista express tips",
+      "source": "focus:barista-express",
+      "suggestions": [
+        "sage barista express tips and tricks",
+        "breville barista express tips",
+        "breville barista express tips and tricks",
+        "breville barista express tips reddit",
+        "sage barista express guide",
+        "sage barista express help",
+        "sage barista express impress tips",
+        "sage barista express impress tips and tricks",
+        "breville barista express guide"
+      ]
+    },
+    {
+      "market": "GB",
+      "q": "sage bambino tips",
+      "source": "focus:sage-bambino",
+      "suggestions": [
+        "sage bambino tips reddit",
+        "sage bambino tips and tricks",
+        "sage bambino guide",
+        "sage bambino help",
+        "sage bambino plus tips",
+        "sage bambino plus tips and tricks",
+        "sage bambino plus tips reddit",
+        "sage bambino how to use",
+        "sage bambino not working"
+      ]
+    },
+    {
+      "market": "GB",
+      "q": "sage bambino plus tips",
+      "source": "focus:bambino-plus",
+      "suggestions": [
+        "sage bambino plus tips and tricks",
+        "sage bambino plus tips reddit",
+        "sage bambino plus help",
+        "sage bambino plus steam tip",
+        "sage bambino plus wand tip",
+        "sage bambino plus not working",
+        "how to use sage bambino plus",
+        "sage bambino plus review",
+        "sage bambino plus setup"
+      ]
+    },
+    {
+      "market": "GB",
+      "q": "sage smart grinder pro tips",
+      "source": "focus:breville-smart-grinder-pro",
+      "suggestions": [
+        "sage smart grinder pro guide",
+        "sage smart grinder pro instructions",
+        "sage smart grinder pro review"
+      ]
+    },
+    {
+      "market": "US",
+      "q": "breville barista express upgrade",
+      "source": "focus:barista-express",
+      "suggestions": [
+        "breville barista express upgrades",
+        "breville barista express upgrade kit",
+        "breville barista express upgrade shower screen",
+        "breville barista express upgrade steam wand",
+        "breville barista express upgrade grinder",
+        "breville barista express portafilter upgrade",
+        "breville barista express burr upgrade",
+        "breville barista express impress upgrades",
+        "best breville barista express upgrades",
+        "breville barista express customer service"
+      ]
+    },
+    {
+      "market": "US",
+      "q": "breville bambino upgrade",
+      "source": "focus:sage-bambino",
+      "suggestions": [
+        "breville bambino upgrades",
+        "breville bambino upgrade portafilter",
+        "breville bambino upgrade kit",
+        "breville bambino upgrade parts",
+        "breville bambino upgrade steam wand",
+        "breville bambino upgrade shower screen",
+        "breville bambino plus upgrades",
+        "best breville bambino upgrades",
+        "breville bambino tamper upgrade",
+        "breville bambino plus upgrades reddit"
+      ]
+    },
+    {
+      "market": "US",
+      "q": "breville bambino plus upgrade",
+      "source": "focus:bambino-plus",
+      "suggestions": [
+        "breville bambino plus upgrades",
+        "breville bambino plus upgrades reddit",
+        "breville bambino plus upgrade portafilter",
+        "best breville bambino plus upgrades",
+        "breville bambino plus shower screen upgrade",
+        "breville bambino plus drip tray upgrade",
+        "breville bambino plus problems",
+        "difference between breville bambino and breville bambino plus",
+        "breville bambino plus specs",
+        "breville bambino plus release date"
+      ]
+    },
+    {
+      "market": "US",
+      "q": "breville smart grinder pro upgrade",
+      "source": "focus:breville-smart-grinder-pro",
+      "suggestions": [
+        "breville smart grinder pro update",
+        "breville smart grinder pro burr upgrade",
+        "breville smart grinder pro review",
+        "breville smart grinder pro not working"
+      ]
+    },
+    {
+      "market": "GB",
+      "q": "sage barista express upgrade",
+      "source": "focus:barista-express",
+      "suggestions": [
+        "sage barista express upgrades",
+        "breville barista express upgrades",
+        "breville barista express upgrade shower screen",
+        "breville barista express upgrade steam wand",
+        "breville barista express upgrade grinder",
+        "breville barista express portafilter upgrade",
+        "breville barista express burr upgrade",
+        "best breville barista express upgrades",
+        "sage barista express use",
+        "sage barista express first use"
+      ]
+    },
+    {
+      "market": "GB",
+      "q": "sage bambino upgrade",
+      "source": "focus:sage-bambino",
+      "suggestions": [
+        "sage bambino upgrades",
+        "sage bambino upgrades reddit",
+        "sage bambino upgrade portafilter",
+        "sage bambino plus upgrades",
+        "sage bambino plus portafilter upgrade",
+        "sage bambino steam wand upgrade",
+        "sage bambino shower screen upgrade",
+        "sage bambino plus shower screen upgrade",
+        "sage bambino plus not working",
+        "sage bambino plus review"
+      ]
+    },
+    {
+      "market": "GB",
+      "q": "sage bambino plus upgrade",
+      "source": "focus:bambino-plus",
+      "suggestions": [
+        "sage bambino plus upgrades",
+        "sage bambino plus portafilter upgrade",
+        "sage bambino plus basket upgrade",
+        "sage bambino plus shower screen upgrade",
+        "best upgrades for sage bambino plus",
+        "sage bambino plus not working",
+        "sage bambino plus review",
+        "sage bambino plus setup",
+        "reset sage bambino plus",
+        "sage bambino plus alternative"
+      ]
+    },
+    {
+      "market": "GB",
+      "q": "sage smart grinder pro upgrade",
+      "source": "focus:breville-smart-grinder-pro",
+      "suggestions": [
+        "sage smart grinder pro burr upgrade",
+        "sage smart grinder pro review",
+        "sage smart grinder pro instructions"
+      ]
+    },
+    {
+      "market": "US",
+      "q": "breville barista express not working",
+      "source": "focus:barista-express",
+      "suggestions": [
+        "breville barista express not working after cleaning",
+        "breville barista express grinder not working",
+        "breville barista express pump not working",
+        "breville barista express steamer not working",
+        "breville barista express steam wand not working",
+        "breville barista express pressure gauge not working",
+        "breville barista express milk frother not working",
+        "breville barista express impress auto dose not working",
+        "breville barista express won't turn on"
+      ]
+    },
+    {
+      "market": "US",
+      "q": "breville bambino not working",
+      "source": "focus:sage-bambino",
+      "suggestions": [
+        "breville bambino not working after descaling",
+        "breville bambino frother not working",
+        "breville bambino plus not working",
+        "breville bambino steamer not working",
+        "breville bambino wand not working",
+        "breville bambino steam wand not working",
+        "breville bambino cleaning cycle not working",
+        "breville bambino milk frother not working",
+        "breville bambino factory reset not working"
+      ]
+    },
+    {
+      "market": "US",
+      "q": "breville bambino plus not working",
+      "source": "focus:bambino-plus",
+      "suggestions": [
+        "breville bambino plus not working after descaling",
+        "breville bambino plus not starting cleaning cycle",
+        "breville bambino plus frother not working",
+        "breville bambino plus steamer not working",
+        "breville bambino plus buttons not working",
+        "breville bambino plus wand not working",
+        "breville bambino plus steam not working",
+        "breville bambino plus steam wand not working",
+        "breville bambino plus milk frother not working"
+      ]
+    },
+    {
+      "market": "US",
+      "q": "breville smart grinder pro not working",
+      "source": "focus:breville-smart-grinder-pro",
+      "suggestions": [
+        "breville smart grinder not working",
+        "breville grinder not working"
+      ]
+    },
+    {
+      "market": "GB",
+      "q": "sage barista express not working",
+      "source": "focus:barista-express",
+      "suggestions": [
+        "breville barista express grinder not working",
+        "sage barista express steam wand not working",
+        "breville barista express steam wand not working",
+        "breville barista express pressure gauge not working",
+        "sage barista express pressure not working",
+        "sage barista express problems",
+        "sage barista express not turning on",
+        "sage barista express faults",
+        "sage barista not working"
+      ]
+    },
+    {
+      "market": "GB",
+      "q": "sage bambino not working",
+      "source": "focus:sage-bambino",
+      "suggestions": [
+        "sage bambino not working after descale",
+        "sage bambino plus not working",
+        "sage bambino steamer not working",
+        "sage bambino wand not working",
+        "sage bambino frother not working",
+        "sage bambino steam wand not working",
+        "sage bambino milk frother not working",
+        "sage bambino cleaning cycle not working",
+        "sage bambino coffee machine not working"
+      ]
+    },
+    {
+      "market": "GB",
+      "q": "sage bambino plus not working",
+      "source": "focus:bambino-plus",
+      "suggestions": [
+        "sage bambino plus not working after filter change",
+        "sage bambino plus not working after cleaning cycle",
+        "sage bambino plus steamer not working",
+        "sage bambino plus frother not working",
+        "sage bambino plus buttons not working",
+        "sage bambino plus wand not working",
+        "sage bambino plus pump not working",
+        "sage bambino plus cleaning cycle not working",
+        "sage bambino plus steam wand not working"
+      ]
+    },
+    {
+      "market": "GB",
+      "q": "sage smart grinder pro not working",
+      "source": "focus:breville-smart-grinder-pro",
+      "suggestions": [
+        "sage smart grinder pro instructions",
+        "sage smart grinder pro reviews",
+        "sage grinder not working"
+      ]
+    },
+    {
+      "market": "US",
+      "q": "breville barista express vs",
+      "source": "focus:barista-express",
+      "suggestions": [
+        "breville barista express vs impress",
+        "breville barista express vs pro",
+        "breville barista express vs ninja luxe cafe",
+        "breville barista express vs bambino plus",
+        "breville barista express vs touch",
+        "breville barista express vs bambino",
+        "breville barista express vs delonghi la specialista",
+        "breville barista express vs ninja luxe pro",
+        "breville barista express vs ninja luxe cafe premier",
+        "breville barista express vs impress vs pro"
+      ]
+    },
+    {
+      "market": "US",
+      "q": "breville bambino vs",
+      "source": "focus:sage-bambino",
+      "suggestions": [
+        "breville bambino vs bambino plus",
+        "breville bambino vs barista express",
+        "breville bambino vs delonghi dedica",
+        "breville bambino vs casabrews",
+        "breville bambino vs delonghi classic espresso machine",
+        "breville bambino vs gaggia classic pro",
+        "breville bambino vs bambino plus reddit",
+        "breville bambino vs delonghi",
+        "breville bambino vs casabrews cm5418",
+        "breville bambino vs gaggia classic"
+      ]
+    },
+    {
+      "market": "US",
+      "q": "breville bambino plus vs",
+      "source": "focus:bambino-plus",
+      "suggestions": [
+        "breville bambino plus vs bambino",
+        "breville bambino plus vs barista express",
+        "breville bambino plus vs gaggia classic pro",
+        "breville bambino plus vs regular",
+        "breville bambino plus vs delonghi",
+        "breville bambino plus vs ninja luxe cafe",
+        "breville bambino plus vs gaggia classic pro e24",
+        "breville bambino plus vs barista pro",
+        "breville bambino plus vs barista express impress",
+        "breville bambino plus vs barista touch"
+      ]
+    },
+    {
+      "market": "US",
+      "q": "breville smart grinder pro vs",
+      "source": "focus:breville-smart-grinder-pro",
+      "suggestions": [
+        "breville smart grinder pro vs baratza encore esp",
+        "breville smart grinder pro vs baratza encore",
+        "breville smart grinder pro vs fellow opus 2",
+        "breville smart grinder pro vs df54",
+        "breville smart grinder pro vs baratza virtuoso plus",
+        "breville smart grinder pro vs opus 2",
+        "breville smart grinder pro vs fellow opus",
+        "breville smart grinder pro vs kitchenaid grinder",
+        "breville smart grinder pro vs. fellow ode 2",
+        "breville smart grinder pro vs dose control pro"
+      ]
+    },
+    {
+      "market": "GB",
+      "q": "sage barista express vs",
+      "source": "focus:barista-express",
+      "suggestions": [
+        "sage barista express vs pro",
+        "sage barista express vs impress",
+        "sage barista express vs ninja luxe",
+        "sage barista express vs bambino plus",
+        "sage barista express vs delonghi la specialista arte",
+        "sage barista express vs ninja luxe premier",
+        "sage barista express vs touch",
+        "sage barista express vs ninja luxe pro",
+        "sage barista express vs delonghi la specialista",
+        "sage barista express vs ninja luxe cafe"
+      ]
+    },
+    {
+      "market": "GB",
+      "q": "sage bambino vs",
+      "source": "focus:sage-bambino",
+      "suggestions": [
+        "sage bambino vs bambino plus",
+        "sage bambino vs delonghi dedica",
+        "sage bambino vs breville bambino",
+        "sage bambino vs gaggia classic",
+        "sage bambino vs barista express",
+        "sage bambino vs delonghi dedica duo",
+        "sage bambino vs delonghi",
+        "sage bambino vs duo temp pro",
+        "sage bambino vs breville slimline",
+        "sage bambino vs barista pro"
+      ]
+    },
+    {
+      "market": "GB",
+      "q": "sage bambino plus vs",
+      "source": "focus:bambino-plus",
+      "suggestions": [
+        "sage bambino plus vs bambino",
+        "sage bambino plus vs sage barista express",
+        "sage bambino plus vs delonghi dedica",
+        "sage bambino plus vs breville bambino plus",
+        "sage bambino plus vs gaggia classic pro",
+        "sage bambino plus vs barista pro",
+        "sage bambino plus vs lelit anna",
+        "sage bambino plus vs gaggia classic e24",
+        "sage bambino plus vs gaggia classic",
+        "sage bambino plus vs duo temp pro"
+      ]
+    },
+    {
+      "market": "GB",
+      "q": "sage smart grinder pro vs",
+      "source": "focus:breville-smart-grinder-pro",
+      "suggestions": [
+        "sage smart grinder pro vs baratza encore esp",
+        "sage smart grinder pro vs dose control pro",
+        "sage smart grinder pro vs df54",
+        "sage smart grinder pro vs eureka mignon specialita",
+        "sage smart grinder pro vs fellow opus",
+        "sage smart grinder pro vs niche zero",
+        "sage smart grinder pro vs df64",
+        "sage smart grinder pro vs barista express",
+        "sage smart grinder pro vs baratza encore"
+      ]
+    },
+    {
+      "market": "US",
+      "q": "why is my breville barista express",
+      "source": "focus:barista-express",
+      "suggestions": [
+        "why is my breville barista express not getting enough pressure",
+        "why is my breville barista express not pulling shots",
+        "why is my breville barista express not grinding",
+        "why is my breville barista express not building pressure",
+        "why is my breville barista express grinder not working",
+        "why is my breville barista express leaking",
+        "why is my breville barista express filter size flashing",
+        "why is the breville barista express on sale",
+        "my breville barista express has no pressure"
+      ]
+    },
+    {
+      "market": "US",
+      "q": "why is my breville bambino",
+      "source": "focus:sage-bambino",
+      "suggestions": [
+        "why is my breville bambino plus lights flashing",
+        "why is my breville bambino not pulling a full shot",
+        "why is my breville bambino not working",
+        "why is my breville bambino lights flashing",
+        "why is my breville bambino pulling watery shots",
+        "why is my breville bambino not pulling shots",
+        "why is my breville bambino pulling short shots",
+        "why is my breville bambino flashing",
+        "why is my breville bambino spraying",
+        "why is my breville bambino leaking water"
+      ]
+    },
+    {
+      "market": "US",
+      "q": "why is my breville bambino plus",
+      "source": "focus:bambino-plus",
+      "suggestions": [
+        "why is my breville bambino plus lights flashing",
+        "why is my breville bambino plus not working",
+        "why is my breville bambino plus leaking",
+        "why is the breville bambino plus a top espresso machine",
+        "is the breville bambino plus worth it",
+        "is the breville bambino plus a good espresso machine",
+        "is the breville bambino plus good",
+        "is the breville bambino plus automatic",
+        "is the breville bambino plus easy to clean",
+        "is the breville bambino plus a dual boiler"
+      ]
+    },
+    {
+      "market": "US",
+      "q": "why is my breville smart grinder pro",
+      "source": "focus:breville-smart-grinder-pro",
+      "suggestions": []
+    }
+  ],
+  "web": [],
+  "questions": [],
+  "youtube": [],
+  "sources": {
+    "autocomplete": {
+      "ok": 60,
+      "failed": 0
+    },
+    "web": {
+      "ok": 0,
+      "failed": 0,
+      "error": null,
+      "skipped": "no search API key set (TAVILY_API_KEY, SERPER_API_KEY, BRAVE_SEARCH_API_KEY, SERPAPI_API_KEY)",
+      "byProvider": {}
+    },
+    "questions": {
+      "provider": null,
+      "ok": 0,
+      "failed": 0,
+      "error": null,
+      "skipped": "no key set (SERPER_API_KEY, SERPAPI_API_KEY)"
+    },
+    "youtube": {
+      "ok": 0,
+      "failed": 0,
+      "units": 0,
+      "error": null,
+      "skipped": "YOUTUBE_API_KEY not set"
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "id": "2026-11-29T20-11-50-639Z-check",
+  "agent": "idea",
+  "source": "check",
+  "at": "2026-11-29T20:11:50.639Z",
+  "itemIds": [
+    "bambino-plus-ageing-steam-failing-repair-or-replace",
+    "bambino-plus-cleaning-cycle-plan-around-lockout",
+    "smart-grinder-pro-keep-or-upgrade",
+    "bambino-plus-new-owner-what-to-buy-first"
+  ],
+  "findings": [
+    {
+      "severity": "minor",
+      "problem": "bambino-plus-cleaning-cycle-plan-around-lockout: all signals come from one site (ozbargain.com.au)",
+      "evidence": "deterministic check",
+      "suggestion": "Address in the prompt if it recurs."
+    },
+    {
+      "severity": "minor",
+      "problem": "bambino-plus-cleaning-cycle-plan-around-lockout: signal from 2020-02-14 is older than 24 months (https://www.ozbargain.com.au/node/518494)",
+      "evidence": "deterministic check",
+      "suggestion": "Address in the prompt if it recurs."
+    },
+    {
+      "severity": "minor",
+      "problem": "bambino-plus-new-owner-what-to-buy-first: signal from 2024-11-12 is older than 24 months (https://coffeesnobs.com.au/forum/equipment/brewing-equipment-entry-level-sub-500/1001844-sunbeam-em6910-to-breville-bambino-plus)",
+      "evidence": "deterministic check",
+      "suggestion": "Address in the prompt if it recurs."
+    }
+  ],
+  "addressedBy": null
+}

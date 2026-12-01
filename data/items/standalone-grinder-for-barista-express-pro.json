@@ -3,11 +3,11 @@
   "id": "standalone-grinder-for-barista-express-pro",
   "type": "new-post",
   "niche": "coffee",
-  "status": "passed",
+  "status": "published",
   "attempts": 0,
   "revisions": 1,
   "createdAt": "2026-11-23T15:58:57.537Z",
-  "updatedAt": "2026-11-24T18:12:37.374Z",
+  "updatedAt": "2026-11-29T05:05:51.446Z",
   "artifacts": {
     "idea": "data/ideas/standalone-grinder-for-barista-express-pro.json",
     "idea-judge": "data/idea-scores/standalone-grinder-for-barista-express-pro.json",
@@ -73,6 +73,13 @@
       "to": "passed",
       "by": "post-judge",
       "reason": "The revision fixes all three blocking actions from the last review. The opening paragraph is now one rule that doesn't contradict itself: free checks, then the upper burr, skip the Smart Grinder Pro, then \"should the new grinder outlive this machine?\". The unsupported statements are gone or now map to claims; the claims table had no claim behind \"quick-release mount\" before, and burrs-40mm-m2 now covers it word for word. The Encore ESP dosing-cup sentence no longer carries the fit (\"grinding into a cup and transferring works either way\"), and its card is still supported from the 2026-11-21 read. The top results for the query are a home-barista.com forum thread and two Seattle Coffee Gear comparisons from 2013 and 2016. None of them gives a gate before buying, a keep path, the part numbers by batch date, or a single deciding question, and the search summary still pushes the Smart Grinder Pro, which this post argues against with sources. Offers match the advice: the DF54 as the pick, the Encore ESP as the alternative, neither machine. The ending lists what to do in order of cost. Automated checks have nothing blocking."
+    },
+    {
+      "at": "2026-11-29T05:05:51.446Z",
+      "from": "passed",
+      "to": "published",
+      "by": "scheduler",
+      "reason": "content/published/grinder-for-barista-express-and-pro.md is on main"
     }
   ]
 }

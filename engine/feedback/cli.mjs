@@ -7,6 +7,8 @@
 //   npm run prompt -- show <proposal-id>          summary + diff against the current files
 //   npm run prompt -- apply <proposal-id>         writes the files, closes the feedback it addresses
 //   npm run prompt -- reject <proposal-id> --reason "..."   [--close-feedback]
+//   npm run prompt -- hold <proposal-id> --reason "..."     keep it open past the veto window (unhold to release)
+//   Open proposals apply themselves after the veto window (engine/feedback/auto.mjs) unless held or rejected.
 //   add --commit to commit and push the change to main (same rules as a tick)
 import { spawnSync } from 'node:child_process';
 import { existsSync, readFileSync } from 'node:fs';
@@ -67,6 +69,15 @@ export function applyProposal(root, id, { by = 'human' } = {}) {
   return written;
 }
 
+/** Hold (or release) an open proposal so the scheduler doesn't apply it after the veto window. */
+export function holdProposal(root, id, { hold = true, reason, by = 'human' } = {}) {
+  if (hold && !reason?.trim()) throw new Error('--reason is required');
+  const proposal = findProposal(root, id);
+  if (proposal.status !== 'open') throw new Error(`${id} is ${proposal.status}`);
+  const { path, hold: _old, holdReason, heldBy, ...rest } = proposal;
+  return [writeProposal(root, hold ? { ...rest, hold: true, holdReason: reason, heldBy: by } : rest)];
+}
+
 export function rejectProposal(root, id, { reason, closeFeedback = false, by = 'human' } = {}) {
   if (!reason?.trim()) throw new Error('--reason is required');
   const proposal = findProposal(root, id);
@@ -110,7 +121,7 @@ if (process.argv[1] && resolve(process.argv[1]) === fileURLToPath(import.meta.ur
         }
       }
     } else if (tool === 'prompt' && command === 'list') {
-      for (const p of listProposals(root).filter((p) => values.all || p.status === 'open')) console.log(`${p.id}\t${p.status}\t${p.summary}`);
+      for (const p of listProposals(root).filter((p) => values.all || p.status === 'open')) console.log(`${p.id}\t${p.status}${p.hold ? ' (held)' : ''}\t${p.summary}`);
     } else if (tool === 'prompt' && command === 'show') {
       const proposal = findProposal(root, target);
       console.log(`${proposal.id} (${proposal.status})\n${proposal.summary}\n\nAddresses: ${proposal.addresses.join(', ') || 'none'}`);
@@ -119,6 +130,8 @@ if (process.argv[1] && resolve(process.argv[1]) === fileURLToPath(import.meta.ur
     } else if (tool === 'prompt' && command === 'apply') {
       await mutate(`prompt(${target}): apply`, () => applyProposal(root, target, { by }));
       console.log('Run `npm test` to check the prompt still passes the engine checks.');
+    } else if (tool === 'prompt' && (command === 'hold' || command === 'unhold')) {
+      await mutate(`prompt(${target}): ${command}`, () => holdProposal(root, target, { hold: command === 'hold', reason: values.reason, by }));
     } else if (tool === 'prompt' && command === 'reject') {
       await mutate(`prompt(${target}): reject`, () => rejectProposal(root, target, { reason: values.reason, closeFeedback: values['close-feedback'], by }));
     } else {
