@@ -143,7 +143,7 @@ export function commitInternal(root, paths, message, { remote = policy.remote, b
 }
 
 export function commitMessage(result) {
-  const prompts = result.prompts?.map((e) => `prompt ${e.id} ${e.outcome}`).join(', ');
+  const prompts = [...(result.resumed ?? []).map((id) => `retry ${id}`), ...(result.prompts ?? []).map((e) => `prompt ${e.id} ${e.outcome}`)].join(', ');
   const message = baseCommitMessage(result);
   if (prompts) return message === 'tick(null): no changes' ? `tick: ${prompts}` : `${message} · ${prompts}`;
   return focusMessage(result, message);

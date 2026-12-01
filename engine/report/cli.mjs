@@ -1,6 +1,7 @@
 #!/usr/bin/env node
 // Weekly review data (no AI).
 //   npm run report -- week [--to 2026-12-06] [--days 7] [--json]   the week before --to (default now)
+//   npm run report -- day [--json]                                  the last 24 hours (the daily operator's data)
 //   npm run report -- digest [--commit]                             write missing daily run digests
 //   npm run report -- traffic [--days 28] [--commit]                fetch missing GA4 + Search Console days now
 //   npm run report -- index [--commit]                              ask Search Console which pages are indexed, now
@@ -22,9 +23,9 @@ if (process.argv[1] && resolve(process.argv[1]) === fileURLToPath(import.meta.ur
     const { values, positionals } = parseArgs({ allowPositionals: true, options: { to: { type: 'string' }, days: { type: 'string' }, json: { type: 'boolean' }, commit: { type: 'boolean' }, root: { type: 'string' } } });
     const root = values.root ? resolve(values.root) : repoRoot;
     const [command = 'week'] = positionals;
-    if (command === 'week') {
+    if (command === 'week' || command === 'day') {
       const to = values.to ? new Date(`${values.to}T00:00:00Z`) : new Date();
-      const report = weekReport(root, { to, days: Number(values.days ?? 7) });
+      const report = weekReport(root, { to, days: command === 'day' ? 1 : Number(values.days ?? 7) });
       console.log(values.json ? JSON.stringify(report, null, 2) : weekMarkdown(report));
     } else if (command === 'digest') {
       const written = await withLock(root, async () => {
@@ -62,7 +63,7 @@ if (process.argv[1] && resolve(process.argv[1]) === fileURLToPath(import.meta.ur
       for (const p of x.notIndexed) console.log(`  ${p.url}: ${p.coverage}${p.lastCrawl ? `, crawled ${p.lastCrawl.slice(0, 10)}` : ''}`);
       if (Array.isArray(x.sitemaps)) for (const m of x.sitemaps) console.log(`sitemap ${m.path}: last read ${m.lastDownloaded ?? 'never'}${m.errors ? `, ${m.errors} errors` : ''}`);
     } else {
-      throw new Error('Usage: npm run report -- week [--to YYYY-MM-DD] [--json] | digest [--commit] | traffic [--days N] [--commit] | index [--commit]');
+      throw new Error('Usage: npm run report -- week [--to YYYY-MM-DD] [--json] | day [--json] | digest [--commit] | traffic [--days N] [--commit] | index [--commit]');
     }
   } catch (error) {
     console.error(error.message);

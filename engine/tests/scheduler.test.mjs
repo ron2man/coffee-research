@@ -501,3 +501,26 @@ test('a second idea run the same day reuses that day\'s demand data unless the f
   await run();
   assert.equal(collected, 2, 'a new focus product means a new collection');
 });
+
+test('a blocked item gets one automatic retry after 24 hours; blocked again right after it, it waits', async () => {
+  const { autoResumeDue, AUTO_RESUME_BY } = await import('../state/auto-resume.mjs');
+  const block = (at, by = 'scheduler') => ({ at, from: 'researched', to: 'blocked', by, reason: 'angle failed 2 times: timeout' });
+  const item = { status: 'blocked', resumeStatus: 'researched', history: [block('2026-12-01T00:00:00Z')] };
+  assert.equal(autoResumeDue(item, { now: new Date('2026-12-01T20:00:00Z') }), false, 'too soon');
+  assert.equal(autoResumeDue(item, { now: new Date('2026-12-02T01:00:00Z') }), true);
+  const retried = { ...item, history: [...item.history, { at: '2026-12-02T01:00:00Z', from: 'blocked', to: 'researched', by: AUTO_RESUME_BY }, block('2026-12-02T03:00:00Z')] };
+  assert.equal(autoResumeDue(retried, { now: new Date('2026-12-04T00:00:00Z') }), false, 'one automatic retry only');
+  assert.equal(autoResumeDue({ ...item, history: [block('2026-12-01T00:00:00Z', 'human:ron')] }, { now: new Date('2026-12-05T00:00:00Z') }), false, 'a human block stays');
+  assert.equal(autoResumeDue({ ...item, status: 'needs_human' }, { now: new Date('2026-12-05T00:00:00Z') }), false, 'parked items stay');
+});
+
+test('the tick resumes a due blocked item and logs it', async (t) => {
+  const root = sandbox(t);
+  const old = new Date(Date.now() - 30 * 3_600_000).toISOString();
+  const item = newItem({ id: 'stuck', niche: 'coffee', status: 'researched', by: 'test' });
+  saveItem(root, { ...item, status: 'blocked', resumeStatus: 'researched', blockedReason: 'angle failed 2 times', attempts: 2, lastError: 'timeout', history: [...item.history, { at: old, from: 'researched', to: 'blocked', by: 'scheduler', reason: 'angle failed 2 times' }] });
+  const result = await tick({ root, agents: [], runner: fakeRunner({}) });
+  assert.deepEqual(result.resumed, ['stuck']);
+  assert.equal(loadItems(root).items[0].status, 'researched');
+  assert.ok(readRuns(root).some((r) => r.workflow === 'auto-resume' && r.itemId === 'stuck'));
+});

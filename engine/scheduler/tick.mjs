@@ -27,6 +27,7 @@ import { libraryCatalog } from '../library/library.mjs';
 import { catalogListing, syncCatalog } from '../catalog/catalog.mjs';
 import { processPublishQueue, syncPublished } from '../publish/publish.mjs';
 import { autoPullRequests } from '../publish/autopr.mjs';
+import { mergeOperatorPullRequests } from '../publish/operator-prs.mjs';
 import { autocomplete, collectDemand, demandUsage, reusableDemand } from '../demand/collect.mjs';
 import { collectedEvidence, collectedIndex } from '../demand/evidence.mjs';
 import { initialFocus, readFocus, reviewDue, reviewFocus, withFocus, writeFocus } from '../focus/focus.mjs';
@@ -35,6 +36,7 @@ import { writeTrafficSnapshots } from '../report/traffic.mjs';
 import { writeIndexSnapshot } from '../report/indexing.mjs';
 import { machineIdentity, schedulerCheck, withScheduler } from './host.mjs';
 import { autoApplyProposals } from '../feedback/auto.mjs';
+import { autoResume } from '../state/auto-resume.mjs';
 import { applyReview, applyTune, buildReviewInput, buildTuneInput, checkTuneArtifact, reviewCandidates, tuneCandidates } from '../feedback/loop.mjs';
 import { newItem, transition } from '../state/machine.mjs';
 import { defaultNicheId, loadNiche, repoRoot } from '../state/niche.mjs';
@@ -446,11 +448,21 @@ export async function tick({ root = repoRoot, runner, now = new Date(), nicheId,
     ({ items } = loadItems(root));
     for (const path of publishedFiles) appendRun(root, { workflow: 'publish-sync', agent: null, itemId: path.split('/').pop().replace('.json', ''), status: 'completed', outcome: 'published', to: 'published' });
   }
+  // Blocked items get one automatic retry after a cooling-off period (engine/state/auto-resume.mjs).
+  const resumedFiles = [];
+  if (!dryRun) {
+    const resumed = autoResume(root, items, { now });
+    if (resumed.resumed.length) {
+      resumedFiles.push(...resumed.written);
+      for (const id of resumed.resumed) appendRun(root, { workflow: 'auto-resume', agent: null, itemId: id, status: 'completed', outcome: 'resumed', from: 'blocked' });
+      ({ items } = loadItems(root));
+    }
+  }
   // Focus: the products ideas start from. A deterministic review (weekly, or sooner when the idea
   // queue is empty) retires covered products and adds the best candidate (engine/focus/focus.mjs).
   // Upkeep files committed with this tick: daily run digests (engine/report/report.mjs), focus state.
   const digester = dailyDigests === undefined ? (runner ? null : writeDailyDigests) : dailyDigests;
-  const focusFiles = !dryRun && digester ? digester(root, { now }) : [];
+  const focusFiles = [...resumedFiles, ...(!dryRun && digester ? digester(root, { now }) : [])];
   // Readers: GA4 and Search Console for the day three days ago (engine/report/traffic.mjs).
   const traffic = trafficSnapshots === undefined ? (runner ? null : writeTrafficSnapshots) : trafficSnapshots;
   if (!dryRun && traffic) {
@@ -503,7 +515,7 @@ export async function tick({ root = repoRoot, runner, now = new Date(), nicheId,
     }
   }
   niche = withFocus(niche, focusState);
-  const focusNote = { ...(promptEvents.length ? { prompts: promptEvents } : {}), ...(focusChange ? { focus: { added: focusChange.added, removed: focusChange.removed.map((r) => r.productId), trigger: focusChange.trigger } } : {}), ...(digests ? { digests } : {}) };
+  const focusNote = { ...(resumedFiles.length ? { resumed: resumedFiles.map((p) => p.split('/').pop().replace('.json', '')) } : {}), ...(promptEvents.length ? { prompts: promptEvents } : {}), ...(focusChange ? { focus: { added: focusChange.added, removed: focusChange.removed.map((r) => r.productId), trigger: focusChange.trigger } } : {}), ...(digests ? { digests } : {}) };
   const critic = agents.find((agent) => agent.mode === 'review');
   const tuner = agents.find((agent) => agent.mode === 'tune');
   const loop = {
@@ -718,8 +730,9 @@ if (process.argv[1] && resolve(process.argv[1]) === fileURLToPath(import.meta.ur
         const auto = autoPullRequests(root, loadItems(root).items, { policy });
         const queued = processPublishQueue(root);
         const pr = autoPullRequests(root, loadItems(root).items, { policy }); // a PR for what was just pushed
+        const operator = mergeOperatorPullRequests(root); // the operations agent's PRs (docs/operator.md)
         const more = [...new Set([...auto.written, ...queued, ...pr.written])];
-        if (auto.events.length || pr.events.length) result.publishing = [...auto.events, ...pr.events];
+        if (auto.events.length || pr.events.length || operator.events.length) result.publishing = [...auto.events, ...pr.events, ...operator.events];
         if (more.length) result.changedFiles = [...(result.changedFiles ?? []), ...more];
       }
       if (freshness?.behind > 0) result.warning = `checkout is ${freshness.behind} commit(s) behind the remote; a real tick here would refuse to run`;

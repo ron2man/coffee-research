@@ -18,6 +18,7 @@ This repo is being rebuilt per [rebuild-spec.md](rebuild-spec.md). It's an auton
 - `knowledge/<category>/<product>.md`: product cards (evidence layer, schemaVersion 1, see `knowledge/README.md`).
 - `data/`: agent artifacts (`ideas/`, `idea-scores/`, `research/`, `briefs/`, `reviews/`, …). `content/drafts/`: writer output. `content/archive/`: drafts and decisions from the removed legacy pipeline (Bambino grinder guide is the quality reference).
 - `backoffice/`: loopback dashboard. `site/`: the Astro website for yourcoffeesetup.com (`src/` pages and layout, `lib/` data layer and HTML components, `public/assets/`); deploy, GA4 and Search Console setup in `docs/deploy.md`. GA4 is all in code: `site/analytics.json` (measurement ID, custom dimensions; `npm run analytics -- check|sync`), no Tag Manager.  Tools live in `content/tools/<id>.json`. The home page's setup finder is `content/finder.json` (questions; guides fit setups through their `productIds` and an optional `setup` frontmatter field, see `site/lib/finder.mjs`). Guide drawings: `site/illustrations.json` + `site/public/assets/illustrations/` (picked by frontmatter `image`, setup tags, then category; see `site/lib/illustrations.mjs`).
+- `docs/operator.md`: the daily operator (a scheduled Claude session) that keeps the pipeline moving: what it may change on main, what goes through an `operator`-labelled PR (merges itself after 24h with green checks unless held, `engine/publish/operator-prs.mjs`), what it must never touch, and the daily story it sends. Its logs: `data/reports/operator/`. Blocked items get one automatic retry after 24h (`engine/state/auto-resume.mjs`).
 - `ops/`: `tick.sh` and the scheduler installer (`npm run schedule`: launchd on macOS, a systemd user timer on Linux; `doctor` checks a machine, `claim` makes a checkout the only scheduler). See `docs/operations.md`.
 
 ## Commands
@@ -31,7 +32,7 @@ npm run tick -- --commit                   # run one tick, commit + push interna
 npm run item -- list                       # items and status; also show|resume|reject|park|reopen|revise <id> --reason "..."
 npm run seed -- add "topic hint" --commit    # seed the idea agent (runs at the next tick)
 npm run focus -- show | review | undo | allow <id>   # the products ideas start from
-npm run report -- week | traffic --days 28 | index   # the week's report; fetch reader data or index status now
+npm run report -- week | day | traffic --days 28 | index   # the week's or last day's report; fetch reader data or index status now
 npm run feedback -- list | add <agent> "note"   # feedback per agent
 npm run prompt -- list | show|apply|reject|hold|unhold <id> # prompt proposals (apply themselves after 48h)
 npm run site:preview                       # preview site on http://127.0.0.1:4321 (mock prices; restart to pick up content changes)
