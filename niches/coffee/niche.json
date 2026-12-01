@@ -80,6 +80,7 @@
     "homePath": "/{locale}/",
     "ga4Property": "565463071",
     "searchConsoleSite": "sc-domain:yourcoffeesetup.com",
+    "sitemapPath": "/sitemap-index.xml",
     "lagDays": 3
   },
   "catalog": {

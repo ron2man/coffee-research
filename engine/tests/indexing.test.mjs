@@ -70,3 +70,18 @@ test('no access: one refused call stops the run with the reason, and nothing is 
   await assert.rejects(writeIndexSnapshot(root, niche, { env, fetchImpl: fakeGoogle({ refuse: true }).fetchImpl }), /Search Console refused/);
   assert.equal(indexSummary(root), null);
 });
+
+test('after a publish the sitemap is resubmitted; a read-only service account gets a clear message', async () => {
+  const { submitSitemap } = await import('../report/indexing.mjs');
+  const withSitemap = { ...niche, reporting: { ...niche.reporting, sitemapPath: '/sitemap-index.xml' } };
+  const calls = [];
+  const fetchFor = (status) => async (url, options = {}) => {
+    if (url.includes('oauth2')) return { ok: true, json: async () => ({ access_token: 't' }) };
+    calls.push([options.method, url]);
+    return status === 204 ? { ok: true, status, json: async () => { throw new Error('empty'); } } : { ok: false, status, json: async () => ({ error: { message: 'User does not have sufficient permission' } }) };
+  };
+  assert.deepEqual(await submitSitemap(withSitemap, { env, fetchImpl: fetchFor(204) }), { submitted: 'https://example.com/sitemap-index.xml' });
+  assert.deepEqual(calls[0], ['PUT', 'https://www.googleapis.com/webmasters/v3/sites/sc-domain%3Aexample.com/sitemaps/https%3A%2F%2Fexample.com%2Fsitemap-index.xml']);
+  await assert.rejects(submitSitemap(withSitemap, { env, fetchImpl: fetchFor(403) }), /Full user/);
+  assert.ok((await submitSitemap(niche, { env, fetchImpl: fetchFor(204) })).skipped, 'no sitemapPath: nothing to submit');
+});

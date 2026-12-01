@@ -7,6 +7,7 @@ export const SCOPES = {
   analyticsEdit: 'https://www.googleapis.com/auth/analytics.edit',
   analyticsRead: 'https://www.googleapis.com/auth/analytics.readonly',
   searchConsoleRead: 'https://www.googleapis.com/auth/webmasters.readonly',
+  searchConsoleWrite: 'https://www.googleapis.com/auth/webmasters',
 };
 
 const b64url = (value) => Buffer.from(value).toString('base64url');

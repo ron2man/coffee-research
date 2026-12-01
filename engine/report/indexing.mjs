@@ -104,3 +104,23 @@ export function indexSummary(root) {
     sitemaps: s.sitemaps,
   };
 }
+
+/**
+ * Tell Search Console the sitemap changed (a guide was just published), so Google reads it soon
+ * instead of on its own schedule. Needs the service account as a Full user on the property (the
+ * read-only reports work with Restricted). Returns { submitted } or { skipped }; throws on refusal.
+ */
+export async function submitSitemap(niche, { env = process.env, fetchImpl = fetch } = {}) {
+  const r = niche.reporting ?? {};
+  const key = serviceAccountKey(env);
+  if (!key || !r.searchConsoleSite || !r.siteUrl || !r.sitemapPath) return { skipped: 'no service account key, Search Console site or sitemapPath' };
+  const sitemap = r.siteUrl.replace(/\/$/, '') + r.sitemapPath;
+  const token = await accessToken(key, { scopes: [SCOPES.searchConsoleWrite], fetchImpl });
+  try {
+    await googleJson(fetchImpl, token, `https://www.googleapis.com/webmasters/v3/sites/${encodeURIComponent(r.searchConsoleSite)}/sitemaps/${encodeURIComponent(sitemap)}`, { method: 'PUT' });
+  } catch (error) {
+    if (error.status === 403) throw new Error(`Search Console refused the sitemap submission: make the service account a Full user on ${r.searchConsoleSite} (${error.message})`);
+    throw error;
+  }
+  return { submitted: sitemap };
+}

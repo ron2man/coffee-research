@@ -94,7 +94,10 @@
             "description": "How readers name this market in text (\"UK\", \"British\"). Text shown in every market must not use them outside the sources section.",
             "type": "array",
             "uniqueItems": true,
-            "items": { "type": "string", "minLength": 1 }
+            "items": {
+              "type": "string",
+              "minLength": 1
+            }
           }
         }
       }
@@ -183,12 +186,18 @@
         },
         "pinned": {
           "type": "array",
-          "items": { "type": "string", "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$" },
+          "items": {
+            "type": "string",
+            "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+          },
           "description": "Products that always stay in focus."
         },
         "exclude": {
           "type": "array",
-          "items": { "type": "string", "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$" },
+          "items": {
+            "type": "string",
+            "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+          },
           "description": "Products the focus review never adds."
         },
         "rotation": {
@@ -196,12 +205,40 @@
           "additionalProperties": false,
           "description": "Focus review (engine/focus/focus.mjs). products is the starting list; data/focus/state.json holds the live one.",
           "properties": {
-            "maxActive": { "type": "integer", "minimum": 1, "maximum": 10 },
-            "coveredAfterGuides": { "type": "integer", "minimum": 1 },
-            "reviewEveryDays": { "type": "integer", "minimum": 1 },
-            "probeCandidates": { "type": "integer", "minimum": 1, "maximum": 30 },
-            "probeQueries": { "type": "array", "minItems": 1, "items": { "type": "string", "pattern": "\\{name\\}" } },
-            "categories": { "type": "array", "minItems": 1, "items": { "type": "string", "minLength": 1 } }
+            "maxActive": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 10
+            },
+            "coveredAfterGuides": {
+              "type": "integer",
+              "minimum": 1
+            },
+            "reviewEveryDays": {
+              "type": "integer",
+              "minimum": 1
+            },
+            "probeCandidates": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 30
+            },
+            "probeQueries": {
+              "type": "array",
+              "minItems": 1,
+              "items": {
+                "type": "string",
+                "pattern": "\\{name\\}"
+              }
+            },
+            "categories": {
+              "type": "array",
+              "minItems": 1,
+              "items": {
+                "type": "string",
+                "minLength": 1
+              }
+            }
           }
         }
       }
@@ -211,24 +248,62 @@
       "additionalProperties": false,
       "description": "Readers for the weekly report (engine/report/traffic.mjs): a daily GA4 and Search Console snapshot, read with GOOGLE_SERVICE_ACCOUNT_JSON.",
       "properties": {
-        "siteUrl": { "type": "string", "pattern": "^https://" },
-        "guidePath": { "type": "string", "pattern": "\\{slug\\}" },
-        "homePath": { "type": "string", "pattern": "^/" },
-        "ga4Property": { "type": "string", "pattern": "^(properties/)?[0-9]+$" },
-        "searchConsoleSite": { "type": "string", "minLength": 1 },
-        "lagDays": { "type": "integer", "minimum": 1, "maximum": 7 }
+        "siteUrl": {
+          "type": "string",
+          "pattern": "^https://"
+        },
+        "guidePath": {
+          "type": "string",
+          "pattern": "\\{slug\\}"
+        },
+        "homePath": {
+          "type": "string",
+          "pattern": "^/"
+        },
+        "ga4Property": {
+          "type": "string",
+          "pattern": "^(properties/)?[0-9]+$"
+        },
+        "searchConsoleSite": {
+          "type": "string",
+          "minLength": 1
+        },
+        "lagDays": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 7
+        },
+        "sitemapPath": {
+          "type": "string",
+          "pattern": "^/",
+          "description": "The sitemap (index) the tick resubmits to Search Console after a guide is published, so Google reads it the same day."
+        }
       }
     },
     "catalog": {
       "type": "object",
       "additionalProperties": false,
-      "required": ["repo"],
+      "required": [
+        "repo"
+      ],
       "description": "Read-only product catalog repository (manufacturer versions, specs, manuals, troubleshooting). Each tick refreshes a local mirror in dir (gitignored) before agents run.",
       "properties": {
-        "repo": { "type": "string", "minLength": 1 },
-        "branch": { "type": "string", "minLength": 1 },
-        "dir": { "type": "string", "pattern": "^[a-z0-9][a-z0-9._-]*$" },
-        "maxListed": { "type": "integer", "minimum": 1 }
+        "repo": {
+          "type": "string",
+          "minLength": 1
+        },
+        "branch": {
+          "type": "string",
+          "minLength": 1
+        },
+        "dir": {
+          "type": "string",
+          "pattern": "^[a-z0-9][a-z0-9._-]*$"
+        },
+        "maxListed": {
+          "type": "integer",
+          "minimum": 1
+        }
       }
     },
     "demand": {
@@ -258,10 +333,22 @@
           "description": "Monthly request budget per search provider, shared by community search and People also ask.",
           "additionalProperties": false,
           "properties": {
-            "tavily": { "type": "integer", "minimum": 0 },
-            "serper": { "type": "integer", "minimum": 0 },
-            "brave": { "type": "integer", "minimum": 0 },
-            "serpapi": { "type": "integer", "minimum": 0 }
+            "tavily": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "serper": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "brave": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "serpapi": {
+              "type": "integer",
+              "minimum": 0
+            }
           }
         },
         "peopleAlsoAsk": {
@@ -269,8 +356,20 @@
           "additionalProperties": false,
           "description": "Google's People also ask questions and related searches for the focus queries (SERPER_API_KEY or SERPAPI_API_KEY).",
           "properties": {
-            "maxQueries": { "type": "integer", "minimum": 1 },
-            "providers": { "type": "array", "minItems": 1, "items": { "enum": ["serper", "serpapi"] } }
+            "maxQueries": {
+              "type": "integer",
+              "minimum": 1
+            },
+            "providers": {
+              "type": "array",
+              "minItems": 1,
+              "items": {
+                "enum": [
+                  "serper",
+                  "serpapi"
+                ]
+              }
+            }
           }
         },
         "webSearch": {
@@ -301,7 +400,14 @@
             "providers": {
               "type": "array",
               "minItems": 1,
-              "items": { "enum": ["tavily", "serper", "brave", "serpapi"] }
+              "items": {
+                "enum": [
+                  "tavily",
+                  "serper",
+                  "brave",
+                  "serpapi"
+                ]
+              }
             }
           }
         },
