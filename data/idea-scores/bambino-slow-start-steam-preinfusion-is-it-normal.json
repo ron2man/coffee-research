@@ -1,0 +1,28 @@
+{
+  "scores": {
+    "demandEvidence": {
+      "score": 2,
+      "reason": "Opened https://www.youtube.com/watch?v=zS5n8C0EFbo (signals dated 2025-06-07, 2025-10-21, 2026-01-08 and 2026-10-14) and https://www.youtube.com/watch?v=wY-HgPBev_U (signal dated 2026-08-04). Both are on-topic Bambino videos, but no comments were visible, so none of the quoted questions could be checked. All signals come from one site. The Home-Barista thread 'Bambino - Manual shot end too quickly?' returned 403 and its title describes a different symptom."
+    },
+    "competitorGap": {
+      "score": 3,
+      "reason": "Searched 'Breville Bambino how long before espresso starts pouring preinfusion normal steam'. Top results are generic Home-Barista preinfusion threads ('Does extraction timing include preinfusion?') and Seattle Coffee Gear explainers. None ties the Bambino delay, the steam and the volumetric stop variation together, but the 8 to 12 s rule surfaces through the manualslib manual pages."
+    },
+    "valueAddWithoutExperience": {
+      "score": 3,
+      "reason": "The diagnosis can rest on the manual's flow-time rule plus the fact that the buttons dispense by volume, so no testing is needed. The scope is narrow, and the steam claim has no documented basis."
+    },
+    "evidenceFeasibility": {
+      "score": 4,
+      "reason": "Opened the manualslib.mx copy of the Bambino BES450 manual (page 12). It confirms flow should start after 8 to 12 s, that under 7 s means an under-dosed basket or a grind that is too coarse, and that no flow by 12 s means a grind that is too fine. It says nothing about steam during preinfusion, so that part would rest on owner reports."
+    },
+    "commercialFit": {
+      "score": 2,
+      "reason": "The question is mostly informational, and the answer is usually 'it's normal, adjust the grind'. A scale is the only purchase angle, and it is tangential."
+    },
+    "overlap": {
+      "score": 3,
+      "reason": "It sits next to the rejected 'bambino-buttons-wrong-volume-reset-reprogram' card and the planned 'bambino-shot-stops-too-short' idea on programmed shot volume, but the 'is this normal' framing is distinct. It is inside the Bambino focus cluster."
+    }
+  }
+}
