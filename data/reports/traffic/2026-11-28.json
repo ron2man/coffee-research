@@ -1,0 +1,102 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-11-28",
+  "ga4": {
+    "pages": [
+      {
+        "path": "/en-us/",
+        "views": 33,
+        "users": 5,
+        "engagedSessions": 7,
+        "engagementSeconds": 282
+      },
+      {
+        "path": "/en-gb/",
+        "views": 11,
+        "users": 2,
+        "engagedSessions": 4,
+        "engagementSeconds": 128
+      },
+      {
+        "path": "/",
+        "views": 6,
+        "users": 5,
+        "engagedSessions": 3,
+        "engagementSeconds": 0
+      },
+      {
+        "path": "/en-us/guides/barista-express-pro-sour-bitter-what-to-change-first/",
+        "views": 3,
+        "users": 1,
+        "engagedSessions": 2,
+        "engagementSeconds": 121
+      },
+      {
+        "path": "/en-us/guides/barista-express-pro-grinder-too-fast-at-setting-1/",
+        "views": 2,
+        "users": 1,
+        "engagedSessions": 2,
+        "engagementSeconds": 35
+      },
+      {
+        "path": "/en-us/machines/",
+        "views": 2,
+        "users": 1,
+        "engagedSessions": 1,
+        "engagementSeconds": 10
+      },
+      {
+        "path": "/en-gb/guides/barista-express-pro-clean-descale-routine/",
+        "views": 1,
+        "users": 1,
+        "engagedSessions": 0,
+        "engagementSeconds": 6
+      },
+      {
+        "path": "/en-us/guides/barista-express-pro-clean-descale-routine/",
+        "views": 1,
+        "users": 1,
+        "engagedSessions": 1,
+        "engagementSeconds": 27
+      },
+      {
+        "path": "/en-us/guides/does-not-exist/",
+        "views": 1,
+        "users": 1,
+        "engagedSessions": 2,
+        "engagementSeconds": 0
+      },
+      {
+        "path": "/en-us/how-we-work/",
+        "views": 1,
+        "users": 1,
+        "engagedSessions": 1,
+        "engagementSeconds": 5
+      }
+    ],
+    "channels": [
+      {
+        "channel": "Direct",
+        "sessions": 11,
+        "users": 7
+      },
+      {
+        "channel": "Referral",
+        "sessions": 6,
+        "users": 1
+      }
+    ],
+    "events": {
+      "page_view": 61,
+      "user_engagement": 50,
+      "scroll": 18,
+      "session_start": 17,
+      "tool_complete": 9,
+      "first_visit": 7,
+      "scroll_depth": 5
+    }
+  },
+  "searchConsole": {
+    "rows": []
+  }
+}
