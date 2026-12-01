@@ -4,10 +4,10 @@
   "type": "new-post",
   "niche": "coffee",
   "status": "briefed",
-  "attempts": 0,
+  "attempts": 1,
   "revisions": 0,
   "createdAt": "2026-11-29T20:11:50.641Z",
-  "updatedAt": "2026-12-01T06:46:31.608Z",
+  "updatedAt": "2026-12-01T10:06:21.012Z",
   "artifacts": {
     "idea": "data/ideas/bambino-plus-ageing-steam-failing-repair-or-replace.json",
     "idea-judge": "data/idea-scores/bambino-plus-ageing-steam-failing-repair-or-replace.json",
@@ -57,5 +57,6 @@
       "by": "human:claude (for ron)",
       "reason": "Toolsmith now gets the length limits up front and declines a tool instead of blocking the item after 2 failed attempts."
     }
-  ]
+  ],
+  "lastError": "tool bambino-plus-auto-steam-repair-or-replace: names \"Breville\", bambino-plus's brand in only some markets (\"…owner job. Stop using it, as Breville says, and ask support or an a…\"); say \"the manufacturer\""
 }
