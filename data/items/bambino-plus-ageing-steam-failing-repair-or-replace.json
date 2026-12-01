@@ -7,12 +7,13 @@
   "attempts": 1,
   "revisions": 0,
   "createdAt": "2026-11-29T20:11:50.641Z",
-  "updatedAt": "2026-12-01T10:06:21.012Z",
+  "updatedAt": "2026-12-01T22:06:15.225Z",
   "artifacts": {
     "idea": "data/ideas/bambino-plus-ageing-steam-failing-repair-or-replace.json",
     "idea-judge": "data/idea-scores/bambino-plus-ageing-steam-failing-repair-or-replace.json",
     "research": "data/research/bambino-plus-ageing-steam-failing-repair-or-replace.json",
-    "angle": "data/briefs/bambino-plus-ageing-steam-failing-repair-or-replace.json"
+    "angle": "data/briefs/bambino-plus-ageing-steam-failing-repair-or-replace.json",
+    "toolsmith": "data/tools/bambino-plus-ageing-steam-failing-repair-or-replace.json"
   },
   "history": [
     {

@@ -1,0 +1,148 @@
+{
+  "tools": [
+    {
+      "id": "bambino-plus-auto-steam-repair-or-replace",
+      "title": "Failing auto-steam: fix it, keep it or replace it",
+      "questions": [
+        {
+          "key": "symptom",
+          "text": "What does the auto-steam do?",
+          "options": [
+            [
+              "flash",
+              "Stops partway and the milk lights flash"
+            ],
+            [
+              "hot",
+              "Milk comes out too hot or won't stop"
+            ],
+            [
+              "weak",
+              "Weak steam or no steam at all"
+            ],
+            [
+              "group",
+              "Steam comes out of the group head"
+            ]
+          ]
+        },
+        {
+          "key": "fixes",
+          "text": "Have you done the free fixes: tank, purge, tip, jug, descale?",
+          "options": [
+            [
+              "all",
+              "Yes, all of them"
+            ],
+            [
+              "some",
+              "Not yet, or only some"
+            ]
+          ]
+        },
+        {
+          "key": "hand",
+          "text": "Lift the wand and steam milk by hand. What happens?",
+          "options": [
+            [
+              "strong",
+              "Strong steam, the milk heats fine"
+            ],
+            [
+              "weak",
+              "Weak steam or none"
+            ],
+            [
+              "untried",
+              "I haven't tried yet"
+            ]
+          ]
+        },
+        {
+          "key": "shots",
+          "text": "Are your espresso shots still fine?",
+          "options": [
+            [
+              "y",
+              "Yes"
+            ],
+            [
+              "n",
+              "No, they're failing too"
+            ]
+          ]
+        }
+      ],
+      "results": {
+        "free-fixes": {
+          "title": "Do the free fixes first",
+          "text": "Fill and reseat the tank and let it heat up. With the wand lowered, hold STEAM for 5 seconds to purge. If the lights still flash, clear the tip with the tool under the water tank, then purge again. Seat the supplied jug on the drip-tray sensor, check the temperature setting, and descale if steam stays weak."
+        },
+        "hand-test": {
+          "title": "Steam once by hand",
+          "text": "Lift the wand, press STEAM to start and stop, and judge the heat by touch. Manual texturing turns off auto-milk, so it shows whether the steam system itself still works. That result decides what comes next."
+        },
+        "keep": {
+          "title": "Keep it and steam by hand",
+          "text": "The steam system works; only auto-milk is in doubt. Keep your machine and steam by hand, which the manual documents. You can ask support whether the milk sensor can be replaced, but there's nothing to buy."
+        },
+        "stop-service": {
+          "title": "Stop using it and get a service quote",
+          "text": "Weak steam by hand after clearing the tip and descaling, or steam from the group head, points to an internal fault (owners report a scaled sensor line, a broken sensor wire or a stuck valve). Stop using it, as the manufacturer says, and ask support or an authorised servicer for a quote. Ask about out-of-warranty options, but don't count on one."
+        },
+        "replace": {
+          "title": "Get a quote, then weigh replacing it",
+          "text": "With the espresso side failing too, a repair may cost close to a new machine. Get a service quote first. If it approaches a new machine's price or the repair is refused, replace it. If you never used auto-milk, {{product:sage-bambino}} with its manual wand is the smallest step.",
+          "productId": "sage-bambino"
+        }
+      },
+      "rules": [
+        {
+          "when": {
+            "symptom": "group",
+            "shots": "n"
+          },
+          "result": "replace"
+        },
+        {
+          "when": {
+            "symptom": "group"
+          },
+          "result": "stop-service"
+        },
+        {
+          "when": {
+            "fixes": "some"
+          },
+          "result": "free-fixes"
+        },
+        {
+          "when": {
+            "hand": "untried"
+          },
+          "result": "hand-test"
+        },
+        {
+          "when": {
+            "shots": "n"
+          },
+          "result": "replace"
+        },
+        {
+          "when": {
+            "hand": "strong"
+          },
+          "result": "keep"
+        },
+        {
+          "when": {
+            "hand": "weak"
+          },
+          "result": "stop-service"
+        }
+      ],
+      "default": "keep"
+    }
+  ],
+  "skipped": []
+}
