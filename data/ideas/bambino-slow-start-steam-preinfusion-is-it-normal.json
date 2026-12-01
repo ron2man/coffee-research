@@ -1,0 +1,50 @@
+{
+  "id": "bambino-slow-start-steam-preinfusion-is-it-normal",
+  "question": "My Bambino takes about 13 seconds before any espresso comes out, puffs steam during preinfusion, and the shot I programmed stops at slightly different times. Is that normal, and should I change the grind or the shot length?",
+  "audience": "New Breville Bambino owners (sold as Sage Bambino in the UK), often coming from a cheaper pump machine like a De'Longhi Stilosa, who time their shots and think the machine is faulty. Bambino Plus owners have the same preinfusion behaviour.",
+  "market": "US",
+  "language": "en",
+  "pain": "The Bambino's built-in preinfusion and volumetric shot buttons make normal shots look broken: a long wait before the first drops, some steam at the group, and programmed shots that don't stop at the same second. Owners can't tell a fault from normal behaviour, or a grind problem from a programming problem.",
+  "decision": "Whether the machine is behaving normally (do nothing, or change the grind) or whether the shot program or the machine needs attention, and which one to adjust first: grind size or programmed shot length.",
+  "contentType": "troubleshooter-tool",
+  "demand": {
+    "kind": "qualitative",
+    "signals": [
+      {
+        "url": "https://www.youtube.com/watch?v=zS5n8C0EFbo",
+        "date": "2025-06-07",
+        "note": "Bambino owner commenting on a Bambino shot-programming video: their shot always starts at 13 seconds and stops at 20, giving 60 ml, which they say is the right amount, and they ask what is wrong."
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=zS5n8C0EFbo",
+        "date": "2026-01-08",
+        "note": "A different Bambino owner on the same video asks how long espresso usually takes to start pouring. Theirs is consistently about 13 seconds for a consistent 36 g, and it feels odd compared with their previous De'Longhi Stilosa."
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=wY-HgPBev_U",
+        "date": "2026-08-04",
+        "note": "Bambino owner commenting on a factory-reset video asks whether it's normal for so much steam to come out during preinfusion. They thought their machine was broken."
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=zS5n8C0EFbo",
+        "date": "2025-10-21",
+        "note": "Another commenter on the shot-programming video asks how to know whether to adjust shot duration or grind size. This is the same grind-or-program decision."
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=zS5n8C0EFbo",
+        "date": "2026-10-14",
+        "note": "Supporting only, related symptom: a commenter programmed the shot to 28 seconds. The first shot ran 28 seconds, later ones stopped at 24-26, and after switching off it went back to 28. They ask for ideas. All counting signals come from YouTube comments. Reddit threads in demandSignals on Bambino flow ('Why is the flow so fast? [Breville Bambino]', 'Preinfusion troubles [breville bambino/df64]') have no dates and Reddit can't be opened from here. Home-Barista threads ('Bambino - Manual shot end too quickly?', 'Dialing in Breville Bambino?') appeared in search but return 403. Coffee Forums UK redirected to the tollbit subdomain and was not used."
+      }
+    ]
+  },
+  "competitorGap": "The video these owners commented on (Espresso Setup Chris, 'Want to pull better shots on the Bambino') shows how to custom-program a shot, but the comments show viewers still don't know what a normal start time is or why the program doesn't stop at the same second. The factory-reset video (Just A Dad Approved) gets comments calling its steps wrong, and doesn't cover preinfusion steam at all. A search snippet from Breville's Bambino Plus instruction booklet suggests flow normally starts around 8–12 seconds (under about 7 s means a coarse grind or low dose; dripping past 12 s means too fine). I couldn't read the PDF itself: it returned binary, and the Bambino BES450 manual URL returned 404. So the official guidance is buried in a manual owners don't find, and nothing ties together the three normal-but-alarming behaviours (late first drops, preinfusion steam, volumetric stop variation). The previously rejected cards were about resetting the button volumes and shots stopping after a few seconds. This card is about telling normal behaviour from a fault, and choosing grind or program.",
+  "valueAdd": "A short diagnosis tool: enter the time to first drops, total time, yield in grams and what you saw at the group. It tells you 'normal, leave it', 'adjust grind first' or 'reprogram or check the machine'. It explains that the buttons dispense by volume, not by time, so shot times shift as the grind or puck changes, and why a little steam during preinfusion isn't a fault. The keep-what-you-have answer is the default: most readers need no purchase. At most, a scale helps them judge the shot by weight instead of time.",
+  "commercialPath": [
+    "espresso scale"
+  ],
+  "overlapsWith": [
+    "bambino-shot-stops-too-short",
+    "bambino-buttons-wrong-volume-reset-reprogram",
+    "best-grinder-for-bambino"
+  ]
+}

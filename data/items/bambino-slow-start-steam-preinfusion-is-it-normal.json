@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "bambino-slow-start-steam-preinfusion-is-it-normal",
+  "type": "new-post",
+  "niche": "coffee",
+  "status": "idea",
+  "attempts": 0,
+  "revisions": 0,
+  "createdAt": "2026-12-01T04:08:35.112Z",
+  "updatedAt": "2026-12-01T04:08:35.112Z",
+  "artifacts": {
+    "idea": "data/ideas/bambino-slow-start-steam-preinfusion-is-it-normal.json"
+  },
+  "history": [
+    {
+      "at": "2026-12-01T04:08:35.112Z",
+      "from": null,
+      "to": "idea",
+      "by": "idea",
+      "reason": "generated"
+    }
+  ]
+}
