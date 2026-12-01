@@ -1,0 +1,195 @@
+{
+  "tools": [
+    {
+      "id": "smart-grinder-pro-too-coarse-troubleshooter",
+      "title": "Still too coarse at the finest setting? Find your next step",
+      "questions": [
+        {
+          "key": "basket",
+          "text": "Which basket is in your portafilter?",
+          "options": [
+            [
+              "single",
+              "Single-wall"
+            ],
+            [
+              "dual",
+              "Dual-wall (pressurised)"
+            ],
+            [
+              "unsure",
+              "Not sure"
+            ]
+          ]
+        },
+        {
+          "key": "beans",
+          "text": "How fresh are your beans?",
+          "options": [
+            [
+              "fresh",
+              "Roasted 5–20 days ago, kept airtight"
+            ],
+            [
+              "old",
+              "Older, or no roast date on the bag"
+            ],
+            [
+              "hopper",
+              "They live in the hopper"
+            ]
+          ]
+        },
+        {
+          "key": "clean",
+          "text": "Have you cleaned the burrs since this started?",
+          "options": [
+            [
+              "yes",
+              "Yes"
+            ],
+            [
+              "no",
+              "No"
+            ]
+          ]
+        },
+        {
+          "key": "upper",
+          "text": "Have you moved the upper burr finer?",
+          "options": [
+            [
+              "no",
+              "Not yet"
+            ],
+            [
+              "some",
+              "Yes, but it has finer positions left"
+            ],
+            [
+              "max",
+              "Yes, it's at its finest position and still fast"
+            ],
+            [
+              "fixed",
+              "Yes, and shots are fine now"
+            ]
+          ]
+        },
+        {
+          "key": "history",
+          "text": "Did it once reach your shot at a coarser dial setting?",
+          "options": [
+            [
+              "worked",
+              "Yes, with the same beans and basket"
+            ],
+            [
+              "never",
+              "No, it never got there"
+            ]
+          ]
+        }
+      ],
+      "results": {
+        "keep": {
+          "title": "Keep your grinder",
+          "text": "It reaches your shot, so there is nothing to buy. Write down your upper-burr number and dial setting, keep beans fresh and out of the hopper, and brush the burrs regularly."
+        },
+        "basket": {
+          "title": "Switch to the single-wall basket first",
+          "text": "A dual-wall (pressurised) basket makes its own pressure and hides grind problems; some manuals even suggest starting very coarse with one. Fit the single-wall basket, keep beans and dose the same, and time one shot before judging the grinder."
+        },
+        "fresh-beans": {
+          "title": "Get a fresh bag before touching the grinder",
+          "text": "The manufacturer suggests beans 5–20 days after the roast date, stored airtight rather than in the hopper. Stale beans push the dial ever finer. Re-test with a fresh bag, the single-wall basket and the same dose."
+        },
+        "clean": {
+          "title": "Clean the burrs and free the dial",
+          "text": "Empty the hopper, grind it out, lift out the upper burr and brush both burrs and the outlet. If the dial feels tight, run the grinder while turning it to release trapped grounds. Then pull the same shot again."
+        },
+        "upper": {
+          "title": "Move the upper burr one number finer",
+          "text": "Write down the number it sits at now; don't assume a factory setting. Empty and grind out, move the upper burr one number lower (finer), refit and lock it, then pull the same shot. One step at a time; if it sounds different at the finest positions, back off one."
+        },
+        "upper-more": {
+          "title": "Keep yours: try one more upper-burr step",
+          "text": "There's still room. Move it one more number finer, re-test with the same beans and dose, and stop at the first step that slows the shot. If the grinder starts to sound different, go back one step."
+        },
+        "worn": {
+          "title": "Likely wear: put the money toward a better grinder",
+          "text": "It used to reach your shot with the same beans and basket and now can't, even clean and with the upper burr finer. The manufacturer publishes no burr life, so this is a judgement call. Burr parts differ by build date (sticker underneath) and are hard to find; ask support first, otherwise a better espresso grinder is the better spend."
+        },
+        "replace": {
+          "title": "This grinder has run out of range for you",
+          "text": "Fresh beans, a single-wall basket, clean burrs and the upper burr at its finest still can't slow the shot. New burrs won't fix its clumping and retention. A {{product:turin-df54}} or {{product:baratza-encore-esp}} is the smallest sensible step up."
+        }
+      },
+      "rules": [
+        {
+          "when": {
+            "upper": "fixed"
+          },
+          "result": "keep"
+        },
+        {
+          "when": {
+            "basket": "dual"
+          },
+          "result": "basket"
+        },
+        {
+          "when": {
+            "basket": "unsure"
+          },
+          "result": "basket"
+        },
+        {
+          "when": {
+            "beans": "old"
+          },
+          "result": "fresh-beans"
+        },
+        {
+          "when": {
+            "beans": "hopper"
+          },
+          "result": "fresh-beans"
+        },
+        {
+          "when": {
+            "clean": "no"
+          },
+          "result": "clean"
+        },
+        {
+          "when": {
+            "upper": "no"
+          },
+          "result": "upper"
+        },
+        {
+          "when": {
+            "upper": "some"
+          },
+          "result": "upper-more"
+        },
+        {
+          "when": {
+            "upper": "max",
+            "history": "worked"
+          },
+          "result": "worn"
+        },
+        {
+          "when": {
+            "upper": "max"
+          },
+          "result": "replace"
+        }
+      ],
+      "default": "keep"
+    }
+  ],
+  "skipped": []
+}
