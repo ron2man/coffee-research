@@ -1,6 +1,7 @@
 // Feedback on agent output: deterministic checks, the critic agent and human notes.
 // data/feedback/<agent>/<id>.json, one file per entry, committed like any internal state.
-// Prompt proposals from the tuner: data/prompt-proposals/<id>.json, applied only by a human.
+// Prompt proposals from the tuner: data/prompt-proposals/<id>.json, applied by a human or, after the
+// veto window, by the scheduler (engine/feedback/auto.mjs).
 import { existsSync, readdirSync } from 'node:fs';
 import { join } from 'node:path';
 import { readJson, writeJsonAtomic } from '../state/store.mjs';

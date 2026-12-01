@@ -1,5 +1,6 @@
 // The feedback loop: the critic reviews each pipeline agent's recent outputs, the tuner turns
 // open feedback into a prompt proposal, and a human applies or rejects it (npm run prompt).
+import { createHash } from 'node:crypto';
 import { existsSync, readFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { instructionsFor, isPipelineAgent } from '../agents/registry.mjs';
@@ -49,6 +50,7 @@ export function tuneCandidates({ tuner, agents, root }) {
 }
 
 const guidancePath = (nicheId, agentName) => `niches/${nicheId}/agents/${agentName}.md`;
+export const sha256 = (text) => (text === null ? null : createHash('sha256').update(text).digest('hex'));
 const readIf = (root, path) => (existsSync(join(root, path)) ? readFileSync(join(root, path), 'utf8') : null);
 const entryView = ({ path, addressedBy, ...entry }) => entry;
 
@@ -123,7 +125,12 @@ export function applyTune({ root, niche, candidate, input, artifact, written }) 
     status: 'open',
     at: new Date().toISOString(),
     summary: artifact.summary,
-    changes: artifact.changes.map((change) => ({ ...change, path: input.files[change.file].path })),
+    // The text each file had when the tuner read it: the proposal replaces whole files, so it only
+    // applies on top of that text (engine/feedback/auto.mjs).
+    changes: artifact.changes.map((change) => {
+      const path = input.files[change.file].path;
+      return { ...change, path, baseSha256: sha256(readIf(root, path)) };
+    }),
     addresses: artifact.addresses,
     notAddressed: artifact.notAddressed,
     niche: niche.id,

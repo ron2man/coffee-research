@@ -381,6 +381,58 @@ test('toolsmith builds missing tools for briefed items before the writer, and th
   assert.match(missing.error, /uses tool other-tool, which doesn't exist/);
 });
 
+test('toolsmith never blocks an item: after the last failed attempt the tools are declined and the writer goes on', async (t) => {
+  const { writeJsonAtomic } = await import('../state/store.mjs');
+  const root = sandbox(t);
+  writeJsonAtomic(join(root, 'data/briefs/x.json'), { ...fixture('angle').artifact, assets: ['fast-shot-check'] });
+  saveItem(root, { ...newItem({ id: 'x', niche: 'coffee', status: 'briefed', by: 'test' }), artifacts: { angle: 'data/briefs/x.json' } });
+  const withSmith = allAgents.filter((a) => ['toolsmith', 'writer'].includes(a.name)).map((a) => ({ ...a, promptPath: a.promptPath ?? '/dev/null' }));
+  const tool = { ...fixture('toolsmith').artifact.tools[0], id: 'fast-shot-check', title: 'x'.repeat(81) };
+  const smith = fakeRunner({ toolsmith: () => ({ artifact: { tools: [tool], skipped: [] } }) });
+  const first = await tick({ root, agents: withSmith, runner: smith });
+  assert.equal(first.failures[0].blocked, false);
+  const second = await tick({ root, agents: withSmith, runner: smith });
+  assert.deepEqual(second.failures[0].declined, ['fast-shot-check']);
+  const item = loadItems(root).items[0];
+  assert.equal(item.status, 'briefed', 'not blocked');
+  assert.equal(item.attempts, 0);
+  assert.equal(item.lastError, undefined);
+  const declined = JSON.parse(readFileSync(join(root, item.artifacts.toolsmith), 'utf8'));
+  assert.deepEqual(declined.skipped.map((s) => s.id), ['fast-shot-check']);
+  assert.match(declined.skipped[0].why, /prose/);
+  assert.ok(listFeedback(root, 'toolsmith').some((e) => /declined fast-shot-check/.test(e.findings[0].problem)), 'the tuner hears about it');
+  // Next tick: nothing is missing any more, so the writer runs and sees the skip.
+  let input;
+  const next = await tick({ root, agents: withSmith, runner: fakeRunner({ writer: (i) => { input = i; return fixture('writer'); } }) });
+  assert.equal(next.ran, 'writer');
+  assert.equal(input.artifacts.toolsmith.skipped[0].id, 'fast-shot-check');
+});
+
+test('the idea judge gets what the demand collector read for each signal', async (t) => {
+  const { writeJsonAtomic } = await import('../state/store.mjs');
+  const root = sandbox(t);
+  const card = { ...ideaCard('slow-flow'), demand: { kind: 'qualitative', signals: [
+    { url: 'https://www.youtube.com/watch?v=abc123', date: '2026-10-10', note: 'No water after a reset.' },
+    { url: 'https://example.org/thread/1', date: '2026-09-01', note: 'Not collected.' },
+  ] } };
+  writeJsonAtomic(join(root, 'data/ideas/slow-flow.json'), card);
+  saveItem(root, { ...newItem({ id: 'slow-flow', niche: 'coffee', status: 'idea', by: 'test' }), artifacts: { idea: 'data/ideas/slow-flow.json' } });
+  const comments = Array.from({ length: 20 }, (_, i) => ({ text: `comment ${i}`, date: '2025-01-01', likes: 0 }));
+  comments.push({ text: 'Mine does not dispense water at all after resetting', date: '2026-10-10', likes: 0 });
+  writeJsonAtomic(join(root, 'data/demand/2026-11-30T04-06-19-310Z.json'), {
+    date: '2026-11-30', youtube: [{ q: 'q', videos: [{ title: 'Reset video', url: 'https://youtube.com/watch?v=abc123&t=5', date: '2023-10-30', channel: 'C', questions: comments }] }],
+  });
+  const judge = allAgents.filter((a) => a.name === 'idea-judge');
+  let input;
+  await tick({ root, agents: judge, runner: fakeRunner(handlers({ 'idea-judge': (i) => { input = i; return handlers()['idea-judge'](i); } })) });
+  const evidence = input.items[0].collectedEvidence;
+  assert.equal(evidence.found.length, 1);
+  assert.equal(evidence.found[0].source, 'youtube');
+  assert.equal(evidence.found[0].comments[0].date, '2026-10-10', 'the cited comment comes first, whatever the cap');
+  assert.ok(evidence.found[0].comments.length <= 12);
+  assert.deepEqual(evidence.notCollected, ['https://example.org/thread/1']);
+});
+
 test('previous failures: the current error, and the last block for this agent after a resume', async () => {
   const { previousFailures } = await import('../scheduler/assist.mjs');
   const history = [{ at: 't', from: 'briefed', to: 'blocked', by: 'scheduler', reason: 'toolsmith failed 2 times: names the US market' }, { at: 't2', from: 'blocked', to: 'briefed', by: 'ron', reason: 'resume' }];

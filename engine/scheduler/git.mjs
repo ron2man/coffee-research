@@ -143,7 +143,13 @@ export function commitInternal(root, paths, message, { remote = policy.remote, b
 }
 
 export function commitMessage(result) {
+  const prompts = result.prompts?.map((e) => `prompt ${e.id} ${e.outcome}`).join(', ');
   const message = baseCommitMessage(result);
+  if (prompts) return message === 'tick(null): no changes' ? `tick: ${prompts}` : `${message} · ${prompts}`;
+  return focusMessage(result, message);
+}
+
+function focusMessage(result, message) {
   if (result.schedulerClaimed && !result.ran && !result.focus && message === 'tick(null): no changes') return `tick: ${result.schedulerClaimed} is the scheduler`;
   if (!result.focus) return !result.ran && result.digests && message === 'tick(null): no changes' ? 'tick: daily reports' : message;
   const focus = [...result.focus.added.map((id) => `+${id}`), ...result.focus.removed.map((id) => `-${id}`)].join(' ');
@@ -161,7 +167,7 @@ function baseCommitMessage(result) {
   const outcomes = result.created?.length
     ? `created ${result.created.join(', ')}`
     : result.results?.map((r) => `${r.id} ${r.outcome}→${r.to}`).join('; ')
-      ?? result.failures?.map((f) => `${f.id} failed (attempt ${f.attempts}${f.blocked ? ', blocked' : ''})`).join('; ')
+      ?? result.failures?.map((f) => `${f.id} failed (attempt ${f.attempts}${f.blocked ? ', blocked' : ''}${f.declined ? `, declined ${f.declined.join(', ') || 'tools'}` : ''})`).join('; ')
       ?? 'no changes';
   return `tick(${result.ran}): ${outcomes}`;
 }

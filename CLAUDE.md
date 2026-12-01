@@ -12,7 +12,7 @@ This repo is being rebuilt per [rebuild-spec.md](rebuild-spec.md). It's an auton
   - `publish/`: the publishing pull request (`requestPublish`) and the passed → published sync each tick.
   - `scheduler/assist.mjs`: assist agents (the toolsmith) work on an item without changing its status.
   - `focus/`: the live focus (`data/focus/state.json`): a weekly deterministic review retires covered products and adds the best catalog candidate by demand probe. `report/`: daily run digests (`data/reports/daily/`), daily GA4 + Search Console snapshots (`data/reports/traffic/`, `niche.json` `reporting`), a weekly Google index check (`data/reports/index/`) and the weekly report.
-  - `feedback/`: deterministic checks on every output (`checks.mjs`), the feedback store, the critic/tuner loop, and `cli.mjs` (`npm run feedback`, `npm run prompt`). Agents `critic` and `tuner` review outputs and propose prompt changes; a human applies them.
+  - `feedback/`: deterministic checks on every output (`checks.mjs`), the feedback store, the critic/tuner loop, and `cli.mjs` (`npm run feedback`, `npm run prompt`). Agents `critic` and `tuner` review outputs and propose prompt changes; a proposal applies itself after a 48-hour veto window if the engine contract tests pass and the files are unchanged since (`auto.mjs`), unless a human holds or rejects it.
   - `agents/<name>/`: `agent.json` (mode, input status, outcomes → statuses, caps), `artifact.schema.json`, `fixtures/valid.json` + `fixtures/invalid.json`, and `prompt.md` once written. Agents get read-only tools only; the tick writes every file from their validated output, and any file an agent changes itself fails the run.
 - `niches/coffee/`: `niche.json` (categories, markets, sellers, disclosures), `style.md`, and `agents/<agent>.md` niche guidance appended to that agent's prompt. Engine prompts stay niche-agnostic; coffee specifics go here.
 - `knowledge/<category>/<product>.md`: product cards (evidence layer, schemaVersion 1, see `knowledge/README.md`).
@@ -33,7 +33,7 @@ npm run seed -- add "topic hint" --commit    # seed the idea agent (runs at the 
 npm run focus -- show | review | undo | allow <id>   # the products ideas start from
 npm run report -- week | traffic --days 28 | index   # the week's report; fetch reader data or index status now
 npm run feedback -- list | add <agent> "note"   # feedback per agent
-npm run prompt -- list | show|apply|reject <id> # prompt proposals from the tuner
+npm run prompt -- list | show|apply|reject|hold|unhold <id> # prompt proposals (apply themselves after 48h)
 npm run site:preview                       # preview site on http://127.0.0.1:4321 (mock prices; restart to pick up content changes)
 npm run site:build:production              # what the live site builds (published posts only)
 npm run schedule -- doctor|claim|install|status|logs   # the scheduler job (run in the scheduler's own clone)
@@ -48,7 +48,7 @@ node backoffice/server.mjs                 # dashboard
 4. "Don't buy" is a valid output. Every recommendation has a keep-what-you-have path.
 5. State lives in files. No hidden memory.
 6. Scheduling is deterministic; AI is used only for judgement work.
-7. Humans can stop what ships (changed 2026-11-24). Internal changes (items, research, briefs, drafts, knowledge) are committed straight to `main`. Anything that can reach a reader (`content/published/`, `site/`, `data/offers/`) goes through its own PR (`engine/scheduler/git-policy.json`). A passed post's PR merges itself after a 24-hour veto window with green checks unless it gets the `hold` label; site code still needs a human merge. The idea judge's picks are final.
+7. Humans can stop what ships (changed 2026-11-24). Internal changes (items, research, briefs, drafts, knowledge) are committed straight to `main`. Anything that can reach a reader (`content/published/`, `site/`, `data/offers/`) goes through its own PR (`engine/scheduler/git-policy.json`). A passed post's PR merges itself after a 24-hour veto window with green checks unless it gets the `hold` label; site code still needs a human merge. The idea judge's picks are final. Prompt proposals follow the same rule: they apply after 48 hours unless held. Assist agents (the toolsmith) never block an item: after failed attempts they decline the tool and the writer writes that part in prose.
 8. Measure before optimizing (60–90 days of data).
 
 ## Style rules (spec section 7; full guide in `niches/coffee/style.md`)

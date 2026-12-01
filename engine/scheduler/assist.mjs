@@ -87,3 +87,17 @@ export function applyAssist({ root, agent, candidate, artifact, written }) {
   written.push(path, `data/items/${item.id}.json`);
   return { target: item.id, built: artifact.tools.map((t) => t.id), skipped: artifact.skipped.map((s) => s.id) };
 }
+
+/**
+ * An assist agent only adds to an item, so it must never stall it. After repeated failures the
+ * tools it couldn't build are declined (as if it had skipped them) and the item moves on: the
+ * writer writes that part in prose. The error is kept in `why` and goes to the feedback loop.
+ */
+export function declineAfterFailures({ root, agentName, item, error, attempts }) {
+  const missing = missingTools(root, item, { agentName });
+  const path = item.artifacts[agentName] ?? `data/tools/${item.id}.json`;
+  const previous = read(root, item, agentName);
+  const why = `Not built: ${attempts} attempts failed the scheduler's checks (last: ${error.slice(0, 400)}). Write this part as steps in prose.`;
+  writeJsonAtomic(join(root, path), { tools: previous?.tools ?? [], skipped: [...(previous?.skipped ?? []), ...missing.map((id) => ({ id, why }))] });
+  return { path, declined: missing, item: { ...item, artifacts: { ...item.artifacts, [agentName]: path } } };
+}

@@ -3,14 +3,13 @@
   "id": "bambino-portafilter-basket-what-fits",
   "type": "new-post",
   "niche": "coffee",
-  "status": "rejected",
+  "status": "idea",
   "attempts": 0,
   "revisions": 0,
   "createdAt": "2026-11-29T03:08:37.208Z",
-  "updatedAt": "2026-11-29T04:06:37.152Z",
+  "updatedAt": "2026-12-01T06:46:31.604Z",
   "artifacts": {
-    "idea": "data/ideas/bambino-portafilter-basket-what-fits.json",
-    "idea-judge": "data/idea-scores/bambino-portafilter-basket-what-fits.json"
+    "idea": "data/ideas/bambino-portafilter-basket-what-fits.json"
   },
   "history": [
     {
@@ -26,6 +25,13 @@
       "to": "rejected",
       "by": "idea-judge",
       "reason": "The only signal I could verify is one CoffeeSnobs thread from 2023 (Australian, about 3 years old), and the YouTube comments wouldn't load. A completehomebarista guide that ranks well already covers mount fit, the 'bottomless shows problems, doesn't fix them' point and keeping the stock handle. Re-score if recent US threads (r/espresso, Home-Barista) ask about 18g/20g basket fit on the Bambino Plus."
+    },
+    {
+      "at": "2026-12-01T06:46:31.604Z",
+      "from": "rejected",
+      "to": "idea",
+      "by": "human:claude (for ron)",
+      "reason": "Re-score: the judge now sees what the demand collector read (YouTube comments, search excerpts). It was rejected because the video pages showed no comments."
     }
   ]
 }
