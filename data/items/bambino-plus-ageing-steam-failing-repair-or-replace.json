@@ -3,18 +3,19 @@
   "id": "bambino-plus-ageing-steam-failing-repair-or-replace",
   "type": "new-post",
   "niche": "coffee",
-  "status": "drafted",
+  "status": "passed",
   "attempts": 0,
   "revisions": 0,
   "createdAt": "2026-11-29T20:11:50.641Z",
-  "updatedAt": "2026-12-02T01:07:35.286Z",
+  "updatedAt": "2026-12-02T02:06:19.851Z",
   "artifacts": {
     "idea": "data/ideas/bambino-plus-ageing-steam-failing-repair-or-replace.json",
     "idea-judge": "data/idea-scores/bambino-plus-ageing-steam-failing-repair-or-replace.json",
     "research": "data/research/bambino-plus-ageing-steam-failing-repair-or-replace.json",
     "angle": "data/briefs/bambino-plus-ageing-steam-failing-repair-or-replace.json",
     "toolsmith": "data/tools/bambino-plus-ageing-steam-failing-repair-or-replace.json",
-    "writer": "content/drafts/bambino-plus-ageing-steam-failing-repair-or-replace.json"
+    "writer": "content/drafts/bambino-plus-ageing-steam-failing-repair-or-replace.json",
+    "post-judge": "data/reviews/bambino-plus-ageing-steam-failing-repair-or-replace.json"
   },
   "history": [
     {
@@ -65,6 +66,13 @@
       "to": "drafted",
       "by": "writer",
       "reason": "First draft for this brief. The previous failure was the word \"Breville\" in the tool text. The tool file content/tools/bambino-plus-auto-steam-repair-or-replace.json no longer contains it. The body never names Breville or Sage, and never names a market, outside the sources section: the manufacturer's documents are called \"the manual\", \"one edition of the manual\" or \"the manufacturer's warranty page\". The guarantee note is tied to what the reader's own manual says, so it reads correctly in both markets. The post contains no prices, percentages, part numbers or warranty length. Owner reports are labelled as coming from one Australian forum thread, with how much weight they deserve. The brief filed the broken milk-temperature wire under case (b). I moved it to case (a), \"strong steam by hand, auto-milk failing\", because a broken auto-milk sensor wire would leave hand steaming working. That keeps the diagnosis logic consistent with the tool. offerIds holds only sage-bambino (the alternative), never bambino-plus. No Bambino Plus guide is published yet, so the post has no internal links, and the Barista guides are not linked. Re-check suggestion: if a parts listing for the steam tip or milk sensor ever loads, the 'what a repair costs' paragraph can become concrete."
+    },
+    {
+      "at": "2026-12-02T02:06:19.851Z",
+      "from": "drafted",
+      "to": "passed",
+      "by": "post-judge",
+      "reason": "The draft beats the top results on the reader's actual decision. It runs the free fixes in the manual's order, then uses one hand-steaming test to sort the reader into keep, repair-quote or replace, and it ends on the smallest sensible step: a service quote, and the plain Bambino only if auto-milk was never used. The evidence is clearly attributed, the Australian owner reports are given limited weight, and the unknowns (part prices, any out-of-warranty policy) are stated once. Products are named with tokens and the body has no prices or retailers. The offer matches the advice. Automated checks are clean."
     }
   ]
 }
