@@ -1,0 +1,123 @@
+{
+  "slug": "bambino-plus-auto-steam-failing-fix-or-replace",
+  "itemId": "bambino-plus-ageing-steam-failing-repair-or-replace",
+  "claims": [
+    {
+      "statement": "If the machine detects a blocked steam wand during milk texturing, it stops at once and the STEAM button light goes off. The MILK TEMP and MILK FOAM lights fully illuminate and flash until the blockage has been cleared.",
+      "claimIds": [
+        "bambino-plus/us-steam-wand-blocked-alert",
+        "bambino-plus/gb-steam-wand-blocked-alert"
+      ]
+    },
+    {
+      "statement": "The troubleshooting table lists 'Froth and temperature lights flashes together' as a steam function error, noting the water tank may be empty. The remedies are to press and hold the steam button for 3 seconds to purge the system, and to fill the tank.",
+      "claimIds": [
+        "bambino-plus/us-froth-temp-flash-fix"
+      ]
+    },
+    {
+      "statement": "For 'No steam', the troubleshooting table lists these causes: the machine may not have reached operating temperature, the tank may be empty or not locked in, the machine may need descaling, or the wand may be blocked.",
+      "claimIds": [
+        "bambino-plus/us-no-steam-causes"
+      ]
+    },
+    {
+      "statement": "After texturing, the steam wand must be returned to the lowered position and allowed to purge automatically; not doing so could result in the wand blocking. To start a purge manually, with the wand lowered, press and hold STEAM for 5 seconds.",
+      "claimIds": [
+        "bambino-plus/us-manual-purge"
+      ]
+    },
+    {
+      "statement": "If the wand stays blocked, unscrew the tip with the steam tip cleaning tool (stored at the back of the machine, under the water tank), clear the holes with the tool, rinse the tip, screw it back on and purge.",
+      "claimIds": [
+        "bambino-plus/us-steam-tip-cleaning",
+        "bambino-plus/gb-steam-wand-blocked-alert"
+      ]
+    },
+    {
+      "statement": "For auto texturing, the milk jug must rest on the milk temperature sensor on the drip tray, filled between MIN and MAX so the milk covers the wand tip. Texturing stops automatically at the selected temperature. The manufacturer says to use only the supplied stainless steel jug.",
+      "claimIds": [
+        "bambino-plus/us-auto-milk-jug-on-sensor",
+        "bambino-plus/automatic-milk-texturing"
+      ]
+    },
+    {
+      "statement": "For 'Milk too hot', the troubleshooting table gives only one cause, an incorrectly positioned jug. The fix is to make sure the jug sits correctly on the sensor and to adjust the milk temperature setting. The manual names no sensor fault.",
+      "claimIds": [
+        "bambino-plus/us-milk-too-hot"
+      ]
+    },
+    {
+      "statement": "The manual directs owners to empty and reinstall the drip tray, remove the water filter before adding descaler, fill to the DESCALE line and add descaler, and place a 2 L container under the portafilter and steam wand. With the machine off and fully cooled, hold 1 CUP and STEAM for five seconds, then press either once both are steady.",
+      "claimIds": [
+        "bambino-plus/us-descale-setup"
+      ]
+    },
+    {
+      "statement": "The descale alert flashes 1 CUP and STEAM as a group alternating with 2 CUP.",
+      "claimIds": [
+        "bambino-plus/us-descale-alert"
+      ]
+    },
+    {
+      "statement": "The machine supports manual milk texturing. The owner presses STEAM to start and stop with the jug held by hand, and judges temperature by touch (the jug is hot at about 60–65°C). Auto milk texturing and auto shut-off are disabled during manual texturing.",
+      "claimIds": [
+        "bambino-plus/us-manual-texturing-fallback"
+      ]
+    },
+    {
+      "statement": "An Australian owner of 3+ years reports that the auto-milk temperature thermocouple wire broke and needed a replacement part to fix.",
+      "claimIds": [
+        "bambino-plus/owner-milk-temp-wire-broke-au"
+      ]
+    },
+    {
+      "statement": "An Australian owner names a blocked 'dead leg to the pressure sensor' as a cause of poor or no steam. This is an internal line, not the steam tip.",
+      "claimIds": [
+        "bambino-plus/owner-pressure-sensor-line-blocked-au"
+      ]
+    },
+    {
+      "statement": "An Australian owner whose machine sent steam to the group head suspected a stuck internal 3-way solenoid valve, and reports the manufacturer fixed it free even though it was out of warranty.",
+      "claimIds": [
+        "bambino-plus/owner-solenoid-fixed-free-au"
+      ]
+    },
+    {
+      "statement": "An Australian owner reports that their four-year-old Bambino Plus 'clunks out half way through auto steaming' despite trying cleaning.",
+      "claimIds": [
+        "bambino-plus/owner-auto-steam-cuts-out-au"
+      ]
+    },
+    {
+      "statement": "The manufacturer instructs owners to stop using a malfunctioning machine and call Consumer Support.",
+      "claimIds": [
+        "bambino-plus/us-malfunction-support"
+      ]
+    },
+    {
+      "statement": "One edition of the booklet gives a 2-year limited guarantee from purchase against defects in workmanship and materials, during which the manufacturer will repair, replace or refund at its sole discretion.",
+      "claimIds": [
+        "bambino-plus/gb-guarantee-two-years"
+      ]
+    },
+    {
+      "statement": "The manufacturer's warranty page (one edition) says that if the warranty has expired, owners may still buy replacement parts or have the machine repaired by one of its authorised servicers. The page describes no discounted-replacement scheme.",
+      "claimIds": [
+        "bambino-plus/us-after-warranty-route"
+      ]
+    },
+    {
+      "statement": "An Australian owner reports that the manufacturer's support offered a discounted replacement Bambino Plus for a 5+ year-old unit that had started to fail.",
+      "claimIds": [
+        "bambino-plus/owner-replacement-offer-au"
+      ]
+    },
+    {
+      "statement": "The manufacturer specifies a steam wand for manual milk texturing on the Bambino.",
+      "claimIds": [
+        "sage-bambino/manual-milk-texturing"
+      ]
+    }
+  ]
+}
