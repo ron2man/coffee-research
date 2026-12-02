@@ -1,0 +1,110 @@
+{
+  "slug": "smart-grinder-pro-too-coarse-at-finest-setting",
+  "itemId": "smart-grinder-pro-too-coarse-at-finest-setting",
+  "claims": [
+    {
+      "statement": "The manufacturer's coffee chart puts espresso at grind settings 1–30 and recommends grind size setting 12 as the starting point for espresso.",
+      "claimIds": [
+        "breville-smart-grinder-pro/espresso-range-and-start"
+      ]
+    },
+    {
+      "statement": "The upper burr carrier has 10 numbered positions, and a lower number moves the grind range finer.",
+      "claimIds": [
+        "breville-smart-grinder-pro/upper-burr-ten-positions"
+      ]
+    },
+    {
+      "statement": "The manufacturer's coffee tips recommend beans between 5 and 20 days after the 'roasted on' date, storing them in an airtight container rather than the hopper, and a 2-second purge before each use.",
+      "claimIds": [
+        "breville-smart-grinder-pro/bean-freshness-us"
+      ]
+    },
+    {
+      "statement": "The manual says to use single-wall filter baskets when grinding fresh beans and the 1–30 espresso settings, and, with dual-wall filters, to start at grind setting 30 and go finer only if needed. The UK quick-start carries the single-wall sentence but not the dual-wall starting point.",
+      "claimIds": [
+        "breville-smart-grinder-pro/basket-guidance-us"
+      ]
+    },
+    {
+      "statement": "The manufacturer lists single- and dual-wall filter baskets for the Bambino and the Bambino Plus.",
+      "claimIds": [
+        "sage-bambino/included-baskets",
+        "sage-bambino/us-basket-options",
+        "bambino-plus/us-included-baskets"
+      ]
+    },
+    {
+      "statement": "The Bambino manual recommends the single-wall basket for freshly ground whole beans and the dual-wall basket for pre-ground coffee.",
+      "claimIds": [
+        "sage-bambino/us-basket-use"
+      ]
+    },
+    {
+      "statement": "The manufacturer says regular burr cleaning helps the burrs grind consistently, 'especially important when grinding for espresso coffee'. The procedure is to remove the upper burr and brush the upper burr, lower burr and grind outlet.",
+      "claimIds": [
+        "breville-smart-grinder-pro/clean-burrs-for-consistency"
+      ]
+    },
+    {
+      "statement": "If the grind size dial is tight, the manufacturer says to run the grinder while turning the dial to release coffee grounds caught between the burrs.",
+      "claimIds": [
+        "breville-smart-grinder-pro/tight-dial-run-while-turning"
+      ]
+    },
+    {
+      "statement": "The manufacturer says some coffees need a wider grind range and the adjustable upper burr extends it. The procedure is to empty the hopper and grind out, remove the upper burr, move it one number coarser or finer, refit and lock it, then check the extraction, making only one adjustment at a time.",
+      "claimIds": [
+        "breville-smart-grinder-pro/upper-burr-extends-range"
+      ]
+    },
+    {
+      "statement": "An owner of about 18 months whose shots ran 'too quick and weak' at the finest dial setting with new beans moved the upper burr from 6 to 4, re-tuned grind time and size, and kept that setup.",
+      "claimIds": [
+        "breville-smart-grinder-pro/owner-upper-burr-6-to-4"
+      ]
+    },
+    {
+      "statement": "An Australian parts retailer lists upper burr SP0027464 'from 1926 PDC (2019 Week 26 onwards)' for several of the manufacturer's machines and the Smart Grinder Pro, and says the PDC batch date is on the model sticker under the machine.",
+      "claimIds": [
+        "breville-smart-grinder-pro/upper-burr-kit-pdc-split"
+      ]
+    },
+    {
+      "statement": "CoffeeGeek's reviewer calls the Smart Grinder Pro 'a clumpy, clumpy grinder for espresso' that 'retains a lot of grinds' and says 'you should never, ever single dose a Smart Grinder Pro'.",
+      "claimIds": [
+        "breville-smart-grinder-pro/espresso-limitations-review"
+      ]
+    },
+    {
+      "statement": "The DF54 is a single-dose grinder with 54 mm stainless steel flat burrs and stepless grind adjustment.",
+      "claimIds": [
+        "turin-df54/burrs-54mm-flat-stepless"
+      ]
+    },
+    {
+      "statement": "In Coffeeblog's review, DF54 retention was '0.1g or less' from the third use on.",
+      "claimIds": [
+        "turin-df54/retention-review"
+      ]
+    },
+    {
+      "statement": "A DF54 seller describes weighing each dose as part of the single-dosing workflow.",
+      "claimIds": [
+        "turin-df54/us-single-dose-workflow"
+      ]
+    },
+    {
+      "statement": "Baratza's product pages specify 40 mm conical steel (M2) burrs for the Encore ESP.",
+      "claimIds": [
+        "baratza-encore-esp/burrs-40mm-m2"
+      ]
+    },
+    {
+      "statement": "Baratza identifies settings 1 through 20 as the Encore ESP's espresso range.",
+      "claimIds": [
+        "baratza-encore-esp/espresso-settings"
+      ]
+    }
+  ]
+}
