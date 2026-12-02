@@ -148,6 +148,40 @@ test('auto-merge after the veto window, unless held or checks are red', async (t
   assert.deepEqual(merges, []);
 });
 
+test('a red publishing PR gets its branch updated from main, at most every few hours and never when held', async (t) => {
+  const { autoPullRequests, REFRESH_HOURS } = await import('../publish/autopr.mjs');
+  const { root } = repo(t);
+  requestPublish(root, 'post-a', { openPr: () => null });
+  let pr = { number: 7, url: 'https://github.com/o/r/pull/7', state: 'OPEN', labels: [], createdAt: '2026-12-02T00:00:00Z', statusCheckRollup: [{ conclusion: 'SUCCESS' }, { conclusion: 'FAILURE' }] };
+  const updates = [];
+  const merges = [];
+  const gh = (_r, args) => {
+    if (args[0] === 'auth') return { ok: true, out: '' };
+    if (args[1] === 'view') return { ok: true, out: JSON.stringify(pr) };
+    if (args[1] === 'update-branch') { updates.push(args[2]); return { ok: true, out: '' }; }
+    if (args[1] === 'merge') { merges.push(args[2]); return { ok: true, out: '' }; }
+    return { ok: false, out: '', err: '' };
+  };
+  const policy = { autoMerge: true, vetoHours: 24 };
+  const run = (at) => autoPullRequests(root, loadItems(root).items, { gh, policy, now: new Date(at) });
+  const first = run('2026-12-02T08:00:00Z');
+  assert.deepEqual(updates, ['7']);
+  assert.deepEqual(first.events, ["updated post-a's branch from main to re-run its red checks"]);
+  assert.equal(JSON.parse(readFileSync(join(root, 'data/publish/post-a.json'), 'utf8')).branchRefreshedAt, '2026-12-02T08:00:00.000Z');
+  run('2026-12-02T09:00:00Z');
+  assert.deepEqual(updates, ['7'], `not again within ${REFRESH_HOURS} hours`);
+  pr = { ...pr, statusCheckRollup: [{ conclusion: '', status: 'IN_PROGRESS' }] };
+  run('2026-12-02T20:00:00Z');
+  assert.deepEqual(updates, ['7'], 'not while checks are pending');
+  pr = { ...pr, labels: [{ name: 'hold' }], statusCheckRollup: [{ conclusion: 'FAILURE' }] };
+  run('2026-12-02T20:00:00Z');
+  assert.deepEqual(updates, ['7'], 'not when held');
+  pr = { ...pr, labels: [], statusCheckRollup: [{ conclusion: 'SUCCESS' }] };
+  run('2026-12-03T01:00:00Z');
+  assert.deepEqual(updates, ['7'], 'not when green');
+  assert.deepEqual(merges, ['7'], 'green after the refresh: merges after the veto window as before');
+});
+
 test('operator PRs merge after the veto window with green checks, never when held or touching the site', async () => {
   const { mergeOperatorPullRequests } = await import('../publish/operator-prs.mjs');
   const now = new Date('2026-12-03T12:00:00Z');
