@@ -3,14 +3,15 @@
   "id": "bambino-slow-start-steam-preinfusion-is-it-normal",
   "type": "new-post",
   "niche": "coffee",
-  "status": "idea_approved",
+  "status": "researched",
   "attempts": 0,
   "revisions": 0,
   "createdAt": "2026-12-01T04:08:35.112Z",
-  "updatedAt": "2026-12-02T05:08:27.192Z",
+  "updatedAt": "2026-12-02T23:12:19.267Z",
   "artifacts": {
     "idea": "data/ideas/bambino-slow-start-steam-preinfusion-is-it-normal.json",
-    "idea-judge": "data/idea-scores/bambino-slow-start-steam-preinfusion-is-it-normal.json"
+    "idea-judge": "data/idea-scores/bambino-slow-start-steam-preinfusion-is-it-normal.json",
+    "research": "data/research/bambino-slow-start-steam-preinfusion-is-it-normal.json"
   },
   "history": [
     {
@@ -40,6 +41,13 @@
       "to": "idea_approved",
       "by": "idea-judge",
       "reason": "Third pick, just clears the bar (20): five recent comments on two channels ask whether a 13 s start, preinfusion steam or programmed-stop drift is normal. The readable manual gives the 8-12 s rule, and nothing ranking ties these behaviours together. Research must note that a 13 s start sits just outside the manual's window."
+    },
+    {
+      "at": "2026-12-02T23:12:19.267Z",
+      "from": "idea_approved",
+      "to": "researched",
+      "by": "research",
+      "reason": "The Bambino and Bambino Plus manuals answer most of the decision. Espresso should start to flow after 8–12 s of 'infusion time'. If it drips but doesn't flow after 12 s, the grind is too fine. If it flows in under 7 s, the dose is low or the grind is coarse. The buttons dispense a preset or programmed volume (about 30/60 ml) and stop once that volume is reached. For too much or too little espresso, the manual says to adjust the grind amount, grind size or programmed volume. A professional first look (CoffeeGeek) confirms the buttons go by volume, not by time, and gives an 8–10 s standard preinfusion. So the writer can answer 'grind first, then reprogram the volume'. One caveat: no source says steam at the group head during preinfusion is normal. That claim is recorded as unknown, and the writer must not reassure readers on it."
     }
   ]
 }

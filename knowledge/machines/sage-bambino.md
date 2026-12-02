@@ -1,6 +1,6 @@
 # Sage Bambino
 
-UK brushed stainless steel variant, plus the US Breville Bambino. No-flow and slow-drip diagnosis claims come from the US M26 and UK G21 booklets.
+UK brushed stainless steel variant, plus the US Breville Bambino. No-flow, slow-drip, shot-timing and volumetric-programming claims come from the US M26 and UK G21 booklets. Whether group-head steam during preinfusion is normal is recorded as unknown.
 
 ```json
 {
@@ -64,6 +64,30 @@ UK brushed stainless steel variant, plus the US Breville Bambino. No-flow and sl
       "id": "breville-us-support-no-flow-article",
       "url": "https://www.breville.com/en-us/support/article/ka0QU000002ZkrdYAC",
       "type": "manufacturer",
+      "accessedAt": "2026-12-02"
+    },
+    {
+      "id": "coffeegeek-bambino-first-look",
+      "url": "https://coffeegeek.com/reviews/firstlooks/breville-bambino-espresso-machine-first-look-review/",
+      "type": "professional-test",
+      "accessedAt": "2026-12-02"
+    },
+    {
+      "id": "appliancesupplies-flow-meter",
+      "url": "https://www.appliancesupplies.com.au/part/284294-w0295405/bes450btr",
+      "type": "merchant",
+      "accessedAt": "2026-12-02"
+    },
+    {
+      "id": "hb-popping-steam-end-of-brew",
+      "url": "https://www.home-barista.com/espresso-machines/popping-sound-steam-and-water-release-at-end-espresso-brew-t59462.html",
+      "type": "owner-report",
+      "accessedAt": "2026-12-02"
+    },
+    {
+      "id": "justanswer-bambino-plus-steam-no-water",
+      "url": "https://www.justanswer.com/appliance/qcyk3-bambino-plus-months-old-when-try-pull-shot.html",
+      "type": "owner-report",
       "accessedAt": "2026-12-02"
     }
   ],
@@ -391,6 +415,189 @@ UK brushed stainless steel variant, plus the US Breville Bambino. No-flow and sl
         }
       ],
       "note": "Breville's support articles ka0QU000002ZkrdYAC (en-us, en-au), ka0QU000002WDH7YAO (en-ca) and ka0QU000002WDFVYA4 (en-au) are all unavailable. Search snippets mention testing flow without the portafilter and short hot-water bursts, but these are unverified. Owner threads on Home-Barista (403), Coffee Forums UK (tollbit redirect) and JustAnswer (403) describe scale in valves or a clogged thermocoil but couldn't be read. A persistent slow flow after the manual's steps should go to support or the warranty."
+    },
+    {
+      "id": "us-volumetric-presets",
+      "variantId": "bes450bss1bus1",
+      "statement": "Breville lists 'Volumetric control: preset 1 & 2 cup volumes, manual over-ride or programmable shot volumes'. A short press (under 1 second) of 1 CUP extracts a preset volume of about 30 ml, and 2 CUP about 60 ml. The machine stops automatically once the preset volume has been extracted. Pressing the same button during a programmed shot stops it at once.",
+      "status": "supported",
+      "verifiedAt": "2026-12-02",
+      "evidence": [
+        {
+          "sourceId": "breville-us-bambino-manual",
+          "locator": "p. 9, Bambino Features — Volumetric Control"
+        },
+        {
+          "sourceId": "breville-us-bambino-manual",
+          "locator": "p. 12, Pre-Programmed Shot Volume – 1 Cup / 2 Cup and Note"
+        }
+      ]
+    },
+    {
+      "id": "us-low-pressure-preinfusion",
+      "variantId": "bes450bss1bus1",
+      "statement": "Breville describes 'low pressure pre-infusion' that applies low water pressure at the start of the extraction to gently expand the grinds for an even extraction. The manual calls the 8–12 seconds before espresso starts to flow the 'infusion time'.",
+      "status": "supported",
+      "verifiedAt": "2026-12-02",
+      "evidence": [
+        {
+          "sourceId": "breville-us-bambino-manual",
+          "locator": "p. 9, Bambino Features — Low Pressure Pre-Infusion"
+        },
+        {
+          "sourceId": "breville-us-bambino-manual",
+          "locator": "p. 12, Extracting Espresso — '8-12 seconds (infusion time)'"
+        }
+      ]
+    },
+    {
+      "id": "us-fast-start-under-extraction",
+      "variantId": "bes450bss1bus1",
+      "statement": "If espresso starts to flow in less than 7 seconds, the manual says the basket is under-dosed or the grind is too coarse, which gives an under-extracted shot. The extraction chart puts 'Flow starts after 1–6 secs' and 'Flow fast like water' under under-extraction, and the fix is a finer grind and a controlled dose. Breville says to adjust these factors one at a time.",
+      "status": "supported",
+      "verifiedAt": "2026-12-02",
+      "evidence": [
+        {
+          "sourceId": "breville-us-bambino-manual",
+          "locator": "p. 12, Extracting Espresso"
+        },
+        {
+          "sourceId": "breville-us-bambino-manual",
+          "locator": "p. 14, Extraction Tips — intro and Under Extraction"
+        }
+      ]
+    },
+    {
+      "id": "us-programming-shot-volume",
+      "variantId": "bes450bss1bus1",
+      "statement": "To reprogram a volume, hold 1 CUP and 2 CUP for 2 seconds until they flash. Press 1 CUP for about 3 seconds to start the extraction, then press it again to stop; the new volume is saved and kept after a restart. 2 CUP is set the same way. With no input for 30 seconds the machine returns to ready mode. Pressing STEAM or HOT WATER at any stage cancels without saving.",
+      "status": "supported",
+      "verifiedAt": "2026-12-02",
+      "evidence": [
+        {
+          "sourceId": "breville-us-bambino-manual",
+          "locator": "p. 12, Programming Coffee Volume and Notes"
+        }
+      ]
+    },
+    {
+      "id": "us-too-much-too-little-espresso",
+      "variantId": "bes450bss1bus1",
+      "statement": "For 'Too much/too little espresso is being delivered to the cup', the troubleshooting table gives the cause as grind amount and/or grind size settings and/or shot volumes needing adjustment. It points to the Coffee Dose and Tamping, The Grind and Extraction Tips sections.",
+      "status": "supported",
+      "verifiedAt": "2026-12-02",
+      "evidence": [
+        {
+          "sourceId": "breville-us-bambino-manual",
+          "locator": "p. 19, Troubleshooting — Too much/too little espresso is being delivered to the cup"
+        }
+      ]
+    },
+    {
+      "id": "us-pulsing-sound-normal",
+      "variantId": "bes450bss1bus1",
+      "statement": "The troubleshooting table lists a pulsing/pumping sound while extracting espresso or steaming milk as the normal operation of the pump, with no action required.",
+      "status": "supported",
+      "verifiedAt": "2026-12-02",
+      "evidence": [
+        {
+          "sourceId": "breville-us-bambino-manual",
+          "locator": "p. 19, Troubleshooting — Pulsing/pumping sound while extracting espresso or steaming milk"
+        }
+      ]
+    },
+    {
+      "id": "gb-shot-timing-and-volumes",
+      "variantId": "ses450bss4guk1",
+      "statement": "The UK G21 booklet gives the same guidance as the US manual. Espresso should start to flow after 8–12 seconds (infusion time). Under 7 seconds means the basket is under-dosed and/or the grind is too coarse, and dripping without flowing after 12 seconds means the grind is too fine. The presets are about 30 ml (1 Cup) and 60 ml (2 Cup) and stop automatically, and programming uses the same button steps. The table lists the pulsing pump sound as normal, and 'too much/too little espresso' as a grind amount, grind size or shot volume adjustment.",
+      "status": "supported",
+      "verifiedAt": "2026-12-02",
+      "evidence": [
+        {
+          "sourceId": "sage-gb-bambino-manual-g21",
+          "locator": "p. 11, Features — Low Pressure Pre-Infusion; Volumetric Control"
+        },
+        {
+          "sourceId": "sage-gb-bambino-manual-g21",
+          "locator": "p. 14, Extracting Espresso; Pre-Programmed Shot Volume; Programming Coffee Volume"
+        },
+        {
+          "sourceId": "sage-gb-bambino-manual-g21",
+          "locator": "p. 21, Troubleshooting — Pulsing/pumping sound"
+        },
+        {
+          "sourceId": "sage-gb-bambino-manual-g21",
+          "locator": "p. 22, Troubleshooting — Too much/too little espresso"
+        }
+      ]
+    },
+    {
+      "id": "pro-review-volumetric-not-timed",
+      "statement": "CoffeeGeek's first look (Mark Prince, 2024-06-06) says the Bambino's shot buttons are volumetric controls, not timer based, and leave the factory at 30 ml (single) and 60 ml (double). Pressing and releasing a shot button gives the 'standard 8-10 second preinfusion'. The machine runs for at most 50 seconds, so if the grind is too fine the programmed volume may not be reached in that time.",
+      "status": "supported",
+      "verifiedAt": "2026-12-02",
+      "evidence": [
+        {
+          "sourceId": "coffeegeek-bambino-first-look",
+          "locator": "'They are volumetric controls, leaving the factory being able to brew 30ml with the single button, and 60ml with the double button'; 'its standard 8-10 second preinfusion'; 'the machine will run for a max of 50 seconds'"
+        }
+      ],
+      "note": "Reviewer's description, not a Breville specification. The manuals don't state the preinfusion length or the maximum run time."
+    },
+    {
+      "id": "flow-meter-part-listed",
+      "statement": "An Australian appliance parts retailer lists a 'Flow Meter Assembly' (part W0295405) as suiting BES450 (Bambino) and BES500 (Bambino Plus) models.",
+      "status": "supported",
+      "verifiedAt": "2026-12-02",
+      "evidence": [
+        {
+          "sourceId": "appliancesupplies-flow-meter",
+          "locator": "Part name 'Flow Meter Assembly'; suits BES500, BES500BSS, BES500BTR, BES500SST, BES450BSS, BES450BTR, BES450DBL, BES450SST"
+        }
+      ],
+      "note": "AU merchant listing (out of stock when accessed). It is evidence that the machine has a flow meter part, not of how volume is measured or how accurate it is. Don't use its price."
+    },
+    {
+      "id": "preinfusion-steam-unknown",
+      "statement": "No source checked says whether steam or vapour from the group head during preinfusion is normal on the Bambino.",
+      "status": "unknown",
+      "verifiedAt": "2026-12-02",
+      "evidence": [
+        {
+          "sourceId": "breville-us-bambino-manual",
+          "locator": "pp. 12–14 and 18–19: no mention of steam at the group head during brewing"
+        },
+        {
+          "sourceId": "coffeegeek-bambino-first-look",
+          "locator": "No mention of group-head steam"
+        },
+        {
+          "sourceId": "hb-popping-steam-end-of-brew",
+          "locator": "HTTP 403"
+        },
+        {
+          "sourceId": "justanswer-bambino-plus-steam-no-water",
+          "locator": "Search snippet only"
+        }
+      ],
+      "note": "The US M26 and UK G21 booklets say only that the pulsing pump sound is normal; they don't mention group-head steam while brewing. CoffeeGeek's first look doesn't mention it either. A Home-Barista thread (403; search snippet only) describes a pop with steam and water at the end of a brew as pressure released through the group-head valve. A JustAnswer Q&A (snippet only) treats steam with no water from a Bambino Plus group head as a possible air, pump or heater fault. The demand signal is a YouTube comment we couldn't read. Don't call preinfusion steam normal. If steam comes with little or no water, send the reader to the no-flow checks and to support."
+    },
+    {
+      "id": "programmed-stop-variation-unknown",
+      "statement": "Breville doesn't say how much the stop time of a programmed (volumetric) shot may vary from shot to shot, or why it would change after the machine is switched off and on.",
+      "status": "unknown",
+      "verifiedAt": "2026-12-02",
+      "evidence": [
+        {
+          "sourceId": "breville-us-bambino-manual",
+          "locator": "p. 12, Pre-Programmed Shot Volume ('stop once the pre-set volume has been extracted')"
+        },
+        {
+          "sourceId": "coffeegeek-bambino-first-look",
+          "locator": "Volumetric controls description"
+        }
+      ],
+      "note": "Because the buttons stop on volume, a puck that flows faster or slower reaches that volume sooner or later, so the time varies. No source gives a normal range or explains one owner's report of 28 s, then 24–26 s, then 28 s again after a power cycle (one YouTube comment). The writer may say shot time follows flow, but shouldn't give a tolerance or diagnose the power-cycle pattern."
     }
   ]
 }

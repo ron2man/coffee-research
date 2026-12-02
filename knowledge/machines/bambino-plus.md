@@ -1,6 +1,6 @@
 # Bambino Plus
 
-Covers the Breville US brushed stainless steel SKU and the Sage UK SKU. Steam, auto-milk and no-flow diagnosis claims come from the US Y25 and UK K25 booklets. Owner reports on deeper faults are from Australia and are labelled as such.
+Covers the Breville US brushed stainless steel SKU and the Sage UK SKU. Steam, auto-milk, no-flow, shot-timing and volume-programming claims come from the US Y25 and UK K25 booklets. Owner reports on deeper faults are from Australia and are labelled as such.
 
 ```json
 {
@@ -141,6 +141,18 @@ Covers the Breville US brushed stainless steel SKU and the Sage UK SKU. Steam, a
     {
       "id": "cfuk-bambino-plus-water-not-going-through",
       "url": "https://www.coffeeforums.co.uk/threads/sage-bambino-plus-water-not-going-through.66834/",
+      "type": "owner-report",
+      "accessedAt": "2026-12-02"
+    },
+    {
+      "id": "appliancesupplies-flow-meter",
+      "url": "https://www.appliancesupplies.com.au/part/284294-w0295405/bes450btr",
+      "type": "merchant",
+      "accessedAt": "2026-12-02"
+    },
+    {
+      "id": "justanswer-bambino-plus-steam-no-water",
+      "url": "https://www.justanswer.com/appliance/qcyk3-bambino-plus-months-old-when-try-pull-shot.html",
       "type": "owner-report",
       "accessedAt": "2026-12-02"
     }
@@ -806,6 +818,144 @@ Covers the Breville US brushed stainless steel SKU and the Sage UK SKU. Steam, a
         }
       ],
       "note": "The Y25 table's last steps are 'descale' and, for the thermal cutout, 'call Breville Support'. Breville's support articles (en-us, en-au, en-ca) are unavailable. Coffee Forums UK threads ('water not going through', 'water filter blocks water flow') and Home-Barista threads (403) were seen only as search snippets. Those snippets mention a filter airlock, a leaking tank connection, a sensor line clogged with scale and a replaced thermocoil, all unverified. Send a persistent slow flow to warranty or support; don't diagnose a pump or thermojet."
+    },
+    {
+      "id": "us-low-pressure-preinfusion",
+      "variantId": "bes500bss1bus1",
+      "statement": "Breville describes 'low pressure pre-infusion' that applies low water pressure at the start of the extraction to gently expand the grinds for an even extraction. The manual calls the 8–12 seconds before espresso starts to flow the 'infusion time'.",
+      "status": "supported",
+      "verifiedAt": "2026-12-02",
+      "evidence": [
+        {
+          "sourceId": "breville-us-manual",
+          "locator": "English p. 9, Bambino Plus Features — Low Pressure Pre-Infusion"
+        },
+        {
+          "sourceId": "breville-us-manual",
+          "locator": "English p. 12, Extracting Espresso — '8–12 seconds (infusion time)'"
+        }
+      ]
+    },
+    {
+      "id": "us-volumetric-presets",
+      "variantId": "bes500bss1bus1",
+      "statement": "Breville lists 'Volumetric control: preset 1 & 2 cup volumes, manual over-ride or programmable shot volumes'. Pressing 1 CUP once extracts about 1 oz / 30 ml and 2 CUP about 2 oz / 60 ml, and the machine stops automatically once the preset volume has been extracted. Pressing 1 CUP or 2 CUP during a programmed espresso stops it at once.",
+      "status": "supported",
+      "verifiedAt": "2026-12-02",
+      "evidence": [
+        {
+          "sourceId": "breville-us-manual",
+          "locator": "English p. 9, Bambino Plus Features — Volumetric Control"
+        },
+        {
+          "sourceId": "breville-us-manual",
+          "locator": "English pp. 12–13, Pre-Programed Shot Volume – 1 CUP / 2 CUP and Note"
+        }
+      ]
+    },
+    {
+      "id": "us-programming-shot-volume",
+      "variantId": "bes500bss1bus1",
+      "statement": "To reprogram a volume, hold 1 CUP and 2 CUP for 2 seconds until they flash. Press 1 CUP to start the extraction and press it again to stop; the modified volume is saved. 2 CUP is set the same way.",
+      "status": "supported",
+      "verifiedAt": "2026-12-02",
+      "evidence": [
+        {
+          "sourceId": "breville-us-manual",
+          "locator": "English p. 13, Programming Shot Volume"
+        }
+      ],
+      "note": "The Bambino (BES450) booklet says to press 1 Cup for about 3 seconds to start while programming. The Bambino Plus booklet says simply 'press'."
+    },
+    {
+      "id": "us-fast-start-under-extraction",
+      "variantId": "bes500bss1bus1",
+      "statement": "If espresso starts to flow in less than 7 seconds, the basket is under-dosed and/or the grind is too coarse, which gives an under-extracted shot. The extraction chart puts 'Flow starts after 1–6 secs' under under-extraction, and the fix is a finer grind and a controlled dose.",
+      "status": "supported",
+      "verifiedAt": "2026-12-02",
+      "evidence": [
+        {
+          "sourceId": "breville-us-manual",
+          "locator": "English p. 12, Extracting Espresso"
+        },
+        {
+          "sourceId": "breville-us-manual",
+          "locator": "English p. 16, Extraction Tips — Under Extraction"
+        }
+      ]
+    },
+    {
+      "id": "us-too-much-too-little-espresso",
+      "variantId": "bes500bss1bus1",
+      "statement": "For 'Too much/too little espresso is being delivered to the cup', the Y25 troubleshooting table's cause is that the grind amount and/or grind size settings and/or shot volumes need adjusting.",
+      "status": "supported",
+      "verifiedAt": "2026-12-02",
+      "evidence": [
+        {
+          "sourceId": "breville-us-manual",
+          "locator": "English p. 22, Troubleshooting — Too much/too little espresso"
+        }
+      ]
+    },
+    {
+      "id": "us-pulsing-sound-normal",
+      "variantId": "bes500bss1bus1",
+      "statement": "The Y25 troubleshooting table lists a pulsing/pumping sound as the normal operation of the pump, with no action required.",
+      "status": "supported",
+      "verifiedAt": "2026-12-02",
+      "evidence": [
+        {
+          "sourceId": "breville-us-manual",
+          "locator": "English p. 21, Troubleshooting — Pulsing/pumping sound"
+        }
+      ]
+    },
+    {
+      "id": "gb-shot-timing-and-volumes",
+      "variantId": "ses500bss4guk1",
+      "statement": "The UK K25 booklet gives the same preset volumes (about 30 ml and 60 ml, stopping automatically), the same hold-for-preinfusion and programming steps, and the same extraction chart: flow starts after 8–12 s for a correct extraction, 1–6 s for under-extraction and after 12 s for over-extraction.",
+      "status": "supported",
+      "verifiedAt": "2026-12-02",
+      "evidence": [
+        {
+          "sourceId": "sage-gb-manual-k25",
+          "locator": "p. 11, Pre-Programed Shot Volume; Manual Pre-Infusion and Shot Volume; Programming Shot Volume"
+        },
+        {
+          "sourceId": "sage-gb-manual-k25",
+          "locator": "p. 14, Extraction Tips chart"
+        }
+      ]
+    },
+    {
+      "id": "flow-meter-part-listed",
+      "statement": "An Australian appliance parts retailer lists a 'Flow Meter Assembly' (part W0295405) as suiting BES500 (Bambino Plus) and BES450 (Bambino) models.",
+      "status": "supported",
+      "verifiedAt": "2026-12-02",
+      "evidence": [
+        {
+          "sourceId": "appliancesupplies-flow-meter",
+          "locator": "Part name 'Flow Meter Assembly'; suits BES500, BES500BSS, BES500BTR, BES500SST, BES450BSS, BES450BTR, BES450DBL, BES450SST"
+        }
+      ],
+      "note": "AU merchant listing. It shows a flow meter part exists, not how accurate the volume measurement is. Don't use its price."
+    },
+    {
+      "id": "preinfusion-steam-unknown",
+      "statement": "No source checked says whether steam or vapour from the group head during preinfusion is normal on the Bambino Plus.",
+      "status": "unknown",
+      "verifiedAt": "2026-12-02",
+      "evidence": [
+        {
+          "sourceId": "breville-us-manual",
+          "locator": "English pp. 12–13 and 20–22: no mention of group-head steam while brewing"
+        },
+        {
+          "sourceId": "justanswer-bambino-plus-steam-no-water",
+          "locator": "Search snippet only"
+        }
+      ],
+      "note": "The Y25 booklet calls only the pulsing pump sound normal. A JustAnswer Q&A (snippet only) treats steam with no water from the group head of a two-month-old Bambino Plus as a possible air, pump or heater fault. An Australian owner (owner-solenoid-fixed-free-au) linked steam to the group head with a stuck 3-way solenoid. Don't call preinfusion steam normal."
     }
   ]
 }
