@@ -3,14 +3,15 @@
   "id": "bambino-little-or-no-water-through-coffee",
   "type": "new-post",
   "niche": "coffee",
-  "status": "idea_approved",
+  "status": "researched",
   "attempts": 0,
   "revisions": 0,
   "createdAt": "2026-11-30T04:09:15.161Z",
-  "updatedAt": "2026-12-02T05:08:27.190Z",
+  "updatedAt": "2026-12-02T06:12:30.307Z",
   "artifacts": {
     "idea": "data/ideas/bambino-little-or-no-water-through-coffee.json",
-    "idea-judge": "data/idea-scores/bambino-little-or-no-water-through-coffee.json"
+    "idea-judge": "data/idea-scores/bambino-little-or-no-water-through-coffee.json",
+    "research": "data/research/bambino-little-or-no-water-through-coffee.json"
   },
   "history": [
     {
@@ -40,6 +41,13 @@
       "to": "idea_approved",
       "by": "idea-judge",
       "reason": "Top pick: in focus, with four recent YouTube comments across three channels and a real fix-or-replace decision, and no ranking page gives a diagnosis order. Research should treat the 7EPcaTDxtbs comment as a likely choke (grind/tamp), not a machine fault, and needs a live Breville troubleshooting source because the support article is unavailable."
+    },
+    {
+      "at": "2026-12-02T06:12:30.307Z",
+      "from": "idea_approved",
+      "to": "researched",
+      "by": "research",
+      "reason": "Breville's own Bambino (M26 US, G21 UK) and Bambino Plus (Y25 US, K25 UK) manuals answer most of the decision. They give the 'water does not flow / no hot water' and 'espresso only drips or not at all' cause lists, the flow-timing rule, dose and tamp ranges (which differ between the two machines), basket-pin and shower-screen cleaning, the empty-tank and filter-airlock 'loud pump' case, and the thermal cutout. They also show that the factory reset only resets shot volumes, and that holding a cup button runs pre-infusion pressure. That covers the coffee-side and clearable-blockage branches with manufacturer evidence. The machine-fault branch is recorded as unknown: the manuals' last step is 'call Breville/Sage Support' and Breville's support articles are unavailable. So the writer can send owners to warranty or support without naming a pump or thermojet failure. The UK guarantee is 2 years for both machines. The US warranty length is not stated by Breville."
     }
   ]
 }
