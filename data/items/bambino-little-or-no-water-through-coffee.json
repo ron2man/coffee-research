@@ -3,15 +3,16 @@
   "id": "bambino-little-or-no-water-through-coffee",
   "type": "new-post",
   "niche": "coffee",
-  "status": "researched",
+  "status": "briefed",
   "attempts": 0,
   "revisions": 0,
   "createdAt": "2026-11-30T04:09:15.161Z",
-  "updatedAt": "2026-12-02T06:12:30.307Z",
+  "updatedAt": "2026-12-02T07:07:03.528Z",
   "artifacts": {
     "idea": "data/ideas/bambino-little-or-no-water-through-coffee.json",
     "idea-judge": "data/idea-scores/bambino-little-or-no-water-through-coffee.json",
-    "research": "data/research/bambino-little-or-no-water-through-coffee.json"
+    "research": "data/research/bambino-little-or-no-water-through-coffee.json",
+    "angle": "data/briefs/bambino-little-or-no-water-through-coffee.json"
   },
   "history": [
     {
@@ -48,6 +49,13 @@
       "to": "researched",
       "by": "research",
       "reason": "Breville's own Bambino (M26 US, G21 UK) and Bambino Plus (Y25 US, K25 UK) manuals answer most of the decision. They give the 'water does not flow / no hot water' and 'espresso only drips or not at all' cause lists, the flow-timing rule, dose and tamp ranges (which differ between the two machines), basket-pin and shower-screen cleaning, the empty-tank and filter-airlock 'loud pump' case, and the thermal cutout. They also show that the factory reset only resets shot volumes, and that holding a cup button runs pre-infusion pressure. That covers the coffee-side and clearable-blockage branches with manufacturer evidence. The machine-fault branch is recorded as unknown: the manuals' last step is 'call Breville/Sage Support' and Breville's support articles are unavailable. So the writer can send owners to warranty or support without naming a pump or thermojet failure. The UK guarantee is 2 years for both machines. The US warranty length is not stated by Breville."
+    },
+    {
+      "at": "2026-12-02T07:07:03.528Z",
+      "from": "researched",
+      "to": "briefed",
+      "by": "angle",
+      "reason": "There is a distinct contribution. The top pages either point owners back to the manual (completehomebarista), cover only the Bambino Plus with no warranty path and some unsourced valve diagnoses (coffeemachinehelp), or say little more than \"descale or backflush\" (Breville's blog). None covers both the Bambino and the Bambino Plus. None mentions the two traps that explain several real owner reports: holding a cup button keeps the machine in pre-infusion, and the factory reset only resets shot volumes. None uses the different tamp targets for the two machines, and none sorts the 'used to be fine, now slow after two years, still steams' case into warranty first. Breville's own manuals support every branch. The machine-fault branch stays at 'warranty or support' without naming a pump or thermojet, which matches what the evidence can carry."
     }
   ]
 }
