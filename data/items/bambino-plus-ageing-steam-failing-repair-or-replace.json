@@ -3,17 +3,18 @@
   "id": "bambino-plus-ageing-steam-failing-repair-or-replace",
   "type": "new-post",
   "niche": "coffee",
-  "status": "briefed",
-  "attempts": 1,
+  "status": "drafted",
+  "attempts": 0,
   "revisions": 0,
   "createdAt": "2026-11-29T20:11:50.641Z",
-  "updatedAt": "2026-12-01T22:06:15.225Z",
+  "updatedAt": "2026-12-02T01:07:35.286Z",
   "artifacts": {
     "idea": "data/ideas/bambino-plus-ageing-steam-failing-repair-or-replace.json",
     "idea-judge": "data/idea-scores/bambino-plus-ageing-steam-failing-repair-or-replace.json",
     "research": "data/research/bambino-plus-ageing-steam-failing-repair-or-replace.json",
     "angle": "data/briefs/bambino-plus-ageing-steam-failing-repair-or-replace.json",
-    "toolsmith": "data/tools/bambino-plus-ageing-steam-failing-repair-or-replace.json"
+    "toolsmith": "data/tools/bambino-plus-ageing-steam-failing-repair-or-replace.json",
+    "writer": "content/drafts/bambino-plus-ageing-steam-failing-repair-or-replace.json"
   },
   "history": [
     {
@@ -57,7 +58,13 @@
       "to": "briefed",
       "by": "human:claude (for ron)",
       "reason": "Toolsmith now gets the length limits up front and declines a tool instead of blocking the item after 2 failed attempts."
+    },
+    {
+      "at": "2026-12-02T01:07:35.286Z",
+      "from": "briefed",
+      "to": "drafted",
+      "by": "writer",
+      "reason": "First draft for this brief. The previous failure was the word \"Breville\" in the tool text. The tool file content/tools/bambino-plus-auto-steam-repair-or-replace.json no longer contains it. The body never names Breville or Sage, and never names a market, outside the sources section: the manufacturer's documents are called \"the manual\", \"one edition of the manual\" or \"the manufacturer's warranty page\". The guarantee note is tied to what the reader's own manual says, so it reads correctly in both markets. The post contains no prices, percentages, part numbers or warranty length. Owner reports are labelled as coming from one Australian forum thread, with how much weight they deserve. The brief filed the broken milk-temperature wire under case (b). I moved it to case (a), \"strong steam by hand, auto-milk failing\", because a broken auto-milk sensor wire would leave hand steaming working. That keeps the diagnosis logic consistent with the tool. offerIds holds only sage-bambino (the alternative), never bambino-plus. No Bambino Plus guide is published yet, so the post has no internal links, and the Barista guides are not linked. Re-check suggestion: if a parts listing for the steam tip or milk sensor ever loads, the 'what a repair costs' paragraph can become concrete."
     }
-  ],
-  "lastError": "tool bambino-plus-auto-steam-repair-or-replace: names \"Breville\", bambino-plus's brand in only some markets (\"…owner job. Stop using it, as Breville says, and ask support or an a…\"); say \"the manufacturer\""
+  ]
 }
