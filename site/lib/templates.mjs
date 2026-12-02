@@ -165,6 +165,15 @@ export function priceBox({ site, market, productIds, offers, now }) {
 </aside>`;
 }
 
+/** A tool as one market sees it: {{product:…}} and other tokens in its texts resolved (plain text, no links). */
+export function toolFor(tool, { site, market }) {
+  if (!tool) return tool;
+  const walk = (value) => (typeof value === 'string' ? resolveTokens(value, { site, market, links: false })
+    : Array.isArray(value) ? value.map(walk)
+      : value && typeof value === 'object' ? Object.fromEntries(Object.entries(value).map(([k, v]) => [k, walk(v)])) : value);
+  return walk(tool);
+}
+
 export function picker(tool) {
   if (!tool) return '';
   const fallback = Object.values(tool.results).map((r) => `<li><strong>${escape(r.title)}</strong>: ${escape(r.text)}</li>`).join('');
@@ -189,7 +198,7 @@ export function postBody({ post, site, market, offers, now }) {
       continue;
     }
     if (block.type === 'component') {
-      if (block.name === 'tool') html += picker(site.tools.get(block.arg));
+      if (block.name === 'tool') html += picker(toolFor(site.tools.get(block.arg), { site, market }));
       if (block.name === 'pricebox') {
         html += priceBox({ site, market, productIds: block.arg ? [block.arg] : post.offerIds ?? [], offers, now });
         priceBoxShown = true;

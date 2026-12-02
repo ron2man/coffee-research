@@ -1,0 +1,45 @@
+{
+  "scores": {
+    "readerValueVsCompetitors": {
+      "score": 5,
+      "reason": "Competitors stop at 'clear the tip, then call Breville' (the Breville tutorial and completehomebarista) or are forum threads assuming you'll open the case. This draft adds a decisive test, 'steam one jug by hand… That one test decides the rest', and turns its result into keep, quote or replace, including what to ask support for."
+    },
+    "distinctivenessVoice": {
+      "score": 4,
+      "reason": "It commits in the first paragraph ('don't shop for a new machine yet… buy nothing') in a plain first-person voice. Sections vary in shape. The closing section restates the rule somewhat, but it does so to deliver the ending, not as a repeated summary."
+    },
+    "honestyAboutLimits": {
+      "score": 5,
+      "reason": "'I can't tell you what a repair should cost' is stated once and plainly. The owner reports are framed as 'a few posts in one thread, not a failure-rate study'. The draft notes that the manual contradicts itself on 3 vs 5 seconds, and that the US warranty length isn't stated. The sources section says nobody opened or steamed a machine."
+    },
+    "evidenceIntegrity": {
+      "score": 5,
+      "reason": "Each factual statement maps to a claim: the blocked-wand alert (both editions), the no-steam causes, the jug and sensor, the manual-texturing fallback, the after-warranty route and each AU owner report. Moving the broken temperature wire to the 'strong steam by hand' case is logically sound and still faithful to the claim."
+    },
+    "topicFit": {
+      "score": 5,
+      "reason": "It delivers the brief's thesis and every mustInclude item: the lights as a blockage alert, the ordered free fixes, the hand-steam test, labelled owner faults, the after-warranty route, the guarantee check, 'When I'd choose differently', keep-yours, and the plain Bambino as the smallest purchase. It respects the leaveOut list (no prices, part numbers or US warranty length)."
+    }
+  },
+  "wouldForward": true,
+  "competitorComparison": [
+    {
+      "url": "https://www.home-barista.com/repairs/breville-bambino-plus-auto-steaming-failure-t99079.html",
+      "weGiveThatTheyDont": "A non-technical diagnosis order and a keep, repair or replace rule for owners who won't open the case. The thread assumes DIY disassembly and never resolves whether to keep the machine."
+    },
+    {
+      "url": "https://completehomebarista.com/guides/breville-bambino-plus-common-problems-fix/",
+      "weGiveThatTheyDont": "It explains the flashing milk lights as the manual's blocked-wand alert, adds the hand-steam test that separates an auto-milk failure from a steam failure, and gives a repair-quote-first rule. It also avoids stating a warranty length as fact, which this competitor does."
+    },
+    {
+      "url": "https://breville.com/inspiration/en-us/tutorials/the-bambino-plus/cleaning-guides/how-to-clean-and-unblock-the-steam-wand",
+      "weGiveThatTheyDont": "Everything after the tip clean: tank, heat-up, jug seating and temperature setting, descale, the hand-steaming fallback as a legitimate way to keep the machine, and what to do and ask for when it's an internal fault."
+    }
+  ],
+  "blockingActions": [],
+  "optionalImprovements": [
+    "Give the hand-steam temperature in both units ('about 60–65°C / 140–150°F'), since the post serves US readers too.",
+    "Trim the final 'If hand steaming fails too' section's restatement of the replace criteria, which repeats the 'When I'd choose differently' bullets nearly word for word.",
+    "Consider a one-line note in the test section for what 'spitting water' at the start means (normal for the first second vs. persistent), so readers don't misread a healthy wand as weak."
+  ]
+}

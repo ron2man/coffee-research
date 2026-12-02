@@ -3,13 +3,14 @@
   "id": "bambino-slow-start-steam-preinfusion-is-it-normal",
   "type": "new-post",
   "niche": "coffee",
-  "status": "idea",
+  "status": "idea_approved",
   "attempts": 0,
   "revisions": 0,
   "createdAt": "2026-12-01T04:08:35.112Z",
-  "updatedAt": "2026-12-01T06:46:31.598Z",
+  "updatedAt": "2026-12-02T05:08:27.192Z",
   "artifacts": {
-    "idea": "data/ideas/bambino-slow-start-steam-preinfusion-is-it-normal.json"
+    "idea": "data/ideas/bambino-slow-start-steam-preinfusion-is-it-normal.json",
+    "idea-judge": "data/idea-scores/bambino-slow-start-steam-preinfusion-is-it-normal.json"
   },
   "history": [
     {
@@ -32,6 +33,13 @@
       "to": "idea",
       "by": "human:claude (for ron)",
       "reason": "Re-score: the judge now sees what the demand collector read (YouTube comments, search excerpts). It was rejected because the video pages showed no comments."
+    },
+    {
+      "at": "2026-12-02T05:08:27.192Z",
+      "from": "idea",
+      "to": "idea_approved",
+      "by": "idea-judge",
+      "reason": "Third pick, just clears the bar (20): five recent comments on two channels ask whether a 13 s start, preinfusion steam or programmed-stop drift is normal. The readable manual gives the 8-12 s rule, and nothing ranking ties these behaviours together. Research must note that a 13 s start sits just outside the manual's window."
     }
   ]
 }

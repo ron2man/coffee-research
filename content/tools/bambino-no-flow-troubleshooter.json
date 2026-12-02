@@ -1,0 +1,292 @@
+{
+  "id": "bambino-no-flow-troubleshooter",
+  "title": "Bambino only drips? Find the cause in four tests",
+  "questions": [
+    {
+      "key": "model",
+      "text": "Which machine do you have?",
+      "options": [
+        [
+          "bambino",
+          "{{product:sage-bambino}}"
+        ],
+        [
+          "plus",
+          "{{product:bambino-plus}}"
+        ]
+      ]
+    },
+    {
+      "key": "empty",
+      "text": "Tank filled above MIN and locked, no portafilter fitted: what comes out when you press 1 CUP?",
+      "options": [
+        [
+          "flows",
+          "A steady stream"
+        ],
+        [
+          "weak",
+          "A weak trickle or drips"
+        ],
+        [
+          "none",
+          "Nothing at all"
+        ]
+      ]
+    },
+    {
+      "key": "wand",
+      "text": "Run hot water through the steam wand (Bambino: HOT WATER; Plus: lift wand, press 1 CUP + MILK FOAM). What comes out?",
+      "options": [
+        [
+          "ok",
+          "Hot water flows normally"
+        ],
+        [
+          "weak",
+          "Weak or slow"
+        ],
+        [
+          "none",
+          "Nothing"
+        ]
+      ]
+    },
+    {
+      "key": "noise",
+      "text": "How does the machine sound while you run those tests?",
+      "options": [
+        [
+          "normal",
+          "Normal"
+        ],
+        [
+          "loud",
+          "The pump is loud but little or no water comes out"
+        ],
+        [
+          "quiet",
+          "Silent, or the machine stops working"
+        ]
+      ]
+    },
+    {
+      "key": "basket",
+      "text": "Lock in the portafilter with the clean, empty basket and press 1 CUP. What comes out?",
+      "options": [
+        [
+          "flows",
+          "A steady stream"
+        ],
+        [
+          "drips",
+          "Drips or nothing"
+        ]
+      ]
+    },
+    {
+      "key": "hold",
+      "text": "How do you start a shot?",
+      "options": [
+        [
+          "press",
+          "Press the button and let go"
+        ],
+        [
+          "hold",
+          "Press and hold the button"
+        ]
+      ]
+    },
+    {
+      "key": "timing",
+      "text": "On a normal shot with coffee, when does it start to flow?",
+      "options": [
+        [
+          "ok",
+          "Within about 12 seconds"
+        ],
+        [
+          "late",
+          "It drips, with no real flow by 12 seconds"
+        ],
+        [
+          "never",
+          "It only ever drips"
+        ]
+      ]
+    },
+    {
+      "key": "coffee",
+      "text": "Which basket and coffee are you using?",
+      "options": [
+        [
+          "fresh",
+          "Single-wall basket, fresh beans"
+        ],
+        [
+          "old",
+          "Single-wall basket, pre-ground or beans over 30 days from roast"
+        ],
+        [
+          "dual",
+          "Dual-wall basket"
+        ]
+      ]
+    }
+  ],
+  "results": {
+    "tank": {
+      "title": "Fill and reseat the tank, then retest",
+      "text": "A loud pump with no water usually means the tank is empty, below MIN or not locked in. Fill it and push it down until it locks. If you fitted a new water filter, take it out and soak it for 5 minutes before refitting. Then run the empty test again; if nothing changes, contact support."
+    },
+    "cutout": {
+      "title": "Let it cool: the thermal cutout may have tripped",
+      "text": "If the machine goes quiet or stops working, the pump's thermal cutout may have tripped. Switch it off, unplug it and let it cool for 30 to 60 minutes, then retest. If it keeps happening, contact support. Don't buy anything yet."
+    },
+    "screen": {
+      "title": "Clean the shower screen and descale if due",
+      "text": "Wipe the shower screen and the inside of the group head with a damp cloth, and run the descale cycle if it's due. Never remove or empty the tank mid-cycle. Retest with no portafilter. If flow is still weak, contact support, and don't unscrew the screen."
+    },
+    "support": {
+      "title": "Contact support before you buy anything",
+      "text": "Neither outlet flows properly after the tank and cool-down checks, so this is a warranty or support call. Check the guarantee length in your manual or on the manufacturer's site, and ask about an authorised servicer if it has ended. We can't say which internal part failed. Wait for support's answer before you price a new machine."
+    },
+    "clear-basket": {
+      "title": "Unblock the basket hole(s)",
+      "text": "The machine is fine; the basket is blocked. Push the pin on the end of the supplied cleaning tool through the basket hole(s), rinse it under hot water and run the empty-basket test again. Rinse the basket after every shot to keep it clear."
+    },
+    "preinfusion": {
+      "title": "Let go of the button",
+      "text": "Holding 1 CUP or 2 CUP keeps the machine in pre-infusion until you let go, so a few drips during a long hold is normal, not a failed shot. Press and release instead, then time when flow starts. If it only drips after 12 seconds, grind coarser."
+    },
+    "dual-wall": {
+      "title": "Switch to the dual-wall basket",
+      "text": "The single-wall basket is meant for fresh beans. For pre-ground coffee or beans more than 30 days from roast, the manufacturer recommends the dual-wall basket, which regulates the pressure for you. Swap baskets before changing anything else."
+    },
+    "grind-bambino": {
+      "title": "Grind coarser, then check dose and tamp",
+      "text": "Your machine is fine; the coffee is choking it. Change one thing at a time: grind slightly coarser until flow starts at 8 to 12 seconds, keep the double basket at 16 to 19 g, and tamp at about 15 to 20 kg. Nothing to buy."
+    },
+    "grind-plus": {
+      "title": "Grind coarser and tamp lighter",
+      "text": "Your machine is fine; the coffee is choking it. Change one thing at a time: grind slightly coarser until flow starts at 8 to 12 seconds, keep the double basket at 16 to 19 g, and tamp lighter, at about 10 to 15 kg. Nothing to buy."
+    },
+    "keep": {
+      "title": "Keep yours: it's working",
+      "text": "Flow starting within about 12 seconds is what the manufacturer expects. Tune the taste with small grind changes, rinse the basket after each shot and wipe the shower screen regularly. There's no need to buy anything."
+    }
+  },
+  "rules": [
+    {
+      "when": {
+        "empty": "none",
+        "noise": "loud"
+      },
+      "result": "tank"
+    },
+    {
+      "when": {
+        "empty": "none",
+        "wand": "none",
+        "noise": "loud"
+      },
+      "result": "tank"
+    },
+    {
+      "when": {
+        "noise": "quiet",
+        "wand": "none"
+      },
+      "result": "cutout"
+    },
+    {
+      "when": {
+        "empty": "none",
+        "noise": "quiet"
+      },
+      "result": "cutout"
+    },
+    {
+      "when": {
+        "empty": "none",
+        "wand": "none"
+      },
+      "result": "support"
+    },
+    {
+      "when": {
+        "empty": "weak",
+        "wand": "none"
+      },
+      "result": "support"
+    },
+    {
+      "when": {
+        "empty": "none"
+      },
+      "result": "screen"
+    },
+    {
+      "when": {
+        "empty": "weak"
+      },
+      "result": "screen"
+    },
+    {
+      "when": {
+        "basket": "drips"
+      },
+      "result": "clear-basket"
+    },
+    {
+      "when": {
+        "hold": "hold"
+      },
+      "result": "preinfusion"
+    },
+    {
+      "when": {
+        "coffee": "old",
+        "timing": "late"
+      },
+      "result": "dual-wall"
+    },
+    {
+      "when": {
+        "coffee": "old",
+        "timing": "never"
+      },
+      "result": "dual-wall"
+    },
+    {
+      "when": {
+        "model": "bambino",
+        "timing": "late"
+      },
+      "result": "grind-bambino"
+    },
+    {
+      "when": {
+        "model": "bambino",
+        "timing": "never"
+      },
+      "result": "grind-bambino"
+    },
+    {
+      "when": {
+        "model": "plus",
+        "timing": "late"
+      },
+      "result": "grind-plus"
+    },
+    {
+      "when": {
+        "model": "plus",
+        "timing": "never"
+      },
+      "result": "grind-plus"
+    }
+  ],
+  "default": "keep"
+}

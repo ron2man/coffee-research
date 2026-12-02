@@ -1,28 +1,28 @@
 {
   "scores": {
     "demandEvidence": {
-      "score": 2,
-      "reason": "The CoffeeSnobs thread 860868 (2021-03-23, AU market, not recent) is verified and on topic: a Bambino Plus with a Smart Grinder Pro moved to a single-wall basket. youtube.com/watch?v=7cA7a6n7uoM showed no comments, so all four YouTube signals are unverified."
+      "score": 3,
+      "reason": "Verified in collected text: 9svkfCKH-IE (2025-11-29, remove the plastic insert?; 2026-07-02, cut the portafilter bottom off?) and 7cA7a6n7uoM (2026-05-15, bottomless runs fast then chokes; 2026-02-16, is the Encore ESP the weak link). All four are recent but all on YouTube, which counts as one site. The AU CoffeeSnobs thread (2021) was not collected and is old."
     },
     "competitorGap": {
-      "score": 4,
-      "reason": "A search on this question returns generic pressurised-vs-non-pressurised guides (Whole Latte Love, procoffeegear, coffeeblog.co.uk). None ties the switch to the Bambino plus a specific grinder or to bottomless use."
+      "score": 3,
+      "reason": "completehomebarista.com's 'When to Upgrade from a Pressurized Basket' (opened) has decision rules (25-30 s shots, a $150+ burr grinder, 1-3 months of practice). It names the Encore ESP but never the Bambino or the Smart Grinder Pro, and it doesn't check a grinder against a basket choice. So there is a partial gap."
     },
     "valueAddWithoutExperience": {
       "score": 4,
-      "reason": "A grinder-by-basket compatibility rule with a 'stay pressurised' path can beat the generic advice without hands-on testing."
+      "reason": "A grinder-by-basket compatibility check with a 'stay pressurized' path is a decision rule that beats the generic readiness checklists."
     },
     "evidenceFeasibility": {
       "score": 3,
-      "reason": "I didn't open a primary source (Breville's basket post, grinder specs), so this is capped at 3. The CoffeeSnobs owner reports are readable."
+      "reason": "I didn't open a primary source for whether the Smart Grinder Pro reaches single-wall espresso range on this machine. The answer will rest on Breville's pressurized-vs-non blog and owner reports, so the score is capped at 3."
     },
     "commercialFit": {
-      "score": 4,
-      "reason": "There is an honest buy-or-keep decision about a basket, a bottomless portafilter or a grinder, and 'keep the pressurised basket' is a valid answer."
+      "score": 5,
+      "reason": "There is a real choice between keeping the pressurized basket, buying a single-wall basket, a bottomless portafilter or a grinder, and keeping what you have is a valid answer."
     },
     "overlap": {
       "score": 3,
-      "reason": "It partly overlaps the archived best-grinder-for-bambino draft, the bambino-grinder tool and the rejected basket-fit card."
+      "reason": "It overlaps the archived best-grinder-for-bambino draft, the 'Your Bambino grinder' tool and the portafilter-fit card. It is distinct enough if it focuses on the basket choice per grinder."
     }
   }
 }

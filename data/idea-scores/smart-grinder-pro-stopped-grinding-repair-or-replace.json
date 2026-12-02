@@ -2,27 +2,27 @@
   "scores": {
     "demandEvidence": {
       "score": 2,
-      "reason": "I opened productreview.com.au/listings/breville-the-smart-grinder-pro-bcg820bss: Keren J (VIC, about 10 months ago, roughly 2026-01) says it stopped after 13 months and Breville offered a paid repair, as the card claims, and older reviews (about 4 years) report jams; that is one AU source, and the YouTube comments (7SGDqMTFK6E, 7aZ1RNlbAIE) don't render, so they are unverified."
+      "reason": "Collected text confirms 7SGDqMTFK6E (2026-06-28, motor not moving; the grinder model is unstated) and 7aZ1RNlbAIE (2025-10-29, 40% slower after a stone despite new burrs). The other comments on 7aZ1RNlbAIE are 2020-2024 and only one recent comment asks the repair question. productreview.com.au (AU) was not collected."
     },
     "competitorGap": {
       "score": 3,
-      "reason": "I searched 'Breville Smart Grinder Pro stopped grinding motor not turning repair or replace': iFixit's BCG800XL troubleshooting wiki covers worn impellers, stripped drive gears after a stone, and the fact that Breville doesn't sell parts, while RoastyCoffee covers hopper lock and clogs; nobody gives a repair-or-replace rule."
+      "reason": "iFixit's 'Breville BCG800XL Smart Grinder Troubleshooting' (opened) diagnoses worn impeller vs stripped drive gear vs motor spin-up and notes that Breville doesn't sell parts. It doesn't cover a silent motor or give a repair-or-replace rule, so there is a partial gap."
     },
     "valueAddWithoutExperience": {
       "score": 3,
-      "reason": "A symptom tree with a cost rule adds something, but iFixit already supplies most of the diagnosis branches."
+      "reason": "A symptom tree plus a cost rule is possible, but parts availability and repair prices are murky, which limits how sharp the rule can be."
     },
     "evidenceFeasibility": {
       "score": 3,
-      "reason": "The iFixit wiki I opened supports the impeller and gear branches, but it says Breville doesn't sell parts, so the 'cheap part' branch rests on third-party or 3D-printed parts and repair prices nobody publishes."
+      "reason": "The iFixit wiki is readable but is for the BCG800XL, and Breville's repair pricing and the Smart Grinder Pro manual's troubleshooting table weren't opened."
     },
     "commercialFit": {
       "score": 4,
-      "reason": "A real repair-or-replace decision with an honest keep path (clearing a jam, warranty), and replacement grinders are a natural fit for focus-machine owners."
+      "reason": "There is an honest choice between a DIY part, a paid repair and a replacement grinder."
     },
     "overlap": {
       "score": 4,
-      "reason": "It is distinct from smart-grinder-pro-too-coarse-at-finest-setting and the keep-or-upgrade card, with only light overlap on the replacement pointer to best-grinder-for-bambino."
+      "reason": "Distinct from the passed smart-grinder-pro-too-coarse guide, though it touches a keep-or-upgrade angle."
     }
   }
 }

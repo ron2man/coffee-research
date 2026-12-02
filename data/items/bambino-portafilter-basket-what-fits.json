@@ -3,13 +3,14 @@
   "id": "bambino-portafilter-basket-what-fits",
   "type": "new-post",
   "niche": "coffee",
-  "status": "idea",
+  "status": "rejected",
   "attempts": 0,
   "revisions": 0,
   "createdAt": "2026-11-29T03:08:37.208Z",
-  "updatedAt": "2026-12-01T06:46:31.604Z",
+  "updatedAt": "2026-12-02T05:08:27.196Z",
   "artifacts": {
-    "idea": "data/ideas/bambino-portafilter-basket-what-fits.json"
+    "idea": "data/ideas/bambino-portafilter-basket-what-fits.json",
+    "idea-judge": "data/idea-scores/bambino-portafilter-basket-what-fits.json"
   },
   "history": [
     {
@@ -32,6 +33,13 @@
       "to": "idea",
       "by": "human:claude (for ron)",
       "reason": "Re-score: the judge now sees what the demand collector read (YouTube comments, search excerpts). It was rejected because the video pages showed no comments."
+    },
+    {
+      "at": "2026-12-02T05:08:27.196Z",
+      "from": "idea",
+      "to": "rejected",
+      "by": "idea-judge",
+      "reason": "The demand is mostly 'link please' requests, and completehomebarista's 'Best Portafilter for Breville Bambino: 54mm Bottomless Guide' plus retailer fit pages already answer the fit question. Its 'does bottomless help' angle is covered by the advanced pressurized-basket card."
     }
   ]
 }

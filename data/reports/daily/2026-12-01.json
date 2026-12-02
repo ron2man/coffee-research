@@ -1,0 +1,182 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-01",
+  "ticks": 24,
+  "agents": {
+    "tuner": {
+      "runs": 3,
+      "failed": 0,
+      "minutes": 1.8,
+      "costUsd": 0.66
+    },
+    "idea": {
+      "runs": 1,
+      "failed": 0,
+      "minutes": 2.2,
+      "costUsd": 1.12
+    },
+    "idea-judge": {
+      "runs": 1,
+      "failed": 0,
+      "minutes": 0.7,
+      "costUsd": 0.58
+    },
+    "critic": {
+      "runs": 2,
+      "failed": 0,
+      "minutes": 2.1,
+      "costUsd": 0.71
+    },
+    "toolsmith": {
+      "runs": 3,
+      "failed": 1,
+      "minutes": 1.5,
+      "costUsd": 0.95
+    },
+    "writer": {
+      "runs": 1,
+      "failed": 0,
+      "minutes": 1.9,
+      "costUsd": 1.19
+    }
+  },
+  "failures": [
+    {
+      "at": "2026-12-01T10:06:21.013Z",
+      "workflow": "agent:toolsmith",
+      "agent": "toolsmith",
+      "itemId": "bambino-plus-ageing-steam-failing-repair-or-replace",
+      "error": "tool bambino-plus-auto-steam-repair-or-replace: names \"Breville\", bambino-plus's brand in only some markets (\"…owner job. Stop using it, as Breville says, and ask support or an a…\"); say \"the manufacturer\""
+    }
+  ],
+  "runnerUnavailable": 0,
+  "transitions": [
+    {
+      "itemId": null,
+      "from": "12dd6e1b9535c278190e64688168ca44be0a7768",
+      "to": "a6623643fdbfce05753b48a46391f7541fafb883",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": null,
+      "from": "a6623643fdbfce05753b48a46391f7541fafb883",
+      "to": "37e1abe8d13597cb0f7400f868e6307d3d292e55",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": null,
+      "from": "37e1abe8d13597cb0f7400f868e6307d3d292e55",
+      "to": "205288393ea65bbb706c43ed50e63b16e30837e5",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": "bambino-slow-start-steam-preinfusion-is-it-normal",
+      "from": null,
+      "to": "idea",
+      "by": "idea"
+    },
+    {
+      "itemId": "bambino-slow-start-steam-preinfusion-is-it-normal",
+      "from": "idea",
+      "to": "rejected",
+      "by": "idea-judge"
+    },
+    {
+      "itemId": null,
+      "from": "205288393ea65bbb706c43ed50e63b16e30837e5",
+      "to": "c5adcbbdc96a98f532ee2b9243a42cbcdf78717d",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": null,
+      "from": "c5adcbbdc96a98f532ee2b9243a42cbcdf78717d",
+      "to": "1263507b8edb3623feb8b6ec402ce8fd2192d2a3",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": null,
+      "from": "1263507b8edb3623feb8b6ec402ce8fd2192d2a3",
+      "to": "ed85380ab65111f8f1eb91b56794e4f0ae8d0a53",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": null,
+      "from": "ed85380ab65111f8f1eb91b56794e4f0ae8d0a53",
+      "to": "d89ae8866923becd342d4f1226db47acf3974e3d",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": null,
+      "from": "d89ae8866923becd342d4f1226db47acf3974e3d",
+      "to": "941e36ab6ed25e697bf23789859df09abad50fdd",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": null,
+      "from": "941e36ab6ed25e697bf23789859df09abad50fdd",
+      "to": "e51acb8b262bbd89f61d8255f6b4dc4b621dae00",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": null,
+      "from": "e51acb8b262bbd89f61d8255f6b4dc4b621dae00",
+      "to": "de2412332401bfdf4221badc2d0c4e1715da18b6",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": null,
+      "from": "de2412332401bfdf4221badc2d0c4e1715da18b6",
+      "to": "d6dbda5c2ff2b111032796bbaa733b90e555e75f",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": null,
+      "from": "d6dbda5c2ff2b111032796bbaa733b90e555e75f",
+      "to": "d9f0346e774e2705073175e07edea5b54ae06842",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": null,
+      "from": "d9f0346e774e2705073175e07edea5b54ae06842",
+      "to": "9136198f305e1628a736da9f2f3bf45574a246fe",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": null,
+      "from": "9136198f305e1628a736da9f2f3bf45574a246fe",
+      "to": "19ac843de077a6fe64bc86278595dc2b86b0b9e3",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": null,
+      "from": "19ac843de077a6fe64bc86278595dc2b86b0b9e3",
+      "to": "ec60b9a2b9a3f002cd42671dbf9a81e659e61966",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": null,
+      "from": "ec60b9a2b9a3f002cd42671dbf9a81e659e61966",
+      "to": "3e0cb5803d6e9249824fc1225977591452502a56",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": null,
+      "from": "3e0cb5803d6e9249824fc1225977591452502a56",
+      "to": "700aba3acea821af8db103c66e18ec46df905218",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": null,
+      "from": "700aba3acea821af8db103c66e18ec46df905218",
+      "to": "066ef235672180c798bd5b2a6d3d539f68289208",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": "smart-grinder-pro-too-coarse-at-finest-setting",
+      "from": "briefed",
+      "to": "drafted",
+      "by": "writer"
+    }
+  ],
+  "focus": []
+}

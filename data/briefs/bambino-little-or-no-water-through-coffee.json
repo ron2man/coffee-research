@@ -1,0 +1,118 @@
+{
+  "thesis": "When a Bambino or Bambino Plus only drips, test it empty before you blame it. Most of the time the cause is the coffee, a held button or a blocked basket. Only when water won't flow from an empty group head is it a warranty call, and that's not a reason to buy a new machine.",
+  "reader": "An owner of a Breville/Sage Bambino or Bambino Plus whose shots now drip or don't come through at all. Some have had the machine about two years and flow slowed down. Others are new owners who get a few drops with coffee in the basket. Many have already descaled or done a factory reset and are wondering if the machine is finished.",
+  "readerDecision": "Whether to change grind, dose, tamp or basket; clear a blockage themselves; send the machine in under warranty or to support; or replace it.",
+  "whatCompetitorsMiss": [
+    "No competitor gives one test order that covers both outlets and both machines: empty group head, hot water through the wand, empty basket, then loaded basket. Each result points to a single next step.",
+    "None explains that holding 1 CUP or 2 CUP runs pre-infusion for as long as it's held. An owner who holds the button for 30 seconds is watching pre-infusion, not a shot, and calls it 'two drips'.",
+    "completehomebarista doesn't say that the factory reset only resets shot volumes. That leaves owners who reset hoping to fix flow with nothing to go on.",
+    "None uses Breville's flow-timing rule as a test: flow should start after 8–12 seconds, and drips with no flow after 12 seconds means the grind is too fine.",
+    "None notes that the two machines have different tamp targets (Bambino 15–20 kg, Bambino Plus 10–15 kg). None says that the dual-wall basket is Breville's choice for pre-ground coffee and beans more than 30 days past roast.",
+    "None gives a warranty-first rule for 'slow flow that survives descaling and clean empty-basket tests'. The UK guarantee is 2 years, and Breville US sends owners to parts or authorised servicers after warranty. None says plainly that you don't buy anything until support has answered.",
+    "coffeemachinehelp names internal valves and pump overheating without sources. We say plainly that no manufacturer source tells owners how to tell internal faults apart, so we don't guess."
+  ],
+  "ourContribution": "diagnosis",
+  "contributionDetail": "A four-test diagnosis, built as a troubleshooter. Test 1 runs a 1 CUP shot with no portafilter, tank filled above MIN and locked in. Test 2 runs hot water through the steam wand: the HOT WATER button on the Bambino, or lift the wand and press 1 CUP + MILK FOAM on the Plus. Test 3 runs a shot through the clean, empty basket in the portafilter. Test 4 is a normal shot, pressing the button and letting go, timing when flow starts.\n\nBranches:\n(a) Nothing from either outlet. With a loud pump, it's an empty or unseated tank, or, per the UK booklets, a water filter fitted without its 5-minute soak. Fill, reseat or soak, and retest. With silence or a machine that stops working, it may be the thermal cutout: unplug, let it cool 30–60 minutes, retest. If it still doesn't work, go to warranty or support.\n(b) The wand works but the empty group head is weak or slow. Wipe the shower screen and group head interior (Breville's tutorial makes this a daily job for the Plus). Run the descale cycle if it's due, without removing or draining the tank mid-cycle. Retest. If it's still weak, go to warranty or support.\n(c) The empty group head flows but the empty basket doesn't. Clear the basket hole(s) with the pin on the cleaning tool, rinse, retest.\n(d) The empty basket flows but coffee only drips. This is the coffee. First ask whether you held the button: holding it runs pre-infusion until you let go. Then make one change at a time: grind slightly coarser (flow should start at 8–12 seconds), dose within 16–19 g for the double basket, tamp 15–20 kg on the Bambino or 10–15 kg on the Plus. Use the dual-wall basket for pre-ground coffee or older beans.\n\nThe ending rule: if (a) or (b) persists after these steps, buy nothing. Contact Breville/Sage under warranty (UK: 2 years from purchase; US: check the length on breville.com) or ask about an authorised servicer. Only compare a repair quote with a replacement once support has answered.",
+  "mustInclude": [
+    "The recommendation in the first paragraph: run the empty-machine tests before you descale again, reset or shop. Most drips are coffee-side or a blocked basket, and a machine that won't flow empty goes to warranty or support, not the bin.",
+    "The four tests in order (empty group head, hot water through the wand, empty basket, normal shot), with the exact button steps for each machine for hot water: HOT WATER on the Bambino; wand lifted with 1 CUP + MILK FOAM on the Plus.",
+    "The button-hold trap: holding 1 CUP/2 CUP keeps the machine in pre-infusion until you let go, so a 30-second hold with a few drips isn't a failed shot.",
+    "The factory reset only resets shot volumes. It can't fix flow, so don't count it as a fix you've tried.",
+    "Breville's timing rule as a test the reader runs on what they own: flow should start in 8–12 seconds. Drips with no flow after 12 seconds means grind coarser.",
+    "A per-machine difference, stated plainly: the tamp target is 15–20 kg on the Bambino and 10–15 kg on the Bambino Plus. Same baskets (8–11 g single, 16–19 g double).",
+    "The dual-wall basket is Breville's recommendation for pre-ground coffee and beans more than 30 days from roast; the single-wall basket is for fresh beans.",
+    "Clearing the basket hole(s) with the pin on the supplied cleaning tool. Wiping the shower screen and group head interior with a damp cloth. Running water through the empty basket from time to time.",
+    "Scale reduces brewing flow, so descale when it's due. Never remove or empty the tank during the cycle.",
+    "Loud pump with no water: empty or low tank. In UK booklets, also a water filter fitted without its 5-minute soak. Write this so it holds in every market: 'if you fitted a new water filter, soak it 5 minutes first'.",
+    "Thermal cutout: if the machine stops working, switch it off, unplug it and let it cool 30–60 minutes. If it keeps happening, contact support.",
+    "Warranty-first ending as the 'smallest sensible step': the UK guarantee is 2 years from purchase. In the US, tell the reader to check the length on Breville's site, and never state a US length. After warranty, Breville US points to replacement parts or authorised servicers. Get support's answer before you price a new machine.",
+    "A plain statement that we can't tell owners which internal part has failed. Persistent weak flow from an empty group head after cleaning and descaling goes to support.",
+    "A 'When I'd choose differently' section. If the machine is long out of warranty, support's quote is high and the reader also wants features the Bambino lacks, replacing it is reasonable. Name no specific replacement model and no price.",
+    "A 'Keep yours' path throughout: most readers fix this with a coarser grind, a lighter tamp, a cleared basket or a wiped screen.",
+    "Product names via {{product:sage-bambino}} and {{product:bambino-plus}} (Breville in the US, Sage in the UK). No market-specific prices or retailers.",
+    "Links: there is no published Bambino guide to link yet. Link the Bambino Plus auto-steam guide (slug bambino-plus-auto-steam-failing-fix-or-replace) only if it's in existingContent as published at write time. Don't link the Barista Express/Pro guides; they're about different machines.",
+    "Sources (the Breville M26/Y25 US and Sage G21/K25 UK booklets, the Breville tutorial, the AU owner thread) go in the collapsed 'How this guide was put together' section."
+  ],
+  "leaveOut": [
+    "Shower-screen removal or unscrewing. It isn't documented for these machines, so don't tell owners to do it.",
+    "Naming a pump, thermojet, solenoid or valve failure as the cause, or telling owners how to tell them apart. Unsupported.",
+    "Backflushing advice from Breville's generic blog. It isn't in the Bambino manuals.",
+    "Any US warranty length, and any repair cost or out-of-warranty discount (the AU anecdotes are single-market).",
+    "Spec tables, the machines' history, general espresso theory beyond the flow-timing rule.",
+    "Claims that repeated stalled shots damage the pump. Unsourced.",
+    "Any 'we tested' language.",
+    "Specific replacement machine recommendations or prices.",
+    "Breville's unavailable support articles. Don't quote their search snippets as fact."
+  ],
+  "assets": [
+    "bambino-no-flow-troubleshooter"
+  ],
+  "offerTouchpoints": [
+    {
+      "role": "dont-buy",
+      "productId": "sage-bambino"
+    },
+    {
+      "role": "dont-buy",
+      "productId": "bambino-plus"
+    }
+  ],
+  "claimIds": [
+    "sage-bambino/us-no-flow-causes",
+    "sage-bambino/us-drips-causes",
+    "sage-bambino/gb-no-flow-and-drips",
+    "sage-bambino/us-flow-timing",
+    "sage-bambino/us-dose-and-tamp",
+    "sage-bambino/us-manual-preinfusion",
+    "sage-bambino/us-factory-reset-volumes-only",
+    "sage-bambino/us-hot-water-via-wand",
+    "sage-bambino/us-basket-and-shower-screen-cleaning",
+    "sage-bambino/us-scale-reduces-flow",
+    "sage-bambino/us-loud-pump-no-water",
+    "sage-bambino/gb-loud-pump-filter-soak",
+    "sage-bambino/us-thermal-cutout",
+    "sage-bambino/gb-guarantee-two-years",
+    "sage-bambino/us-basket-use",
+    "sage-bambino/us-grind-flow",
+    "bambino-plus/us-no-flow-and-drips-causes",
+    "bambino-plus/gb-no-flow-and-drips",
+    "bambino-plus/us-flow-timing",
+    "bambino-plus/us-dose-tamp-basket-use",
+    "bambino-plus/us-manual-preinfusion",
+    "bambino-plus/us-factory-reset-volumes-only",
+    "bambino-plus/us-hot-water-via-wand",
+    "bambino-plus/us-basket-and-shower-screen-cleaning",
+    "bambino-plus/shower-screen-daily-tutorial",
+    "bambino-plus/us-scale-reduces-flow",
+    "bambino-plus/us-loud-pump-no-water",
+    "bambino-plus/gb-loud-pump-filter-soak",
+    "bambino-plus/us-thermal-cutout",
+    "bambino-plus/gb-guarantee-two-years",
+    "bambino-plus/owner-empty-group-flow-check-au",
+    "bambino-plus/us-after-warranty-route",
+    "bambino-plus/us-malfunction-support",
+    "bambino-plus/us-descale-setup",
+    "bambino-plus/us-descale-rinse-and-finish"
+  ],
+  "competitorsReviewed": [
+    {
+      "url": "https://completehomebarista.com/guides/breville-bambino-plus-problems/",
+      "summary": "Bambino Plus only. Starts with the right split: test flow without the portafilter, then check basket, dose and a small grind change. After that it sends the reader to the manual's checks and 'contact Breville support'. It misses the pre-infusion button hold, the volumes-only factory reset, the wand hot-water test, the tamp figures, shower-screen cleaning, the original Bambino, and any clear warranty-first rule beyond 'compare a written repair quote'."
+    },
+    {
+      "url": "https://coffeemachinehelp.com/breville-bambino-plus-not-pumping-water/",
+      "summary": "The closest competitor. A good branching order (empty group head, wand, empty basket, loaded basket), with a wipe-the-screen step, and it notes that the factory reset only resets shot volumes. It covers only the BES500 and leaves out the original Bambino. It misses the pre-infusion hold trap and the 8–12 second timing test. It gives no tamp figures (and so not the Bambino vs Plus difference) and doesn't mention warranty. It points to an unsourced internal-valve diagnosis. It's anonymous and has affiliate links."
+    },
+    {
+      "url": "https://www.breville.com/us/en/blog/coffee-and-espresso/espresso-machine-problems.html",
+      "summary": "Breville's generic espresso-problems blog. For weak or no flow it says to descale or run a backflush. It's not specific to any model and has no test order. It doesn't cover coffee-side causes, the basket pin, the shower screen, the timing rule or warranty routing. Its backflush advice isn't in the Bambino manuals."
+    }
+  ],
+  "titleOptions": [
+    "Breville Bambino only drips? Test it empty before you blame it",
+    "Breville Bambino Plus barely trickles? Four tests, in this order",
+    "Little or no water through your Breville Bambino? Start here"
+  ],
+  "slug": "bambino-little-or-no-water-through-coffee",
+  "metaDescription": "Bambino or Bambino Plus only drips? Four quick tests show whether it's your grind, a blocked basket, scale, or a warranty call, before you buy anything."
+}

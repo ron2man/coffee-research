@@ -2,27 +2,27 @@
   "scores": {
     "demandEvidence": {
       "score": 2,
-      "reason": "Verified: coffeesnobs.com.au thread 967932 (2023-10-30, AU market), where the poster wants a twin-spout upgrade that fits ('I don't want a bottomless') and replies name Pesado and Matow 54mm handles. The two YouTube signals (Lrjy6bFsQ18, 2026-05-13; QphuZdvKdvo, 2025-02-20) redirected to a Google captcha and couldn't be read, so no verified signal is recent or US."
+      "reason": "Verified in collected text: Lrjy6bFsQ18 (2026-05-13, where to get a bottomless, reviews all over the place) and QphuZdvKdvo (2025-02-20, 'Link for the bottomless portafilter?'). These are product-link requests, not fit questions, and the LzdKRIaCXpY comment (2025-09-20) is off-question. All on YouTube."
     },
     "competitorGap": {
       "score": 2,
-      "reason": "The search for 'Bambino bottomless portafilter which fits 54mm' returned completehomebarista.com's Bambino bottomless guide. It covers lug geometry, says bottomless doesn't promise better flavour and covers keeping a spouted handle. Crema, ECS and Pullman listings name the Bambino and Bambino Plus outright. What's missing is 18g/20g basket-depth figures and hybrid handles."
+      "reason": "Searching 'bottomless portafilter fits Breville Bambino 54mm which basket' returns completehomebarista's Bambino bottomless guide, Seattle Coffee Gear 54mm basket pages and Whole Latte Love fit listings, which answer the fit question well."
     },
     "valueAddWithoutExperience": {
       "score": 3,
-      "reason": "A fit-plus-decision rule (mount, basket depth versus dose, puck prep before buying a handle) can be built from specs, but it mostly restates what the ranking guide already says."
+      "reason": "A basket depth vs dose check adds a little, and the 'puck prep first' rule is already common advice."
     },
     "evidenceFeasibility": {
       "score": 3,
-      "reason": "The retailer compatibility lists (Crema, ECS, Pullman) are readable in search results, but I opened no Breville source on basket depth or dose. Breville manuals are unreadable PDFs here, so the cap is 3."
+      "reason": "Retailer fit listings are available, but basket depth specs per model weren't opened."
     },
     "commercialFit": {
       "score": 4,
-      "reason": "It's an honest choice between buying a portafilter or basket and keeping the stock handle while spending on WDT and a levelling tamper."
+      "reason": "There is a real buy-or-keep choice for portafilters, baskets and puck-prep tools."
     },
     "overlap": {
-      "score": 4,
-      "reason": "It's a different question from the archived best-grinder-for-bambino draft. The only overlap is the shared Bambino puck-prep advice."
+      "score": 2,
+      "reason": "It largely overlaps the advanced pressurized-basket card, which covers whether going bottomless helps on this machine."
     }
   }
 }
