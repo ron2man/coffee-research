@@ -1,0 +1,45 @@
+{
+  "scores": {
+    "readerValueVsCompetitors": {
+      "score": 5,
+      "reason": "Each test result leads to one next step ('The group head flows, but the empty basket doesn't. The basket is blocked'). It covers both the Bambino and the Plus, with different tamp targets for each ('15–20 kg ... a lighter 10–15 kg'). It names the button-hold trap and the 8–12 second timing test. completehomebarista covers the Plus only and hands off to 'the manual's checks'. The manualslib results are just the raw troubleshooting table."
+    },
+    "distinctivenessVoice": {
+      "score": 4,
+      "reason": "It commits in the first paragraph ('run your machine empty ... That's a call to the manufacturer's support, not a reason to bin the machine') and has plain, human lines like 'The machine is fine. The coffee is choking it.' The results section sticks to one bold-lead pattern, but that suits a diagnosis."
+    },
+    "honestyAboutLimits": {
+      "score": 5,
+      "reason": "It says once, plainly, 'We can't tell you which part', and explains why. It doesn't say 'We did not test these machines'. Unavailable support articles and unreadable forums are disclosed in the sources section, with no hedging chains in the body."
+    },
+    "evidenceIntegrity": {
+      "score": 5,
+      "reason": "Every statement matches a claim: reset-volumes-only, scale reducing flow, the hot-water button steps, thermal cutout, timing, dose and tamp, basket use, the filter soak (scoped to 'one edition'), and the after-warranty route. It names no pump or thermojet and gives no US warranty length, as the brief required."
+    },
+    "topicFit": {
+      "score": 5,
+      "reason": "It follows the brief's thesis exactly: test it empty, the cause is usually coffee, a held button or the basket, and a machine that won't flow empty is a warranty call. It covers every mustInclude item and respects the leaveOut list (no screen removal, no backflush, no replacement models)."
+    }
+  },
+  "wouldForward": true,
+  "competitorComparison": [
+    {
+      "url": "https://completehomebarista.com/guides/breville-bambino-plus-problems/",
+      "weGiveThatTheyDont": "Covers the original Bambino too, with its different tamp target. Adds the button-hold pre-infusion trap, the volumes-only factory reset, the 8–12 second flow test, the hot-water-through-the-wand test as a second outlet, and a warranty-first ending instead of 'contact support'."
+    },
+    {
+      "url": "https://www.manualslib.de/manual/429248/Sage-The-Bambino-Plus-Ses500.html?page=17",
+      "weGiveThatTheyDont": "The manual page is a bare cause/fix table. We turn it into an ordered test sequence across both machines, add the pre-infusion and reset traps from elsewhere in the manuals, and say what to do when every listed fix fails."
+    },
+    {
+      "url": "https://baristalife.co/blogs/blog/breville-bambino-not-pumping-water",
+      "weGiveThatTheyDont": "The page now returns 404. From its snippet, it says airlock and priming is the main cause with no source. We stay on manual-backed causes, separate coffee-side choking from machine faults, and route persistent faults to warranty."
+    }
+  ],
+  "blockingActions": [],
+  "optionalImprovements": [
+    "A ranking result calls priming through the wand the fix for an airlock. Test 2 (hot water through the wand) already does that. One sentence noting that running the wand also re-primes the pump would answer readers who arrive with that idea, as long as a manual claim supports it; otherwise leave it out.",
+    "The results section opens every branch with the same bold-lead pattern. Varying one or two openings would read less like a template.",
+    "Consider linking {{guide:bambino-plus-auto-steam-failing-fix-or-replace|...}} for Bambino Plus owners whose wand also misbehaves, now that it is published."
+  ]
+}

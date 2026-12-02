@@ -3,11 +3,11 @@
   "id": "smart-grinder-pro-too-coarse-at-finest-setting",
   "type": "new-post",
   "niche": "coffee",
-  "status": "passed",
+  "status": "published",
   "attempts": 0,
   "revisions": 0,
   "createdAt": "2026-11-28T20:34:50.096Z",
-  "updatedAt": "2026-12-02T00:06:22.171Z",
+  "updatedAt": "2026-12-02T10:05:51.520Z",
   "artifacts": {
     "idea": "data/ideas/smart-grinder-pro-too-coarse-at-finest-setting.json",
     "idea-judge": "data/idea-scores/smart-grinder-pro-too-coarse-at-finest-setting.json",
@@ -73,6 +73,13 @@
       "to": "passed",
       "by": "post-judge",
       "reason": "This draft settles the owner's decision (fix, re-burr or replace) better than anything ranking for the query. It gives an ordered, free diagnosis with a stopping point, a wear rule, a keep-yours ending and the smallest sensible upgrade. The ranking pages are a review and scattered forum threads. Every factual statement maps to a supported claim. The disputed default and the unknowns about burr wear and burr contact are stated once, plainly. The text reads the same in every market, and the offers match the advice. There are no automated blockers."
+    },
+    {
+      "at": "2026-12-02T10:05:51.520Z",
+      "from": "passed",
+      "to": "published",
+      "by": "scheduler",
+      "reason": "content/published/smart-grinder-pro-too-coarse-at-finest-setting.md is on main"
     }
   ]
 }

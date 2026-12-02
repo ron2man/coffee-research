@@ -3,11 +3,11 @@
   "id": "bambino-plus-ageing-steam-failing-repair-or-replace",
   "type": "new-post",
   "niche": "coffee",
-  "status": "passed",
+  "status": "published",
   "attempts": 0,
   "revisions": 0,
   "createdAt": "2026-11-29T20:11:50.641Z",
-  "updatedAt": "2026-12-02T02:06:19.851Z",
+  "updatedAt": "2026-12-02T10:05:51.517Z",
   "artifacts": {
     "idea": "data/ideas/bambino-plus-ageing-steam-failing-repair-or-replace.json",
     "idea-judge": "data/idea-scores/bambino-plus-ageing-steam-failing-repair-or-replace.json",
@@ -73,6 +73,13 @@
       "to": "passed",
       "by": "post-judge",
       "reason": "The draft beats the top results on the reader's actual decision. It runs the free fixes in the manual's order, then uses one hand-steaming test to sort the reader into keep, repair-quote or replace, and it ends on the smallest sensible step: a service quote, and the plain Bambino only if auto-milk was never used. The evidence is clearly attributed, the Australian owner reports are given limited weight, and the unknowns (part prices, any out-of-warranty policy) are stated once. Products are named with tokens and the body has no prices or retailers. The offer matches the advice. Automated checks are clean."
+    },
+    {
+      "at": "2026-12-02T10:05:51.517Z",
+      "from": "passed",
+      "to": "published",
+      "by": "scheduler",
+      "reason": "content/published/bambino-plus-auto-steam-failing-fix-or-replace.md is on main"
     }
   ]
 }

@@ -3,18 +3,19 @@
   "id": "bambino-little-or-no-water-through-coffee",
   "type": "new-post",
   "niche": "coffee",
-  "status": "drafted",
+  "status": "passed",
   "attempts": 0,
   "revisions": 0,
   "createdAt": "2026-11-30T04:09:15.161Z",
-  "updatedAt": "2026-12-02T09:07:09.934Z",
+  "updatedAt": "2026-12-02T10:06:26.732Z",
   "artifacts": {
     "idea": "data/ideas/bambino-little-or-no-water-through-coffee.json",
     "idea-judge": "data/idea-scores/bambino-little-or-no-water-through-coffee.json",
     "research": "data/research/bambino-little-or-no-water-through-coffee.json",
     "angle": "data/briefs/bambino-little-or-no-water-through-coffee.json",
     "toolsmith": "data/tools/bambino-little-or-no-water-through-coffee.json",
-    "writer": "content/drafts/bambino-little-or-no-water-through-coffee.json"
+    "writer": "content/drafts/bambino-little-or-no-water-through-coffee.json",
+    "post-judge": "data/reviews/bambino-little-or-no-water-through-coffee.json"
   },
   "history": [
     {
@@ -65,6 +66,13 @@
       "to": "drafted",
       "by": "writer",
       "reason": "First draft written from the brief and the two machine cards (sage-bambino, bambino-plus). I read both cards and used only supported claims. Unknown claims stay in the prose as unknowns and carry no claim IDs: shower-screen removal, internal flow faults, and the warranty length for one edition. Market-specific content is scoped by manual edition. The two-year guarantee, the filter-soak cause and the after-warranty route are each described as \"one edition\" or \"the manufacturer's warranty page\". Regional documents are named only in the sources section. offerIds is empty because the brief's touchpoints are both dont-buy (the reader's own machine). No guide link: no Bambino guide is published yet, and the auto-steam guide isn't in existingContent. No inline links. The tool bambino-no-flow-troubleshooter is placed after the four tests."
+    },
+    {
+      "at": "2026-12-02T10:06:26.732Z",
+      "from": "drafted",
+      "to": "passed",
+      "by": "post-judge",
+      "reason": "The draft settles the reader's question better than anything ranking for it. It runs four tests in a fixed order, covers both machines, and gives each result one next step. It also catches two traps no competitor mentions: holding the button keeps the machine in pre-infusion, and the factory reset only resets shot volumes. The ending is complete and buys nothing: warranty or support comes before any new machine. Every factual statement maps to a manual claim. Product names use tokens, and the regional guarantee is scoped as \"one edition\". There are no blocking checks."
     }
   ]
 }
