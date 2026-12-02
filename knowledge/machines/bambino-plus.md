@@ -1,6 +1,6 @@
 # Bambino Plus
 
-Covers the Breville US brushed stainless steel SKU and the Sage UK SKU. Steam and auto-milk diagnosis claims come from the US Y25 and UK K25 booklets. Owner reports on deeper faults are from Australia and are labelled as such.
+Covers the Breville US brushed stainless steel SKU and the Sage UK SKU. Steam, auto-milk and no-flow diagnosis claims come from the US Y25 and UK K25 booklets. Owner reports on deeper faults are from Australia and are labelled as such.
 
 ```json
 {
@@ -8,7 +8,7 @@ Covers the Breville US brushed stainless steel SKU and the Sage UK SKU. Steam an
   "id": "bambino-plus",
   "name": "Bambino Plus",
   "category": "machines",
-  "updatedAt": "2026-11-29",
+  "updatedAt": "2026-12-02",
   "variants": [
     {
       "id": "bes500bss1bus1",
@@ -119,6 +119,30 @@ Covers the Breville US brushed stainless steel SKU and the Sage UK SKU. Steam an
       "url": "https://www.home-barista.com/repairs/breville-bambino-plus-auto-steaming-failure-t99079.html",
       "type": "owner-report",
       "accessedAt": "2026-11-29"
+    },
+    {
+      "id": "breville-us-bambino-plus-shower-screen-tutorial",
+      "url": "https://breville.com/inspiration/en-us/tutorials/the-bambino-plus/cleaning-guides/how-to-clean-the-shower-screen",
+      "type": "manufacturer",
+      "accessedAt": "2026-12-02"
+    },
+    {
+      "id": "ozbargain-634216",
+      "url": "https://www.ozbargain.com.au/node/634216",
+      "type": "owner-report",
+      "accessedAt": "2026-12-02"
+    },
+    {
+      "id": "breville-us-support-no-flow-article",
+      "url": "https://www.breville.com/en-us/support/article/ka0QU000002ZkrdYAC",
+      "type": "manufacturer",
+      "accessedAt": "2026-12-02"
+    },
+    {
+      "id": "cfuk-bambino-plus-water-not-going-through",
+      "url": "https://www.coffeeforums.co.uk/threads/sage-bambino-plus-water-not-going-through.66834/",
+      "type": "owner-report",
+      "accessedAt": "2026-12-02"
     }
   ],
   "claims": [
@@ -567,6 +591,221 @@ Covers the Breville US brushed stainless steel SKU and the Sage UK SKU. Steam an
         }
       ],
       "note": "Single-market anecdote (AU). Not evidence of policy in the US or UK; see us-out-of-warranty-offer-unknown."
+    },
+    {
+      "id": "us-no-flow-and-drips-causes",
+      "variantId": "bes500bss1bus1",
+      "statement": "For 'Water does not flow from the group head. No hot water.', the Y25 table lists four causes. The tank may be empty or not fully inserted and locked. The machine may need descaling. Or the coffee may be ground too finely, overdosed or over-tamped, or the basket may be blocked. For 'Espresso only drips from the portafilter spouts or not at all', the fixes are a slightly coarser grind, a lower dose (trimmed with the Razor tool), a 22–33 lb (10–15 kg) tamp, a filled and locked tank, the cleaning-tool pin to unblock the basket hole(s), and a descale cycle.",
+      "status": "supported",
+      "verifiedAt": "2026-12-02",
+      "evidence": [
+        {
+          "sourceId": "breville-us-manual",
+          "locator": "English p. 20, Troubleshooting — Water does not flow from the group head; Espresso only drips from the portafilter spouts or not at all"
+        }
+      ],
+      "note": "The Bambino Plus booklet says 'Perform descale cycle'; the Bambino booklet says 'clean & descale'."
+    },
+    {
+      "id": "gb-no-flow-and-drips",
+      "variantId": "ses500bss4guk1",
+      "statement": "The UK K25 booklet gives the same no-flow and 'only drips' causes and fixes, including a 10–15 kg tamp, the cleaning-tool pin for a blocked basket, and a descale cycle.",
+      "status": "supported",
+      "verifiedAt": "2026-12-02",
+      "evidence": [
+        {
+          "sourceId": "sage-gb-manual-k25",
+          "locator": "p. 19, Troubleshooting"
+        }
+      ]
+    },
+    {
+      "id": "us-flow-timing",
+      "variantId": "bes500bss1bus1",
+      "statement": "As a guide, espresso should start to flow after 8–12 seconds. If it starts to drip but doesn't flow after 12 seconds, the grind is too fine. The extraction chart lists 'Flow drips or not at all' under over-extraction, and the fix is a coarser grind, a dose controlled with the Razor, and a 10–15 kg tamp. A grind that looks like powder and feels like flour stops water flowing through the coffee even under pressure.",
+      "status": "supported",
+      "verifiedAt": "2026-12-02",
+      "evidence": [
+        {
+          "sourceId": "breville-us-manual",
+          "locator": "English p. 12, Extracting Espresso"
+        },
+        {
+          "sourceId": "breville-us-manual",
+          "locator": "English p. 16, Extraction Tips — Over Extraction"
+        },
+        {
+          "sourceId": "breville-us-manual",
+          "locator": "English p. 11, The Grind"
+        }
+      ]
+    },
+    {
+      "id": "us-dose-tamp-basket-use",
+      "variantId": "bes500bss1bus1",
+      "statement": "The baskets are designed for 8–11 g (1 cup) and 16–19 g (2 cup). Breville says to tamp at about 22–33 lb (10–15 kg). Use single-wall baskets for fresh whole beans roasted less than 30 days ago, and dual-wall baskets for pre-ground coffee and beans past 30 days from roast. Dual-wall baskets 'regulate the pressure' regardless of grind, dose, tamp or freshness.",
+      "status": "supported",
+      "verifiedAt": "2026-12-02",
+      "evidence": [
+        {
+          "sourceId": "breville-us-manual",
+          "locator": "English p. 11, Filter Baskets; Coffee Dose and Tamping"
+        }
+      ],
+      "note": "The Bambino (BES450) manual gives 15–20 kg for the same baskets. The two machines' booklets differ on tamp pressure."
+    },
+    {
+      "id": "us-manual-preinfusion",
+      "variantId": "bes500bss1bus1",
+      "statement": "Pressing and holding the 1 CUP or 2 CUP button runs pre-infusion for as long as it is held. Releasing it starts the extraction, and pressing the flashing button again stops it.",
+      "status": "supported",
+      "verifiedAt": "2026-12-02",
+      "evidence": [
+        {
+          "sourceId": "breville-us-manual",
+          "locator": "English p. 13, Manual Pre-Infusion and Shot Volume"
+        }
+      ]
+    },
+    {
+      "id": "us-factory-reset-volumes-only",
+      "variantId": "bes500bss1bus1",
+      "statement": "The booklet's factory reset is titled 'Reset Factory Espresso Volume Settings'. Switch off with 1 CUP + STEAM for 5 seconds, hold 1 CUP + 2 CUP for 5 seconds, then press 1 CUP or 2 CUP. The lights flash 3 times to show the volumes have been reset. No other effect is described.",
+      "status": "supported",
+      "verifiedAt": "2026-12-02",
+      "evidence": [
+        {
+          "sourceId": "breville-us-manual",
+          "locator": "English p. 19, Reset Factory Espresso Volume Settings"
+        }
+      ]
+    },
+    {
+      "id": "us-hot-water-via-wand",
+      "variantId": "bes500bss1bus1",
+      "statement": "Hot water comes through the steam wand. In ready mode, position the tip over the drip tray, lift the wand and press 1 CUP and MILK FOAM. Press 1 CUP to stop.",
+      "status": "supported",
+      "verifiedAt": "2026-12-02",
+      "evidence": [
+        {
+          "sourceId": "breville-us-manual",
+          "locator": "English p. 15, Hot Water Operation"
+        }
+      ]
+    },
+    {
+      "id": "us-basket-and-shower-screen-cleaning",
+      "variantId": "bes500bss1bus1",
+      "statement": "Breville says to rinse the baskets and portafilter under hot water right after use, and to use the steam wand cleaning tool to unblock basket holes. The group head interior and shower screen should be wiped with a damp cloth. From time to time, run hot water through with the basket and portafilter in place and no coffee.",
+      "status": "supported",
+      "verifiedAt": "2026-12-02",
+      "evidence": [
+        {
+          "sourceId": "breville-us-manual",
+          "locator": "English p. 19, Cleaning the Filter Baskets and Portafilter; Cleaning the Shower Screen"
+        },
+        {
+          "sourceId": "breville-us-manual",
+          "locator": "English p. 16, After Extraction — Rinse Filter Basket"
+        }
+      ],
+      "note": "No shower-screen removal steps are given in the booklet."
+    },
+    {
+      "id": "shower-screen-daily-tutorial",
+      "variantId": "bes500bss1bus1",
+      "statement": "Breville's US Bambino Plus tutorial says cleaning the shower screen is 'an important item to add to your daily maintenance routine'.",
+      "status": "supported",
+      "verifiedAt": "2026-12-02",
+      "evidence": [
+        {
+          "sourceId": "breville-us-bambino-plus-shower-screen-tutorial",
+          "locator": "Intro text — 'An important item to add to your daily maintenance routine is cleaning The Bambino® Plus shower screen.'"
+        }
+      ],
+      "note": "The page's steps are only in a video that wasn't read. It doesn't say whether the screen is removed."
+    },
+    {
+      "id": "us-scale-reduces-flow",
+      "variantId": "bes500bss1bus1",
+      "statement": "Breville warns that after regular use, hard water can cause mineral build-up in and on inner components, reducing brewing flow, brewing temperature, power and taste. The tank should never be removed or completely emptied during descaling.",
+      "status": "supported",
+      "verifiedAt": "2026-12-02",
+      "evidence": [
+        {
+          "sourceId": "breville-us-manual",
+          "locator": "English p. 17, Descaling and warning"
+        }
+      ]
+    },
+    {
+      "id": "us-loud-pump-no-water",
+      "variantId": "bes500bss1bus1",
+      "statement": "For 'Water doesn't come through (the machine makes loud noise)', the Y25 table lists one cause: the tank is empty or below MIN. The fix is to fill it.",
+      "status": "supported",
+      "verifiedAt": "2026-12-02",
+      "evidence": [
+        {
+          "sourceId": "breville-us-manual",
+          "locator": "English p. 20, Troubleshooting — Water doesn't come through"
+        }
+      ]
+    },
+    {
+      "id": "gb-loud-pump-filter-soak",
+      "variantId": "ses500bss4guk1",
+      "statement": "The UK K25 table adds a second cause for 'Water doesn't come through (the machine makes loud noise)': a water filter fitted without soaking. The fix is to soak it for 5 minutes before inserting it.",
+      "status": "supported",
+      "verifiedAt": "2026-12-02",
+      "evidence": [
+        {
+          "sourceId": "sage-gb-manual-k25",
+          "locator": "p. 19, Troubleshooting — Water doesn't come through"
+        }
+      ]
+    },
+    {
+      "id": "us-thermal-cutout",
+      "variantId": "bes500bss1bus1",
+      "statement": "If the machine is on but stops operating, the safety thermal cutout may have activated because the pump overheated. Switch off with 1 CUP + STEAM for 0.5 seconds, unplug, and let it cool for about 30–60 minutes. If the problem persists, call Breville Support.",
+      "status": "supported",
+      "verifiedAt": "2026-12-02",
+      "evidence": [
+        {
+          "sourceId": "breville-us-manual",
+          "locator": "English p. 22, Troubleshooting — Machine is on but ceases to operate"
+        }
+      ]
+    },
+    {
+      "id": "owner-empty-group-flow-check-au",
+      "statement": "An Australian Bambino Plus owner says they suspected clogging caused channeling and ran 'a lot of double shots without the portafilter to observe the water flow'. Another owner in the same thread advises: 'try cleaning out the shower screens. This is often overlooked.'",
+      "status": "supported",
+      "verifiedAt": "2026-12-02",
+      "evidence": [
+        {
+          "sourceId": "ozbargain-634216",
+          "locator": "boshek, 27/06/2021 12:02; whapkaplit, 29/06/2021 11:00"
+        }
+      ],
+      "note": "Owner practice in one AU thread, not a manufacturer procedure."
+    },
+    {
+      "id": "internal-flow-fault-unknown",
+      "statement": "No readable manufacturer source names an internal fault (pump, thermojet, valve or dislodged scale) as a cause of slow flow that persists after descaling, or gives owners a way to tell such faults apart.",
+      "status": "unknown",
+      "verifiedAt": "2026-12-02",
+      "evidence": [
+        {
+          "sourceId": "breville-us-support-no-flow-article",
+          "locator": "Page shows 'Article is unavailable' (2026-12-02)"
+        },
+        {
+          "sourceId": "cfuk-bambino-plus-water-not-going-through",
+          "locator": "Thread redirects to tollbit.coffeeforums.co.uk (unresolvable)"
+        }
+      ],
+      "note": "The Y25 table's last steps are 'descale' and, for the thermal cutout, 'call Breville Support'. Breville's support articles (en-us, en-au, en-ca) are unavailable. Coffee Forums UK threads ('water not going through', 'water filter blocks water flow') and Home-Barista threads (403) were seen only as search snippets. Those snippets mention a filter airlock, a leaking tank connection, a sensor line clogged with scale and a replaced thermocoil, all unverified. Send a persistent slow flow to warranty or support; don't diagnose a pump or thermojet."
     }
   ]
 }

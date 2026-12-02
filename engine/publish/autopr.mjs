@@ -25,6 +25,14 @@ function requests(root) {
 
 export const HOLD_LABEL = 'hold';
 const checksGreen = (rollup = []) => rollup.length > 0 && rollup.every((c) => ['SUCCESS', 'NEUTRAL', 'SKIPPED'].includes(c.conclusion ?? c.state));
+const RED = ['FAILURE', 'ERROR', 'TIMED_OUT', 'CANCELLED', 'STARTUP_FAILURE', 'ACTION_REQUIRED'];
+const checksRed = (rollup = []) => rollup.some((c) => RED.includes(c.conclusion || c.state));
+// A publishing branch is cut from main when the post passes. If main was red at that moment (a
+// site test a later commit fixes), the PR's checks stay red forever, because nothing re-runs them
+// and the PR never merges. So a red, unheld PR gets its branch brought up to date with main, at
+// most once per REFRESH_HOURS, which re-runs the checks against the fixed main. It only merges
+// main into the branch: the guide's own files are not touched.
+export const REFRESH_HOURS = 6;
 
 export function autoPullRequests(root, items, { gh = ghCli, now = new Date(), policy = {} } = {}) {
   const written = [];
@@ -70,6 +78,16 @@ export function autoPullRequests(root, items, { gh = ghCli, now = new Date(), po
         continue;
       }
       events.push(`merge failed for ${request.itemId}: ${merged.err.slice(0, 120)}`);
+    }
+    const lastRefresh = Date.parse(rest.branchRefreshedAt ?? '') || 0;
+    if (!held && checksRed(pr.statusCheckRollup) && now.getTime() - lastRefresh >= REFRESH_HOURS * 3_600_000) {
+      const refreshed = gh(root, ['pr', 'update-branch', String(pr.number)]);
+      // Recorded either way ("already up to date" is an error too), so a PR that is red for its
+      // own reasons is retried every REFRESH_HOURS, not every tick.
+      writeJsonAtomic(join(root, path), { ...rest, prUrl: pr.url, held: false, prOpenedAt: rest.prOpenedAt ?? pr.createdAt, branchRefreshedAt: now.toISOString() });
+      written.push(path);
+      if (refreshed.ok) events.push(`updated ${request.itemId}'s branch from main to re-run its red checks`);
+      continue;
     }
     if (rest.prUrl !== pr.url || Boolean(rest.held) !== Boolean(held)) {
       writeJsonAtomic(join(root, path), { ...rest, prUrl: pr.url, held: Boolean(held), prOpenedAt: rest.prOpenedAt ?? pr.createdAt });

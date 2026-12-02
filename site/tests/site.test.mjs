@@ -103,6 +103,9 @@ test('no built page shows an unresolved token or "<Brand> the <Model>"', () => {
     for (const page of pages) {
       const html = readFileSync(join(outDir, page), 'utf8');
       assert.doesNotMatch(html, /\{\{[a-z]+:[^}]*\}\}/, `${mode} ${page}: unresolved {{token}}`);
+      for (const data of html.matchAll(/<script type="application\/json" class="picker-data">([\s\S]*?)<\/script>/g)) {
+        assert.doesNotMatch(data[1], /\{\{/, `${mode} ${page}: unresolved token in a tool`);
+      }
       assert.doesNotMatch(html, /\b(Sage|Breville) the /, `${mode} ${page}: "<Brand> the <Model>"`);
     }
   }
@@ -123,7 +126,10 @@ test('home: the setup finder speaks each market\'s product names, and the guide 
     assert.ok(list, `${locale}: the guide list is a setup list`);
     assert.deepEqual(list[1].split(' '), finder.questions.filter((q) => q.use === 'filter').map((q) => q.key));
     const rows = [...list[3].matchAll(/<li data-setup="([^"]*)">/g)].map((m) => JSON.parse(m[1].replace(/&quot;/g, '"')));
-    assert.ok(rows.length > 0 && rows.every((tags) => tags.brew && tags.model), 'rows carry tags derived from productIds');
+    assert.ok(rows.length > 0 && rows.every((tags) => tags && typeof tags === 'object'), 'every row carries its setup tags');
+    // Guides about one of the finder's machines are tagged from their productIds; a guide about a
+    // standalone grinder or an accessory may have no machine tag (it then fits every profile).
+    assert.ok(rows.some((tags) => tags.brew && tags.model), 'rows carry tags derived from productIds');
   }
 });
 

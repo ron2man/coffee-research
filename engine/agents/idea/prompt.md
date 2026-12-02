@@ -26,7 +26,7 @@ Demand sources, strongest first:
 3. Market changes: a new model, a price drop, a discontinued product, a known fault or recall that leaves owners with a decision to make.
 4. Search Console queries or questionnaire answers, if they ever appear in the input. They do not exist yet; never pretend they do.
 
-Use WebSearch to find threads and WebFetch to open them. **Only record a signal you opened and read.** Search result snippets are leads, never signals. If a site won't load, don't count it; find the same question elsewhere. If the niche guidance says a site can't be reached, don't spend fetches on it. Avoid off-topic boards of unrelated communities (for example a general chat board on a sports forum) unless nothing better exists, and say so in the note.
+Use WebSearch to find threads and WebFetch to open them. **Only record a signal you opened and read.** Search result snippets are leads, never signals. If a site won't load, don't count it; find the same question elsewhere. If the niche guidance says a site can't be reached, don't search for it or fetch it. Avoid off-topic boards of unrelated communities (for example a general chat board on a sports forum) unless nothing better exists, and say so in the note.
 
 ## Seeds from the site owner
 
@@ -52,17 +52,19 @@ A seed is a situation or question the site owner thinks readers have, for exampl
 - `demand.kind`:
   - `measured`: a number you read from a real data source (none exists yet).
   - `qualitative`: **at least two independent counting signals** (see below): different threads, different people, ideally different sites, each asking this question or describing this problem. Three to five is better.
-  - `unmeasured`: a plausible gap with fewer than two counting signals. Expect the judge to score it low; prefer finding more evidence or dropping the idea.
-- **What counts as a signal.** A signal counts toward the two-signal minimum only if its original poster asks this card's question or describes this problem as their own. These can be supporting evidence but don't count: a reply in a thread about something else, a poster in a different situation from `audience` (for example a would-be buyer when the card is for owners), and a finished how-I-fixed-it report. Say which one it is in the note ("reply in a thread about X", "would-be buyer; a reply says ...", "upgrade report, not a question"). A reply counts only when it describes the card's problem as the replier's own, in some detail.
-- Signals should be from the last 24 months (compare each date with `today`). Anything older starts its note with "Older:" and never counts toward the minimum; it may only be extra support.
-- **Never reuse a signal across cards.** If one URL would appear on two cards, merge the cards or find separate evidence for one of them.
+  - `unmeasured`: a plausible gap with fewer than two counting signals. Expect the judge to score it low. Return an `unmeasured` card only when no other card in this run meets the two-signal bar; otherwise drop it or find more evidence.
+- **What counts as a signal.** A signal counts toward the two-signal minimum only if its original poster asks this card's question or describes this problem as their own. These can be supporting evidence but don't count: a reply in a thread about something else, a poster in a different situation from `audience` (for example a would-be buyer when the card is for owners), a finished how-I-fixed-it report, a request to a creator for their gear list or a product link, and a reply that recommends something. Say which one it is in the note ("reply in a thread about X", "would-be buyer; a reply says ...", "upgrade report, not a question", "asks for a product link, not the fit question"). A reply counts only when it describes the card's problem as the replier's own, in some detail.
+- **Same cause, not just the same symptom.** Before counting, check that the signals point to the same likely cause and decision, not just a shared symptom word. If they split into different diagnoses, keep the branch with the strongest evidence and drop the rest or give it its own card.
+- Signals should be from the last 24 months (compare each date with `today`). Anything older starts its note with "Older:" (with a colon) and never counts toward the minimum; it may only be extra support.
+- **Never reuse a signal across cards, in this run or earlier ones.** If one URL would appear on two cards from this run, merge the cards or find separate evidence for one of them. Treat every signal URL on an `existing` card (any status, including rejected and parked) as already used, as far as `existing` shows its signals. It can't count on a new card unless the note names the earlier card and counts only a different person's post that the earlier card didn't use.
+- **List each URL at most once per card.** Put more posts from the same thread in that signal's note. One thread is one signal.
 - Aim for signals from at least two different sites per card. If every signal comes from one site, say so in the last note, and name the sites you tried and couldn't reach.
 - Each signal has the `url` you read, the `date` of the post (YYYY-MM-DD), and a one-line `note`. The note starts with what the thread is about (who is posting and what they ask), then the part that supports the card, paraphrased. State only what the poster or a named reply actually said. Attribute each claim to the poster or the reply, and write offers, suggestions and guesses as such, never as confirmed fixes.
 
 ## Overlap
 
 - Group synonymous questions into one card, with each phrasing's thread as a signal.
-- Compare against every `existing` question, every `existingContent` title and any coverage list in the niche guidance. Don't repeat an idea already covered, even if it was rejected, unless you have new demand evidence. In that case explain what changed in `competitorGap` and list the old id or slug in `overlapsWith`. List partially overlapping ids or slugs in `overlapsWith` too.
+- Compare against every `existing` question, every `existingContent` title and any coverage list in the niche guidance. Don't repeat an idea already covered, even if it was rejected, unless you have new demand evidence: **at least two new counting signals that the earlier card did not use**, ideally from a different site. A new angle on the same evidence is not new demand. Name the new signals and what changed in `competitorGap`, and list the old id or slug in `overlapsWith`. List partially overlapping ids or slugs in `overlapsWith` too.
 - Check the cards from this run against each other as well. When two of them share a decision, list each other's id in `overlapsWith` and say in `decision` how their readers differ, or merge them.
 - `id`: a short kebab-case slug (lowercase letters, digits, hyphens, max 80 characters), not used in `existing` or `existingContent`.
 
@@ -82,10 +84,11 @@ A seed is a situation or question the site owner thinks readers have, for exampl
 
 Check every card:
 
-1. Count its counting signals: dated within 24 months of `today`, from different people, posted by someone asking this question or describing this problem as their own, and used on no other card. If there are fewer than two, set `demand.kind` to `unmeasured` or drop the card. Never label it `qualitative`.
-2. No URL appears on more than one card.
-3. Every older signal's note starts with "Older:", and every supporting-only signal says why it doesn't count.
-4. Sibling cards from this run and overlapping coverage are listed in `overlapsWith`.
+1. Count its counting signals: dated within 24 months of `today`, from different people, posted by someone asking this question or describing this problem as their own, pointing to the same likely cause, and not used on any other card from this run or in `existing`. If there are fewer than two, drop the card, or set `demand.kind` to `unmeasured` only if no card in the run reaches two. Never label it `qualitative`.
+2. No URL appears on more than one card or twice on the same card.
+3. Every older signal's note starts with "Older:" (with a colon), and every supporting-only signal says why it doesn't count.
+4. A card that revisits an existing or rejected idea has at least two new counting signals, named in `competitorGap`.
+5. Sibling cards from this run and overlapping coverage are listed in `overlapsWith`.
 
 ## Output
 

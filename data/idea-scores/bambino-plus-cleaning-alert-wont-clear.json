@@ -1,28 +1,28 @@
 {
   "scores": {
     "demandEvidence": {
-      "score": 2,
-      "reason": "I opened ozbargain.com.au/node/518494: JaxSantiago (2020-05-25) and ausdday's press-until-solid, drain-the-tray fix are as described, and susielion (2021-11-25) adds a similar case, but it is AU and old; youtube.com/watch?v=Zk4o3g9s82U shows only its 'Flashing Lights on your Breville Bambino Plus' title, so its 2025 and 2026 comments are unverified, leaving zero recent verified signals."
+      "score": 3,
+      "reason": "Verified in collected text: Zk4o3g9s82U (2026-10-19 daily alert; 2026-07-28 lights straight away; 2025-10-22 only stops when unplugged; plus 2025-04-01 and 2025-02-02) and EMTRe6sg_0U (2026-01-25 stuck on two lights). Recent and plentiful, but all on YouTube, which counts as one site."
     },
     "competitorGap": {
-      "score": 3,
-      "reason": "I searched 'Bambino Plus cleaning lights still flashing after cleaning cycle won't clear': a JustAnswer thread, a baristalife.co flashing-lights post and Breville's cleaning-cycle tutorials rank, and they give scattered reset advice without a recovery sequence."
+      "score": 4,
+      "reason": "Searching 'Bambino Plus cleaning light keeps flashing after cleaning cycle' found Breville tutorials with no troubleshooting, justanswer Q&A and a baristalife flashing-lights page that returns 404. There is a real gap."
     },
     "valueAddWithoutExperience": {
       "score": 3,
-      "reason": "A recovery checklist (which lights are flashing, how the last cycle ended, rerun or reset, then warranty) helps, but the core steps are short and partly undocumented."
+      "reason": "The recovery sequence is plausible, but whether a persistent alert is a firmware/sensor fault can't be established without testing."
     },
     "evidenceFeasibility": {
       "score": 2,
-      "reason": "I opened Breville's US Bambino Plus 'how to perform a cleaning cycle' page: it carries only a video and FAQ headings, with no written steps or recovery guidance, and the manual sits behind blocked mirrors."
+      "reason": "I opened Breville's Bambino Plus cleaning-cycle tutorial and it has no written steps or fault guidance. The manualslib.com manual is blocked, and the key recovery steps come only from a 2020 OzBargain comment."
     },
     "commercialFit": {
       "score": 2,
-      "reason": "The card's own commercial path is empty: this is pure troubleshooting with no buy-or-keep decision beyond warranty service."
+      "reason": "No purchase is involved beyond the tablets owners already have. The outcome is rerun, reset or warranty."
     },
     "overlap": {
-      "score": 2,
-      "reason": "It is close to the archived bambino-plus-cleaning-vs-descaling draft and the rejected forced-cleaning-lockout cards; the 'won't clear' angle is a narrow slice of the same alert topic."
+      "score": 3,
+      "reason": "Adjacent to the archived bambino-plus-cleaning-vs-descaling draft and the earlier lockout cards, but focused on a cycle that won't clear."
     }
   }
 }
