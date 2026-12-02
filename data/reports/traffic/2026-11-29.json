@@ -1,0 +1,37 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-11-29",
+  "ga4": {
+    "pages": [
+      {
+        "path": "/",
+        "views": 1,
+        "users": 1,
+        "engagedSessions": 1,
+        "engagementSeconds": 0
+      },
+      {
+        "path": "/en-us/",
+        "views": 1,
+        "users": 1,
+        "engagedSessions": 1,
+        "engagementSeconds": 0
+      }
+    ],
+    "channels": [
+      {
+        "channel": "Direct",
+        "sessions": 1,
+        "users": 1
+      }
+    ],
+    "events": {
+      "page_view": 2,
+      "first_visit": 1,
+      "session_start": 1
+    }
+  },
+  "searchConsole": {
+    "rows": []
+  }
+}

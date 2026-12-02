@@ -1,0 +1,45 @@
+{
+  "scores": {
+    "readerValueVsCompetitors": {
+      "score": 5,
+      "reason": "The draft gives a five-step order that stops at the first fix that slows the shot. Its wear rule ('Suspect worn burrs only if three things are true') and its basket point for Bambino owners appear in none of the top results. CoffeeGeek gives a verdict with no fix order. The Home-Barista threads guess at alignment and shims without settling anything."
+    },
+    "distinctivenessVoice": {
+      "score": 4,
+      "reason": "It opens with a clear position: 'Don't buy anything yet, and don't order burrs.' The voice is personal ('My own habit, not the manufacturer's advice', 'Here's mine.') and it makes one pick (DF54). The opening section is slightly dense, but the sections don't follow one template."
+    },
+    "honestyAboutLimits": {
+      "score": 5,
+      "reason": "It says once that 'The manufacturer publishes no burr life and no sign of wear', tells the reader to write down their own upper-burr number because the default is disputed, and labels the 6-to-4 fix 'one owner's report'. The sources section lists what wasn't done without hedging every sentence."
+    },
+    "evidenceIntegrity": {
+      "score": 5,
+      "reason": "Each statement checks against a supported card claim: the 1–30 range and the start at 12, the 10 positions, the 5–20 days, the dual-wall start at 30, the PDC 1926 listing, the CoffeeGeek quotes, DF54 retention of '0.1g or less' and the Encore ESP's 1–20 range. The extra IDs (sage-bambino/included-baskets, us-basket-options, turin-df54/retention-review, us-single-dose-workflow) exist and are supported. Nothing is presented as tested."
+    },
+    "topicFit": {
+      "score": 5,
+      "reason": "It covers every brief requirement for the Smart Grinder Pro owner with fast shots at setting 1: the meaning of 'finest', a test to run tonight, the upper burr one number at a time, the listening caution worded as the author's own, the wear rule with no numbers, the burr-kit reality and 'When I'd choose differently'. The leave-out items are absent."
+    }
+  },
+  "wouldForward": true,
+  "competitorComparison": [
+    {
+      "url": "https://coffeegeek.com/reviews/fullreview/breville-smart-grinder-pro-full-review/",
+      "weGiveThatTheyDont": "An owner-side fix order (beans, basket, cleaning, upper burr one step at a time) and a clear rule for when to stop fixing and replace. CoffeeGeek reviews the grinder and mentions the burr carrier, but gives no troubleshooting order and no keep-or-replace rule. It also states a default position the manual contradicts."
+    },
+    {
+      "url": "https://www.home-barista.com/grinders/espresso-breville-smart-grinder-pro-t47677.html",
+      "weGiveThatTheyDont": "One sourced answer instead of contradictory forum opinions (shims, alignment, 'it's fine'). The draft points to the official upper-burr adjustment, raises the pressurised-basket and bean-age checks, and recommends specific upgrades."
+    },
+    {
+      "url": "https://www.home-barista.com/grinders/problems-with-used-breville-smart-grinder-pro-t48957-20.html",
+      "weGiveThatTheyDont": "A wear decision rule (it used to reach the shot and no longer does after the free fixes) and the PDC check before ordering parts, instead of a long thread about one used unit with no clear conclusion."
+    }
+  ],
+  "blockingActions": [],
+  "optionalImprovements": [
+    "Give a rough sense of 'fast' (a shot time range from a supported source, if a card has one) so the reader can tell whether a change counts as slowing the shot. Leave it out if no claim supports it.",
+    "Tighten the 'What finest means' paragraph. The sentence about where the 10-position count comes from could move to the sources section, so the opening reaches the tool sooner.",
+    "In the 'What to do now' section, add one line on what to try if the PDC check shows a burr kit is easy to get, since the brief allows that exception."
+  ]
+}
