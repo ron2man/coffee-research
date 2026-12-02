@@ -3,13 +3,14 @@
   "id": "bambino-little-or-no-water-through-coffee",
   "type": "new-post",
   "niche": "coffee",
-  "status": "idea",
+  "status": "idea_approved",
   "attempts": 0,
   "revisions": 0,
   "createdAt": "2026-11-30T04:09:15.161Z",
-  "updatedAt": "2026-12-01T06:46:31.595Z",
+  "updatedAt": "2026-12-02T05:08:27.190Z",
   "artifacts": {
-    "idea": "data/ideas/bambino-little-or-no-water-through-coffee.json"
+    "idea": "data/ideas/bambino-little-or-no-water-through-coffee.json",
+    "idea-judge": "data/idea-scores/bambino-little-or-no-water-through-coffee.json"
   },
   "history": [
     {
@@ -32,6 +33,13 @@
       "to": "idea",
       "by": "human:claude (for ron)",
       "reason": "Re-score: the judge now sees what the demand collector read (YouTube comments, search excerpts). It was rejected because the video pages showed no comments."
+    },
+    {
+      "at": "2026-12-02T05:08:27.190Z",
+      "from": "idea",
+      "to": "idea_approved",
+      "by": "idea-judge",
+      "reason": "Top pick: in focus, with four recent YouTube comments across three channels and a real fix-or-replace decision, and no ranking page gives a diagnosis order. Research should treat the 7EPcaTDxtbs comment as a likely choke (grind/tamp), not a machine fault, and needs a live Breville troubleshooting source because the support article is unavailable."
     }
   ]
 }

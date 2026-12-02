@@ -3,13 +3,14 @@
   "id": "smart-grinder-pro-stopped-grinding-repair-or-replace",
   "type": "new-post",
   "niche": "coffee",
-  "status": "idea",
+  "status": "rejected",
   "attempts": 0,
   "revisions": 0,
   "createdAt": "2026-11-30T04:09:15.163Z",
-  "updatedAt": "2026-12-01T06:46:31.605Z",
+  "updatedAt": "2026-12-02T05:08:27.193Z",
   "artifacts": {
-    "idea": "data/ideas/smart-grinder-pro-stopped-grinding-repair-or-replace.json"
+    "idea": "data/ideas/smart-grinder-pro-stopped-grinding-repair-or-replace.json",
+    "idea-judge": "data/idea-scores/smart-grinder-pro-stopped-grinding-repair-or-replace.json"
   },
   "history": [
     {
@@ -32,6 +33,13 @@
       "to": "idea",
       "by": "human:claude (for ron)",
       "reason": "Re-score: the judge now sees what the demand collector read (YouTube comments, search excerpts). It was rejected because the video pages showed no comments."
+    },
+    {
+      "at": "2026-12-02T05:08:27.193Z",
+      "from": "idea",
+      "to": "rejected",
+      "by": "idea-judge",
+      "reason": "Closest miss (19): in focus with a real repair-or-replace decision, but only two recent question comments (7SGDqMTFK6E 2026-06-28, 7aZ1RNlbAIE 2025-10-29), and iFixit's troubleshooting wiki already covers impeller and drive-gear diagnosis. Re-score with Smart Grinder Pro owner questions from another venue (CoffeeGeek, coffeeforums.com, mumsnet, retailer Q&A)."
     }
   ]
 }
