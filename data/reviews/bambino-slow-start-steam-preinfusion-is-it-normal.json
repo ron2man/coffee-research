@@ -1,0 +1,46 @@
+{
+  "scores": {
+    "readerValueVsCompetitors": {
+      "score": 5,
+      "reason": "It settles the reader's decision in one test: \"Give 2 CUP a short press (under a second) and start a timer at the same moment\", read against the manual's under-7 s, 8–12 s and after-12 s rules, plus \"About 13 seconds and it tastes good: just outside the window, and fine to leave.\" Cafe and Crema gives no timing benchmark. CoffeeGeek gives preinfusion length but no time to first drops and no grind-or-reprogram rule. Seattle Coffee Gear gives no target times at all. None of the three mentions steam at the group."
+    },
+    "distinctivenessVoice": {
+      "score": 4,
+      "reason": "One clear opinion, stated early and kept: \"Judge the shot by when it starts and how it tastes... and don't buy anything.\" The voice is human (\"Don't chase a single second either side.\", \"Reprogramming before you fix the grind just saves a bad shot to the button.\"). The title ends on a flat \"Is it normal\" with no question mark, which reads unfinished."
+    },
+    "honestyAboutLimits": {
+      "score": 5,
+      "reason": "It states the unknowns once, plainly: \"No manual or reviewer we found says that vapour from the group during preinfusion is normal, so this guide doesn't call it normal\" and \"It also doesn't explain stop times that change after the machine is switched off and on.\" It also says where the manual leaves the 8–12 s count undefined. \"We did not test these products\" sits in the sources section."
+    },
+    "evidenceIntegrity": {
+      "score": 5,
+      "reason": "The thresholds, the 30/60 ml presets, the programming steps for each machine, the tamp figures, \"pulsing or pumping sound\", the dual-wall wording and the descale/flow statement all map to claim IDs. The reviewer figures are credited (\"a reviewer at CoffeeGeek puts it at 8–10 seconds\"). I found no invented statement."
+    },
+    "topicFit": {
+      "score": 5,
+      "reason": "It covers each point of the brief's thesis for a new Bambino or Bambino Plus owner: late start, stop-time drift, steam, and the order grind first, then reprogram. It includes the keep-yours path (\"Keep your machine.\"), a When I'd choose differently section and the smallest purchase."
+    }
+  },
+  "wouldForward": true,
+  "competitorComparison": [
+    {
+      "url": "https://www.cafeandcrema.com/breville-bambino-troubleshooting/",
+      "weGiveThatTheyDont": "Breville's 8–12 s window with the under-7 s and after-12 s rules, a one-shot timing test, a fixed order (grind first, then reprogram), and an honest answer on steam at the group. The page has no timing benchmarks and never mentions steam."
+    },
+    {
+      "url": "https://coffeegeek.com/reviews/firstlooks/breville-bambino-espresso-machine-first-look-review/",
+      "weGiveThatTheyDont": "The consequence owners need from volumetric buttons: stop time is a result, not a fault. Also a time-to-first-drops yardstick, a decision rule for grind or reprogramming, and no-flow checks for steam that comes without water."
+    },
+    {
+      "url": "https://www.seattlecoffeegear.com/pages/product-resources/breville-bambino-espresso-machine-product-guide",
+      "weGiveThatTheyDont": "Any target timing, an explanation of why stop times vary, the programming steps that differ between the Bambino and the Bambino Plus, and a keep-or-contact-support ending. The guide only mentions low-pressure preinfusion and generic programming."
+    }
+  ],
+  "blockingActions": [],
+  "optionalImprovements": [
+    "Finish the title as a question. In \"{{product:sage-bambino}} slow to start or stopping at odd times? Is it normal\", add a question mark or reword to \"…? Here's what's normal\".",
+    "The top search results for the primary query are about warm-up time. Add one plain line near the test saying this guide times button press to first drops, not machine heat-up, so readers who arrived on a warm-up search know which delay this is about.",
+    "No card or offer exists for the scale in \"a basic scale that reads to 0.1 g and fits under the portafilter\". Create an espresso-scale card or guide (suggested slug espresso-scale-for-bambino) so the only purchase the post suggests has evidence behind it.",
+    "Add an approximate pound figure next to \"about 15–20 kg\" and \"about 10–15 kg\" in step 1 for US readers, who think in pounds."
+  ]
+}
