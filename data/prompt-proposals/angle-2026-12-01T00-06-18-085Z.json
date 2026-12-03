@@ -1,7 +1,7 @@
 {
   "id": "angle-2026-12-01T00-06-18-085Z",
   "agent": "angle",
-  "status": "open",
+  "status": "applied",
   "at": "2026-12-01T00:06:18.085Z",
   "summary": "Adds the critic's repeated process fixes to the angle prompt: search twice, fetch every page you summarise or label it, a one-sentence thesis that stays within the brief's own limits, gaps checked against the pages opened, real guide slugs only, and a final checklist (titles, assets, numbers, thesis). Also creates coffee niche guidance noting that Home-Barista returns 403 errors.",
   "changes": [
@@ -23,5 +23,7 @@
     "2026-11-29T06-06-58-257Z-critic"
   ],
   "notAddressed": [],
-  "niche": "coffee"
+  "niche": "coffee",
+  "appliedAt": "2026-12-03T01:05:49.412Z",
+  "appliedBy": "scheduler (no veto in 48h)"
 }

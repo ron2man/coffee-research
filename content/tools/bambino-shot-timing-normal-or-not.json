@@ -1,0 +1,238 @@
+{
+  "id": "bambino-shot-timing-normal-or-not",
+  "title": "Is my Bambino shot normal?",
+  "questions": [
+    {
+      "key": "machine",
+      "text": "Which machine do you have?",
+      "options": [
+        [
+          "bambino",
+          "Bambino"
+        ],
+        [
+          "plus",
+          "Bambino Plus"
+        ]
+      ]
+    },
+    {
+      "key": "basket",
+      "text": "Which basket did you use?",
+      "options": [
+        [
+          "single",
+          "Single-wall (one wall, for freshly ground coffee)"
+        ],
+        [
+          "dual",
+          "Dual-wall (pressurised, often used with pre-ground)"
+        ]
+      ]
+    },
+    {
+      "key": "press",
+      "text": "How did you start the shot?",
+      "options": [
+        [
+          "short",
+          "A short press of 2 CUP"
+        ],
+        [
+          "held",
+          "I held the button down"
+        ]
+      ]
+    },
+    {
+      "key": "start",
+      "text": "Timing from the button press, when did the first drops appear?",
+      "options": [
+        [
+          "fast",
+          "Under 7 seconds"
+        ],
+        [
+          "ok",
+          "8–12 seconds"
+        ],
+        [
+          "late",
+          "After 12 seconds, then it flowed"
+        ],
+        [
+          "drips",
+          "It only dripped"
+        ],
+        [
+          "none",
+          "Nothing came out"
+        ]
+      ]
+    },
+    {
+      "key": "steam",
+      "text": "Did steam or vapour come from the group with little or no coffee?",
+      "options": [
+        [
+          "yes",
+          "Yes"
+        ],
+        [
+          "no",
+          "No"
+        ]
+      ]
+    },
+    {
+      "key": "taste",
+      "text": "How does it taste?",
+      "options": [
+        [
+          "sour",
+          "Sour or thin"
+        ],
+        [
+          "bitter",
+          "Bitter or harsh"
+        ],
+        [
+          "good",
+          "Good"
+        ]
+      ]
+    },
+    {
+      "key": "size",
+      "text": "Is the cup the size you want?",
+      "options": [
+        [
+          "right",
+          "Yes"
+        ],
+        [
+          "big",
+          "Too much coffee"
+        ],
+        [
+          "small",
+          "Too little coffee"
+        ]
+      ]
+    }
+  ],
+  "results": {
+    "keep": {
+      "title": "Normal: leave it",
+      "text": "First drops around 8–12 seconds, a good taste and the right cup size means the machine is working. A 13-second start that tastes good is fine too. The buttons stop on volume, so the stop time moves with how fast the puck flows. Only if it swings widely with the same grind, dose and beans is it worth asking support."
+    },
+    "noflow": {
+      "title": "Treat it as no flow: run the checks, then contact support",
+      "text": "Check the tank is seated and above MIN, descale if it's due, try a slightly coarser grind or a lower dose, and clear the basket holes with the cleaning-tool pin. No manual or review we found calls steam at the group normal. If water still won't come through, contact the manufacturer's support or use your warranty."
+    },
+    "dual": {
+      "title": "Dual-wall basket: judge by taste and cup size",
+      "text": "The dual-wall basket regulates pressure whatever the grind, so start times tell you little. If it tastes fine, leave it. If the cup is the wrong size, reprogram the volume. With freshly ground beans, the manual recommends the single-wall basket."
+    },
+    "held": {
+      "title": "Time it again with a short press",
+      "text": "Holding a cup button extends preinfusion for as long as you hold it, so a later first drop is expected, not a fault. Pull one shot with a short press, start the timer at the press, and run this check again."
+    },
+    "finer": {
+      "title": "Grind finer or add a little coffee, one change at a time",
+      "text": "A start under 7 seconds or a sour, thin shot is what the manual calls under-extraction. Grind finer, or dose a little more (8–11 g single, 16–19 g double). Change one thing per shot, and leave the shot volume alone until it tastes right."
+    },
+    "coarser": {
+      "title": "Grind slightly coarser",
+      "text": "Dripping without flowing after 12 seconds, or a bitter, harsh shot, points to a grind that's too fine. Go one step coarser, and check you aren't overdosing or tamping harder than your manual says. A late start that tastes good can stay as it is."
+    },
+    "reprogram-bambino": {
+      "title": "Flow is right: reprogram the cup size",
+      "text": "Hold 1 CUP and 2 CUP for 2 seconds until they flash. Hold 1 CUP for about 3 seconds to start, then press it again when the cup is the size you want. Set 2 CUP the same way. The new volume survives a restart, but pressing STEAM or HOT WATER cancels without saving."
+    },
+    "reprogram-plus": {
+      "title": "Flow is right: reprogram the cup size",
+      "text": "Hold 1 CUP and 2 CUP for 2 seconds until they flash. Press 1 CUP once to start, then press it again when the cup is the size you want. Set 2 CUP the same way. Only reprogram once the start time and taste are right."
+    }
+  },
+  "rules": [
+    {
+      "when": {
+        "steam": "yes"
+      },
+      "result": "noflow"
+    },
+    {
+      "when": {
+        "start": "none"
+      },
+      "result": "noflow"
+    },
+    {
+      "when": {
+        "basket": "dual"
+      },
+      "result": "dual"
+    },
+    {
+      "when": {
+        "press": "held",
+        "start": "late"
+      },
+      "result": "held"
+    },
+    {
+      "when": {
+        "start": "fast"
+      },
+      "result": "finer"
+    },
+    {
+      "when": {
+        "taste": "sour"
+      },
+      "result": "finer"
+    },
+    {
+      "when": {
+        "start": "drips"
+      },
+      "result": "coarser"
+    },
+    {
+      "when": {
+        "taste": "bitter"
+      },
+      "result": "coarser"
+    },
+    {
+      "when": {
+        "machine": "bambino",
+        "size": "big"
+      },
+      "result": "reprogram-bambino"
+    },
+    {
+      "when": {
+        "machine": "bambino",
+        "size": "small"
+      },
+      "result": "reprogram-bambino"
+    },
+    {
+      "when": {
+        "machine": "plus",
+        "size": "big"
+      },
+      "result": "reprogram-plus"
+    },
+    {
+      "when": {
+        "machine": "plus",
+        "size": "small"
+      },
+      "result": "reprogram-plus"
+    }
+  ],
+  "default": "keep"
+}

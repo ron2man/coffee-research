@@ -84,7 +84,7 @@
       "suggestion": "Run a second search using the reader's own wording (or a forum/Reddit phrasing) so the top-3 set isn't decided by one query, and replace any page that fails to load."
     }
   ],
-  "addressedBy": null,
+  "addressedBy": "angle-2026-12-01T00-06-18-085Z",
   "summary": "A strong batch. All four briefs have a real thesis an owner can act on, an honest keep-yours default, a careful line between what is documented and what isn't, and accurate competitor summaries: all three pages I spot-checked say what the briefs claim. The main fix is to make the agent check its hard constraints before returning. One brief plans a diagram, which can't be built, and every title in that brief is over 70 characters. Two runs reviewed three competitors after only one or two successful fetches.",
   "keep": [
     "The thesis is an actionable opinion with 'keep yours / buy nothing' as the default outcome, and it names the smallest sensible purchase when the free fixes fail.",
