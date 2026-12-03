@@ -1,0 +1,48 @@
+{
+  "scores": {
+    "readerValueVsCompetitors": {
+      "score": 4,
+      "reason": "Clearly better than all three pages I opened. Breville's blog says only 'as your skill level increases' and 'a premium burr coffee grinder'. Whole Latte Love gives no timing targets and covers no Bambino specifics. InstaCuppa gives burr-size rules of thumb and sells its own 51/58 mm grinders. The draft gives a runnable test ('Flow starts at 8–12 seconds… Stay on it'), the fitted-basket fact ('you may have \"left the pressurized basket\" on day one'), and per-grinder steps for the Smart Grinder Pro and Encore ESP. Held at 4 only because a blocking unit issue remains in the tamp step."
+    },
+    "distinctivenessVoice": {
+      "score": 4,
+      "reason": "It opens with a clear position: 'Don't buy a bottomless portafilter yet, and don't take a saw to the stock one.' It reframes going back as correct: 'put the dual-wall basket back in and enjoy your coffee.' First-person editorial lines are marked ('I'd start at the coarse end'). Step 4 gets dense, with several bold sub-branches that read a little like a report."
+    },
+    "honestyAboutLimits": {
+      "score": 5,
+      "reason": "It states the unknowns once and plainly: 'No source we found pairs either grinder with a Bambino single-wall basket'. It says 'We did not test these products'. It labels the CoffeeGeek 5 s/click figure 'on a 58 mm dual-boiler machine, not a Bambino, so treat it as scale', and the forum advice as 'owner advice from one thread, not a test'. It also says that what the plastic insert does is unknown."
+    },
+    "evidenceIntegrity": {
+      "score": 4,
+      "reason": "The factual statements map to the claims. 'Most editions' for the 30-day rule checks out against the cards (3 of 4 booklets), and the bottomless section avoids claiming bottomless causes gushing. One loose paraphrase: 'Another owner in the thread swung from bitter to sour between settings'. The claim records 'over- to under-extracted', not taste words."
+    },
+    "topicFit": {
+      "score": 5,
+      "reason": "It answers the brief's thesis directly for the Bambino/Bambino Plus owner with an entry grinder. It covers which basket is fitted, the freshness rule, the 8–12 s flow-start test, the grinder branches, bottomless after the test, the plastic insert and spouts, 'When I'd choose differently', and a keep-yours path."
+    }
+  },
+  "wouldForward": true,
+  "competitorComparison": [
+    {
+      "url": "https://www.breville.com/en-us/blog/coffee-and-espresso/pressurized-vs-non-pressurized-portafilter",
+      "weGiveThatTheyDont": "A test the reader runs on their own grinder (flow start at 8–12 s, under 7 s, or drips after 12 s), the fact that most Bambino editions ship single-wall fitted, named grinder ranges (Smart Grinder Pro 1–30 starting at 12 plus the upper-burr step; Encore ESP 1–20), and a same-basket swap that separates a bottomless handle from the grinder. Breville offers only 'as your skill level increases' and 'a premium burr coffee grinder'."
+    },
+    {
+      "url": "https://instacuppastore.com/blogs/main-page/pressurized-vs-non-pressurized-portafilter-which-one-needs-a-better-grinder",
+      "weGiveThatTheyDont": "Market-neutral, Bambino-specific advice with no grinder purchase required. InstaCuppa gives burr-size and setting-count rules of thumb, sells its own 51/58 mm grinders that don't match the Bambino's 54 mm, and gives no shot-timing targets. The draft gives the manuals' flow window and says to go back to dual-wall rather than buy."
+    },
+    {
+      "url": "https://wholelattelove.com/blogs/quick-tips/standard-vs-pressurized-filter-baskets",
+      "weGiveThatTheyDont": "Any number to act on. Whole Latte Love describes 'leveling up' qualitatively, with no timing, no named grinder and nothing on the Bambino or bottomless portafilters. The draft gives the timing window, a dose range of 16–19 g, the freshness cutoff and a decision on bottomless."
+    }
+  ],
+  "blockingActions": [
+    "Give the tamp pressure in both units in Step 3, item 2: change 'the {{product:sage-bambino}} manual says about 15–20 kg, the {{product:bambino-plus}} manual about 10–15 kg' to 'about 30–40 lb (15–20 kg)' and 'about 22–33 lb (10–15 kg)', matching the claims."
+  ],
+  "optionalImprovements": [
+    "The post's only purchase recommendation (a grinder, for owners who want to stay on single-wall) has no grinder card or offer for the Bambino yet. Research a Bambino grinder pick (the archived best-grinder-for-bambino slug) so the ending can name one.",
+    "Match the claim wording in 'Another owner in the thread swung from bitter to sour between settings'. The claim says over- to under-extracted, so write 'swung from over- to under-extracted shots between settings'.",
+    "Add ounces next to 'about 60 ml for 2 CUP' (about 2 oz) for US readers. It isn't an action step, so this is optional.",
+    "Tighten Step 4: the four bold sub-branches each restate 'one change at a time'. Cut the repeat in the forum paragraph ('it's the same logic as the manual: one change at a time')."
+  ]
+}
