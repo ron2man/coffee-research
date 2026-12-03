@@ -3,17 +3,18 @@
   "id": "bambino-leave-pressurized-basket-for-your-grinder",
   "type": "new-post",
   "niche": "coffee",
-  "status": "briefed",
+  "status": "drafted",
   "attempts": 0,
   "revisions": 0,
   "createdAt": "2026-11-30T21:09:35.111Z",
-  "updatedAt": "2026-12-03T08:07:00.654Z",
+  "updatedAt": "2026-12-03T09:07:47.342Z",
   "artifacts": {
     "idea": "data/ideas/bambino-leave-pressurized-basket-for-your-grinder.json",
     "idea-judge": "data/idea-scores/bambino-leave-pressurized-basket-for-your-grinder.json",
     "research": "data/research/bambino-leave-pressurized-basket-for-your-grinder.json",
     "angle": "data/briefs/bambino-leave-pressurized-basket-for-your-grinder.json",
-    "toolsmith": "data/tools/bambino-leave-pressurized-basket-for-your-grinder.json"
+    "toolsmith": "data/tools/bambino-leave-pressurized-basket-for-your-grinder.json",
+    "writer": "content/drafts/bambino-leave-pressurized-basket-for-your-grinder.json"
   },
   "history": [
     {
@@ -57,6 +58,13 @@
       "to": "briefed",
       "by": "angle",
       "reason": "There is a distinct contribution. The Bambino and Bambino Plus booklets give a flow-start window (8–12 s; under 7 s means too coarse or under-dosed; drips after 12 s means too fine). They also tie basket choice to bean freshness, not skill, and the US Bambino and both Bambino Plus booklets say the single-wall basket ships fitted. Together with the Smart Grinder Pro's documented range and upper-burr step and the Encore ESP's range, that gives an owner a test they can run on their own grinder to decide between dual-wall, single-wall in the stock portafilter, or bottomless. None of the three pages I opened (Breville's blog, Coffeeblog, Complete Home Barista) gives a timing test, a grinder-specific step, or the fitted-basket fact. I couldn't open a forum page: Reddit search returned only mirrors and Home-Barista returns 403. The forum view comes from the research artifact's CoffeeSnobs owner report."
+    },
+    {
+      "at": "2026-12-03T09:07:47.342Z",
+      "from": "briefed",
+      "to": "drafted",
+      "by": "writer",
+      "reason": "First draft. It follows the brief's five-step decision rule: which basket is fitted, beans, the flow-start test, grinder branches, then bottomless. The post uses both tools (bambino-basket-grinder-check near the top, bambino-grinder at the buying decision) and links the Smart Grinder Pro guide instead of repeating the upper-burr steps. Edition differences are described by edition, never by market: the tamp ranges differ between the two machines; only one Bambino Plus edition has the no-crema row and the finer-grind/more-dose note; only one Smart Grinder Pro edition has 'start dual-wall at 30'; the Bambino edition that doesn't say which basket is fitted is flagged. CoffeeGeek's Encore ESP test machine is described generically ('a 58 mm dual-boiler machine') because it has no knowledge card. The Encore ESP card's supported statement covers only the 1–20 range, so 'work from the coarse end' is written as my advice and not as a claim. offerIds is deliberately empty. The default answer is to buy nothing, and the brief's only buyable touchpoint (the naked portafilter, role 'alternative') would sit in the 'Our pick' card on a post whose point is that bottomless doesn't fix a grinder limit. The post mentions it only as an optional viewing tool in 'When I'd choose differently'. The purchase the post actually recommends when the test fails is a grinder, and no grinder for the Bambino is researched yet. That needs a guide at slug best-grinder-for-bambino (only an archived draft exists) with grinder cards that support a Bambino recommendation. Until then the post points to the bambino-grinder tool."
     }
   ]
 }
