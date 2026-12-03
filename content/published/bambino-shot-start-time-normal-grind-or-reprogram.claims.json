@@ -1,0 +1,118 @@
+{
+  "slug": "bambino-shot-start-time-normal-grind-or-reprogram",
+  "itemId": "bambino-slow-start-steam-preinfusion-is-it-normal",
+  "claims": [
+    {
+      "statement": "As a guide, espresso should start to flow after 8–12 seconds; if it starts to drip but doesn't flow after 12 seconds, the grind is too fine.",
+      "claimIds": [
+        "sage-bambino/us-flow-timing",
+        "bambino-plus/us-flow-timing",
+        "sage-bambino/gb-shot-timing-and-volumes",
+        "bambino-plus/gb-shot-timing-and-volumes"
+      ]
+    },
+    {
+      "statement": "The manual calls the 8–12 seconds before espresso starts to flow the 'infusion time', and both machines apply low-pressure pre-infusion at the start of the extraction.",
+      "claimIds": [
+        "sage-bambino/us-low-pressure-preinfusion",
+        "bambino-plus/us-low-pressure-preinfusion"
+      ]
+    },
+    {
+      "statement": "If espresso starts to flow in less than 7 seconds, the basket is under-dosed or the grind is too coarse, giving an under-extracted shot; adjust factors one at a time.",
+      "claimIds": [
+        "sage-bambino/us-fast-start-under-extraction",
+        "bambino-plus/us-fast-start-under-extraction"
+      ]
+    },
+    {
+      "statement": "A short press of 1 CUP extracts about 30 ml and 2 CUP about 60 ml, and the machine stops automatically once the preset volume has been extracted.",
+      "claimIds": [
+        "sage-bambino/us-volumetric-presets",
+        "bambino-plus/us-volumetric-presets",
+        "sage-bambino/gb-shot-timing-and-volumes",
+        "bambino-plus/gb-shot-timing-and-volumes"
+      ]
+    },
+    {
+      "statement": "CoffeeGeek's first look says the shot buttons are volumetric, not timer based, gives a standard 8–10 second preinfusion on a press-and-release, and says the machine runs for at most 50 seconds, so a too-fine grind may not reach the programmed volume.",
+      "claimIds": [
+        "sage-bambino/pro-review-volumetric-not-timed"
+      ]
+    },
+    {
+      "statement": "Pressing and holding the 1 CUP or 2 CUP button runs pre-infusion while it is held; releasing it starts the extraction.",
+      "claimIds": [
+        "sage-bambino/us-manual-preinfusion",
+        "bambino-plus/us-manual-preinfusion"
+      ]
+    },
+    {
+      "statement": "The baskets are designed for 8–11 g (1 cup) and 16–19 g (2 cup); the Bambino manual says to tamp at about 15–20 kg and the Bambino Plus manual about 10–15 kg.",
+      "claimIds": [
+        "sage-bambino/us-dose-and-tamp",
+        "bambino-plus/us-dose-tamp-basket-use"
+      ]
+    },
+    {
+      "statement": "For 'too much/too little espresso', the troubleshooting table gives the cause as grind amount and/or grind size and/or shot volumes needing adjustment.",
+      "claimIds": [
+        "sage-bambino/us-too-much-too-little-espresso",
+        "bambino-plus/us-too-much-too-little-espresso"
+      ]
+    },
+    {
+      "statement": "On the Bambino, hold 1 CUP and 2 CUP for 2 seconds until they flash, press 1 CUP for about 3 seconds to start and again to stop; the volume is saved and kept after a restart, and STEAM or HOT WATER cancels without saving.",
+      "claimIds": [
+        "sage-bambino/us-programming-shot-volume"
+      ]
+    },
+    {
+      "statement": "On the Bambino Plus, hold 1 CUP and 2 CUP for 2 seconds until they flash, press 1 CUP to start and press it again to stop; 2 CUP is set the same way.",
+      "claimIds": [
+        "bambino-plus/us-programming-shot-volume"
+      ]
+    },
+    {
+      "statement": "The factory reset is titled 'Reset Factory Espresso Volume Settings', resets the shot volumes, and no other effect is described.",
+      "claimIds": [
+        "sage-bambino/us-factory-reset-volumes-only",
+        "bambino-plus/us-factory-reset-volumes-only"
+      ]
+    },
+    {
+      "statement": "A pulsing/pumping sound during extraction is listed as the normal operation of the pump, with no action required.",
+      "claimIds": [
+        "sage-bambino/us-pulsing-sound-normal",
+        "bambino-plus/us-pulsing-sound-normal"
+      ]
+    },
+    {
+      "statement": "For no flow or espresso that only drips, the manual lists an empty or unlocked tank, a grind too fine, overdosing or over-tamping, a blocked basket cleared with the cleaning-tool pin, and a descale cycle.",
+      "claimIds": [
+        "sage-bambino/us-no-flow-causes",
+        "sage-bambino/us-drips-causes",
+        "bambino-plus/us-no-flow-and-drips-causes"
+      ]
+    },
+    {
+      "statement": "Hard-water mineral build-up in inner components reduces brewing flow, brewing temperature, power and taste.",
+      "claimIds": [
+        "sage-bambino/us-scale-reduces-flow"
+      ]
+    },
+    {
+      "statement": "Dual-wall baskets 'regulate the pressure' regardless of grind, dose, tamp or freshness; single-wall baskets are for freshly ground whole beans and dual-wall for pre-ground coffee.",
+      "claimIds": [
+        "bambino-plus/us-dose-tamp-basket-use",
+        "sage-bambino/us-basket-use"
+      ]
+    },
+    {
+      "statement": "A coarser grind can make the shot flow too fast and an excessively fine grind can restrict flow.",
+      "claimIds": [
+        "sage-bambino/us-grind-flow"
+      ]
+    }
+  ]
+}
