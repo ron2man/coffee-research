@@ -24,7 +24,7 @@ This example uses placeholder data.
 }
 ```
 
-Variants may carry the market's own product `name` (for example the brand it is sold under there), `brand` and `sku`. Posts are written once for every market and name products with `{{product:<id>}}`, which the site fills in per market from these fields.
+Variants may carry the market's own product `name` (for example the brand it is sold under there), `brand` and `sku`. Write `name` as `<Brand> <Model>` and drop a manufacturer's leading "the": `Breville Naked Portafilter 54mm`, not `Breville the Naked Portafilter 54mm` (validation rejects a "the" right after the brand, because a token puts the name mid-sentence). Posts are written once for every market and name products with `{{product:<id>}}`, which the site fills in per market from these fields.
 
 Source types are `manufacturer`, `professional-test`, `owner-report`, and `merchant`.
 
