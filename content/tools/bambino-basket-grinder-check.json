@@ -1,0 +1,260 @@
+{
+  "id": "bambino-basket-grinder-check",
+  "title": "Can your grinder handle the Bambino's single-wall basket?",
+  "questions": [
+    {
+      "key": "beans",
+      "text": "What coffee are you using?",
+      "options": [
+        [
+          "preground",
+          "Pre-ground coffee"
+        ],
+        [
+          "old",
+          "Whole beans roasted more than 30 days ago"
+        ],
+        [
+          "fresh",
+          "Whole beans roasted within the last 30 days"
+        ]
+      ]
+    },
+    {
+      "key": "basket",
+      "text": "Which basket is in your portafilter now?",
+      "options": [
+        [
+          "single",
+          "Single-wall: holes across the whole base"
+        ],
+        [
+          "dual",
+          "Dual-wall: one small hole under a second wall"
+        ],
+        [
+          "unsure",
+          "Not sure"
+        ]
+      ]
+    },
+    {
+      "key": "flow",
+      "text": "On the 2-cup single-wall basket, how long from pressing 2 CUP until coffee starts to flow?",
+      "options": [
+        [
+          "notyet",
+          "I haven't timed it yet"
+        ],
+        [
+          "window",
+          "8–12 seconds"
+        ],
+        [
+          "fast",
+          "Under 7 seconds, then it gushes"
+        ],
+        [
+          "drips",
+          "It only drips after 12 seconds"
+        ],
+        [
+          "swing",
+          "One setting runs fast, the next one only drips"
+        ]
+      ]
+    },
+    {
+      "key": "pf",
+      "text": "Which portafilter are you using?",
+      "options": [
+        [
+          "stock",
+          "The stock one with spouts"
+        ],
+        [
+          "bottomless",
+          "A bottomless portafilter"
+        ],
+        [
+          "both",
+          "Bottomless, but the stock one also starts fast"
+        ]
+      ]
+    },
+    {
+      "key": "grinder",
+      "text": "Which grinder do you use?",
+      "options": [
+        [
+          "sgp",
+          "Smart Grinder Pro"
+        ],
+        [
+          "esp",
+          "Encore ESP"
+        ],
+        [
+          "other",
+          "Another grinder"
+        ]
+      ]
+    },
+    {
+      "key": "limit",
+      "text": "How much have you already adjusted?",
+      "options": [
+        [
+          "start",
+          "Not much yet"
+        ],
+        [
+          "tried",
+          "Several settings and half-gram dose changes, no luck"
+        ],
+        [
+          "burr",
+          "All that, plus moving the upper burr finer",
+          {
+            "grinder": "sgp"
+          }
+        ]
+      ]
+    }
+  ],
+  "results": {
+    "dual-keep": {
+      "title": "Keep the dual-wall basket",
+      "text": "Both Bambino booklets pair pre-ground coffee and beans more than 30 days past roast with the dual-wall basket, whatever your grinder. It regulates the pressure so the shot works regardless of grind. Revisit single-wall when you're grinding fresh whole beans."
+    },
+    "try-single": {
+      "title": "Swap in the single-wall basket and time one shot",
+      "text": "Fit the 2-cup single-wall basket, dose 16–19 g and tamp as your booklet says. Press 2 CUP and count until coffee starts to flow, not the whole shot. Flow starting at 8–12 seconds means your grinder can drive it. Then run this check again with your time."
+    },
+    "run-test": {
+      "title": "Time when your shot starts to flow",
+      "text": "Most Bambino booklets say the 2-cup single-wall basket comes fitted: holes across the base mean single-wall. On it, dose 16–19 g, press 2 CUP and count until coffee flows. Time the flow start, not the whole shot, because the buttons stop on volume. Then run this check again."
+    },
+    "stay": {
+      "title": "Stay on single-wall: your grinder can drive it",
+      "text": "Flow starting at 8–12 seconds is the window both booklets give for a correct extraction. Keep your setup and change one thing at a time when you tune taste. A bottomless portafilter is optional: the manufacturer pitches it only as a way to see how the shot extracts."
+    },
+    "coarser": {
+      "title": "Grind a little coarser",
+      "text": "Dripping without flowing after 12 seconds means the grind is too fine, per both booklets. Go one step coarser, keep the dose within 16–19 g, and time the flow start again. Change one thing at a time."
+    },
+    "swap-test": {
+      "title": "Run the same basket in the stock portafilter",
+      "text": "No source says a bottomless portafilter makes shots faster. Move the same single-wall basket into your stock portafilter, keep the same dose and grind, and time the flow start. If it still starts under 7 seconds, grind or dose is the cause, not the handle."
+    },
+    "sgp-finer": {
+      "title": "Go finer on your Smart Grinder Pro",
+      "text": "The manual puts espresso at settings 1–30 and suggests starting at 12. Go finer one setting at a time and time the flow start after each change. A finer grind may need a slightly larger dose to fill the basket properly."
+    },
+    "sgp-burr": {
+      "title": "Move the upper burr one step finer",
+      "text": "If shots still start under 7 seconds near the finest settings, the manual lets you move the upper burr to extend the range finer. The steps are in the linked guide in this post. Then start again around setting 12 and time each shot."
+    },
+    "esp-finer": {
+      "title": "Go finer on your Encore ESP",
+      "text": "Baratza's espresso range is 1–20: start at the coarse end and go finer one click at a time. A professional review measured about 5 seconds of shot time per click, but on a different machine, so treat that as scale, not a setting. Its grounds clump, so stir them before tamping."
+    },
+    "other-finer": {
+      "title": "Grind finer or raise the dose",
+      "text": "Flow starting under 7 seconds means the grind is too coarse or the basket is under-dosed, per both booklets. Go one step finer, or add dose within 16–19 g, one change at a time, and time again. A finer grind may need a slightly larger dose."
+    },
+    "dose-steps": {
+      "title": "Fine-tune with dose between grind steps",
+      "text": "When one setting runs fast and the next chokes, the grind steps are too big for this basket. Owners in one forum thread were advised to keep the faster setting and change dose in half-gram steps, weighing dose and output. Stay within 16–19 g."
+    },
+    "grinder-limit": {
+      "title": "Go back to the dual-wall basket",
+      "text": "If grind and dose changes still won't get flow starting at 8–12 seconds, your grinder is the limit for single-wall on this machine. Dual-wall is the right setup then, not a failure: the booklets say it regulates the pressure regardless of grind. If you want single-wall later, upgrade the grinder, not the portafilter."
+    }
+  },
+  "rules": [
+    {
+      "when": {
+        "beans": "preground"
+      },
+      "result": "dual-keep"
+    },
+    {
+      "when": {
+        "beans": "old"
+      },
+      "result": "dual-keep"
+    },
+    {
+      "when": {
+        "flow": "notyet",
+        "basket": "dual"
+      },
+      "result": "try-single"
+    },
+    {
+      "when": {
+        "flow": "notyet"
+      },
+      "result": "run-test"
+    },
+    {
+      "when": {
+        "flow": "window"
+      },
+      "result": "stay"
+    },
+    {
+      "when": {
+        "flow": "drips"
+      },
+      "result": "coarser"
+    },
+    {
+      "when": {
+        "flow": "fast",
+        "pf": "bottomless"
+      },
+      "result": "swap-test"
+    },
+    {
+      "when": {
+        "flow": "fast",
+        "grinder": "sgp",
+        "limit": "start"
+      },
+      "result": "sgp-finer"
+    },
+    {
+      "when": {
+        "flow": "fast",
+        "grinder": "sgp",
+        "limit": "tried"
+      },
+      "result": "sgp-burr"
+    },
+    {
+      "when": {
+        "flow": "fast",
+        "grinder": "esp",
+        "limit": "start"
+      },
+      "result": "esp-finer"
+    },
+    {
+      "when": {
+        "flow": "fast",
+        "limit": "start"
+      },
+      "result": "other-finer"
+    },
+    {
+      "when": {
+        "flow": "swing",
+        "limit": "start"
+      },
+      "result": "dose-steps"
+    }
+  ],
+  "default": "grinder-limit"
+}
