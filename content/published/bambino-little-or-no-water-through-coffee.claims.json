@@ -1,0 +1,150 @@
+{
+  "slug": "bambino-little-or-no-water-through-coffee",
+  "itemId": "bambino-little-or-no-water-through-coffee",
+  "claims": [
+    {
+      "statement": "The factory reset in the manual is titled 'Reset Factory Espresso Volume Settings'. It resets the shot volumes and the manual describes no other effect.",
+      "claimIds": [
+        "sage-bambino/us-factory-reset-volumes-only",
+        "bambino-plus/us-factory-reset-volumes-only"
+      ]
+    },
+    {
+      "statement": "Hard-water mineral build-up in the inner components reduces brewing flow, brewing temperature, power and taste. The tank should never be removed or completely emptied during descaling.",
+      "claimIds": [
+        "sage-bambino/us-scale-reduces-flow",
+        "bambino-plus/us-scale-reduces-flow"
+      ]
+    },
+    {
+      "statement": "For 'Water does not flow from the group head. No hot water.', the troubleshooting table lists an empty or unlocked tank, a machine that needs (clean and) descaling, or a coffee-side restriction or blocked basket.",
+      "claimIds": [
+        "sage-bambino/us-no-flow-causes",
+        "bambino-plus/us-no-flow-and-drips-causes",
+        "sage-bambino/gb-no-flow-and-drips",
+        "bambino-plus/gb-no-flow-and-drips"
+      ]
+    },
+    {
+      "statement": "An owner who suspected clogging ran double shots without the portafilter to observe the water flow; another owner said cleaning the shower screens 'is often overlooked'.",
+      "claimIds": [
+        "bambino-plus/owner-empty-group-flow-check-au"
+      ]
+    },
+    {
+      "statement": "On the Bambino, pressing HOT WATER in ready mode starts hot water through the steam wand; pressing any button stops it.",
+      "claimIds": [
+        "sage-bambino/us-hot-water-via-wand"
+      ]
+    },
+    {
+      "statement": "On the Bambino Plus, hot water comes through the steam wand: position the tip over the drip tray, lift the wand and press 1 CUP and MILK FOAM; press 1 CUP to stop.",
+      "claimIds": [
+        "bambino-plus/us-hot-water-via-wand"
+      ]
+    },
+    {
+      "statement": "A loud pump with no water coming through means the tank is empty or below MIN; the fix is to fill it. On the Bambino, the LEDs flash 6 times for 3 seconds when no water is detected.",
+      "claimIds": [
+        "sage-bambino/us-loud-pump-no-water",
+        "bambino-plus/us-loud-pump-no-water"
+      ]
+    },
+    {
+      "statement": "One edition of the booklet adds a second cause for a loud pump with no water: a water filter fitted without soaking; soak it for 5 minutes before inserting.",
+      "claimIds": [
+        "sage-bambino/gb-loud-pump-filter-soak",
+        "bambino-plus/gb-loud-pump-filter-soak"
+      ]
+    },
+    {
+      "statement": "If the machine is on but stops operating, the thermal cutout may have activated because the pump overheated. Switch off (1 CUP + HOT WATER on the Bambino, 1 CUP + STEAM on the Plus, 0.5 seconds), unplug, cool 30–60 minutes, and call support if it persists.",
+      "claimIds": [
+        "sage-bambino/us-thermal-cutout",
+        "bambino-plus/us-thermal-cutout"
+      ]
+    },
+    {
+      "statement": "Wipe the group head interior and shower screen with a damp cloth; rinse baskets after use; use the cleaning tool to unblock basket holes; run hot water through the empty basket and portafilter from time to time.",
+      "claimIds": [
+        "sage-bambino/us-basket-and-shower-screen-cleaning",
+        "bambino-plus/us-basket-and-shower-screen-cleaning"
+      ]
+    },
+    {
+      "statement": "Breville's Bambino Plus tutorial calls shower-screen cleaning an important item for the daily maintenance routine.",
+      "claimIds": [
+        "bambino-plus/shower-screen-daily-tutorial"
+      ]
+    },
+    {
+      "statement": "On the Bambino, the 2 CUP button flashing continuously means the machine needs a clean and descale.",
+      "claimIds": [
+        "sage-bambino/us-scale-reduces-flow"
+      ]
+    },
+    {
+      "statement": "On the Bambino Plus, remove the water filter before adding descaler, and keep the tank installed during the cycle without draining it.",
+      "claimIds": [
+        "bambino-plus/us-descale-setup",
+        "bambino-plus/us-descale-rinse-and-finish"
+      ]
+    },
+    {
+      "statement": "For a blocked basket, use the pin on the end of the cleaning tool to unblock the hole(s).",
+      "claimIds": [
+        "sage-bambino/us-drips-causes",
+        "bambino-plus/us-no-flow-and-drips-causes"
+      ]
+    },
+    {
+      "statement": "Holding the 1 CUP or 2 CUP button runs the pump at pre-infusion pressure for as long as it is held; releasing it starts the extraction.",
+      "claimIds": [
+        "sage-bambino/us-manual-preinfusion",
+        "bambino-plus/us-manual-preinfusion"
+      ]
+    },
+    {
+      "statement": "Espresso should start to flow after 8–12 seconds; if it drips but doesn't flow after 12 seconds the grind is too fine. A grind that looks like powder and feels like flour stops water flowing even under pressure.",
+      "claimIds": [
+        "sage-bambino/us-flow-timing",
+        "bambino-plus/us-flow-timing",
+        "sage-bambino/us-grind-flow"
+      ]
+    },
+    {
+      "statement": "The baskets are designed for 8–11 g (1 cup) and 16–19 g (2 cup). The Bambino manual says tamp at about 15–20 kg (30–40 lb); the Bambino Plus manual says about 10–15 kg (22–33 lb).",
+      "claimIds": [
+        "sage-bambino/us-dose-and-tamp",
+        "bambino-plus/us-dose-tamp-basket-use",
+        "sage-bambino/us-drips-causes"
+      ]
+    },
+    {
+      "statement": "The single-wall basket is for freshly ground whole beans and the dual-wall basket for pre-ground coffee; the Bambino Plus manual also puts beans past 30 days from roast in the dual-wall basket.",
+      "claimIds": [
+        "sage-bambino/us-basket-use",
+        "bambino-plus/us-dose-tamp-basket-use"
+      ]
+    },
+    {
+      "statement": "The manual tells owners to stop using a malfunctioning machine and call support.",
+      "claimIds": [
+        "bambino-plus/us-malfunction-support"
+      ]
+    },
+    {
+      "statement": "One edition of the booklet gives a 2-year guarantee from purchase against defects, during which the manufacturer will repair, replace or refund at its discretion.",
+      "claimIds": [
+        "sage-bambino/gb-guarantee-two-years",
+        "bambino-plus/gb-guarantee-two-years"
+      ]
+    },
+    {
+      "statement": "The manufacturer's warranty page says that after the warranty has expired owners may still buy replacement parts or have the machine repaired by an authorised servicer.",
+      "claimIds": [
+        "bambino-plus/us-after-warranty-route"
+      ]
+    }
+  ]
+}
