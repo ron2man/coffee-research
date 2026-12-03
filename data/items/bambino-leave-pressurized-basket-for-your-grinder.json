@@ -3,14 +3,15 @@
   "id": "bambino-leave-pressurized-basket-for-your-grinder",
   "type": "new-post",
   "niche": "coffee",
-  "status": "idea_approved",
-  "attempts": 1,
+  "status": "researched",
+  "attempts": 0,
   "revisions": 0,
   "createdAt": "2026-11-30T21:09:35.111Z",
-  "updatedAt": "2026-12-02T11:25:49.508Z",
+  "updatedAt": "2026-12-03T06:15:01.839Z",
   "artifacts": {
     "idea": "data/ideas/bambino-leave-pressurized-basket-for-your-grinder.json",
-    "idea-judge": "data/idea-scores/bambino-leave-pressurized-basket-for-your-grinder.json"
+    "idea-judge": "data/idea-scores/bambino-leave-pressurized-basket-for-your-grinder.json",
+    "research": "data/research/bambino-leave-pressurized-basket-for-your-grinder.json"
   },
   "history": [
     {
@@ -40,7 +41,13 @@
       "to": "idea_approved",
       "by": "idea-judge",
       "reason": "Second pick: in focus (Bambino plus Smart Grinder Pro/Encore ESP), with four recent YouTube comments on two channels and a real buy-or-keep decision. The top guide gives only generic readiness rules with no grinder-by-basket check. This card absorbs the portafilter-fit card's reader."
+    },
+    {
+      "at": "2026-12-03T06:15:01.839Z",
+      "from": "idea_approved",
+      "to": "researched",
+      "by": "research",
+      "reason": "The decision can be answered from supported claims. Breville and Sage booklets for both machines say which basket goes with which coffee. The US booklets say a single-wall basket ships fitted. The Smart Grinder Pro manual and a CoffeeGeek measured test of the Encore ESP cover each grinder's espresso range. Breville US lists the 54 mm Naked Portafilter as working with the Bambino. Owner reports describe what happens when an owner switches with a Smart Grinder Pro. No source covers bottomless shots that gush right after pre-infusion. That gap is listed in unknowns, and the writer can use the manuals' flow-timing rules instead."
     }
-  ],
-  "lastError": "bambino-leave-pressurized-basket-for-your-grinder: invalid card knowledge/accessories/breville-naked-portafilter.md: Variant bea204wlw0zna1-us name \"Breville the Naked Portafilter 54mm\" puts \"the\" after the brand; use \"<Brand> <Model>\""
+  ]
 }

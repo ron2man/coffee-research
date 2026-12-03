@@ -1,6 +1,6 @@
 # Bambino Plus
 
-Covers the Breville US brushed stainless steel SKU and the Sage UK SKU. Steam, auto-milk, no-flow, shot-timing and volume-programming claims come from the US Y25 and UK K25 booklets. Owner reports on deeper faults are from Australia and are labelled as such.
+Covers the Breville US brushed stainless steel SKU and the Sage UK SKU. Steam, auto-milk, no-flow, shot-timing, volume-programming and basket claims come from the US Y25 and UK K25 booklets. Owner reports on deeper faults and on switching baskets are from Australia and are labelled as such.
 
 ```json
 {
@@ -8,7 +8,7 @@ Covers the Breville US brushed stainless steel SKU and the Sage UK SKU. Steam, a
   "id": "bambino-plus",
   "name": "Bambino Plus",
   "category": "machines",
-  "updatedAt": "2026-12-02",
+  "updatedAt": "2026-12-03",
   "variants": [
     {
       "id": "bes500bss1bus1",
@@ -155,6 +155,24 @@ Covers the Breville US brushed stainless steel SKU and the Sage UK SKU. Steam, a
       "url": "https://www.justanswer.com/appliance/qcyk3-bambino-plus-months-old-when-try-pull-shot.html",
       "type": "owner-report",
       "accessedAt": "2026-12-02"
+    },
+    {
+      "id": "coffeegeek-bambino-plus-first-look",
+      "url": "https://coffeegeek.com/reviews/firstlooks/breville-bambino-plus-first-look/",
+      "type": "professional-test",
+      "accessedAt": "2026-12-03"
+    },
+    {
+      "id": "coffeesnobs-860868",
+      "url": "https://coffeesnobs.com.au/forum/equipment/brewing-equipment-midrange-500-1500/860868-tips-and-help-on-my-move-to-a-single-wall-non-pressurised-basket-with-bambino-plus",
+      "type": "owner-report",
+      "accessedAt": "2026-12-03"
+    },
+    {
+      "id": "breville-us-bep501",
+      "url": "https://www.breville.com/en-us/product/bep501",
+      "type": "manufacturer",
+      "accessedAt": "2026-12-03"
     }
   ],
   "claims": [
@@ -956,6 +974,108 @@ Covers the Breville US brushed stainless steel SKU and the Sage UK SKU. Steam, a
         }
       ],
       "note": "The Y25 booklet calls only the pulsing pump sound normal. A JustAnswer Q&A (snippet only) treats steam with no water from the group head of a two-month-old Bambino Plus as a possible air, pump or heater fault. An Australian owner (owner-solenoid-fixed-free-au) linked steam to the group head with a stuck 3-way solenoid. Don't call preinfusion steam normal."
+    },
+    {
+      "id": "single-wall-installed",
+      "statement": "Both the US Y25 and UK K25 booklets' accessories lists say the 2-cup single-wall filter basket comes installed in the portafilter, with the dual-wall baskets supplied separately.",
+      "status": "supported",
+      "verifiedAt": "2026-12-03",
+      "evidence": [
+        {
+          "sourceId": "breville-us-manual",
+          "locator": "English p. 8, Accessories — '* 2 cup single wall filter basket comes installed in the portafilter'"
+        },
+        {
+          "sourceId": "sage-gb-manual-k25",
+          "locator": "p. 7, Accessories — '* 2 cup single wall filter basket comes installed'"
+        }
+      ],
+      "note": "Page numbers follow the catalog copies' PDF page markers. CoffeeGeek reports that the earliest Bambino Plus units shipped with dual-wall baskets only (see pro-review-basket-dose-and-grinder), so older machines may differ."
+    },
+    {
+      "id": "gb-basket-use",
+      "variantId": "ses500bss4guk1",
+      "statement": "The UK K25 booklet says single-wall baskets should be used when grinding fresh whole beans and let you experiment with grind, dose and tamp. Dual-wall baskets are for pre-ground coffee and beans past the 30-day roast date and 'regulate the pressure and helps to optimise the extraction regardless of the grind, dose and tamp pressure or freshness'. It adds that with a finer espresso grind in the single-wall baskets, you may need to increase the grind amount so the basket is correctly dosed.",
+      "status": "supported",
+      "verifiedAt": "2026-12-03",
+      "evidence": [
+        {
+          "sourceId": "sage-gb-manual-k25",
+          "locator": "p. 9, Single Wall Filter Baskets; Dual Wall Filter Baskets"
+        },
+        {
+          "sourceId": "sage-gb-manual-k25",
+          "locator": "p. 10, Note — 'when using a finer espresso grind with the Single Wall filter baskets, you may need to increase the grind amount'"
+        }
+      ],
+      "note": "The US Y25 booklet gives the same single/dual-wall split (us-dose-tamp-basket-use) but its catalog copy has no matching 'finer grind, larger dose' note."
+    },
+    {
+      "id": "gb-no-crema-single-wall-preground",
+      "variantId": "ses500bss4guk1",
+      "statement": "The UK K25 troubleshooting table lists 'Single Wall filter baskets are being used with pre-ground coffee' as a cause of 'No crema', with the fix 'Ensure you use Dual Wall filter baskets with pre-ground coffee'. The same row's other causes are too light a tamp, too coarse a grind, stale beans or pre-ground coffee, and a blocked basket.",
+      "status": "supported",
+      "verifiedAt": "2026-12-03",
+      "evidence": [
+        {
+          "sourceId": "sage-gb-manual-k25",
+          "locator": "p. 21, Troubleshooting — No crema"
+        }
+      ],
+      "note": "The US Y25 'No crema' row (English p. 22) lists the tamp, grind, freshness and blocked-basket causes but not the single-wall/pre-ground cause."
+    },
+    {
+      "id": "pro-review-plastic-insert-and-spouts",
+      "statement": "CoffeeGeek's Bambino Plus first look (Mark Prince, updated 19 May 2024) says the portafilter is steel and its spouts 'are built into the metal of the portafilter, and are not removable'. It says 'Inside the portafilter is the plastic insert channeling director. I recommend removing this (at your own risk)'.",
+      "status": "supported",
+      "verifiedAt": "2026-12-03",
+      "evidence": [
+        {
+          "sourceId": "coffeegeek-bambino-plus-first-look",
+          "locator": "Out of the Box — 'the spouts are built into the metal of the portafilter, and are not removable'; 'Inside the portafilter is the plastic insert channeling director. I recommend removing this (at your own risk)'"
+        }
+      ],
+      "note": "Reviewer's opinion on a review unit (first published 2018). Breville's Y25 and K25 booklets don't mention the insert or its removal, and no source says what removing it does to flow or the warranty. Don't advise cutting the portafilter."
+    },
+    {
+      "id": "pro-review-basket-dose-and-grinder",
+      "statement": "The same CoffeeGeek review says the first Bambino Plus units shipped with only dual-wall pressurized baskets, and that single-wall baskets were included by 2019. It captions the dual-wall baskets 'The double wall filters, if you use a basic grinder or preground coffee. Put these in a drawer.' It found the double basket 'most comfortable with about 17.5g' despite Breville's claim of 18–22 g. The reviewer used the machine with a Rancilio Stile grinder, captioned 'The better the grinder, the better the espresso output of the Bambino Plus.'",
+      "status": "supported",
+      "verifiedAt": "2026-12-03",
+      "evidence": [
+        {
+          "sourceId": "coffeegeek-bambino-plus-first-look",
+          "locator": "Out of the Box — basket history and double-wall caption; Espresso Quality — dose trials 'The double basket is most comfortable with about 17.5g inside'; Rancilio Stile photo caption"
+        }
+      ],
+      "note": "The 18–22 g figure is CoffeeGeek's report of Breville's box claim; the current booklets say 16–19 g for the 2-cup basket (us-dose-tamp-basket-use)."
+    },
+    {
+      "id": "owner-sgp-single-wall-au",
+      "statement": "On CoffeeSnobs (Australia), a Bambino Plus and Smart Grinder Pro owner moved from the dual-wall to a single-wall basket (23 Mar 2021). They went from grind setting 18 to 12 and from 10.6 to 13 seconds of grind time without filling the basket, and found the coffee 'much stronger than before', 'bordering on tasting more like coffee from a French Press'. Another owner in the thread (June 2021) reported about 17 ml instead of 30 ml in 16 s at grind 13 with one bean. With another bean they got 36 g in 30 s that tasted bitter then sour, swinging 'from over-extracted, straight to under-extracted'. Replies said 12 was 'ballpark correct' and suggested weighing a 15–18 g dose and the output for 1:2, WDT and fresh beans. One said to change dose in 0.5 g steps because the Smart Grinder Pro's steps felt too large. Another said that if 1:2 still couldn't be reached, 'I would be thinking of upgrading your grinder'.",
+      "status": "supported",
+      "verifiedAt": "2026-12-03",
+      "evidence": [
+        {
+          "sourceId": "coffeesnobs-860868",
+          "locator": "combat1, 23/03/2021 (OP); jafa1970, 24/03/2021; SniffCoffee, 24/03/2021; Boshek, 24/06/2021 and 26/06/2021; Qwertybot, 27/06/2021; Erimus, 03/11/2021"
+        }
+      ],
+      "note": "AU owner reports from 2021; the second owner's grinder isn't stated in our read. Owner experience, not a specification of either product."
+    },
+    {
+      "id": "us-encore-esp-bundle",
+      "variantId": "bes500bss1bus1",
+      "statement": "Breville US sells a 'Baratza Encore™ ESP x the Bambino® Plus' bundle. The page lists '1 & 2 cup single and dual wall filter baskets' with the machine and says the Encore ESP's 'settings 1-20 offer high-resolution adjustments required for espresso'. It gives no guidance on which basket to use with the grinder.",
+      "status": "supported",
+      "verifiedAt": "2026-12-03",
+      "evidence": [
+        {
+          "sourceId": "breville-us-bep501",
+          "locator": "Product title; '54 mm stainless steel portafilter delivers full flavor with dual and single wall filters'; Technical Specifications — Accessories"
+        }
+      ],
+      "note": "The Sage UK bundle page (sageappliances.com/en-gb/product/bep500) was not read. Don't use the bundle price."
     }
   ]
 }

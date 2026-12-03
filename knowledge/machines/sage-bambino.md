@@ -1,6 +1,6 @@
 # Sage Bambino
 
-UK brushed stainless steel variant, plus the US Breville Bambino. No-flow, slow-drip, shot-timing and volumetric-programming claims come from the US M26 and UK G21 booklets. Whether group-head steam during preinfusion is normal is recorded as unknown.
+UK brushed stainless steel variant, plus the US Breville Bambino. No-flow, slow-drip, shot-timing, volumetric-programming and basket claims come from the US M26 and UK G21 booklets. Whether group-head steam during preinfusion is normal is recorded as unknown.
 
 ```json
 {
@@ -8,7 +8,7 @@ UK brushed stainless steel variant, plus the US Breville Bambino. No-flow, slow-
   "id": "sage-bambino",
   "name": "Sage Bambino",
   "category": "machines",
-  "updatedAt": "2026-12-02",
+  "updatedAt": "2026-12-03",
   "variants": [
     {
       "id": "ses450bss4guk1",
@@ -598,6 +598,38 @@ UK brushed stainless steel variant, plus the US Breville Bambino. No-flow, slow-
         }
       ],
       "note": "Because the buttons stop on volume, a puck that flows faster or slower reaches that volume sooner or later, so the time varies. No source gives a normal range or explains one owner's report of 28 s, then 24–26 s, then 28 s again after a power cycle (one YouTube comment). The writer may say shot time follows flow, but shouldn't give a tolerance or diagnose the power-cycle pattern."
+    },
+    {
+      "id": "gb-basket-use",
+      "variantId": "ses450bss4guk1",
+      "statement": "The UK G21 booklet says single-wall baskets should be used when grinding fresh whole beans and let you experiment with grind, dose and tamp. Dual-wall baskets should be used with pre-ground coffee and beans past the 30-day roast date, and 'regulate the pressure and helps to optimise the extraction regardless of the grind, dose and tamp pressure or freshness'. The supplied baskets are designed for 8–11 g (1 cup) and 16–19 g (2 cup), and the grind amount and size should be adjusted when switching between them.",
+      "status": "supported",
+      "verifiedAt": "2026-12-03",
+      "evidence": [
+        {
+          "sourceId": "sage-gb-bambino-manual-g21",
+          "locator": "pp. 12–13, Filter Baskets; Single Wall Filter Baskets; Dual Wall Filter Baskets"
+        }
+      ],
+      "note": "The G21 accessories list (p. 10) names both basket types but, unlike the US M26 booklet, doesn't say which one comes fitted in the portafilter."
+    },
+    {
+      "id": "us-single-wall-installed",
+      "variantId": "bes450bss1bus1",
+      "statement": "The US M26 booklet's accessories list says the 2-cup single-wall filter basket 'comes installed in the portafilter', with the dual-wall baskets listed separately for pre-ground coffee. It says dual-wall baskets 'regulate the pressure and help to optimize the extraction regardless of the grind, dose, tamp pressure or freshness'.",
+      "status": "supported",
+      "verifiedAt": "2026-12-03",
+      "evidence": [
+        {
+          "sourceId": "breville-us-bambino-manual",
+          "locator": "p. 8, Accessories — '* 2 cup single wall filter basket comes installed in the portafilter'"
+        },
+        {
+          "sourceId": "breville-us-bambino-manual",
+          "locator": "p. 10, Filter Baskets — Dual Wall Filter Baskets"
+        }
+      ],
+      "note": "Page numbers follow the catalog copy's PDF page markers. Older units or other booklet editions may differ."
     }
   ]
 }
