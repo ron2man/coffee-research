@@ -3,15 +3,16 @@
   "id": "bambino-leave-pressurized-basket-for-your-grinder",
   "type": "new-post",
   "niche": "coffee",
-  "status": "researched",
+  "status": "briefed",
   "attempts": 0,
   "revisions": 0,
   "createdAt": "2026-11-30T21:09:35.111Z",
-  "updatedAt": "2026-12-03T06:15:01.839Z",
+  "updatedAt": "2026-12-03T07:07:55.723Z",
   "artifacts": {
     "idea": "data/ideas/bambino-leave-pressurized-basket-for-your-grinder.json",
     "idea-judge": "data/idea-scores/bambino-leave-pressurized-basket-for-your-grinder.json",
-    "research": "data/research/bambino-leave-pressurized-basket-for-your-grinder.json"
+    "research": "data/research/bambino-leave-pressurized-basket-for-your-grinder.json",
+    "angle": "data/briefs/bambino-leave-pressurized-basket-for-your-grinder.json"
   },
   "history": [
     {
@@ -48,6 +49,13 @@
       "to": "researched",
       "by": "research",
       "reason": "The decision can be answered from supported claims. Breville and Sage booklets for both machines say which basket goes with which coffee. The US booklets say a single-wall basket ships fitted. The Smart Grinder Pro manual and a CoffeeGeek measured test of the Encore ESP cover each grinder's espresso range. Breville US lists the 54 mm Naked Portafilter as working with the Bambino. Owner reports describe what happens when an owner switches with a Smart Grinder Pro. No source covers bottomless shots that gush right after pre-infusion. That gap is listed in unknowns, and the writer can use the manuals' flow-timing rules instead."
+    },
+    {
+      "at": "2026-12-03T07:07:55.723Z",
+      "from": "researched",
+      "to": "briefed",
+      "by": "angle",
+      "reason": "There is a distinct contribution. The Bambino and Bambino Plus booklets give a flow-start window (8–12 s; under 7 s means too coarse or under-dosed; drips after 12 s means too fine). They also tie basket choice to bean freshness, not skill, and the US Bambino and both Bambino Plus booklets say the single-wall basket ships fitted. Together with the Smart Grinder Pro's documented range and upper-burr step and the Encore ESP's range, that gives an owner a test they can run on their own grinder to decide between dual-wall, single-wall in the stock portafilter, or bottomless. None of the three pages I opened (Breville's blog, Coffeeblog, Complete Home Barista) gives a timing test, a grinder-specific step, or the fitted-basket fact. I couldn't open a forum page: Reddit search returned only mirrors and Home-Barista returns 403. The forum view comes from the research artifact's CoffeeSnobs owner report."
     }
   ]
 }

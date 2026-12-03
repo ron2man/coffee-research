@@ -1,0 +1,119 @@
+{
+  "thesis": "Before you pull the pressurized basket or buy a bottomless portafilter, check which basket you actually have and time when your shot starts to flow: single-wall is right only if your grinder can get flow starting within the manual's 8–12-second window, and a bottomless portafilter shows a problem rather than fixing it.",
+  "reader": "A Bambino or Bambino Plus owner (Sage in the UK) a few weeks or months in, grinding with an entry grinder such as a Smart Grinder Pro or Encore ESP (or using pre-ground). They are thinking about removing the pressurized (dual-wall) basket or the plastic insert, or going bottomless, and they're worried about gushing or choking shots.",
+  "readerDecision": "Keep the dual-wall basket, use the single-wall basket in the stock portafilter, or go bottomless, based on what their current grinder and beans can support, and whether switching back is fine.",
+  "whatCompetitorsMiss": [
+    "None of the three pages opened says that Breville's US Bambino booklet and both the US and UK Bambino Plus booklets ship the 2-cup single-wall basket already fitted, so many owners asking how to leave the pressurized basket may already be on single-wall.",
+    "None gives a timing test. Complete Home Barista explicitly gives no timing targets, and Breville's blog offers only 'as your skill increases'. Nobody uses the Bambino manuals' flow-start window (8–12 s, under 7 s, drips after 12 s) to tell whether the grinder can drive a single-wall basket.",
+    "None names a grinder or its range. Breville's blog says only 'a premium burr grinder', and Coffeeblog says only 'fine enough' and links to buying guides. Nobody gives the Smart Grinder Pro's start-at-12, upper-burr step and start-at-30 for dual-wall, or the Encore ESP's 1–20 espresso range.",
+    "Coffeeblog says a bottomless portafilter's main value is seeing channeling, and Complete Home Barista says a new handle won't fix a grinder that can't adjust finely enough. But none gives a same-basket comparison the reader can run to separate the portafilter from the grinder.",
+    "Breville's blog and Coffeeblog both call the pressurized basket valid, but they tie the choice to skill or palate. None mentions the Bambino booklets' rule: pre-ground or beans more than 30 days past roast mean dual-wall, whatever your skill.",
+    "None addresses the two things owners in the demand signals actually ask: removing the Bambino Plus portafilter's plastic insert, and cutting the spouts off the stock portafilter."
+  ],
+  "ourContribution": "decision-rule",
+  "contributionDetail": "A five-step decision rule, built as one troubleshooter (bambino-basket-grinder-check). Each step is a manual claim unless marked editorial.\n\n1. Which basket is in your portafilter now? The US Bambino (M26) and the US and UK Bambino Plus booklets say the 2-cup single-wall basket comes installed, with the dual-wall baskets supplied separately (sage-bambino/us-single-wall-installed, bambino-plus/single-wall-installed). The UK Bambino G21 booklet doesn't say which basket is fitted, and CoffeeGeek reports that the earliest Bambino Plus units shipped dual-wall only, so check. Telling the two apart by looking at the underside of the basket is editorial: a dual-wall basket has a second inner wall and a single exit hole, a single-wall basket has holes across the base. If you're already on single-wall, the 'leave the pressurized basket' question is already answered, and the real question is step 3.\n\n2. Check your beans. Pre-ground, or more than 30 days past roast, means dual-wall, per both machines' booklets (sage-bambino/us-basket-use, sage-bambino/gb-basket-use, bambino-plus/us-dose-tamp-basket-use, bambino-plus/gb-basket-use). The UK Bambino Plus table even lists single-wall with pre-ground coffee as a cause of no crema (bambino-plus/gb-no-crema-single-wall-preground). Stop here: keep dual-wall.\n\n3. The flow-start test on the single-wall basket, with the grinder you own. Dose the 2-cup basket within 16–19 g, tamp as your booklet says (Bambino 15–20 kg, Bambino Plus 10–15 kg), press 2 CUP and count until coffee starts to flow. Time the flow start, not the whole shot, because the buttons stop on volume (sage-bambino/pro-review-volumetric-not-timed). 8–12 s means your grinder supports single-wall: stay. Under 7 s means grind finer or raise the dose. Drips but no flow after 12 s means grind coarser. Change one thing at a time (us-flow-timing, us-fast-start-under-extraction, gb-shot-timing-and-volumes). The UK Bambino Plus booklet notes a finer grind in single-wall may need a larger dose.\n\n4. Grinder-specific next steps, only if step 3 won't land.\n- Smart Grinder Pro: espresso is 1–30, start at 12. Still under 7 s at the finest settings? Move the upper burr one step finer (breville-smart-grinder-pro/upper-burr-extends-range) and link {{guide:smart-grinder-pro-too-coarse-at-finest-setting}} rather than repeating its sub-steps. If you go back to dual-wall, Breville's NA manual says start that basket at setting 30 and go finer only if needed (basket-guidance-us).\n- Encore ESP: espresso is 1–20, start at the coarse end and move finer (baratza-encore-esp/espresso-settings). CoffeeGeek measured about 5 s of shot time per click, but on a Breville Dual Boiler, not a Bambino, so give it as a sense of scale, not a setting.\n- Either grinder, editorial: if one step runs fast and the next drips, make the fine adjustment with dose in half-gram steps, as replies in the CoffeeSnobs thread suggested (bambino-plus/owner-sgp-single-wall-au), and remember CoffeeGeek calls both grinders clumpy for espresso.\n- If you still can't get into 8–12 s after that, your grinder is the limit for single-wall on this machine (editorial inference). Going back to dual-wall is the correct setup, not a failure: the booklets say it 'regulates the pressure… regardless of the grind'.\n\n5. Bottomless: decide after step 3, not before. Breville and Sage pitch the 54 mm Naked Portafilter only to 'visually diagnose' extraction (breville-naked-portafilter/diagnose-extraction). No source says bottomless changes flow speed. If you already own one and it gushes right after pre-infusion, put that same single-wall basket in the stock portafilter and run the step 3 test (editorial). If the stock one also starts under 7 s, the grinder or dose is the cause, not the handle. Don't cut the stock portafilter: CoffeeGeek says the spouts are built into the steel. CoffeeGeek's reviewer suggests removing the plastic insert 'at your own risk', the booklets don't mention it, and no source says what removing it does.\n\nEnding: if the free steps fail, the smallest sensible purchase is a grinder, not a portafilter or basket. Point to the existing bambino-grinder tool. Keeping the machine and the dual-wall basket is the default recommendation.",
+  "mustInclude": [
+    "Recommendation in the first paragraph: check which basket is already fitted and run the flow-start test before buying anything. A bottomless portafilter is a viewing tool, not a fix.",
+    "The step 3 test the reader runs on what they own: 2-cup single-wall basket, 16–19 g, count from pressing 2 CUP until flow starts. 8–12 s means stay single-wall, under 7 s means finer or more dose, drips after 12 s means coarser. One change at a time. Time the flow start, not total shot time (the buttons stop on volume).",
+    "The fitted-basket fact: the US Bambino and the US and UK Bambino Plus booklets say the 2-cup single-wall basket comes installed. The UK Bambino booklet doesn't say, and early Bambino Plus units shipped dual-wall only, so the reader should check theirs.",
+    "The freshness rule from both machines' booklets: pre-ground or beans more than 30 days past roast mean dual-wall, whatever the grinder.",
+    "Per-variant differences stated plainly: Bambino tamp 15–20 kg vs Bambino Plus 10–15 kg. Only the UK Bambino Plus booklet lists single-wall with pre-ground as a no-crema cause and notes a finer grind may need more dose. The Smart Grinder Pro's 'start dual-wall at setting 30' is in the North American manual only.",
+    "Smart Grinder Pro branch: start at 12 in the 1–30 espresso range, then the upper-burr step. Link {{guide:smart-grinder-pro-too-coarse-at-finest-setting|still fast at setting 1}} instead of repeating its steps.",
+    "Encore ESP branch: 1–20 espresso range, start coarse and go finer. CoffeeGeek's ~5 s per click was measured on a Dual Boiler, not a Bambino, and must be labelled that way.",
+    "Owner-report context labelled as such: a 2021 Australian Bambino Plus + Smart Grinder Pro owner went from setting 18 to 12 when moving to single-wall, and others were advised to weigh dose and output and adjust dose in small steps.",
+    "A clear statement that going back to the dual-wall basket is the correct setup when the grinder can't reach the window, not a failure. Quote the booklets' 'regulate the pressure… regardless of the grind'.",
+    "The bottomless section: Breville and Sage describe the Naked Portafilter only as a way to diagnose extraction. The same-basket swap test separates the handle from the grinder. Do not claim bottomless causes gushing.",
+    "Plastic insert and spouts: CoffeeGeek says the spouts are built into the steel and suggests removing the insert at your own risk. The booklets don't mention the insert and no source says what removing it does. Don't cut the portafilter.",
+    "A 'When I'd choose differently' section: e.g. someone who only drinks milk drinks with older beans keeps dual-wall, and someone already landing in 8–12 s who wants to see channeling might add a bottomless portafilter.",
+    "A don't-buy / keep-yours path: keep the machine and baskets you have, and the smallest purchase if the test fails is a grinder (point to the bambino-grinder tool), not a portafilter.",
+    "Collapsed 'How this guide was put together' section with sources: Breville and Sage booklets, the Smart Grinder Pro manual, CoffeeGeek reviews, the CoffeeSnobs thread, and the Breville and Sage naked portafilter pages."
+  ],
+  "leaveOut": [
+    "Any claim that a bottomless portafilter itself makes shots run faster or gush. Unknown; the only hint is a Home-Barista snippet we couldn't open.",
+    "Advice to cut the spouts off the stock portafilter.",
+    "Any claim about what removing the plastic insert does to flow or the warranty, or whether current units still have it (unknown).",
+    "Claims that the Smart Grinder Pro or Encore ESP has been tested with a Bambino single-wall basket. No such test exists.",
+    "Encore ESP setting 11 as a Bambino starting point.",
+    "Whether the Naked Portafilter includes a basket, and whether Sage UK lists the Bambino under 'Works With' (both unknown).",
+    "The Breville US Encore ESP x Bambino Plus bundle and any prices, retailers or market-specific bundles.",
+    "The CoffeeGeek '18–22 g' box claim. Use the booklets' 16–19 g.",
+    "Warranty lengths, the history of pressurized baskets, crema-chemistry explanations, spec tables and generic dialling-in tips unrelated to the flow-start test.",
+    "Any 'we tested' or 'we measured' language.",
+    "Naming specific upgrade grinders. No supported grinder comparison for the Bambino is in this research."
+  ],
+  "assets": [
+    "bambino-basket-grinder-check",
+    "bambino-grinder"
+  ],
+  "offerTouchpoints": [
+    {
+      "productId": "bambino-plus",
+      "role": "dont-buy"
+    },
+    {
+      "productId": "sage-bambino",
+      "role": "dont-buy"
+    },
+    {
+      "productId": "breville-naked-portafilter",
+      "role": "alternative"
+    }
+  ],
+  "claimIds": [
+    "sage-bambino/us-basket-use",
+    "sage-bambino/gb-basket-use",
+    "sage-bambino/us-single-wall-installed",
+    "sage-bambino/us-dose-and-tamp",
+    "sage-bambino/us-flow-timing",
+    "sage-bambino/us-fast-start-under-extraction",
+    "sage-bambino/gb-shot-timing-and-volumes",
+    "sage-bambino/us-low-pressure-preinfusion",
+    "sage-bambino/us-manual-preinfusion",
+    "sage-bambino/us-grind-flow",
+    "sage-bambino/pro-review-volumetric-not-timed",
+    "sage-bambino/portafilter-diameter",
+    "bambino-plus/us-dose-tamp-basket-use",
+    "bambino-plus/gb-basket-use",
+    "bambino-plus/single-wall-installed",
+    "bambino-plus/gb-no-crema-single-wall-preground",
+    "bambino-plus/us-flow-timing",
+    "bambino-plus/us-fast-start-under-extraction",
+    "bambino-plus/gb-shot-timing-and-volumes",
+    "bambino-plus/us-manual-preinfusion",
+    "bambino-plus/us-low-pressure-preinfusion",
+    "bambino-plus/portafilter-diameter",
+    "bambino-plus/pro-review-plastic-insert-and-spouts",
+    "bambino-plus/pro-review-basket-dose-and-grinder",
+    "bambino-plus/owner-sgp-single-wall-au",
+    "breville-smart-grinder-pro/espresso-range-and-start",
+    "breville-smart-grinder-pro/basket-guidance-us",
+    "breville-smart-grinder-pro/espresso-limitations-review",
+    "breville-smart-grinder-pro/upper-burr-extends-range",
+    "baratza-encore-esp/espresso-settings",
+    "baratza-encore-esp/pro-test-espresso-dual-boiler",
+    "breville-naked-portafilter/us-fits-bambino",
+    "breville-naked-portafilter/gb-fits-54mm",
+    "breville-naked-portafilter/diagnose-extraction"
+  ],
+  "competitorsReviewed": [
+    {
+      "url": "https://www.breville.com/en-us/blog/coffee-and-espresso/pressurized-vs-non-pressurized-portafilter",
+      "summary": "Opened this run. Breville's own explainer says to start pressurized and consider switching 'as your skill level increases'. It says single-wall needs 'a premium burr coffee grinder', and keeping both baskets 'could be nice'. It names no grinder or range, gives no timing or readiness test, and doesn't mention the Bambino in the body. It doesn't say which basket ships fitted, and bottomless appears only in a closing promotion. It misses the reader's real question: whether the grinder they own can drive a single-wall basket on this machine."
+    },
+    {
+      "url": "https://coffeeblog.co.uk/pressurised-portafilter-baskets/",
+      "summary": "Opened this run (Kev, updated 20 May 2024; the author sells coffee). It argues that pressurized baskets make 'artificial' crema, but calls them valid ('horses for courses') for people who don't want a good grinder. It says the Bambino Plus comes with both basket types, and that a bottomless portafilter's main value is seeing channeling. It names no grinder and gives no timing test or Bambino flow window. It doesn't say the single-wall basket ships fitted, and it doesn't address the plastic insert or cutting spouts."
+    },
+    {
+      "url": "https://completehomebarista.com/guides/best-bottomless-portafilter-breville-bambino/",
+      "summary": "Opened this run (no author or date, no testing). A bottomless-portafilter buying guide for the Bambino. It says to check basket compatibility and dose range, and warns that 'a new handle will not solve' a grinder that can't adjust finely enough. It gives no timing targets, names no grinder, and recommends no basket. It doesn't cover the fitted single-wall basket or offer a test to tell the handle from the grinder. The reader is left to buy first and diagnose later."
+    }
+  ],
+  "titleOptions": [
+    "Bambino dual-wall or single-wall basket? Let your grinder decide",
+    "Leaving the Bambino's pressurized basket? Run this flow test first",
+    "Going bottomless on a Bambino? Check your grinder before you buy"
+  ],
+  "slug": "bambino-leave-pressurized-basket-for-your-grinder",
+  "metaDescription": "Check which basket your Bambino has, then time one shot: the 8–12-second flow test shows if your grinder can handle single-wall or bottomless."
+}
