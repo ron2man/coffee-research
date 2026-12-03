@@ -3,17 +3,18 @@
   "id": "bambino-slow-start-steam-preinfusion-is-it-normal",
   "type": "new-post",
   "niche": "coffee",
-  "status": "briefed",
+  "status": "drafted",
   "attempts": 0,
   "revisions": 0,
   "createdAt": "2026-12-01T04:08:35.112Z",
-  "updatedAt": "2026-12-03T01:06:31.567Z",
+  "updatedAt": "2026-12-03T02:07:11.468Z",
   "artifacts": {
     "idea": "data/ideas/bambino-slow-start-steam-preinfusion-is-it-normal.json",
     "idea-judge": "data/idea-scores/bambino-slow-start-steam-preinfusion-is-it-normal.json",
     "research": "data/research/bambino-slow-start-steam-preinfusion-is-it-normal.json",
     "angle": "data/briefs/bambino-slow-start-steam-preinfusion-is-it-normal.json",
-    "toolsmith": "data/tools/bambino-slow-start-steam-preinfusion-is-it-normal.json"
+    "toolsmith": "data/tools/bambino-slow-start-steam-preinfusion-is-it-normal.json",
+    "writer": "content/drafts/bambino-slow-start-steam-preinfusion-is-it-normal.json"
   },
   "history": [
     {
@@ -57,6 +58,13 @@
       "to": "briefed",
       "by": "angle",
       "reason": "There's a distinct contribution. No page we found gives a Bambino owner one rule for reading a shot, so the post supplies it: time to first drops plus taste decide the grind, cup size decides the programmed volume, and the stop time is ignored because the buttons stop on volume. Breville's 8–12 s window, the under-7 s and after-12 s rules, the volumetric presets and the programming steps are all supported for both machines in the US and UK. Two things are unknown: whether group steam during preinfusion is normal, and why stop times change after a power cycle. The post says so openly and routes steam that comes with little water to the no-flow checks, so it never needs a human measurement to stay honest. The pages we could read (CoffeeGeek, Cafe and Crema) each cover one piece. The owner threads on Home-Barista returned 403."
+    },
+    {
+      "at": "2026-12-03T02:07:11.468Z",
+      "from": "briefed",
+      "to": "drafted",
+      "by": "writer",
+      "reason": "First draft from the brief. Thesis: judge the shot by when the first drops appear and how it tastes; grind fixes flow, reprogramming fixes cup size, and stop time is a result. The tool bambino-shot-timing-normal-or-not is placed after the one-shot test. Everything the brief left out stays out: steam is never called normal, no stop-time tolerance is given, and the power-cycle pattern is not explained. CoffeeGeek's 8–10 s preinfusion and 50 s cap are credited to the reviewer. offerIds is empty because both touchpoints are dont-buy. The post does suggest a generic scale as the smallest purchase. No espresso-scale card exists, so that is a missing product type and needs a future guide (suggested slug: espresso-scale-for-bambino). The no-flow checks link {{guide:bambino-little-or-no-water-through-coffee|…}}. That item has passed the post judge but is not in existingContent yet, so the link shows as plain text until it is published. The body has no inline links."
     }
   ]
 }

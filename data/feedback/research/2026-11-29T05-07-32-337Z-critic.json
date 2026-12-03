@@ -82,7 +82,7 @@
       "suggestion": "The tuner can close the output-size finding and the 'only changed cards' and 'budget' prompt changes once they are in the prompt. Keep the competitor-fetch, source-type and SKU findings open."
     }
   ],
-  "addressedBy": null,
+  "addressedBy": "research-2026-12-01T01-06-24-665Z",
   "summary": "This is a strong batch. All three spot-checked sources (CoffeeGeek's Smart Grinder Pro review, the Home Coffee Machine Repairs flow-meter article and the CoffeeSnobs 3-beeps thread) say what the cards claim. The factory-default dispute and the unreadable Breville support article are both recorded honestly, and no run went over its budget. The main fix: the sour/bitter run judged all three competitors from search snippets without opening them, which the last critic review already flagged. Smaller repeat problems: retailer and editorial pages are still typed professional-test, and the unconfirmed SES878 SKU is still on the card.",
   "keep": [
     "Disputes are recorded with every source and a practical rule for the writer: the upper-burr default, '6' per the manual against '5' per CoffeeGeek (verified on the live page), with advice to note your own position first.",

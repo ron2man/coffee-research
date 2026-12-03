@@ -79,7 +79,7 @@
       "suggestion": "Resolve sources to their canonical public URL before recording them. Don't record internal hosting domains."
     }
   ],
-  "addressedBy": null,
+  "addressedBy": "research-2026-12-01T01-06-24-665Z",
   "summary": "Evidence quality in this batch is high. Locators quote real text, unknowns and disputes are recorded honestly, owner reports are labelled, and every idea keeps a keep-what-you-have path. My three spot-checks (SCG top-burr blog, CoffeeGeek Smart Grinder Pro review, OzBargain 956872) all match what the cards claim. The most important fix is operational. The Barista Express and Barista Pro cards now hold 30+ claims each, and the agent re-emits every card in full each run. That already caused 60–72 KB StructuredOutput parse failures on 2026-11-24, and the two latest runs timed out at 30 minutes after only 1–2 fetches. The agent should rewrite only the cards it actually changes and keep runs bounded.",
   "keep": [
     "Locators quote the exact phrase and page. All three spot-checked quotes ('adjust the burr coarser', CoffeeGeek's '40mm' and 'same one that was in the Barista Express', OzBargain 'biggest bottleneck… grinder, by far') match the live pages.",

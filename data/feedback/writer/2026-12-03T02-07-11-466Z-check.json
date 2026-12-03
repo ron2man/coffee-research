@@ -1,0 +1,18 @@
+{
+  "id": "2026-12-03T02-07-11-466Z-check",
+  "agent": "writer",
+  "source": "check",
+  "at": "2026-12-03T02:07:11.466Z",
+  "itemIds": [
+    "bambino-slow-start-steam-preinfusion-is-it-normal"
+  ],
+  "findings": [
+    {
+      "severity": "minor",
+      "problem": "bambino-slow-start-steam-preinfusion-is-it-normal: links to guide bambino-little-or-no-water-through-coffee, which doesn't exist yet (rendered as plain text)",
+      "evidence": "deterministic check",
+      "suggestion": "Address in the prompt if it recurs."
+    }
+  ],
+  "addressedBy": null
+}

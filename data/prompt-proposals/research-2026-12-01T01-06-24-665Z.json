@@ -1,7 +1,7 @@
 {
   "id": "research-2026-12-01T01-06-24-665Z",
   "agent": "research",
-  "status": "open",
+  "status": "applied",
   "at": "2026-12-01T01:06:24.665Z",
   "summary": "Tightens the research prompt where both critic reviews agree: no criticising competitor pages that weren't opened, no page locators for unread sources, source type set by publisher and content, SKUs only as printed on the market's page. It also adds the output-size and run-budget rules (rewrite only the cards you change, stop at about 15 fetches) and the learned-entry honesty rules. Creates the niche guidance for Sage UK model numbers and blocked forum domains.",
   "changes": [
@@ -23,5 +23,7 @@
     "2026-11-29T05-07-32-337Z-critic"
   ],
   "notAddressed": [],
-  "niche": "coffee"
+  "niche": "coffee",
+  "appliedAt": "2026-12-03T02:05:49.349Z",
+  "appliedBy": "scheduler (no veto in 48h)"
 }
