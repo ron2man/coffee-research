@@ -1,7 +1,7 @@
 {
   "id": "post-judge-2026-11-30T23-06-15-388Z",
   "agent": "post-judge",
-  "status": "open",
+  "status": "applied",
   "at": "2026-11-30T23:06:15.388Z",
   "summary": "Tighten the post judge so every competitor row rests on a page opened in this run (failed pages get swapped, and the score is capped at 4 when fewer than three were read). It must also re-score each revision from scratch, never return `revise` without blocking actions, treat single-market wording and dead next-step guides as blocking, and turn every problem it names into an action. A new coffee guidance file covers the home-barista.com 403, the Sage/UK naming and dual temperature units.",
   "changes": [
@@ -23,5 +23,7 @@
     "2026-11-30T02-06-38-992Z-critic"
   ],
   "notAddressed": [],
-  "niche": "coffee"
+  "niche": "coffee",
+  "appliedAt": "2026-12-03T00:05:50.364Z",
+  "appliedBy": "scheduler (no veto in 48h)"
 }

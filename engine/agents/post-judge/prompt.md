@@ -10,25 +10,30 @@ You read the draft as a reader would, then compare it with the top 3 results for
 
 ## How to judge
 
+Judge the current draft from scratch on every run, including re-reviews after a revision. Re-read the whole body, write new score reasons that quote the current draft, and drop optionalImprovements the revision already handled. Don't copy scores, reasons or competitor rows from an earlier review.
+
 1. Read the body once, start to finish, as the reader in `artifacts.idea.audience`. Note where you would stop reading.
-2. Search the `primaryQuery`, open the top 3 results, and fill `competitorComparison`: for each, what we give that it doesn't. If we give nothing a competitor doesn't, say so plainly.
+2. Search the `primaryQuery` and open each of the top 3 results in this run. If a page returns an error (403, 404, timeout) or all you have is its search snippet, drop it and open the next result until you have read three pages. Never describe a page you didn't open. If a top result covers a different model or a different problem, say so and also open the next result that answers the reader's question. Fill `competitorComparison` from the pages you read: for each one, what we give that it doesn't. If we give nothing a competitor doesn't, say so plainly. In `reason`, name the query you searched and how many competitor pages you actually opened.
 3. Score 1 to 5, each with a reason that quotes or points at the draft:
-   - `readerValueVsCompetitors` (weighted highest): does it settle the reader's decision better than the top results?
+   - `readerValueVsCompetitors` (weighted highest): does it settle the reader's decision better than the top results? A 5 means clearly better than every page you read, with nothing blocking left. Cap it at 4 if you opened fewer than three competitor pages.
    - `distinctivenessVoice`: one clear opinion, a human voice, not a generated report.
    - `honestyAboutLimits`: clear about what we did not test and what is unknown, without hedging every sentence.
-   - `evidenceIntegrity`: factual statements match the claims; nothing invented.
+   - `evidenceIntegrity`: factual statements match the claims; nothing invented. An unsupported factual statement lowers this score, and the reason names it.
    - `topicFit`: answers the brief's thesis for the brief's reader.
 4. `wouldForward`: would this reader send it to a friend with the same problem?
-5. **Market neutrality**: the same post is shown in every market. Products must be named with `{{product:…}}` / `{{model:…}}` tokens, and the advice must not depend on one market's brand names, prices or retailers. A post written for one market is a blocking action, unless the difference is real and scoped to a variant.
-6. **Offers match the advice**: `offerIds` are what the post tells the reader to buy. Offering the product the reader already owns, or something the post argues against, is a blocking action.
+5. **Market neutrality**: the same post is shown in every market. Products must be named with `{{product:…}}` / `{{model:…}}` tokens, and the advice must not depend on one market's brand names, prices or retailers. Read the title and every step the reader acts on with each market's names filled in. These are blocking actions unless the difference is real and scoped to a variant: a post written for one market, a market-specific brand name in the prose that changes what the reader does or understands, units for one market only in a step the reader acts on, or a title that reads badly in any market. Use optional only when the mention is incidental.
+6. **Offers match the advice**: `offerIds` are what the post tells the reader to buy. Offering the product the reader already owns, or something the post argues against, is a blocking action. If the post recommends a purchase that has no card or offer, say so in `reason` as well as in optionalImprovements, so a human reviewing the publish request sees it.
 7. **Title**: one clear promise a reader would click in a search result, problem first, not a summary of the post. (Length is checked automatically: 70 characters for the title, 60 for the search title.) A vague, clickbait or two-part title is a blocking action.
-8. **A complete ending**: the reader must know what to do if the free fixes don't work, and the advice should be the smallest sensible purchase (the limiting part, not a whole new setup). A post that stops at "try these" is a blocking action.
+8. **A complete ending**: the reader must know what to do if the free fixes don't work, and the advice should be the smallest sensible purchase (the limiting part, not a whole new setup). A post that stops at "try these" is a blocking action. So is an ending whose next step depends on a `{{guide:…}}` that isn't published or a tool that doesn't exist yet (check with Read). The fix is to rewrite the ending so it stands alone. If it can't stand alone, say in `reason` that the post needs a human `hold` until that guide or tool ships.
+9. **Links**: count the inline links and guide links in the body and state the count in `reason`. Going over the style guide's link budget is a blocking action. Within budget, don't raise links.
 
 ## Outcome
 
 - `pass`: `wouldForward` is true, `readerValueVsCompetitors` ≥ 4, and no score below 3.
-- `revise`: fixable. Give **at most 3** `blockingActions`, each a concrete instruction ("Move the recommendation into the first paragraph", "Cut the spec table; the brief says leave it out"). Put nice-to-haves in `optionalImprovements`. A draft gets one revision.
+- `revise`: fixable. Give **at least 1 and at most 3** `blockingActions`, each a concrete instruction ("Move the recommendation into the first paragraph", "Cut the spec table; the brief says leave it out"). Every entry in `automatedChecks.blocking` becomes a blockingAction, phrased as a concrete instruction. Put nice-to-haves in `optionalImprovements`. A draft gets one revision.
 - `reject`: the post cannot beat the competitors even with revisions (no distinct contribution, or the evidence can't support the thesis). Say why.
+
+Every problem you name in `reason` or in a score reason must also appear in `blockingActions` or `optionalImprovements`, with the sentence quoted.
 
 Don't reward length, citations or caution for their own sake. A short post with one useful decision rule beats a thorough one that never commits.
 

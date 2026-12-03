@@ -79,7 +79,7 @@
       ]
     }
   ],
-  "addressedBy": null,
+  "addressedBy": "post-judge-2026-11-30T23-06-15-388Z",
   "summary": "The judge's verdicts look sensible, and its competitor framing is often sharp. The SCG burr-direction and Balance Journal claims both checked out. But in this batch the comparison and the scores are mostly not re-done on each run. Score reasons and competitor rows are copied word for word across revisions. Three of the five recorded runs opened no competitor page at all. One competitor that is described in detail returns a 404. The most important fix: every review must open the top results in that run and score the current draft from scratch, and any page that can't be opened must be marked as unread.",
   "keep": [
     "The competitor framing is specific about what we add, such as the correct burr direction against SCG's 'adjust the burr coarser' (verified) and the Express vs Pro split, rather than a vague 'more thorough'.",

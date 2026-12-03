@@ -1,0 +1,260 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-02",
+  "ticks": 24,
+  "agents": {
+    "post-judge": {
+      "runs": 3,
+      "failed": 0,
+      "minutes": 1.6,
+      "costUsd": 1.99
+    },
+    "writer": {
+      "runs": 2,
+      "failed": 0,
+      "minutes": 3.1,
+      "costUsd": 2.05
+    },
+    "idea-judge": {
+      "runs": 7,
+      "failed": 0,
+      "minutes": 18.2,
+      "costUsd": 9.1
+    },
+    "research": {
+      "runs": 3,
+      "failed": 1,
+      "minutes": 33.1,
+      "costUsd": 10.51
+    },
+    "angle": {
+      "runs": 1,
+      "failed": 0,
+      "minutes": 1.3,
+      "costUsd": 0.95
+    },
+    "toolsmith": {
+      "runs": 1,
+      "failed": 0,
+      "minutes": 0.8,
+      "costUsd": 0.5
+    }
+  },
+  "failures": [
+    {
+      "at": "2026-12-02T11:25:49.509Z",
+      "workflow": "agent:research",
+      "agent": "research",
+      "itemId": "bambino-leave-pressurized-basket-for-your-grinder",
+      "error": "bambino-leave-pressurized-basket-for-your-grinder: invalid card knowledge/accessories/breville-naked-portafilter.md: Variant bea204wlw0zna1-us name \"Breville the Naked Portafilter 54mm\" puts \"the\" after the brand; use \"<Brand> <Model>\""
+    }
+  ],
+  "runnerUnavailable": 0,
+  "transitions": [
+    {
+      "itemId": "smart-grinder-pro-too-coarse-at-finest-setting",
+      "from": "drafted",
+      "to": "passed",
+      "by": "post-judge"
+    },
+    {
+      "itemId": null,
+      "from": "066ef235672180c798bd5b2a6d3d539f68289208",
+      "to": "e874bfb361d6a99064e2d6b7f22554a8f78116fe",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": "bambino-plus-ageing-steam-failing-repair-or-replace",
+      "from": "briefed",
+      "to": "drafted",
+      "by": "writer"
+    },
+    {
+      "itemId": null,
+      "from": "e874bfb361d6a99064e2d6b7f22554a8f78116fe",
+      "to": "9905bf69e3e66936c597683901bad44739991dad",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": "bambino-plus-ageing-steam-failing-repair-or-replace",
+      "from": "drafted",
+      "to": "passed",
+      "by": "post-judge"
+    },
+    {
+      "itemId": null,
+      "from": "9905bf69e3e66936c597683901bad44739991dad",
+      "to": "d23a9b1c641cb3f3f29514cfa18825a507f65d33",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": null,
+      "from": "d23a9b1c641cb3f3f29514cfa18825a507f65d33",
+      "to": "1f39fe4788aa9f2e376b3a87f9a055397c8b4cba",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": "bambino-little-or-no-water-through-coffee",
+      "from": "idea",
+      "to": "idea_approved",
+      "by": "idea-judge"
+    },
+    {
+      "itemId": "bambino-leave-pressurized-basket-for-your-grinder",
+      "from": "idea",
+      "to": "idea_approved",
+      "by": "idea-judge"
+    },
+    {
+      "itemId": "bambino-slow-start-steam-preinfusion-is-it-normal",
+      "from": "idea",
+      "to": "idea_approved",
+      "by": "idea-judge"
+    },
+    {
+      "itemId": "smart-grinder-pro-stopped-grinding-repair-or-replace",
+      "from": "idea",
+      "to": "rejected",
+      "by": "idea-judge"
+    },
+    {
+      "itemId": "bambino-plus-cleaning-alert-wont-clear",
+      "from": "idea",
+      "to": "rejected",
+      "by": "idea-judge"
+    },
+    {
+      "itemId": "bambino-buttons-wrong-volume-reset-reprogram",
+      "from": "idea",
+      "to": "rejected",
+      "by": "idea-judge"
+    },
+    {
+      "itemId": "bambino-portafilter-basket-what-fits",
+      "from": "idea",
+      "to": "rejected",
+      "by": "idea-judge"
+    },
+    {
+      "itemId": "bambino-little-or-no-water-through-coffee",
+      "from": "idea_approved",
+      "to": "researched",
+      "by": "research"
+    },
+    {
+      "itemId": null,
+      "from": "1f39fe4788aa9f2e376b3a87f9a055397c8b4cba",
+      "to": "7a9aed82529648ed74d00c34febee6b0e8271ee1",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": "bambino-little-or-no-water-through-coffee",
+      "from": "researched",
+      "to": "briefed",
+      "by": "angle"
+    },
+    {
+      "itemId": null,
+      "from": "7a9aed82529648ed74d00c34febee6b0e8271ee1",
+      "to": "03de149a458d4efd1f426191966ff963af37876e",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": "bambino-little-or-no-water-through-coffee",
+      "from": "briefed",
+      "to": "drafted",
+      "by": "writer"
+    },
+    {
+      "itemId": null,
+      "from": "03de149a458d4efd1f426191966ff963af37876e",
+      "to": "f2f53b566f0052020947d83444cb0c4168b3c8ef",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": "bambino-plus-ageing-steam-failing-repair-or-replace",
+      "from": null,
+      "to": "published",
+      "by": "publish-sync"
+    },
+    {
+      "itemId": "smart-grinder-pro-too-coarse-at-finest-setting",
+      "from": null,
+      "to": "published",
+      "by": "publish-sync"
+    },
+    {
+      "itemId": "bambino-little-or-no-water-through-coffee",
+      "from": "drafted",
+      "to": "passed",
+      "by": "post-judge"
+    },
+    {
+      "itemId": null,
+      "from": "f2f53b566f0052020947d83444cb0c4168b3c8ef",
+      "to": "7ef1753974c47df15448fe06204d03bf2c671b53",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": null,
+      "from": "7ef1753974c47df15448fe06204d03bf2c671b53",
+      "to": "2679e0499f57ee24ddf2aca1a86d75d461213b97",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": null,
+      "from": "2679e0499f57ee24ddf2aca1a86d75d461213b97",
+      "to": "980bca8e3acf97b125b9acf6e775d588128840d1",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": null,
+      "from": "980bca8e3acf97b125b9acf6e775d588128840d1",
+      "to": "fe35ba6fbfd2072f5eaf70ef286e352cefefe6ca",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": null,
+      "from": "fe35ba6fbfd2072f5eaf70ef286e352cefefe6ca",
+      "to": "e6d76ff03b153d8faa1e5728b9325ffce6e9a0dd",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": null,
+      "from": "e6d76ff03b153d8faa1e5728b9325ffce6e9a0dd",
+      "to": "4291a8b6dcfa87e06ee75a25429ff8254e6b2cdf",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": null,
+      "from": "4291a8b6dcfa87e06ee75a25429ff8254e6b2cdf",
+      "to": "a275756383b9412d88164e8547bf1abf6d4edc3f",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": null,
+      "from": "a275756383b9412d88164e8547bf1abf6d4edc3f",
+      "to": "a6fc88058cb05a6548d146e49515d3d5d50ba504",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": null,
+      "from": "a6fc88058cb05a6548d146e49515d3d5d50ba504",
+      "to": "2e1d2e58e39e9b9c48db32b3219372d3b2933a73",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": null,
+      "from": "2e1d2e58e39e9b9c48db32b3219372d3b2933a73",
+      "to": "087786bc960599e352c38336848b84efffc646fa",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": "bambino-slow-start-steam-preinfusion-is-it-normal",
+      "from": "idea_approved",
+      "to": "researched",
+      "by": "research"
+    }
+  ],
+  "focus": []
+}

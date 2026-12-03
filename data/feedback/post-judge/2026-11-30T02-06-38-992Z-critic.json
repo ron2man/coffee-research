@@ -74,7 +74,7 @@
       "suggestion": "When the post recommends a purchase that has no card or offer, say so in the reason as well as in optionalImprovements, so the human looking at the PR during the veto window sees it."
     }
   ],
-  "addressedBy": null,
+  "addressedBy": "post-judge-2026-11-30T23-06-15-388Z",
   "summary": "Both verdicts look right. The two drafts seem strong, and the competitor rows I could check are accurate: the iFixit Pro question really does have only a bare video link, and the gauge thread really is about the Dual Boiler. Several weaknesses from the 11-26 critic review are still there, because the prompt hasn't changed. The judge describes pages it didn't open (two home-barista threads that return 403, and a Breville article known only from search summaries). It files market-neutrality problems as optional. It names problems in the reason that never reach the action lists. The most important fix is the same as last time: every competitor row must rest on a page opened in this run, and a blocked page must be swapped for the next result.",
   "keep": [
     "Competitor rows say concretely what we add (the hot-water 60-second split test, the GRIND AMOUNT-is-time-based trap, the warranty stop rule), not a vague 'more thorough'. The iFixit rows I checked were accurate.",

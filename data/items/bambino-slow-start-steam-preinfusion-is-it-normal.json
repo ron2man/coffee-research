@@ -3,15 +3,16 @@
   "id": "bambino-slow-start-steam-preinfusion-is-it-normal",
   "type": "new-post",
   "niche": "coffee",
-  "status": "researched",
+  "status": "briefed",
   "attempts": 0,
   "revisions": 0,
   "createdAt": "2026-12-01T04:08:35.112Z",
-  "updatedAt": "2026-12-02T23:12:19.267Z",
+  "updatedAt": "2026-12-03T00:07:53.076Z",
   "artifacts": {
     "idea": "data/ideas/bambino-slow-start-steam-preinfusion-is-it-normal.json",
     "idea-judge": "data/idea-scores/bambino-slow-start-steam-preinfusion-is-it-normal.json",
-    "research": "data/research/bambino-slow-start-steam-preinfusion-is-it-normal.json"
+    "research": "data/research/bambino-slow-start-steam-preinfusion-is-it-normal.json",
+    "angle": "data/briefs/bambino-slow-start-steam-preinfusion-is-it-normal.json"
   },
   "history": [
     {
@@ -48,6 +49,13 @@
       "to": "researched",
       "by": "research",
       "reason": "The Bambino and Bambino Plus manuals answer most of the decision. Espresso should start to flow after 8–12 s of 'infusion time'. If it drips but doesn't flow after 12 s, the grind is too fine. If it flows in under 7 s, the dose is low or the grind is coarse. The buttons dispense a preset or programmed volume (about 30/60 ml) and stop once that volume is reached. For too much or too little espresso, the manual says to adjust the grind amount, grind size or programmed volume. A professional first look (CoffeeGeek) confirms the buttons go by volume, not by time, and gives an 8–10 s standard preinfusion. So the writer can answer 'grind first, then reprogram the volume'. One caveat: no source says steam at the group head during preinfusion is normal. That claim is recorded as unknown, and the writer must not reassure readers on it."
+    },
+    {
+      "at": "2026-12-03T00:07:53.076Z",
+      "from": "researched",
+      "to": "briefed",
+      "by": "angle",
+      "reason": "There's a distinct contribution. No page we found gives a Bambino owner one rule for reading a shot, so the post supplies it: time to first drops plus taste decide the grind, cup size decides the programmed volume, and the stop time is ignored because the buttons stop on volume. Breville's 8–12 s window, the under-7 s and after-12 s rules, the volumetric presets and the programming steps are all supported for both machines in the US and UK. Two things are unknown: whether group steam during preinfusion is normal, and why stop times change after a power cycle. The post says so openly and routes steam that comes with little water to the no-flow checks, so it never needs a human measurement to stay honest. The pages we could read (CoffeeGeek, Cafe and Crema) each cover one piece. The owner threads on Home-Barista returned 403."
     }
   ]
 }

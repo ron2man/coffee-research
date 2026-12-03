@@ -1,0 +1,103 @@
+{
+  "thesis": "On a Bambino, judge the shot by when the first drops appear and how it tastes, not by when it stops: fix flow with the grind, fix cup size by reprogramming the volume, and leave a shot that starts in 8–12 seconds and tastes good alone.",
+  "reader": "A new Breville Bambino or Bambino Plus owner (Sage in the UK), often upgrading from a cheaper pump machine. They time their shots, see a long wait before the first drops, stop times that shift, and sometimes vapour at the group, and wonder whether the machine is faulty.",
+  "readerDecision": "Is my machine behaving normally? If not, do I change the grind, reprogram the shot volume, or run the no-flow checks and contact support?",
+  "whatCompetitorsMiss": [
+    "Nobody states Breville's own yardstick in plain words for owners: espresso should start to flow after 8–12 seconds (the manual's 'infusion time'). Under 7 seconds means a coarse grind or low dose; dripping without flowing after 12 seconds means too fine. A 13-second start therefore calls for a slightly coarser grind only if the shot also tastes bitter or harsh.",
+    "CoffeeGeek explains that the buttons are volumetric, but never draws the consequence owners need: the stop time follows how fast the puck flows, so a stop time that drifts isn't a programming fault, and a shorter or longer shot time on its own isn't something to fix.",
+    "Cafe and Crema separates grind (flow) from the stored volume (stop point) but gives no start-time window, no preinfusion explanation and no order of steps. Our rule: grind until the start time and taste are right, then reprogram the volume only if the cup is the wrong size.",
+    "No page addresses vapour at the group during preinfusion. We say honestly that no manufacturer or reviewer source says it's normal, and we give a check that matters: if steam comes with little or no water, it's a flow problem, not a preinfusion quirk.",
+    "Nobody gives a test owners can run on what they already have: one shot timed from the button press to the first drops, the cup volume checked against 30/60 ml, and one change at a time."
+  ],
+  "ourContribution": "diagnosis",
+  "contributionDetail": "A troubleshooter, 'Is my Bambino shot normal?', reached through one test the reader runs right away. Pull a 2 CUP shot with a short press, start a timer at the press, note when the first drops appear, whether the cup ends near 60 ml and how it tastes, and whether vapour comes out of the group with little or no coffee. Questions: (1) Which machine: Bambino or Bambino Plus? This only changes the programming steps and the tamp figure. (2) When did the first drops appear: under 7 s / 8–12 s / after 12 s but then flowing / dripping only or nothing? (3) How does it taste: sour or thin / bitter or harsh / good? (4) Is the cup the size you want? (5) Is there steam or vapour from the group with little or no water? Outcomes: 'Normal, leave it' (8–12 s, tastes good, right size; the stop time doesn't matter). 'Grind finer or add dose, one change at a time' (under 7 s, or sour). 'Grind slightly coarser' (after 12 s with a bitter shot, or drips only; a 13 s start with good taste is borderline, and leaving it is fine). 'Reprogram the volume' (flow and taste are right but the cup is too big or small; the manual names grind amount, grind size and shot volume as the causes). 'Run the no-flow checks, then contact support' (steam with little or no water, or nothing flows: tank seated, descale, grind and dose, blocked basket). The rule behind it: grind fixes flow and taste, programming fixes cup size, and the stop time is a result, not a setting.",
+  "mustInclude": [
+    "Recommendation in the first paragraph: a start in the 8–12 s range is what Breville's manual describes, the buttons stop on volume (about 30/60 ml), so stop times move with the grind, and most owners need to change nothing or adjust the grind slightly. Nothing to buy.",
+    "The test the reader runs on their own machine: time one short-press 2 CUP shot from the button press to the first drops, check the cup against about 60 ml, taste it, and look at the group. Say that the timer starting at the press is how owners time it; the manual doesn't define where the 8–12 s is counted from.",
+    "Breville's rules with their thresholds: under 7 s means a coarse grind or low dose (under-extracted); dripping but not flowing after 12 s means too fine; change one factor at a time.",
+    "Why stop times vary: the buttons are volumetric, so a faster or slower puck reaches the volume sooner or later. Don't give a tolerance, and don't explain the power-cycle pattern; say Breville doesn't document it. If the stop time swings widely with the same grind, dose and beans, that's the case to raise with support.",
+    "The order of steps: grind (and dose) first, until start time and taste are right; reprogram the volume only if the cup size is still wrong. Programming steps for each machine: on the Bambino, hold 1 CUP + 2 CUP for 2 s, then hold 1 CUP about 3 s to start and press again to stop (STEAM or HOT WATER cancels without saving). On the Bambino Plus, a single press of 1 CUP starts the extraction.",
+    "Holding a cup button extends preinfusion on both machines, so an owner who holds the button will see a later first drop. That's expected, not a fault.",
+    "An honest steam section: no manual or reviewer we found says vapour at the group during preinfusion is normal, so we don't say it is. If steam comes with little or no water, treat it as no flow: tank seated and above MIN, descale if due, a coarser grind or lower dose, a basket hole cleared with the cleaning-tool pin. If it persists, contact support or use the warranty.",
+    "Per-variant notes, not a market-specific text: the US and UK booklets give the same timing and preset volumes. The tamp figure differs by machine (Bambino booklet 15–20 kg, Bambino Plus 10–15 kg). The programming button press differs as described above.",
+    "The pulsing pump sound during a shot is listed by Breville as normal; one line, because new owners ask about it alongside the timing.",
+    "A 'When I'd choose differently' section: if you use the dual-wall basket with pre-ground coffee, timing rules are much less useful, because the basket regulates pressure regardless of grind; judge by taste and cup size. If your grinder can't get the start past 7 s even at its finest setting, that's a grinder limit, not a machine fault; link {{guide:smart-grinder-pro-too-coarse-at-finest-setting|what to do when a grinder is still too coarse at its finest setting}}.",
+    "Ending: if the free fixes don't settle it, the smallest sensible purchase is a basic kitchen or espresso scale, so you can judge shots by weight instead of seconds (generic, no product named). If nothing flows or steam comes without water after the checks, contact support; don't buy anything.",
+    "The keep-yours path stated plainly: a shot that starts at 8–12 s and tastes good is a working machine, and a 13 s start that tastes good is fine to leave."
+  ],
+  "leaveOut": [
+    "Any claim that steam or vapour at the group during preinfusion is normal (the claim is unknown).",
+    "Any tolerance for programmed stop-time variation, and any diagnosis of the power-cycle pattern, the flow meter or internal parts.",
+    "Breville's preinfusion length stated as a specification. If CoffeeGeek's 8–10 s is mentioned, credit it as a reviewer's figure.",
+    "CoffeeGeek's 50-second cap stated as fact without credit, and any use of it beyond 'a very fine grind may not reach the volume'.",
+    "Spec tables, machine history, a comparison with the Stilosa or other machines, and generic espresso-dialling tips not tied to these thresholds.",
+    "Grinder or machine upgrade recommendations, prices, retailers and the US warranty length (unverified).",
+    "Factory reset as a fix for timing: it only resets volumes. Mention it only as the way back to 30/60 ml.",
+    "Any 'we tested' or measured language."
+  ],
+  "assets": [
+    "bambino-shot-timing-normal-or-not"
+  ],
+  "offerTouchpoints": [
+    {
+      "productId": "sage-bambino",
+      "role": "dont-buy"
+    },
+    {
+      "productId": "bambino-plus",
+      "role": "dont-buy"
+    }
+  ],
+  "claimIds": [
+    "sage-bambino/us-flow-timing",
+    "sage-bambino/us-fast-start-under-extraction",
+    "sage-bambino/us-volumetric-presets",
+    "sage-bambino/us-low-pressure-preinfusion",
+    "sage-bambino/us-manual-preinfusion",
+    "sage-bambino/us-programming-shot-volume",
+    "sage-bambino/us-too-much-too-little-espresso",
+    "sage-bambino/us-pulsing-sound-normal",
+    "sage-bambino/gb-shot-timing-and-volumes",
+    "sage-bambino/pro-review-volumetric-not-timed",
+    "sage-bambino/us-dose-and-tamp",
+    "sage-bambino/us-grind-flow",
+    "sage-bambino/us-factory-reset-volumes-only",
+    "sage-bambino/us-no-flow-causes",
+    "sage-bambino/us-drips-causes",
+    "sage-bambino/us-scale-reduces-flow",
+    "sage-bambino/us-basket-use",
+    "bambino-plus/us-flow-timing",
+    "bambino-plus/us-fast-start-under-extraction",
+    "bambino-plus/us-volumetric-presets",
+    "bambino-plus/us-low-pressure-preinfusion",
+    "bambino-plus/us-manual-preinfusion",
+    "bambino-plus/us-programming-shot-volume",
+    "bambino-plus/us-too-much-too-little-espresso",
+    "bambino-plus/us-pulsing-sound-normal",
+    "bambino-plus/gb-shot-timing-and-volumes",
+    "bambino-plus/us-dose-tamp-basket-use",
+    "bambino-plus/us-factory-reset-volumes-only",
+    "bambino-plus/us-no-flow-and-drips-causes"
+  ],
+  "competitorsReviewed": [
+    {
+      "url": "https://coffeegeek.com/reviews/firstlooks/breville-bambino-espresso-machine-first-look-review/",
+      "summary": "A professional first look. The buttons are volumetric (30/60 ml factory, reprogrammable), automatic preinfusion runs about 8–10 s, holding a button gives manual preinfusion, the run is capped at 50 s, and a very fine grind may not reach the volume. It doesn't give a time to first drops, doesn't mention group steam, and has no grind-or-reprogram rule for an owner who thinks the machine is broken."
+    },
+    {
+      "url": "https://www.cafeandcrema.com/breville-bambino-troubleshooting/",
+      "summary": "A troubleshooting page that correctly says grind is the first lever for flow and that reprogramming or resetting only changes the stop point, with the volume reset steps. It doesn't cover start time, preinfusion, Breville's 8–12 s window or steam during preinfusion, and has no test for owners to run."
+    },
+    {
+      "url": "https://www.home-barista.com/tips/bambino-manual-shot-end-too-quickly-t99873.html",
+      "summary": "The top owner thread for this question ('Bambino - Manual shot end too quickly?') returned 403 and couldn't be read. The search snippets point to forum advice (about 10 s as a starting point, the non-Plus Bambino having no 3-way valve) scattered across threads, not a decision a new owner can follow."
+    }
+  ],
+  "titleOptions": [
+    "{{product:sage-bambino}} slow to start or stopping at odd times? Is it normal",
+    "{{product:sage-bambino}} shot timing: grind first, then reprogram the volume",
+    "Is a 13-second start normal on a {{product:sage-bambino}}?"
+  ],
+  "slug": "bambino-shot-start-time-normal-grind-or-reprogram",
+  "metaDescription": "Bambino slow to start, stopping at odd times or steaming at the group? One timed shot tells you: leave it, change the grind or reprogram the volume."
+}
