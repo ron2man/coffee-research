@@ -3,11 +3,11 @@
   "id": "bambino-leave-pressurized-basket-for-your-grinder",
   "type": "new-post",
   "niche": "coffee",
-  "status": "briefed",
+  "status": "drafted",
   "attempts": 0,
   "revisions": 1,
   "createdAt": "2026-11-30T21:09:35.111Z",
-  "updatedAt": "2026-12-03T10:08:09.722Z",
+  "updatedAt": "2026-12-03T11:06:46.443Z",
   "artifacts": {
     "idea": "data/ideas/bambino-leave-pressurized-basket-for-your-grinder.json",
     "idea-judge": "data/idea-scores/bambino-leave-pressurized-basket-for-your-grinder.json",
@@ -73,6 +73,13 @@
       "to": "briefed",
       "by": "post-judge",
       "reason": "I searched \"should I remove the pressurized basket on my Bambino\". The results were Home-Barista (skipped, it returns 403), a digitec Q&A (timed out) and Breville's basket-cleaning guides (a different problem: cleaning, not which basket to use). So I ran the related search \"Bambino pressurized vs single wall basket which to use grinder\". From it I opened three competitor pages in full: Breville's 'pressurized vs non-pressurized' blog, InstaCuppa's 'which one needs a better grinder' and Whole Latte Love's 'standard vs pressurized'. Tom's Guide returned only navigation and baristalife returned 404, so I dropped both.\n\nNone of the three gives a timing test, names a Bambino-compatible grinder, or says the single-wall basket usually ships fitted. The draft does all three and leads with a clear \"don't buy yet\" answer, so it beats every page I read.\n\nOne blocking issue: the tamp step a US reader acts on gives kg only: \"the {{product:sage-bambino}} manual says about 15–20 kg, the {{product:bambino-plus}} manual about 10–15 kg\". The primary market's booklets use lb (30–40 lb and 22–33 lb in the claims). That is a one-market unit in an actionable step.\n\nLinks: 1 guide link ({{guide:smart-grinder-pro-too-coarse-at-finest-setting}}, which is published) and 2 tool embeds (both tools exist). Raw source URLs appear only in the \"How this guide was put together\" section. Within budget.\n\nTitle with market names filled in (\"Leaving the Breville/Sage Bambino pressurized basket? Time one shot\") reads fine in both markets.\n\nEnding: complete and stands alone. If the test fails, the advice is to go back to dual-wall at no cost, and only then a grinder via the existing bambino-grinder tool.\n\nOffers: offerIds is empty, which fits the \"buy nothing\" default. However, the post's only purchase recommendation (a grinder, for readers who insist on single-wall) has no grinder card or offer for the Bambino yet. A human reviewing the publish request should know this.\n\nI checked the claims against the cards: \"most editions add beans more than 30 days past their roast date\" holds. The 30-day rule is in 3 of the 4 booklets (not the US Bambino)."
+    },
+    {
+      "at": "2026-12-03T11:06:46.443Z",
+      "from": "briefed",
+      "to": "drafted",
+      "by": "writer",
+      "reason": "Revision for the post-judge. Changes to the body:\n1. Blocking fix (tamp units). Step 3, item 2 now reads: \"the {{product:sage-bambino}} manual says about 30–40 lb (15–20 kg), the {{product:bambino-plus}} manual about 22–33 lb (10–15 kg).\" This matches the existing claim, which already gave both units.\n2. Optional: the forum paragraph now says \"Another owner in the thread swung from over- to under-extracted shots between settings.\" It replaces \"swung from bitter to sour\" so it matches the claim's wording.\n3. Optional: step 3, item 3 now says \"(about 2 oz / 60 ml for 2 CUP)\". I added the supporting claim bambino-plus/us-volumetric-presets to the existing volumetric claim entry.\n4. Optional: I cut the repeated sentence ending \"but it's the same logic as the manual: one change at a time.\" It now ends \"That's owner advice from one thread, not a test.\"\nNothing else in the body changed. tools and productIds are unchanged.\n\nofferIds is still empty, on purpose. The default answer is to buy nothing. The only purchase the post recommends, for owners who can't reach the 8–12 s window and want to stay on single-wall, is a grinder, and no grinder suited to the Bambino has been researched yet. Missing: grinder cards that support a Bambino recommendation, plus a guide at slug best-grinder-for-bambino (only an archived draft exists). Until then the post points to the bambino-grinder tool. I left the naked portafilter (role 'alternative' in the brief) out of offers so it doesn't appear as 'Our pick' on a post whose point is that bottomless doesn't fix a grinder limit."
     }
   ]
 }

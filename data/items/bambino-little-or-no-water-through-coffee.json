@@ -3,11 +3,11 @@
   "id": "bambino-little-or-no-water-through-coffee",
   "type": "new-post",
   "niche": "coffee",
-  "status": "passed",
+  "status": "published",
   "attempts": 0,
   "revisions": 0,
   "createdAt": "2026-11-30T04:09:15.161Z",
-  "updatedAt": "2026-12-02T10:06:26.732Z",
+  "updatedAt": "2026-12-03T11:05:47.301Z",
   "artifacts": {
     "idea": "data/ideas/bambino-little-or-no-water-through-coffee.json",
     "idea-judge": "data/idea-scores/bambino-little-or-no-water-through-coffee.json",
@@ -73,6 +73,13 @@
       "to": "passed",
       "by": "post-judge",
       "reason": "The draft settles the reader's question better than anything ranking for it. It runs four tests in a fixed order, covers both machines, and gives each result one next step. It also catches two traps no competitor mentions: holding the button keeps the machine in pre-infusion, and the factory reset only resets shot volumes. The ending is complete and buys nothing: warranty or support comes before any new machine. Every factual statement maps to a manual claim. Product names use tokens, and the regional guarantee is scoped as \"one edition\". There are no blocking checks."
+    },
+    {
+      "at": "2026-12-03T11:05:47.301Z",
+      "from": "passed",
+      "to": "published",
+      "by": "scheduler",
+      "reason": "content/published/bambino-little-or-no-water-through-coffee.md is on main"
     }
   ]
 }
