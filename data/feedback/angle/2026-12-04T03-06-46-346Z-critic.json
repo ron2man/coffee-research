@@ -1,0 +1,113 @@
+{
+  "id": "2026-12-04T03-06-46-346Z-critic",
+  "agent": "angle",
+  "source": "critic",
+  "at": "2026-12-04T03:06:46.346Z",
+  "itemIds": [
+    "bambino-plus-ageing-steam-failing-repair-or-replace",
+    "bambino-little-or-no-water-through-coffee",
+    "bambino-slow-start-steam-preinfusion-is-it-normal",
+    "bambino-leave-pressurized-basket-for-your-grinder"
+  ],
+  "findings": [
+    {
+      "severity": "major",
+      "itemIds": [
+        "bambino-plus-ageing-steam-failing-repair-or-replace",
+        "bambino-little-or-no-water-through-coffee",
+        "bambino-slow-start-steam-preinfusion-is-it-normal"
+      ],
+      "problem": "Three of the four runs did only one search, but the prompt requires at least two (the question as written plus forum-style wording). No run reached a working forum page. So the 'what competitors miss' claims rest on a narrow sample.",
+      "evidence": "recentRuns: 2026-11-29 run had searches: 1, 2026-12-02 run had searches: 1, 2026-12-03T00:07 run had searches: 1. Only the 2026-12-03T07:07 run (basket brief) did 3 searches, and it says 'Reddit search returned only mirrors'.",
+      "suggestion": "Treat two searches as a hard minimum. Make the second one forum-style and aimed at a site that loads, such as a CoffeeGeek forum page or Reddit. Don't return until both result sets have been looked at."
+    },
+    {
+      "severity": "major",
+      "itemIds": [
+        "bambino-plus-ageing-steam-failing-repair-or-replace",
+        "bambino-slow-start-steam-preinfusion-is-it-normal"
+      ],
+      "problem": "Two briefs list a Home-Barista thread that returned 403 or was never fetched as one of the three reviewed competitors, with a summary built from search snippets. The niche guidance forbids this. The prompt also says to fetch the next result instead, and neither run did.",
+      "evidence": "Auto-steam competitorsReviewed[2]: 'it returned 403; snippets only'. In that run (2026-11-29) the only failed fetch was baristalife (404), so Home-Barista wasn't even fetched. Shot-timing competitorsReviewed[2]: 'returned 403 and couldn't be read. The search snippets point to...'. The run log shows two Home-Barista 403s and no replacement fetch.",
+      "suggestion": "When a fetch fails, fetch the next result and review that page instead. Never put an unread page in competitorsReviewed. If fewer than 3 pages could be opened, say so in `reason` and list only the pages that were opened."
+    },
+    {
+      "severity": "major",
+      "itemIds": [
+        "bambino-plus-ageing-steam-failing-repair-or-replace",
+        "bambino-little-or-no-water-through-coffee"
+      ],
+      "problem": "Some summaries describe pages the run didn't open and don't say where the summary came from. The fetch counts are lower than the number of competitors presented as reviewed.",
+      "evidence": "In the 2026-11-29 run there were 2 fetches and 1 failed (baristalife), so at most one of completehomebarista and coffeeblog was opened. Both are summarised as if read. The 2026-12-02 run had 2 fetches and 0 failures, yet three competitors are summarised (completehomebarista, coffeemachinehelp, Breville blog), and none is marked as coming from the research artifact.",
+      "suggestion": "Start every competitor summary with 'Opened this run' or 'From research artifact (not fetched this run)'. The basket brief already does this, and it should be the norm. Before returning, check that the number of pages marked 'opened' is no more than the number of successful fetches."
+    },
+    {
+      "severity": "major",
+      "itemIds": [
+        "bambino-plus-ageing-steam-failing-repair-or-replace",
+        "bambino-little-or-no-water-through-coffee"
+      ],
+      "problem": "Two theses are three-sentence procedures, not one arguable sentence. The step order has leaked into the thesis even though the prompt says it belongs in contributionDetail.",
+      "evidence": "Auto-steam thesis: 'An ageing Bambino Plus ... is usually worth keeping. Do the free fixes, then steam by hand once. If proper steam comes out ... Pay for a repair ... only when hand steaming fails too.' The no-flow thesis is also three sentences ('...test it empty before you blame it. Most of the time... Only when water won't flow...').",
+      "suggestion": "Write the thesis as a single sentence under about 30 words, e.g. 'A Bambino Plus with failing auto-steam is usually worth keeping: if it still steams by hand, nothing needs buying.' Move the steps to contributionDetail and make the 'Before returning' check count the sentences."
+    },
+    {
+      "severity": "minor",
+      "itemIds": [
+        "bambino-little-or-no-water-through-coffee"
+      ],
+      "problem": "One whatCompetitorsMiss gap is contradicted by a page the brief reviewed. coffeemachinehelp does give the after-12-seconds drip rule.",
+      "evidence": "whatCompetitorsMiss: 'None uses Breville's flow-timing rule as a test: ... drips with no flow after 12 seconds means the grind is too fine.' coffeemachinehelp.com/breville-bambino-plus-not-pumping-water/ (checked) says a shot that drips slowly 'after more than about 12 seconds' suggests the grind is too fine. It doesn't give the 8–12 s start window.",
+      "suggestion": "Reword it to the real gap ('only one page mentions the 12-second drip rule; none gives the 8–12 s start window or the under-7 s rule'). Check each 'None...' claim against every reviewed summary before returning."
+    },
+    {
+      "severity": "minor",
+      "itemIds": [
+        "bambino-little-or-no-water-through-coffee"
+      ],
+      "problem": "Titles hardcode the market brand 'Breville' instead of using the {{product:}} token, so UK readers would see the wrong brand (Sage).",
+      "evidence": "titleOptions: 'Breville Bambino only drips? ...', 'Breville Bambino Plus barely trickles? ...', 'Little or no water through your Breville Bambino? ...'. The other briefs use {{product:sage-bambino}} or a bare 'Bambino'.",
+      "suggestion": "In titles and metaDescription, name products with {{product:<id>}} or a brand-free model name ('Bambino'). Never write a market brand literally."
+    },
+    {
+      "severity": "minor",
+      "itemIds": [
+        "bambino-leave-pressurized-basket-for-your-grinder"
+      ],
+      "problem": "The brief's ending names a grinder as the smallest purchase, but offerTouchpoints contains no grinder and leaveOut bans naming upgrade grinders. Meanwhile the only buy touchpoint is the bottomless portafilter, which the thesis argues doesn't fix anything. The buying path the writer gets contradicts the argument.",
+      "evidence": "contributionDetail ending: 'the smallest sensible purchase is a grinder, not a portafilter or basket.' offerTouchpoints: breville-naked-portafilter as 'alternative'. leaveOut: 'Naming specific upgrade grinders.'",
+      "suggestion": "Make offerTouchpoints match the planned ending. If the ending purchase can't be named, add no buy touchpoint and say the ending points to a tool or guide. Keep a product the thesis argues against out of the alternative role unless the 'When I'd choose differently' case needs it."
+    },
+    {
+      "severity": "minor",
+      "itemIds": [
+        "bambino-slow-start-steam-preinfusion-is-it-normal"
+      ],
+      "problem": "The first metaDescription was over 160 characters and the output failed schema validation, costing a retry.",
+      "evidence": "recentRuns 2026-12-03T00:07 failed StructuredOutput: '/artifact/metaDescription: must NOT have more than 160 characters (got 163)'.",
+      "suggestion": "Add the metaDescription length (≤160 characters, counted) to the 'Before returning' checklist."
+    }
+  ],
+  "addressedBy": null,
+  "summary": "Strong batch overall: all four briefs make a real, actionable argument, have a keep-yours path, label owner reports and unknowns, and the competitor pages I spot-checked mostly say what the briefs claim. The biggest fix is the competitor review: three of four runs did one search instead of two, and two briefs count a Home-Barista thread that returned 403 (or was never fetched) as a reviewed competitor. Those competitor sets are thinner than they look. The second fix: the theses keep growing into three-sentence procedures.",
+  "keep": [
+    "Unknowns are stated openly and routed into leaveOut (US warranty length, part numbers, group steam during preinfusion), with no guessing.",
+    "Owner reports are consistently labelled by market and source (e.g. 'reports from Australian owners'), and AU-only prices and offers stay out of the post.",
+    "Every brief has a concrete test the reader runs on what they already own and a real dont-buy touchpoint, and several recommend buying nothing.",
+    "Per-variant differences (UK 2-year guarantee, Bambino vs Plus tamp targets, button steps) go in mustInclude instead of writing for one market.",
+    "contributionDetail marks inferences as editorial and reuses existing guides and tools ({{guide:smart-grinder-pro-too-coarse-at-finest-setting}}, bambino-grinder) instead of repeating their steps.",
+    "The basket brief's practice of marking each competitor summary 'Opened this run' and naming the failed forum fetch in `reason`.",
+    "The competitor summaries I checked were accurate: completehomebarista's 1-year warranty statement and missing coverage of the flashing lights; cafeandcrema's grind vs stored-volume split with no timing window or preinfusion; coffeemachinehelp's test order and its 'factory reset only resets volumes' note."
+  ],
+  "promptChanges": [
+    "In step 1: 'Run at least two searches in every run. The second must be forum-style wording. If you return after one search, the brief is incomplete.'",
+    "In step 1: 'Never list an unread page in competitorsReviewed. If a fetch fails (403, 404, timeout), fetch the next result and review that page. If fewer than 3 pages could be opened, list only those and say so in `reason`.'",
+    "In step 1: 'Start each competitor summary with \"Opened this run\" or \"From research artifact (not fetched this run)\". The number marked \"Opened this run\" can't be higher than your successful fetches.'",
+    "In step 2: 'The thesis is a single sentence of at most about 30 words. If it contains \"then\" or a sequence of steps, move the steps to contributionDetail.'",
+    "In 'Before returning': 'For every \"None…\"/\"No competitor…\" entry in whatCompetitorsMiss, check each competitor summary. If any page covers the point even partly, reword the gap precisely.'",
+    "In 'Before returning': 'metaDescription is at most 160 characters. Count it.'",
+    "In step 10: 'In titles and metaDescription, name products only with {{product:<id>}} or a brand-free model name. Never hardcode a market brand.'",
+    "In step 7: 'offerTouchpoints must match the ending you plan: if the ending purchase is generic or can't be named, add no buy touchpoint for it, and don't add as primary/alternative a product the thesis argues against.'",
+    "[niche] Home-Barista always returns 403: don't fetch it or cite its snippets as a competitor. For the forum-style search, try 'site:coffeegeek.com' or 'site:coffeesnobs.com.au' with the reader's wording, and open a CoffeeGeek or CoffeeSnobs thread as the forum competitor."
+  ]
+}
