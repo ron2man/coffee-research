@@ -1,0 +1,240 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-03",
+  "ticks": 24,
+  "agents": {
+    "angle": {
+      "runs": 2,
+      "failed": 0,
+      "minutes": 4.1,
+      "costUsd": 2.48
+    },
+    "toolsmith": {
+      "runs": 2,
+      "failed": 0,
+      "minutes": 1.9,
+      "costUsd": 1.28
+    },
+    "writer": {
+      "runs": 3,
+      "failed": 0,
+      "minutes": 4.4,
+      "costUsd": 3.72
+    },
+    "post-judge": {
+      "runs": 3,
+      "failed": 0,
+      "minutes": 4.8,
+      "costUsd": 2.71
+    },
+    "research": {
+      "runs": 1,
+      "failed": 0,
+      "minutes": 9.2,
+      "costUsd": 3.09
+    }
+  },
+  "failures": [],
+  "runnerUnavailable": 0,
+  "transitions": [
+    {
+      "itemId": null,
+      "from": "087786bc960599e352c38336848b84efffc646fa",
+      "to": "40676aef8f694fabacf208631684d7d10a0bdcb3",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": "bambino-slow-start-steam-preinfusion-is-it-normal",
+      "from": "researched",
+      "to": "briefed",
+      "by": "angle"
+    },
+    {
+      "itemId": null,
+      "from": "40676aef8f694fabacf208631684d7d10a0bdcb3",
+      "to": "4cfb6caf90feafe2648b8f06be262bc60d96adbf",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": null,
+      "from": "4cfb6caf90feafe2648b8f06be262bc60d96adbf",
+      "to": "a7d6f82809ebb00eb2947a739b741a4f94b6105a",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": "bambino-slow-start-steam-preinfusion-is-it-normal",
+      "from": "briefed",
+      "to": "drafted",
+      "by": "writer"
+    },
+    {
+      "itemId": "bambino-slow-start-steam-preinfusion-is-it-normal",
+      "from": "drafted",
+      "to": "passed",
+      "by": "post-judge"
+    },
+    {
+      "itemId": null,
+      "from": "a7d6f82809ebb00eb2947a739b741a4f94b6105a",
+      "to": "8d31006eaed7a0b3e4366735209a319ebe8801a1",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": null,
+      "from": "8d31006eaed7a0b3e4366735209a319ebe8801a1",
+      "to": "153114499a808378510ea4db0ed25b765b086aa3",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": null,
+      "from": "153114499a808378510ea4db0ed25b765b086aa3",
+      "to": "1e41a5060a4d13a3740549363a93b22ae4fb75aa",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": "bambino-leave-pressurized-basket-for-your-grinder",
+      "from": "idea_approved",
+      "to": "researched",
+      "by": "research"
+    },
+    {
+      "itemId": null,
+      "from": "1e41a5060a4d13a3740549363a93b22ae4fb75aa",
+      "to": "863fe4e2b8ddad12ecc2c4286022f055869ed162",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": "bambino-leave-pressurized-basket-for-your-grinder",
+      "from": "researched",
+      "to": "briefed",
+      "by": "angle"
+    },
+    {
+      "itemId": null,
+      "from": "863fe4e2b8ddad12ecc2c4286022f055869ed162",
+      "to": "26dea6311f95c96dd2173dc9c9fd6db7fc8eb80f",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": null,
+      "from": "26dea6311f95c96dd2173dc9c9fd6db7fc8eb80f",
+      "to": "c3f15fc1db021f29b3a2b0bcff148018618d6acd",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": "bambino-leave-pressurized-basket-for-your-grinder",
+      "from": "briefed",
+      "to": "drafted",
+      "by": "writer"
+    },
+    {
+      "itemId": null,
+      "from": "c3f15fc1db021f29b3a2b0bcff148018618d6acd",
+      "to": "ff436697d003a1defe3a840bd7c88e71c6cb1912",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": "bambino-leave-pressurized-basket-for-your-grinder",
+      "from": "drafted",
+      "to": "briefed",
+      "by": "post-judge"
+    },
+    {
+      "itemId": "bambino-little-or-no-water-through-coffee",
+      "from": null,
+      "to": "published",
+      "by": "publish-sync"
+    },
+    {
+      "itemId": "bambino-leave-pressurized-basket-for-your-grinder",
+      "from": "briefed",
+      "to": "drafted",
+      "by": "writer"
+    },
+    {
+      "itemId": null,
+      "from": "ff436697d003a1defe3a840bd7c88e71c6cb1912",
+      "to": "aeb4dd5aa8e0ef76a2d7aa219c41b7421a1fbc15",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": "bambino-leave-pressurized-basket-for-your-grinder",
+      "from": "drafted",
+      "to": "passed",
+      "by": "post-judge"
+    },
+    {
+      "itemId": null,
+      "from": "aeb4dd5aa8e0ef76a2d7aa219c41b7421a1fbc15",
+      "to": "72ea2c7cd0cd8621e27f0b0f8dcaad440eb91ea4",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": null,
+      "from": "72ea2c7cd0cd8621e27f0b0f8dcaad440eb91ea4",
+      "to": "00781d0948ecb94242044343e8ce05cb5f667f4a",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": null,
+      "from": "00781d0948ecb94242044343e8ce05cb5f667f4a",
+      "to": "1aa34af439db4bef95016989c05b1bdf8b08f950",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": null,
+      "from": "1aa34af439db4bef95016989c05b1bdf8b08f950",
+      "to": "aede1ab94f4565f1e2d14102928250ca287c0420",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": null,
+      "from": "aede1ab94f4565f1e2d14102928250ca287c0420",
+      "to": "624bad9366dc0c1d3d12d8672f0a0b66b738f387",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": null,
+      "from": "624bad9366dc0c1d3d12d8672f0a0b66b738f387",
+      "to": "57f78ce0a994c2c404fcc37489b15d6024cee2a4",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": null,
+      "from": "57f78ce0a994c2c404fcc37489b15d6024cee2a4",
+      "to": "f15d6798b7888b2afa1d845d8d318cdccd3a638a",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": null,
+      "from": "f15d6798b7888b2afa1d845d8d318cdccd3a638a",
+      "to": "578a1a1f6159bdb6b6d516986f688a2daf2ff5cc",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": null,
+      "from": "578a1a1f6159bdb6b6d516986f688a2daf2ff5cc",
+      "to": "b905cf6abc9a5399dc7cccb7101ed0ac37f09228",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": null,
+      "from": "b905cf6abc9a5399dc7cccb7101ed0ac37f09228",
+      "to": "236e0ab8ef4e5a8c59c464688474050b40c96fc7",
+      "by": "catalog-sync"
+    }
+  ],
+  "focus": [
+    {
+      "status": "completed",
+      "trigger": "idea queue empty",
+      "added": [
+        "breville-oracle-jet"
+      ],
+      "removed": [
+        "sage-bambino"
+      ],
+      "error": null
+    }
+  ]
+}

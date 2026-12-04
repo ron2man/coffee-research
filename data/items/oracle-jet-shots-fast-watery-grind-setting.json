@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "oracle-jet-shots-fast-watery-grind-setting",
+  "type": "new-post",
+  "niche": "coffee",
+  "status": "idea",
+  "attempts": 0,
+  "revisions": 0,
+  "createdAt": "2026-12-04T00:08:38.735Z",
+  "updatedAt": "2026-12-04T00:08:38.735Z",
+  "artifacts": {
+    "idea": "data/ideas/oracle-jet-shots-fast-watery-grind-setting.json"
+  },
+  "history": [
+    {
+      "at": "2026-12-04T00:08:38.735Z",
+      "from": null,
+      "to": "idea",
+      "by": "idea",
+      "reason": "generated"
+    }
+  ]
+}

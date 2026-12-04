@@ -1,0 +1,23 @@
+{
+  "id": "oracle-jet-shots-fast-watery-grind-setting",
+  "question": "My new Oracle Jet's shots run fast and watery (or its dial-in suggests a grind setting that seems far too coarse). What do I change first: the grind number, the dose, or the upper burr?",
+  "audience": "New Breville Oracle Jet owners (sold as Sage Oracle Jet in the UK) who are following the machine's on-screen dial-in and getting fast, thin shots or confusing grind-number advice. US and UK.",
+  "market": "US",
+  "language": "en",
+  "pain": "An expensive machine that is meant to guide them still produces fast, watery shots, and the grind number it suggests doesn't match what they expect.",
+  "decision": "Whether to keep turning the grind finer, lower or raise the dose, reposition the upper burr, or treat it as a fault and call support. Keeping the machine as it is and only changing settings is a valid outcome.",
+  "contentType": "troubleshooter-tool",
+  "demand": {
+    "kind": "unmeasured",
+    "signals": [
+      {
+        "url": "https://www.youtube.com/watch?v=_FTi4B4ANuc",
+        "date": "2025-05-10",
+        "note": "Owner commenting on Seattle Coffee Gear's Oracle Jet review: says they have this exact machine, shots only last up to 17s and come out very watery, and asks how to fix it. Counts. The same video has an older comment, dated 2024-09-27 (Older:, support only): a new owner says the dial-in recommended a grind in the high 30s, toward the coarse end, yet the grind looks super fine to them. Both are from one YouTube thread, so they count as one signal. No second independent source with a dated post could be read: home-barista.com returns 403, coffeeforums.co.uk is unreadable, and Reddit can't be fetched. Searches of coffeesnobs and ozbargain returned 403 or no Oracle Jet threads, and iFixit has no Oracle Jet page."
+      }
+    ]
+  },
+  "competitorGap": "I opened Tom's Coffee Corner's Oracle dose article. It covers lowering the Jet's default dose of about 22 g through the tamper-fan connector, but not a fast or watery shot or how to read the grind number. Espresso Outlet's setup guide, Seattle Coffee Gear's product guide and Breville's 'how to adjust grind size' page appeared only as search snippets: generic advice to grind finer, plus a mention that the upper burr can be repositioned. None gives an order of checks for this machine (grind number vs. dose/headspace vs. bean age vs. upper burr vs. fault).",
+  "valueAdd": "A diagnosis order specific to the Oracle Jet, with a clear point where you stop and call support. Check bean freshness and Barista Guidance first, then step the grind finer, then dose and headspace, then the upper-burr reposition from the manual. No purchase is needed for most readers.",
+  "commercialPath": []
+}

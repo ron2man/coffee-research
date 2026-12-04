@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-01",
+  "ga4": {
+    "pages": [
+      {
+        "path": "/",
+        "views": 2,
+        "users": 2,
+        "engagedSessions": 2,
+        "engagementSeconds": 0
+      },
+      {
+        "path": "/en-us/",
+        "views": 2,
+        "users": 2,
+        "engagedSessions": 2,
+        "engagementSeconds": 0
+      }
+    ],
+    "channels": [
+      {
+        "channel": "Direct",
+        "sessions": 2,
+        "users": 2
+      }
+    ],
+    "events": {
+      "page_view": 4,
+      "first_visit": 2,
+      "session_start": 2
+    }
+  },
+  "searchConsole": {
+    "rows": [
+      {
+        "page": "https://yourcoffeesetup.com/en-gb/",
+        "query": "upgrade coffee machine",
+        "clicks": 0,
+        "impressions": 1,
+        "position": 66
+      },
+      {
+        "page": "https://yourcoffeesetup.com/en-us/guides/barista-express-pro-clean-descale-routine/",
+        "query": "breville barista descale",
+        "clicks": 0,
+        "impressions": 1,
+        "position": 53
+      },
+      {
+        "page": "https://yourcoffeesetup.com/en-us/guides/barista-express-pro-clean-descale-routine/",
+        "query": "clean/descale breville flashing",
+        "clicks": 0,
+        "impressions": 1,
+        "position": 33
+      },
+      {
+        "page": "https://yourcoffeesetup.com/en-us/guides/barista-express-pro-clean-descale-routine/",
+        "query": "flashing clean descale breville",
+        "clicks": 0,
+        "impressions": 1,
+        "position": 29
+      },
+      {
+        "page": "https://yourcoffeesetup.com/en-us/guides/barista-express-pro-clean-descale-routine/",
+        "query": "flush breville barista pro",
+        "clicks": 0,
+        "impressions": 1,
+        "position": 81
+      },
+      {
+        "page": "https://yourcoffeesetup.com/en-us/guides/barista-pro-stops-after-seconds-three-beeps/",
+        "query": "breville barista pro stops after 5 seconds",
+        "clicks": 0,
+        "impressions": 1,
+        "position": 9
+      },
+      {
+        "page": "https://yourcoffeesetup.com/en-us/guides/upgrade-from-barista-express-worth-it/",
+        "query": "breville barista express grinder upgrade",
+        "clicks": 0,
+        "impressions": 1,
+        "position": 6
+      }
+    ]
+  }
+}
