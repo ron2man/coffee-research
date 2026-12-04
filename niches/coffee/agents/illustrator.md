@@ -1,0 +1,4 @@
+- The guides are about home espresso machines, grinders and their accessories. Good subjects: the part the reader touches or checks (a grind dial, a filter basket, a steam wand, a water tank, a control panel light, the burrs), or the moment the problem shows (a shot running fast, a shot that stops, milk that won't foam).
+- Keep machines generic: a box with a group head and a portafilter, not a recognisable Breville, Sage or other model. Never draw a brand's logo, button layout or display.
+- The accent is the colour of the coffee or the warning: a shot, a lit light, the pointer on a dial, the gap between burrs.
+- Look at the drawings in `site/public/assets/illustrations/` for scale and line weight.

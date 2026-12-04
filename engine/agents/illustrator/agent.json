@@ -1,0 +1,12 @@
+{
+  "name": "illustrator",
+  "description": "Draws a passed guide its own line drawing (an SVG in the niche's house style) before its publishing pull request opens, so guides don't share drawings. Does not change the item's status.",
+  "mode": "assist",
+  "assists": "illustration",
+  "priority": 65,
+  "inputStatus": "passed",
+  "inputArtifacts": ["idea", "angle", "writer"],
+  "artifactDir": "data/illustrations",
+  "runner": { "type": "claude", "tools": ["Read", "Glob", "Grep"], "maxTurns": 12 },
+  "status": "draft"
+}

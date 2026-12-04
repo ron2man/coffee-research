@@ -10,6 +10,7 @@ import { libraryProblems } from '../library/library.mjs';
 import { categoryIds } from './niche.mjs';
 import { loadCardsSync } from './knowledge.mjs';
 import { listTools, toolProblems } from './tools.mjs';
+import { illustrationRecordProblems } from './illustrations.mjs';
 
 export function validateRepo(root = repoRoot) {
   const errors = [];
@@ -44,6 +45,8 @@ export function validateRepo(root = repoRoot) {
   if (niche) {
     const { cards } = loadCardsSync(join(root, 'knowledge'), categoryIds(niche));
     for (const tool of listTools(root)) for (const problem of toolProblems(tool, { cards, markets: niche.markets })) errors.push(`tool ${tool.id}: ${problem}`);
+    // Drawings in content/illustrations, held to the same rules as new ones from the illustrator.
+    if (niche.illustrations) errors.push(...illustrationRecordProblems(root, niche.illustrations));
   }
   return { agents: agents.length, items: items.length, errors };
 }

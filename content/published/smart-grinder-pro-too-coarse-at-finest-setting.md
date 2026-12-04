@@ -13,6 +13,7 @@ updatedAt: "2026-12-02"
 productIds: ["breville-smart-grinder-pro","sage-bambino","bambino-plus","turin-df54","baratza-encore-esp"]
 offerIds: ["turin-df54","baratza-encore-esp"]
 tools: ["smart-grinder-pro-too-coarse-troubleshooter"]
+image: {"illustration": "burr-gap"}
 claimsFile: "content/published/smart-grinder-pro-too-coarse-at-finest-setting.claims.json"
 disclosure: true
 ---

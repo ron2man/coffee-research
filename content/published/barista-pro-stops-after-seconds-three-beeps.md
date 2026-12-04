@@ -13,6 +13,7 @@ updatedAt: "2026-11-28"
 productIds: ["barista-pro"]
 offerIds: []
 tools: ["barista-pro-cutout-troubleshooter"]
+image: {"illustration": "stop-and-beep"}
 claimsFile: "content/published/barista-pro-stops-after-seconds-three-beeps.claims.json"
 disclosure: true
 ---

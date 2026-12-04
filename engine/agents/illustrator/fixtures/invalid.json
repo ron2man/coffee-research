@@ -1,0 +1,11 @@
+{
+  "artifact": {
+    "drawing": {
+      "id": "Stop And Beep",
+      "alt": "short",
+      "caption": "x",
+      "svg": "<svg></svg>"
+    },
+    "skipped": "both at once"
+  }
+}

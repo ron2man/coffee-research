@@ -1,0 +1,23 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "illustrator.artifact.schema.json",
+  "title": "The drawing for one guide",
+  "description": "Either a drawing (checked by the scheduler against niche.json `illustrations`) or a reason it can't be drawn.",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "drawing": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "alt", "caption", "svg"],
+      "properties": {
+        "id": { "type": "string", "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$", "maxLength": 48 },
+        "alt": { "type": "string", "minLength": 20, "maxLength": 200 },
+        "caption": { "type": "string", "minLength": 10, "maxLength": 120 },
+        "svg": { "type": "string", "minLength": 50, "maxLength": 4000 }
+      }
+    },
+    "skipped": { "type": "string", "minLength": 1 }
+  },
+  "oneOf": [{ "required": ["drawing"] }, { "required": ["skipped"] }]
+}

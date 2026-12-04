@@ -3,7 +3,7 @@
 //   preview     drafts, the quality reference and archived drafts (badged), mock offers and photos, noindex
 //   production  content/published only, real data/offers, disclosure from niche.json or the footer placeholder
 import { finderProblems, guideTags, loadFinder } from './finder.mjs';
-import { guideIllustration, illustrationProblems, loadIllustrations } from './illustrations.mjs';
+import { guideIllustration, illustrationFile, illustrationProblems, loadIllustrations } from './illustrations.mjs';
 import { existsSync, readFileSync } from 'node:fs';
 import { join, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -64,7 +64,7 @@ export function loadSiteData({ root = repoRoot, mode = siteMode(), now = Date.no
   if (finderErrors.length) throw new Error(`Setup finder or guide setup tags are invalid:\n${finderErrors.join('\n')}`);
   for (const post of posts) post.setupTags = guideTags(post, finder);
   // Each guide's line drawing (site/illustrations.json), picked by its setup tags or category.
-  const illustrations = loadIllustrations(siteDir);
+  const illustrations = loadIllustrations(siteDir, root);
   const illustrationErrors = illustrationProblems(illustrations, posts, { siteDir });
   if (illustrationErrors.length) throw new Error(`Guide illustrations are invalid:\n${illustrationErrors.join('\n')}`);
   for (const post of posts) post.illustration = guideIllustration(post, post.setupTags, illustrations);
@@ -84,6 +84,7 @@ export function loadSiteData({ root = repoRoot, mode = siteMode(), now = Date.no
     name: niche.name, markets, cards, tools: loadTools(root), disclosure, categories, finder,
     allCategories: niche.categories ?? [], mock: preview ? loadMock() : null, pages: new Set(),
     guideAliases: guideAliases(root),
+    illustrationFile: (id) => illustrationFile(id, { siteDir, root }),
   };
   // Every path the build will produce, so the market switcher only links to pages that exist.
   for (const market of markets) {

@@ -20,7 +20,9 @@ function sandbox(t) {
   for (const to of ['idea_approved', 'researched', 'briefed', 'drafted', 'passed']) item = transition(item, to, { by: to === 'passed' ? 'post-judge' : 'test' });
   const draft = { title: 'Fix your {{product:bambino-plus}}', slug: 'post-a', description: 'd', body: 'Keep it.\n\n## When I’d choose differently\n\nBuy a grinder.', productIds: ['bambino-plus'], offerIds: [], claims: [] };
   writeJsonAtomic(join(root, 'content/drafts/post-a.json'), draft);
-  saveItem(root, { ...item, artifacts: { writer: 'content/drafts/post-a.json' } });
+  // The illustrator has had its turn (declined here), so the drawing doesn't hold the guide back.
+  writeJsonAtomic(join(root, 'data/illustrations/post-a.json'), { skipped: 'No drawing for this test.' });
+  saveItem(root, { ...item, artifacts: { writer: 'content/drafts/post-a.json', illustrator: 'data/illustrations/post-a.json' } });
   return root;
 }
 

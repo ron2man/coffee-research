@@ -12,6 +12,8 @@ import { listTools } from '../state/tools.mjs';
 import { loadItems, readJson, saveItem, writeJsonAtomic } from '../state/store.mjs';
 import { runChecks } from '../feedback/checks.mjs';
 import { githubUrl, pushFilesToBranch } from '../scheduler/git.mjs';
+import { illustrationFor } from '../scheduler/assist.mjs';
+import { agentsDir } from '../agents/registry.mjs';
 
 export const PUBLISHED_DIR = 'content/published';
 export const REQUESTS_DIR = 'data/publish';
@@ -19,7 +21,7 @@ export const REQUESTS_DIR = 'data/publish';
 const field = (key, value) => `${key}: ${JSON.stringify(value)}`;
 
 /** The published Markdown file: frontmatter (rebuild-spec 6.5) and the body, tokens kept. */
-export function publishedMarkdown(draft, { publishedAt, updatedAt = publishedAt, category = null }) {
+export function publishedMarkdown(draft, { publishedAt, updatedAt = publishedAt, category = null, illustration = null }) {
   const front = [
     field('title', draft.title),
     ...(draft.seoTitle ? [field('seoTitle', draft.seoTitle)] : []),
@@ -35,6 +37,7 @@ export function publishedMarkdown(draft, { publishedAt, updatedAt = publishedAt,
     field('productIds', draft.productIds ?? []),
     field('offerIds', draft.offerIds ?? []),
     field('tools', draft.tools ?? []),
+    ...(illustration ? [field('image', { illustration })] : []),
     field('claimsFile', `${PUBLISHED_DIR}/${draft.slug}.claims.json`),
     field('disclosure', true),
   ];
@@ -42,6 +45,21 @@ export function publishedMarkdown(draft, { publishedAt, updatedAt = publishedAt,
 }
 
 const read = (root, item, name) => (item.artifacts[name] && existsSync(join(root, item.artifacts[name])) ? readJson(join(root, item.artifacts[name])) : null);
+
+/** The agent that draws each guide's own drawing (agent.json `assists: illustration`), if there is one. */
+export function illustratorName(dir = agentsDir) {
+  for (const name of readdirSync(dir)) {
+    const file = join(dir, name, 'agent.json');
+    if (existsSync(file) && readJson(file).assists === 'illustration') return name;
+  }
+  return null;
+}
+
+/** The guide's own drawing id, or null. Throws nothing; publishProblems says when it's still missing. */
+function guideDrawing(root, item, niche) {
+  const name = niche.illustrations ? illustratorName() : null;
+  return name ? illustrationFor(root, item, name) : null;
+}
 
 /** Everything that must be true before a post can go out. Returns problems (empty = ready). */
 export function publishProblems(root, item) {
@@ -56,6 +74,10 @@ export function publishProblems(root, item) {
     existingContent: contentIndex(root), tools: new Set(listTools(root).map((t) => t.id)),
   });
   problems.push(...checks.blocking.map((b) => b.replace(/^[^:]+: /, '')));
+  // Every guide gets its own drawing before it goes out (the illustrator, an assist agent, runs on
+  // passed items). If it declined, the guide goes out with a shared drawing and the site's
+  // drawing-reuse check says so on the pull request.
+  if (niche.illustrations && illustratorName() && !guideDrawing(root, item, niche)) problems.push('it is waiting for its drawing (the illustrator draws it at a coming tick)');
   if (existsSync(join(root, PUBLISHED_DIR, `${draft.slug}.md`))) problems.push(`${PUBLISHED_DIR}/${draft.slug}.md already exists`);
   return problems;
 }
@@ -71,10 +93,12 @@ export function requestPublish(root, itemId, { by = 'human', now = new Date(), p
   const problems = publishProblems(root, item);
   if (problems.length) throw new Error(`Can't publish yet: ${problems.join(' ')}`);
   const draft = read(root, item, 'writer');
+  const niche = loadNiche(defaultNicheId(root), root);
+  const drawing = guideDrawing(root, item, niche);
   const card = loadCardsSync(join(root, 'knowledge'), categoryIds(loadNiche(defaultNicheId(root), root))).cards.get(draft.offerIds?.[0] ?? draft.productIds?.[0]);
   const date = now.toISOString().slice(0, 10);
   const files = {
-    [`${PUBLISHED_DIR}/${draft.slug}.md`]: publishedMarkdown(draft, { publishedAt: date, category: card?.category ?? null }),
+    [`${PUBLISHED_DIR}/${draft.slug}.md`]: publishedMarkdown(draft, { publishedAt: date, category: card?.category ?? null, illustration: drawing?.id ?? null }),
     [`${PUBLISHED_DIR}/${draft.slug}.claims.json`]: `${JSON.stringify({ slug: draft.slug, itemId, claims: draft.claims ?? [] }, null, 2)}\n`,
   };
   const branch = `publish/${draft.slug}`;

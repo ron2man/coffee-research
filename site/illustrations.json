@@ -1,5 +1,6 @@
 {
-  "$comment": "Line drawings for guides (site/public/assets/illustrations/<id>.svg, 240x180, black 4px stroke, one red accent). A guide gets its frontmatter `image` if it has one, else the first drawing (in this order, so list narrower ones first) whose `match` fits its setup-finder tags, else its category's drawing. New drawings are design work: add the SVG and an entry here.",
+  "$comment": "Line drawings for guides (site/public/assets/illustrations/<id>.svg, 240x180, black 4px stroke, one red accent). A guide gets its frontmatter `image` if it has one, else the first drawing (in this order, so list narrower ones first) whose `match` fits its setup-finder tags, else its category's drawing. New guides get their own drawing from the illustrator agent (content/illustrations, set as the guide's `image` when it is published); these hand-made ones are design work: add the SVG and an entry here. No drawing may be on more than maxGuidesPerDrawing published guides (site/tests/illustrations.test.mjs).",
+  "maxGuidesPerDrawing": 2,
   "illustrations": {
     "panel-light": {
       "alt": "Line drawing of a machine's control panel with one light lit up in red.",
@@ -27,6 +28,34 @@
           "fast-sour"
         ]
       }
+    },
+    "stop-and-beep": {
+      "alt": "Line drawing of an espresso group head letting out a single red drop above an empty cup, with three red sound waves beside it.",
+      "caption": "Starts, beeps, stops: check the water side before the coffee."
+    },
+    "burr-gap": {
+      "alt": "Line drawing of two burrs face to face with a few grounds between them, and a red arrow showing the gap between the burrs.",
+      "caption": "Finer than setting 1 means a smaller gap between the burrs."
+    },
+    "find-the-bottleneck": {
+      "alt": "Line drawing of a bag of beans, a grinder and an espresso machine on a counter, with a red magnifying glass over the grinder.",
+      "caption": "Before you replace the machine, find what is actually holding you back."
+    },
+    "filter-baskets": {
+      "alt": "Line drawing of two filter baskets: a single-wall one with many holes, and a dual-wall one with one red exit hole underneath.",
+      "caption": "Many holes or one: check which basket is already in your portafilter."
+    },
+    "blocked-water-path": {
+      "alt": "Line drawing of a water tank piped to a group head over an empty cup, with two red bars across the pipe where the water stops.",
+      "caption": "Run it empty first: if water won't flow without coffee, the coffee isn't the problem."
+    },
+    "steam-wand-and-jug": {
+      "alt": "Line drawing of a steam wand dipped into a milk jug, with red bubbles at the surface of the milk.",
+      "caption": "One jug steamed by hand tells you whether the steam system still works."
+    },
+    "preinfusion-soak": {
+      "alt": "Line drawing of red drops of water falling from the shower screen onto the coffee in a basket, with a small stopwatch beside it.",
+      "caption": "The first seconds soak the coffee before any drops reach the cup."
     },
     "espresso-machine": {
       "alt": "Line drawing of an espresso machine's group head and portafilter pouring a red shot into a cup.",

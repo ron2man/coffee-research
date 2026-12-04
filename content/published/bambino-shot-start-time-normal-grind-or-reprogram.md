@@ -13,6 +13,7 @@ updatedAt: "2026-12-03"
 productIds: ["sage-bambino","bambino-plus"]
 offerIds: []
 tools: ["bambino-shot-timing-normal-or-not"]
+image: {"illustration": "preinfusion-soak"}
 claimsFile: "content/published/bambino-shot-start-time-normal-grind-or-reprogram.claims.json"
 disclosure: true
 ---

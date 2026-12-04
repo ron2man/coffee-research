@@ -13,6 +13,7 @@ updatedAt: "2026-12-03"
 productIds: ["sage-bambino","bambino-plus","breville-smart-grinder-pro","baratza-encore-esp","breville-naked-portafilter"]
 offerIds: []
 tools: ["bambino-basket-grinder-check","bambino-grinder"]
+image: {"illustration": "filter-baskets"}
 claimsFile: "content/published/bambino-leave-pressurized-basket-for-your-grinder.claims.json"
 disclosure: true
 ---

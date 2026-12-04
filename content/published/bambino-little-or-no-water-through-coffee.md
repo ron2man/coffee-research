@@ -13,6 +13,7 @@ updatedAt: "2026-12-02"
 productIds: ["sage-bambino","bambino-plus"]
 offerIds: []
 tools: ["bambino-no-flow-troubleshooter"]
+image: {"illustration": "blocked-water-path"}
 claimsFile: "content/published/bambino-little-or-no-water-through-coffee.claims.json"
 disclosure: true
 ---
