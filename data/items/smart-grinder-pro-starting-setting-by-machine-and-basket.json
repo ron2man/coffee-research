@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "smart-grinder-pro-starting-setting-by-machine-and-basket",
+  "type": "new-post",
+  "niche": "coffee",
+  "status": "idea",
+  "attempts": 0,
+  "revisions": 0,
+  "createdAt": "2026-12-04T07:08:39.088Z",
+  "updatedAt": "2026-12-04T07:08:39.088Z",
+  "artifacts": {
+    "idea": "data/ideas/smart-grinder-pro-starting-setting-by-machine-and-basket.json"
+  },
+  "history": [
+    {
+      "at": "2026-12-04T07:08:39.088Z",
+      "from": null,
+      "to": "idea",
+      "by": "idea",
+      "reason": "generated"
+    }
+  ]
+}

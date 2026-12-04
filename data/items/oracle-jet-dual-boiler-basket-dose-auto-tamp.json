@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "oracle-jet-dual-boiler-basket-dose-auto-tamp",
+  "type": "new-post",
+  "niche": "coffee",
+  "status": "idea",
+  "attempts": 0,
+  "revisions": 0,
+  "createdAt": "2026-12-04T07:08:39.087Z",
+  "updatedAt": "2026-12-04T07:08:39.087Z",
+  "artifacts": {
+    "idea": "data/ideas/oracle-jet-dual-boiler-basket-dose-auto-tamp.json"
+  },
+  "history": [
+    {
+      "at": "2026-12-04T07:08:39.087Z",
+      "from": null,
+      "to": "idea",
+      "by": "idea",
+      "reason": "generated"
+    }
+  ]
+}

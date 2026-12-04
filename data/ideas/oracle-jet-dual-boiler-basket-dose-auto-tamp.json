@@ -1,0 +1,31 @@
+{
+  "id": "oracle-jet-dual-boiler-basket-dose-auto-tamp",
+  "question": "The Oracle Jet (or the new Oracle Dual Boiler) doses about 22 g, which is more than I want. Will a smaller aftermarket basket like an IMS still work with the auto-tamp, do I need to adjust the tamper fan as well, or should I just keep the stock basket?",
+  "audience": "Owners of the Breville Oracle Jet or the 2025 Oracle Dual Boiler (sold as Sage in the UK) who want a lower or more precise dose, or a different basket, without breaking the auto-dose and auto-tamp.",
+  "market": "US",
+  "language": "en",
+  "pain": "The machine's fixed auto-dose is higher than they want. Owners aren't sure an aftermarket basket will still let the auto-tamp sense a full basket, so they risk buying a basket that doesn't work or misadjusting the tamper fan.",
+  "decision": "Keep the stock basket, adjust the tamper-fan connector, swap to an aftermarket basket, or do both, and which basket sizes are safe to try.",
+  "contentType": "compatibility-check",
+  "demand": {
+    "kind": "qualitative",
+    "signals": [
+      {
+        "url": "https://www.youtube.com/watch?v=iXeaNfS4VPg",
+        "date": "2024-12-09",
+        "note": "Comments on a video about lowering the Oracle dose. A commenter asks whether they can use an IMS H22 basket without adjusting the machine (counting). In the same thread, a 2025-12-12 commenter reports using the single basket that came with their Jet to get 14 g instead of 22 g, and a 2025-02-12 commenter says play in the connector threads changes the dose a lot. Both are reports, not questions, so they are support only."
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=wBPcQh0YGfA",
+        "date": "2026-11-16",
+        "note": "Comment on an Oracle Dual Boiler review. A viewer asks whether the baskets the reviewer listed are definitely compatible with the auto-tamp feature (counting). Both signals come from YouTube comments. Home-Barista and Coffee Forums UK threads on Oracle dose and tamping showed up in search but can't be read from here. OzBargain, CoffeeSnobs and iFixit searches found no Oracle Jet basket threads."
+      }
+    ]
+  },
+  "competitorGap": "I opened Tom's Coffee Corner's 'How to Lower the Dose Level on your Breville Oracle Espresso Machine'. It covers only the Oracle Jet: shortening the tamper-fan connector (about 1 g per thread) plus one IMS 18 g basket. It doesn't say which basket sizes fall outside Breville's stated 18–22 g auto-dose range, and doesn't cover the 2025 Oracle Dual Boiler. It also skips the warning that the connector must click back in, or the machine may not sense a full basket, and never says when the stock basket is fine. In search snippets only, sellers claim their portafilters fit, but none say anything about the auto-tamp.",
+  "valueAdd": "A compatibility check that starts from the dose the owner wants. Is it inside the stated auto-dose range (stock basket, no change)? Is it just below it (connector adjustment)? Or is it lower still (single basket, or a basket that may defeat full-basket sensing)? It includes the click-back check and a 'keep the stock basket' path for owners whose real complaint is taste, not dose. No hands-on testing is claimed.",
+  "commercialPath": [
+    "aftermarket 58 mm precision basket",
+    "dosing scale"
+  ]
+}

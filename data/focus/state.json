@@ -2,11 +2,6 @@
   "schemaVersion": 1,
   "active": [
     {
-      "productId": "bambino-plus",
-      "since": "2026-11-28T17:05:14.718Z",
-      "reason": "starting list in niche.json"
-    },
-    {
       "productId": "breville-smart-grinder-pro",
       "since": "2026-11-28T17:05:14.718Z",
       "reason": "starting list in niche.json"
@@ -15,6 +10,11 @@
       "productId": "breville-oracle-jet",
       "since": "2026-12-03T07:05:43.071Z",
       "reason": "score 82.01: 27 problem searches, 123 troubleshooting rows, 5 documents, same brand as the cluster"
+    },
+    {
+      "productId": "breville-oracle-dual-boiler",
+      "since": "2026-12-04T07:05:43.962Z",
+      "reason": "score 56.7: 18 problem searches, 151 troubleshooting rows, 7 documents, same brand as the cluster"
     }
   ],
   "covered": [
@@ -35,10 +35,16 @@
       "at": "2026-12-03T07:05:43.071Z",
       "guides": 4,
       "reason": "idea queue empty; most covered active product (4 guides)"
+    },
+    {
+      "productId": "bambino-plus",
+      "at": "2026-12-04T07:05:43.962Z",
+      "guides": 4,
+      "reason": "idea queue empty; most covered active product (4 guides)"
     }
   ],
   "excluded": [],
-  "lastReviewAt": "2026-12-03T07:05:43.071Z",
+  "lastReviewAt": "2026-12-04T07:05:43.962Z",
   "history": [
     {
       "at": "2026-11-28T17:05:14.718Z",
@@ -176,6 +182,106 @@
             "baratza sette 270wi troubleshooting"
           ],
           "score": 1.69
+        }
+      ],
+      "probe": {
+        "asked": 48,
+        "failed": 0
+      }
+    },
+    {
+      "at": "2026-12-04T07:05:43.962Z",
+      "trigger": "idea queue empty",
+      "added": [
+        "breville-oracle-dual-boiler"
+      ],
+      "removed": [
+        {
+          "productId": "bambino-plus",
+          "guides": 4,
+          "reason": "idea queue empty; most covered active product (4 guides)"
+        }
+      ],
+      "scores": [
+        {
+          "productId": "breville-oracle-dual-boiler",
+          "category": "machines",
+          "brand": "breville",
+          "troubleshooting": 151,
+          "documents": 7,
+          "material": 2.52,
+          "adjacent": true,
+          "demand": 18,
+          "examples": [
+            "is the breville oracle dual boiler worth it",
+            "is the breville oracle dual boiler",
+            "is the breville oracle dual boiler good",
+            "breville dual boiler settings",
+            "breville dual boiler problems"
+          ],
+          "score": 56.7
+        },
+        {
+          "productId": "baratza-vario-plus",
+          "category": "grinders",
+          "brand": "baratza",
+          "troubleshooting": 9,
+          "documents": 8,
+          "material": 1.85,
+          "adjacent": false,
+          "demand": 6,
+          "examples": [
+            "baratza vario problems",
+            "baratza vario troubleshooting",
+            "baratza repair program",
+            "baratza customer support",
+            "how to clean baratza"
+          ],
+          "score": 11.1
+        },
+        {
+          "productId": "df64-gen-2",
+          "category": "grinders",
+          "brand": "turin",
+          "troubleshooting": 13,
+          "documents": 3,
+          "material": 1.83,
+          "adjacent": false,
+          "demand": 5,
+          "examples": [
+            "is df64 gen 2 worth it",
+            "has nissan fixed their transmission problems",
+            "possible transmission problems",
+            "problems after replacing transmission",
+            "df64 gen 2 button not working"
+          ],
+          "score": 9.15
+        },
+        {
+          "productId": "baratza-sette-270wi",
+          "category": "grinders",
+          "brand": "baratza",
+          "troubleshooting": 5,
+          "documents": 6,
+          "material": 1.69,
+          "adjacent": false,
+          "demand": 1,
+          "examples": [
+            "baratza sette 270wi troubleshooting"
+          ],
+          "score": 1.69
+        },
+        {
+          "productId": "baratza-forte-ap",
+          "category": "grinders",
+          "brand": "baratza",
+          "troubleshooting": 4,
+          "documents": 8,
+          "material": 1.68,
+          "adjacent": false,
+          "demand": 0,
+          "examples": [],
+          "score": 0
         }
       ],
       "probe": {

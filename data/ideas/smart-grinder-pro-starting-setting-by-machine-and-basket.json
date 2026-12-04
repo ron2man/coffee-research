@@ -1,0 +1,33 @@
+{
+  "id": "smart-grinder-pro-starting-setting-by-machine-and-basket",
+  "question": "I just paired a Breville Smart Grinder Pro with my espresso machine. What inner-burr and screen setting should I start at, and which way do I move if the shot chokes or gushes?",
+  "audience": "New Breville Smart Grinder Pro owners (Sage in the UK), often paired with a Bambino or Bambino Plus or another entry machine, with either the pressurised or the single-wall basket, who don't know where on the dial to start.",
+  "market": "US",
+  "language": "en",
+  "pain": "The grinder ships at factory settings that choke some machines and run too fast on others. Owners waste beans hunting through 60 settings and the inner burr without knowing which knob to move first.",
+  "decision": "Where to start on the screen and inner burr for their machine and basket, whether to touch the inner burr at all, and when a result means a different basket rather than a different setting.",
+  "contentType": "troubleshooter-tool",
+  "demand": {
+    "kind": "qualitative",
+    "signals": [
+      {
+        "url": "https://www.youtube.com/watch?v=ONoUaeGfAx8",
+        "date": "2025-03-16",
+        "note": "Comments on a Smart Grinder Pro review. The commenter just bought the grinder to pair with a Bambino and asks what settings to use (inner burr and the number on the display) (counting). In the same thread, a 2025-01-28 owner at inner 6 and screen 1 asks what screen setting to use after changing the inner burr and says shots seem better with the pressurised basket. A 2025-02-02 commenter says their Dedica chokes at the factory burr and setting 5–6, and asks what machine people who run too fast at 1 are using. One thread, so it counts as one signal."
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=gXykS2todPs",
+        "date": "2026-11-24",
+        "note": "Comment on an 'everything you need to know' Smart Grinder Pro video. The commenter says it would have helped to see the grind-size values and how much to move them up or down while dialing in (counting, though the commenter doesn't say which machine they use). Both signals come from YouTube. A Reddit post in demandSignals ('Can't pull a shot… tried 4-20 [Bambino/Smart Grinder Pro]') has no date, so I didn't count it. The Home-Barista and Coffee Forums UK first-time-user threads couldn't be read from here."
+      }
+    ]
+  },
+  "competitorGap": "I opened Breville's own 'How to use the Smart Grinder Pro' page for the Bambino. Its text gives no starting setting, no inner-burr advice and nothing on pressurised versus single-wall baskets or chokes versus gushes. It only points to a video. Our published Smart Grinder Pro guide covers the one-directional 'still fast at setting 1' case. The commenters here describe both directions, including a machine that chokes at the factory setting, which depends on machine and basket.",
+  "valueAdd": "A starting-point tool that asks for the machine, the basket (pressurised or single-wall) and the symptom (choke, gush or fine). It returns a screen setting to start from and the order to change things: screen number first, inner burr only after the screen range runs out. It also tells owners when to stop changing settings (for example, in a pressurised basket the setting matters less). It's built from Breville's documentation and owner reports, not our testing. There is a keep-what-you-have path: most owners need no new parts.",
+  "commercialPath": [],
+  "overlapsWith": [
+    "smart-grinder-pro-too-coarse-at-finest-setting",
+    "best-grinder-for-bambino",
+    "bambino-leave-pressurized-basket-for-your-grinder"
+  ]
+}
