@@ -1,0 +1,93 @@
+{
+  "id": "2026-12-04T02-06-58-320Z-critic",
+  "agent": "research",
+  "source": "critic",
+  "at": "2026-12-04T02:06:58.320Z",
+  "itemIds": [
+    "bambino-plus-ageing-steam-failing-repair-or-replace",
+    "bambino-little-or-no-water-through-coffee",
+    "bambino-slow-start-steam-preinfusion-is-it-normal",
+    "bambino-leave-pressurized-basket-for-your-grinder"
+  ],
+  "findings": [
+    {
+      "severity": "major",
+      "itemIds": [
+        "bambino-leave-pressurized-basket-for-your-grinder",
+        "bambino-slow-start-steam-preinfusion-is-it-normal",
+        "bambino-little-or-no-water-through-coffee"
+      ],
+      "problem": "Output size is now a reliability risk. Every run re-emits the complete bambino-plus card (54 claims) and sage-bambino card (34 claims), often both, plus claimIds lists of 28–35 entries that include claims the writer won't need (flow-meter part listing, descale setup). The prompt says a card over about 25 claims only needs a note in unknowns, so nothing stops the growth.",
+      "evidence": "recentRuns 2026-12-02T11:25: three StructuredOutput failures, 'could not be parsed as JSON. You sent (first 200 of 116841 bytes)', then 80703 and 79886 bytes. The basket item only got through on the 12-03 rerun. The agent's own unknowns entry: 'bambino-plus.md now holds 54 claims and sage-bambino.md 34'.",
+      "suggestion": "Budget the output as well as the fetches. When a card is already over the claim guideline, add only the claims this idea's decision needs, and don't add a second market's copy of a claim when one claim can cite both booklets. Keep claimIds to the claims the writer will actually use. Raise the card split as a blocking human question (needs_human or a clear flag) instead of a footnote."
+    },
+    {
+      "severity": "major",
+      "itemIds": [
+        "bambino-plus-ageing-steam-failing-repair-or-replace",
+        "bambino-slow-start-steam-preinfusion-is-it-normal"
+      ],
+      "problem": "Competitors were described from pages that weren't read. In the first item, a Home-Barista thread that returned 403 is listed as competitor #2 and described from snippets. In the slow-start item, a YouTube video fills a competitor slot, described from its comments, even though the same output says YouTube demand signals couldn't be re-read. The prompt says to fetch each page in full, never to describe one from a snippet, and to take the next readable result.",
+      "evidence": "competitors[1].says: 'couldn't be read (403). Search snippets suggest owners found a clogged tube…'. competitors[2] url youtube.com/watch?v=zS5n8C0EFbo: 'Comments show viewers still don't know…'. The 12-02T23 run logged a failed YouTube fetch ('Header overflow').",
+      "suggestion": "Drop unreadable pages from competitors entirely. Take the next readable editorial or retailer page, or list fewer competitors and say why in unknowns. A video only counts as a competitor if its transcript or description was actually read."
+    },
+    {
+      "severity": "major",
+      "itemIds": [
+        "bambino-leave-pressurized-basket-for-your-grinder",
+        "bambino-slow-start-steam-preinfusion-is-it-normal"
+      ],
+      "problem": "Source type is promoted. Both CoffeeGeek first looks are typed `professional-test`, but the claims cited from them are descriptions and opinions, not tests: fixed spouts, the plastic insert, basket history, captions and 'volumetric not timed'. None of the locators names a test. The learned entries also switch between calling the same Bambino Plus first look a 'professional test' and a 'professional review'. The Encore ESP full review, which does report a shot-time test that the locator names, is typed correctly.",
+      "evidence": "source coffeegeek-bambino-plus-first-look type 'professional-test'; claim pro-review-plastic-insert-and-spouts locator 'Out of the Box — …'. The page itself says detailed testing is deferred to a later full review (checked via WebFetch).",
+      "suggestion": "Type a first look or hands-on impression as the lower tier unless the cited claim comes from a described measurement, and name that measurement in the locator. Credit the claim in learned the same way."
+    },
+    {
+      "severity": "minor",
+      "itemIds": [
+        "bambino-little-or-no-water-through-coffee",
+        "bambino-slow-start-steam-preinfusion-is-it-normal"
+      ],
+      "problem": "Unread pages are added to the card's sources with an accessedAt date and locators like 'HTTP 403', 'Search snippet only' or 'Thread redirects to tollbit'. The prompt requires `Not read: <reason>`. The scg-bambino-plus-guide source is listed too, although the note says it was 'search snippets only, not fetched'.",
+      "evidence": "sources cfuk-bambino-plus-water-not-going-through and justanswer-bambino-plus-steam-no-water; evidence locators 'HTTP 403' (hb-popping-steam-end-of-brew) and 'Search snippet only'.",
+      "suggestion": "Use the exact `Not read: <reason>` locator form. Don't give an unopened page an accessedAt date that implies it was read, or mark it clearly as not read."
+    },
+    {
+      "severity": "minor",
+      "itemIds": [
+        "bambino-little-or-no-water-through-coffee",
+        "bambino-slow-start-steam-preinfusion-is-it-normal"
+      ],
+      "problem": "Searches keep including 'reddit' or 'r/espresso' even though the niche guidance says reddit is refused at search. Each refused query wastes a search, and the owner-signal alternatives the guidance names (CoffeeGeek forums, Seattle Coffee Gear and Whole Latte Love Q&A, retailer reviews) never appear in the queries. As a result, owner evidence is all Australian (OzBargain, CoffeeSnobs).",
+      "evidence": "recentRuns searches: 'reddit r/espresso Bambino Plus water barely comes out…', 'reddit r/espresso bambino \"steam\" \"preinfusion\" broken', 'r/espresso Bambino bottomless portafilter gushing…'. Two WebSearch calls failed with the reddit.com block.",
+      "suggestion": "Follow the niche list of reachable sites. For US and UK owner symptoms, search CoffeeGeek forums and retailer Q&A or reviews before falling back to Australian forums."
+    },
+    {
+      "severity": "minor",
+      "itemIds": [
+        "bambino-plus-ageing-steam-failing-repair-or-replace"
+      ],
+      "problem": "There are small accuracy and status slips in claims. us-no-steam-causes says the table 'lists five causes' but names four. us-warranty-length-unverified is `unknown` although a fetched merchant page (Seattle Coffee Gear, 2 years) conflicts with other pages saying 1 year; that is closer to `disputed`, even with the 1-year side snippet-only.",
+      "evidence": "statement: 'the troubleshooting table lists five causes. The machine may not have reached operating temperature, the tank may be empty or not locked in, the machine may need descaling, or the wand may be blocked.'",
+      "suggestion": "Re-read counts and enumerations against the cited source before returning. When one read source conflicts with another, mark the claim `disputed` and say in the note which side was read."
+    }
+  ],
+  "addressedBy": null,
+  "summary": "This is a strong batch. Claims are tied to manual pages in both markets, gaps go to `unknowns` instead of being smoothed over, AU-only owner evidence is labelled, and each output keeps a no-purchase path (manual steaming, grind before reprogramming, stay on the basket you have). I spot-checked three sources and found no misdescription. The CoffeeGeek Bambino Plus first look, the Breville US naked portafilter page and completehomebarista all say what the outputs claim. The main fix is the size of the output: complete-file rewrites of 34–54-claim cards made one run fail three times on oversized StructuredOutput JSON. Source-type and unread-page rules also slip in a few places.",
+  "keep": [
+    "Manual claims read section by section in both the US and GB booklets, with page locators and notes on wording differences between markets and editions (3 s vs 5 s purge, 10–15 vs 15–20 kg tamp, filter-soak row only in UK booklets).",
+    "Explicit unknown claims with 'don't say X' notes for the writer: steam during preinfusion isn't called normal, no US warranty length, no shower-screen removal, no pump diagnosis.",
+    "AU owner reports kept verbatim, labelled by market, and fenced off from being presented as policy elsewhere.",
+    "Keep-what-you-have paths drawn from manufacturer text: manual texturing as a fallback, grind before reprogramming, 'the single-wall basket is already fitted'.",
+    "Competitor write-ups (where read) that say what the page gets wrong for this reader, e.g. Breville's own blog ignoring the 30-day rule in its own booklets.",
+    "Catalog gaps and card-size problems raised in unknowns."
+  ],
+  "promptChanges": [
+    "Add to Budget: \"Output size counts too. A response over about 60 KB may fail to parse. If a card you change already holds more than about 25 claims, add only the claims this idea's decision needs, cite both markets' booklets in one claim where they agree instead of duplicating the claim per market, and say in `reason` that the card needs splitting.\"",
+    "In Research note → claimIds: \"List only claims the writer will use for this decision, not every claim on the card.\"",
+    "In Research note → competitors: \"A page that returned an error, or a video whose transcript you didn't read, is not a competitor. Skip it and take the next readable result.\"",
+    "In Research rules → source type: \"A 'first look', hands-on impression or opinion piece is not `professional-test` unless the claim you cite comes from a measurement the page describes. Name that measurement in the locator, and credit the claim the same way in `learned`.\"",
+    "In Research rules: \"For a source you couldn't open, the locator must be exactly `Not read: <reason>`. Don't write 'HTTP 403' or 'Search snippet only' as a locator.\"",
+    "[niche] In 'Sites that don't load': \"Don't put 'reddit' or 'r/espresso' in any query. For US and UK owner symptoms, search CoffeeGeek forums and Seattle Coffee Gear or Whole Latte Love Q&A first. Use OzBargain or CoffeeSnobs only after those, and label the result as AU.\"",
+    "[niche] Add: \"CoffeeGeek 'first look' pages are impressions; type them below `professional-test` unless you cite a stated measurement. CoffeeGeek 'full review' pages with shot-time or retention tests can be `professional-test`.\""
+  ]
+}
