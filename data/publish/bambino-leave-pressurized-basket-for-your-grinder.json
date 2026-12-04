@@ -1,10 +1,12 @@
 {
   "itemId": "bambino-leave-pressurized-basket-for-your-grinder",
   "slug": "bambino-leave-pressurized-basket-for-your-grinder",
-  "status": "open",
+  "status": "merged",
   "branch": "publish/bambino-leave-pressurized-basket-for-your-grinder",
   "sha": "47da60ec45bc1131c0b2b775a12ab396677bd880",
   "prUrl": "https://github.com/ron2man/coffee-research/pull/46",
   "requestedBy": "scheduler (passed the judge)",
-  "at": "2026-12-03T12:06:56.884Z"
+  "at": "2026-12-03T12:06:56.884Z",
+  "mergedAt": "2026-12-04T12:07:12.605Z",
+  "mergedBy": "scheduler (veto window passed)"
 }
