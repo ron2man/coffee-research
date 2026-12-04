@@ -1,0 +1,107 @@
+{
+  "id": "2026-12-04T09-06-45-679Z-critic",
+  "agent": "post-judge",
+  "source": "critic",
+  "at": "2026-12-04T09:06:45.679Z",
+  "itemIds": [
+    "smart-grinder-pro-too-coarse-at-finest-setting",
+    "bambino-plus-ageing-steam-failing-repair-or-replace",
+    "bambino-little-or-no-water-through-coffee",
+    "bambino-slow-start-steam-preinfusion-is-it-normal",
+    "bambino-leave-pressurized-basket-for-your-grinder"
+  ],
+  "findings": [
+    {
+      "severity": "major",
+      "itemIds": [
+        "bambino-plus-ageing-steam-failing-repair-or-replace",
+        "bambino-little-or-no-water-through-coffee"
+      ],
+      "problem": "The judge filled competitor rows and scored readerValueVsCompetitors 5 when it had opened no competitor page in that run. The prompt says \"Never describe a page you didn't open\" and \"Cap it at 4 if you opened fewer than three competitor pages\". Both items passed on that score.",
+      "evidence": "recentRuns 2026-12-02T02:06: searches 1, fetches 0, yet three competitor rows (including home-barista, which the niche guide says returns 403). Run 2026-12-02T10:06: fetches 1, failedFetches 1 (baristalife 404), yet rows for completehomebarista and manualslib, and a third row admitting \"The page now returns 404. From its snippet…\". I opened completehomebarista.com/guides/breville-bambino-plus-problems/. The description was accurate (Plus only, no timing test, ends at contact support), but it cannot have come from this run.",
+      "suggestion": "Count the WebFetch calls that succeeded before scoring. Only those pages may appear in competitorComparison. If fewer than three succeeded, keep fetching further results. If that still fails, cap the score at 4, which makes pass impossible, and say so in reason."
+    },
+    {
+      "severity": "major",
+      "itemIds": [
+        "bambino-plus-ageing-steam-failing-repair-or-replace"
+      ],
+      "problem": "The judge put a temperature given in one unit into optionalImprovements and passed the post. The niche guide makes that blocking.",
+      "evidence": "optionalImprovements: \"Give the hand-steam temperature in both units ('about 60–65°C / 140–150°F'), since the post serves US readers too.\" Niche guidance: \"A temperature in only one unit is blocking.\"",
+      "suggestion": "Before choosing an outcome, check every niche rule marked blocking against the draft. If one fails, the outcome is revise, whatever the scores are."
+    },
+    {
+      "severity": "major",
+      "itemIds": [
+        "bambino-slow-start-steam-preinfusion-is-it-normal",
+        "bambino-leave-pressurized-basket-for-your-grinder"
+      ],
+      "problem": "The judge applied the units rule inconsistently. It passed kg-only tamp figures in a step the reader acts on for one post. Seven hours later it blocked the same kg-only figures in the sibling post as a one-market unit.",
+      "evidence": "Slow-start reason: \"The tamp figures are in kg, the unit both manuals use. No blocking items.\" Its own optional item asks for pounds for US readers. Pressurized-basket first review: \"the tamp step a US reader acts on gives kg only… That is a one-market unit in an actionable step.\"",
+      "suggestion": "Treat any measurement the reader acts on (temperature, weight, volume, tamp force) as blocking unless it carries both metric and US units, except grams for coffee dose. If the judge's own optional item asks for the missing unit, the issue is blocking."
+    },
+    {
+      "severity": "major",
+      "itemIds": [
+        "bambino-leave-pressurized-basket-for-your-grinder"
+      ],
+      "problem": "The revise output (moved to briefed) has an empty blockingActions list, even though its reason names a blocking kg-only issue. Its artifact is word for word the same as the later pass review: scores of 5, and \"The revised tamp figures match…\". The competitor rows list coffeeblog, but the reason says Whole Latte Love was opened. The prompt requires at least one blockingAction on revise.",
+      "evidence": "First review reason: \"One blocking issue: the tamp step … gives kg only\". artifact.blockingActions: []. evidenceIntegrity reason: \"The revised tamp figures match sage-bambino/us-dose-and-tamp\", which is a revision that hadn't happened yet. The two artifacts (10:08 and 12:06) are identical.",
+      "suggestion": "On revise, copy every blocking issue from reason into blockingActions as a concrete instruction, and score the current draft, not the expected fix. The engine should also reject a revise artifact with no blockingActions. Check whether the stored artifact for the first review was overwritten by the second, which would be a logging bug, not a prompt problem."
+    },
+    {
+      "severity": "major",
+      "itemIds": [
+        "smart-grinder-pro-too-coarse-at-finest-setting"
+      ],
+      "problem": "Two of the three competitor rows are home-barista.com threads. The niche guide says that site returns 403 and must not be used as a competitor row, so these rows are almost certainly undescribed snippets. The post still passed with readerValue 5.",
+      "evidence": "competitorComparison URLs: home-barista.com/grinders/espresso-breville-smart-grinder-pro-t47677.html and …t48957-20.html. Niche guidance: \"home-barista.com returns 403 to the fetcher. Don't use it as a competitor row.\"",
+      "suggestion": "Drop any home-barista URL from competitorComparison and open the next result. [niche] Use iFixit, Reddit r/espresso or Breville/Sage support pages as replacements."
+    },
+    {
+      "severity": "minor",
+      "itemIds": [
+        "bambino-plus-ageing-steam-failing-repair-or-replace",
+        "bambino-little-or-no-water-through-coffee",
+        "smart-grinder-pro-too-coarse-at-finest-setting"
+      ],
+      "problem": "The earlier reasons skip the required statements: the query searched, how many pages were opened, and the inline and guide link count. The later reviews do all three well.",
+      "evidence": "The steam and no-water reasons give no query, no pages-opened count and no link count. Compare the slow-start reason: \"I searched the primary query … read three\" and \"Links: 0 inline links and 2 guide links, within the budget of 2.\"",
+      "suggestion": "Start reason with a fixed line: \"Query: …; pages opened: N (urls); links: X inline, Y guide.\""
+    },
+    {
+      "severity": "minor",
+      "itemIds": [
+        "bambino-slow-start-steam-preinfusion-is-it-normal"
+      ],
+      "problem": "The judge criticised the title as unfinished in a score reason but listed it only as optional. Step 7 makes a two-part or unclear title blocking.",
+      "evidence": "Title: \"{{product:sage-bambino}} slow to start or stopping at odd times? Is it normal\". distinctivenessVoice reason: \"reads unfinished\". The only fix is in optionalImprovements.",
+      "suggestion": "When a title has two questions or reads unfinished, make the rewrite a blockingAction."
+    },
+    {
+      "severity": "minor",
+      "itemIds": [],
+      "problem": "The scores barely vary. Every pass gives readerValue 5 and topicFit 5, and most give 5 on every other axis too. That includes the runs where the score couldn't be earned, so the scores don't separate strong drafts from weak ones.",
+      "evidence": "All five passing artifacts: readerValueVsCompetitors 5. distinctivenessVoice 4–5. All other scores 5.",
+      "suggestion": "Reserve 5 for a draft that clearly beats three pages opened in this run with no open issues. If the judge lists an optional improvement that fixes a real reader problem (units, a title), the matching score is at most 4."
+    }
+  ],
+  "addressedBy": null,
+  "summary": "The later reviews (slow-start, pressurized basket) are solid: they name the query, open three real pages, count links and flag purchases that have no card or offer. The spot-checked competitor descriptions are accurate. But two of the five passes scored readerValueVsCompetitors 5 when the run logs show the judge opened no competitor page at all, and one pass downgraded a niche blocking rule (a temperature in one unit) to optional. The main fix is to tie scores and the pass outcome to pages actually fetched, and to apply the niche unit rules the same way every time.",
+  "keep": [
+    "The competitor research in the later reviews: it notices when top results cover a different problem (warm-up time, basket cleaning), runs a second search and opens pages that answer the reader's question. The spot-checked Breville blog and Coffeeblog descriptions were accurate (\"horses for courses\", no timing test).",
+    "Score reasons that quote the draft directly, and competitor rows that say concretely what we give that each page doesn't.",
+    "Flagging in reason when the only purchase the post recommends has no card or offer, so the human reviewing the publish request sees it.",
+    "Checking unpublished guide links and whether the ending stands alone, and checking claims against the cards themselves.",
+    "Reading the title with each market's brand filled in (Breville and Sage)."
+  ],
+  "promptChanges": [
+    "Before scoring, list the competitor pages you fetched successfully in this run. Only those may appear in competitorComparison. A search snippet, a page that returned 404 or 403, or something you remember is not a fetched page. Fewer than three fetched pages means readerValueVsCompetitors ≤ 4, so the outcome cannot be pass.",
+    "Before choosing an outcome, go through every rule the niche guidance marks as blocking and check the draft against each one. A failed niche blocking rule makes the outcome revise even if all scores are high. Never downgrade it to optionalImprovements.",
+    "If the outcome is revise, blockingActions must not be empty. Every issue your reason calls blocking appears there as an instruction. Score the draft as it is now, not as it will be after the fix.",
+    "Start reason with: \"Query: <query>; pages opened: <N> (<urls>); links: <X> inline, <Y> guide (budget 2).\"",
+    "If one of your optionalImprovements fixes something that blocks or confuses a reader in some market (missing unit, title that reads unfinished), it is a blockingAction instead.",
+    "[niche] Any weight, volume, temperature or tamp force in a step the reader acts on must give both metric and US units (kg and lb, °C and °F, ml and oz). The only exception is grams for coffee dose. Apply this the same way in every post.",
+    "[niche] Never put a home-barista.com URL in competitorComparison, even from search results. Open the next result instead."
+  ]
+}
