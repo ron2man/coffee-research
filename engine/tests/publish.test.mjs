@@ -13,7 +13,9 @@ import { pushFilesToBranch } from '../scheduler/git.mjs';
 
 const writer = () => JSON.parse(readFileSync(join(repoRoot, 'engine/agents/writer/fixtures/valid.json'), 'utf8')).artifact;
 
-function repo(t, { disclosures = true } = {}) {
+const drawingSvg = () => JSON.parse(readFileSync(join(repoRoot, 'engine/agents/illustrator/fixtures/valid.json'), 'utf8')).artifact.drawing.svg;
+
+function repo(t, { disclosures = true, drawn = true } = {}) {
   const dir = mkdtempSync(join(tmpdir(), 'engine-publish-'));
   t.after(() => rmSync(dir, { recursive: true, force: true }));
   const root = join(dir, 'work');
@@ -30,7 +32,15 @@ function repo(t, { disclosures = true } = {}) {
   let item = newItem({ id: 'post-a', niche: 'coffee', by: 'idea' });
   for (const to of ['idea_approved', 'researched', 'briefed', 'drafted', 'passed']) item = transition(item, to, { by: 'test' });
   writeJsonAtomic(join(root, 'content/drafts/post-a.json'), { ...writer(), slug: 'post-a' });
-  saveItem(root, { ...item, artifacts: { writer: 'content/drafts/post-a.json' } });
+  const artifacts = { writer: 'content/drafts/post-a.json' };
+  if (drawn) {
+    // The illustrator already drew this guide its own drawing.
+    mkdirSync(join(root, 'content/illustrations'), { recursive: true });
+    writeFileSync(join(root, 'content/illustrations/post-a-art.svg'), drawingSvg());
+    writeJsonAtomic(join(root, 'data/illustrations/post-a.json'), { drawing: { id: 'post-a-art', alt: 'Line drawing of a filter basket.', caption: 'The basket decides.', svg: drawingSvg() } });
+    artifacts.illustrator = 'data/illustrations/post-a.json';
+  }
+  saveItem(root, { ...item, artifacts });
   execFileSync('git', ['init', '--bare', '-q', '-b', 'main', remote]);
   git('init', '-q', '-b', 'main');
   git('config', 'user.email', 't@example.test');
@@ -62,6 +72,19 @@ test('disclosure text never blocks publishing, with or without offers', (t) => {
   assert.deepEqual(publishProblems(root, item), []);
 });
 
+test('a passed guide waits for its drawing; once the illustrator drew or declined, it can go out', (t) => {
+  const { root } = repo(t, { drawn: false });
+  const [item] = loadItems(root).items;
+  assert.deepEqual(publishProblems(root, item), ['it is waiting for its drawing (the illustrator draws it at a coming tick)']);
+  writeJsonAtomic(join(root, 'data/illustrations/post-a.json'), { skipped: 'Not drawn: 2 attempts failed.' });
+  const declined = { ...item, artifacts: { ...item.artifacts, illustrator: 'data/illustrations/post-a.json' } };
+  saveItem(root, declined);
+  assert.deepEqual(publishProblems(root, declined), [], 'a decline never stalls the guide');
+  let pushed;
+  requestPublish(root, 'post-a', { openPr: () => null, push: (_root, files) => { pushed = files; return 'sha'; } });
+  assert.equal(parseFrontmatter(pushed['content/published/post-a.md']).data.image, undefined, 'no image field: the site picks a shared one');
+});
+
 test('approve opens a branch with the post on top of main; the item turns published once it is merged', (t) => {
   const { root, git, remoteGit } = repo(t);
   const before = git('rev-parse', 'HEAD');
@@ -70,6 +93,7 @@ test('approve opens a branch with the post on top of main; the item turns publis
   assert.equal(git('rev-parse', 'HEAD'), before, 'working branch untouched');
   assert.deepEqual(remoteGit('show', '--name-only', '--format=', 'publish/post-a').split('\n').sort(),
     ['content/published/post-a.claims.json', 'content/published/post-a.md']);
+  assert.deepEqual(parseFrontmatter(remoteGit('show', 'publish/post-a:content/published/post-a.md')).data.image, { illustration: 'post-a-art' }, 'the guide carries its own drawing');
   assert.equal(remoteGit('rev-parse', 'publish/post-a~1'), before);
   // Merge (simulated): the file reaches main, and sync moves the item.
   git('fetch', '-q', 'origin', 'publish/post-a');

@@ -142,5 +142,16 @@
   "publishing": {
     "autoMerge": true,
     "vetoHours": 24
+  },
+  "illustrations": {
+    "width": 240,
+    "height": 180,
+    "stroke": "#111",
+    "accent": "#d92b22",
+    "strokeWidth": 4,
+    "maxBytes": 4000,
+    "maxShapes": 40,
+    "maxAccents": 3,
+    "libraryDir": "site/public/assets/illustrations"
   }
 }

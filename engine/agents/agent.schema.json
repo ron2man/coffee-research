@@ -262,6 +262,13 @@
         }
       }
     },
+    "assists": {
+      "description": "assist mode: what the agent adds to an item. tools (default): builds the interactive tools a brief or draft asks for (content/tools). illustration: draws the guide's own line drawing (content/illustrations) before its publishing PR opens.",
+      "enum": [
+        "tools",
+        "illustration"
+      ]
+    },
     "collectedEvidence": {
       "type": "boolean",
       "description": "Give the agent, per item, what the demand collector already read for the idea card's signals (YouTube comments, search snippets), so it can verify signals it can't reopen."

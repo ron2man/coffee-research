@@ -13,6 +13,7 @@ updatedAt: "2026-11-28"
 productIds: ["barista-express","barista-pro","turin-df54","sage-dual-boiler","breville-oracle-jet","breville-oracle-dual-boiler"]
 offerIds: ["turin-df54","sage-dual-boiler","breville-oracle-jet","breville-oracle-dual-boiler"]
 tools: ["barista-upgrade-bottleneck-picker","barista-standalone-grinder-picker","grind-fault-tree"]
+image: {"illustration": "find-the-bottleneck"}
 claimsFile: "content/published/upgrade-from-barista-express-worth-it.claims.json"
 disclosure: true
 ---

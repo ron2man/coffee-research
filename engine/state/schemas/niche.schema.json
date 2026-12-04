@@ -451,6 +451,54 @@
           "minimum": 1
         }
       }
+    },
+    "illustrations": {
+      "type": "object",
+      "additionalProperties": false,
+      "description": "House style for guide drawings made by the illustrator agent (engine/state/illustrations.mjs). libraryDir: where hand-made drawings live, so their ids aren't reused and they serve as examples.",
+      "required": [
+        "width",
+        "height",
+        "stroke",
+        "accent"
+      ],
+      "properties": {
+        "width": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "height": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "stroke": {
+          "type": "string",
+          "pattern": "^#[0-9a-fA-F]{3,6}$"
+        },
+        "accent": {
+          "type": "string",
+          "pattern": "^#[0-9a-fA-F]{3,6}$"
+        },
+        "strokeWidth": {
+          "type": "number",
+          "exclusiveMinimum": 0
+        },
+        "maxBytes": {
+          "type": "integer",
+          "minimum": 500
+        },
+        "maxShapes": {
+          "type": "integer",
+          "minimum": 3
+        },
+        "maxAccents": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "libraryDir": {
+          "type": "string"
+        }
+      }
     }
   }
 }

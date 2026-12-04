@@ -3,7 +3,7 @@
 import { escape, inline, parseMarkdown } from './markdown.mjs';
 import { formatPrice, offersFor } from './offers.mjs';
 import { localizeFinder } from './finder.mjs';
-import { ILLUSTRATION_SIZE, illustrationPath } from './illustrations.mjs';
+import { ILLUSTRATION_SIZE, illustrationFile, illustrationPath } from './illustrations.mjs';
 import { productName as engineProductName, resolveTokens as engineResolveTokens } from '../../engine/state/tokens.mjs';
 import { createHash } from 'node:crypto';
 import { readFileSync } from 'node:fs';
@@ -13,10 +13,13 @@ import { fileURLToPath } from 'node:url';
 // of the file: a changed file gets a new URL. Fonts keep a fixed name; rename the file to change one.
 const publicDir = fileURLToPath(new URL('../public', import.meta.url));
 const versions = new Map();
-export function assetUrl(path) {
-  if (!versions.has(path)) versions.set(path, createHash('sha256').update(readFileSync(publicDir + path)).digest('hex').slice(0, 10));
+export function assetUrl(path, file = publicDir + path) {
+  if (!versions.has(path)) versions.set(path, createHash('sha256').update(readFileSync(file)).digest('hex').slice(0, 10));
   return `${path}?v=${versions.get(path)}`;
 }
+
+/** A guide drawing's URL; the illustrator's drawings live in content/illustrations, not public/. */
+const drawingUrl = (id) => assetUrl(illustrationPath(id), illustrationFile(id, { siteDir: fileURLToPath(new URL('..', import.meta.url)) }));
 
 const region = new Intl.DisplayNames(['en'], { type: 'region' });
 export const marketLabel = (market) => region.of(market.id === 'GB' ? 'GB' : market.id);
@@ -100,7 +103,7 @@ export function guideRows({ site, market, posts, showTag = true, finder = null }
   const listAttrs = finder ? ` data-setup-list data-filter="${keys('filter')}" data-rank="${keys('rank')}"` : '';
   const rowAttrs = (post) => (finder ? ` data-setup="${escape(JSON.stringify(post.setupTags ?? {}))}"` : '');
   // The guide's drawing as a thumbnail. Decorative here (the title says what the guide is).
-  const art = (post) => (post.illustration ? `<span class="gr-art"><img src="${assetUrl(illustrationPath(post.illustration.id))}" alt="" width="${ILLUSTRATION_SIZE.width}" height="${ILLUSTRATION_SIZE.height}" loading="lazy" decoding="async"></span>` : '');
+  const art = (post) => (post.illustration ? `<span class="gr-art"><img src="${drawingUrl(post.illustration.id)}" alt="" width="${ILLUSTRATION_SIZE.width}" height="${ILLUSTRATION_SIZE.height}" loading="lazy" decoding="async"></span>` : '');
   const withArt = posts.some((p) => p.illustration);
   return `<ol class="guide-rows${showTag ? '' : ' no-tag'}${withArt ? ' has-art' : ''}"${listAttrs}>${posts.map((source) => localize(source, site, market)).map((post) => `<li${rowAttrs(post)}><a href="${postPath(market, post.slug)}">
 ${art(post)}${tag(post)}
@@ -345,7 +348,7 @@ export function postPage({ site, market, post: source, offers, now, preview, pos
 ${pickId ? `<a class="jump-pick" href="#buy-${escape(pickId)}">Jump to the pick</a>` : ''}`;
   // The guide's drawing, labelled as one: it never stands in for a photo of something we did.
   const art = post.illustration;
-  const figure = art ? `<figure class="post-art"><div class="post-art-tile"><img src="${assetUrl(illustrationPath(art.id))}" alt="${escape(art.alt)}" width="${ILLUSTRATION_SIZE.width}" height="${ILLUSTRATION_SIZE.height}" fetchpriority="high"></div><figcaption>Illustration. ${escape(art.caption)}</figcaption></figure>` : '';
+  const figure = art ? `<figure class="post-art"><div class="post-art-tile"><img src="${drawingUrl(art.id)}" alt="${escape(art.alt)}" width="${ILLUSTRATION_SIZE.width}" height="${ILLUSTRATION_SIZE.height}" fetchpriority="high"></div><figcaption>Illustration. ${escape(art.caption)}</figcaption></figure>` : '';
   const related = relatedPosts({ post: source, posts, market });
   const relatedSection = related.length ? `<section class="wrap related" aria-labelledby="related-title"><h2 id="related-title">Related guides</h2>${guideRows({ site, market, posts: related })}</section>` : '';
   return `<article class="post">

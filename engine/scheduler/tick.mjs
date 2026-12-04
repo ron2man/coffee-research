@@ -387,7 +387,7 @@ function recordFailure(root, agent, chosenItems, error, meta, maxAttempts, writt
     let item = { ...original, attempts: original.attempts + 1, lastError: error.message, updatedAt: new Date().toISOString() };
     if (agent.mode === 'assist' && item.attempts >= maxAttempts) {
       // Assist agents never block an item: decline the tools and let the item move on.
-      const declined = declineAfterFailures({ root, agentName: agent.name, item, error: error.message, attempts: item.attempts });
+      const declined = declineAfterFailures({ root, agentName: agent.name, agent, item, error: error.message, attempts: item.attempts });
       const { lastError, ...rest } = declined.item;
       item = { ...rest, attempts: 0 };
       saveItem(root, item);
@@ -532,7 +532,7 @@ export async function tick({ root = repoRoot, runner, now = new Date(), nicheId,
     review: critic ? reviewCandidates({ critic, agents, items, state: readReviewState(root), now }) : [],
     tune: tuner ? tuneCandidates({ tuner, agents, root }) : [],
     freshSeeds: openSeeds(root).filter((seed) => seed.considered === 0).length,
-    assist: Object.fromEntries(agents.filter((agent) => agent.mode === 'assist').map((agent) => [agent.name, assistCandidates({ agent, root, items })])),
+    assist: Object.fromEntries(agents.filter((agent) => agent.mode === 'assist').map((agent) => [agent.name, assistCandidates({ agent, root, items, niche })])),
     oldestFreshSeedAt: openSeeds(root).filter((seed) => seed.considered === 0).map((seed) => seed.at).sort()[0] ?? null,
   };
   const plan = planTick({ agents, items, runs: readRuns(root), schedule: readSchedule(root), now, ignoreSchedule, loop });
@@ -624,7 +624,7 @@ export async function tick({ root = repoRoot, runner, now = new Date(), nicheId,
       }
       validateArtifact(agent, response.output.artifact, `${agent.name} artifact`);
       const problem = agent.mode === 'tune' ? checkTuneArtifact(response.output.artifact, request.input)
-        : agent.mode === 'assist' ? checkAssistArtifact(response.output.artifact, request.input, { cards: cardsWith(root, niche, []), markets: niche.markets })
+        : agent.mode === 'assist' ? checkAssistArtifact(response.output.artifact, request.input, { agent, cards: cardsWith(root, niche, []), markets: niche.markets })
           : null;
       if (problem) throw new OutputError(problem);
       checked = response.output.artifact;

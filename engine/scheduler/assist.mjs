@@ -1,10 +1,16 @@
-// Assist agents work on an item without moving its status. Today: the toolsmith builds the
-// interactive tools (pickers / troubleshooters) a brief or draft asks for, before the writer
-// writes (or rewrites) the post.
+// Assist agents work on an item without moving its status. What they add is the agent's
+// `assists` (agent.json):
+//   tools         the toolsmith builds the interactive tools (pickers / troubleshooters) a brief or
+//                 draft asks for, before the writer writes (or rewrites) the post;
+//   illustration  the illustrator draws a passed guide its own line drawing before its publishing
+//                 pull request opens (engine/state/illustrations.mjs).
 import { existsSync } from 'node:fs';
 import { join } from 'node:path';
-import { readJson, saveItem, writeJsonAtomic } from '../state/store.mjs';
+import { readJson, saveItem, writeJsonAtomic, writeTextAtomic } from '../state/store.mjs';
 import { listTools, toolProblems, TOOLS_DIR } from '../state/tools.mjs';
+import { drawingProblems, exampleIllustrations, ILLUSTRATIONS_DIR, svgRoot, takenIllustrationIds } from '../state/illustrations.mjs';
+
+const kind = (agent) => agent?.assists ?? 'tools';
 
 const read = (root, item, name) => (item.artifacts[name] && existsSync(join(root, item.artifacts[name])) ? readJson(join(root, item.artifacts[name])) : null);
 
@@ -15,8 +21,9 @@ export function missingTools(root, item, { agentName = 'toolsmith', existing = n
   return [...wanted].filter((id) => !existing.has(id) && !declined.has(id));
 }
 
-/** Items in the agent's input status that need tools, oldest first. */
-export function assistCandidates({ agent, root, items }) {
+/** Items in the agent's input status that need its help, oldest first. */
+export function assistCandidates({ agent, root, items, niche = null }) {
+  if (kind(agent) === 'illustration') return illustrationCandidates({ agent, root, items, niche });
   const existing = new Set(listTools(root).map((t) => t.id));
   return items
     .filter((item) => item.status === agent.inputStatus)
@@ -26,6 +33,7 @@ export function assistCandidates({ agent, root, items }) {
 }
 
 export function buildAssistInput({ root, niche, agent, candidate }) {
+  if (kind(agent) === 'illustration') return buildIllustrationInput({ root, niche, agent, candidate });
   const { item } = candidate;
   return {
     niche,
@@ -57,7 +65,8 @@ export const previousFailuresField = (item, agentName) => {
 };
 
 /** Returns a problem string, or null. */
-export function checkAssistArtifact(artifact, input, { cards, markets }) {
+export function checkAssistArtifact(artifact, input, { agent = null, cards, markets }) {
+  if (kind(agent) === 'illustration') return checkIllustration(artifact, input);
   const asked = new Set(input.missingTools);
   const answered = [...artifact.tools.map((t) => t.id), ...artifact.skipped.map((s) => s.id)];
   const unknown = answered.filter((id) => !asked.has(id));
@@ -72,6 +81,7 @@ export function checkAssistArtifact(artifact, input, { cards, markets }) {
 }
 
 export function applyAssist({ root, agent, candidate, artifact, written }) {
+  if (kind(agent) === 'illustration') return applyIllustration({ root, agent, candidate, artifact, written });
   for (const tool of artifact.tools) {
     const path = `${TOOLS_DIR}/${tool.id}.json`;
     writeJsonAtomic(join(root, path), tool);
@@ -93,11 +103,90 @@ export function applyAssist({ root, agent, candidate, artifact, written }) {
  * tools it couldn't build are declined (as if it had skipped them) and the item moves on: the
  * writer writes that part in prose. The error is kept in `why` and goes to the feedback loop.
  */
-export function declineAfterFailures({ root, agentName, item, error, attempts }) {
+export function declineAfterFailures({ root, agentName, agent = null, item, error, attempts }) {
+  if (kind(agent) === 'illustration') return declineIllustration({ root, agent, item, error, attempts });
   const missing = missingTools(root, item, { agentName });
   const path = item.artifacts[agentName] ?? `data/tools/${item.id}.json`;
   const previous = read(root, item, agentName);
   const why = `Not built: ${attempts} attempts failed the scheduler's checks (last: ${error.slice(0, 400)}). Write this part as steps in prose.`;
   writeJsonAtomic(join(root, path), { tools: previous?.tools ?? [], skipped: [...(previous?.skipped ?? []), ...missing.map((id) => ({ id, why }))] });
   return { path, declined: missing, item: { ...item, artifacts: { ...item.artifacts, [agentName]: path } } };
+}
+
+// ── Illustration: one drawing per passed guide ────────────────────────────────────────────────
+
+const PUBLISH_REQUESTS = 'data/publish';
+
+/** Passed items with a draft and no drawing decision yet, whose publishing PR isn't open. */
+function illustrationCandidates({ agent, root, items, niche }) {
+  if (!niche?.illustrations) return [];
+  return items
+    .filter((item) => item.status === agent.inputStatus && item.artifacts.writer && !item.artifacts[agent.name])
+    .filter((item) => !existsSync(join(root, PUBLISH_REQUESTS, `${item.id}.json`)))
+    .filter((item) => {
+      const draft = read(root, item, 'writer');
+      return draft && !existsSync(join(root, 'content/published', `${draft.slug}.md`));
+    })
+    .map((item) => ({ target: item.id, item }))
+    .sort((a, b) => a.item.updatedAt.localeCompare(b.item.updatedAt));
+}
+
+function buildIllustrationInput({ root, niche, agent, candidate }) {
+  const { item } = candidate;
+  const style = niche.illustrations;
+  const draft = read(root, item, 'writer');
+  return {
+    today: new Date().toISOString().slice(0, 10),
+    item: { id: item.id, status: item.status },
+    guide: { slug: draft.slug, title: draft.title, description: draft.description, body: draft.body.slice(0, 6000) },
+    artifacts: Object.fromEntries((agent.inputArtifacts ?? []).filter((name) => name !== 'writer').map((name) => [name, read(root, item, name)]).filter(([, v]) => v)),
+    style: { ...style, root: svgRoot(style) },
+    examples: exampleIllustrations(root, style),
+    takenIds: [...takenIllustrationIds(root, style)].sort(),
+    ...previousFailuresField(item, agent.name),
+  };
+}
+
+function checkIllustration(artifact, input) {
+  if (!artifact.drawing) return null; // skipped, with a reason
+  const problems = drawingProblems(artifact.drawing, { style: input.style, taken: new Set(input.takenIds) });
+  return problems.length ? `drawing: ${problems.join('; ')}` : null;
+}
+
+function applyIllustration({ root, agent, candidate, artifact, written }) {
+  const path = `${agent.artifactDir}/${candidate.item.id}.json`;
+  const at = new Date().toISOString();
+  if (artifact.drawing) {
+    const { id, alt, caption, svg } = artifact.drawing;
+    const draft = read(root, candidate.item, 'writer');
+    writeTextAtomic(join(root, ILLUSTRATIONS_DIR, `${id}.svg`), `${svg.trim()}\n`);
+    writeJsonAtomic(join(root, ILLUSTRATIONS_DIR, `${id}.json`), { id, alt, caption, itemId: candidate.item.id, slug: draft?.slug ?? null, by: agent.name, at });
+    writeJsonAtomic(join(root, path), { drawing: { id, alt, caption, svg: svg.trim() } });
+    written.push(`${ILLUSTRATIONS_DIR}/${id}.svg`, `${ILLUSTRATIONS_DIR}/${id}.json`);
+  } else {
+    writeJsonAtomic(join(root, path), { skipped: artifact.skipped });
+  }
+  const item = { ...candidate.item, artifacts: { ...candidate.item.artifacts, [agent.name]: path }, updatedAt: at };
+  saveItem(root, item);
+  written.push(path, `data/items/${item.id}.json`);
+  return { target: item.id, built: artifact.drawing ? [artifact.drawing.id] : [], skipped: artifact.drawing ? [] : ['drawing'] };
+}
+
+/** After repeated failures the guide goes on without a drawing of its own (a human adds one). */
+function declineIllustration({ root, agent, item, error, attempts }) {
+  const path = item.artifacts[agent.name] ?? `${agent.artifactDir}/${item.id}.json`;
+  const skipped = `Not drawn: ${attempts} attempts failed the scheduler's checks (last: ${error.slice(0, 400)}).`;
+  writeJsonAtomic(join(root, path), { skipped });
+  return { path, declined: ['drawing'], item: { ...item, artifacts: { ...item.artifacts, [agent.name]: path } } };
+}
+
+/**
+ * The drawing an item's guide should carry (frontmatter `image`), from the illustrator's record:
+ * { id } when it drew one, { skipped } when it declined, null when it hasn't run.
+ */
+export function illustrationFor(root, item, agentName = 'illustrator') {
+  const record = read(root, item, agentName);
+  if (!record) return null;
+  if (record.drawing && existsSync(join(root, ILLUSTRATIONS_DIR, `${record.drawing.id}.svg`))) return { id: record.drawing.id };
+  return { skipped: record.skipped ?? 'the drawing file is missing' };
 }

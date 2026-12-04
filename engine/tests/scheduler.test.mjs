@@ -408,6 +408,43 @@ test('toolsmith never blocks an item: after the last failed attempt the tools ar
   assert.equal(input.artifacts.toolsmith.skipped[0].id, 'fast-shot-check');
 });
 
+test('illustrator draws a passed guide its own drawing, without moving the item; a bad drawing is retried, then declined', async (t) => {
+  const { writeJsonAtomic } = await import('../state/store.mjs');
+  const root = sandbox(t);
+  writeJsonAtomic(join(root, 'content/drafts/x.json'), { ...fixture('writer').artifact, slug: 'x-guide' });
+  saveItem(root, { ...newItem({ id: 'x', niche: 'coffee', status: 'passed', by: 'test' }), artifacts: { writer: 'content/drafts/x.json' } });
+  const illustrator = allAgents.filter((a) => a.name === 'illustrator');
+  const drawing = fixture('illustrator').artifact.drawing;
+  let input;
+  const bad = await tick({ root, agents: illustrator, runner: fakeRunner({ illustrator: (i) => { input = i; return { artifact: { drawing: { ...drawing, svg: drawing.svg.replace('<path', '<text>Hi</text><path') } } }; } }) });
+  assert.equal(bad.ran, 'illustrator');
+  assert.match(bad.error, /<text> is not allowed/);
+  assert.equal(input.guide.slug, 'x-guide');
+  assert.match(input.style.root, /^<svg xmlns=/);
+  const good = await tick({ root, agents: illustrator, runner: fakeRunner({ illustrator: () => ({ artifact: { drawing } }) }) });
+  assert.deepEqual(good.assist, { target: 'x', built: [drawing.id], skipped: [] });
+  assert.ok(good.changedFiles.includes(`content/illustrations/${drawing.id}.svg`));
+  assert.equal(readFileSync(join(root, `content/illustrations/${drawing.id}.svg`), 'utf8').trim(), drawing.svg.trim());
+  const item = loadItems(root).items[0];
+  assert.equal(item.status, 'passed', 'status unchanged');
+  assert.equal(item.artifacts.illustrator, 'data/illustrations/x.json');
+  const next = await tick({ root, agents: illustrator, runner: fakeRunner({}) });
+  assert.equal(next.ran, null, 'one drawing per guide');
+
+  // Another guide: an id already taken is rejected; two failures decline without blocking.
+  writeJsonAtomic(join(root, 'content/drafts/y.json'), { ...fixture('writer').artifact, slug: 'y-guide' });
+  saveItem(root, { ...newItem({ id: 'y', niche: 'coffee', status: 'passed', by: 'test' }), artifacts: { writer: 'content/drafts/y.json' } });
+  const again = fakeRunner({ illustrator: (i) => { input = i; return { artifact: { drawing } }; } });
+  const first = await tick({ root, agents: illustrator, runner: again });
+  assert.ok(input.takenIds.includes(drawing.id));
+  assert.match(first.error, /already used by another drawing/);
+  const second = await tick({ root, agents: illustrator, runner: again });
+  assert.deepEqual(second.failures[0].declined, ['drawing']);
+  const y = loadItems(root).items.find((i) => i.id === 'y');
+  assert.equal(y.status, 'passed', 'not blocked');
+  assert.match(JSON.parse(readFileSync(join(root, y.artifacts.illustrator), 'utf8')).skipped, /2 attempts failed/);
+});
+
 test('the idea judge gets what the demand collector read for each signal', async (t) => {
   const { writeJsonAtomic } = await import('../state/store.mjs');
   const root = sandbox(t);
