@@ -1,0 +1,28 @@
+{
+  "scores": {
+    "demandEvidence": {
+      "score": 3,
+      "reason": "Verified in collectedEvidence: youtube.com/watch?v=iXeaNfS4VPg has a question dated 2024-12-09 ('Can I use the IMS H22 without adjusting?'), plus support reports dated 2025-02-12 and 2025-12-12; youtube.com/watch?v=wBPcQh0YGfA has a question dated 2026-11-16 about auto-tamp basket compatibility. Both questions are recent and on different channels, but all from one site."
+    },
+    "competitorGap": {
+      "score": 2,
+      "reason": "Tom's Coffee Corner's 'How to Lower the Dose Level on your Breville Oracle' (opened) already gives the method (about 1 g per thread), an IMS 18 g basket and the full-basket sensing warning. The only gaps are the 2025 Oracle Dual Boiler and Breville's 18-22 g range."
+    },
+    "valueAddWithoutExperience": {
+      "score": 3,
+      "reason": "A rule that starts from the dose the owner wants adds some structure, but whether a specific aftermarket basket defeats full-basket sensing needs testing we can't do."
+    },
+    "evidenceFeasibility": {
+      "score": 2,
+      "reason": "I opened Breville's 'how to adjust the tamp height' tutorial page; it says nothing about the connector, baskets or the Jet. The manuals can't be read here, so the answer leans on one creator article and a few comments."
+    },
+    "commercialFit": {
+      "score": 3,
+      "reason": "There is an honest choice between keeping the stock or single basket and buying a precision basket, though the purchase is small."
+    },
+    "overlap": {
+      "score": 5,
+      "reason": "No existing post covers the Oracle Jet or Oracle Dual Boiler."
+    }
+  }
+}

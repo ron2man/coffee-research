@@ -1,0 +1,28 @@
+{
+  "scores": {
+    "demandEvidence": {
+      "score": 3,
+      "reason": "Verified in collectedEvidence: youtube.com/watch?v=ONoUaeGfAx8 has comments dated 2025-03-16 (Bambino owner asking for settings), 2025-01-28 and 2025-02-02 (Dedica chokes at 5-6), which count as one signal. youtube.com/watch?v=gXykS2todPs has a comment dated 2026-11-24 wishing for grind values, which doesn't name a machine. All from one site."
+    },
+    "competitorGap": {
+      "score": 3,
+      "reason": "Breville's 'How to use the Smart Grinder Pro' Bambino Plus page (opened) gives no starting setting. The Home-Barista 'Smart Grinder Pro assistance for first time user' thread ranks top and already discusses the common 10-14 start and bean freshness."
+    },
+    "valueAddWithoutExperience": {
+      "score": 3,
+      "reason": "The order of changes (screen first, inner burr last) and the pressurised-basket stop rule are useful, but per-machine starting numbers can't be stated honestly without testing."
+    },
+    "evidenceFeasibility": {
+      "score": 2,
+      "reason": "The Breville tutorial page I opened has no settings text. The manual is an unreadable compressed PDF, and the inner-burr adjustment is undocumented, so the starting values would rest on scattered comments."
+    },
+    "commercialFit": {
+      "score": 2,
+      "reason": "The commercial path is empty and the answer is almost purely informational."
+    },
+    "overlap": {
+      "score": 3,
+      "reason": "The published 'smart-grinder-pro-too-coarse-at-finest-setting' guide and its troubleshooter already cover the fast direction and the inner burr. Only the choke direction and the starting point are new."
+    }
+  }
+}
