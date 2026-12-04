@@ -1,0 +1,112 @@
+{
+  "id": "2026-12-04T10-06-57-625Z-critic",
+  "agent": "idea-judge",
+  "source": "critic",
+  "at": "2026-12-04T10:06:57.625Z",
+  "itemIds": [
+    "bambino-little-or-no-water-through-coffee",
+    "bambino-leave-pressurized-basket-for-your-grinder",
+    "bambino-slow-start-steam-preinfusion-is-it-normal",
+    "smart-grinder-pro-stopped-grinding-repair-or-replace",
+    "bambino-plus-cleaning-alert-wont-clear",
+    "bambino-buttons-wrong-volume-reset-reprogram",
+    "bambino-portafilter-basket-what-fits",
+    "oracle-jet-shots-fast-watery-grind-setting",
+    "oracle-jet-dual-boiler-basket-dose-auto-tamp",
+    "smart-grinder-pro-starting-setting-by-machine-and-basket"
+  ],
+  "findings": [
+    {
+      "severity": "major",
+      "itemIds": [
+        "smart-grinder-pro-stopped-grinding-repair-or-replace",
+        "smart-grinder-pro-starting-setting-by-machine-and-basket",
+        "oracle-jet-shots-fast-watery-grind-setting",
+        "oracle-jet-dual-boiler-basket-dose-auto-tamp",
+        "bambino-portafilter-basket-what-fits"
+      ],
+      "problem": "demandEvidence scores don't follow the evidence. Two recent comments on two different videos score 2, while one thread plus one vague comment scores 3. A 2 against a 3 decides whether a card can clear the 'demandEvidence ≥ 3' gate, so this decides outcomes. The SGP repair card was the closest miss at 19, and a 3 there would have made it 20. Both earlier critics asked for count-based anchors, and they still aren't in the prompt.",
+      "evidence": "SGP stopped: '7SGDqMTFK6E (2026-06-28)... and 7aZ1RNlbAIE (2025-10-29)', two videos, 2 recent comments, scored 2. SGP starting: 'ONoUaeGfAx8... which count as one signal... gXykS2todPs has a comment dated 2026-11-24 wishing for grind values, which doesn't name a machine', scored 3. Oracle Jet fast: one thread, one recent on-topic comment, scored 2.",
+      "suggestion": "Score demandEvidence from an explicit count of verified signals, with signals in collectedEvidence.found counted as verified, as the human note requires. Count distinct videos or threads with an on-topic question. Count one site only once toward the two-site rule."
+    },
+    {
+      "severity": "major",
+      "itemIds": [],
+      "problem": "StructuredOutput still fails to parse on the first try. That happened in 4 of the last 5 runs, on payloads from 2 KB to 12.6 KB. The current advice ('use single quotes inside reason text') hasn't stopped it, and every failure costs a retry.",
+      "evidence": "In recentRuns, the 12-04 08:06 run failed on 2,091 bytes, 12-02 on 12,643 bytes, 12-01 on 2,696 bytes, and 11-30 failed twice on about 4.3 KB. Every failed call starts with the raw string '{\"decisions\": [...', which suggests the agent serializes the object as a string instead of passing structured input.",
+      "suggestion": "Tell the judge to pass `decisions` as structured tool input, not a JSON string. Reason text should contain no double quotes, backslashes, curly quotes or newlines. Each reason should stay within two sentences, because the 12-02 payload was 12.6 KB."
+    },
+    {
+      "severity": "minor",
+      "itemIds": [
+        "bambino-buttons-wrong-volume-reset-reprogram",
+        "smart-grinder-pro-starting-setting-by-machine-and-basket",
+        "bambino-portafilter-basket-what-fits"
+      ],
+      "problem": "competitorGap is scored low from search results that weren't opened, including pages known to fail. The buttons card's 2 rests on the breville.com tutorial URLs that returned 404 in the 11-29 and 11-30 runs. The SGP-starting card names a Home-Barista thread, a site that always returns 403, as the top answer covering the 10-14 start.",
+      "evidence": "Buttons: 'returns breville.com's how to adjust shot volume... tutorials' (no fetch of these in the 12-02 run; both 404'd on 11-30). SGP starting: 'The Home-Barista ... thread ranks top and already discusses the common 10-14 start'. The 12-04 run made only 3 fetches and none of them was home-barista.",
+      "suggestion": "Before scoring competitorGap 2 or lower, open the competitor named in the reason. If it can't be opened, say 'from the search snippet' and don't go below 3 on it. An official page that returns 404 counts toward the gap."
+    },
+    {
+      "severity": "minor",
+      "itemIds": [
+        "bambino-little-or-no-water-through-coffee",
+        "bambino-slow-start-steam-preinfusion-is-it-normal"
+      ],
+      "problem": "Two of the three picks share the same core evidence (manual page 12's 8-12 s rule) and partly the same diagnosis. The judge itself says the no-water card's 7EPcaTDxtbs signal is 'a likely choke (grind/tamp)', which is the slow-start reader. The third pick cleared at exactly 20, with commercialFit 2. The prompt's 'two picks that resolve to the same fix count as one' rule was weighed only through the overlap score.",
+      "evidence": "No-water reason: 'adjacent to the slow-start card (same 8-12 s rule)'. Slow-start overlap: 'It shares the 8-12 s rule with the no-water card'. Slow-start total = 3+4+4+4+2+3 = 20.",
+      "suggestion": "When two picks share their main source and part of their signals, either say in the advance reason why they are separate reader needs, or hand research a split: the line between 'normal', 'grind' and 'fault' that each guide owns. Otherwise reject the weaker one as overlap."
+    },
+    {
+      "severity": "minor",
+      "itemIds": [
+        "bambino-little-or-no-water-through-coffee",
+        "bambino-leave-pressurized-basket-for-your-grinder",
+        "bambino-slow-start-steam-preinfusion-is-it-normal"
+      ],
+      "problem": "The judge doesn't note a market for YouTube signals. The instructions ask for the market of each verified signal, but the YouTube-only reasons never say whether a commenter is a US, UK (Sage) or AU owner.",
+      "evidence": "None of the three advance demandEvidence reasons mentions a market. The Oracle Jet card does ('one US-market source'), so the judge can do it.",
+      "suggestion": "For each YouTube signal, note the market if the comment or channel shows it (Sage means UK/EU, $ or AUD prices, or the channel's country). Otherwise write 'market unknown'."
+    },
+    {
+      "severity": "minor",
+      "itemIds": [
+        "oracle-jet-dual-boiler-basket-dose-auto-tamp",
+        "smart-grinder-pro-stopped-grinding-repair-or-replace"
+      ],
+      "problem": "Not a defect. The competitor claims I spot-checked are accurate, and catching the card's wrong claim was good work.",
+      "evidence": "tomscoffeecorner.com/how-to-lower-the-dose-level-on-your-breville-oracle covers the connector threads ('nearly 1 gram per showing thread'), an IMS basket for 18 g and the push-until-click full-basket warning. It is about the Oracle Jet and doesn't mention the Dual Boiler, which matches the reason's 'only gaps are the 2025 Oracle Dual Boiler'. iFixit's BCG800XL troubleshooting page separates the impeller from the drive gear, says 'Breville unfortunately doesn't sell parts', and doesn't cover a silent motor or repair cost, which matches 'partial gap'.",
+      "suggestion": "Keep opening and naming the competitor and checking card claims against it."
+    },
+    {
+      "severity": "minor",
+      "itemIds": [
+        "bambino-little-or-no-water-through-coffee",
+        "bambino-leave-pressurized-basket-for-your-grinder",
+        "bambino-slow-start-steam-preinfusion-is-it-normal"
+      ],
+      "problem": "Close parts of the 11-30 and 12-01 critic findings that no longer apply. Since collectedEvidence arrived, the judge verifies YouTube comments in the collected text and no longer wastes fetches on watch pages or scores 2 for zero verified signals. The 'unreadable YouTube counts as zero' and 'skip YouTube signals' proposals conflict with the human note and should be dropped.",
+      "evidence": "The 12-02 and 12-04 runs made no youtube.com fetches. Every demand reason quotes dated comments from the collected text, for example '7EPcaTDxtbs (2026-11-28, two drips but water runs with an empty basket)'.",
+      "suggestion": "Close those findings. Keep the collectedEvidence rule as it is."
+    }
+  ],
+  "addressedBy": null,
+  "summary": "This batch is the best idea-judge work so far. It uses the collected YouTube evidence as instructed, checks each card's claims against its signals, caught a wrong claim in one card, and advanced three in-focus cards that clear the bar. The two pages I spot-checked (Tom's Coffee Corner and iFixit) say what the reasons claim. The main fix is scoring consistency: identical demand gets a 2 on one card and a 3 on another, and competitors are called strong from pages the judge never opened. Count-based demand anchors and a rule to open a competitor before scoring it low would fix most of this, and the structured-output parse failures still need a fix.",
+  "keep": [
+    "Verifying YouTube signals against collectedEvidence text with the video ID, date and the specific symptom, without refetching the watch pages.",
+    "Treating YouTube as one site and capping demandEvidence at 3 when every signal is from YouTube.",
+    "Checking the card's own claims against the competitor and saying when the card is wrong (the 'click-back warning' claim on the Oracle basket card).",
+    "Capping evidenceFeasibility at 3 when the primary source wasn't opened, and using the readable manualslib.mx page when it was.",
+    "Rejection reasons that end with a concrete re-score condition that names readable venues (CoffeeGeek, coffeeforums.com, retailer Q&A).",
+    "Advance reasons that hand research a specific caution ('treat the 7EPcaTDxtbs comment as a likely choke', 'a 13 s start sits just outside the manual's window').",
+    "Saying in the advance reason which card a pick absorbs (the pressurized-basket pick absorbing the portafilter-fit reader)."
+  ],
+  "promptChanges": [
+    "Score demandEvidence from a count of verified signals, where a signal in collectedEvidence.found counts as verified. 1 = no verified on-topic signal. 2 = one verified question, or only old or off-market ones. 3 = two or more independent verified questions (different threads or videos) on one site, or one recent in-market signal. 4 = recent verified signals from at least two independent sites, at least one in the card's market. 5 = three or more such sites. State the count in the reason.",
+    "Before scoring competitorGap 2 or lower, open the top result you name. If you only saw it in search results, write 'from the search snippet' and don't score below 3 on that basis. A ranking official page that returns 404 counts toward the gap.",
+    "When two advanced picks share their main evidence source or part of their signals, state in each advance reason which reader and which diagnosis that guide owns, or reject the weaker pick as overlap.",
+    "For every verified signal, including YouTube comments, note its market if the text shows it (Sage means UK/EU, prices, place names). Otherwise write 'market unknown'.",
+    "Call StructuredOutput with `decisions` as structured input, never as a serialized JSON string. Reason text must not contain double quotes, backslashes, typographic quotes or line breaks.",
+    "[niche] home-barista.com always returns 403, so cite a Home-Barista thread as a strong competitor only from a collected excerpt, never from a search title alone."
+  ]
+}
