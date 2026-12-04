@@ -3,11 +3,11 @@
   "id": "bambino-leave-pressurized-basket-for-your-grinder",
   "type": "new-post",
   "niche": "coffee",
-  "status": "passed",
+  "status": "published",
   "attempts": 0,
   "revisions": 1,
   "createdAt": "2026-11-30T21:09:35.111Z",
-  "updatedAt": "2026-12-03T12:06:54.850Z",
+  "updatedAt": "2026-12-04T13:05:47.297Z",
   "artifacts": {
     "idea": "data/ideas/bambino-leave-pressurized-basket-for-your-grinder.json",
     "idea-judge": "data/idea-scores/bambino-leave-pressurized-basket-for-your-grinder.json",
@@ -87,6 +87,13 @@
       "to": "passed",
       "by": "post-judge",
       "reason": "I re-read the whole draft as a Bambino or Bambino Plus owner thinking about leaving the dual-wall basket. I searched the primary query \"should I remove the pressurized basket on my Bambino\". Its top results were Home-Barista (skipped, 403 per the niche guide), Tom's Guide and Breville's basket-cleaning tutorials, which cover a different problem (cleaning, not which basket to use). So I also searched \"Bambino pressurized vs single wall basket which to use grinder\". I opened three competitor pages in full: Breville's 'pressurized vs non-pressurized' blog, Coffeeblog's 'Pressurised Baskets Vs. Standard Baskets' and InstaCuppa's 'which one needs a better grinder'. I dropped Tom's Guide (only navigation came back) and procoffeegear (403). None of the three gives a timing test, says the single-wall basket often ships fitted, or offers a test that separates the portafilter from the grinder. The draft does all three and opens with a committed answer: \"Don't buy a bottomless portafilter yet, and don't take a saw to the stock one.\"\n\nThe previous blocking issue is fixed. The tamp step now gives both units: \"about 30–40 lb (15–20 kg)… about 22–33 lb (10–15 kg)\". The new \"2 oz / 60 ml\" figure is backed by bambino-plus/us-volumetric-presets, which I checked in the card. automatedChecks.blocking is empty.\n\nMarket neutrality: products are named with tokens. Dose is in grams, which is standard for espresso in both markets, and the step gives no temperatures. The title reads fine in both markets: \"Leaving the Breville Bambino pressurized basket? Time one shot\" and \"Leaving the Sage Bambino pressurized basket? Time one shot\". Breville and Sage appear by name only in the collapsed sources list.\n\nLinks: 1 guide link ({{guide:smart-grinder-pro-too-coarse-at-finest-setting}}, published) and 0 external inline links in the body prose. Source URLs appear only in the 'How this guide was put together' section. 2 tool embeds, both of which exist. Within budget.\n\nEnding: it stands alone. If the test passes, buy nothing. If it fails, go back to the dual-wall basket at no cost, and only then consider a grinder via the existing bambino-grinder tool.\n\nOffers: offerIds is empty. That fits the buy-nothing default and keeps the naked portafilter, which the post argues doesn't fix the problem, out of 'Our pick'. A human reviewing the publish request should know one thing: the only purchase the post recommends (a grinder, for owners who want to stay on single-wall) has no grinder card or offer for the Bambino yet. It points to the bambino-grinder tool instead."
+    },
+    {
+      "at": "2026-12-04T13:05:47.297Z",
+      "from": "passed",
+      "to": "published",
+      "by": "scheduler",
+      "reason": "content/published/bambino-leave-pressurized-basket-for-your-grinder.md is on main"
     }
   ]
 }
