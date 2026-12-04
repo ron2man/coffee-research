@@ -3,13 +3,14 @@
   "id": "oracle-jet-shots-fast-watery-grind-setting",
   "type": "new-post",
   "niche": "coffee",
-  "status": "idea",
+  "status": "rejected",
   "attempts": 0,
   "revisions": 0,
   "createdAt": "2026-12-04T00:08:38.735Z",
-  "updatedAt": "2026-12-04T00:08:38.735Z",
+  "updatedAt": "2026-12-04T01:06:15.092Z",
   "artifacts": {
-    "idea": "data/ideas/oracle-jet-shots-fast-watery-grind-setting.json"
+    "idea": "data/ideas/oracle-jet-shots-fast-watery-grind-setting.json",
+    "idea-judge": "data/idea-scores/oracle-jet-shots-fast-watery-grind-setting.json"
   },
   "history": [
     {
@@ -18,6 +19,13 @@
       "to": "idea",
       "by": "idea",
       "reason": "generated"
+    },
+    {
+      "at": "2026-12-04T01:06:15.092Z",
+      "from": "idea",
+      "to": "rejected",
+      "by": "idea-judge",
+      "reason": "All the demand comes from one YouTube thread: two comments under Seattle Coffee Gear's video, and only one is a real fast/watery complaint. That is below the bar, even though this is a focus product and the competitor gap is real. Re-score once a second independent venue confirms the problem, for example Oracle Jet owner comments on another channel's video, CoffeeGeek, coffeeforums.com or retailer Q&A."
     }
   ]
 }

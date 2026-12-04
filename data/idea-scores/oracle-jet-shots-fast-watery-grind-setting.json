@@ -1,0 +1,28 @@
+{
+  "scores": {
+    "demandEvidence": {
+      "score": 2,
+      "reason": "Verified in collectedEvidence: one comment dated 2025-05-10 says shots last up to 17 s and come out very watery, and one dated 2024-09-27 says dial-in suggested a high-30s grind that looked fine, so it is a question rather than a fast-shot complaint. Both are under https://www.youtube.com/watch?v=_FTi4B4ANuc and count as one US-market source from one site, with only one recent signal."
+    },
+    "competitorGap": {
+      "score": 3,
+      "reason": "Searching 'Oracle Jet shots too fast watery grind setting fix' returns Breville's own BES985 'balancing your extraction' page, which only says to grind finer, plus Tom's Coffee Corner's dose article and an older Oracle BES980 Home-Barista thread. None gives a Jet-specific order of checks, so the gap is real but narrow."
+    },
+    "valueAddWithoutExperience": {
+      "score": 3,
+      "reason": "A diagnosis order (beans, purge retained grounds, finer grind, dose/headspace, upper burr, support) can beat 'grind finer' without testing. The upper-burr and dose steps depend on internals we can't verify."
+    },
+    "evidenceFeasibility": {
+      "score": 3,
+      "reason": "I opened Breville's BES985 'balancing your extraction' page: it is readable but covers only 'grind finer' and says nothing about dose or the upper burr. The upper-burr and dose procedures would rely on the Breville PDF manual, which we can't read here, so the score is capped at 3."
+    },
+    "commercialFit": {
+      "score": 3,
+      "reason": "The honest answer is mostly 'keep the machine and change settings, or call support'. Fresh beans are the only light commercial angle, which fits but is thin."
+    },
+    "overlap": {
+      "score": 4,
+      "reason": "No existing post covers the Oracle Jet. The Barista and Smart Grinder Pro 'fast at setting 1' guides share the theme but not the machine or its dial-in flow."
+    }
+  }
+}
