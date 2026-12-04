@@ -3,11 +3,11 @@
   "id": "bambino-slow-start-steam-preinfusion-is-it-normal",
   "type": "new-post",
   "niche": "coffee",
-  "status": "passed",
+  "status": "published",
   "attempts": 0,
   "revisions": 0,
   "createdAt": "2026-12-01T04:08:35.112Z",
-  "updatedAt": "2026-12-03T03:07:04.197Z",
+  "updatedAt": "2026-12-04T05:05:46.792Z",
   "artifacts": {
     "idea": "data/ideas/bambino-slow-start-steam-preinfusion-is-it-normal.json",
     "idea-judge": "data/idea-scores/bambino-slow-start-steam-preinfusion-is-it-normal.json",
@@ -73,6 +73,13 @@
       "to": "passed",
       "by": "post-judge",
       "reason": "I searched the primary query \"bambino espresso takes 13 seconds to start is that normal\". The top results were about a different problem, machine warm-up time (Seattle Coffee Gear's fast-heating page and Clive Coffee's slow heat-up article), plus a Home-Barista thread, which returns 403. So I opened the next pages that answer the reader's question and read three: Cafe and Crema's Bambino troubleshooting, CoffeeGeek's Bambino first look and Seattle Coffee Gear's Bambino product guide. None of them gives a time to first drops, explains why the stop time drifts, mentions steam at the group, or puts grind and reprogramming in order. The draft does all four and opens with the verdict. Every factual statement I checked matches the claims. The steam section won't call steam normal, and CoffeeGeek's 8–10 s and 50 s figures are credited to the reviewer. Links: 0 inline links and 2 guide links, within the budget of 2. One guide link, {{guide:bambino-little-or-no-water-through-coffee|…}}, is not published yet. Its item has passed and its publish PR is open, and the ending stands on its own because the four no-flow checks are written out in the post. So no hold is needed. offerIds is empty, which fits the dont-buy touchpoints. The ending suggests a generic scale \"that reads to 0.1 g and fits under the portafilter\", but no scale card or offer exists. A human reviewing the publish request should know the only purchase this post suggests has nothing behind it. Market check: products use tokens and support is \"{{brand:sage-bambino}} support\". The tamp figures are in kg, the unit both manuals use. No blocking items."
+    },
+    {
+      "at": "2026-12-04T05:05:46.792Z",
+      "from": "passed",
+      "to": "published",
+      "by": "scheduler",
+      "reason": "content/published/bambino-shot-start-time-normal-grind-or-reprogram.md is on main"
     }
   ]
 }
