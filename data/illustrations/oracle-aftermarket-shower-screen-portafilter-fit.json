@@ -1,0 +1,8 @@
+{
+  "drawing": {
+    "id": "new-screen-portafilter-lock",
+    "alt": "Line drawing of a group head with a new shower screen and an empty portafilter that won't turn into place; the screen and a cross on the turn arrow are in red.",
+    "caption": "Lock a clean, empty basket under the new screen first. If it won't lock, the part doesn't fit.",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 180\" width=\"240\" height=\"180\" fill=\"none\" stroke=\"#111\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n<rect x=\"30\" y=\"14\" width=\"170\" height=\"18\" rx=\"4\"/>\n<rect x=\"66\" y=\"32\" width=\"92\" height=\"26\" rx=\"4\"/>\n<path d=\"M72 66h80\" stroke=\"#d92b22\" stroke-width=\"7\"/>\n<path d=\"M60 92h104\"/>\n<path d=\"M68 92l6 34a8 8 0 0 0 8 6h60a8 8 0 0 0 8-6l6-34\"/>\n<path d=\"M102 132v10h20v-10\"/>\n<path d=\"M164 104l50 26\" stroke-width=\"9\"/>\n<path d=\"M190 66a36 36 0 0 1 22 26M212 92l-9-3M212 92l3-9\"/>\n<path d=\"M182 84l12 12M194 84l-12 12\" stroke=\"#d92b22\"/>\n<path d=\"M20 160h200\"/>\n</svg>"
+  }
+}

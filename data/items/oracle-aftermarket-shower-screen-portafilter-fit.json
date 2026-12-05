@@ -7,7 +7,7 @@
   "attempts": 0,
   "revisions": 0,
   "createdAt": "2026-12-05T01:10:59.159Z",
-  "updatedAt": "2026-12-05T10:06:58.523Z",
+  "updatedAt": "2026-12-05T11:06:04.787Z",
   "artifacts": {
     "idea": "data/ideas/oracle-aftermarket-shower-screen-portafilter-fit.json",
     "idea-judge": "data/idea-scores/oracle-aftermarket-shower-screen-portafilter-fit.json",
@@ -15,7 +15,8 @@
     "angle": "data/briefs/oracle-aftermarket-shower-screen-portafilter-fit.json",
     "toolsmith": "data/tools/oracle-aftermarket-shower-screen-portafilter-fit.json",
     "writer": "content/drafts/oracle-aftermarket-shower-screen-portafilter-fit.json",
-    "post-judge": "data/reviews/oracle-aftermarket-shower-screen-portafilter-fit.json"
+    "post-judge": "data/reviews/oracle-aftermarket-shower-screen-portafilter-fit.json",
+    "illustrator": "data/illustrations/oracle-aftermarket-shower-screen-portafilter-fit.json"
   },
   "history": [
     {
