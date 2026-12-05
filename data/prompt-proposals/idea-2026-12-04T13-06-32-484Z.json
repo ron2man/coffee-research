@@ -1,7 +1,7 @@
 {
   "id": "idea-2026-12-04T13-06-32-484Z",
   "agent": "idea",
-  "status": "open",
+  "status": "applied",
   "at": "2026-12-04T13:06:32.484Z",
   "summary": "Tightens the idea prompt so it stops re-mining the same comment pools. A video's comment section counts as one thread and one signal. After two rejected ideas on the same product and symptom family, the agent leaves that area unless it has non-video evidence from another site. Signals are grouped by cause before counting, and generic technique questions and modification questions count as support only.",
   "changes": [
@@ -23,5 +23,7 @@
       "why": "This warning is harmless. The critic confirmed that the 2021 CoffeeSnobs signal already starts with 'Older:' and is marked 'Supporting only', as the prompt asks. Silencing it needs a change in checks.mjs so the check skips labelled older signals, not a prompt change."
     }
   ],
-  "niche": "coffee"
+  "niche": "coffee",
+  "appliedAt": "2026-12-05T05:34:19.247Z",
+  "appliedBy": "root"
 }

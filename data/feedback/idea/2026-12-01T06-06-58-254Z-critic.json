@@ -90,7 +90,7 @@
       "suggestion": "Have the check skip old signals labelled 'Older:' that aren't needed for the two-signal minimum."
     }
   ],
-  "addressedBy": null,
+  "addressedBy": "idea-2026-12-04T13-06-32-484Z",
   "summary": "Notes are still accurate and honest. The three sources I opened (OzBargain 518494, the productreview.com.au Smart Grinder Pro listing and lemmy.world 27432770) say what the cards claim, and every card has a real buy-nothing path. The batch is weak on evidence breadth, though. All five cards count only YouTube comments, mostly from the same few Bambino videos. Those comment sections get cut into new framings next to ideas that were just rejected, and at least one counting comment is reused from a rejected card. The biggest fix is to stop re-mining the same Bambino comment pool and enforce cross-run signal uniqueness. The earlier critic's prompt changes on this are still open and should be applied.",
   "keep": [
     "Notes are accurate and attributed. Spot-checks confirmed OzBargain 518494 (BES500, JaxSantiago's report, ausdday's fix with solid lights, pauses and drip tray, 'worked wonders'), productreview Keren J (stopped after 13 months and about 30 uses, paid repair offered, shown only as '10mo') and lemmy 27432770 (manual shot stops at preset volume, a reply about holding the button 3 seconds, an edit saying a factory reset fixed it).",
