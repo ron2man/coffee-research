@@ -1,0 +1,85 @@
+{
+  "slug": "oracle-aftermarket-shower-screen-portafilter-fit",
+  "itemId": "oracle-aftermarket-shower-screen-portafilter-fit",
+  "claims": [
+    {
+      "statement": "Two Coffee Nerd retailer pages say the standard Pesado MV-HD shower screen set 'is not compatible with the Oracle Jet'. The UK page says it 'will not fit your machine due to a difference screw size' and that a Jet version is 'coming soon'. Both list the set as fitting the Dual Boiler (BES920), Oracle (BES980) and Oracle Touch (BES990).",
+      "claimIds": [
+        "breville-oracle-jet/mv-hd-not-jet"
+      ]
+    },
+    {
+      "statement": "The Oracle Jet manual says to rotate the portafilter right 'until the handle is past the centre' and that 'Rotating past the centre will not damage the silicone seal'. It also lists grounds on the basket rim and wet basket rims or portafilter lugs as causes ('Wet surfaces reduce the friction required to hold the portafilter in place').",
+      "claimIds": [
+        "breville-oracle-jet/portafilter-lock-past-centre"
+      ]
+    },
+    {
+      "statement": "The Oracle Dual Boiler manual says to rotate the portafilter right 'until the handle is past the center' and that 'Rotating past the centre will not damage the silicone seal'. It also lists grounds on the basket rim and wet basket rims or portafilter lugs as causes.",
+      "claimIds": [
+        "breville-oracle-dual-boiler/portafilter-lock-past-centre"
+      ]
+    },
+    {
+      "statement": "A Breville support article that says 'This can happen on any espresso machine' lists four causes: the portafilter wasn't locked in far enough, a worn grouphead seal, an overdosed basket (grounds expand and 'increase pressure against the shower screen'), and 'Using an incompatible aftermarket portafilter or grouphead seal'.",
+      "claimIds": [
+        "breville-oracle-jet/breville-support-aftermarket-cause",
+        "breville-oracle-dual-boiler/breville-support-aftermarket-cause"
+      ]
+    },
+    {
+      "statement": "Pesado's Oracle shower screen upgrade guide says its HD screen is thicker than stock and 'sits slightly lower into the available space above the puck'. It advises keeping the dose appropriate for the basket, checking the puck for an indentation from the screen, setting the auto-tamper 'toward a shallower tamping position to create additional headroom', and, if the handle 'becomes unusually difficult to position after the upgrade', stopping 'rather than forcing it into place'. It names no Oracle model.",
+      "claimIds": [
+        "breville-oracle-dual-boiler/pesado-screen-headroom"
+      ]
+    },
+    {
+      "statement": "The Oracle Jet will 'Auto grind, dose & tamp' into a 'Professional 58 mm stainless steel portafilter' that 'holds a 22g dose'.",
+      "claimIds": [
+        "breville-oracle-jet/auto-grind-dose-tamp"
+      ]
+    },
+    {
+      "statement": "The Oracle Dual Boiler automatically grinds, doses and tamps each puck into a 'Professional 58mm stainless steel portafilter' that 'holds a 22g dose'.",
+      "claimIds": [
+        "breville-oracle-dual-boiler/auto-grind-dose-tamp"
+      ]
+    },
+    {
+      "statement": "The Oracle Dual Boiler manual gives owner steps for 'Adjusting tamping height from the grind collar': power off and unplug, pull the fan down with the grinder outlet tool's tamp adjust magnet, unscrew the tamp fan connector, loosen the grub screw with the hex key, then turn the connector clockwise (shorten) or anti-clockwise (lengthen). It recommends 'changing the tamp height connector by maximum 1 turn and rechecking the results' and says 'The connector must not be longer than 29.2 mm.'",
+      "claimIds": [
+        "breville-oracle-dual-boiler/tamp-height-adjust"
+      ]
+    },
+    {
+      "statement": "The Oracle Jet manual gives no owner procedure for changing tamp height. Under 'Adjusting tamping height from the grind collar' it says: 'For tamper height adjustment reach out to customer service centre for instructions.'",
+      "claimIds": [
+        "breville-oracle-jet/tamp-height-via-service"
+      ]
+    },
+    {
+      "statement": "The US Oracle Jet manual lists 'Water diffuser plate is not installed correctly' as a cause of water not flowing from the group head, with the fix 'Unscrew shower screen and ensure the water diffuser plate is facing the correct direction.'",
+      "claimIds": [
+        "breville-oracle-jet/diffuser-plate-orientation"
+      ]
+    },
+    {
+      "statement": "Breville's US page for the Naked Portafilter 58mm says 'Compatible with 58mm Breville espresso machines' and lists 'the Oracle® Jet - BES985' under 'Works With', with the Oracle Dual Boiler (BES995), Dual Boiler (BES920) and Dynamic Duo (BEP920).",
+      "claimIds": [
+        "breville-oracle-jet/naked-58-us-works-with-jet"
+      ]
+    },
+    {
+      "statement": "Sage's UK page for the Naked Portafilter 58mm says 'Compatible with 58mm Sage espresso machines' but lists only 'the Oracle™ Dual Boiler - BES995' under 'Works With'. The Oracle Jet isn't named.",
+      "claimIds": [
+        "breville-oracle-jet/naked-58-gb-jet-not-listed"
+      ]
+    },
+    {
+      "statement": "Breville's US and Sage's UK pages for the Naked Portafilter 58mm both list the Oracle Dual Boiler (BES995) under 'Works With' and describe the part as compatible with 58mm Breville / Sage espresso machines.",
+      "claimIds": [
+        "breville-oracle-dual-boiler/naked-58-works-with-bes995"
+      ]
+    }
+  ]
+}
