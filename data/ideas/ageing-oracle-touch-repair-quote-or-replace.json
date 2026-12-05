@@ -1,0 +1,45 @@
+{
+  "id": "ageing-oracle-touch-repair-quote-or-replace",
+  "question": "My older Breville (Sage) Oracle or Oracle Touch is out of warranty and failing (overheating and tripping the power, buzzing, steam trouble), and the repair quote is hundreds. Should I pay to fix it, or replace it, and with what?",
+  "audience": "Owners of an out-of-warranty original Oracle (BES980) or Oracle Touch (BES990), several years old, holding a repair quote or a repeat fault. In the US and Australia the machine is a Breville; in the UK and Europe it is a Sage. Many are deciding whether to buy the current Oracle Jet or Oracle Dual Boiler, or move to a separate machine and grinder.",
+  "market": "GB",
+  "language": "en",
+  "pain": "A machine that cost thousands keeps failing after the warranty ends, and repair quotes are a large share of a new one, with no clear way to judge whether another repair is money well spent.",
+  "decision": "Pay for this repair (DIY part, independent repairer or Breville/Sage service), or retire the machine and replace it with a current Oracle (Jet or Dual Boiler) or a separate machine plus grinder.",
+  "contentType": "buying-decision",
+  "demand": {
+    "kind": "qualitative",
+    "signals": [
+      {
+        "url": "https://singletrackworld.com/forum/off-topic/sage-oracle-steam-wand-problem/",
+        "date": "2026-09-16",
+        "note": "The owner of an 8-year-old Sage Oracle hears a loud growl/buzz at switch-on that stops when the steam wand is raised. Descaling didn't fix it, and the pucks are now coming out wet. The owner finds DIY repair videos daunting and weighs a DIY valve swap, a Sage repair or selling the machine. One reply suggests a faulty solenoid/steam valve. Another reply (FunkyDunc) says Sage repaired a similar fault for about £225, and that they later sold the machine and moved to a La Marzocco and Niche Zero. This is a general-interest forum's off-topic board; no readable enthusiast-forum thread from the last 24 months was found."
+      },
+      {
+        "url": "https://www.productreview.com.au/listings/breville-the-oracle-touch-bes990bss-brushed-stainless-steel",
+        "date": "2026-10-05",
+        "note": "Owner reviews of the Oracle Touch. The date is approximate: the page shows only '2mo'. Reviewer Sylvia lika says the machine overheats and trips the safety switch at every power-on, and after an earlier repair it was quoted again at $1,229. Another reviewer, A R. (shown as about 9 months ago), says it overheated with the casing melting and got a $900 quote they were told was their responsibility out of warranty. Older reviews on the same page (about 2 to 3 years ago) describe refused $990 quotes, repeated repairs and switching brands. All of it counts as one signal, and this site is not a niche market."
+      },
+      {
+        "url": "https://forums.moneysavingexpert.com/discussion/6539273/out-of-manufacturer-warranty-sage-oracle-coffee-machine-do-i-have-rights-for-no-cost-repair",
+        "date": "2024-07-05",
+        "note": "Older: A UK Oracle Touch owner whose machine failed at about 2 years 9 months paid Sage £216 for the repair and asks whether they had any right to a free fix. Replies say statutory rights run against the retailer, not the manufacturer. Support only."
+      },
+      {
+        "url": "https://coffeesnobs.com.au/forum/equipment/brewing-equipment-pointy-end-1500-3000/931956-breville-oracle-unsure-where-to-go-next",
+        "date": "2022-10-27",
+        "note": "Older: The owner of a 6-year-old Oracle BES980 has replaced many parts since 2021 and now has inconsistent tamping. They ask whether to buy an Oracle Touch, add a separate grinder, or give up on the machine. Replies suggest keeping it and adding a grinder (Niche Zero, Mignon), or moving to a dual boiler with a separate grinder. Tamping recovered after the owner tightened a loose grub screw on the tamp fan. Support only."
+      }
+    ]
+  },
+  "competitorGap": "fixmycoffeemachine.com's Oracle Touch page (opened) says repair is worth it 'in most cases', lists fault categories, and gives no prices and no decision rule. It is also a repairer's page with an interest in the answer. Balance Journal's Rocket vs Oracle Touch piece (seen only as a search snippet) mentions repair costs of £200 to £400 and that the Touch is discontinued. Forum replies (Singletrack, CoffeeSnobs) jump straight to 'buy a La Marzocco/Niche'. No page we found gives an owner a rule that weighs the quote against the machine's age, its fault history and which fault it is (a cheap solenoid or valve versus sealed electronics or a corroded board), or says what to replace it with if they still want automation.",
+  "valueAdd": "A decision rule built from public sources, without hands-on testing. First, sort the fault into DIY-able parts (solenoid, steam probes, tamp fan) versus board, boiler or corrosion faults. Then compare the quote with the machine's age, past repairs and resale value. If replacing, decide whether the automation is what the owner actually uses (Oracle Jet or Oracle Dual Boiler) or whether a simpler machine plus a separate grinder suits them better. A 'keep it' path is included when the fault is a cheap, known part, along with a pointer to check statutory rights with the retailer first in the UK.",
+  "commercialPath": [
+    "Oracle Jet or Oracle Dual Boiler (replacement)",
+    "separate espresso machine plus grinder (alternative)",
+    "replacement parts such as solenoid valves or steam probe seals (keep-yours path)"
+  ],
+  "overlapsWith": [
+    "upgrade-from-barista-express-worth-it"
+  ]
+}

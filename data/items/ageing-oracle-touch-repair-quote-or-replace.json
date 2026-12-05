@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "ageing-oracle-touch-repair-quote-or-replace",
+  "type": "new-post",
+  "niche": "coffee",
+  "status": "idea",
+  "attempts": 0,
+  "revisions": 0,
+  "createdAt": "2026-12-05T12:10:19.544Z",
+  "updatedAt": "2026-12-05T12:10:19.544Z",
+  "artifacts": {
+    "idea": "data/ideas/ageing-oracle-touch-repair-quote-or-replace.json"
+  },
+  "history": [
+    {
+      "at": "2026-12-05T12:10:19.544Z",
+      "from": null,
+      "to": "idea",
+      "by": "idea",
+      "reason": "generated"
+    }
+  ]
+}
