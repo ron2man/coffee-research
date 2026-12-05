@@ -1,0 +1,337 @@
+{
+  "id": "oracle-group-part-fit-troubleshooter",
+  "title": "Oracle portafilter won't lock after a new part? Find the cause",
+  "questions": [
+    {
+      "key": "model",
+      "text": "Which Oracle do you have?",
+      "options": [
+        [
+          "jet",
+          "Oracle Jet"
+        ],
+        [
+          "odb",
+          "The new Oracle Dual Boiler"
+        ],
+        [
+          "older",
+          "An older Oracle or Oracle Touch"
+        ]
+      ]
+    },
+    {
+      "key": "part",
+      "text": "Which part is this about?",
+      "options": [
+        [
+          "screen",
+          "An aftermarket shower screen I've fitted"
+        ],
+        [
+          "pf",
+          "A bottomless portafilter I already own"
+        ],
+        [
+          "plan-screen",
+          "A shower screen I'm thinking of buying"
+        ],
+        [
+          "plan-pf",
+          "A bottomless portafilter I'm thinking of buying"
+        ]
+      ]
+    },
+    {
+      "key": "listed",
+      "text": "Does the seller's fit list name your exact model?",
+      "options": [
+        [
+          "yes",
+          "Yes, it names my exact model"
+        ],
+        [
+          "no",
+          "No, my model isn't on it"
+        ],
+        [
+          "unsure",
+          "Not sure, or it just says '58mm Oracle'"
+        ],
+        [
+          "mvhd",
+          "It's the standard Pesado MV-HD set",
+          {
+            "model": "jet",
+            "part": [
+              "screen",
+              "plan-screen"
+            ]
+          }
+        ]
+      ]
+    },
+    {
+      "key": "water",
+      "text": "After fitting the part, does water come through the group?",
+      "options": [
+        [
+          "yes",
+          "Yes, it flows normally"
+        ],
+        [
+          "no",
+          "No water comes through"
+        ],
+        [
+          "notyet",
+          "I haven't run water yet"
+        ]
+      ]
+    },
+    {
+      "key": "empty",
+      "text": "With a clean, dry, empty basket, does the handle lock past the centre?",
+      "options": [
+        [
+          "locks",
+          "Yes, it locks"
+        ],
+        [
+          "nolock",
+          "No, it won't lock"
+        ],
+        [
+          "notyet",
+          "I haven't tried an empty basket"
+        ]
+      ]
+    },
+    {
+      "key": "stock",
+      "text": "With your stock screen and portafilter back on, does the empty basket lock?",
+      "options": [
+        [
+          "yes",
+          "Yes, it locks with the stock parts"
+        ],
+        [
+          "no",
+          "No, it won't lock with those either"
+        ],
+        [
+          "notyet",
+          "I haven't tried the stock parts"
+        ]
+      ]
+    },
+    {
+      "key": "full",
+      "text": "With a normal dose, what happens?",
+      "options": [
+        [
+          "ok",
+          "It locks and the puck looks clean"
+        ],
+        [
+          "mark",
+          "It locks, but the puck shows a screen mark"
+        ],
+        [
+          "hard",
+          "It's hard to lock or won't lock"
+        ]
+      ]
+    }
+  ],
+  "results": {
+    "naked-58": {
+      "title": "Start with the manufacturer's own 58mm naked portafilter",
+      "text": "One manufacturer page for its 58mm naked portafilter lists both the Oracle Jet and the new Oracle Dual Boiler; another regional page names only the Dual Boiler. Not being listed isn't the same as not fitting, but buy where your model is named. If you don't need to watch the shot, your stock portafilter is fine."
+    },
+    "jet-screen-plan": {
+      "title": "Ask for a Jet-specific screen in writing first",
+      "text": "Two retailer pages say the standard Pesado MV-HD screen set doesn't fit the Oracle Jet; one blames a different screw size. Ask the seller in writing for a Jet-specific version; we couldn't confirm one exists. Otherwise keep the stock screen: the fit risk outweighs the upgrade."
+    },
+    "odb-confirm": {
+      "title": "Get the seller to confirm the new Dual Boiler in writing",
+      "text": "No aftermarket screen fit list we read names the new Oracle Dual Boiler, and fit for the older Oracle or Oracle Touch doesn't carry over. Ask the seller to confirm your model in writing before you buy or go further. If they won't, return the part and keep the stock screen."
+    },
+    "buy-listed": {
+      "title": "Buy only a part listed for your exact model",
+      "text": "Pick a part whose seller names your exact model, not just '58mm Oracle'. If it's hard to lock after fitting, keep the dose right for the basket before anything else, and never force the handle. Your stock parts remain the safe default."
+    },
+    "return-jet": {
+      "title": "Return it: retailers say it doesn't fit the Jet",
+      "text": "Two retailer pages say the standard MV-HD set isn't compatible with the Oracle Jet, citing a different screw size. That's a retailer statement, not the manufacturer's, but don't force it. Refit the stock screen and return the set, or ask the seller for a Jet-specific version; we couldn't confirm one exists."
+    },
+    "keep-stock": {
+      "title": "Return the part and keep your stock screen",
+      "text": "A part that isn't listed for your exact model, or won't lock an empty basket, is a fit problem, not a dose problem. Refit the stock screen and portafilter and send the part back. The stock group parts are the safe default; a portafilter that's hard to lock isn't worth living with."
+    },
+    "ask-seller": {
+      "title": "Check the seller's fit list for your model",
+      "text": "'Fits 58mm Oracle' isn't enough: fit for one Oracle doesn't carry over to another. Check your model against the seller's list, or ask them in writing. If your model isn't named, return the part before you adjust dose or tamp."
+    },
+    "diffuser": {
+      "title": "Check the diffuser plate behind the screen",
+      "text": "No water through the group after a screen swap can mean the water diffuser plate went back the wrong way round. Some versions of the Jet manual say to unscrew the shower screen and make sure the plate faces the correct direction. Recheck it, then run the empty-basket test."
+    },
+    "run-empty-test": {
+      "title": "Lock a clean, empty basket first",
+      "text": "Before changing dose or tamp, lock a clean, dry, empty basket under the new part, turning right until the handle is past the centre. Your manual says this won't damage the silicone seal. Then run this check again with the result."
+    },
+    "return-nofit": {
+      "title": "Return it: the part doesn't fit your machine",
+      "text": "An empty basket that locks with your stock parts but not with the new one means the part is the problem, not your dose or tamp. Never force the handle. Refit the stock parts and return the new one."
+    },
+    "stock-fails": {
+      "title": "It won't lock even with the stock parts",
+      "text": "If an empty basket won't lock with the stock screen and portafilter, the new part isn't the cause. Your manual names grounds on the basket rim and wet lugs; the manufacturer's support adds a worn group seal. Wipe the rim and lugs dry and retry. If it still won't lock, contact customer service."
+    },
+    "seat-and-swap": {
+      "title": "Reseat the screen, then try your stock parts",
+      "text": "Check the new screen is fully seated and flush, then lock the empty basket again. If it still won't lock, refit your stock parts and try once more. Locks with stock but not the new part: return it. Won't lock with either: run this check again with that answer."
+    },
+    "keep-part": {
+      "title": "It fits: keep it",
+      "text": "An empty and a full basket both lock, so the part fits your machine. Keep the dose right for the basket and check the tamped puck now and then: a screen mark means the screen is too close. If locking gets hard later, run this check again."
+    },
+    "odb-tamp": {
+      "title": "Fix headroom: dose first, then tamp height",
+      "text": "Keep the dose right for the basket: overdosing pushes the puck against the screen. If the puck still shows a screen mark, your manual has owner steps for tamp height: at most 1 turn at a time, connector no longer than 29.2 mm. It doesn't say which way adds room, so recheck the puck after each turn. Never force the handle."
+    },
+    "jet-service": {
+      "title": "Check the dose, then ask customer service",
+      "text": "Keep the dose right for the basket: overdosing pushes the puck against the screen. If the puck still shows a screen mark, the Jet manual gives no owner steps for tamp height and says to contact customer service. Never force the handle; if it won't settle, return the part."
+    },
+    "older-dose": {
+      "title": "Check the dose and look for a screen mark",
+      "text": "With a part listed for your model, a dose or tamp fix is worth trying. Keep the dose right for the basket and look for a screen mark on the tamped puck. The screen's seller suggests a shallower auto-tamp setting; follow your manual for that. Never force the handle; if it won't settle, return the part."
+    }
+  },
+  "rules": [
+    {
+      "when": {
+        "part": "plan-pf",
+        "model": "jet"
+      },
+      "result": "naked-58"
+    },
+    {
+      "when": {
+        "part": "plan-pf",
+        "model": "odb"
+      },
+      "result": "naked-58"
+    },
+    {
+      "when": {
+        "part": "plan-pf"
+      },
+      "result": "buy-listed"
+    },
+    {
+      "when": {
+        "part": "plan-screen",
+        "model": "jet"
+      },
+      "result": "jet-screen-plan"
+    },
+    {
+      "when": {
+        "part": "plan-screen",
+        "model": "odb"
+      },
+      "result": "odb-confirm"
+    },
+    {
+      "when": {
+        "part": "plan-screen"
+      },
+      "result": "buy-listed"
+    },
+    {
+      "when": {
+        "listed": "mvhd"
+      },
+      "result": "return-jet"
+    },
+    {
+      "when": {
+        "listed": "no"
+      },
+      "result": "keep-stock"
+    },
+    {
+      "when": {
+        "listed": "unsure",
+        "model": "odb"
+      },
+      "result": "odb-confirm"
+    },
+    {
+      "when": {
+        "listed": "unsure"
+      },
+      "result": "ask-seller"
+    },
+    {
+      "when": {
+        "water": "no"
+      },
+      "result": "diffuser"
+    },
+    {
+      "when": {
+        "empty": "notyet"
+      },
+      "result": "run-empty-test"
+    },
+    {
+      "when": {
+        "empty": "nolock",
+        "stock": "yes"
+      },
+      "result": "return-nofit"
+    },
+    {
+      "when": {
+        "empty": "nolock",
+        "stock": "no"
+      },
+      "result": "stock-fails"
+    },
+    {
+      "when": {
+        "empty": "nolock"
+      },
+      "result": "seat-and-swap"
+    },
+    {
+      "when": {
+        "full": "ok"
+      },
+      "result": "keep-part"
+    },
+    {
+      "when": {
+        "model": "odb"
+      },
+      "result": "odb-tamp"
+    },
+    {
+      "when": {
+        "model": "jet"
+      },
+      "result": "jet-service"
+    },
+    {
+      "when": {
+        "model": "older"
+      },
+      "result": "older-dose"
+    }
+  ],
+  "default": "keep-stock"
+}
