@@ -1,6 +1,6 @@
 # Oracle Jet (Breville / Sage)
 
-Automated machine with a built-in grinder and auto milk, heated by a ThermoJet rather than boilers. Researched for the upgrade-from-Barista-Express decision and the aftermarket shower screen / portafilter fit question.
+Automated machine with a built-in grinder and auto milk, heated by a ThermoJet rather than boilers. Researched for the upgrade-from-Barista-Express decision, the aftermarket shower screen / portafilter fit question and the ageing-Oracle repair-or-replace decision.
 
 ```json
 {
@@ -23,7 +23,8 @@ Automated machine with a built-in grinder and auto milk, heated by a ThermoJet r
     {"id": "breville-au-support-loosening", "url": "https://www.breville.com/en-au/support/article/ka0QU000002knkXYAQ", "type": "manufacturer", "accessedAt": "2026-12-05"},
     {"id": "coffeenerd-au-pesado-review", "url": "https://coffeenerd.com.au/blogs/news/pesado-hd-shower-screen-review-is-it-worth-it-for-your-breville", "type": "merchant", "accessedAt": "2026-12-05"},
     {"id": "coffeenerd-uk-which-pesado", "url": "https://uk.coffeenerd.com/blogs/news/which-pesado-hd-screen-is-right-for-you", "type": "merchant", "accessedAt": "2026-12-05"},
-    {"id": "pesado-jet-bundle", "url": "https://pesado585.com/products/breville-oracle-jet-58mm-extraction-bundle-mv-hd-high-diffusion-shower-screen-ep-basket-20g", "type": "merchant", "accessedAt": "2026-12-05"}
+    {"id": "pesado-jet-bundle", "url": "https://pesado585.com/products/breville-oracle-jet-58mm-extraction-bundle-mv-hd-high-diffusion-shower-screen-ep-basket-20g", "type": "merchant", "accessedAt": "2026-12-05"},
+    {"id": "coffeeblog-oracle-review", "url": "https://coffeeblog.co.uk/sage-oracle-review/", "type": "professional-test", "accessedAt": "2026-12-05"}
   ],
   "claims": [
     {
@@ -75,7 +76,17 @@ Automated machine with a built-in grinder and auto milk, heated by a ThermoJet r
       "evidence": [
         {"sourceId": "breville-us-bes985", "locator": "'Auto Queue': 'Seamlessly initiate the automatic steaming of your milk or extraction of your espresso'"}
       ],
-      "note": "The page describes queued steps, not simultaneous operation, and doesn't say either way. The instruction booklet (SES985 EU UG8 C26) was not read."
+      "note": "The page describes queued steps, not simultaneous operation, and doesn't say either way. The instruction booklet (SES985 EU UG8 C26) was not read. Update 2026-12-05: a hands-on review says the Jet can't do both at once; see no-simultaneous-brew-steam-review. No manufacturer source says so directly."
+    },
+    {
+      "id": "no-simultaneous-brew-steam-review",
+      "statement": "A hands-on review of the Oracle Jet and Oracle Dual Boiler lists the Jet's 'Slower workflow: you can't make espresso and steam milk simultaneously' and 'Faster ready time: seconds, not minutes, as it has on-demand thermojet heaters, not boilers'. It concludes that 'The real plus for the Oracle Dual Boiler is workflow, with the ability to pull shots and steam milk at the same time', and that the heating difference 'doesn't affect cup quality'.",
+      "status": "supported",
+      "verifiedAt": "2026-12-05",
+      "evidence": [
+        {"sourceId": "coffeeblog-oracle-review", "locator": "Hands-on review (milk drink timing on the Jet, auto dial-in shots): 'Sage Oracle Jet vs Sage Oracle Dual Boiler', 'Dual Boiler Vs Queuing' and 'Final Verdict' sections"}
+      ],
+      "note": "A reviewer's hands-on finding, not a manufacturer statement. The review's prices are UK RRP and are not recorded here."
     },
     {
       "id": "portafilter-lock-past-centre",
