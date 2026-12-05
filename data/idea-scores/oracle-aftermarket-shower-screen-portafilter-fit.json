@@ -1,0 +1,28 @@
+{
+  "scores": {
+    "demandEvidence": {
+      "score": 3,
+      "reason": "Verified in collectedEvidence: on Pesado's video b2z4YHHRR34, separate commenters on 2026-02-07 ('portafilter doesn't fit anymore'), 2026-04-18 ('portafilter won't fit into the group head with this shower screen' on an Oracle) and 2026-06-05 (buzzing, inconsistent pours), plus a 2026-01-01 basket-fit question; on Lance Hedrick's f9OT4L-dyTw, comments on 2025-11-26 and 2026-06-09 ask which portafilter fits the new Dual Boiler. All are recent but all come from YouTube, so this is one site, and the commenters' market is unknown."
+    },
+    "competitorGap": {
+      "score": 4,
+      "reason": "A search for 'Oracle Jet aftermarket shower screen portafilter won't lock fit' returned only generic lock-in advice (Seattle Coffee Gear's 'Why Won't My Portafilter Lock In?', Clive Coffee, Breville's gasket-residue support article) and Home-Barista threads about the BES920. Nothing maps Oracle Jet or new Dual Boiler fit."
+    },
+    "valueAddWithoutExperience": {
+      "score": 3,
+      "reason": "A per-model fit map and a check order (kit/screw version, screen seating, dose under the new screen, gasket), ending in a return-or-keep-stock rule, can beat generic guides without testing, but it depends on vendors' published compatibility data."
+    },
+    "evidenceFeasibility": {
+      "score": 3,
+      "reason": "Capped at 3: pesado585.com's homepage was readable and points to a Breville HD screen product page and a compatibility guide, but the product page returned 429, so I could not confirm the Jet or new Dual Boiler coverage or the claimed Jet-specific kit."
+    },
+    "commercialFit": {
+      "score": 4,
+      "reason": "A real return, swap or keep-stock decision on a part already bought, with keeping the stock screen as an honest default."
+    },
+    "overlap": {
+      "score": 4,
+      "reason": "No existing Oracle post; the rejected basket and auto-tamp card covers a different decision, and the Bambino basket card is a different machine."
+    }
+  }
+}

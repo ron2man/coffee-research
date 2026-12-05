@@ -3,13 +3,14 @@
   "id": "oracle-aftermarket-shower-screen-portafilter-fit",
   "type": "new-post",
   "niche": "coffee",
-  "status": "idea",
+  "status": "idea_approved",
   "attempts": 0,
   "revisions": 0,
   "createdAt": "2026-12-05T01:10:59.159Z",
-  "updatedAt": "2026-12-05T01:10:59.159Z",
+  "updatedAt": "2026-12-05T02:06:29.402Z",
   "artifacts": {
-    "idea": "data/ideas/oracle-aftermarket-shower-screen-portafilter-fit.json"
+    "idea": "data/ideas/oracle-aftermarket-shower-screen-portafilter-fit.json",
+    "idea-judge": "data/idea-scores/oracle-aftermarket-shower-screen-portafilter-fit.json"
   },
   "history": [
     {
@@ -18,6 +19,13 @@
       "to": "idea",
       "by": "idea",
       "reason": "generated"
+    },
+    {
+      "at": "2026-12-05T02:06:29.402Z",
+      "from": "idea",
+      "to": "idea_approved",
+      "by": "idea-judge",
+      "reason": "Within the focus (Oracle Jet and Dual Boiler): recent YouTube comments from separate people report aftermarket screens stopping the portafilter from locking, and the top results are only generic lock-in guides. Research must open Pesado's compatibility guide (it returned 429 today) and verify the claim that a separate Jet kit exists before relying on it."
     }
   ]
 }
