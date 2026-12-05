@@ -1,0 +1,36 @@
+{
+  "id": "oracle-aftermarket-shower-screen-portafilter-fit",
+  "question": "I fitted an aftermarket shower screen (or want a bottomless portafilter) on my Breville Oracle Jet or Oracle Dual Boiler, and now the portafilter won't lock in. Which third-party group parts actually fit this machine, and what do I change if they don't?",
+  "audience": "Owners of the Breville Oracle Jet or the new Oracle Dual Boiler (sold as Sage in the UK and Europe) who bought or plan to buy an aftermarket shower screen, basket or bottomless portafilter. Many of these parts are sold as fitting all 58mm Breville Oracle machines.",
+  "market": "US",
+  "language": "en",
+  "pain": "An upgrade part they paid for stops the portafilter from locking in, or they can't tell which aftermarket portafilter fits the new Oracle at all.",
+  "decision": "Return the part, swap it for the Jet-specific version, adjust dose or gasket to make it fit, or skip the upgrade and keep the stock group parts. This card is about the group head (screen, portafilter). The rejected card oracle-jet-dual-boiler-basket-dose-auto-tamp covered smaller baskets with the auto-tamp, a different decision.",
+  "contentType": "compatibility-check",
+  "demand": {
+    "kind": "unmeasured",
+    "signals": [
+      {
+        "url": "https://www.youtube.com/watch?v=b2z4YHHRR34",
+        "date": "2026-02-07",
+        "note": "Comments on Pesado's 'Breville Oracle Users, Its Time For This Upgrade' video. An owner asks whether the shower screens can't be used with Breville portafilters, because since changing the showerhead their portafilter no longer fits. Counting signal. On the same video, another commenter (2026-04-18) complains that the portafilter won't fit the group head with the screen installed on their Oracle and says many other comments report the same. A third (2026-01-01) asks whether the 58mm basket fits the Breville-branded bottomless portafilter they own. All from one video, so this is one signal."
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=f9OT4L-dyTw",
+        "date": "2025-11-26",
+        "note": "Comment on Lance Hedrick's Oracle Dual Boiler video. The commenter says it has been difficult to find a compatible portafilter for this dual boiler and asks which one Lance used. Supporting only: it ends as a request for the creator's gear, so it doesn't count. Both signals are YouTube comments. Home-Barista (403) and Coffee Forums UK can't be reached from here; Pesado's product page returned 429 and the Loox review pages returned 404."
+      }
+    ]
+  },
+  "competitorGap": "Coffee Nerd NZ's Pesado HD review (opened) says the set fits the Dual Boiler BES920, Oracle BES980 and Oracle Touch BES990 but 'is not compatible with the Oracle Jet'. It says nothing about the new Oracle Dual Boiler, nothing on tamp height or dose, and offers no fix for a portafilter that won't lock. A search snippet (page not opened) suggests Pesado now sells a separate Jet kit with a different screw. Home-Barista threads on Oracle Touch screen upgrades (snippets only, 403) mention a thicker holder crushing the puck. Breville's 'portafilter won't lock' support article (snippet only) covers only gasket residue. No single page maps each Oracle model to the screens and portafilters that fit it.",
+  "valueAdd": "A per-model fit check (Oracle Jet, Oracle Dual Boiler, older Oracle and Touch) for aftermarket screens, baskets and portafilters, with the order to check things when the portafilter won't lock: the screw or kit version, a fully seated screen, the dose under the new screen, then gasket thickness. It ends in a clear return-or-adjust rule. The honest path is often to keep the stock screen, because the upgrade's benefit is small next to the fit risk.",
+  "commercialPath": [
+    "Model-specific aftermarket shower screen kit",
+    "58mm bottomless portafilter compatible with the Oracle",
+    "Group gasket"
+  ],
+  "overlapsWith": [
+    "oracle-jet-dual-boiler-basket-dose-auto-tamp",
+    "bambino-portafilter-basket-what-fits"
+  ]
+}

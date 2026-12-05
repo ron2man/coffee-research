@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "oracle-aftermarket-shower-screen-portafilter-fit",
+  "type": "new-post",
+  "niche": "coffee",
+  "status": "idea",
+  "attempts": 0,
+  "revisions": 0,
+  "createdAt": "2026-12-05T01:10:59.159Z",
+  "updatedAt": "2026-12-05T01:10:59.159Z",
+  "artifacts": {
+    "idea": "data/ideas/oracle-aftermarket-shower-screen-portafilter-fit.json"
+  },
+  "history": [
+    {
+      "at": "2026-12-05T01:10:59.159Z",
+      "from": null,
+      "to": "idea",
+      "by": "idea",
+      "reason": "generated"
+    }
+  ]
+}
