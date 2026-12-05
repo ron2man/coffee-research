@@ -1,0 +1,240 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-04",
+  "ticks": 24,
+  "agents": {
+    "idea": {
+      "runs": 3,
+      "failed": 0,
+      "minutes": 6.7,
+      "costUsd": 3.47
+    },
+    "idea-judge": {
+      "runs": 3,
+      "failed": 0,
+      "minutes": 2.6,
+      "costUsd": 2.04
+    },
+    "critic": {
+      "runs": 5,
+      "failed": 0,
+      "minutes": 5.8,
+      "costUsd": 3.16
+    },
+    "tuner": {
+      "runs": 3,
+      "failed": 0,
+      "minutes": 2.9,
+      "costUsd": 0.99
+    }
+  },
+  "failures": [],
+  "runnerUnavailable": 0,
+  "transitions": [
+    {
+      "itemId": null,
+      "from": "236e0ab8ef4e5a8c59c464688474050b40c96fc7",
+      "to": "2300af1cbfb0a7a2456aaba4c1912f7ce5068bde",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": "oracle-jet-shots-fast-watery-grind-setting",
+      "from": null,
+      "to": "idea",
+      "by": "idea"
+    },
+    {
+      "itemId": null,
+      "from": "2300af1cbfb0a7a2456aaba4c1912f7ce5068bde",
+      "to": "8661622e27cd2b8fcadb3040fe19419e8fda388a",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": "oracle-jet-shots-fast-watery-grind-setting",
+      "from": "idea",
+      "to": "rejected",
+      "by": "idea-judge"
+    },
+    {
+      "itemId": null,
+      "from": "8661622e27cd2b8fcadb3040fe19419e8fda388a",
+      "to": "3a3ea180457fd4007ea7b00edd188a431ef8d560",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": null,
+      "from": "3a3ea180457fd4007ea7b00edd188a431ef8d560",
+      "to": "771e976ecab3d7ee09805d772f3267ebfeea3084",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": null,
+      "from": "771e976ecab3d7ee09805d772f3267ebfeea3084",
+      "to": "14cce3e0d8570cb8b759abdbf093baeb3743a12a",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": null,
+      "from": "14cce3e0d8570cb8b759abdbf093baeb3743a12a",
+      "to": "edd599232a39a208e22d90a5def3d09f17274b88",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": "bambino-slow-start-steam-preinfusion-is-it-normal",
+      "from": null,
+      "to": "published",
+      "by": "publish-sync"
+    },
+    {
+      "itemId": null,
+      "from": "edd599232a39a208e22d90a5def3d09f17274b88",
+      "to": "e6b96ca22a3d3cd33840c19dd64ab3ef709533be",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": null,
+      "from": "e6b96ca22a3d3cd33840c19dd64ab3ef709533be",
+      "to": "b8889cc057c25284f9ebe3eda04d7e250f9ef4b6",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": "oracle-jet-dual-boiler-basket-dose-auto-tamp",
+      "from": null,
+      "to": "idea",
+      "by": "idea"
+    },
+    {
+      "itemId": "smart-grinder-pro-starting-setting-by-machine-and-basket",
+      "from": null,
+      "to": "idea",
+      "by": "idea"
+    },
+    {
+      "itemId": null,
+      "from": "b8889cc057c25284f9ebe3eda04d7e250f9ef4b6",
+      "to": "5e7d1897ffa2059ccf2a74bfe7416ce09f1d5dfe",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": "oracle-jet-dual-boiler-basket-dose-auto-tamp",
+      "from": "idea",
+      "to": "rejected",
+      "by": "idea-judge"
+    },
+    {
+      "itemId": "smart-grinder-pro-starting-setting-by-machine-and-basket",
+      "from": "idea",
+      "to": "rejected",
+      "by": "idea-judge"
+    },
+    {
+      "itemId": null,
+      "from": "5e7d1897ffa2059ccf2a74bfe7416ce09f1d5dfe",
+      "to": "ab88dc50cca5daf6c2b5a401c9bd32f048661f5c",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": null,
+      "from": "ab88dc50cca5daf6c2b5a401c9bd32f048661f5c",
+      "to": "e528e541ff4d7e05f7fd6a344c0fedaa80292480",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": null,
+      "from": "e528e541ff4d7e05f7fd6a344c0fedaa80292480",
+      "to": "01596c4d872f8fa7585d0f24c6cf35ed5c5a2404",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": null,
+      "from": "01596c4d872f8fa7585d0f24c6cf35ed5c5a2404",
+      "to": "a268dc28c1edb51a6edf6ad8d641051d18868c9b",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": null,
+      "from": "a268dc28c1edb51a6edf6ad8d641051d18868c9b",
+      "to": "889f5ab1b1341ad4c18c4ab635765f61d5d179a9",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": "bambino-leave-pressurized-basket-for-your-grinder",
+      "from": null,
+      "to": "published",
+      "by": "publish-sync"
+    },
+    {
+      "itemId": null,
+      "from": "889f5ab1b1341ad4c18c4ab635765f61d5d179a9",
+      "to": "c990e8e39003a807034cdcc427fc58c8112225de",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": null,
+      "from": "c990e8e39003a807034cdcc427fc58c8112225de",
+      "to": "6a061154da46738a42333dd5883950c160265616",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": null,
+      "from": "6a061154da46738a42333dd5883950c160265616",
+      "to": "83e0e412d224d220368653279ac8f27faace7fca",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": null,
+      "from": "83e0e412d224d220368653279ac8f27faace7fca",
+      "to": "16b38556f0fde46066abce83fb21310c9fca369f",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": null,
+      "from": "16b38556f0fde46066abce83fb21310c9fca369f",
+      "to": "ad34d646cbc85d3d835d024234cda50913f8a811",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": null,
+      "from": "ad34d646cbc85d3d835d024234cda50913f8a811",
+      "to": "a692b766a07e914b39a35deeed1532e95fe3a583",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": null,
+      "from": "a692b766a07e914b39a35deeed1532e95fe3a583",
+      "to": "3e9e739aabd6c414fff0b5a9491d2c39606424ca",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": null,
+      "from": "3e9e739aabd6c414fff0b5a9491d2c39606424ca",
+      "to": "fd0f64add039cb209991a713bfbd42892fbec3c4",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": null,
+      "from": "fd0f64add039cb209991a713bfbd42892fbec3c4",
+      "to": "d59d79d8fa55cd340a2df4b7bafda954f23bd19c",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": null,
+      "from": "d59d79d8fa55cd340a2df4b7bafda954f23bd19c",
+      "to": "5696c0a14206a7c944b7e5abfa97a92200ab955e",
+      "by": "catalog-sync"
+    }
+  ],
+  "focus": [
+    {
+      "status": "completed",
+      "trigger": "idea queue empty",
+      "added": [
+        "breville-oracle-dual-boiler"
+      ],
+      "removed": [
+        "bambino-plus"
+      ],
+      "error": null
+    }
+  ]
+}

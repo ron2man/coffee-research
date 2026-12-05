@@ -1,0 +1,130 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-02",
+  "ga4": {
+    "pages": [
+      {
+        "path": "/",
+        "views": 1,
+        "users": 1,
+        "engagedSessions": 1,
+        "engagementSeconds": 3
+      },
+      {
+        "path": "/en-us/",
+        "views": 1,
+        "users": 1,
+        "engagedSessions": 1,
+        "engagementSeconds": 0
+      }
+    ],
+    "channels": [
+      {
+        "channel": "Direct",
+        "sessions": 1,
+        "users": 1
+      }
+    ],
+    "events": {
+      "page_view": 2,
+      "first_visit": 1,
+      "session_start": 1,
+      "user_engagement": 1
+    }
+  },
+  "searchConsole": {
+    "rows": [
+      {
+        "page": "https://yourcoffeesetup.com/en-gb/guides/barista-express-pro-clean-descale-routine/",
+        "query": "clean sage barista",
+        "clicks": 0,
+        "impressions": 1,
+        "position": 39
+      },
+      {
+        "page": "https://yourcoffeesetup.com/en-gb/guides/barista-express-pro-clean-descale-routine/",
+        "query": "descaling sage",
+        "clicks": 0,
+        "impressions": 1,
+        "position": 54
+      },
+      {
+        "page": "https://yourcoffeesetup.com/en-gb/guides/barista-express-pro-clean-descale-routine/",
+        "query": "sage barista express clean light flashing",
+        "clicks": 0,
+        "impressions": 1,
+        "position": 20
+      },
+      {
+        "page": "https://yourcoffeesetup.com/en-gb/guides/barista-express-pro-clean-descale-routine/",
+        "query": "sage coffee machine cleaning",
+        "clicks": 0,
+        "impressions": 1,
+        "position": 62
+      },
+      {
+        "page": "https://yourcoffeesetup.com/en-us/guides/barista-express-pro-clean-descale-routine/",
+        "query": "breville barista pro descale instructions",
+        "clicks": 0,
+        "impressions": 1,
+        "position": 57
+      },
+      {
+        "page": "https://yourcoffeesetup.com/en-us/guides/barista-express-pro-clean-descale-routine/",
+        "query": "breville barista pro descaling",
+        "clicks": 0,
+        "impressions": 1,
+        "position": 47
+      },
+      {
+        "page": "https://yourcoffeesetup.com/en-us/guides/barista-express-pro-clean-descale-routine/",
+        "query": "breville flashing clean light",
+        "clicks": 0,
+        "impressions": 1,
+        "position": 48
+      },
+      {
+        "page": "https://yourcoffeesetup.com/en-us/guides/barista-express-pro-clean-descale-routine/",
+        "query": "how often to descale breville coffee machine",
+        "clicks": 0,
+        "impressions": 1,
+        "position": 50
+      },
+      {
+        "page": "https://yourcoffeesetup.com/en-us/guides/grinder-for-barista-express-and-pro/",
+        "query": "\"breville.com\" -site:x.com -site:twitter.com -site:facebook.com -site:instagram.com -site:linkedin.com -site:reddit.com -site:tiktok.com -site:youtube.com",
+        "clicks": 0,
+        "impressions": 1,
+        "position": 57
+      },
+      {
+        "page": "https://yourcoffeesetup.com/en-us/guides/grinder-for-barista-express-and-pro/",
+        "query": "barista express grinder",
+        "clicks": 0,
+        "impressions": 2,
+        "position": 9
+      },
+      {
+        "page": "https://yourcoffeesetup.com/en-us/guides/upgrade-from-barista-express-worth-it/",
+        "query": "\"breville.com\" -site:x.com -site:twitter.com -site:facebook.com -site:instagram.com -site:linkedin.com -site:reddit.com -site:tiktok.com -site:youtube.com",
+        "clicks": 0,
+        "impressions": 1,
+        "position": 37
+      },
+      {
+        "page": "https://yourcoffeesetup.com/en-us/guides/upgrade-from-barista-express-worth-it/",
+        "query": "barista express grinder upgrade",
+        "clicks": 0,
+        "impressions": 1,
+        "position": 11
+      },
+      {
+        "page": "https://yourcoffeesetup.com/en-us/guides/upgrade-from-barista-express-worth-it/",
+        "query": "breville barista express grinder upgrade",
+        "clicks": 0,
+        "impressions": 1,
+        "position": 6
+      }
+    ]
+  }
+}
