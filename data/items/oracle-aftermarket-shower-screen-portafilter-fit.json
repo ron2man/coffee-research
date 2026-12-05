@@ -3,15 +3,16 @@
   "id": "oracle-aftermarket-shower-screen-portafilter-fit",
   "type": "new-post",
   "niche": "coffee",
-  "status": "researched",
+  "status": "briefed",
   "attempts": 0,
   "revisions": 0,
   "createdAt": "2026-12-05T01:10:59.159Z",
-  "updatedAt": "2026-12-05T04:10:53.665Z",
+  "updatedAt": "2026-12-05T05:07:11.506Z",
   "artifacts": {
     "idea": "data/ideas/oracle-aftermarket-shower-screen-portafilter-fit.json",
     "idea-judge": "data/idea-scores/oracle-aftermarket-shower-screen-portafilter-fit.json",
-    "research": "data/research/oracle-aftermarket-shower-screen-portafilter-fit.json"
+    "research": "data/research/oracle-aftermarket-shower-screen-portafilter-fit.json",
+    "angle": "data/briefs/oracle-aftermarket-shower-screen-portafilter-fit.json"
   },
   "history": [
     {
@@ -34,6 +35,13 @@
       "to": "researched",
       "by": "research",
       "reason": "The supported claims now answer the decision. For each market, Breville's and Sage's manuals cover how to lock the portafilter in and how to adjust tamp height. Breville's and Sage's own pages give the 58mm naked portafilter fit for the Jet and the Dual Boiler. Two retailer pages say the standard Pesado MV-HD set doesn't fit the Oracle Jet because of a screw size difference, and Pesado's guide covers headroom (dose, tamp height, checking the puck for a screen mark). Breville support lists an incompatible aftermarket portafilter or seal as a cause. Still open: whether Pesado now sells a Jet kit, and whether the MV-HD fits the new BES995. Pesado's product and compatibility pages returned 429 or no rows. The writer should treat both as unconfirmed and point readers to the seller's own fit list."
+    },
+    {
+      "at": "2026-12-05T05:07:11.506Z",
+      "from": "researched",
+      "to": "briefed",
+      "by": "angle",
+      "reason": "The pages I opened answer pieces of this question, but none answers it for this reader. Seattle Coffee Gear's guide is generic and blames the gasket first. Breville's support article names incompatible aftermarket parts and overdosing as causes but gives no fixes and names no models. Pesado's guide covers headroom but names no Oracle model, and its tamp steps don't apply to the Jet. The Jet manual says owners should ask customer service about tamp height. The supported claims are enough to build a per-model fit diagnosis. It starts with a free test that compares an empty basket under the new screen and under the stock screen. It ends with a return-or-keep rule. The two unknowns are left out: whether Pesado sells a Jet kit, and whether the MV-HD fits the BES995."
     }
   ]
 }

@@ -1,0 +1,91 @@
+{
+  "thesis": "If an aftermarket shower screen stops your Oracle's portafilter locking, check whether the part is listed for your exact model, then test an empty basket before you change dose or tamp; if the part isn't listed or still blocks an empty basket, send it back and refit the stock screen.",
+  "reader": "An owner of a Breville/Sage Oracle Jet (BES985) or the new Oracle Dual Boiler (BES995). They fitted an aftermarket shower screen, or are about to buy one or a bottomless portafilter, and now the portafilter won't lock, or they can't tell what fits.",
+  "readerDecision": "Return the part, swap it for the seller's model-specific version, adjust dose or tamp height until it fits, or go back to the stock group parts.",
+  "whatCompetitorsMiss": [
+    "None of the reviewed pages tells Jet owners that the standard Pesado MV-HD set is reported not to fit the Jet. A retailer gives a different screw size as the reason. Seattle Coffee Gear and Breville's support article don't mention aftermarket screens for the Oracle at all, and Pesado's own guide just says 'the Breville Oracle'.",
+    "Pesado's guide tells owners to set the auto-tamper shallower but doesn't say the Jet manual has no owner procedure for this and sends Jet owners to customer service. Only the Dual Boiler manual prints owner steps (at most 1 turn at a time, connector no longer than 29.2 mm).",
+    "No reviewed page gives a free test that separates a hardware fit problem from a headroom problem. Lock an empty basket with the new screen, then refit the stock screen and try again.",
+    "Breville's support article lists an incompatible aftermarket part and overdosing as causes but gives no fixes and no models. Seattle Coffee Gear's guide never mentions dose, headspace or the Oracle.",
+    "None of the reviewed pages says which bottomless portafilter is listed for the new Oracles. Breville US lists its own 58mm naked portafilter for both the Jet and the BES995. Sage UK lists only the BES995.",
+    "None of the reviewed pages warns that the new Oracle Dual Boiler (BES995) appears on no aftermarket fit list we read. Fit for the older Oracle doesn't carry over."
+  ],
+  "ourContribution": "diagnosis",
+  "contributionDetail": "A troubleshooter that runs in this order. (1) Which Oracle do you have: Jet (BES985), the new Oracle Dual Boiler (BES995), or an older Oracle or Oracle Touch? (2) Is the part on the seller's fit list for that exact model? Jet with the standard Pesado MV-HD: two retailer pages say it doesn't fit (different screw size). Stop and return it, or ask the seller for their Jet-specific version. Say plainly that we couldn't confirm whether one exists. BES995: no fit list we read names it. Ask the seller to confirm in writing before you go further; if they won't, return the part. (3) Free test: lock the portafilter with a clean, dry, empty basket, turning right until the handle is past the centre. The manual says this won't damage the silicone seal. If the empty basket won't lock under the new screen, check that the screen is fully seated and flush. Then refit the stock screen and try again. If the empty basket locks with the stock screen but not the new one, the part doesn't fit the machine: return it. (4) If the empty basket locks but a full one won't, the problem is headroom. Keep the dose right for the basket: Breville says overdosing pushes the puck against the screen. Look for a screen mark on the tamped puck (Pesado's check). On the Dual Boiler, the manual's tamp-height steps allow at most 1 turn at a time with the connector no longer than 29.2 mm. Recheck the puck after each turn. The manual doesn't say which direction adds headroom, so the reader confirms by the puck mark (editorial: this follows from the manual's 'recheck the results'). On the Jet, contact Breville/Sage customer service, as the manual says. Never force the handle (Pesado and Breville both say so). (5) After any screen swap, if no water comes through the group, the US Jet manual says to check that the diffuser plate faces the right way. (6) Ending rule (editorial judgement): if the part isn't listed for your model, or the empty basket won't lock with it, return it and keep the stock screen. If the goal was a bottomless portafilter, the smallest check is Breville's own 58mm naked portafilter, which Breville US lists for both new Oracles.",
+  "mustInclude": [
+    "The recommendation in the first paragraph: check the part is listed for your model, then run the empty-basket test, before changing dose or tamp; return parts that fail either.",
+    "The free test on what they own: lock a clean, dry, empty basket under the new screen. If it won't lock, refit the stock screen and try again. Rotating past the centre won't damage the seal (manual).",
+    "Jet: two retailer pages say the standard Pesado MV-HD set doesn't fit the Jet (screw size). Present this as a retailer statement, not Breville's.",
+    "BES995: no aftermarket screen fit list we read names it. Fit for the older Oracle (BES980/990) or Dual Boiler (BES920) doesn't carry over.",
+    "Tamp height differs by model: owner steps on the Dual Boiler (at most 1 turn at a time, connector no longer than 29.2 mm, recheck the puck each time), customer service on the Jet.",
+    "Breville's support article lists an incompatible aftermarket portafilter or seal, and overdosing, as causes of a portafilter backing out.",
+    "Check the puck for a screen mark after tamping (seller's headroom check). Never force the handle.",
+    "Diffuser plate orientation after reassembly (US Jet manual). The GB Jet manual's no-flow row doesn't list it, so present it as a reassembly check, not a GB manual quote.",
+    "Per-market note: Breville US lists its 58mm naked portafilter for both the Jet and the BES995. Sage UK lists it for the BES995 only and doesn't name the Jet. Not being listed isn't the same as not fitting. Name the machines with product placeholders (Breville in the US, Sage in the UK).",
+    "A 'When I'd choose differently' section. One case: an older Oracle or Oracle Touch owner with a part listed for their model, where dose and tamp adjustments are worth trying first.",
+    "A keep-yours path: the stock screen and portafilter are the safe default. Return the part rather than live with a portafilter that's hard to lock.",
+    "Ending: if the free checks fail, return the part. If you wanted a bottomless portafilter, the smallest purchase is Breville's own 58mm naked portafilter where it's listed for your model."
+  ],
+  "leaveOut": [
+    "Whether Pesado sells an Oracle Jet-specific kit (PSD-HD-BR58-JET, PSD-OJ-SCREW, Jet bundle): unknown, so don't name or recommend it. Just tell readers to ask the seller for a Jet-specific version.",
+    "Whether the MV-HD fits the BES995: unknown. Don't say it fits or doesn't.",
+    "The 11.8 mm Oracle Touch holder thickness, and any other screen thickness figures: unverified.",
+    "Which direction of the Dual Boiler tamp connector gives more headroom: the manual doesn't say.",
+    "Prices, retailers and market-specific SKUs (including SES985/SES995).",
+    "Gasket sizes and gasket brands: no supported claim.",
+    "Home-Barista and Clive Coffee content (not read).",
+    "Claims that aftermarket screens improve taste or extraction: unsupported.",
+    "Spec tables and Oracle history.",
+    "Pesado's step-by-step tamper adjustment for the Jet. The Jet manual sends owners to customer service."
+  ],
+  "assets": [
+    "oracle-group-part-fit-troubleshooter"
+  ],
+  "offerTouchpoints": [
+    {
+      "role": "dont-buy",
+      "productId": "breville-oracle-jet"
+    },
+    {
+      "role": "dont-buy",
+      "productId": "breville-oracle-dual-boiler"
+    }
+  ],
+  "claimIds": [
+    "breville-oracle-jet/naked-58-us-works-with-jet",
+    "breville-oracle-jet/naked-58-gb-jet-not-listed",
+    "breville-oracle-jet/portafilter-lock-past-centre",
+    "breville-oracle-jet/tamp-height-via-service",
+    "breville-oracle-jet/diffuser-plate-orientation",
+    "breville-oracle-jet/mv-hd-not-jet",
+    "breville-oracle-jet/breville-support-aftermarket-cause",
+    "breville-oracle-jet/auto-grind-dose-tamp",
+    "breville-oracle-dual-boiler/naked-58-works-with-bes995",
+    "breville-oracle-dual-boiler/portafilter-lock-past-centre",
+    "breville-oracle-dual-boiler/tamp-height-adjust",
+    "breville-oracle-dual-boiler/pesado-screen-headroom",
+    "breville-oracle-dual-boiler/breville-support-aftermarket-cause",
+    "breville-oracle-dual-boiler/auto-grind-dose-tamp"
+  ],
+  "competitorsReviewed": [
+    {
+      "url": "https://www.seattlecoffeegear.com/blogs/learning-center/portafilter-wont-lock-in",
+      "summary": "A retailer's generic guide that lists causes in this order: worn gasket, wrong gasket size, a shower screen not flush, buildup. Then it says to contact service. It never mentions the Oracle, aftermarket screens, screen thickness, dose, headspace or tamp height. It can't tell an Oracle owner whether their new screen is the problem."
+    },
+    {
+      "url": "https://www.breville.com/en-au/support/article/ka0QU000002knkXYAQ",
+      "summary": "Breville support article on a portafilter that loosens and backs out. It lists four causes: not locked in fully, a worn seal, an overdosed basket (grounds push against the shower screen), and an incompatible aftermarket portafilter or seal. It gives no fixes, names no models and doesn't mention aftermarket shower screens. The US article that came up in both searches (ka0QU000002WGA9YAO) loaded only as 'Article is unavailable'."
+    },
+    {
+      "url": "https://pesado585.com/blogs/news/oracle-shower-screen-upgrade",
+      "summary": "The screen maker's guide. It says its HD screen is thicker and sits lower, so match the dose to the basket, check the puck for a screen mark, adjust the auto-tamper shallower (loosen the Allen screw, turn the threaded part), and stop rather than force the handle. It names only 'the Breville Oracle', gives no model numbers or part numbers, doesn't mention a Jet kit, and doesn't say the Jet manual sends tamp-height changes to customer service. It's promotional."
+    }
+  ],
+  "titleOptions": [
+    "Oracle portafilter won't lock after a new shower screen? Check this",
+    "Aftermarket screen on your Oracle Jet or Dual Boiler: test the fit",
+    "New shower screen, Oracle won't lock: return it or adjust it?"
+  ],
+  "slug": "oracle-aftermarket-shower-screen-portafilter-fit",
+  "metaDescription": "Portafilter won't lock after an aftermarket screen on an Oracle Jet or Dual Boiler? Check the fit list, run a free empty-basket test, then return or adjust."
+}
