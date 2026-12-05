@@ -3,14 +3,15 @@
   "id": "oracle-aftermarket-shower-screen-portafilter-fit",
   "type": "new-post",
   "niche": "coffee",
-  "status": "idea_approved",
-  "attempts": 1,
+  "status": "researched",
+  "attempts": 0,
   "revisions": 0,
   "createdAt": "2026-12-05T01:10:59.159Z",
-  "updatedAt": "2026-12-05T03:16:08.370Z",
+  "updatedAt": "2026-12-05T04:10:53.665Z",
   "artifacts": {
     "idea": "data/ideas/oracle-aftermarket-shower-screen-portafilter-fit.json",
-    "idea-judge": "data/idea-scores/oracle-aftermarket-shower-screen-portafilter-fit.json"
+    "idea-judge": "data/idea-scores/oracle-aftermarket-shower-screen-portafilter-fit.json",
+    "research": "data/research/oracle-aftermarket-shower-screen-portafilter-fit.json"
   },
   "history": [
     {
@@ -26,7 +27,13 @@
       "to": "idea_approved",
       "by": "idea-judge",
       "reason": "Within the focus (Oracle Jet and Dual Boiler): recent YouTube comments from separate people report aftermarket screens stopping the portafilter from locking, and the top results are only generic lock-in guides. Research must open Pesado's compatibility guide (it returned 429 today) and verify the claim that a separate Jet kit exists before relying on it."
+    },
+    {
+      "at": "2026-12-05T04:10:53.665Z",
+      "from": "idea_approved",
+      "to": "researched",
+      "by": "research",
+      "reason": "The supported claims now answer the decision. For each market, Breville's and Sage's manuals cover how to lock the portafilter in and how to adjust tamp height. Breville's and Sage's own pages give the 58mm naked portafilter fit for the Jet and the Dual Boiler. Two retailer pages say the standard Pesado MV-HD set doesn't fit the Oracle Jet because of a screw size difference, and Pesado's guide covers headroom (dose, tamp height, checking the puck for a screen mark). Breville support lists an incompatible aftermarket portafilter or seal as a cause. Still open: whether Pesado now sells a Jet kit, and whether the MV-HD fits the new BES995. Pesado's product and compatibility pages returned 429 or no rows. The writer should treat both as unconfirmed and point readers to the seller's own fit list."
     }
-  ],
-  "lastError": "claude -p reported an error (error_max_structured_output_retries): "
+  ]
 }
