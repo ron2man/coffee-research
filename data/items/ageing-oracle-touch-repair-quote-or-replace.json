@@ -3,13 +3,14 @@
   "id": "ageing-oracle-touch-repair-quote-or-replace",
   "type": "new-post",
   "niche": "coffee",
-  "status": "idea",
+  "status": "idea_approved",
   "attempts": 0,
   "revisions": 0,
   "createdAt": "2026-12-05T12:10:19.544Z",
-  "updatedAt": "2026-12-05T12:10:19.544Z",
+  "updatedAt": "2026-12-05T13:06:27.802Z",
   "artifacts": {
-    "idea": "data/ideas/ageing-oracle-touch-repair-quote-or-replace.json"
+    "idea": "data/ideas/ageing-oracle-touch-repair-quote-or-replace.json",
+    "idea-judge": "data/idea-scores/ageing-oracle-touch-repair-quote-or-replace.json"
   },
   "history": [
     {
@@ -18,6 +19,13 @@
       "to": "idea",
       "by": "idea",
       "reason": "generated"
+    },
+    {
+      "at": "2026-12-05T13:06:27.802Z",
+      "from": "idea",
+      "to": "idea_approved",
+      "by": "idea-judge",
+      "reason": "Recent, verified owner signals on two independent sites (a UK Singletrack thread and AU ProductReview reviews), a real repair-or-replace decision with no specific guide ranking for it, and it leads into the focus Oracle Jet/Dual Boiler. Research should mark repair prices as regional anecdotes and needs a readable Breville/Sage service page."
     }
   ]
 }
