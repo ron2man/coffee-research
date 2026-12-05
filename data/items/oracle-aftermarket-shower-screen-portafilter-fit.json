@@ -3,18 +3,19 @@
   "id": "oracle-aftermarket-shower-screen-portafilter-fit",
   "type": "new-post",
   "niche": "coffee",
-  "status": "drafted",
+  "status": "passed",
   "attempts": 0,
   "revisions": 0,
   "createdAt": "2026-12-05T01:10:59.159Z",
-  "updatedAt": "2026-12-05T09:07:45.584Z",
+  "updatedAt": "2026-12-05T10:06:58.523Z",
   "artifacts": {
     "idea": "data/ideas/oracle-aftermarket-shower-screen-portafilter-fit.json",
     "idea-judge": "data/idea-scores/oracle-aftermarket-shower-screen-portafilter-fit.json",
     "research": "data/research/oracle-aftermarket-shower-screen-portafilter-fit.json",
     "angle": "data/briefs/oracle-aftermarket-shower-screen-portafilter-fit.json",
     "toolsmith": "data/tools/oracle-aftermarket-shower-screen-portafilter-fit.json",
-    "writer": "content/drafts/oracle-aftermarket-shower-screen-portafilter-fit.json"
+    "writer": "content/drafts/oracle-aftermarket-shower-screen-portafilter-fit.json",
+    "post-judge": "data/reviews/oracle-aftermarket-shower-screen-portafilter-fit.json"
   },
   "history": [
     {
@@ -51,6 +52,13 @@
       "to": "drafted",
       "by": "writer",
       "reason": "I wrote the draft from the brief and the supported claims on the two Oracle cards, which I read first. Gaps and judgement calls:\n\n(1) offerIds is empty. The reader owns the machine, and both of the brief's touchpoints are dont-buy. The one purchase the post points to is the manufacturer's 58mm naked portafilter, and it has no knowledge card: `breville-naked-portafilter` covers only the 54mm model. Its fit claims sit on the machine cards. A 58mm card (BEA304/SEA304) would let it become an offer. The body describes it generically instead of using a token.\n\n(2) The post names Pesado and its MV-HD set in plain text because the brief requires it. They have no knowledge card, so they are not in productIds. The supporting claim is breville-oracle-jet/mv-hd-not-jet.\n\n(3) The older Oracle and the Oracle Touch have no cards either. The body calls them \"an older Oracle (including the touchscreen model)\" and keeps model numbers out of the body.\n\n(4) I avoided {{model:}} tokens because the GB variants on both cards have no SKU.\n\n(5) The support article goes in claims only as its list of causes. The prose says the copy we read lost its heading.\n\n(6) Unknown claims (pesado-jet-kit, mv-hd-bes995-unlisted) appear only as unknowns in the prose, never in claims. The direction for the tamp connector and screen thicknesses are left out.\n\nRe-checks requested: the Pesado Jet bundle page (it returned 429), and the GB Jet manual's no-flow row. The body scopes the diffuser plate check to one edition of the Jet manual."
+    },
+    {
+      "at": "2026-12-05T10:06:58.523Z",
+      "from": "drafted",
+      "to": "passed",
+      "by": "post-judge",
+      "reason": "Pass. I searched \"oracle portafilter won't lock after new shower screen\" and opened three competitor pages: Seattle Coffee Gear's lock-in guide, Breville's AU support article ka0QU000002knkXYAQ and Pesado's Oracle screen upgrade guide. I dropped four other results. Breville's US article loaded only as \"Article is unavailable\", Clive Coffee returned 403, akumar.com is an art portfolio with no coffee content, and the Meticulous help page is about a different machine. None of the three pages I read tells an Oracle owner whether the part fits their model, or how to tell a part that doesn't fit from a part that leaves too little room above the puck. The draft does both. It gives a per-model fit check (Jet, the new Dual Boiler, the older Oracle), an empty-basket test that separates fit from headroom, and different tamp-height paths for the Dual Boiler and the Jet. It ends with a clear rule: return the part and refit the stock screen.\n\nThe ending stands on its own and suggests the smallest purchase (the manufacturer's 58mm naked portafilter, only where its page lists your model). It depends on no unpublished guide. The tool it embeds, oracle-group-part-fit-troubleshooter, exists. Note for the human reviewer: the post recommends the manufacturer's 58mm naked portafilter, but that product has no knowledge card or offer (`breville-naked-portafilter` covers only the 54mm), so offerIds is empty.\n\nLinks: 0 inline links and 0 guide links in the body. The 13 source URLs are in the \"How this guide was put together\" section, which is within budget. Market neutrality: products use tokens, there are no prices or retailers in the steps, and no temperatures. The title has no brand, so it reads the same in the US and the UK. automatedChecks.blocking is empty. The minor issues are under optionalImprovements."
     }
   ]
 }

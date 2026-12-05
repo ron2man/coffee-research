@@ -1,0 +1,47 @@
+{
+  "scores": {
+    "readerValueVsCompetitors": {
+      "score": 5,
+      "reason": "Seattle Coffee Gear never mentions the Oracle, aftermarket screens or dose. Breville's support article names no models and gives no fixes. Pesado's guide says only 'the Breville Oracle' and gives tamper steps that the Jet manual sends to customer service. The draft settles the decision: 'If the answer to either is no, the part doesn't fit, and changing the dose won't help. Refit the stock screen and send the part back.' It also adds the empty-basket test that no competitor has."
+    },
+    "distinctivenessVoice": {
+      "score": 4,
+      "reason": "It opens with a clear position: 'Don't touch the dose or the tamp yet.' It stays opinionated: 'A portafilter that's hard to lock every morning isn't worth keeping for an upgrade.' It loses some ground to awkward process asides such as 'the copy I read lost its heading, so I can't quote the exact symptom', and the voice shifts between 'I' in the body and 'we' in the sources section."
+    },
+    "honestyAboutLimits": {
+      "score": 5,
+      "reason": "It states each unknown once, plainly. 'I couldn't confirm that one exists' covers the Jet kit. 'None of the fit lists I read names the new machine' covers the BES995. 'It doesn't say which direction leaves more room above the puck' covers tamp direction. The sources section has a clear 'we did not test' paragraph and flags that the seller pages are commercial."
+    },
+    "evidenceIntegrity": {
+      "score": 4,
+      "reason": "The factual statements map to the claims: the MV-HD Jet note, past-centre locking, the 29.2 mm tamp connector, Jet tamp height via customer service, the diffuser plate and the naked-portafilter 'Works With' lists. Two small stretches. 'the parts behind the screen aren't identical' generalises from a single retailer's screw-size note. The support article covers a portafilter loosening and backing out during brewing, but the draft uses it in the 'won't lock with the stock parts' branch without saying so."
+    },
+    "topicFit": {
+      "score": 5,
+      "reason": "It covers the brief's thesis and every mustInclude item: model listing first, the empty-basket test, the Jet retailer statement, the BES995 being unlisted, tamp height by model, the puck mark, never forcing the handle, the diffuser plate, the per-market naked-portafilter note, 'When I'd choose differently', a keep-yours path and the return-or-buy ending."
+    }
+  },
+  "wouldForward": true,
+  "competitorComparison": [
+    {
+      "url": "https://www.seattlecoffeegear.com/blogs/learning-center/portafilter-wont-lock-in",
+      "weGiveThatTheyDont": "It has generic gasket and screen-flush advice only. We give model-specific fit for the Oracle Jet and the Dual Boiler, an empty-basket test that separates fit from headroom, dose and puck-mark checks, and the tamp-height path for each model."
+    },
+    {
+      "url": "https://www.breville.com/en-au/support/article/ka0QU000002knkXYAQ",
+      "weGiveThatTheyDont": "It lists four causes with no fixes and no models. We turn those causes into an ordered test and name which Oracle models aftermarket screens are and aren't listed for."
+    },
+    {
+      "url": "https://pesado585.com/blogs/news/oracle-shower-screen-upgrade",
+      "weGiveThatTheyDont": "The seller's guide names no Oracle model, doesn't warn Jet owners about the screw-size difference, and doesn't say the Jet manual sends tamp-height changes to customer service. We give a neutral return-or-keep rule and the free empty-basket test."
+    }
+  ],
+  "blockingActions": [],
+  "optionalImprovements": [
+    "Rewrite the aside \"The manufacturer has a support article for any espresso machine; the copy I read lost its heading, so I can't quote the exact symptom.\" It reads as process notes. Say plainly that the article is about a portafilter that works loose during brewing, then list its causes.",
+    "Soften \"These machines all use a 58mm portafilter, but the parts behind the screen aren't identical.\" The only support is one retailer's screw-size note, for example: \"…but at least one retailer says the Jet's screen screw differs.\"",
+    "Make the voice consistent. The body says \"I read\" / \"I couldn't confirm\", but the sources section says \"we did not test… We couldn't load\". Pick one.",
+    "Consider a more specific title than \"…? Check this\", for example \"Oracle portafilter won't lock after a new screen? Test an empty basket\". The current title is problem-first but ends vaguely.",
+    "The post recommends the manufacturer's 58mm naked portafilter, but there is no card or offer for it. Add a 58mm naked portafilter knowledge card (BEA304/SEA304) so it can become an offer and a {{product:}} token."
+  ]
+}
