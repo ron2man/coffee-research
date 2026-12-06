@@ -3,17 +3,18 @@
   "id": "ageing-oracle-touch-repair-quote-or-replace",
   "type": "new-post",
   "niche": "coffee",
-  "status": "briefed",
-  "attempts": 1,
+  "status": "drafted",
+  "attempts": 0,
   "revisions": 0,
   "createdAt": "2026-12-05T12:10:19.544Z",
-  "updatedAt": "2026-12-06T04:07:36.120Z",
+  "updatedAt": "2026-12-06T05:07:37.759Z",
   "artifacts": {
     "idea": "data/ideas/ageing-oracle-touch-repair-quote-or-replace.json",
     "idea-judge": "data/idea-scores/ageing-oracle-touch-repair-quote-or-replace.json",
     "research": "data/research/ageing-oracle-touch-repair-quote-or-replace.json",
     "angle": "data/briefs/ageing-oracle-touch-repair-quote-or-replace.json",
-    "toolsmith": "data/tools/ageing-oracle-touch-repair-quote-or-replace.json"
+    "toolsmith": "data/tools/ageing-oracle-touch-repair-quote-or-replace.json",
+    "writer": "content/drafts/ageing-oracle-touch-repair-quote-or-replace.json"
   },
   "history": [
     {
@@ -43,7 +44,13 @@
       "to": "briefed",
       "by": "angle",
       "reason": "A distinct contribution exists. The pages I opened offer anecdotes (Singletrack, ProductReview AU) or a repairer's \"in most cases, absolutely\" with no rule (fixmycoffeemachine). None sorts the fault using the manuals: free owner checks, faults the manual sends to service, and faults the manual has no row for at all. None weighs repair history, or explains the Jet vs Dual Boiler trade-off for someone replacing. The rule is built from manufacturer manual rows, the guarantee and warranty pages, and labelled owner reports. The editorial branches (retire after repeat leak or trip repairs) are marked as judgement. No repair prices are used."
+    },
+    {
+      "at": "2026-12-06T05:07:37.759Z",
+      "from": "briefed",
+      "to": "drafted",
+      "by": "writer",
+      "reason": "Fixed both previousFailures. (1) Removed every \"hands-on review\" phrase. The Jet finding is now credited to \"a published review that used both current models\" / \"the reviewer\". (2) Removed the brand name from the out-of-warranty line: it now reads \"a warranty page from the manufacturer says … you can still buy replacement parts or have the machine repaired by one of its authorised servicers\". The body never names Breville, Sage or a market outside the sources section. Edition differences are described by manual edition (2021 vs V26) and by \"one version of the guarantee page\". offerIds: Oracle Dual Boiler (primary), Oracle Jet (alternative). The reader's own Oracle and Oracle Touch are not offered. The separate machine + grinder path has no researched picks. It is written as an editorial option without an offer. A future 'separate machine and grinder for ex-Oracle owners' guide would let that branch get offers. Amounts, repairer percentages and thresholds are left out as the brief requires. Repair-cost amounts are not mentioned anywhere. No {{model:}} tokens are used because the two older Oracle cards have no SKU."
     }
-  ],
-  "lastError": "quality checks failed: ageing-oracle-touch-repair-quote-or-replace: claims first-hand testing (\"hands-on review\") without human data; ageing-oracle-touch-repair-quote-or-replace: \"Breville\" is breville-oracle's brand in only some markets (\"…e products repaired by one of Breville's authorized servicers\", and…\"); write {{brand:breville-oracle}} or \"the manufacturer\""
+  ]
 }
