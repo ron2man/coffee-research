@@ -1,7 +1,7 @@
 {
   "id": "writer-2026-12-04T12-07-12-597Z",
   "agent": "writer",
-  "status": "open",
+  "status": "applied",
   "at": "2026-12-04T12:07:12.597Z",
   "summary": "Tighten how the writer ties prose to claims: keep each claim's attribution and scope, don't reuse IDs for nearby facts, retell owner reports with their real outcome, scope single-market claims, and say which cards were actually opened. Also: no recap close, one-promise punctuated titles, a short self-check, plus coffee guidance on warranty wording and sibling models like the Impress.",
   "changes": [
@@ -30,5 +30,7 @@
       "why": "The prompt already lets the writer link to an unpublished slug, and the target guide has passed the post judge. The 2026-12-04 critic recommends closing this warning, so no prompt change is needed."
     }
   ],
-  "niche": "coffee"
+  "niche": "coffee",
+  "appliedAt": "2026-12-06T13:05:53.534Z",
+  "appliedBy": "scheduler (no veto in 48h)"
 }

@@ -1,0 +1,28 @@
+{
+  "scores": {
+    "demandEvidence": {
+      "score": 2,
+      "reason": "I opened one signal, ozbargain.com.au/node/908891 from 2025-06-04, which is recent. It is AU only and the card targets the US, so it counts as an off-market signal. It confirms that an Oracle Jet owner found the third-party filter has a round base while their tank takes a pentagon base. It also confirms a part-number difference and an Oracle Touch misfit (2025-06-18). Two Dual Boiler owners in the same thread said the filter worked, so the card overstates the Dual Boiler trouble."
+    },
+    "competitorGap": {
+      "score": 3,
+      "reason": "My search for the Jet filter question returned only retailer listings, such as the Seattle Coffee Gear ClaroSwiss page and the Target BES008 page. From the search snippets, they list the BES985 as compatible but don't explain how to identify the base shape or which batch you have. I didn't open them, so I'm not scoring below 3."
+    },
+    "valueAddWithoutExperience": {
+      "score": 3,
+      "reason": "A check of connector shape and batch, built from official compatibility lists, could help owners. But telling apart third-party copies that nearly fit relies on scattered owner reports, not on anything we can verify."
+    },
+    "evidenceFeasibility": {
+      "score": 3,
+      "reason": "The card cites Breville's ClaroSwiss compatibility pages. I didn't open a primary source this run, and the Breville instruction books are PDFs I can't read, so the score is capped at 3."
+    },
+    "commercialFit": {
+      "score": 3,
+      "reason": "There is an honest choice between the official filter, a cheaper copy, or no filter at all, but filters are a low-stakes buy."
+    },
+    "overlap": {
+      "score": 4,
+      "reason": "No published post covers filter fit. The card lists uk-hard-water-espresso-machine-water-and-descale as an overlap, but that item is not in this input, so I can't give its status. It is about water hardness, not which part fits."
+    }
+  }
+}

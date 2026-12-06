@@ -3,12 +3,15 @@
 ## Manufacturer documents
 
 - The same machines are sold as Breville in some markets and Sage in others. Never write "the Sage guide", "the Breville manual" or "the US booklet" in the body. Write "the manufacturer's quick guide", "the manual", or describe the edition by what the reader can see: "the manual for machines with the CLEAN ME light", "editions whose panel shows…". Name the specific regional documents only in the "How this guide was put together" section.
-- When editions really differ, scope the difference to the panel, light, part or model number (`{{model:<product-id>}}`), never to a country.
+- When editions really differ, scope the difference to the panel, light, part or model number (`{{model:<product-id>}}`), never to a country. If a temperature unit (°F or °C) or a setting range appears in only one edition, describe what the reader will see on their own display rather than naming the country.
+- Write "{{brand:<product-id>}} support", never "Breville or Sage support".
 
 ## Product names
 
 - Use tokens for every product, including ones mentioned in passing or as a comparison, such as the Barista Express Impress or the Smart Grinder Pro: `{{product:<product-id>}}`. If a product you want to mention has no card yet, describe it generically ("the manufacturer's standalone grinder") or leave it out, and note the missing card in `reason`.
+- Sibling models need their own card token. Never write "{{product:barista-express}} Impress". Without an Impress card, say "the manufacturer's assisted-tamp model" or leave it out, and state none of its features without a claim.
 
 ## Buying caveats
 
 - Don't give advice on plugs (UK/EU), voltage, warranty or importing for a given market ("buy from a UK retailer"). The offers box handles retailers per market.
+- Warranty and returns differ by market: manufacturer first in some, retailer first under consumer law in others. Claims with a market suffix (such as `-us`, `-sage`, `-gb`) cover only that market. Unless the cards hold a claim for each market, write "contact {{brand:<product-id>}} support or the shop you bought it from, with your receipt and model number" and don't describe the claim process, shipping or costs.

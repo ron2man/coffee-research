@@ -3,13 +3,14 @@
   "id": "oracle-jet-water-filter-which-fits",
   "type": "new-post",
   "niche": "coffee",
-  "status": "idea",
+  "status": "rejected",
   "attempts": 0,
   "revisions": 0,
   "createdAt": "2026-12-06T09:08:54.576Z",
-  "updatedAt": "2026-12-06T09:08:54.576Z",
+  "updatedAt": "2026-12-06T13:06:24.061Z",
   "artifacts": {
-    "idea": "data/ideas/oracle-jet-water-filter-which-fits.json"
+    "idea": "data/ideas/oracle-jet-water-filter-which-fits.json",
+    "idea-judge": "data/idea-scores/oracle-jet-water-filter-which-fits.json"
   },
   "history": [
     {
@@ -18,6 +19,13 @@
       "to": "idea",
       "by": "idea",
       "reason": "generated"
+    },
+    {
+      "at": "2026-12-06T13:06:24.061Z",
+      "from": "idea",
+      "to": "rejected",
+      "by": "idea-judge",
+      "reason": "Needs an in-market signal: the demand is one AU OzBargain deal thread (node/908891, 2025-06-04). It is not a US question, and the Jet owner never said what they finally bought. Re-score when a US or UK owner question turns up on YouTube, CoffeeGeek, coffeeforums.com or in collected Reddit excerpts."
     }
   ]
 }
