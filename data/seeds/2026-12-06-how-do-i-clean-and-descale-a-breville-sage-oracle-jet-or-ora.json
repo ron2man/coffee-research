@@ -5,6 +5,13 @@
   "by": "claude (weekly review)",
   "at": "2026-12-06T06:37:10.181Z",
   "status": "open",
-  "considered": 0,
-  "itemIds": []
+  "considered": 1,
+  "itemIds": [],
+  "attempts": [
+    {
+      "at": "2026-12-06T09:08:54.575Z",
+      "cards": [],
+      "why": "No card this run. I found no recent posts (within 24 months) from Oracle Jet or Oracle Dual Boiler (BES995) owners asking which alert means which cycle, or why an alert won't clear, on any site that loads. Searches covered Oracle Jet descale alert won't clear, Oracle Jet clean me or descale stuck message, and Oracle Dual Boiler BES995 descale problem, both on the open web and restricted to coffeesnobs, ifixit, coffeegeek, ozbargain, mumsnet, coffeeforums.com and Amazon. I opened CoffeeSnobs 'SOLVED - Breville / Sage Dual Boiler BES920 Descale Message Stuck': it has many owners with a stuck descale message, but the posts run from 2019 to January 2024 (all older than 24 months), and the thread is about the older BES920, not the Oracle Jet or the new Oracle Dual Boiler. I also opened a coffeeforums.com 'ever since descaling' thread, but it is from 2021 and about a Breville Infuser. The Oracle-family hits on CoffeeSnobs (BES980 owners thread) are older models. Not reached: home-barista.com (403; search snippets show Oracle descale threads there), coffeeforums.co.uk (unreadable), Reddit (not fetchable; demandSignals only had a 'Descale solution for Breville dual boiler' r/espresso thread with no date, probably older and about the BES920). Search Console and autocomplete ('how to descale breville oracle jet', 'how to clean sage oracle', 'breville oracle jet cleaning instructions') show people phrase this search, but autocomplete isn't owner demand. Worth retrying when Oracle Jet owner threads on Reddit or CoffeeSnobs appear in demandSignals."
+    }
+  ]
 }

@@ -3,11 +3,11 @@
   "id": "oracle-aftermarket-shower-screen-portafilter-fit",
   "type": "new-post",
   "niche": "coffee",
-  "status": "passed",
+  "status": "published",
   "attempts": 0,
   "revisions": 0,
   "createdAt": "2026-12-05T01:10:59.159Z",
-  "updatedAt": "2026-12-05T11:06:04.787Z",
+  "updatedAt": "2026-12-06T09:05:50.955Z",
   "artifacts": {
     "idea": "data/ideas/oracle-aftermarket-shower-screen-portafilter-fit.json",
     "idea-judge": "data/idea-scores/oracle-aftermarket-shower-screen-portafilter-fit.json",
@@ -60,6 +60,13 @@
       "to": "passed",
       "by": "post-judge",
       "reason": "Pass. I searched \"oracle portafilter won't lock after new shower screen\" and opened three competitor pages: Seattle Coffee Gear's lock-in guide, Breville's AU support article ka0QU000002knkXYAQ and Pesado's Oracle screen upgrade guide. I dropped four other results. Breville's US article loaded only as \"Article is unavailable\", Clive Coffee returned 403, akumar.com is an art portfolio with no coffee content, and the Meticulous help page is about a different machine. None of the three pages I read tells an Oracle owner whether the part fits their model, or how to tell a part that doesn't fit from a part that leaves too little room above the puck. The draft does both. It gives a per-model fit check (Jet, the new Dual Boiler, the older Oracle), an empty-basket test that separates fit from headroom, and different tamp-height paths for the Dual Boiler and the Jet. It ends with a clear rule: return the part and refit the stock screen.\n\nThe ending stands on its own and suggests the smallest purchase (the manufacturer's 58mm naked portafilter, only where its page lists your model). It depends on no unpublished guide. The tool it embeds, oracle-group-part-fit-troubleshooter, exists. Note for the human reviewer: the post recommends the manufacturer's 58mm naked portafilter, but that product has no knowledge card or offer (`breville-naked-portafilter` covers only the 54mm), so offerIds is empty.\n\nLinks: 0 inline links and 0 guide links in the body. The 13 source URLs are in the \"How this guide was put together\" section, which is within budget. Market neutrality: products use tokens, there are no prices or retailers in the steps, and no temperatures. The title has no brand, so it reads the same in the US and the UK. automatedChecks.blocking is empty. The minor issues are under optionalImprovements."
+    },
+    {
+      "at": "2026-12-06T09:05:50.955Z",
+      "from": "passed",
+      "to": "published",
+      "by": "scheduler",
+      "reason": "content/published/oracle-aftermarket-shower-screen-portafilter-fit.md is on main"
     }
   ]
 }

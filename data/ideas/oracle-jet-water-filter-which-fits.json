@@ -1,0 +1,29 @@
+{
+  "id": "oracle-jet-water-filter-which-fits",
+  "question": "The replacement water filter I bought for my Oracle Jet doesn't match the one in my tank: different base shape, or it clicks in but doesn't seem right. Which filter actually fits, does a generic one work, and do I need one at all?",
+  "audience": "Owners of a Breville Oracle Jet (sold as the Sage Oracle Jet in the UK) who are buying their first replacement in-tank water filter, and Oracle Touch, Oracle or Dual Boiler owners from older batches who hit the same filter-style mismatch.",
+  "market": "US",
+  "language": "en",
+  "pain": "They bought a 'Breville-compatible' filter that has a different base or connector from the one in their tank, can't find the right part, and don't know if a loose or wrong filter matters.",
+  "decision": "Which filter to buy (official ClaroSwiss, a third-party copy, or the older two-part holder style), how to tell which one their machine takes, and whether to skip the filter and handle water another way.",
+  "contentType": "compatibility-check",
+  "demand": {
+    "kind": "unmeasured",
+    "signals": [
+      {
+        "url": "https://www.ozbargain.com.au/node/908891",
+        "date": "2025-06-04",
+        "note": "OzBargain deal thread for third-party replacement Breville water filters. Oracle Jet owner Zeee first asked whether the filter would work with the Jet. They then reported that the filter they got has a round base that clicks in, while their Jet's filter has a pentagon-shaped base, and said they couldn't find the matching replacement online, including on Breville's own site (this counts). Support only: in the same thread, Someone E1se said the listing's part number differs from the ClaroSwiss one, the connector is slightly different, and 2 of 4 filters gave them trouble on a dual boiler. jamba (2025-06-18) said the filters didn't fit their Oracle Touch, which is a different machine. One thread is one signal, so this card has a single counting signal. I couldn't find a second recent owner post on a site that loads. A coffeeforums.co.uk thread called 'Oracle Touch - Water filter' showed up in search, but that site can't be fetched from here. An Amazon Q&A page about changing the filter returned 503."
+      }
+    ]
+  },
+  "competitorGap": "I opened Breville Singapore's ClaroSwiss filter page. It lists the Oracle Jet (BES985) as compatible with no batch limit, and says some older Oracle, Oracle Touch and Dual Boiler batches don't take this filter. It never explains how an owner can tell the two filter styles apart, and it says nothing about third-party copies with a different connector. Search snippets (not opened) show the Oracle Jet instruction book describing a two-part filter holder while the US ClaroSwiss product page lists the Jet. To an owner who sees snippets, those two sources seem to disagree. No page I found tells owners what to check in their own tank before buying.",
+  "valueAdd": "A visual identification step: which filter style is in your tank, by connector shape and batch number. Then a rule for which part to buy, what goes wrong with a filter that's a near-miss copy, and an honest note that the filter is optional: owners with soft water, or who use a separate water method, can skip it and keep what they have.",
+  "commercialPath": [
+    "official in-tank water filter",
+    "third-party compatible water filter"
+  ],
+  "overlapsWith": [
+    "uk-hard-water-espresso-machine-water-and-descale"
+  ]
+}
