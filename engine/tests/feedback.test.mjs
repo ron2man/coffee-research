@@ -91,6 +91,28 @@ test('checks → critic → tuner → apply closes the loop', async (t) => {
   assert.deepEqual(openFeedback(root, 'idea'), []);
 });
 
+test('the critic and tuner leave the last runs of the daily budget for items', async (t) => {
+  const { appendRun } = await import('../state/store.mjs');
+  const root = sandbox(t);
+  const ideas = () => ({ items: ['a', 'b', 'c'].map((id) => card(id, [signal('https://forum.test/shared')])) });
+  await tick({ root, agents: only('idea', 'critic', 'tuner'), runner: fakeRunner({ idea: ideas }) });
+  // 1 idea run so far; 7 more make 8 of 12 in the last 24 hours.
+  for (let i = 0; i < 7; i += 1) appendRun(root, { agent: 'research', status: 'completed', durationMs: i, runLog: `log-${i}` });
+  let called = false;
+  const held = await tick({ root, agents: only('idea', 'critic', 'tuner'), maxRunsPerDay: 12, loopReserve: 4, runner: fakeRunner({ critic: () => { called = true; return fixture('critic'); } }) });
+  assert.equal(held.ran, null);
+  assert.match(held.skipped[0].reason, /critic and tuner stop at 8, keeping 4 for items/);
+  assert.equal(called, false);
+  // Below the loop's cap (a bigger budget) the critic runs as before.
+  const roomy = await tick({ root, agents: only('idea', 'critic', 'tuner'), maxRunsPerDay: 14, loopReserve: 4, runner: fakeRunner({ critic: () => fixture('critic') }) });
+  assert.equal(roomy.ran, 'critic');
+  // 9 of 12 now: the loop is held, and an item's agent still gets the reserved runs.
+  const uncapped = only('idea', 'critic', 'tuner').map((agent) => (agent.name === 'idea' ? { ...agent, queueCap: null } : agent));
+  const idea = await tick({ root, agents: uncapped, maxRunsPerDay: 12, loopReserve: 4, ignoreSchedule: true, runner: fakeRunner({ idea: () => ({ items: [] }) }) });
+  assert.equal(idea.ran, 'idea');
+  assert.match(idea.skipped.find((s) => s.agent === 'critic').reason, /critic and tuner stop at 8/);
+});
+
 test('a tuner that cites unknown feedback is rejected; human notes trigger tuning and rejections are remembered', async (t) => {
   const root = sandbox(t);
   addHumanNote(root, 'idea', 'Signals must come from owner communities, not off-topic boards', { by: 'ron' });

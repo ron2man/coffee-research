@@ -49,6 +49,8 @@ import { changedSince, snapshot } from './workspace.mjs';
 
 export const MAX_ATTEMPTS = 2;
 export const SEED_WAIT_HOURS = 2;
+/** Runs of the daily budget the critic and tuner leave for items (TICK_LOOP_RESERVE changes it). */
+export const LOOP_RESERVE = 4;
 const hourMs = 3_600_000;
 
 class OutputError extends Error {
@@ -115,6 +117,7 @@ export function planTick({ agents, items, runs, schedule = null, now = new Date(
     if (agent.mode === 'review' || agent.mode === 'tune') {
       const due = (agent.mode === 'review' ? loop.review : loop.tune) ?? [];
       if (!agent.promptPath) skipped.push({ agent: agent.name, reason: 'no prompt.md yet' });
+      else if (loop.budgetHeld) skipped.push({ agent: agent.name, reason: loop.budgetHeld });
       else if (!due.length) skipped.push({ agent: agent.name, reason: agent.mode === 'review' ? 'no outputs due for review' : 'no agent has enough open feedback' });
       else return { chosen: { agent, items: [], candidate: due[0] }, skipped };
       continue;
@@ -418,7 +421,7 @@ function recordFailure(root, agent, chosenItems, error, meta, maxAttempts, writt
  * Run one tick. `runner` overrides per-agent runners (tests and simulation).
  * Returns a summary; throws only for store/config problems, never for agent failures.
  */
-export async function tick({ root = repoRoot, runner, now = new Date(), nicheId, agents = loadAgents(), dryRun = false, maxAttempts = MAX_ATTEMPTS, lock = true, ignoreSchedule = false, demandCollector, catalogSync, focusReview, dailyDigests, trafficSnapshots, indexSnapshots, proposalApplier, sitemapSubmitter, maxRunsPerDay = Number(process.env.TICK_MAX_RUNS_PER_DAY ?? 12) } = {}) {
+export async function tick({ root = repoRoot, runner, now = new Date(), nicheId, agents = loadAgents(), dryRun = false, maxAttempts = MAX_ATTEMPTS, lock = true, ignoreSchedule = false, demandCollector, catalogSync, focusReview, dailyDigests, trafficSnapshots, indexSnapshots, proposalApplier, sitemapSubmitter, maxRunsPerDay = Number(process.env.TICK_MAX_RUNS_PER_DAY ?? 12), loopReserve = Number(process.env.TICK_LOOP_RESERVE ?? LOOP_RESERVE) } = {}) {
   if (lock && !dryRun) {
     let release;
     try {
@@ -428,7 +431,7 @@ export async function tick({ root = repoRoot, runner, now = new Date(), nicheId,
       throw error;
     }
     try {
-      return await tick({ root, runner, now, nicheId, agents, dryRun, maxAttempts, lock: false, ignoreSchedule, demandCollector, catalogSync, focusReview, dailyDigests, trafficSnapshots, indexSnapshots, proposalApplier, sitemapSubmitter, maxRunsPerDay });
+      return await tick({ root, runner, now, nicheId, agents, dryRun, maxAttempts, lock: false, ignoreSchedule, demandCollector, catalogSync, focusReview, dailyDigests, trafficSnapshots, indexSnapshots, proposalApplier, sitemapSubmitter, maxRunsPerDay, loopReserve });
     } finally {
       release();
     }
@@ -528,7 +531,17 @@ export async function tick({ root = repoRoot, runner, now = new Date(), nicheId,
   const focusNote = { ...(resumedFiles.length ? { resumed: resumedFiles.map((p) => p.split('/').pop().replace('.json', '')) } : {}), ...(promptEvents.length ? { prompts: promptEvents } : {}), ...(focusChange ? { focus: { added: focusChange.added, removed: focusChange.removed.map((r) => r.productId), trigger: focusChange.trigger } } : {}), ...(digests ? { digests } : {}) };
   const critic = agents.find((agent) => agent.mode === 'review');
   const tuner = agents.find((agent) => agent.mode === 'tune');
+  // Usage budget: each agent run draws on the subscription (about 8% of a usage window), so cap
+  // the runs per rolling 24 hours. TICK_MAX_RUNS_PER_DAY changes it.
+  const dayAgo = now.getTime() - 24 * hourMs;
+  const recent = new Set(readRuns(root).filter((r) => r.agent && !r.runnerUnavailable && Date.parse(r.timestamp) > dayAgo)
+    .map((r) => r.runLog ?? `${r.agent}:${r.durationMs}`));
+  // The critic and tuner only run on idle ticks, but their runs count against the same rolling 24
+  // hours, so an item approved after a quiet stretch used to find the budget spent. They stop
+  // `loopReserve` runs early, which keeps that many runs for items.
+  const loopCap = Math.max(0, maxRunsPerDay - loopReserve);
   const loop = {
+    budgetHeld: recent.size >= loopCap ? `daily budget: ${recent.size} agent runs in the last 24h (the critic and tuner stop at ${loopCap}, keeping ${maxRunsPerDay - loopCap} for items)` : null,
     review: critic ? reviewCandidates({ critic, agents, items, state: readReviewState(root), now }) : [],
     tune: tuner ? tuneCandidates({ tuner, agents, root }) : [],
     freshSeeds: openSeeds(root).filter((seed) => seed.considered === 0).length,
@@ -543,11 +556,6 @@ export async function tick({ root = repoRoot, runner, now = new Date(), nicheId,
   const summary = { ran: agent.name, itemIds: chosenItems.map((item) => item.id), skipped: plan.skipped, changedFiles: written, ...catalogNote, ...focusNote };
   if (dryRun) return { ...summary, dryRun: true };
 
-  // Usage budget: each agent run draws on the subscription (about 8% of a usage window), so cap
-  // the runs per rolling 24 hours. TICK_MAX_RUNS_PER_DAY changes it.
-  const dayAgo = now.getTime() - 24 * hourMs;
-  const recent = new Set(readRuns(root).filter((r) => r.agent && !r.runnerUnavailable && Date.parse(r.timestamp) > dayAgo)
-    .map((r) => r.runLog ?? `${r.agent}:${r.durationMs}`));
   if (recent.size >= maxRunsPerDay) {
     return { ran: null, skipped: [{ agent: agent.name, reason: `daily budget: ${recent.size} agent runs in the last 24h (max ${maxRunsPerDay})` }], changedFiles: written, ...focusNote };
   }
