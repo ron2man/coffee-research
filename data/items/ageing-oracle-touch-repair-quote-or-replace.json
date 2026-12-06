@@ -4,10 +4,10 @@
   "type": "new-post",
   "niche": "coffee",
   "status": "briefed",
-  "attempts": 0,
+  "attempts": 1,
   "revisions": 0,
   "createdAt": "2026-12-05T12:10:19.544Z",
-  "updatedAt": "2026-12-06T03:07:09.108Z",
+  "updatedAt": "2026-12-06T04:07:36.120Z",
   "artifacts": {
     "idea": "data/ideas/ageing-oracle-touch-repair-quote-or-replace.json",
     "idea-judge": "data/idea-scores/ageing-oracle-touch-repair-quote-or-replace.json",
@@ -44,5 +44,6 @@
       "by": "angle",
       "reason": "A distinct contribution exists. The pages I opened offer anecdotes (Singletrack, ProductReview AU) or a repairer's \"in most cases, absolutely\" with no rule (fixmycoffeemachine). None sorts the fault using the manuals: free owner checks, faults the manual sends to service, and faults the manual has no row for at all. None weighs repair history, or explains the Jet vs Dual Boiler trade-off for someone replacing. The rule is built from manufacturer manual rows, the guarantee and warranty pages, and labelled owner reports. The editorial branches (retire after repeat leak or trip repairs) are marked as judgement. No repair prices are used."
     }
-  ]
+  ],
+  "lastError": "quality checks failed: ageing-oracle-touch-repair-quote-or-replace: claims first-hand testing (\"hands-on review\") without human data; ageing-oracle-touch-repair-quote-or-replace: \"Breville\" is breville-oracle's brand in only some markets (\"…e products repaired by one of Breville's authorized servicers\", and…\"); write {{brand:breville-oracle}} or \"the manufacturer\""
 }
