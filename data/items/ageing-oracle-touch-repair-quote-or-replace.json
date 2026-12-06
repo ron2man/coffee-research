@@ -3,11 +3,11 @@
   "id": "ageing-oracle-touch-repair-quote-or-replace",
   "type": "new-post",
   "niche": "coffee",
-  "status": "briefed",
+  "status": "drafted",
   "attempts": 0,
   "revisions": 1,
   "createdAt": "2026-12-05T12:10:19.544Z",
-  "updatedAt": "2026-12-06T06:07:02.364Z",
+  "updatedAt": "2026-12-06T10:07:18.604Z",
   "artifacts": {
     "idea": "data/ideas/ageing-oracle-touch-repair-quote-or-replace.json",
     "idea-judge": "data/idea-scores/ageing-oracle-touch-repair-quote-or-replace.json",
@@ -59,6 +59,13 @@
       "to": "briefed",
       "by": "post-judge",
       "reason": "I searched the primary query \"oracle touch repair or replace out of warranty\". It returned only Oracle Corp/Elo/Microsoft hardware pages, a different problem altogether. I re-searched \"Breville Sage Oracle Touch repair or replace out of warranty\" and opened three pages: fixmycoffeemachine.com's Oracle Touch page, a ComplaintsBoard Oracle Touch complaint, and Breville's US warranty page. None of them gives a repair-or-retire rule. The draft does: free manual checks first, then who pays, then fault groups, with its own judgement clearly labelled. It beats all three. One fix is needed before it ships. To stay market-neutral, the writer removed every market label, so the rights step is now ambiguous for the reader who needs it most. \"One version of the manufacturer's guarantee page says … If that's your page, ask the shop you bought from\" doesn't tell a UK reader that this is their page, or a US reader that it isn't. The brief's mustInclude asks for these per-market differences, and \"UK\"/\"US\" are allowed labels (no Sage/Breville brand name needed). The same applies to the descale line (\"The 2021 edition … The V26 edition doesn't\"). Links: 0 inline links in the prose and 1 guide link ({{guide:upgrade-from-barista-express-worth-it}}, published, and it covers the Jet vs Dual Boiler choice in a line). Sources sit in the collapsed section, so the post is within budget. The tool ageing-oracle-repair-or-replace exists. Offers (Dual Boiler primary, Jet alternative) match the retire branch and don't offer the reader's own machine. The ending stands alone. No temperatures are used."
+    },
+    {
+      "at": "2026-12-06T10:07:18.604Z",
+      "from": "briefed",
+      "to": "drafted",
+      "by": "writer",
+      "reason": "Revision for the post-judge's blocking action. I did not use the literal \"UK\"/\"US\" labels the judge suggested. The writer rules say the scheduler rejects any market name outside the sources section, so a draft with them would fail the lint. As the closest honest alternative, the rights step and the descale line are now tied to something every reader can check in their own manual: who the troubleshooting rows tell them to contact. The cards back both wordings. The GB manuals say \"Customer Service\" / \"Customer Service Centre\" and the US manuals say \"Consumer Support\" (breville-oracle-touch/operation-error-contact-service, breville-oracle/err-contact-service). That makes each branch unambiguous for each market's reader. Changes made:\n\n(1) The rights step now opens with: \"Which rules apply to you depends on your edition, and you can tell from your own manual: look at who the troubleshooting rows tell you to contact.\" The old ambiguous line \"One version of the manufacturer's guarantee page says … If that's your page, ask the shop you bought from\" now reads: \"If they say \\\"Customer Service\\\" (or \\\"Customer Service Centre\\\"), the manufacturer's guarantee for your edition runs 2 years from the original purchase, covers only the first buyer … ask the shop you bought from before you pay the manufacturer.\" The old \"A warranty page from the manufacturer says that after it expires…\" now reads: \"If they say \\\"Consumer Support\\\", the manufacturer's warranty page for your edition says that once the warranty has expired you can still buy replacement parts or have the machine repaired by one of its authorised servicers.\"\n\n(2) The descale line now reads: \"The edition of the {{product:breville-oracle-touch}} manual whose rows say to contact \\\"Customer Service\\\" (the 2021 edition) adds: … The \\\"Consumer Support\\\" edition (V26) doesn't have that line. If yours has it, descale before anything else.\"\n\n(3) Optional fixes: I cut \", which is how your old Oracle worked\" and \"The manufacturer doesn't say either way.\"\n\n(4) The title changed to \"Old {{product:breville-oracle}} or Touch failing? When a repair is worth it\". I added seoTitle \"{{product:breville-oracle-touch}} failing? Repair or replace it\".\n\nTwo claim statements changed to match the body: the owner-workflow claim now names no forum site, and the descale claim describes the editions by contact wording. Everything else is unchanged: body sections, tools, offerIds (Dual Boiler primary, Jet alternative; the reader's own Oracle and Touch aren't offered) and the claims. The separate machine + grinder branch still has no offers. A future guide on a separate machine and grinder for ex-Oracle owners would need researched picks."
     }
   ]
 }
