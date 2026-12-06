@@ -1,0 +1,48 @@
+{
+  "scores": {
+    "readerValueVsCompetitors": {
+      "score": 4,
+      "reason": "Clearly better than the three pages opened. The repairer says \"In most cases, absolutely\" and gives no rule. The complaint is one person's warranty saga. Breville's page only says parts and servicers are available. The draft sorts faults into \"(a) Faults the manual sends to service\" and \"(b) Faults the manual has no row for\", then gives a plain fix/retire rule. It's held at 4 because the rights step (\"If that's your page\") leaves UK and US readers guessing which rule applies to them."
+    },
+    "distinctivenessVoice": {
+      "score": 4,
+      "reason": "One clear opinion stated up front (\"don't pay anyone yet … Retire the machine if it trips the power\"), with a human voice (\"I'd still file a buzzing boiler under (b) until a repairer puts one named part on paper\"). Sections vary in shape rather than following a template."
+    },
+    "honestyAboutLimits": {
+      "score": 5,
+      "reason": "It separates judgement from manual cleanly (\"That last rule is our judgement, not the manufacturer's\", \"Step 4: the rule (ours, not the manufacturer's)\") and says \"I give no threshold, because no source supports one\". The sources section states plainly \"We did not test these machines … we did not collect repair quotes.\" No hedging chains."
+    },
+    "evidenceIntegrity": {
+      "score": 4,
+      "reason": "Almost every statement maps to a claim, and anecdotes are labelled (\"These are self-selected complaints, not a fault rate\"). Two small unsupported asides: \"which is how your old Oracle worked\" (no claim says the original Oracle brews and steams at once) and \"The manufacturer doesn't say either way\" about the Jet (an absence claim with no source)."
+    },
+    "topicFit": {
+      "score": 4,
+      "reason": "Answers the brief's thesis for the out-of-warranty owner, from free checks through the replacement question. It misses one mustInclude, the per-market differences (UK: check the seller first; US: parts and authorised servicers). These are written as \"One version of the manufacturer's guarantee page\" and \"A warranty page from the manufacturer\" with no market named."
+    }
+  },
+  "wouldForward": true,
+  "competitorComparison": [
+    {
+      "url": "https://fixmycoffeemachine.com/machines/sage/oracle-touch/",
+      "weGiveThatTheyDont": "A repair-or-retire rule based on repair history and fault group, the manual's free checks for each symptom, the observation that the manuals have no row for tripping or a buzzing boiler, rights to check with the seller, and the Jet vs Dual Boiler choice. The repairer only says repair is worth it \"in most cases\", and it has an interest in that answer."
+    },
+    {
+      "url": "https://www.complaintsboard.com/breville-group-breville-the-oracle-touch-stainless-steel-c2026504",
+      "weGiveThatTheyDont": "Any general decision guidance. The page is one in-warranty owner's dispute that ended in a replacement. It has no free checks, no fault sorting and no out-of-warranty rule."
+    },
+    {
+      "url": "https://www.breville.com/en-us/support/warranty",
+      "weGiveThatTheyDont": "Everything beyond \"you can still buy parts or use authorised servicers\": which faults an owner can clear for free, which to treat as expensive, when to stop repairing, and what to replace it with."
+    }
+  ],
+  "blockingActions": [
+    "Name the market in the rights and manual-edition steps using \"UK\"/\"US\" (no Sage/Breville brand): replace \"One version of the manufacturer's guarantee page says … If that's your page, ask the shop you bought from\" with a UK line (2-year guarantee, first buyer only, ask the seller first under statutory rights) and a US line (after the warranty, parts or authorised servicers). Also change \"The 2021 edition of the {{product:breville-oracle-touch}} manual adds … The V26 edition doesn't have that line, so check which one you have\" to say it's the UK manual that adds the descale line."
+  ],
+  "optionalImprovements": [
+    "Cut or source \"which is how your old Oracle worked\" (Dual Boiler section). No claim supports it.",
+    "Cut \"The manufacturer doesn't say either way.\" in the Jet paragraph. It's an unsourced claim that the manufacturer says nothing.",
+    "Consider a title that promises the decision rather than an instruction, e.g. \"Old {{product:breville-oracle}} or Touch failing? When a repair is worth it\". \"Sort the fault first\" doesn't tell a searcher the post settles repair vs replace.",
+    "\"we haven't researched specific picks for it yet\" leaves the separate machine + grinder branch without a purchase or offer. A future ex-Oracle-owner machine+grinder guide would let that branch carry offers."
+  ]
+}
