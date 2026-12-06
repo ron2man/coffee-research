@@ -1,0 +1,24 @@
+{
+  "id": "2026-12-05T12-10-19-542Z-check",
+  "agent": "idea",
+  "source": "check",
+  "at": "2026-12-05T12:10:19.542Z",
+  "itemIds": [
+    "ageing-oracle-touch-repair-quote-or-replace"
+  ],
+  "findings": [
+    {
+      "severity": "minor",
+      "problem": "ageing-oracle-touch-repair-quote-or-replace: signal from 2024-07-05 is older than 24 months (https://forums.moneysavingexpert.com/discussion/6539273/out-of-manufacturer-warranty-sage-oracle-coffee-machine-do-i-have-rights-for-no-cost-repair)",
+      "evidence": "deterministic check",
+      "suggestion": "Address in the prompt if it recurs."
+    },
+    {
+      "severity": "minor",
+      "problem": "ageing-oracle-touch-repair-quote-or-replace: signal from 2022-10-27 is older than 24 months (https://coffeesnobs.com.au/forum/equipment/brewing-equipment-pointy-end-1500-3000/931956-breville-oracle-unsure-where-to-go-next)",
+      "evidence": "deterministic check",
+      "suggestion": "Address in the prompt if it recurs."
+    }
+  ],
+  "addressedBy": null
+}

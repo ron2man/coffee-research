@@ -1,0 +1,274 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-05",
+  "ticks": 24,
+  "agents": {
+    "idea": {
+      "runs": 2,
+      "failed": 0,
+      "minutes": 9.2,
+      "costUsd": 3.6
+    },
+    "idea-judge": {
+      "runs": 2,
+      "failed": 0,
+      "minutes": 1.4,
+      "costUsd": 1.25
+    },
+    "research": {
+      "runs": 3,
+      "failed": 1,
+      "minutes": 21.2,
+      "costUsd": 4.28
+    },
+    "angle": {
+      "runs": 1,
+      "failed": 0,
+      "minutes": 1.4,
+      "costUsd": 0.92
+    },
+    "toolsmith": {
+      "runs": 1,
+      "failed": 0,
+      "minutes": 1.4,
+      "costUsd": 0.5
+    },
+    "writer": {
+      "runs": 1,
+      "failed": 0,
+      "minutes": 2,
+      "costUsd": 1.12
+    },
+    "post-judge": {
+      "runs": 1,
+      "failed": 0,
+      "minutes": 1.2,
+      "costUsd": 0.81
+    },
+    "illustrator": {
+      "runs": 1,
+      "failed": 0,
+      "minutes": 0.3,
+      "costUsd": 0.21
+    }
+  },
+  "failures": [
+    {
+      "at": "2026-12-05T03:16:08.370Z",
+      "workflow": "agent:research",
+      "agent": "research",
+      "itemId": "oracle-aftermarket-shower-screen-portafilter-fit",
+      "error": "claude -p reported an error (error_max_structured_output_retries): "
+    }
+  ],
+  "runnerUnavailable": 0,
+  "transitions": [
+    {
+      "itemId": null,
+      "from": "5696c0a14206a7c944b7e5abfa97a92200ab955e",
+      "to": "a4eac8768d07074e1824eb8c0a9abdb9d522ee1e",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": null,
+      "from": "a4eac8768d07074e1824eb8c0a9abdb9d522ee1e",
+      "to": "940c5727795ad3cd99db02e1cdb52170b9f3550e",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": "oracle-aftermarket-shower-screen-portafilter-fit",
+      "from": null,
+      "to": "idea",
+      "by": "idea"
+    },
+    {
+      "itemId": null,
+      "from": "940c5727795ad3cd99db02e1cdb52170b9f3550e",
+      "to": "53a2ebad49c1e4f98cc13fca4ede496a9e4fcfd0",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": "oracle-aftermarket-shower-screen-portafilter-fit",
+      "from": "idea",
+      "to": "idea_approved",
+      "by": "idea-judge"
+    },
+    {
+      "itemId": null,
+      "from": "53a2ebad49c1e4f98cc13fca4ede496a9e4fcfd0",
+      "to": "d29fb33de72acd171ba8511bfe8b809d7693778d",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": null,
+      "from": "d29fb33de72acd171ba8511bfe8b809d7693778d",
+      "to": "0f770374a537dc86658a1da221553af42439f7c8",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": "oracle-aftermarket-shower-screen-portafilter-fit",
+      "from": "idea_approved",
+      "to": "researched",
+      "by": "research"
+    },
+    {
+      "itemId": null,
+      "from": "0f770374a537dc86658a1da221553af42439f7c8",
+      "to": "751b69cd6c9390e1f8f91be1cb584beab9bd52da",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": "oracle-aftermarket-shower-screen-portafilter-fit",
+      "from": "researched",
+      "to": "briefed",
+      "by": "angle"
+    },
+    {
+      "itemId": null,
+      "from": "751b69cd6c9390e1f8f91be1cb584beab9bd52da",
+      "to": "da9a35f064c6f0420a242e6403cf73229f977d5d",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": null,
+      "from": "da9a35f064c6f0420a242e6403cf73229f977d5d",
+      "to": "92f54f5aecb0bf6e3bae9114e88ab30f49ff0561",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": null,
+      "from": "92f54f5aecb0bf6e3bae9114e88ab30f49ff0561",
+      "to": "aa9f5a9e5168bb82e73af71f866830059bd4e79b",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": null,
+      "from": "aa9f5a9e5168bb82e73af71f866830059bd4e79b",
+      "to": "bee9880dab171d682ff933eef50eaccb6e9ffadf",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": "oracle-aftermarket-shower-screen-portafilter-fit",
+      "from": "briefed",
+      "to": "drafted",
+      "by": "writer"
+    },
+    {
+      "itemId": null,
+      "from": "bee9880dab171d682ff933eef50eaccb6e9ffadf",
+      "to": "aa9306e17a0c04b73e81d6c05ebb6992f98cd611",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": "oracle-aftermarket-shower-screen-portafilter-fit",
+      "from": "drafted",
+      "to": "passed",
+      "by": "post-judge"
+    },
+    {
+      "itemId": null,
+      "from": "aa9306e17a0c04b73e81d6c05ebb6992f98cd611",
+      "to": "f0976bdd27a1a892b29d12a1a0468dc76c22615c",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": null,
+      "from": "f0976bdd27a1a892b29d12a1a0468dc76c22615c",
+      "to": "0358117e20ab54e29fff593b7d291691ef7ad4fa",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": "ageing-oracle-touch-repair-quote-or-replace",
+      "from": null,
+      "to": "idea",
+      "by": "idea"
+    },
+    {
+      "itemId": null,
+      "from": "0358117e20ab54e29fff593b7d291691ef7ad4fa",
+      "to": "0ff2cf43cd247d9efe200065d49b07d91a019085",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": "ageing-oracle-touch-repair-quote-or-replace",
+      "from": "idea",
+      "to": "idea_approved",
+      "by": "idea-judge"
+    },
+    {
+      "itemId": null,
+      "from": "0ff2cf43cd247d9efe200065d49b07d91a019085",
+      "to": "18b65426e520774103edc6a43cf875b5ea09a2f2",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": "ageing-oracle-touch-repair-quote-or-replace",
+      "from": "idea_approved",
+      "to": "researched",
+      "by": "research"
+    },
+    {
+      "itemId": null,
+      "from": "18b65426e520774103edc6a43cf875b5ea09a2f2",
+      "to": "a64cb6b43ec494ba3185bb992324bfdb26580310",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": null,
+      "from": "a64cb6b43ec494ba3185bb992324bfdb26580310",
+      "to": "521226ea2f3d6a7eff41b2d4330d76f23d9899a3",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": null,
+      "from": "521226ea2f3d6a7eff41b2d4330d76f23d9899a3",
+      "to": "f28c60719e2727279cef215645a62ceb30b73308",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": null,
+      "from": "f28c60719e2727279cef215645a62ceb30b73308",
+      "to": "2666697861fa43f8f4ee7eb474b48c1b2a717914",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": null,
+      "from": "2666697861fa43f8f4ee7eb474b48c1b2a717914",
+      "to": "db2ec448c40fc36d102a9c1eac9ec913da7b8ba2",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": null,
+      "from": "db2ec448c40fc36d102a9c1eac9ec913da7b8ba2",
+      "to": "ab28df7db3cfb9a4cf4ea0bd38c06d3b111c8b32",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": null,
+      "from": "ab28df7db3cfb9a4cf4ea0bd38c06d3b111c8b32",
+      "to": "3740d63ab11c9debf9c44a56646bfae3acbc0370",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": null,
+      "from": "3740d63ab11c9debf9c44a56646bfae3acbc0370",
+      "to": "acda91dbb489643fd605a3e78a5a5c67a3d96df9",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": null,
+      "from": "acda91dbb489643fd605a3e78a5a5c67a3d96df9",
+      "to": "78d70d6c8af9de1a96e9daa6c180f2c5a2ee4105",
+      "by": "catalog-sync"
+    }
+  ],
+  "focus": [
+    {
+      "status": "completed",
+      "trigger": "idea queue empty",
+      "added": [],
+      "removed": [],
+      "error": null
+    }
+  ]
+}

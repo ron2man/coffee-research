@@ -1,0 +1,64 @@
+{
+  "schemaVersion": 1,
+  "id": "ageing-oracle-touch-repair-quote-or-replace",
+  "type": "new-post",
+  "niche": "coffee",
+  "status": "briefed",
+  "attempts": 0,
+  "revisions": 1,
+  "createdAt": "2026-12-05T12:10:19.544Z",
+  "updatedAt": "2026-12-06T06:07:02.364Z",
+  "artifacts": {
+    "idea": "data/ideas/ageing-oracle-touch-repair-quote-or-replace.json",
+    "idea-judge": "data/idea-scores/ageing-oracle-touch-repair-quote-or-replace.json",
+    "research": "data/research/ageing-oracle-touch-repair-quote-or-replace.json",
+    "angle": "data/briefs/ageing-oracle-touch-repair-quote-or-replace.json",
+    "toolsmith": "data/tools/ageing-oracle-touch-repair-quote-or-replace.json",
+    "writer": "content/drafts/ageing-oracle-touch-repair-quote-or-replace.json",
+    "post-judge": "data/reviews/ageing-oracle-touch-repair-quote-or-replace.json"
+  },
+  "history": [
+    {
+      "at": "2026-12-05T12:10:19.544Z",
+      "from": null,
+      "to": "idea",
+      "by": "idea",
+      "reason": "generated"
+    },
+    {
+      "at": "2026-12-05T13:06:27.802Z",
+      "from": "idea",
+      "to": "idea_approved",
+      "by": "idea-judge",
+      "reason": "Recent, verified owner signals on two independent sites (a UK Singletrack thread and AU ProductReview reviews), a real repair-or-replace decision with no specific guide ranking for it, and it leads into the focus Oracle Jet/Dual Boiler. Research should mark repair prices as regional anecdotes and needs a readable Breville/Sage service page."
+    },
+    {
+      "at": "2026-12-05T14:11:34.871Z",
+      "from": "idea_approved",
+      "to": "researched",
+      "by": "research",
+      "reason": "The decision can be answered from supported claims. The GB and US Oracle and Oracle Touch manuals show which faults an owner can clear (descale, blocked steam wand, water type, grinder blockage) and which go to customer service (operation error, a machine that won't operate, steam from the group head). They have no row at all for tripping the power or overheating at switch-on. Sage's UK guarantee page sets out the 2-year guarantee and confirms statutory rights run against the seller. Breville's US warranty page offers parts or authorised servicers after the warranty ends. UK and AU owner reports give repair quotes, which the writer must present as anecdotes. Both older models are discontinued, and the Jet-vs-Dual-Boiler trade-off (simultaneous brew and steam) is supported. Neither manufacturer publishes repair fees, so the rule has to be relative (quote against age, fault type and repair history), not a fixed price."
+    },
+    {
+      "at": "2026-12-06T02:08:58.191Z",
+      "from": "researched",
+      "to": "briefed",
+      "by": "angle",
+      "reason": "A distinct contribution exists. The pages I opened offer anecdotes (Singletrack, ProductReview AU) or a repairer's \"in most cases, absolutely\" with no rule (fixmycoffeemachine). None sorts the fault using the manuals: free owner checks, faults the manual sends to service, and faults the manual has no row for at all. None weighs repair history, or explains the Jet vs Dual Boiler trade-off for someone replacing. The rule is built from manufacturer manual rows, the guarantee and warranty pages, and labelled owner reports. The editorial branches (retire after repeat leak or trip repairs) are marked as judgement. No repair prices are used."
+    },
+    {
+      "at": "2026-12-06T05:07:37.759Z",
+      "from": "briefed",
+      "to": "drafted",
+      "by": "writer",
+      "reason": "Fixed both previousFailures. (1) Removed every \"hands-on review\" phrase. The Jet finding is now credited to \"a published review that used both current models\" / \"the reviewer\". (2) Removed the brand name from the out-of-warranty line: it now reads \"a warranty page from the manufacturer says … you can still buy replacement parts or have the machine repaired by one of its authorised servicers\". The body never names Breville, Sage or a market outside the sources section. Edition differences are described by manual edition (2021 vs V26) and by \"one version of the guarantee page\". offerIds: Oracle Dual Boiler (primary), Oracle Jet (alternative). The reader's own Oracle and Oracle Touch are not offered. The separate machine + grinder path has no researched picks. It is written as an editorial option without an offer. A future 'separate machine and grinder for ex-Oracle owners' guide would let that branch get offers. Amounts, repairer percentages and thresholds are left out as the brief requires. Repair-cost amounts are not mentioned anywhere. No {{model:}} tokens are used because the two older Oracle cards have no SKU."
+    },
+    {
+      "at": "2026-12-06T06:07:02.364Z",
+      "from": "drafted",
+      "to": "briefed",
+      "by": "post-judge",
+      "reason": "I searched the primary query \"oracle touch repair or replace out of warranty\". It returned only Oracle Corp/Elo/Microsoft hardware pages, a different problem altogether. I re-searched \"Breville Sage Oracle Touch repair or replace out of warranty\" and opened three pages: fixmycoffeemachine.com's Oracle Touch page, a ComplaintsBoard Oracle Touch complaint, and Breville's US warranty page. None of them gives a repair-or-retire rule. The draft does: free manual checks first, then who pays, then fault groups, with its own judgement clearly labelled. It beats all three. One fix is needed before it ships. To stay market-neutral, the writer removed every market label, so the rights step is now ambiguous for the reader who needs it most. \"One version of the manufacturer's guarantee page says … If that's your page, ask the shop you bought from\" doesn't tell a UK reader that this is their page, or a US reader that it isn't. The brief's mustInclude asks for these per-market differences, and \"UK\"/\"US\" are allowed labels (no Sage/Breville brand name needed). The same applies to the descale line (\"The 2021 edition … The V26 edition doesn't\"). Links: 0 inline links in the prose and 1 guide link ({{guide:upgrade-from-barista-express-worth-it}}, published, and it covers the Jet vs Dual Boiler choice in a line). Sources sit in the collapsed section, so the post is within budget. The tool ageing-oracle-repair-or-replace exists. Offers (Dual Boiler primary, Jet alternative) match the retire branch and don't offer the reader's own machine. The ending stands alone. No temperatures are used."
+    }
+  ]
+}

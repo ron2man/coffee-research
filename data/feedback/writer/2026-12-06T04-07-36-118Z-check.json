@@ -1,0 +1,24 @@
+{
+  "id": "2026-12-06T04-07-36-118Z-check",
+  "agent": "writer",
+  "source": "check",
+  "at": "2026-12-06T04:07:36.118Z",
+  "itemIds": [
+    "ageing-oracle-touch-repair-quote-or-replace"
+  ],
+  "findings": [
+    {
+      "severity": "major",
+      "problem": "ageing-oracle-touch-repair-quote-or-replace: claims first-hand testing (\"hands-on review\") without human data",
+      "evidence": "deterministic check (run rejected)",
+      "suggestion": "Fix in the prompt so the agent stops producing this."
+    },
+    {
+      "severity": "major",
+      "problem": "ageing-oracle-touch-repair-quote-or-replace: \"Breville\" is breville-oracle's brand in only some markets (\"…e products repaired by one of Breville's authorized servicers\", and…\"); write {{brand:breville-oracle}} or \"the manufacturer\"",
+      "evidence": "deterministic check (run rejected)",
+      "suggestion": "Fix in the prompt so the agent stops producing this."
+    }
+  ],
+  "addressedBy": null
+}

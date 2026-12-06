@@ -1,0 +1,28 @@
+{
+  "scores": {
+    "demandEvidence": {
+      "score": 4,
+      "reason": "Opened two signals. singletrackworld.com/.../sage-oracle-steam-wand-problem (2026-09-16, UK) matches the card: an 8-year-old Oracle that buzzes until the steam switch is on, a suspected solenoid, and a reply citing a ~£225 Sage repair. Note it was the steam wand that was replaced, not a valve. productreview.com.au Oracle Touch (AU) has 'Sylvia lika' (2mo ago, overheating, trips the safety switch, re-quoted $1,229) and 'A R.' (9mo ago, melted casing, $900 quote). Both are recent, but the second is AU while the card targets GB. The MSE (2024-07-05) and CoffeeSnobs (2022-10-27) threads were not opened and are older."
+    },
+    "competitorGap": {
+      "score": 4,
+      "reason": "I searched 'Sage Oracle Touch out of warranty repair cost worth it or replace'. The top results are the Singletrack thread itself, a Home-Barista 'Oracle Touch noisy since power on' repair thread, and generic appliance repair-or-replace rules (AEG, CPS). None gives an Oracle owner a fault-type plus quote plus age decision rule."
+    },
+    "valueAddWithoutExperience": {
+      "score": 4,
+      "reason": "A decision rule can beat the current answers without hands-on testing. It would sort cheap known parts (solenoid, steam wand, tamp-fan grub screw) from boiler leaks and board faults, weigh the quote against age and repair history, check UK retailer rights first, and choose between Oracle Jet/Dual Boiler and a separate machine plus grinder."
+    },
+    "evidenceFeasibility": {
+      "score": 3,
+      "reason": "The guess at the Sage UK repairs page (sageappliances.com/uk/en/support/repairs.html) returned 404, and I opened no manufacturer source on out-of-warranty service or parts. Repair prices rest on owner reports that vary by region. Capped at 3."
+    },
+    "commercialFit": {
+      "score": 4,
+      "reason": "An honest buy-or-keep decision: repair with a cheap part, use Sage/Breville service, or replace with an Oracle Jet/Dual Boiler or a separate machine and grinder. The keep path is real for known cheap faults."
+    },
+    "overlap": {
+      "score": 4,
+      "reason": "The nearest post is upgrade-from-barista-express-worth-it, which covers a different machine and a working-but-limiting setup rather than a failing Oracle with a repair quote. No existing Oracle repair-or-replace content."
+    }
+  }
+}

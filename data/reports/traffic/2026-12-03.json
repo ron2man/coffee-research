@@ -1,0 +1,151 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-03",
+  "ga4": {
+    "pages": [
+      {
+        "path": "/en-us/",
+        "views": 2,
+        "users": 2,
+        "engagedSessions": 1,
+        "engagementSeconds": 1
+      },
+      {
+        "path": "/",
+        "views": 1,
+        "users": 1,
+        "engagedSessions": 1,
+        "engagementSeconds": 0
+      }
+    ],
+    "channels": [
+      {
+        "channel": "Direct",
+        "sessions": 2,
+        "users": 2
+      }
+    ],
+    "events": {
+      "page_view": 3,
+      "first_visit": 2,
+      "session_start": 2,
+      "user_engagement": 1
+    }
+  },
+  "searchConsole": {
+    "rows": [
+      {
+        "page": "https://yourcoffeesetup.com/en-gb/guides/barista-express-pro-clean-descale-routine/",
+        "query": "descale sage barista express",
+        "clicks": 0,
+        "impressions": 1,
+        "position": 42
+      },
+      {
+        "page": "https://yourcoffeesetup.com/en-gb/guides/barista-express-pro-clean-descale-routine/",
+        "query": "how to descale a sage coffee machine",
+        "clicks": 0,
+        "impressions": 2,
+        "position": 59
+      },
+      {
+        "page": "https://yourcoffeesetup.com/en-gb/guides/barista-express-pro-clean-descale-routine/",
+        "query": "sage barista express clean",
+        "clicks": 0,
+        "impressions": 1,
+        "position": 36
+      },
+      {
+        "page": "https://yourcoffeesetup.com/en-gb/guides/barista-express-pro-clean-descale-routine/",
+        "query": "sage barista express clean descale light flashing",
+        "clicks": 0,
+        "impressions": 1,
+        "position": 45
+      },
+      {
+        "page": "https://yourcoffeesetup.com/en-gb/guides/barista-express-pro-clean-descale-routine/",
+        "query": "sage barista express impress cleaning cycle",
+        "clicks": 0,
+        "impressions": 1,
+        "position": 38
+      },
+      {
+        "page": "https://yourcoffeesetup.com/en-gb/guides/barista-express-pro-clean-descale-routine/",
+        "query": "sage barista pro cleaning",
+        "clicks": 0,
+        "impressions": 1,
+        "position": 23
+      },
+      {
+        "page": "https://yourcoffeesetup.com/en-gb/guides/barista-express-pro-clean-descale-routine/",
+        "query": "sage barista pro flush cycle",
+        "clicks": 0,
+        "impressions": 1,
+        "position": 25
+      },
+      {
+        "page": "https://yourcoffeesetup.com/en-gb/guides/barista-express-pro-clean-descale-routine/",
+        "query": "sage clean",
+        "clicks": 0,
+        "impressions": 1,
+        "position": 9
+      },
+      {
+        "page": "https://yourcoffeesetup.com/en-gb/guides/barista-express-pro-clean-descale-routine/",
+        "query": "sage clean descale",
+        "clicks": 0,
+        "impressions": 1,
+        "position": 8
+      },
+      {
+        "page": "https://yourcoffeesetup.com/en-us/guides/barista-express-pro-clean-descale-routine/",
+        "query": "breville clean descale light flashing",
+        "clicks": 0,
+        "impressions": 1,
+        "position": 44
+      },
+      {
+        "page": "https://yourcoffeesetup.com/en-us/guides/barista-express-pro-clean-descale-routine/",
+        "query": "breville clean me light stays on after cleaning",
+        "clicks": 0,
+        "impressions": 1,
+        "position": 7
+      },
+      {
+        "page": "https://yourcoffeesetup.com/en-us/guides/barista-express-pro-clean-descale-routine/",
+        "query": "breville solid clean light",
+        "clicks": 0,
+        "impressions": 3,
+        "position": 46.3
+      },
+      {
+        "page": "https://yourcoffeesetup.com/en-us/guides/grinder-for-barista-express-and-pro/",
+        "query": "\"breville.com\" -site:x.com -site:twitter.com -site:facebook.com -site:instagram.com -site:linkedin.com -site:reddit.com -site:tiktok.com -site:youtube.com",
+        "clicks": 0,
+        "impressions": 1,
+        "position": 37
+      },
+      {
+        "page": "https://yourcoffeesetup.com/en-us/guides/grinder-for-barista-express-and-pro/",
+        "query": "breville barista express grinder",
+        "clicks": 0,
+        "impressions": 1,
+        "position": 13
+      },
+      {
+        "page": "https://yourcoffeesetup.com/en-us/guides/upgrade-from-barista-express-worth-it/",
+        "query": "\"breville.com\" -site:x.com -site:twitter.com -site:facebook.com -site:instagram.com -site:linkedin.com -site:reddit.com -site:tiktok.com -site:youtube.com",
+        "clicks": 0,
+        "impressions": 2,
+        "position": 35
+      },
+      {
+        "page": "https://yourcoffeesetup.com/en-us/guides/upgrade-from-barista-express-worth-it/",
+        "query": "upgrade from breville barista express",
+        "clicks": 0,
+        "impressions": 1,
+        "position": 9
+      }
+    ]
+  }
+}
