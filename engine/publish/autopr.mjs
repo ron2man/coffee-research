@@ -81,12 +81,15 @@ export function autoPullRequests(root, items, { gh = ghCli, now = new Date(), po
     }
     const lastRefresh = Date.parse(rest.branchRefreshedAt ?? '') || 0;
     if (!held && checksRed(pr.statusCheckRollup) && now.getTime() - lastRefresh >= REFRESH_HOURS * 3_600_000) {
-      const refreshed = gh(root, ['pr', 'update-branch', String(pr.number)]);
+      // The REST endpoint through `gh api`, which every gh release has. `gh pr update-branch` is a
+      // newer subcommand; on the scheduler's machine it failed every time (PR #48), without saying why.
+      const refreshed = gh(root, ['api', '-X', 'PUT', `repos/{owner}/{repo}/pulls/${pr.number}/update-branch`]);
       // Recorded either way ("already up to date" is an error too), so a PR that is red for its
       // own reasons is retried every REFRESH_HOURS, not every tick.
       writeJsonAtomic(join(root, path), { ...rest, prUrl: pr.url, held: false, prOpenedAt: rest.prOpenedAt ?? pr.createdAt, branchRefreshedAt: now.toISOString() });
       written.push(path);
       if (refreshed.ok) events.push(`updated ${request.itemId}'s branch from main to re-run its red checks`);
+      else events.push(`could not update ${request.itemId}'s branch from main: ${(refreshed.err || refreshed.out || 'no error text').split('\n')[0].slice(0, 120)}`);
       continue;
     }
     if (rest.prUrl !== pr.url || Boolean(rest.held) !== Boolean(held)) {
