@@ -1,48 +1,46 @@
 {
   "scores": {
     "readerValueVsCompetitors": {
-      "score": 4,
-      "reason": "Clearly better than the three pages opened. The repairer says \"In most cases, absolutely\" and gives no rule. The complaint is one person's warranty saga. Breville's page only says parts and servicers are available. The draft sorts faults into \"(a) Faults the manual sends to service\" and \"(b) Faults the manual has no row for\", then gives a plain fix/retire rule. It's held at 4 because the rights step (\"If that's your page\") leaves UK and US readers guessing which rule applies to them."
+      "score": 5,
+      "reason": "All three competitor pages I opened stop at anecdotes or \"In most cases, absolutely\". This draft settles the decision. It opens with the verdict (\"pay for one repair when it's the machine's first, the quote names a single failed part, and everything else works. Retire the machine if it trips the power…\"), lists free checks the reader can run \"tonight\", adds a rights step no competitor has, and picks the replacement with one question (\"do you steam milk while the shot is pulling?\")."
     },
     "distinctivenessVoice": {
       "score": 4,
-      "reason": "One clear opinion stated up front (\"don't pay anyone yet … Retire the machine if it trips the power\"), with a human voice (\"I'd still file a buzzing boiler under (b) until a repairer puts one named part on paper\"). Sections vary in shape rather than following a template."
+      "reason": "A clear, first-person opinion that labels itself (\"That last rule is our judgement, not the manufacturer's\", \"My advice is to agree to nothing until the quote names the part\", \"I'd still file a buzzing boiler under (b)\"). The sections vary in shape. A few sentences are clunky, mainly the descale line about manual editions."
     },
     "honestyAboutLimits": {
       "score": 5,
-      "reason": "It separates judgement from manual cleanly (\"That last rule is our judgement, not the manufacturer's\", \"Step 4: the rule (ours, not the manufacturer's)\") and says \"I give no threshold, because no source supports one\". The sources section states plainly \"We did not test these machines … we did not collect repair quotes.\" No hedging chains."
+      "reason": "It states the unknowns once and plainly: \"Neither manufacturer publishes out-of-warranty repair fees\", \"These are self-selected complaints, not a fault rate\", \"That's a guess in a thread, not a confirmed diagnosis\", \"I give no threshold, because no source supports one\". The sources section says \"We did not test these machines.\" It doesn't hedge every line."
     },
     "evidenceIntegrity": {
-      "score": 4,
-      "reason": "Almost every statement maps to a claim, and anecdotes are labelled (\"These are self-selected complaints, not a fault rate\"). Two small unsupported asides: \"which is how your old Oracle worked\" (no claim says the original Oracle brews and steams at once) and \"The manufacturer doesn't say either way\" about the Jet (an absence claim with no source)."
+      "score": 5,
+      "reason": "Every factual statement maps to a claim: the manual rows, the 60-minute wait, the grinder overheat message, the Customer Service / Consumer Support wording per edition, the guarantee terms, the discontinued notices, the 22g/58mm and Auto MilQ specs, and the reviewer's Jet finding. The owner stories carry no amounts, as the brief requires. I found nothing invented."
     },
     "topicFit": {
-      "score": 4,
-      "reason": "Answers the brief's thesis for the out-of-warranty owner, from free checks through the replacement question. It misses one mustInclude, the per-market differences (UK: check the seller first; US: parts and authorised servicers). These are written as \"One version of the manufacturer's guarantee page\" and \"A warranty page from the manufacturer\" with no market named."
+      "score": 5,
+      "reason": "It delivers the brief's thesis almost word for word: free checks, pay for a single named repair, retire on a power trip, steam leak or repeat repair. It covers every mustInclude: the no-row point, the per-market rights difference via the edition wording, the Dual Boiler vs Jet question, \"When I'd choose differently\", the keep-yours ending, the tool embed and the guide link."
     }
   },
   "wouldForward": true,
   "competitorComparison": [
     {
       "url": "https://fixmycoffeemachine.com/machines/sage/oracle-touch/",
-      "weGiveThatTheyDont": "A repair-or-retire rule based on repair history and fault group, the manual's free checks for each symptom, the observation that the manuals have no row for tripping or a buzzing boiler, rights to check with the seller, and the Jet vs Dual Boiler choice. The repairer only says repair is worth it \"in most cases\", and it has an interest in that answer."
+      "weGiveThatTheyDont": "A rule that isn't a repairer's \"in most cases\": it separates free manual checks from service faults and from faults the manual has no row for, weighs repair history, covers checking your rights with the seller first, and says what to replace the machine with."
     },
     {
-      "url": "https://www.complaintsboard.com/breville-group-breville-the-oracle-touch-stainless-steel-c2026504",
-      "weGiveThatTheyDont": "Any general decision guidance. The page is one in-warranty owner's dispute that ended in a replacement. It has no free checks, no fault sorting and no out-of-warranty rule."
+      "url": "https://singletrackworld.com/forum/off-topic/sage-oracle-steam-wand-problem/",
+      "weGiveThatTheyDont": "It treats the thread's solenoid guess as a guess and files a buzzing boiler under the expensive group until a repairer names one part. It adds a keep-or-retire rule and a like-for-like replacement choice instead of a jump to a La Marzocco."
     },
     {
-      "url": "https://www.breville.com/en-us/support/warranty",
-      "weGiveThatTheyDont": "Everything beyond \"you can still buy parts or use authorised servicers\": which faults an owner can clear for free, which to treat as expensive, when to stop repairing, and what to replace it with."
+      "url": "https://www.productreview.com.au/listings/breville-the-oracle-touch-bes990bss-brushed-stainless-steel",
+      "weGiveThatTheyDont": "It turns the self-selected complaints into a way to sort your own fault, lists the manual's free fixes, and says plainly whether the Jet can brew and steam at once, which the reviews leave unanswered."
     }
   ],
-  "blockingActions": [
-    "Name the market in the rights and manual-edition steps using \"UK\"/\"US\" (no Sage/Breville brand): replace \"One version of the manufacturer's guarantee page says … If that's your page, ask the shop you bought from\" with a UK line (2-year guarantee, first buyer only, ask the seller first under statutory rights) and a US line (after the warranty, parts or authorised servicers). Also change \"The 2021 edition of the {{product:breville-oracle-touch}} manual adds … The V26 edition doesn't have that line, so check which one you have\" to say it's the UK manual that adds the descale line."
-  ],
+  "blockingActions": [],
   "optionalImprovements": [
-    "Cut or source \"which is how your old Oracle worked\" (Dual Boiler section). No claim supports it.",
-    "Cut \"The manufacturer doesn't say either way.\" in the Jet paragraph. It's an unsourced claim that the manufacturer says nothing.",
-    "Consider a title that promises the decision rather than an instruction, e.g. \"Old {{product:breville-oracle}} or Touch failing? When a repair is worth it\". \"Sort the fault first\" doesn't tell a searcher the post settles repair vs replace.",
-    "\"we haven't researched specific picks for it yet\" leaves the separate machine + grinder branch without a purchase or offer. A future ex-Oracle-owner machine+grinder guide would let that branch carry offers."
+    "Simplify the descale line \"The edition of the {{product:breville-oracle-touch}} manual whose rows say to contact \\\"Customer Service\\\" (the 2021 edition) adds: …\". For example: \"If your Touch manual's rows say to contact \\\"Customer Service\\\", the same row adds: … Descale before anything else.\"",
+    "\"In a recent deal thread\": consider dating it (the sister guide says November 2026) so \"recent\" doesn't go stale.",
+    "\"{{guide:upgrade-from-barista-express-worth-it|Our upgrade guide}} goes further into the two current Oracles\": that guide covers the choice in about one line (one drink at a time vs several in a row, with a grinder caveat). Consider \"has a second take on the two current Oracles\".",
+    "The separate machine + grinder branch suggests a purchase with no researched picks or offers. A later guide on separate machine and grinder picks for ex-Oracle owners would let this branch carry offers."
   ]
 }
