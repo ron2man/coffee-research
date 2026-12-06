@@ -1,0 +1,249 @@
+{
+  "id": "ageing-oracle-repair-or-replace",
+  "title": "Repair or retire your old Oracle?",
+  "questions": [
+    {
+      "key": "symptom",
+      "text": "What is your Oracle doing?",
+      "options": [
+        [
+          "grinder",
+          "Grinder trouble: 'Overheat Please Wait', clicking or a loud racket"
+        ],
+        [
+          "wet",
+          "Very wet steam, pumps keep running or the hot-water outlet leaks"
+        ],
+        [
+          "stops",
+          "It's on but won't work, or steam pours from the group head"
+        ],
+        [
+          "nosteam",
+          "No steam, or no steam and no hot water"
+        ],
+        [
+          "error",
+          "'Operation Error' or 'ERR' on the screen"
+        ],
+        [
+          "trip",
+          "It trips the power, overheats at switch-on or the boiler buzzes"
+        ]
+      ]
+    },
+    {
+      "key": "tried",
+      "text": "Have you tried the manual's free check for this fault?",
+      "options": [
+        [
+          "notyet",
+          "Not yet, or I'm not sure what it is"
+        ],
+        [
+          "persists",
+          "Yes, and the fault is still there"
+        ]
+      ]
+    },
+    {
+      "key": "history",
+      "text": "Has this machine been repaired before?",
+      "options": [
+        [
+          "first",
+          "No, this would be its first repair"
+        ],
+        [
+          "same",
+          "Yes, for this same fault"
+        ],
+        [
+          "other",
+          "Yes, for a different fault"
+        ]
+      ]
+    },
+    {
+      "key": "quote",
+      "text": "What does your repair quote say?",
+      "options": [
+        [
+          "none",
+          "I don't have a written quote yet"
+        ],
+        [
+          "onepart",
+          "It names one failed part"
+        ],
+        [
+          "vague",
+          "It's vague, or covers several parts or the electronics"
+        ]
+      ]
+    },
+    {
+      "key": "rest",
+      "text": "Apart from this fault, does the machine work well?",
+      "options": [
+        [
+          "yes",
+          "Yes, it's otherwise fine"
+        ],
+        [
+          "no",
+          "No, other things are failing too"
+        ]
+      ]
+    },
+    {
+      "key": "milk",
+      "text": "If you replaced it, how would you use the new machine?",
+      "options": [
+        [
+          "both",
+          "I steam milk while the shot pulls"
+        ],
+        [
+          "queue",
+          "I make milk drinks one step at a time"
+        ],
+        [
+          "plain",
+          "Mostly espresso, and I don't use the automation"
+        ]
+      ]
+    }
+  ],
+  "results": {
+    "grinder-check": {
+      "title": "Clear the grinder first: this one is usually free",
+      "text": "On the original Oracle, 'Overheat Please Wait' means the grinder has been used a lot and needs to cool; it isn't a machine fault. For clicking or a loud racket, the manuals blame a foreign object, a blocked chute or moisture, so switch off and clear it. If that fixes it, keep your machine."
+    },
+    "water-check": {
+      "title": "Change your water before paying for anything",
+      "text": "Both Oracle manuals blame very wet steam, pumps that keep running and a leaking hot-water outlet on highly filtered, demineralised or distilled water. Switch to cold, filtered water. If the fault goes, keep your machine; only if it persists do the manuals say to contact service."
+    },
+    "wait-60": {
+      "title": "Turn it off and wait 60 minutes",
+      "text": "For a machine that's on but won't work, or steam pouring from the group head, both Oracle manuals say: turn it off, wait 60 minutes, then turn it back on. If it behaves, keep your machine. If the fault comes back, the manuals send you to customer service, so run this check again."
+    },
+    "steam-check": {
+      "title": "Check heat, the steam wand and scale first",
+      "text": "Let the machine reach temperature and clear a blocked steam wand tip. Some editions of the Oracle Touch manual also say scale may be blocking it and to run the descale process. If steam comes back, keep your machine. If not, run this check again and say the fault is still there."
+    },
+    "retire-dual": {
+      "title": "Retire it: the Oracle Dual Boiler is the like-for-like",
+      "text": "Our judgement: stop paying when it trips the power, overheats at switch-on, buzzes, or the same fault is back. Neither manual lists an owner fix for those. Both older Oracles are discontinued where we checked. You steam while the shot pulls, so choose {{product:breville-oracle-dual-boiler}}: it brews and steams at the same time.",
+      "productId": "breville-oracle-dual-boiler"
+    },
+    "retire-jet": {
+      "title": "Retire it: the Oracle Jet suits one-step-at-a-time drinks",
+      "text": "Our judgement: stop paying when it trips the power, overheats at switch-on, buzzes, or the same fault is back. Neither manual lists an owner fix for those. If you make milk drinks one step at a time, {{product:breville-oracle-jet}} fits: it auto grinds, doses and tamps and has auto milk, but a hands-on review says it can't brew and steam at once.",
+      "productId": "breville-oracle-jet"
+    },
+    "retire-separate": {
+      "title": "Retire it, and consider a separate machine and grinder",
+      "text": "Our judgement: stop paying when it trips the power, overheats at switch-on, buzzes, or the same fault is back. If you mostly drink espresso and don't use the automation, a separate machine plus grinder is worth a look; that's our opinion. Some original Oracle owners prefer the all-in-one workflow, so if you'll miss it, look at the current Oracles."
+    },
+    "get-quote": {
+      "title": "Check who pays, then get a written quote",
+      "text": "Before paying, check your rights: some manufacturer guarantees cover only the first buyer for 2 years, and in some places the seller, not the maker, owes the legal remedy. Neither maker publishes repair fees, so ask for a written quote that names the failed part, then run this check again."
+    },
+    "fix-it": {
+      "title": "Keep it: pay for this one repair",
+      "text": "A first repair, a quote that names one part, and a machine that otherwise works well is where we'd pay; that's our judgement. Spending on the repair is the smallest sensible purchase. If the same fault comes back later, run this check again."
+    },
+    "weigh-it": {
+      "title": "A close call: weigh the quote against a new Oracle",
+      "text": "Your answers sit between a clear fix and a clear retire. Look up today's local price of an Oracle Dual Boiler or Oracle Jet and weigh the quote against it, with the machine's age and history. We give no threshold because no source supports one. If the quote is vague, ask for the failed part by name."
+    }
+  },
+  "rules": [
+    {
+      "when": {
+        "symptom": "grinder",
+        "tried": "notyet"
+      },
+      "result": "grinder-check"
+    },
+    {
+      "when": {
+        "symptom": "wet",
+        "tried": "notyet"
+      },
+      "result": "water-check"
+    },
+    {
+      "when": {
+        "symptom": "stops",
+        "tried": "notyet"
+      },
+      "result": "wait-60"
+    },
+    {
+      "when": {
+        "symptom": "nosteam",
+        "tried": "notyet"
+      },
+      "result": "steam-check"
+    },
+    {
+      "when": {
+        "symptom": "trip",
+        "milk": "both"
+      },
+      "result": "retire-dual"
+    },
+    {
+      "when": {
+        "symptom": "trip",
+        "milk": "queue"
+      },
+      "result": "retire-jet"
+    },
+    {
+      "when": {
+        "symptom": "trip",
+        "milk": "plain"
+      },
+      "result": "retire-separate"
+    },
+    {
+      "when": {
+        "history": "same",
+        "milk": "both"
+      },
+      "result": "retire-dual"
+    },
+    {
+      "when": {
+        "history": "same",
+        "milk": "queue"
+      },
+      "result": "retire-jet"
+    },
+    {
+      "when": {
+        "history": "same",
+        "milk": "plain"
+      },
+      "result": "retire-separate"
+    },
+    {
+      "when": {
+        "quote": "none"
+      },
+      "result": "get-quote"
+    },
+    {
+      "when": {
+        "history": "first",
+        "quote": "onepart",
+        "rest": "yes"
+      },
+      "result": "fix-it"
+    }
+  ],
+  "default": "weigh-it"
+}
