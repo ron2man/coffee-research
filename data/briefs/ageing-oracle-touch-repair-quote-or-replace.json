@@ -1,0 +1,113 @@
+{
+  "thesis": "Sort your old Oracle's fault before you pay anything: run the manual's free checks and pay for a single, named repair on a machine that otherwise works, but retire one that trips the power, leaks steam or is going back for a repeat repair.",
+  "reader": "Owners of an out-of-warranty original Oracle (BES980) or Oracle Touch (BES990), several years old, with a failing machine or a repair quote in hand. It's a Breville in the US and a Sage in the UK.",
+  "readerDecision": "Pay for this repair (Breville/Sage service, an independent repairer or a DIY part), or retire the machine and replace it with an Oracle Dual Boiler, an Oracle Jet or a separate machine and grinder.",
+  "whatCompetitorsMiss": [
+    "No page gives a repair-or-replace rule that weighs the fault type and the machine's repair history. The repairer says repair is worth it 'in most cases'. On ProductReview, only one owner argues in passing that units with internal steam leaks should be replaced rather than patched.",
+    "None separates the manual's free owner checks from the faults the manual sends to service. The free checks are water type for very wet steam, pumps that keep running or a leaking hot-water outlet; turning off and waiting 60 minutes; and the original Oracle's 'Overheat Please Wait', which is only the grinder cooling. The service faults are Operation Error and ERR. The repairer mentions only descaling for heating faults.",
+    "None points out that neither Oracle manual has any row for tripping the power, overheating at switch-on or a buzzing boiler, so these faults have no published owner fix.",
+    "None mentions checking rights before paying. In the UK, Sage's guarantee covers only the first buyer for 2 years, and statutory remedies run against the seller. In the US, Breville offers parts or authorised servicers after the warranty ends.",
+    "For owners replacing the machine, no page explains the main difference between the two current Oracles. The Dual Boiler brews and steams at the same time and the Jet doesn't. One ProductReview owner simply says they bought a Jet."
+  ],
+  "ourContribution": "decision-rule",
+  "contributionDetail": "A four-step decision rule, also built as the troubleshooter 'ageing-oracle-repair-or-replace'.\n\nStep 1, free checks (manufacturer manual rows; all fact):\n- Very wet steam, pumps that keep running or a leaking hot-water outlet: switch away from highly filtered, demineralised or distilled water to cold, filtered water first (both models).\n- 'On but won't operate', or steam pouring from the group head: turn off, wait 60 minutes and retry (both models).\n- No steam on a UK machine: the GB Touch manual also says to run a descale. Mark this as GB-manual only.\n- Original Oracle 'Overheat Please Wait': the grinder is cooling. It is not a fault.\n- Grinder clicking or racket noise: a foreign object, a blocked chute or moisture.\nIf one of these fixes it, keep the machine.\n\nStep 2, who pays (fact):\n- UK: Sage's guarantee runs 2 years and covers only the first buyer. Statutory remedies lie against the seller, so ask the retailer before paying Sage. One UK owner paid Sage at 2 years 9 months and was told afterwards the claim lay with the retailer.\n- US: after the warranty, Breville sells parts and refers owners to authorised servicers. Neither manufacturer publishes repair fees, so get a written quote.\n\nStep 3, sort the fault (each branch labelled):\n- (a) Operation Error or ERR, or a fault that persists after the 60-minute wait: the manual says contact service. Fact: it is a service job. Editorial: get a quote that names the failed part.\n- (b) Tripping the power, overheating at switch-on, a buzzing boiler: the manual has no row (fact). AU owner reports link tripping to boiler or steam leaks, corrosion and damaged electronics, including one machine Breville offered only to dispose of (owner reports). Editorial judgement: treat this as the expensive group.\n- (c) A single owner-suspected part, such as a steam/solenoid valve on the 8-year-old UK Oracle: this is a forum reply's guess, not a confirmed diagnosis.\n\nStep 4, the rule (editorial judgement, stated as ours):\n- Fix it if it's the machine's first repair, the quote names one part, and the machine otherwise works well.\n- Retire it if the fault is in group (b), or if it's a repeat repair of the same leak or trip fault.\n- In between: weigh the quote against today's local price of an Oracle Dual Boiler or Jet, which the reader looks up. No threshold number is given.\n\nIf replacing: like-for-like means an Oracle Dual Boiler or Jet, because both older models are discontinued in the US and UK. Choose the Dual Boiler if you steam milk while the shot pulls, since it does both at once. The Jet can't, per a hands-on review; it uses ThermoJet heating rather than boilers. Both auto grind, dose and tamp into a 58mm portafilter and have Auto MilQ. A separate machine plus grinder is for owners who don't use the automation (editorial). Owners of the original Oracle on OzBargain say they prefer its workflow to a separate setup.",
+  "mustInclude": [
+    "The recommendation in the first paragraph: run the free checks, then fix a single named fault on a machine that otherwise works, and retire one that trips the power, leaks steam or needs a repeat repair.",
+    "A test the reader can run on what they already own: the free manual checks from Step 1 (water type, the 60-minute wait, the grinder 'Overheat Please Wait' message, a blocked chute, descale on UK machines), each with what result means keep it.",
+    "A clear label wherever the rule is our editorial judgement rather than manufacturer guidance, especially Step 3(b) and Step 4.",
+    "The fact that neither manual has a troubleshooting row for tripping the power, overheating at switch-on or a buzzing boiler, so no owner fix is published.",
+    "Owner repair stories (AU ProductReview, the UK Singletrack and MoneySavingExpert threads) shown as anecdotes, with no amounts and no fault rate.",
+    "Per-market differences: UK readers should check the seller first, since Sage's guarantee is 2 years, first buyer only, and statutory remedies are from the seller. US readers can still buy Breville parts or use authorised servicers after the warranty. The descale line in the no-steam row is in the UK Touch manual only.",
+    "A note that the original Oracle and Oracle Touch are discontinued in the US and UK, so replacing like for like means an Oracle Dual Boiler or Oracle Jet.",
+    "The replacement choice comes down to one question: do you steam milk while the shot pulls? If yes, the Oracle Dual Boiler, which brews and steams at once. If no, the Oracle Jet, which can't do both at the same time according to a hands-on review.",
+    "A 'When I'd choose differently' section: the reader who only drinks espresso or never uses the automation, for whom a separate machine plus grinder is an option (editorial), balanced by original Oracle owners who prefer the all-in-one workflow.",
+    "A keep-yours ending: if the free checks work, or the fault is a first single-part repair, keep the machine. Spending on the repair itself is the smallest sensible purchase.",
+    "A link to {{guide:upgrade-from-barista-express-worth-it|our Oracle Jet vs Dual Boiler bottleneck guide}} for readers weighing the two current Oracles.",
+    "Embed the troubleshooter 'ageing-oracle-repair-or-replace'."
+  ],
+  "leaveOut": [
+    "Every repair price and currency amount, including the AU quotes, the UK £216 and ~£225, and machine RRPs. The text must work in every market.",
+    "The repairer's repair-mix percentages, since they are an interested party's own records and not a failure rate.",
+    "Any 'quote as a percentage of a new machine' threshold, which no source supports.",
+    "Unconfirmed parts and fees: the solenoid part numbers and eBay listings, AU servicer labour fees, the thermal-fuse charge and parts-availability periods. These are unknown.",
+    "Whether Sage or Breville still repairs the BES980/BES990, and for how long, which is unknown.",
+    "Resale value of a used or faulty Oracle, which is unknown.",
+    "Any claim that a specific part causes tripping or overheating. No manufacturer source links them.",
+    "Spec tables, Oracle model history and generic cleaning tips.",
+    "Any 'we tested' or hands-on language."
+  ],
+  "assets": [
+    "ageing-oracle-repair-or-replace"
+  ],
+  "offerTouchpoints": [
+    {
+      "role": "dont-buy",
+      "productId": "breville-oracle-touch"
+    },
+    {
+      "role": "dont-buy",
+      "productId": "breville-oracle"
+    },
+    {
+      "role": "primary",
+      "productId": "breville-oracle-dual-boiler"
+    },
+    {
+      "role": "alternative",
+      "productId": "breville-oracle-jet"
+    }
+  ],
+  "claimIds": [
+    "breville-oracle-touch/discontinued-us-gb",
+    "breville-oracle-touch/operation-error-contact-service",
+    "breville-oracle-touch/on-but-wont-operate",
+    "breville-oracle-touch/water-type-wet-steam",
+    "breville-oracle-touch/no-steam-descale-gb",
+    "breville-oracle-touch/no-row-for-tripping-or-buzz",
+    "breville-oracle-touch/sage-uk-guarantee",
+    "breville-oracle-touch/breville-us-out-of-warranty",
+    "breville-oracle-touch/owner-au-overheat-trip-quotes",
+    "breville-oracle-touch/owner-uk-sage-repair-216",
+    "breville-oracle-touch/repairer-says-worth-it",
+    "breville-oracle/discontinued-us-gb",
+    "breville-oracle/overheat-message-is-grinder",
+    "breville-oracle/err-contact-service",
+    "breville-oracle/on-but-ceases-or-steam-from-group",
+    "breville-oracle/water-type-wet-steam",
+    "breville-oracle/no-row-for-tripping-or-buzz",
+    "breville-oracle/sage-uk-guarantee",
+    "breville-oracle/breville-us-out-of-warranty",
+    "breville-oracle/owner-uk-steam-noise-8yr",
+    "breville-oracle-jet/no-simultaneous-brew-steam-review",
+    "breville-oracle-jet/thermojet-not-boiler",
+    "breville-oracle-jet/auto-grind-dose-tamp",
+    "breville-oracle-jet/auto-milq",
+    "breville-oracle-dual-boiler/dual-boilers-simultaneous",
+    "breville-oracle-dual-boiler/pid-triple-heating",
+    "breville-oracle-dual-boiler/auto-grind-dose-tamp",
+    "breville-oracle-dual-boiler/auto-milq",
+    "breville-oracle-dual-boiler/original-oracle-discontinued-us",
+    "breville-oracle-dual-boiler/owner-oracle-workflow"
+  ],
+  "competitorsReviewed": [
+    {
+      "url": "https://singletrackworld.com/forum/off-topic/sage-oracle-steam-wand-problem/",
+      "summary": "An owner of an 8-year-old Sage Oracle hears a buzzing boiler at switch-on that stops when the steam wand is raised, and later gets sloppy pucks. One reply guesses a solenoid valve and links a part to check against the model. Another had Sage repair a steam wand, then sold the machine and bought a La Marzocco and a Niche Zero. The thread gives no rule, says nothing about checking rights with the seller, and never compares the Jet with the Dual Boiler."
+    },
+    {
+      "url": "https://www.productreview.com.au/listings/breville-the-oracle-touch",
+      "summary": "Australian Oracle Touch reviews: steam and boiler leaks corroding internals and tripping power, steam turning on by itself, overheating, error codes, long repair waits and repeat repairs. One reviewer argues internal-leak units should be replaced, and one bought an Oracle Jet. The reviews are self-selected and AU-only. They don't help readers sort their own fault or tell them which manual checks are free."
+    },
+    {
+      "url": "https://fixmycoffeemachine.com/machines/sage/oracle-touch/",
+      "summary": "A UK repairer says repairing an Oracle Touch is worth it 'in most cases, absolutely'. It warns against repeatedly resetting after an Operation Error, suggests investigating heating faults that persist after a descale, charges nothing if it can't fix the machine, and gives a 100-day repair warranty. It has no prices, no rule based on age or repeat repairs, no replacement options and no statutory rights advice, and it has an interest in the answer."
+    }
+  ],
+  "titleOptions": [
+    "Sage Oracle Touch out of warranty? When a repair is worth paying for",
+    "Repair or retire your old Oracle? Sort the fault first",
+    "Breville Oracle Touch tripping or leaking? When to stop repairing"
+  ],
+  "slug": "ageing-oracle-touch-repair-or-replace",
+  "metaDescription": "Old Oracle or Oracle Touch failing? Run the manual's free checks, sort the fault, and decide: repair it, or retire it for a Dual Boiler or Jet."
+}

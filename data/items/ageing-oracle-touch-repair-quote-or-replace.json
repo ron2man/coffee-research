@@ -3,15 +3,16 @@
   "id": "ageing-oracle-touch-repair-quote-or-replace",
   "type": "new-post",
   "niche": "coffee",
-  "status": "researched",
+  "status": "briefed",
   "attempts": 0,
   "revisions": 0,
   "createdAt": "2026-12-05T12:10:19.544Z",
-  "updatedAt": "2026-12-05T14:11:34.871Z",
+  "updatedAt": "2026-12-06T02:08:58.191Z",
   "artifacts": {
     "idea": "data/ideas/ageing-oracle-touch-repair-quote-or-replace.json",
     "idea-judge": "data/idea-scores/ageing-oracle-touch-repair-quote-or-replace.json",
-    "research": "data/research/ageing-oracle-touch-repair-quote-or-replace.json"
+    "research": "data/research/ageing-oracle-touch-repair-quote-or-replace.json",
+    "angle": "data/briefs/ageing-oracle-touch-repair-quote-or-replace.json"
   },
   "history": [
     {
@@ -34,6 +35,13 @@
       "to": "researched",
       "by": "research",
       "reason": "The decision can be answered from supported claims. The GB and US Oracle and Oracle Touch manuals show which faults an owner can clear (descale, blocked steam wand, water type, grinder blockage) and which go to customer service (operation error, a machine that won't operate, steam from the group head). They have no row at all for tripping the power or overheating at switch-on. Sage's UK guarantee page sets out the 2-year guarantee and confirms statutory rights run against the seller. Breville's US warranty page offers parts or authorised servicers after the warranty ends. UK and AU owner reports give repair quotes, which the writer must present as anecdotes. Both older models are discontinued, and the Jet-vs-Dual-Boiler trade-off (simultaneous brew and steam) is supported. Neither manufacturer publishes repair fees, so the rule has to be relative (quote against age, fault type and repair history), not a fixed price."
+    },
+    {
+      "at": "2026-12-06T02:08:58.191Z",
+      "from": "researched",
+      "to": "briefed",
+      "by": "angle",
+      "reason": "A distinct contribution exists. The pages I opened offer anecdotes (Singletrack, ProductReview AU) or a repairer's \"in most cases, absolutely\" with no rule (fixmycoffeemachine). None sorts the fault using the manuals: free owner checks, faults the manual sends to service, and faults the manual has no row for at all. None weighs repair history, or explains the Jet vs Dual Boiler trade-off for someone replacing. The rule is built from manufacturer manual rows, the guarantee and warranty pages, and labelled owner reports. The editorial branches (retire after repeat leak or trip repairs) are marked as judgement. No repair prices are used."
     }
   ]
 }
