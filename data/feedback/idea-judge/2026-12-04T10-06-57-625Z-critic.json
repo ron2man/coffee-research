@@ -90,7 +90,7 @@
       "suggestion": "Close those findings. Keep the collectedEvidence rule as it is."
     }
   ],
-  "addressedBy": null,
+  "addressedBy": "idea-judge-2026-12-04T11-06-33-642Z",
   "summary": "This batch is the best idea-judge work so far. It uses the collected YouTube evidence as instructed, checks each card's claims against its signals, caught a wrong claim in one card, and advanced three in-focus cards that clear the bar. The two pages I spot-checked (Tom's Coffee Corner and iFixit) say what the reasons claim. The main fix is scoring consistency: identical demand gets a 2 on one card and a 3 on another, and competitors are called strong from pages the judge never opened. Count-based demand anchors and a rule to open a competitor before scoring it low would fix most of this, and the structured-output parse failures still need a fix.",
   "keep": [
     "Verifying YouTube signals against collectedEvidence text with the video ID, date and the specific symptom, without refetching the watch pages.",

@@ -92,7 +92,7 @@
       "suggestion": "Keep the 'Re-score if X' endings and the per-signal claim checks."
     }
   ],
-  "addressedBy": null,
+  "addressedBy": "idea-judge-2026-12-04T11-06-33-642Z",
   "summary": "The judge's evidence work is careful. Every URL I spot-checked says what it claims: OzBargain node/959258 has all four steam-fault comments as described, node/972664 has phoir, wombok2, 1cent2much and linx8 as quoted, and Breville article ka0QU000002WDFVYA4 really shows 'unavailable'. The main weakness is in how the evidence becomes decisions. Two of the three advances rest on a single Australian source for a US card, and one advance scored demandEvidence 4 from threads the judge never opened. The single most important fix is to enforce the 'only opened signals count' and market-mismatch rules before advancing, not just mention them in the reason.",
   "keep": [
     "Naming each opened signal by URL and date, and refusing to count signals that were captcha'd, 403'd or never opened (YouTube, Home-Barista).",

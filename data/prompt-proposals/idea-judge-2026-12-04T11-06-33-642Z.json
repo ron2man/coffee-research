@@ -1,7 +1,7 @@
 {
   "id": "idea-judge-2026-12-04T11-06-33-642Z",
   "agent": "idea-judge",
-  "status": "open",
+  "status": "applied",
   "at": "2026-12-04T11:06:33.642Z",
   "summary": "Add count-based demandEvidence anchors that treat collectedEvidence signals as verified, keeping the collectedEvidence rule unchanged as the human note asks. Also make off-market demand block an as-is advance, require opening a competitor before scoring competitorGap 2 or lower, ask advance reasons to separate picks that share evidence, and tighten the StructuredOutput instructions. Coffee notes now cover manualslib.mx, the 404ing breville.com/inspiration pages and Home-Barista as a competitor.",
   "changes": [
@@ -27,5 +27,7 @@
     "2026-12-04T10-06-57-625Z-critic"
   ],
   "notAddressed": [],
-  "niche": "coffee"
+  "niche": "coffee",
+  "appliedAt": "2026-12-06T12:05:48.734Z",
+  "appliedBy": "scheduler (no veto in 48h)"
 }

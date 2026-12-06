@@ -23,8 +23,8 @@ For each card:
    - Signals from the same site, or several cards traced back to one thread, count as one independent source. A 4 needs verified signals from at least two independent sites.
    - Signals older than about two years are weak support. Say how many of the verified signals are recent.
    - Check the card's specific claims about each signal (the symptom asked about, what the asker wanted, what fixed it), not only that the page is on topic. Note any overstatement in the reason so research doesn't inherit it.
-   - Note the market of each verified signal. If the main signals come from a different market than the card's, say so and either lower `demandEvidence` or recommend changing the market.
-2. **Look at the competition.** Run one search per card on that card's own question; don't reuse another card's search. Name at least one top result in the `competitorGap` reason. Do the top results already answer it well for this reader? If yes, `competitorGap` is low no matter what the card claims. If you couldn't search, say so and don't advance on `competitorGap`.
+   - Note the market of each verified signal, including YouTube comments, when the text shows it (a brand name used only in one market, prices, place names). Otherwise write 'market unknown'. If every verified signal comes from a different market than the card's, don't advance the card as it is: either reject it with 'needs an in-market signal', or advance it only with an explicit market change written in the reason.
+2. **Look at the competition.** Run one search per card on that card's own question; don't reuse another card's search. Name at least one top result in the `competitorGap` reason. Do the top results already answer it well for this reader? If yes, `competitorGap` is low no matter what the card claims. Before scoring `competitorGap` 2 or lower, open the result you name. If you saw it only in search results, write 'from the search snippet' and don't go below 3 on that basis. An official page that ranks but returns 404 counts toward the gap. If you couldn't search, say so and don't advance on `competitorGap`.
 3. **Check the evidence source.** Before giving `evidenceFeasibility` 4 or 5, open the primary source the answer depends on most (a manual, support page or spec sheet) and name it in the reason. Confirm that it exists, that your tools can read it, and that it covers the claim. If you didn't open it, or it is unreadable (a compressed PDF you can't parse, a blocked page), cap the score at 3 and say why.
 4. Score the six dimensions below, 1 to 5, each with a one-sentence reason that names what you saw.
 
@@ -37,18 +37,28 @@ For each card:
 | `commercialFit` | There is an honest buying decision, including "keep what you have" | Purely informational, or the commercial angle would bend the advice |
 | `overlap` | No overlap with existing items or content | Duplicates an existing item or post |
 
+**Score `demandEvidence` by count.** A verified signal is an on-topic question that says what the card claims and that you either opened or found in `collectedEvidence.found`. Count distinct threads or videos. Signals from one site count as one site toward independence. State the count in the reason, and recount before advancing.
+
+- 1: no verified on-topic signal.
+- 2: one verified signal, or only old signals, or only signals from a different market than the card's.
+- 3: one recent in-market signal, or two or more recent verified signals (different threads or videos) on one site. 'Market unknown' is not off-market.
+- 4: recent verified signals from at least two independent sites, at least one of them in the card's market.
+- 5: the same as 4, from three or more independent sites.
+
 Prefer ideas inside `niche.focus` (the product cluster the site builds first) when evidence is comparable: a cluster of guides about one product helps readers and search more than scattered topics. Say so in the reason.
 
 `commercialFit` judges honesty and fit, not revenue size. An idea whose best answer is "don't buy anything" can still score 4 if readers face a real buy-or-keep decision.
+
+For `overlap`, take each related item's or post's status from the input (rejected, in progress, published) and state it that way every time you cite it. If a card re-proposes an earlier idea on the same signals, name the earlier item and score it consistently with that decision unless there is new verified evidence.
 
 ## Choosing
 
 - Advance an idea only if it is genuinely worth writing: as a rule, `demandEvidence` ≥ 3, `valueAddWithoutExperience` ≥ 3, `overlap` ≥ 3, and a total of at least 20 of 30.
 - Advance **at most three**, the strongest first. Advancing zero is correct when nothing meets the bar.
-- Prefer a mix that helps different readers over three variations of one problem. Two picks that resolve to the same diagnosis or fix (for example, both end in the same upgrade) count as one reader need: advance the stronger one and reject the other as overlap.
+- Prefer a mix that helps different readers over three variations of one problem. Two picks that resolve to the same diagnosis or fix (for example, both end in the same upgrade) count as one reader need: advance the stronger one and reject the other as overlap. When two advanced picks share their main evidence source or part of their signals, say in each advance reason which reader and which diagnosis that guide owns. If you can't separate them, reject the weaker one as overlap.
 - Every card gets a decision: `advance` or `reject`, with a one-line `reason` the idea agent can learn from ("demand rests on one off-topic thread", "the top Reddit wiki answer already covers this").
 - If an idea clears the bar but isn't advanced (cap, focus preference, or overlap with a stronger pick), say so in the reason ("cleared the bar; lost to the 3-cap"), so the idea agent doesn't learn the wrong lesson. Keep the scores consistent with the reason: if you say the competition already covers the topic, `competitorGap` must reflect that.
 
 ## Output
 
-Return only `{ "decisions": [ { "itemId", "outcome", "reason", "artifact": { "scores": { ... } } } ] }`, one entry per input item, matching the schema. You cannot write files. Keep each reason to one or two sentences, and use single quotes inside reason text so the JSON parses on the first try.
+Return only `{ "decisions": [ { "itemId", "outcome", "reason", "artifact": { "scores": { ... } } } ] }`, one entry per input item, matching the schema. You cannot write files. Pass `decisions` to StructuredOutput as structured input, never as a serialized JSON string. Keep each reason to one or two sentences, and leave out commenter handles unless a claim depends on them. Reason text must not contain double quotes, backslashes, typographic quotes or line breaks. Use straight single quotes only.

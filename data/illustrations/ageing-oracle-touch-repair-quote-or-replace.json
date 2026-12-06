@@ -1,0 +1,8 @@
+{
+  "drawing": {
+    "id": "machine-tripping-plug",
+    "alt": "Line drawing of a generic espresso machine with a cup under the group head, its power cord running to a wall plug, and a spark at the plug in red.",
+    "caption": "A machine that trips the power has no fix in the manual, so it's the one to retire.",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 180\" width=\"240\" height=\"180\" fill=\"none\" stroke=\"#111\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n<rect x=\"24\" y=\"24\" width=\"116\" height=\"130\" rx=\"8\"/>\n<circle cx=\"82\" cy=\"42\" r=\"8\"/>\n<path d=\"M58 64h48v12a6 6 0 0 1-6 6h-36a6 6 0 0 1-6-6z\"/>\n<path d=\"M66 112h32v10a8 8 0 0 1-8 8h-16a8 8 0 0 1-8-8z\"/>\n<path d=\"M40 138h84\"/>\n<path d=\"M140 130c22 0 22 18 44 18\"/>\n<rect x=\"184\" y=\"138\" width=\"22\" height=\"20\" rx=\"3\"/>\n<path d=\"M206 143h8M206 153h8\"/>\n<path d=\"M220 124v44\"/>\n<path d=\"M204 84l-14 22h14l-10 22\" stroke=\"#d92b22\"/>\n</svg>"
+  }
+}

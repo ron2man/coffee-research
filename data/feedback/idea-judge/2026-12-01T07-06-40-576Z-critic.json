@@ -81,7 +81,7 @@
       "suggestion": "Keep this behavior. Close the earlier major finding on advancing with off-market signals."
     }
   ],
-  "addressedBy": null,
+  "addressedBy": "idea-judge-2026-12-04T11-06-33-642Z",
   "summary": "The judge was right to reject all five cards, and its evidence work holds up. OzBargain node/518494 and lemmy.world/post/27432770 say exactly what the reasons claim, including the 2020 and 2021 dates and that the Lemmy thread is about something else. Two problems remain. The idea agent keeps sending cards whose demand rests on YouTube comments, and the judge keeps spending fetches confirming that those comments don't render. The judge also still scores cards with zero verified signals as 2 and still fails JSON parsing on its first try. The most important fix is a hard rule: an unreadable source counts as zero, and zero verified signals scores 1.",
   "keep": [
     "Naming every opened signal by URL and date, and checking the card's specific claims. OzBargain 518494 matched exactly, including the press-until-solid fix and susielion's 2021 follow-up.",

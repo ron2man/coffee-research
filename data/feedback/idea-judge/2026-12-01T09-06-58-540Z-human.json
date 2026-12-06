@@ -12,5 +12,5 @@
       "suggestion": "Keep the collectedEvidence input and its rule that a signal in collectedEvidence.found counts as opened (added in 6f44bf0). The critic findings of 2026-11-30 and 2026-12-01 about unreadable YouTube comments predate it; a proposal must not reintroduce 'an unreadable signal counts as zero' for signals the collector read. Count-based demandEvidence anchors are welcome if they count collected signals as verified."
     }
   ],
-  "addressedBy": null
+  "addressedBy": "idea-judge-2026-12-04T11-06-33-642Z"
 }
