@@ -2,7 +2,7 @@
 // pull request that a human merges. When the file reaches main, the next tick marks the item
 // `published`.
 import { spawnSync } from 'node:child_process';
-import { existsSync, readdirSync } from 'node:fs';
+import { existsSync, readdirSync, readFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { transition } from '../state/machine.mjs';
 import { categoryIds, defaultNicheId, loadNiche } from '../state/niche.mjs';
@@ -13,6 +13,7 @@ import { loadItems, readJson, saveItem, writeJsonAtomic } from '../state/store.m
 import { runChecks } from '../feedback/checks.mjs';
 import { githubUrl, pushFilesToBranch } from '../scheduler/git.mjs';
 import { illustrationFor } from '../scheduler/assist.mjs';
+import { ILLUSTRATIONS_DIR } from '../state/illustrations.mjs';
 import { agentsDir } from '../agents/registry.mjs';
 
 export const PUBLISHED_DIR = 'content/published';
@@ -101,6 +102,14 @@ export function requestPublish(root, itemId, { by = 'human', now = new Date(), p
     [`${PUBLISHED_DIR}/${draft.slug}.md`]: publishedMarkdown(draft, { publishedAt: date, category: card?.category ?? null, illustration: drawing?.id ?? null }),
     [`${PUBLISHED_DIR}/${draft.slug}.claims.json`]: `${JSON.stringify({ slug: draft.slug, itemId, claims: draft.claims ?? [] }, null, 2)}\n`,
   };
+  // The branch carries the guide's drawing too. The illustrator draws it in the same tick that
+  // opens this PR, and that tick's commit reaches main only after the branch is cut, so without
+  // this the PR's checks run against a main that doesn't have the drawing yet and stay red. When
+  // main already has the same files they add nothing to the PR's diff.
+  for (const ext of ['svg', 'json']) {
+    const path = `${ILLUSTRATIONS_DIR}/${drawing?.id}.${ext}`;
+    if (drawing?.id && existsSync(join(root, path))) files[path] = readFileSync(join(root, path), 'utf8');
+  }
   const branch = `publish/${draft.slug}`;
   const title = `Publish: ${draft.slug}`;
   const sha = push(root, files, branch, `${title}\n\nApproved by ${by} from the dashboard. Item ${itemId}.`);

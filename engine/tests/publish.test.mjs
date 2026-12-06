@@ -103,6 +103,22 @@ test('approve opens a branch with the post on top of main; the item turns publis
   assert.ok(pushFilesToBranch);
 });
 
+test('a drawing made in the same tick, not yet on main, goes out on the publishing branch', (t) => {
+  const { root, git, remoteGit } = repo(t, { drawn: false });
+  // The illustrator drew it this tick: the files exist here but the tick hasn't committed them.
+  mkdirSync(join(root, 'content/illustrations'), { recursive: true });
+  writeFileSync(join(root, 'content/illustrations/post-a-art.svg'), drawingSvg());
+  writeJsonAtomic(join(root, 'content/illustrations/post-a-art.json'), { alt: 'Line drawing of a filter basket.', caption: 'The basket decides.' });
+  writeJsonAtomic(join(root, 'data/illustrations/post-a.json'), { drawing: { id: 'post-a-art', alt: 'Line drawing of a filter basket.', caption: 'The basket decides.', svg: drawingSvg() } });
+  const item = loadItems(root).items[0];
+  saveItem(root, { ...item, artifacts: { ...item.artifacts, illustrator: 'data/illustrations/post-a.json' } });
+  assert.equal(git('ls-tree', '--name-only', 'origin/main', 'content/illustrations/'), '', 'main does not have the drawing yet');
+  requestPublish(root, 'post-a', { openPr: () => null });
+  assert.deepEqual(remoteGit('show', '--name-only', '--format=', 'publish/post-a').split('\n').sort(),
+    ['content/illustrations/post-a-art.json', 'content/illustrations/post-a-art.svg', 'content/published/post-a.claims.json', 'content/published/post-a.md']);
+  assert.equal(remoteGit('show', 'publish/post-a:content/illustrations/post-a-art.svg'), drawingSvg().trim());
+});
+
 test('a queued approval is turned into a pull request by the next tick that can push', (t) => {
   const { root, remoteGit } = repo(t);
   queuePublish(root, 'post-a', { by: 'assistant' });
