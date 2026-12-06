@@ -182,7 +182,7 @@ test('a red publishing PR gets its branch updated from main, at most every few h
   const gh = (_r, args) => {
     if (args[0] === 'auth') return { ok: true, out: '' };
     if (args[1] === 'view') return { ok: true, out: JSON.stringify(pr) };
-    if (args[1] === 'update-branch') { updates.push(args[2]); return { ok: true, out: '' }; }
+    if (args[0] === 'api' && args[3]?.endsWith('/update-branch')) { updates.push(args[3].split('/').at(-2)); return { ok: true, out: '' }; }
     if (args[1] === 'merge') { merges.push(args[2]); return { ok: true, out: '' }; }
     return { ok: false, out: '', err: '' };
   };
@@ -204,6 +204,25 @@ test('a red publishing PR gets its branch updated from main, at most every few h
   run('2026-12-03T01:00:00Z');
   assert.deepEqual(updates, ['7'], 'not when green');
   assert.deepEqual(merges, ['7'], 'green after the refresh: merges after the veto window as before');
+});
+
+test('a failed branch refresh says why, so the tick commit shows it', async (t) => {
+  const { autoPullRequests } = await import('../publish/autopr.mjs');
+  const { root } = repo(t);
+  requestPublish(root, 'post-a', { openPr: () => null });
+  const pr = { number: 7, url: 'https://github.com/o/r/pull/7', state: 'OPEN', labels: [], createdAt: '2026-12-02T00:00:00Z', statusCheckRollup: [{ conclusion: 'FAILURE' }] };
+  const calls = [];
+  const gh = (_r, args) => {
+    calls.push(args);
+    if (args[0] === 'auth') return { ok: true, out: '' };
+    if (args[1] === 'view') return { ok: true, out: JSON.stringify(pr) };
+    if (args[0] === 'api') return { ok: false, out: '', err: 'gh: Merge conflict (HTTP 422)\nmore detail' };
+    return { ok: false, out: '', err: '' };
+  };
+  const result = autoPullRequests(root, loadItems(root).items, { gh, policy: { autoMerge: true, vetoHours: 24 }, now: new Date('2026-12-02T08:00:00Z') });
+  assert.deepEqual(calls.find((a) => a[0] === 'api'), ['api', '-X', 'PUT', 'repos/{owner}/{repo}/pulls/7/update-branch']);
+  assert.deepEqual(result.events, ["could not update post-a's branch from main: gh: Merge conflict (HTTP 422)"]);
+  assert.equal(JSON.parse(readFileSync(join(root, 'data/publish/post-a.json'), 'utf8')).branchRefreshedAt, '2026-12-02T08:00:00.000Z', 'still waits REFRESH_HOURS before the next try');
 });
 
 test('operator PRs merge after the veto window with green checks, never when held or touching the site', async () => {
