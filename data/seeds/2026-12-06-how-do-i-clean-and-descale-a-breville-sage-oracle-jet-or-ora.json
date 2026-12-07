@@ -4,8 +4,8 @@
   "note": "Weekly review 2026-12-06: Search Console shows generic queries ('how to descale a sage coffee machine' pos 59, 'sage coffee machine cleaning' pos 62, 'breville clean me light stays on after cleaning' pos 7) landing on the Barista Express/Pro routine, which covers only those two models. Oracle Jet and Dual Boiler are in focus and have no cleaning guide. Needs owner demand from two independent sites like any card.",
   "by": "claude (weekly review)",
   "at": "2026-12-06T06:37:10.181Z",
-  "status": "open",
-  "considered": 2,
+  "status": "no-demand",
+  "considered": 3,
   "itemIds": [],
   "attempts": [
     {
@@ -17,6 +17,11 @@
       "at": "2026-12-07T07:07:49.742Z",
       "cards": [],
       "why": "No card this run. I couldn't find two dated Oracle Jet or new Oracle Dual Boiler (BES995) owners asking about cleaning, descaling or a stuck alert. What I searched: 'Oracle Jet descale alert won't clear', 'Sage Oracle Jet clean me alert after cleaning still showing', 'Oracle Jet descale/clean me' on coffeesnobs, ozbargain, ifixit and mumsnet, and 'Oracle Jet owner forum' on coffeesnobs, coffeegeek and whirlpool. The cleaning threads I found are for older models: a CoffeeSnobs Oracle BES980 owners thread (page 10), a CoffeeSnobs thread on the older BES920 Dual Boiler descale message being stuck, and an OzBargain BES980 deal thread. On Home-Barista there is an Oracle post-descale temperature thread for the older Oracle, but Home-Barista returns 403. Coffee Forums UK threads exist ('Sage Oracle - when to descale?', 'Where is the water during CLEAN ME mode?', 'Clean me light flashing on the Impress'), but that site can't be read from here and they are mostly older models too. I opened two OzBargain Oracle Jet deal threads (node 948226, Feb 2026; node 939248, Dec 2025). Neither has a Jet owner with a cleaning or descale problem; the only Jet owner complaint is about barista guidance with single cups. Demand hints that aren't counting signals: autocomplete in both markets ('how to descale breville oracle jet', 'breville oracle jet cleaning instructions', 'how to clean sage oracle jet', 'how often to descale breville dual boiler', 'how to clean sage dual boiler'), plus Breville's own Jet and Dual Boiler cleaning videos, whose comments returned 403. The phrasing demand looks real, so this is more 'couldn't reach where they ask' (Reddit, Home-Barista, Coffee Forums UK) than 'nobody asks'. Next run: look for Jet or BES995 posts in demandSignals.web from r/BrevilleCoffee or r/espresso about clean/descale alerts."
+    },
+    {
+      "at": "2026-12-07T14:10:09.049Z",
+      "cards": [],
+      "why": "No card yet. I couldn't find any readable owner post about cleaning or descaling an Oracle Jet or the new Oracle Dual Boiler. Searches I ran: 'Oracle Jet descale alert won't clear', 'Oracle Jet clean me alert cleaning tablet backflush', 'Oracle Jet descale OR clean me OR cleaning problem' (limited to OzBargain, iFixit, CoffeeSnobs, Mumsnet, CoffeeGeek and coffeeforums.com), 'Breville Oracle Dual Boiler BES995 owners problem descale OR clean OR steam', and iFixit for BES985. What turned up: Breville/Sage manuals and support articles (not demand), retailer and blog maintenance guides (mycoffeemachine.co.uk, barista-and-espresso.com, ventoricoffee.com, orcoffee.com), a JustAnswer page (returns 403, not counted), and CoffeeSnobs threads on the older Oracle BES980/Touch descale prompt (older than 24 months, wrong model). Search Console and autocomplete in demandSignals show people search this ('how to descale breville oracle jet', 'breville oracle jet cleaning instructions', 'how to clean sage dual boiler'). Those show how people phrase it, not owners describing a problem, so they don't count. demandSignals had no Reddit thread on this. The two cleaning videos (Breville USA Oracle Jet, Breville AU Oracle Dual Boiler) returned HTTP 403 for comments. Couldn't reach: Reddit, Home-Barista (403), Coffee Forums UK (JS wall). The coffeetime.freeflarum Oracle Jet thread didn't load. Suggest rerunning when demandSignals includes Reddit threads on Oracle Jet cleaning or descaling."
     }
   ]
 }
