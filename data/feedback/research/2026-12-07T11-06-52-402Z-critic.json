@@ -1,0 +1,97 @@
+{
+  "id": "2026-12-07T11-06-52-402Z-critic",
+  "agent": "research",
+  "source": "critic",
+  "at": "2026-12-07T11:06:52.402Z",
+  "itemIds": [
+    "oracle-aftermarket-shower-screen-portafilter-fit",
+    "ageing-oracle-touch-repair-quote-or-replace"
+  ],
+  "findings": [
+    {
+      "severity": "major",
+      "itemIds": [
+        "oracle-aftermarket-shower-screen-portafilter-fit"
+      ],
+      "problem": "The first attempt at the shower-screen item produced nothing. The agent called StructuredOutput five times and none of the calls could be parsed as JSON. These payloads were 17–39 KB, well below the ~80–117 KB failures in the last review, so the cause is probably not size alone. Card files embed a fenced json block inside a JSON string, which makes escaping fragile (nested quotes, backslashes, newlines). The rerun succeeded, but a whole run of research was lost.",
+      "evidence": "recentRuns 2026-12-05T03:16: status 'failed', error 'error_max_structured_output_retries'; five StructuredOutput failures 'could not be parsed as JSON. You sent (first 200 of 39214 / 20535 / 17807 / 20793 / 17755 bytes)'.",
+      "suggestion": "Before returning, keep card content simple to escape. Use straight single quotes inside statements and locators instead of typographic or double quotes, avoid literal backslashes, and escape every double quote and newline in `content`. After one parse failure, don't resend the same text with small trims. Cut it down to the claims this decision needs and return again."
+    },
+    {
+      "severity": "major",
+      "itemIds": [
+        "oracle-aftermarket-shower-screen-portafilter-fit"
+      ],
+      "problem": "The agent kept fetching pesado585.com after it returned 429. Across the failed run and the rerun it fetched the same two Pesado product URLs and the bundles page seven times, and tried other Shopify retailers that also rate-limited. That is 9 of the 20 fetches in the failed run, budget that could have gone to a readable source, such as the Pesado video description behind the idea or a retailer that lists the Jet kit.",
+      "evidence": "recentRuns 03:16 failed list: pesado585.com/products/high-diffusion-espresso-shower-screen-breville twice, .../breville-oracle-jet-58mm-extraction-bundle... twice, collections/bundles; 04:10 run: the same URLs again, all 'HTTP 429 Too Many Requests. Retry-After: 60'.",
+      "suggestion": "After a 429 from a domain, stop fetching that domain for the rest of the run. Record the URL once as `Not read: HTTP 429` and move to a different source for the same fact. If the fact stays open, list it in `unknowns` with the exact URL to re-fetch."
+    },
+    {
+      "severity": "minor",
+      "itemIds": [
+        "oracle-aftermarket-shower-screen-portafilter-fit",
+        "ageing-oracle-touch-repair-quote-or-replace"
+      ],
+      "problem": "The staging domain stayed on the card. Both runs re-emitted the full Oracle Jet card and kept source sage-uk-bes985 at prod-next.sageappliances.com, and the first run asked a human to fix it. Yet the failed run had already opened the canonical page https://www.sageappliances.com/en-gb/product/BES985 and confirmed it is the plain product page. The rule to 'copy unchanged claims verbatim' is overriding the canonical-URL rule.",
+      "evidence": "breville-oracle-jet.md sources: {\"id\": \"sage-uk-bes985\", \"url\": \"https://prod-next.sageappliances.com/en-gb/product/bes985\"}; unknowns: 'A human should re-source it to https://www.sageappliances.com/en-gb/product/bes985'; 03:16 fetch note: '**Plain product page:** Yes.'",
+      "suggestion": "When the agent has opened the canonical page this run and it carries the same text, update the source URL and accessedAt on the card it is already rewriting. Leave the claim statements unchanged."
+    },
+    {
+      "severity": "minor",
+      "itemIds": [
+        "ageing-oracle-touch-repair-quote-or-replace"
+      ],
+      "problem": "claimIds is still padded. The repair-or-replace item hands the writer 30 claims, including Auto MilQ texture levels, PID triple heating, the auto grind/dose/tamp specs on both new Oracles, and an OzBargain workflow opinion about the original Oracle. None of these bears on repairing versus replacing. The earlier critic raised this pattern and it hasn't been addressed.",
+      "evidence": "claimIds includes 'breville-oracle-jet/auto-milq', 'breville-oracle-dual-boiler/pid-triple-heating', 'breville-oracle-dual-boiler/auto-grind-dose-tamp', 'breville-oracle-jet/thermojet-not-boiler'.",
+      "suggestion": "List only the claims the writer needs for this decision. For a replacement option, one or two claims for the key difference are enough (here, simultaneous brew and steam)."
+    },
+    {
+      "severity": "minor",
+      "itemIds": [
+        "ageing-oracle-touch-repair-quote-or-replace"
+      ],
+      "problem": "A source is recorded under a URL that wasn't the one fetched. The Coffee Blog review was read at /sage-oracle-touch-bean-to-cup-espresso-machine/ but stored as /sage-oracle-review/ because search results gave that path. The agent did disclose this in unknowns. /sage-oracle-review/ does load the same review (checked), so nothing is misdescribed, but the rule is to record the URL that was opened or confirmed canonical.",
+      "evidence": "unknowns: 'The coffeeblog.co.uk review was fetched at /sage-oracle-touch-bean-to-cup-espresso-machine/ and is recorded under /sage-oracle-review/ … the canonical URL wasn't confirmed directly.' WebFetch of https://coffeeblog.co.uk/sage-oracle-review/ returned the full Jet vs Dual Boiler review.",
+      "suggestion": "Record the URL actually fetched. Switch to another URL only after fetching it, or after reading a canonical link or redirect."
+    },
+    {
+      "severity": "minor",
+      "itemIds": [
+        "ageing-oracle-touch-repair-quote-or-replace"
+      ],
+      "problem": "One competitor slot went to an owner-review aggregator (ProductReview AU), which doesn't answer the reader's question. No US or UK editorial 'repair or replace' page was found. The searches never tried CoffeeGeek forums or UK retailer and support pages, which the niche guidance names as places owners can be reached. Owner repair evidence ends up mostly AU.",
+      "evidence": "competitors[2] url productreview.com.au/listings/breville-the-oracle-touch-bes990bss…; searches list has no CoffeeGeek or Whole Latte Love queries; unknowns: 'No editorial page answering repair or replace an Oracle Touch was found.'",
+      "suggestion": "Count review aggregators and forums as owner evidence, not competitors. If fewer than three editorial or retailer pages answer the question, list fewer competitors. Before falling back to AU sources, try the niche's named US and UK owner sources."
+    },
+    {
+      "severity": "minor",
+      "itemIds": [
+        "ageing-oracle-touch-repair-quote-or-replace"
+      ],
+      "problem": "Close the open-feedback concern about CoffeeGeek-style promotion of source type for this batch. Coffee Blog is typed `professional-test`, and the check confirms that is right: the page reports measured noise, heat-up time, steam dryness and a timed two-drink workflow on the Jet. The locator names the timing test.",
+      "evidence": "WebFetch of coffeeblog.co.uk/sage-oracle-review/: 'Timed workflow: two milk drinks in 4 minutes 32 seconds on the Jet'; claim locator 'Hands-on review (milk drink timing on the Jet, auto dial-in shots)'.",
+      "suggestion": "No change needed. This is the correct pattern: name the measured test in the locator."
+    }
+  ],
+  "addressedBy": null,
+  "summary": "A strong batch. Claims rest on US and GB manual pages with page locators, gaps and partial reads are named honestly, and the three sources I spot-checked say exactly what the outputs claim. Those were Coffee Nerd UK on the Jet screw size, fixmycoffeemachine's 'In most cases, absolutely' with its repair percentages, and Coffee Blog's Jet/Dual Boiler review. The main fix is reliability. One run failed on five unparseable StructuredOutput calls of only 17–39 KB, and both Pesado runs spent fetches hammering a site that kept returning 429, so the agent needs rules for JSON-safe output and for backing off a rate-limited domain.",
+  "keep": [
+    "Manual claims read in both the US and GB booklets, with page numbers and notes on edition differences (the diffuser-plate row only in US E26, the descale line only in GB 2021).",
+    "'Absence in the manual' claims (no row for power tripping or buzzing) that tell the writer which faults have no owner fix.",
+    "Unknown claims carrying explicit 'don't say X' notes, e.g. tamp-height direction ('Don't state a direction for more headroom') and BES995 fit for the MV-HD ('Don't assume the older Oracle fit list carries over').",
+    "Owner reports quoted verbatim, with name and date, labelled AU and AUD, and fenced off as anecdotes rather than prices.",
+    "Interested parties flagged (the repairer 'has an interest in the answer'; Pesado's guide is 'A seller's guide').",
+    "Unread pages recorded with the exact 'Not read: HTTP 429 on <date>' locator and kept `unknown`, with snippet-only leads confined to notes.",
+    "Unconfirmed SKUs dropped and reported in unknowns instead of guessed.",
+    "Free checks before paying for a repair (water type, descale, the 60-minute restart): this is the keep-what-you-have path."
+  ],
+  "promptChanges": [
+    "Add to Budget: \"After a 429 or 403 from a domain, don't fetch that domain again in this run. Record it once with `Not read: HTTP <code>` and find the fact elsewhere.\"",
+    "Add to Card changes: \"Card content is a JSON string holding a fenced json block, so escape every double quote, backslash and newline. Prefer single quotes inside statements and locators. If StructuredOutput rejects your JSON, shorten the output to the claims this decision needs before you retry; don't resend near-identical text.\"",
+    "Add to Card changes: \"When you rewrite a card and have opened the canonical page for one of its sources this run, replace a staging, hosting or redirect URL with the canonical one and update accessedAt. Don't change claim wording.\"",
+    "In Research note → claimIds: \"List only claims the writer needs for this decision. For replacement options, include just the claim that captures the key difference.\"",
+    "In Research rules: \"Record a source under the URL you actually fetched. Use another URL only if you fetched it or saw a canonical link or redirect pointing to it.\"",
+    "In Research note → competitors: \"Owner-review aggregators and forum threads are owner evidence, not competitors. If fewer than three editorial or retailer pages answer the question, list fewer.\"",
+    "[niche] In 'Sites that don't load': \"pesado585.com and several AU Shopify retailers (thegoldenbrewing.com.au, centralcoastcoffee.com.au) return 429; coffeeparts.com.au and clivecoffee.com return 403. For Pesado fit, use Coffee Nerd (AU/UK) pages, which load, and Pesado's YouTube video descriptions.\""
+  ]
+}
