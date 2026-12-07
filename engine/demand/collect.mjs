@@ -42,12 +42,17 @@ export function demandQueries(niche, { cards, seeds = [] }) {
   for (let i = 0; perProduct.some((list) => i < list.length); i += 1) {
     for (const list of perProduct) if (i < list.length) queries.push(list[i]);
   }
+  const seedQueries = [];
   for (const seed of seeds) {
     const text = seed.text.split(/[?.!(]/)[0].trim();
-    if (isAscii(text)) queries.push({ market: niche.markets[0].id, q: text.split(/\s+/).slice(0, 8).join(' ').toLowerCase(), source: `seed:${seed.id}` });
+    if (isAscii(text)) seedQueries.push({ market: niche.markets[0].id, q: text.split(/\s+/).slice(0, 8).join(' ').toLowerCase(), source: `seed:${seed.id}` });
   }
+  // Seeds are kept inside the cap (focus queries make room): a cut seed query left the seed without
+  // demand data, and reusableDemand never matched, so every run collected again.
   const seen = new Set();
-  return queries.filter((x) => !seen.has(`${x.market}:${x.q}`) && seen.add(`${x.market}:${x.q}`)).slice(0, max);
+  const unique = (x) => !seen.has(`${x.market}:${x.q}`) && seen.add(`${x.market}:${x.q}`);
+  const keptSeeds = seedQueries.filter(unique).slice(0, max);
+  return [...queries.filter(unique).slice(0, max - keptSeeds.length), ...keptSeeds];
 }
 
 /**

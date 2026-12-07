@@ -3,7 +3,7 @@ import assert from 'node:assert/strict';
 import { mkdtempSync, mkdirSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
-import { collectDemand, demandQueries, demandUsage, rotate } from '../demand/collect.mjs';
+import { collectDemand, demandQueries, demandUsage, reusableDemand, rotate } from '../demand/collect.mjs';
 
 const niche = {
   markets: [{ id: 'US' }, { id: 'GB' }],
@@ -50,6 +50,19 @@ test('a capped query list still covers every focus product and every market', ()
   const q = demandQueries(two, { cards });
   assert.deepEqual(new Set(q.map((x) => x.source)).size, 2, 'both products');
   assert.deepEqual(new Set(q.map((x) => x.market)).size, 2, 'both markets');
+});
+
+test('a full cap still keeps every English seed, so today\'s collection can be reused', () => {
+  const full = { ...niche, demand: { ...niche.demand, querySuffixes: ['', ' problems', ' tips'], maxQueries: 4 } };
+  const seeds = [{ id: 's1', text: 'Which grinder should I buy?', status: 'open' }];
+  const q = demandQueries(full, { cards, seeds });
+  assert.equal(q.length, 4);
+  assert.ok(q.some((x) => x.source === 'seed:s1'), 'the seed query survives the cap');
+  assert.ok(q.some((x) => x.source === 'focus:m'), 'focus queries keep the rest');
+  const root = mkdtempSync(join(tmpdir(), 'demand-reuse-'));
+  mkdirSync(join(root, 'data', 'demand'), { recursive: true });
+  writeFileSync(join(root, 'data', 'demand', '2026-12-07T05-06-23-222Z.json'), JSON.stringify({ date: '2026-12-07', queries: q }));
+  assert.ok(reusableDemand(root, full, { seeds, today: '2026-12-07' }), 'a later run the same day reuses it');
 });
 
 test('rotate moves through the list day by day and never repeats within a run', () => {
