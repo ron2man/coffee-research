@@ -1,0 +1,101 @@
+{
+  "id": "2026-12-07T13-07-05-897Z-critic",
+  "agent": "writer",
+  "source": "critic",
+  "at": "2026-12-07T13:07:05.897Z",
+  "itemIds": [
+    "oracle-aftermarket-shower-screen-portafilter-fit",
+    "ageing-oracle-touch-repair-quote-or-replace"
+  ],
+  "findings": [
+    {
+      "severity": "major",
+      "itemIds": [
+        "ageing-oracle-touch-repair-quote-or-replace"
+      ],
+      "problem": "The writer cites claims from four cards without opening them in that run, and the reason does not list the card files it opened. The prompt requires both.",
+      "evidence": "recentRuns: the 05:07 and 10:07 runs each show `reads: 1`, and the earlier 04:07 run shows `reads: 3`. The draft cites claim IDs from breville-oracle, breville-oracle-touch, breville-oracle-dual-boiler and breville-oracle-jet. Neither reason names a card file. The shower-screen reason says only \"the two Oracle cards, which I read first\" and gives no paths.",
+      "suggestion": "Re-open every card behind the cited claim IDs on every run, revisions included, and list the exact paths in `reason`. If a card wasn't opened in this run, drop its claims or say so."
+    },
+    {
+      "severity": "major",
+      "itemIds": [
+        "ageing-oracle-touch-repair-quote-or-replace"
+      ],
+      "problem": "The opening and Step 4 tell readers to retire a machine for any group (b) symptom (power trip, overheating at switch-on, buzzing boiler) without getting a quote. The only evidence is self-selected owner reviews, which the post itself says are 'not a fault rate', plus one forum thread where the buzzing was guessed to be an 'easy enough to replace' valve. This skips the smallest-sensible-purchase step and points readers at the offers box.",
+      "evidence": "Body: \"Retire it if the fault is in group (b)\". Also: \"These are self-selected complaints, not a fault rate. No manufacturer source ties these symptoms to a specific part. **Our judgement:** treat this group as the expensive one.\" And in (c): \"'Sounds suspiciously like' a faulty steam/solenoid valve that was easy enough to replace\".",
+      "suggestion": "When the evidence for a fault is only owner anecdotes, the rule should send the reader to a diagnosis or written quote first (for safety faults, 'stop using it and get a quote'). Retiring the machine should depend on what the quote says, not on the symptom alone. Make the opinion as strong as the evidence allows."
+    },
+    {
+      "severity": "minor",
+      "itemIds": [
+        "ageing-oracle-touch-repair-quote-or-replace"
+      ],
+      "problem": "The closing section 'Your next move' repeats the opening recommendation branch by branch. The prompt explicitly forbids this.",
+      "evidence": "'Your next move' repeats: run the free check, ask the seller, single-part repair, retire if it \"trips, overheats at switch-on, buzzes\", then Dual Boiler versus Jet. All of these were already in the first paragraph, Step 4 and the replacement section.",
+      "suggestion": "Cut the recap. End on the decision section, or close with one or two sentences that add something new (for example, what to ask the repairer for)."
+    },
+    {
+      "severity": "minor",
+      "itemIds": [
+        "ageing-oracle-touch-repair-quote-or-replace"
+      ],
+      "problem": "The title joins two clauses and names a sibling product as a bare word stuck onto a token. Both break the title and token rules. The body also uses unsupported frequency wording.",
+      "evidence": "title: \"Old {{product:breville-oracle}} or Touch failing? When a repair is worth it\" (a question plus a fragment; \"or Touch\" has no token). Body: \"Several common faults clear up with a change of water or a 60-minute rest\" (no claim supports 'common').",
+      "suggestion": "Write a single statement or question, with tokens for both products or a title that names one product. Cut frequency words that no claim supports."
+    },
+    {
+      "severity": "minor",
+      "itemIds": [
+        "oracle-aftermarket-shower-screen-portafilter-fit"
+      ],
+      "problem": "The draft has an unsupported time estimate, research housekeeping in the reader prose, and a mixed voice in the sources section.",
+      "evidence": "\"This one is free and takes two minutes.\" \"the copy I read lost its heading, so I can't quote the exact symptom\" (in the body, not the sources section). In 'How this guide was put together': \"I read the instruction manuals…\" then \"What we did not do: we did not test…\"",
+      "suggestion": "Cut time estimates that no claim supports. Keep notes on fetch or parse problems in `reason` or the sources section. Use one person (I or we) throughout the sources section."
+    },
+    {
+      "severity": "minor",
+      "itemIds": [
+        "oracle-aftermarket-shower-screen-portafilter-fit"
+      ],
+      "problem": "A claim from one manual edition becomes advice for every Jet owner. The writer also says it asked for a re-check of the other edition.",
+      "evidence": "Claim breville-oracle-jet/diffuser-plate-orientation is US-only. The body says \"The other edition's list doesn't mention it, but if you've had the screen off on a Jet, check it before anything else.\" The reason says: \"Re-checks requested: … the GB Jet manual's no-flow row.\"",
+      "suggestion": "Keep a single-edition claim scoped to that edition (\"one edition of the manual lists…\"). Don't add an imperative aimed at every owner until the other edition is confirmed."
+    },
+    {
+      "severity": "minor",
+      "itemIds": [
+        "ageing-oracle-touch-repair-quote-or-replace"
+      ],
+      "problem": "The revision reason can't be checked against a diff. The 05:07 and 10:07 outputs have the same artifact (title, seoTitle, body), yet the 10:07 reason says the title changed and two phrases were cut. Neither phrase appears in the 05:07 artifact. The 05:07 reason also quotes a sentence ('a warranty page from the manufacturer says…') that is not in its own artifact. This is probably the outputs feed showing the latest artifact for both runs, not the writer misreporting.",
+      "evidence": "The title in both outputs is \"Old {{product:breville-oracle}} or Touch failing? When a repair is worth it\". The phrase \", which is how your old Oracle worked\" is in neither body.",
+      "suggestion": "Engine, not prompt: store each run's own artifact in the outputs log so critics can check the 'list only changes you made' rule."
+    },
+    {
+      "severity": "minor",
+      "itemIds": [
+        "ageing-oracle-touch-repair-quote-or-replace"
+      ],
+      "problem": "The open check findings ('hands-on review', 'Breville's authorized servicers') are fixed and can be closed. Both drafts credit 'a published review that used both current models' and name no market brand in the body. I checked The Coffee Blog: the reviewer does use the machines hands-on, so the attribution is accurate.",
+      "evidence": "openFeedback 2026-12-06T04-07-36-118Z-check. The current body reads \"A published review that used both current models says…\" and \"the manufacturer's warranty page for your edition\".",
+      "suggestion": "Close this check feedback. No prompt change needed."
+    }
+  ],
+  "addressedBy": null,
+  "summary": "Good batch on evidence. The three sources I opened (Coffee Nerd UK, Pesado's Oracle guide, The Coffee Blog review) say what the drafts claim. Products are tokenised, markets stay out of the body, and every draft has a real keep-yours path. The main thing to fix is process honesty. The writer drafted claims from four cards while the run log shows only one file read, and its reason never lists the cards it opened. In the Oracle repair post, the retirement rule rests on weak evidence and the closing section repeats the opening.",
+  "keep": [
+    "Owner, retailer and reviewer reports are attributed with their outcome and weight (\"a retailer's statement, not the manufacturer's or Pesado's\"; \"Those replies aren't legal advice\"; \"a repairer has an interest in the answer\").",
+    "Claims flagged unknown stay out of `claims` and appear in the prose as plain unknowns (tamp-connector direction, Pesado Jet kit, MV-HD on the new Dual Boiler).",
+    "Edition differences are described by what the reader can see in their own manual (\"whose rows say to contact 'Customer Service'\"). Regional document names appear only in the sources section.",
+    "offerIds is left empty when the reader owns the machine and the purchase has no card, and the reason names the missing card (58mm naked portafilter BEA304/SEA304).",
+    "Diagnosis-first structure with a free test the reader can run (the empty-basket test, the manual's free checks) before any purchase.",
+    "Our judgement is labelled separately from manufacturer statements (\"That last rule is our judgement, not the manufacturer's\")."
+  ],
+  "promptChanges": [
+    "On every run, revisions included, open each card behind the claim IDs you cite. In `reason`, list the exact card paths you opened in this run. A claim from a card you didn't open in this run must not appear in `claims`.",
+    "When the only evidence for a fault or verdict is owner anecdotes, your rule must send the reader to a cheap diagnosis or a written quote before any replacement purchase. Base the retire/replace decision on what the quote says, not on the symptom alone.",
+    "The closing section must add something the reader hasn't read yet. If it repeats branches from the opening paragraph or 'When I'd choose differently', delete it and end on the decision section.",
+    "Keep research housekeeping (pages that failed to load, missing headings, re-check requests) out of the body. It belongs in `reason` or in the 'How this guide was put together' section.",
+    "If you asked in `reason` for another edition to be checked, keep the body sentence scoped to the edition you have. Don't add advice for every owner on top of it."
+  ]
+}

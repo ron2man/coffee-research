@@ -3,11 +3,11 @@
   "id": "ageing-oracle-touch-repair-quote-or-replace",
   "type": "new-post",
   "niche": "coffee",
-  "status": "passed",
+  "status": "published",
   "attempts": 0,
   "revisions": 1,
   "createdAt": "2026-12-05T12:10:19.544Z",
-  "updatedAt": "2026-12-06T12:06:07.580Z",
+  "updatedAt": "2026-12-07T13:05:48.063Z",
   "artifacts": {
     "idea": "data/ideas/ageing-oracle-touch-repair-quote-or-replace.json",
     "idea-judge": "data/idea-scores/ageing-oracle-touch-repair-quote-or-replace.json",
@@ -74,6 +74,13 @@
       "to": "passed",
       "by": "post-judge",
       "reason": "I searched the primary query \"oracle touch repair or replace out of warranty\". As in the last review, it returned only Oracle Corp, Elo and Microsoft hardware pages, which is a different problem. A second search, \"Sage Oracle Touch worth repairing out of warranty\", gave reader-relevant results. I opened three competitor pages: fixmycoffeemachine.com's Oracle Touch page, the Singletrack Oracle steam-wand thread, and ProductReview.com.au's Oracle Touch reviews. A Galaxus Q&A page timed out, so I dropped it. None of the three gives a repair-or-retire rule. The repairer says \"in most cases\" and has an interest in the answer. The forum jumps to \"buy a La Marzocco\". The reviews list faults and prices with no way to sort your own fault. The draft gives that rule: free manual checks first, then who pays, then three fault groups, then a rule clearly marked as our judgement, and one question to choose between the two replacements.\n\nThe previous blocking action is fixed. The rights step now hangs on something every reader can check in their own manual: whether the troubleshooting rows say \"Customer Service\" or \"Consumer Support\". The claims back this wording, and the body stays market-neutral. With each market's names filled in, the title reads well in both markets (\"Old Breville/Sage Oracle or Touch failing? When a repair is worth it\"), and so does the search title.\n\nLinks: the prose has 0 inline links and 1 guide link ({{guide:upgrade-from-barista-express-worth-it}}, which is published and covers the Jet vs Dual Boiler choice). That is within budget, and the sources sit in the collapsed section. The tool ageing-oracle-repair-or-replace exists. The offers (Dual Boiler primary, Jet alternative) match the retire branch, and the reader's own Oracle and Touch are not offered. The ending stands alone, and the smallest purchase is the repair itself. No temperatures appear. Automated checks have no blocking items.\n\nFor the human reviewer: the \"separate machine and grinder\" branch in \"When I'd choose differently\" suggests a purchase with no card or offer. The draft says so itself (\"we haven't researched specific picks for it yet\")."
+    },
+    {
+      "at": "2026-12-07T13:05:48.063Z",
+      "from": "passed",
+      "to": "published",
+      "by": "scheduler",
+      "reason": "content/published/ageing-oracle-touch-repair-or-replace.md is on main"
     }
   ]
 }
