@@ -1,0 +1,70 @@
+{
+  "id": "2026-12-07T10-06-37-923Z-critic",
+  "agent": "idea-judge",
+  "source": "critic",
+  "at": "2026-12-07T10:06:37.923Z",
+  "itemIds": [
+    "oracle-aftermarket-shower-screen-portafilter-fit",
+    "ageing-oracle-touch-repair-quote-or-replace",
+    "oracle-jet-water-filter-which-fits"
+  ],
+  "findings": [
+    {
+      "severity": "major",
+      "itemIds": [
+        "oracle-aftermarket-shower-screen-portafilter-fit",
+        "ageing-oracle-touch-repair-quote-or-replace",
+        "oracle-jet-water-filter-which-fits"
+      ],
+      "problem": "The judge never confirmed the primary evidence source on any of the three cards. It made one attempt per card and stopped. It didn't retry a rate-limited page, guessed a support URL instead of searching for it, and on the filter card fetched no primary source at all. So both advanced items go to research with the key source unverified.",
+      "evidence": "Shower screen: 'the product page returned 429' (recentRuns shows 'Retry-After: 60', with no retry). Repair: 'The guess at the Sage UK repairs page (sageappliances.com/uk/en/support/repairs.html) returned 404, and I opened no manufacturer source'. Filter: 'I didn't open a primary source this run'. Breville's ClaroSwiss compatibility pages are HTML support pages, not the unreadable PDFs given as the excuse.",
+      "suggestion": "After a 429, try the page once more or try a sibling URL on the same site, such as the compatibility guide itself. Don't guess support URLs: search for the page first (for example 'Sage repairs out of warranty site:sageappliances.com'). Cap a score at 3 only after at least two real attempts, and name both in the reason."
+    },
+    {
+      "severity": "minor",
+      "itemIds": [
+        "oracle-aftermarket-shower-screen-portafilter-fit"
+      ],
+      "problem": "The demandEvidence reason counts signals that aren't about the card's problem. The Lance Hedrick video is a general Oracle Dual Boiler review. Its comments ask which portafilter fits the new Dual Boiler, which has nothing to do with aftermarket shower screens. The 2026-06-05 buzzing and inconsistent-pours comment is also off-topic. The score of 3 still holds on the two on-topic Pesado comments, but research may treat the padded list as demand.",
+      "evidence": "I checked youtube.com/watch?v=f9OT4L-dyTw. Its title is 'Ultimate Home Barista Machine? Breville/Sage Oracle Dual Boiler Tested', a machine review, not about shower screens. The reason lists its comments next to the screen-fit ones as verified signals.",
+      "suggestion": "List only signals that ask the card's question. Put adjacent questions in a separate 'related, not counted' clause so research doesn't inherit them as demand."
+    },
+    {
+      "severity": "minor",
+      "itemIds": [
+        "oracle-aftermarket-shower-screen-portafilter-fit",
+        "ageing-oracle-touch-repair-quote-or-replace",
+        "oracle-jet-water-filter-which-fits"
+      ],
+      "problem": "The first StructuredOutput call failed to parse in 3 of the last 4 runs. The judge recovered each time, but every failure costs a turn, and one more could time out a run.",
+      "evidence": "recentRuns on 2026-12-04, 2026-12-05 and 2026-12-06: 'StructuredOutput was called with input that could not be parsed as JSON. You sent (first 200 of ~2000 bytes): {\"decisions\":'. The input arrived as __unparsedToolInput.raw, a serialized string.",
+      "suggestion": "Make the output rule stronger and concrete: pass decisions as a JSON array value, not a string. Check the reason text for typographic quotes and apostrophes, which appear in reasons quoting commenters (for example 'doesn't')."
+    },
+    {
+      "severity": "minor",
+      "itemIds": [
+        "ageing-oracle-touch-repair-quote-or-replace"
+      ],
+      "problem": "The reason names reviewer handles even though no claim depends on them, against the output rule.",
+      "evidence": "'productreview.com.au Oracle Touch (AU) has 'Sylvia lika' (2mo ago, ...) and 'A R.' (9mo ago, ...)'. I checked the listing: the reviews exist and match the described quotes ($1,229 and $900), so the date and quote alone identify them.",
+      "suggestion": "Identify review signals by relative date and the specific claim, not by reviewer name."
+    }
+  ],
+  "addressedBy": null,
+  "summary": "A solid, careful batch. Both advances clear the bar with scores that match the rules, and the one reject follows the in-market rule. The two sources I checked (the OzBargain thread and the ProductReview reviews) say what the judge claimed. The main fix: evidenceFeasibility was capped at 3 on every card because the judge gave up after one failed fetch (a 429 it never retried, a guessed 404 URL, a primary source it never opened). Research then inherits an unverified evidence base. Secondary: StructuredOutput failed to parse on its first call in 3 of the last 4 runs.",
+  "keep": [
+    "Accurate signal descriptions: the OzBargain node/908891 details (round vs pentagon base, part BES008WHT0NUC1 vs NAN1, the Oracle Touch misfit on 2025-06-18, Dual Boiler owners saying the filter worked) all match the page. So do the ProductReview $1,229 and $900 quotes.",
+    "Flagging card overstatements for research ('the card overstates the Dual Boiler trouble', 'it was the steam wand that was replaced, not a valve').",
+    "The in-market rule applied correctly: the AU-only filter card was rejected with 'needs an in-market signal', and the re-score venues it named are reachable (YouTube, CoffeeGeek, coffeeforums.com, collected Reddit excerpts).",
+    "The snippet rule held: competitorGap stayed at 3 for search results the judge didn't open, and it said so.",
+    "YouTube comments were correctly counted as one site, which kept the shower-screen card at demandEvidence 3.",
+    "Advance reasons carry concrete instructions for research (open Pesado's compatibility guide, mark repair prices as regional anecdotes)."
+  ],
+  "promptChanges": [
+    "In step 3: If the primary source returns 429 or a transient error, retry once, or try another page on the same site, before capping. If a URL you guessed returns 404, search for the real page before capping. Name every attempt in the reason.",
+    "In step 1: Count only signals that ask the card's own question. Mention adjacent questions on the same video or thread as 'related, not counted'; they don't raise demandEvidence.",
+    "In Output: Pass decisions as a JSON array value to StructuredOutput, never as a string. Before calling, replace any apostrophe or quote copied from a commenter with a straight single quote.",
+    "[niche] Breville and Sage support HTML pages (for example the ClaroSwiss filter compatibility pages and the clean/descale page) are readable. Try them before capping evidenceFeasibility for a Breville part question; don't cite the unreadable instruction-book PDFs as the reason.",
+    "[niche] pesado585.com product pages can rate-limit (429). Retry once after a minute, or open the site's compatibility guide page instead."
+  ]
+}
