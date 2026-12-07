@@ -1,0 +1,92 @@
+{
+  "id": "2026-12-07T08-06-35-826Z-critic",
+  "agent": "idea",
+  "source": "critic",
+  "at": "2026-12-07T08:06:35.826Z",
+  "itemIds": [
+    "oracle-jet-shots-fast-watery-grind-setting",
+    "oracle-jet-dual-boiler-basket-dose-auto-tamp",
+    "smart-grinder-pro-starting-setting-by-machine-and-basket",
+    "oracle-aftermarket-shower-screen-portafilter-fit",
+    "ageing-oracle-touch-repair-quote-or-replace",
+    "oracle-jet-water-filter-which-fits"
+  ],
+  "findings": [
+    {
+      "severity": "major",
+      "problem": "The runs are stuck on one product family with low evidence. Five of six cards are about the Oracle Jet, Oracle Dual Boiler or Oracle Touch. Three are 'unmeasured' with a single counting signal, and the latest run produced no cards at all. The agent keeps searching the Oracle Jet even though readable forums barely discuss it.",
+      "evidence": "recentRuns 12-07: all 11 searches are Oracle Jet, the run returned no items. 'Oracle Jet descale alert won't clear', 'coffeesnobs Oracle Jet problem' and 'Oracle Jet tamper not tamping…' recur in the 12-05, 12-06 and 12-07 runs. The unmeasured cards: oracle-jet-shots-fast-watery-grind-setting, oracle-aftermarket-shower-screen-portafilter-fit, oracle-jet-water-filter-which-fits.",
+      "suggestion": "After two runs where a product's searches find fewer than two counting signals, move the run to another product in niche.focus or to unseeded problems with broader owner bases (Bambino, Barista Express, Smart Grinder Pro, pod upgraders). Don't repeat a search query whose earlier run found nothing new.",
+      "itemIds": [
+        "oracle-jet-shots-fast-watery-grind-setting",
+        "oracle-aftermarket-shower-screen-portafilter-fit",
+        "oracle-jet-water-filter-which-fits"
+      ]
+    },
+    {
+      "severity": "major",
+      "problem": "Two cards are labelled 'qualitative' even though both signals come from YouTube comments. The niche guidance says to pair YouTube with a second site. On the Smart Grinder Pro card, the second signal is a request for different video content, not an owner describing their own dial-in problem.",
+      "evidence": "smart-grinder-pro-starting-setting-by-machine-and-basket, signal 2: 'says it would have helped to see the grind-size values… (counting, though the commenter doesn't say which machine they use)'. oracle-jet-dual-boiler-basket-dose-auto-tamp: both signals are YouTube comments, and the later shower-screen card says this one was rejected.",
+      "suggestion": "Don't count a comment that asks the creator for different content. When every counting signal comes from one site, check the demandSignals Reddit posts before labelling the card qualitative. If no other site has the question, say so and expect a low score, or drop the card.",
+      "itemIds": [
+        "smart-grinder-pro-starting-setting-by-machine-and-basket",
+        "oracle-jet-dual-boiler-basket-dose-auto-tamp"
+      ]
+    },
+    {
+      "severity": "minor",
+      "problem": "The agent passed over a usable demandSignals Reddit post only because it had no date. demandSignals often give a relative 'age' instead of a date, and the prompt lets the agent use it.",
+      "evidence": "smart-grinder-pro card: \"A Reddit post in demandSignals ('Can't pull a shot… tried 4-20 [Bambino/Smart Grinder Pro]') has no date, so I didn't count it.\"",
+      "suggestion": "If a demandSignals web result has an 'age', convert it to an approximate date and say it is approximate, as the agent already did with ProductReview's '2mo'. If there is no date or age at all, list the post as support, not just as a mention in the note.",
+      "itemIds": [
+        "smart-grinder-pro-starting-setting-by-machine-and-basket"
+      ]
+    },
+    {
+      "severity": "minor",
+      "problem": "The open deterministic-check warnings about older signals on the Oracle Touch card do no harm and can be closed. Both signals start with 'Older:', are marked support only, and the card still has two recent counting signals (Singletrack 2026-09-16 and ProductReview about 2026-10). I checked both pages: they match the notes, including FunkyDunc's £225 Sage repair and Sylvia lika's $1,229 quote.",
+      "evidence": "openFeedback 2026-12-05T12-10-19-542Z-check. Notes: 'Older: A UK Oracle Touch owner… Support only.' and 'Older: The owner of a 6-year-old Oracle BES980… Support only.'",
+      "suggestion": "Close these warnings. The check should accept old signals that start with 'Older:' when the card has two recent counting signals.",
+      "itemIds": [
+        "ageing-oracle-touch-repair-quote-or-replace"
+      ]
+    },
+    {
+      "severity": "minor",
+      "problem": "Search queries still target domains the guidance marks as unreachable, which wastes search budget.",
+      "evidence": "12-07 search: '\"Oracle Jet\" \"separate grinder\" OR \"external grinder\" reddit espresso'.",
+      "suggestion": "Don't include 'reddit', 'home-barista' or 'coffeeforums.co.uk' in queries. Use the Reddit posts in demandSignals.web instead.",
+      "itemIds": []
+    },
+    {
+      "severity": "minor",
+      "problem": "Sources that worked (productreview.com.au, the MoneySavingExpert forums, Breville regional support pages) aren't in the niche guidance, so the agent rediscovers them by chance.",
+      "evidence": "ProductReview and the MSE forum both loaded and gave real owner fault reports on ageing-oracle-touch-repair-quote-or-replace. The OzBargain thread loaded and matched the water-filter card exactly.",
+      "suggestion": "Add productreview.com.au (AU owner faults and repair quotes) and forums.moneysavingexpert.com (UK repair and consumer-rights questions) to the niche guidance as sites that load.",
+      "itemIds": [
+        "ageing-oracle-touch-repair-quote-or-replace",
+        "oracle-jet-water-filter-which-fits"
+      ]
+    }
+  ],
+  "addressedBy": null,
+  "summary": "The evidence in this batch is honest. All three sources I opened (Singletrack, OzBargain node 908891, the ProductReview Oracle Touch page) say what the cards claim, dates and attributions included. Older and support-only signals are labelled correctly, and every card has a keep-what-you-have path. The main problem is yield: the agent has narrowed onto the Oracle Jet and Oracle family, where readable owner threads are scarce. It produces three 'unmeasured' cards and two 'qualitative' cards that rest only on YouTube comments, and it reruns the same dead-end searches every run (the 12-07 run returned nothing). The fix is to rotate away from a product once its sub-area keeps coming up empty, and to stop repeating searches that already failed.",
+  "keep": [
+    "Signal notes are accurate and properly attributed. The spot-checked Singletrack, OzBargain and ProductReview pages match every claim, date and quoted figure, and the notes separate counting signals from support-only ones by name.",
+    "'Older:' labelling and one-thread-one-signal counting are applied correctly, including several commenters on one YouTube video counted as one signal.",
+    "competitorGap says which pages were opened and which were seen only as snippets or failed (403/429/503).",
+    "Every card gives an honest keep-yours path, and commercialPath stays empty when nothing needs buying.",
+    "Cards in the same run cross-reference each other and explain how their decisions differ (shower-screen vs basket/auto-tamp).",
+    "Unmeasured cards are labelled honestly instead of being inflated to qualitative."
+  ],
+  "promptChanges": [
+    "If two consecutive runs found fewer than two counting signals for a product in niche.focus, spend the next run on a different focus product or on unseeded problems, and say so in the output.",
+    "Don't repeat a search query, or a close rewording of one, that an earlier run already used without producing a card. Change the product, the symptom or the site instead.",
+    "A comment asking a creator for different content (show the settings, make a video on X) is support only, not a counting signal.",
+    "When a demandSignals web result has only a relative 'age', convert it to an approximate date and say it is approximate in the note. Don't drop the signal because it has no exact date.",
+    "A card whose counting signals all come from one video platform can't be labelled 'qualitative' unless the note says which demandSignals and other sites were checked and came up empty.",
+    "[niche] Add to the sites that load: productreview.com.au (AU owner reviews with faults and repair quotes) and forums.moneysavingexpert.com (UK out-of-warranty repair and consumer-rights questions).",
+    "[niche] Oracle Jet and Oracle Dual Boiler owners rarely post on the forums we can read. Readable evidence for these machines comes mostly from YouTube comments, OzBargain and ProductReview. Prefer focus products with broader owner bases when Oracle searches come up empty.",
+    "[niche] Don't put 'reddit' in search queries. Reddit threads only arrive through demandSignals.web."
+  ]
+}
