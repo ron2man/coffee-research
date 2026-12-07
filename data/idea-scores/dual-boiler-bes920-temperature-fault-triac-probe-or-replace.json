@@ -1,0 +1,28 @@
+{
+  "scores": {
+    "demandEvidence": {
+      "score": 2,
+      "reason": "Verified 2 recent threads on one site, both AU: CoffeeSnobs 1016406 (2025-05-31; group head at 40C, codes 11/12, triac and optoisolator already replaced, matches the note) and owners thread page267 (MitchD 2026-06-04 reads 108, then 102 and rising, with code 12; new triac board 2026-06-16; Krondorf ERR2 2026-05-11, then leaking probes and a new steam NTC). The YouTube comment (2025-04-25, Sydney) is AU and a repair report, not a question. OzBargain 865034 (2024-09) was not opened and is old and AU, so all signals are off-market for a US card."
+    },
+    "competitorGap": {
+      "score": 3,
+      "reason": "From the search snippet only: Home-Barista threads such as 'Breville BES920 (Dual Boiler) overheating' and 'Dual Boiler triac board replacement' rank for this question and seem to cover the leak-to-triac chain, but I couldn't open them (403). The forum threads I did open end without a structured diagnosis."
+    },
+    "valueAddWithoutExperience": {
+      "score": 3,
+      "reason": "A leak-first diagnosis order with error-code mapping and a repair-or-replace threshold could beat the scattered forum advice, but the fixes are mains-voltage board work that readers must test themselves, and the threads show counterexamples where the triac failed without leaks."
+    },
+    "evidenceFeasibility": {
+      "score": 2,
+      "reason": "I opened no primary source. Breville publishes no service data on the triac board, NTCs or error codes, so the answer would rest on owner reports and BrevTech, with the score capped below 4."
+    },
+    "commercialFit": {
+      "score": 3,
+      "reason": "There is an honest fix-or-replace decision with parts kits and a keep path, but the main purchases are small repair parts, and a replacement machine applies only past the threshold."
+    },
+    "overlap": {
+      "score": 4,
+      "reason": "The published ageing-oracle-touch-repair-or-replace guide covers the Oracle line's repair cost decision, not a BES920 symptom-to-part diagnosis. The listed ageing-oracle-touch-repair-quote-or-replace has no status in the input."
+    }
+  }
+}

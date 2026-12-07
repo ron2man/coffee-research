@@ -3,13 +3,14 @@
   "id": "dual-boiler-bes920-temperature-fault-triac-probe-or-replace",
   "type": "new-post",
   "niche": "coffee",
-  "status": "idea",
+  "status": "rejected",
   "attempts": 0,
   "revisions": 0,
   "createdAt": "2026-12-07T21:10:20.338Z",
-  "updatedAt": "2026-12-07T21:10:20.338Z",
+  "updatedAt": "2026-12-07T22:06:25.743Z",
   "artifacts": {
-    "idea": "data/ideas/dual-boiler-bes920-temperature-fault-triac-probe-or-replace.json"
+    "idea": "data/ideas/dual-boiler-bes920-temperature-fault-triac-probe-or-replace.json",
+    "idea-judge": "data/idea-scores/dual-boiler-bes920-temperature-fault-triac-probe-or-replace.json"
   },
   "history": [
     {
@@ -18,6 +19,13 @@
       "to": "idea",
       "by": "idea",
       "reason": "generated"
+    },
+    {
+      "at": "2026-12-07T22:06:25.743Z",
+      "from": "idea",
+      "to": "rejected",
+      "by": "idea-judge",
+      "reason": "Needs an in-market signal: every verified signal is Australian (two CoffeeSnobs threads, an OzBargain thread older than two years and a YouTube comment from a Sydney owner), and AU is not one of our markets, so there was no market to move the card to. The BES920 is also outside the focus cluster. Bring a US or UK owner's question, such as a Sage owner on YouTube, CoffeeGeek or coffeeforums.com, or a collected Reddit excerpt."
     }
   ]
 }
