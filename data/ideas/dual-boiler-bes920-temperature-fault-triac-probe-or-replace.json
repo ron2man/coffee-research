@@ -1,0 +1,46 @@
+{
+  "id": "dual-boiler-bes920-temperature-fault-triac-probe-or-replace",
+  "question": "My Breville (Sage) Dual Boiler is reading the wrong temperature: it overheats to 105-110°C and keeps climbing, or the group head won't heat and it throws error codes. Is it the triac board, a leaking probe or a sensor, and is it worth fixing myself or time to replace it?",
+  "audience": "Owners of an ageing Breville Dual Boiler BES920 (sold as the Sage Dual Boiler in the UK), usually 4 to 9 years old and out of warranty, often second-hand or already partly DIY-repaired. The same steam-boiler probe and triac layout is shared with the older Oracle and Oracle Touch.",
+  "market": "US",
+  "language": "en",
+  "pain": "The machine overheats, or won't bring the group up to temperature, and shows over-temperature error codes. Owners swap parts one at a time (probe O-rings, NTCs, a triac or the whole triac board) without knowing which one is the real cause.",
+  "decision": "In which order to check the steam-boiler probe O-rings for leaks, the NTC sensors and the triac board; whether to stop using the machine right away; and whether a DIY repair is worth it or it is time to replace the machine.",
+  "contentType": "troubleshooter-tool",
+  "demand": {
+    "kind": "qualitative",
+    "signals": [
+      {
+        "url": "https://coffeesnobs.com.au/forum/equipment/brewing-equipment-midrange-500-1500/1016406-bes920xl-grouphead-not-heating",
+        "date": "2025-05-31",
+        "note": "An owner of a recently acquired BES920XL says the group head reads only 40°C while the brew boiler is at 95°C and the steam boiler at 130°C, with error codes 11 and 12. They have already fixed leaking steam probes and replaced the triac and the group optoisolator without success, and they ask whether a group thermal fuse, the NTC or the element is to blame. A reply (San) lists the triac board, an NTC or thermal fuse, or the element as possible causes, and says this is second-hand advice. The page shows no resolution."
+      },
+      {
+        "url": "https://coffeesnobs.com.au/forum/equipment/brewing-equipment-midrange-500-1500/36239-breville-bes920-dual-boiler-owners-thread/page267",
+        "date": "2026-06-04",
+        "note": "BES920 owners thread. MitchD's 8-9 year old machine showed 108 with a very hot top. After an O-ring replacement and a triac board clean it held 92, but after a power cycle it read 102 and rising, with group over-temperature codes. They ask for other causes and whether a blown fuse would stop heating. A reply (gerbi, 2026-06-10) suggests testing the fuse and says heating while off points to the triac board. MitchD later says a new triac board seems to work. Same thread, page 268, 2026-06-23: bogongtiger reports their BDB reached 110°C, says the triac board likely needs replacing and asks where the thermal paste goes. Same thread, page 267, 2026-05-11: Krondorf got ERR2 at start-up after replacing the O-rings, then found the probes leaking. All of this is one thread, so it counts as one signal."
+      },
+      {
+        "url": "https://www.ozbargain.com.au/node/865034",
+        "date": "2024-09-05",
+        "note": "Older: the owner of a roughly five-year-old BES920 reports no steam, short pressure hold, a display reading of 93°C against about 65°C measured, and codes 08/09/10/12 and Er 54. They ask which parts to check. Replies suggest steam leaks around the thermistors wetting the PCB, corroded probes behind failing O-rings, and the pump. Several say buying new may be cheaper than paying for a repair. This is support only because it is outside 24 months."
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=JeHBmjdWqhk",
+        "date": "2025-04-25",
+        "note": "Support only: a comment on a BrevTech O-ring leak video. An owner says an O-ring leak killed the triac board on their BDB about 4 months out of warranty, and a Breville-approved repairer replaced the O-rings and board for free. This is a repair report, not a question. Both counting signals come from one site (CoffeeSnobs). Home-Barista (403) and Coffee Forums UK (blocked) were not reachable, and Reddit cannot be fetched from here."
+      }
+    ]
+  },
+  "competitorGap": "BrevTech's 'Troubleshooting The Dual Boiler BES920 Steam Boiler' (opened; dated 2025-01-16) covers probe contamination after descaling. It does not cover triac boards, NTC sensors or O-ring leaks (those appear only in reader comments), its flowchart is an image that can't be read, and it leaves error codes to a separate page. The forum threads I opened (CoffeeSnobs 1016406 and owners thread pages 267-268, OzBargain 865034) end without a confirmed diagnosis, and owners swap parts by guesswork. Our published Oracle/Touch repair-or-replace guide is a cost decision for the Oracle line, not a symptom-to-part diagnosis for the BES920. Home-Barista threads on the same fault appeared only as search snippets (403), so they are not described here.",
+  "valueAdd": "A diagnosis order with no hands-on testing claimed: a stop-using-it rule when the temperature climbs with the machine off; the error-code meanings mapped to parts; leaking probe O-rings checked first, because a steam leak is the reported upstream cause of triac and NTC failures, so replacing a board without fixing the leak repeats the failure; then the NTC, then the triac board. It also gives a repair-or-replace threshold based on machine age and on how many parts have already been swapped, and an honest 'take it to a repairer' path for owners who won't work on mains voltage. Keeping and fixing the machine is a valid outcome.",
+  "commercialPath": [
+    "replacement O-ring and probe seal kits",
+    "replacement triac board or NTC sensors",
+    "replacement dual boiler espresso machine (only if the repair threshold is exceeded)"
+  ],
+  "overlapsWith": [
+    "ageing-oracle-touch-repair-quote-or-replace",
+    "ageing-oracle-touch-repair-or-replace"
+  ]
+}

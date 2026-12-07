@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "dual-boiler-bes920-temperature-fault-triac-probe-or-replace",
+  "type": "new-post",
+  "niche": "coffee",
+  "status": "idea",
+  "attempts": 0,
+  "revisions": 0,
+  "createdAt": "2026-12-07T21:10:20.338Z",
+  "updatedAt": "2026-12-07T21:10:20.338Z",
+  "artifacts": {
+    "idea": "data/ideas/dual-boiler-bes920-temperature-fault-triac-probe-or-replace.json"
+  },
+  "history": [
+    {
+      "at": "2026-12-07T21:10:20.338Z",
+      "from": null,
+      "to": "idea",
+      "by": "idea",
+      "reason": "generated"
+    }
+  ]
+}

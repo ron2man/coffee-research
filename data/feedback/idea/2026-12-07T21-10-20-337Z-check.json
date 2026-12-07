@@ -1,0 +1,18 @@
+{
+  "id": "2026-12-07T21-10-20-337Z-check",
+  "agent": "idea",
+  "source": "check",
+  "at": "2026-12-07T21:10:20.337Z",
+  "itemIds": [
+    "dual-boiler-bes920-temperature-fault-triac-probe-or-replace"
+  ],
+  "findings": [
+    {
+      "severity": "minor",
+      "problem": "dual-boiler-bes920-temperature-fault-triac-probe-or-replace: signal from 2024-09-05 is older than 24 months (https://www.ozbargain.com.au/node/865034)",
+      "evidence": "deterministic check",
+      "suggestion": "Address in the prompt if it recurs."
+    }
+  ],
+  "addressedBy": null
+}
