@@ -1,0 +1,276 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-06",
+  "ticks": 25,
+  "agents": {
+    "angle": {
+      "runs": 1,
+      "failed": 0,
+      "minutes": 3.2,
+      "costUsd": 1.23
+    },
+    "toolsmith": {
+      "runs": 1,
+      "failed": 0,
+      "minutes": 1.3,
+      "costUsd": 0.59
+    },
+    "writer": {
+      "runs": 3,
+      "failed": 1,
+      "minutes": 5.1,
+      "costUsd": 3.37
+    },
+    "post-judge": {
+      "runs": 2,
+      "failed": 0,
+      "minutes": 3.3,
+      "costUsd": 1.75
+    },
+    "idea": {
+      "runs": 2,
+      "failed": 1,
+      "minutes": 2.4,
+      "costUsd": 1.19
+    },
+    "illustrator": {
+      "runs": 1,
+      "failed": 0,
+      "minutes": 0.3,
+      "costUsd": 0.22
+    },
+    "idea-judge": {
+      "runs": 1,
+      "failed": 0,
+      "minutes": 0.5,
+      "costUsd": 0.59
+    }
+  },
+  "failures": [
+    {
+      "at": "2026-12-06T04:07:36.121Z",
+      "workflow": "agent:writer",
+      "agent": "writer",
+      "itemId": "ageing-oracle-touch-repair-quote-or-replace",
+      "error": "quality checks failed: ageing-oracle-touch-repair-quote-or-replace: claims first-hand testing (\"hands-on review\") without human data; ageing-oracle-touch-repair-quote-or-replace: \"Breville\" is breville-oracle's brand in only some markets (\"…e products repaired by one of Breville's authorized service"
+    },
+    {
+      "at": "2026-12-06T16:06:31.116Z",
+      "workflow": "agent:idea",
+      "agent": "idea",
+      "itemId": null,
+      "error": "claude -p reported an error (success): Failed to authenticate: OAuth session expired and could not be refreshed"
+    },
+    {
+      "at": "2026-12-06T23:06:26.672Z",
+      "workflow": "agent:idea",
+      "agent": "idea",
+      "itemId": null,
+      "error": "Claude CLI is not signed in (claude auth status failed). Run `claude auth login`."
+    }
+  ],
+  "runnerUnavailable": 1,
+  "transitions": [
+    {
+      "itemId": null,
+      "from": "78d70d6c8af9de1a96e9daa6c180f2c5a2ee4105",
+      "to": "8dd676cb69d2a2befff19c4481a81e88e4839645",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": null,
+      "from": "8dd676cb69d2a2befff19c4481a81e88e4839645",
+      "to": "54d7370350224cc2c5f0cb5b0a26d8b6b69c101f",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": null,
+      "from": "54d7370350224cc2c5f0cb5b0a26d8b6b69c101f",
+      "to": "56dfe8b920eae87505cb5f6d8cd1770026f076e2",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": "ageing-oracle-touch-repair-quote-or-replace",
+      "from": "researched",
+      "to": "briefed",
+      "by": "angle"
+    },
+    {
+      "itemId": null,
+      "from": "56dfe8b920eae87505cb5f6d8cd1770026f076e2",
+      "to": "dcae882df40bc6c4e54760466d57470b6f92b866",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": null,
+      "from": "dcae882df40bc6c4e54760466d57470b6f92b866",
+      "to": "f04bbc8ea15f720b6e6d16c2e39a1b26c9573b5e",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": null,
+      "from": "f04bbc8ea15f720b6e6d16c2e39a1b26c9573b5e",
+      "to": "d882d6cc68121e23a4cbbdc2738d6f54000dfe60",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": "ageing-oracle-touch-repair-quote-or-replace",
+      "from": "briefed",
+      "to": "drafted",
+      "by": "writer"
+    },
+    {
+      "itemId": null,
+      "from": "d882d6cc68121e23a4cbbdc2738d6f54000dfe60",
+      "to": "cb8763f9f17af69a9e649f7fb162fbb57d6f1fd3",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": "ageing-oracle-touch-repair-quote-or-replace",
+      "from": "drafted",
+      "to": "briefed",
+      "by": "post-judge"
+    },
+    {
+      "itemId": null,
+      "from": "cb8763f9f17af69a9e649f7fb162fbb57d6f1fd3",
+      "to": "7895aa2e8cc750e4840075ea9756e74cfe2227cb",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": null,
+      "from": "7895aa2e8cc750e4840075ea9756e74cfe2227cb",
+      "to": "dd95d974253b8c03395c868efc0149f0bdbf2a9e",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": null,
+      "from": "dd95d974253b8c03395c868efc0149f0bdbf2a9e",
+      "to": "c244453e2cabb78f7e3aca7b330b50b4a4972ac7",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": "oracle-aftermarket-shower-screen-portafilter-fit",
+      "from": null,
+      "to": "published",
+      "by": "publish-sync"
+    },
+    {
+      "itemId": "oracle-jet-water-filter-which-fits",
+      "from": null,
+      "to": "idea",
+      "by": "idea"
+    },
+    {
+      "itemId": null,
+      "from": "c244453e2cabb78f7e3aca7b330b50b4a4972ac7",
+      "to": "b96912ca7134c2aca7a61c14f0e107d906d48152",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": "ageing-oracle-touch-repair-quote-or-replace",
+      "from": "briefed",
+      "to": "drafted",
+      "by": "writer"
+    },
+    {
+      "itemId": null,
+      "from": "b96912ca7134c2aca7a61c14f0e107d906d48152",
+      "to": "6ddc3d64be0f3c1c41be2cf7ae699307c922610e",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": "ageing-oracle-touch-repair-quote-or-replace",
+      "from": "drafted",
+      "to": "passed",
+      "by": "post-judge"
+    },
+    {
+      "itemId": null,
+      "from": "6ddc3d64be0f3c1c41be2cf7ae699307c922610e",
+      "to": "44e0d50327d3ca6c2ee32eb9cbe1ede16765582b",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": null,
+      "from": "44e0d50327d3ca6c2ee32eb9cbe1ede16765582b",
+      "to": "2b3d1e506704ac0994f716d0270b7ead7177354b",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": "oracle-jet-water-filter-which-fits",
+      "from": "idea",
+      "to": "rejected",
+      "by": "idea-judge"
+    },
+    {
+      "itemId": null,
+      "from": "2b3d1e506704ac0994f716d0270b7ead7177354b",
+      "to": "c894bebffb9fbb91e26c7c9a02073825044b6aad",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": null,
+      "from": "c894bebffb9fbb91e26c7c9a02073825044b6aad",
+      "to": "394e53b5e2bc13a9cf5c24871a0f5f2fb25f4eba",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": null,
+      "from": "394e53b5e2bc13a9cf5c24871a0f5f2fb25f4eba",
+      "to": "811d2d4a7de1f0a4a485174518704eeda19c596e",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": null,
+      "from": "811d2d4a7de1f0a4a485174518704eeda19c596e",
+      "to": "45a8c0f7cfc68d0575a88d9fb0c74cbcdfe69645",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": null,
+      "from": "45a8c0f7cfc68d0575a88d9fb0c74cbcdfe69645",
+      "to": "787ace359e4b9ad34694ece1f3bbcbd255ca96cd",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": null,
+      "from": "787ace359e4b9ad34694ece1f3bbcbd255ca96cd",
+      "to": "855a30c9fb31b7a43c2c2b427a70912d72a9aab8",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": null,
+      "from": "855a30c9fb31b7a43c2c2b427a70912d72a9aab8",
+      "to": "b6ea0c75bd3c836d471ae1d22e80ce748b95bfab",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": null,
+      "from": "b6ea0c75bd3c836d471ae1d22e80ce748b95bfab",
+      "to": "992a96f09aac175396e110e0fed7cd4a40b70fdf",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": null,
+      "from": "992a96f09aac175396e110e0fed7cd4a40b70fdf",
+      "to": "fe2ff165ae0da3dafe475eb5689e7043a30039ee",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": null,
+      "from": "fe2ff165ae0da3dafe475eb5689e7043a30039ee",
+      "to": "4759f57a0f128dd08d277d8d962645e51785566c",
+      "by": "catalog-sync"
+    }
+  ],
+  "focus": [
+    {
+      "status": "completed",
+      "trigger": "idea queue empty",
+      "added": [],
+      "removed": [],
+      "error": null
+    }
+  ]
+}
