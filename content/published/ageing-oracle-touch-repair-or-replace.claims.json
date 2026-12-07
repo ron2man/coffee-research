@@ -1,0 +1,174 @@
+{
+  "slug": "ageing-oracle-touch-repair-or-replace",
+  "itemId": "ageing-oracle-touch-repair-quote-or-replace",
+  "claims": [
+    {
+      "statement": "For 'Pumps continue to operate / Steam is very wet / Hot water outlet leaks', the Oracle Touch manual gives the cause as using highly filtered, demineralised or distilled water, recommends cold, filtered water, and says to contact customer service only if the problem persists.",
+      "claimIds": [
+        "breville-oracle-touch/water-type-wet-steam"
+      ]
+    },
+    {
+      "statement": "For 'Pumps continue to operate / Steam is very wet / Hot water outlet leaks', the original Oracle manual blames highly filtered, demineralised or distilled water, recommends cold, filtered water, and says to contact customer service if the problem persists.",
+      "claimIds": [
+        "breville-oracle/water-type-wet-steam"
+      ]
+    },
+    {
+      "statement": "For 'The machine is On but won't operate' and for 'Steam pouring out of group head', the Oracle Touch manual says: 'Turn machine off. Wait for 60 minutes and turn machine back on.' If the problem persists, call customer service.",
+      "claimIds": [
+        "breville-oracle-touch/on-but-wont-operate"
+      ]
+    },
+    {
+      "statement": "For 'The machine is On but ceases to operate' and 'Steam pouring out of group head', the original Oracle manual says: 'Turn machine off. Wait for 60 minutes and turn machine back on.' If the problem persists, call customer service.",
+      "claimIds": [
+        "breville-oracle/on-but-ceases-or-steam-from-group"
+      ]
+    },
+    {
+      "statement": "On the original Oracle, the 'Overheat Please Wait' alert 'Indicates if the grinder is used excessively and needs time to cool'.",
+      "claimIds": [
+        "breville-oracle/overheat-message-is-grinder"
+      ]
+    },
+    {
+      "statement": "The only noise row in either Oracle manual is the grinder ('loud clicking noise' on the Touch, 'loud racket noise' on the original), caused by a foreign item, a blocked chute or moisture.",
+      "claimIds": [
+        "breville-oracle-touch/no-row-for-tripping-or-buzz",
+        "breville-oracle/no-row-for-tripping-or-buzz"
+      ]
+    },
+    {
+      "statement": "The UK (2021) Oracle Touch manual's 'No steam or hot water' and 'No steam' rows add 'You may have a blockage in scale. Please run the descale process.' alongside checking the machine is up to temperature and cleaning a blocked steam wand. The US V26 manual has the same rows without the descale line.",
+      "claimIds": [
+        "breville-oracle-touch/no-steam-descale-gb"
+      ]
+    },
+    {
+      "statement": "The Oracle Touch manual's only action for 'Operation Error' is 'Contact Sage Customer Service' in the UK edition and 'Contact Breville Consumer Support' in the US edition.",
+      "claimIds": [
+        "breville-oracle-touch/operation-error-contact-service"
+      ]
+    },
+    {
+      "statement": "For an 'ERR' error message, the original Oracle manual says to contact Sage Customer Service Centre (US: Breville Consumer Support).",
+      "claimIds": [
+        "breville-oracle/err-contact-service"
+      ]
+    },
+    {
+      "statement": "Sage's UK guarantee page says the guarantee applies for 2 years from the date of original purchase, is granted only to the first end-consumer, excludes consumable parts such as seals, and is provided in addition to statutory rights, with remedies 'from the seller free of charge in the event of a lack of conformity'. It publishes no out-of-guarantee repair charges.",
+      "claimIds": [
+        "breville-oracle-touch/sage-uk-guarantee",
+        "breville-oracle/sage-uk-guarantee"
+      ]
+    },
+    {
+      "statement": "A UK owner says Sage repaired their Oracle Touch, which went faulty 2 years 9 months after purchase; forum replies said a Consumer Rights Act claim would have to be against the retailer. The replies are not legal advice.",
+      "claimIds": [
+        "breville-oracle-touch/owner-uk-sage-repair-216"
+      ]
+    },
+    {
+      "statement": "Breville's US warranty page says that once the warranty has expired, consumers may still buy replacement parts or have products repaired by authorized servicers, and lists no out-of-warranty fees.",
+      "claimIds": [
+        "breville-oracle-touch/breville-us-out-of-warranty",
+        "breville-oracle/breville-us-out-of-warranty"
+      ]
+    },
+    {
+      "statement": "For an 'Operation Error' message, the Oracle Touch manual gives the cause 'A major fault has occurred and machine cannot operate' and the only action is to contact customer service.",
+      "claimIds": [
+        "breville-oracle-touch/operation-error-contact-service"
+      ]
+    },
+    {
+      "statement": "For an 'ERR' error message, the original Oracle manual says a major fault has occurred and the machine cannot operate, and the only action is to contact customer service.",
+      "claimIds": [
+        "breville-oracle/err-contact-service"
+      ]
+    },
+    {
+      "statement": "Neither the UK nor the US troubleshooting table for the Oracle Touch or the original Oracle has a row for tripping the power, overheating at switch-on, or a buzzing noise.",
+      "claimIds": [
+        "breville-oracle-touch/no-row-for-tripping-or-buzz",
+        "breville-oracle/no-row-for-tripping-or-buzz"
+      ]
+    },
+    {
+      "statement": "Oracle Touch owners on ProductReview report overheating and tripping the safety switch each time it is turned on, a casing melting due to heat, circuit breakers tripping, power tripping from a boiler leak, electronics damaged by steam, repeat repairs, and one owner says Breville offered no option other than disposing of the machine. These are owner reports, not a fault rate.",
+      "claimIds": [
+        "breville-oracle-touch/owner-au-overheat-trip-quotes"
+      ]
+    },
+    {
+      "statement": "An owner of a roughly 8-year-old original Oracle says the steam boiler made a nasty noise as soon as the machine was turned on, which stopped when the steam wand was raised, and that descaling didn't help; later there seemed to be not enough pressure to form a proper puck. One reply said it 'Sounds suspiciously like' a faulty steam/solenoid valve that was easy enough to replace. Another owner says Sage replaced a steam wand on their Oracle, then they sold it and bought a La Marzocco machine and a Niche Zero grinder.",
+      "claimIds": [
+        "breville-oracle/owner-uk-steam-noise-8yr"
+      ]
+    },
+    {
+      "statement": "A UK independent repairer's Oracle Touch page answers whether repair is worth it with 'In most cases, absolutely', says it doesn't charge if it can't repair the machine, and gives a 100-day repair warranty.",
+      "claimIds": [
+        "breville-oracle-touch/repairer-says-worth-it"
+      ]
+    },
+    {
+      "statement": "Breville's US page and Sage's UK page mark the Oracle Touch (BES990) and the original Oracle (BES980) as discontinued.",
+      "claimIds": [
+        "breville-oracle-touch/discontinued-us-gb",
+        "breville-oracle/discontinued-us-gb",
+        "breville-oracle-dual-boiler/original-oracle-discontinued-us"
+      ]
+    },
+    {
+      "statement": "The Oracle Dual Boiler automatically grinds, doses and tamps each puck into a professional 58mm stainless steel portafilter that holds a 22g dose.",
+      "claimIds": [
+        "breville-oracle-dual-boiler/auto-grind-dose-tamp"
+      ]
+    },
+    {
+      "statement": "The Oracle Jet will auto grind, dose and tamp into a professional 58 mm stainless steel portafilter that holds a 22g dose.",
+      "claimIds": [
+        "breville-oracle-jet/auto-grind-dose-tamp"
+      ]
+    },
+    {
+      "statement": "The Oracle Dual Boiler's Auto MilQ has settings for dairy, soy, almond and oat.",
+      "claimIds": [
+        "breville-oracle-dual-boiler/auto-milq"
+      ]
+    },
+    {
+      "statement": "The Oracle Jet's Auto MilQ has settings for dairy, soy, almond and oat.",
+      "claimIds": [
+        "breville-oracle-jet/auto-milq"
+      ]
+    },
+    {
+      "statement": "The Oracle Dual Boiler's stainless steel dual boilers allow espresso extraction while steaming milk simultaneously.",
+      "claimIds": [
+        "breville-oracle-dual-boiler/dual-boilers-simultaneous"
+      ]
+    },
+    {
+      "statement": "The Oracle Jet heats with a ThermoJet, not boilers.",
+      "claimIds": [
+        "breville-oracle-jet/thermojet-not-boiler"
+      ]
+    },
+    {
+      "statement": "A review of the Oracle Jet and Oracle Dual Boiler lists the Jet's 'Slower workflow: you can't make espresso and steam milk simultaneously' and 'Faster ready time: seconds, not minutes', and says the heating difference 'doesn't affect cup quality'. This is a reviewer's finding, not a manufacturer statement.",
+      "claimIds": [
+        "breville-oracle-jet/no-simultaneous-brew-steam-review"
+      ]
+    },
+    {
+      "statement": "In a deal thread, owners of the original Oracle said they 'Much prefer the workflow of the oracle over a dual boiler and separate grinder, its quicker and less mess' and called one-touch milk during extraction 'a game changer'; others called the built-in grinder 'a bit meh' and kept an external grinder.",
+      "claimIds": [
+        "breville-oracle-dual-boiler/owner-oracle-workflow"
+      ]
+    }
+  ]
+}
