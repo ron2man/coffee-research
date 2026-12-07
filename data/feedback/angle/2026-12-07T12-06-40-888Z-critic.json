@@ -1,0 +1,108 @@
+{
+  "id": "2026-12-07T12-06-40-888Z-critic",
+  "agent": "angle",
+  "source": "critic",
+  "at": "2026-12-07T12:06:40.888Z",
+  "itemIds": [
+    "oracle-aftermarket-shower-screen-portafilter-fit",
+    "ageing-oracle-touch-repair-quote-or-replace"
+  ],
+  "findings": [
+    {
+      "severity": "major",
+      "itemIds": [
+        "oracle-aftermarket-shower-screen-portafilter-fit",
+        "ageing-oracle-touch-repair-quote-or-replace"
+      ],
+      "problem": "Each thesis is one sentence only on paper. Both are step sequences of about 40 to 50 words joined with 'then' and semicolons, so the argument is buried. The previous critic raised this and it is still happening.",
+      "evidence": "Shower-screen thesis: 'If an aftermarket shower screen stops your Oracle's portafilter locking, check whether the part is listed for your exact model, then test an empty basket before you change dose or tamp; if the part isn't listed or still blocks an empty basket, send it back and refit the stock screen.' Repair thesis: 'Sort your old Oracle's fault before you pay anything: run the manual's free checks and pay for a single, named repair ... but retire one that trips the power, leaks steam or is going back for a repeat repair.'",
+      "suggestion": "Write the opinion, not the procedure, e.g. 'Most aftermarket screens that block an Oracle's portafilter should go back, not be worked around' or 'Pay to fix an old Oracle once, for one named part; retire it after a leak, a power trip or a repeat repair.' The steps belong in contributionDetail."
+    },
+    {
+      "severity": "minor",
+      "itemIds": [
+        "ageing-oracle-touch-repair-quote-or-replace"
+      ],
+      "problem": "Two of the three titles hardcode a market brand. 'Sage' will read wrong in the US and 'Breville' will read wrong in the UK. This was flagged before and the prompt still doesn't cover it.",
+      "evidence": "titleOptions: 'Sage Oracle Touch out of warranty? When a repair is worth paying for', 'Breville Oracle Touch tripping or leaking? When to stop repairing'. The shower-screen brief gets this right with brand-free 'Oracle Jet or Dual Boiler'.",
+      "suggestion": "Name products in titles and metaDescription with {{product:<id>}} or a brand-free model name only."
+    },
+    {
+      "severity": "minor",
+      "itemIds": [
+        "ageing-oracle-touch-repair-quote-or-replace"
+      ],
+      "problem": "The guide link's anchor text looks wrong for its slug. A slug about upgrading from a Barista Express is described as an 'Oracle Jet vs Dual Boiler bottleneck guide', so readers may land on a page that doesn't answer the question the link promises.",
+      "evidence": "mustInclude: '{{guide:upgrade-from-barista-express-worth-it|our Oracle Jet vs Dual Boiler bottleneck guide}}'",
+      "suggestion": "Write anchor text that describes the guide's actual topic, taken from its existingContent entry. If no existing guide compares the two Oracles, drop the link rather than relabel another guide."
+    },
+    {
+      "severity": "minor",
+      "itemIds": [
+        "oracle-aftermarket-shower-screen-portafilter-fit"
+      ],
+      "problem": "The ending and the offer touchpoints disagree. The planned ending names Breville's 58mm naked portafilter as the smallest purchase, but offerTouchpoints holds only two dont-buy entries. The brief also widens the scope to readers buying a bottomless portafilter, which pulls a second question into a fit-diagnosis post.",
+      "evidence": "contributionDetail (6): 'the smallest check is Breville's own 58mm naked portafilter'. offerTouchpoints: only dont-buy breville-oracle-jet and breville-oracle-dual-boiler. reader: '...or are about to buy one or a bottomless portafilter'.",
+      "suggestion": "If a knowledge card exists for the planned ending purchase, add it as an alternative touchpoint. If not, drop that purchase from the ending. Keep the reader to one question."
+    },
+    {
+      "severity": "minor",
+      "itemIds": [
+        "oracle-aftermarket-shower-screen-portafilter-fit",
+        "ageing-oracle-touch-repair-quote-or-replace"
+      ],
+      "problem": "No summary says whether its page was opened in this run. The fetch counts allow it this time (4 successful fetches per run against 3 summaries), but a reader of the brief can't tell. The previous critic asked for this convention, and the prompt hasn't been changed to require it.",
+      "evidence": "competitorsReviewed summaries start straight with content ('A retailer's generic guide…', 'An owner of an 8-year-old Sage Oracle…'). recentRuns: 12-05 had 5 fetches with 1 failed; 12-06 had 6 fetches with 2 failed.",
+      "suggestion": "Start each summary with 'Opened this run' or 'From research artifact (not fetched this run)'."
+    },
+    {
+      "severity": "minor",
+      "itemIds": [
+        "oracle-aftermarket-shower-screen-portafilter-fit"
+      ],
+      "problem": "The forum search ran, but no forum page was reviewed. The only failed fetch was Clive Coffee (403), and the run never opened a Reddit or CoffeeGeek thread, so owner experience of Jet fit is missing from the competitor set.",
+      "evidence": "Search 2: 'reddit oracle jet pesado shower screen portafilter doesn't fit anymore'. competitorsReviewed: Seattle Coffee Gear, Breville support, Pesado. All three are retailer, manufacturer or maker pages.",
+      "suggestion": "Open at least one forum thread from the forum-style results as one of the three competitors, as the repair brief did with Singletrack."
+    },
+    {
+      "severity": "minor",
+      "itemIds": [
+        "ageing-oracle-touch-repair-quote-or-replace"
+      ],
+      "problem": "The first output failed schema validation because it added an extra field, which cost a retry.",
+      "evidence": "recentRuns 2026-12-06 failed StructuredOutput: \"/artifact: must NOT have additional properties ('ourContribution_note' is not allowed)\".",
+      "suggestion": "Put notes about the contribution inside contributionDetail. Never add fields that aren't in the schema."
+    },
+    {
+      "severity": "minor",
+      "itemIds": [
+        "oracle-aftermarket-shower-screen-portafilter-fit",
+        "ageing-oracle-touch-repair-quote-or-replace"
+      ],
+      "problem": "The briefs are getting heavy: 12 mustInclude entries each, and 30 claimIds on the repair brief. That pushes the writer toward listing every fact instead of making one point. The spot-checks found no errors: Pesado, fixmycoffeemachine and Seattle Coffee Gear each say what the brief claims.",
+      "evidence": "Repair brief claimIds: 30 entries. mustInclude: 12 in each brief. Checked pages: the Pesado guide names no Oracle model or Jet kit, fixmycoffeemachine says 'In most cases, absolutely' and gives no prices, Seattle Coffee Gear lists gasket, size, screen and buildup and never mentions the Oracle.",
+      "suggestion": "Keep only the claims the thesis and the troubleshooter's branches need. Merge related mustInclude points, and cut any that only restate the contributionDetail."
+    }
+  ],
+  "addressedBy": null,
+  "summary": "A solid batch. Both briefs did two searches, opened at least three real pages, and the summaries I checked are accurate. Both label editorial judgement and unknowns, and both keep a strong keep-yours path, so the search problems from the last review look fixed. The main fix: the theses are still multi-step procedures packed into one long sentence, and the earlier fixes (marking where each summary came from, no market brands in titles) still haven't reached the prompt.",
+  "keep": [
+    "Two searches per run, the second one forum-style, with failed fetches replaced by the next result. This fixes the earlier pattern.",
+    "Competitor summaries are accurate and specific about what each page misses for this reader (all three spot-checked pages confirmed).",
+    "Facts, owner reports and editorial judgement are labelled branch by branch in contributionDetail (e.g. 'Step 4, the rule (editorial judgement, stated as ours)').",
+    "Unknowns go into leaveOut instead of being guessed: the Pesado Jet kit, MV-HD fit on the BES995, tamp-connector direction, repair prices and resale value.",
+    "Per-market differences go in mustInclude (UK statutory rights against the seller, the GB-only descale row, US vs UK naked portafilter listings).",
+    "A real dont-buy path in both briefs. The repair brief treats paying for the repair itself as the smallest sensible purchase.",
+    "Brand-free titles like 'Oracle Jet or Dual Boiler' in the shower-screen brief."
+  ],
+  "promptChanges": [
+    "In step 2: 'The thesis is a single opinion of at most about 30 words. If it contains \"then\", a semicolon or a sequence of checks, it is a procedure: move the steps to contributionDetail and keep only the claim.'",
+    "In step 1: 'Start each competitor summary with \"Opened this run\" or \"From research artifact (not fetched this run)\".'",
+    "In step 1: 'At least one of the three reviewed pages should be a forum thread from the forum-style search, if one loads.'",
+    "In step 10: 'In titles and metaDescription, name products only with {{product:<id>}} or a brand-free model name. Never write a market brand (e.g. one that differs between the US and UK).'",
+    "In step 9: 'Anchor text for a {{guide:}} link must describe what that guide actually covers, as listed in existingContent.'",
+    "In step 7: 'If the planned ending names a purchase with a knowledge card, add it as a primary or alternative touchpoint. If it has no card, don't name it in the ending.'",
+    "In 'Before returning': 'Output only the fields in the schema. Put any notes inside contributionDetail or reason.'",
+    "In step 5: 'Keep mustInclude to the elements without which the post fails (usually 6–8), and claimIds to the claims the thesis and the tool's branches use.'"
+  ]
+}

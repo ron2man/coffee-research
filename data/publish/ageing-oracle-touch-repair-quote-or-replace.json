@@ -1,10 +1,12 @@
 {
   "itemId": "ageing-oracle-touch-repair-quote-or-replace",
   "slug": "ageing-oracle-touch-repair-or-replace",
-  "status": "open",
+  "status": "merged",
   "branch": "publish/ageing-oracle-touch-repair-or-replace",
   "sha": "6b6165c8507ecd2127af746482b37cfb20a07f48",
   "prUrl": "https://github.com/ron2man/coffee-research/pull/52",
   "requestedBy": "scheduler (passed the judge)",
-  "at": "2026-12-06T12:06:08.194Z"
+  "at": "2026-12-06T12:06:08.194Z",
+  "mergedAt": "2026-12-07T12:06:40.894Z",
+  "mergedBy": "scheduler (veto window passed)"
 }
