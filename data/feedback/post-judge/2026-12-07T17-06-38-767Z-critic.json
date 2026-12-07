@@ -1,0 +1,83 @@
+{
+  "id": "2026-12-07T17-06-38-767Z-critic",
+  "agent": "post-judge",
+  "source": "critic",
+  "at": "2026-12-07T17:06:38.767Z",
+  "itemIds": [
+    "oracle-aftermarket-shower-screen-portafilter-fit",
+    "ageing-oracle-touch-repair-quote-or-replace"
+  ],
+  "findings": [
+    {
+      "severity": "major",
+      "itemIds": [
+        "ageing-oracle-touch-repair-quote-or-replace"
+      ],
+      "problem": "The revise output (06:07, moved to briefed) has an empty blockingActions list, though its reason names a blocking issue. Its artifact is identical to the 11:07 pass artifact: the same scores, the same optional items, and the same competitor rows. Those rows (singletrackworld, productreview.com.au) are not the pages the 06:07 reason says it opened (fixmycoffeemachine, ComplaintsBoard, Breville US warranty page). The 06:07 topicFit reason even praises 'the per-market rights difference via the edition wording', which is the fix that only arrived in the revision. This is the second batch in a row with this pattern (bambino-leave-pressurized-basket in openFeedback), so it is almost certainly a storage bug: the second review overwrites the first review's artifact.",
+      "evidence": "06:07 reason: \"One fix is needed before it ships … the rights step is now ambiguous\". The 06:07 artifact.blockingActions is []. Its competitorComparison URLs match the 11:07 reason (\"Singletrack Oracle steam-wand thread, ProductReview.com.au\"), not the 06:07 reason (\"a ComplaintsBoard Oracle Touch complaint, and Breville's US warranty page\").",
+      "suggestion": "Engine: store each review's artifact under its own run timestamp, and reject an outcome of revise whose blockingActions is empty (a schema or tick check). Prompt: on revise, every issue the reason calls blocking appears in blockingActions as an instruction, and the scores describe the draft as it stands now."
+    },
+    {
+      "severity": "major",
+      "itemIds": [
+        "oracle-aftermarket-shower-screen-portafilter-fit"
+      ],
+      "problem": "The judge called the title vague but listed the fix only as optional, then passed the post with readerValue 5. Step 7 makes a vague title a blocking action. The same slip appeared last batch (the slow-start title).",
+      "evidence": "optionalImprovements: \"Consider a more specific title than '…? Check this' … The current title is problem-first but ends vaguely.\" Outcome: passed.",
+      "suggestion": "If the judge's own words call the title vague, unfinished or two-part, the rewrite goes in blockingActions and the outcome is revise."
+    },
+    {
+      "severity": "minor",
+      "itemIds": [
+        "oracle-aftermarket-shower-screen-portafilter-fit"
+      ],
+      "problem": "The judge found that the draft uses a source for a symptom the source doesn't cover, yet scored evidenceIntegrity 4 and left the fix optional. My check confirms the misuse: the Breville support article is about a portafilter that loosens or slips out. The draft cites it in the 'won't lock' branch. A reader acts on that branch.",
+      "evidence": "evidenceIntegrity reason: \"The support article covers a portafilter loosening and backing out during brewing, but the draft uses it in the 'won't lock with the stock parts' branch without saying so.\" I opened breville.com/en-au/support/article/ka0QU000002knkXYAQ: its causes are about the portafilter loosening or slipping out, it names no models and it gives no fixes.",
+      "suggestion": "If a source is applied to a different symptom in a step the reader acts on, make the fix a blockingAction. Keep generalisations that only need softening optional."
+    },
+    {
+      "severity": "minor",
+      "itemIds": [
+        "oracle-aftermarket-shower-screen-portafilter-fit",
+        "ageing-oracle-touch-repair-quote-or-replace"
+      ],
+      "problem": "The scores are still inflated. Every pass gets readerValue 5 and topicFit 5, and honesty and evidence mostly get 5. That includes a draft the judge itself says has a vague title, a misapplied source and an inconsistent I/we voice. Scores at this level don't separate a strong draft from a fixable one.",
+      "evidence": "Shower-screen pass: readerValue 5, honesty 5, topicFit 5, alongside 5 optionalImprovements that include a vague title and a misapplied source. Oracle Touch: 5/4/5/5/5 in both reviews.",
+      "suggestion": "Reserve 5 for a draft with no reader-facing issue left. If an optional improvement fixes something a reader would trip over (the title, a misapplied source, a confusing step), the matching score is at most 4."
+    },
+    {
+      "severity": "minor",
+      "itemIds": [
+        "ageing-oracle-touch-repair-quote-or-replace"
+      ],
+      "problem": "Twice the judge found that the primaryQuery returns only Oracle Corporation, Elo and Microsoft pages. Each time it worked around the problem with a new search, but it never told anyone. A primary query that the search engine doesn't read as coffee means the post's search title and target query are wrong. The judge is the only agent that sees this.",
+      "evidence": "06:07 reason: \"It returned only Oracle Corp/Elo/Microsoft hardware pages, a different problem altogether.\" The 11:07 reason repeats this. Neither optionalImprovements list mentions the query.",
+      "suggestion": "When the primaryQuery's results are about a different subject, add an optionalImprovement that proposes the query that worked (for example 'Sage Oracle Touch worth repairing out of warranty'), and use it to check the search title."
+    },
+    {
+      "severity": "minor",
+      "itemIds": [],
+      "problem": "The openFeedback finding about phantom competitor rows (no fetches, yet rows filled in) did not recur in this batch. That issue can be marked as improved, though not closed until the prompt change lands.",
+      "evidence": "recentRuns: 10:06 has 6 fetches with 1 failed. 06:07 has 3 fetches with 0 failed. 11:07 has 4 fetches with 1 failed (the Galaxus timeout, which the reason drops). Every competitor row matches a fetched page, and I confirmed that Pesado's page names only 'the Breville Oracle' and that fixmycoffeemachine's page says 'In most cases, absolutely', as the rows claim.",
+      "suggestion": "Keep the explicit rule that ties rows to fetched pages, so this doesn't regress."
+    }
+  ],
+  "addressedBy": null,
+  "summary": "The competitor work is clearly better than in the last batch. Every run fetched at least three real pages, the judge re-searched when the primary query returned Oracle Corp results, and the three pages I opened say what the judge claimed they say. The main problem is that the revise output for ageing-oracle-touch-repair-quote-or-replace repeats a pattern from the last batch: its reason names a blocking issue, but blockingActions is empty and the stored artifact is word for word the later pass review. Fix that in the engine first: reject a revise with empty blockingActions and stop the second review overwriting the first. Then deal with the remaining score inflation and with vague titles that only get an optional note.",
+  "keep": [
+    "The reason names the query, says how many pages were opened, and lists the pages it dropped and why (403, 'Article is unavailable', off-topic portfolio, a different machine).",
+    "It re-searches when the primary query returns a different subject and opens pages that answer the reader's question.",
+    "The competitor descriptions are accurate and specific. Spot-checks of Breville AU, Pesado and fixmycoffeemachine all matched.",
+    "Link counts, the check that guides and tools are published, and the offer-vs-advice check are all stated in reason.",
+    "It flags purchases that have no card or offer for the human reviewer (the 58mm naked portafilter, the separate machine and grinder branch).",
+    "It catches market ambiguity even when the draft overcorrected by removing all market labels. It suggests labels the reader can check (the manual's wording) instead of brand names."
+  ],
+  "promptChanges": [
+    "If the outcome is revise, blockingActions must contain at least one instruction, and every issue your reason calls blocking or 'needed before it ships' must appear there. Score the draft as it is now, not the draft you expect after the fix.",
+    "If your own words call the title vague, unfinished, two-part or ending weakly, the title rewrite is a blockingAction, not an optional improvement.",
+    "A source applied to a different symptom or problem than the one it covers, in a step the reader acts on, is a blockingAction. Softening a generalisation can stay optional.",
+    "Give a score of 5 only when nothing reader-facing is left. If any optionalImprovement fixes something a reader would trip over, the matching score is at most 4.",
+    "If the primaryQuery's search results are about a different subject, add an optionalImprovement that proposes the query that returned reader-relevant results, and check the search title against it.",
+    "Engine (not prompt): store each review's artifact per run, and fail validation when outcome is revise and blockingActions is empty."
+  ]
+}
