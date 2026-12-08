@@ -3,13 +3,14 @@
   "id": "oracle-jet-single-basket-guidance-and-tamp",
   "type": "new-post",
   "niche": "coffee",
-  "status": "idea",
+  "status": "idea_approved",
   "attempts": 0,
   "revisions": 0,
   "createdAt": "2026-12-08T22:08:32.518Z",
-  "updatedAt": "2026-12-08T22:08:32.518Z",
+  "updatedAt": "2026-12-08T23:06:37.821Z",
   "artifacts": {
-    "idea": "data/ideas/oracle-jet-single-basket-guidance-and-tamp.json"
+    "idea": "data/ideas/oracle-jet-single-basket-guidance-and-tamp.json",
+    "idea-judge": "data/idea-scores/oracle-jet-single-basket-guidance-and-tamp.json"
   },
   "history": [
     {
@@ -18,6 +19,13 @@
       "to": "idea",
       "by": "idea",
       "reason": "generated"
+    },
+    {
+      "at": "2026-12-08T23:06:37.821Z",
+      "from": "idea",
+      "to": "idea_approved",
+      "by": "idea-judge",
+      "reason": "Advanced narrowly at 20/30. It is in the Oracle Jet focus cluster, and two independent sites show the same unanswered problem (YouTube 2025-12-14 and OzBargain 2026-02-14). Research must work out whether the Jet's guidance knows about the single basket and dose without relying on the instruction book, which can't be read here, and must not claim a basket setting exists unless it confirms one."
     }
   ]
 }

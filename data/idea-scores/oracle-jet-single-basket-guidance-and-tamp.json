@@ -1,0 +1,28 @@
+{
+  "scores": {
+    "demandEvidence": {
+      "score": 3,
+      "reason": "I verified 2 counting signals on 2 sites. One is a collected YouTube comment of 2025-12-14 on the Coffee Kev video IXvcgq3PCeM: grind moved from 31 to 41 on the machine's advice and the puck isn't flat (market unknown; the comment is cut off at 'tell the', so 'tell the machine about the basket' is inferred). The other I opened: ozbargain.com.au/node/948226, 2026-02-14, saying the guidance doesn't seem to work for a single cup, with no reply (AU). The 2024-12-16 wavy-tamp comment on 4_-vLW0j2Dk is a resolved report about two years old, so it is support only, and no signal is confirmed US, which keeps this at 3."
+    },
+    "competitorGap": {
+      "score": 4,
+      "reason": "My search for this question found no Jet single-basket dial-in answer. The Breville en-us BES985 page 'how to adjust grind size', which I opened, gives only the factory setting of 22 and which way to turn the dial, with nothing on basket, dose or guidance. The Home-Barista single-and-double-shot thread appeared only as a search snippet and is about a different Breville."
+    },
+    "valueAddWithoutExperience": {
+      "score": 3,
+      "reason": "A diagnosis is plausible without testing: check the basket and dose, which way to move the grind, when a wavy puck points to the tamping fan, and a stop-and-pull-a-double rule. But why the guidance pushes coarser depends on algorithm behaviour that may only be inferable."
+    },
+    "evidenceFeasibility": {
+      "score": 3,
+      "reason": "Capped at 3. I tried the BES985 ANZ instruction book PDF hosted by Seattle Coffee Gear and it returned unreadable binary. The readable Breville grind-size page doesn't cover basket or dose settings, so whether the Jet has a basket or dose setting is still unconfirmed."
+    },
+    "commercialFit": {
+      "score": 3,
+      "reason": "This is mainly a keep-what-you-have fix with no product to buy. That is honest, but the buying decision is thin: at most a better single basket or tamper later."
+    },
+    "overlap": {
+      "score": 4,
+      "reason": "No published post covers the Oracle Jet single basket. The card names the earlier oracle-jet-dual-boiler-basket-dose-auto-tamp card as rejected (about aftermarket baskets, a different angle) and lists oracle-jet-shots-fast-watery-grind-setting, whose status isn't in this input. The research must stay on the stock single basket and its guidance."
+    }
+  }
+}
