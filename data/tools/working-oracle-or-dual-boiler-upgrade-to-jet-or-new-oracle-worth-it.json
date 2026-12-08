@@ -1,0 +1,241 @@
+{
+  "tools": [
+    {
+      "id": "working-oracle-upgrade-picker",
+      "title": "Keep your working Oracle, or upgrade?",
+      "questions": [
+        {
+          "key": "working",
+          "text": "Does your machine still work well?",
+          "options": [
+            [
+              "yes",
+              "Yes, it works fine"
+            ],
+            [
+              "failing",
+              "No, it has a fault or I have a repair quote"
+            ]
+          ]
+        },
+        {
+          "key": "own",
+          "text": "Which machine do you own?",
+          "options": [
+            [
+              "bes920",
+              "Dual Boiler (BES920), no built-in grinder"
+            ],
+            [
+              "oracle",
+              "Oracle (BES980) or Oracle Touch (BES990)"
+            ],
+            [
+              "jet",
+              "Oracle Jet"
+            ]
+          ]
+        },
+        {
+          "key": "simul",
+          "text": "Do you steam milk while a shot runs, or make milk drinks back to back?",
+          "options": [
+            [
+              "yes",
+              "Yes, most days"
+            ],
+            [
+              "no",
+              "No, mostly one drink at a time, or no milk"
+            ]
+          ]
+        },
+        {
+          "key": "annoyance",
+          "text": "After a week of noting your routine, what bothers you most?",
+          "options": [
+            [
+              "nothing",
+              "Nothing really bothers me"
+            ],
+            [
+              "warmup",
+              "Waiting for it to heat up before the first shot",
+              {
+                "own": [
+                  "bes920",
+                  "oracle"
+                ]
+              }
+            ],
+            [
+              "dialin",
+              "Dialling in each new bag takes too many shots",
+              {
+                "own": [
+                  "oracle",
+                  "jet"
+                ]
+              }
+            ],
+            [
+              "manual",
+              "I want to steer the shot: pre-infusion, blooming, live pressure",
+              {
+                "own": [
+                  "oracle",
+                  "jet"
+                ]
+              }
+            ],
+            [
+              "grinder",
+              "The cup from the built-in grinder disappoints me",
+              {
+                "own": [
+                  "oracle",
+                  "jet"
+                ]
+              }
+            ],
+            [
+              "automation",
+              "I want grinding, tamping and milk done for me",
+              {
+                "own": "bes920"
+              }
+            ]
+          ]
+        },
+        {
+          "key": "cold",
+          "text": "Would you use cold brew or cold espresso from the machine?",
+          "options": [
+            [
+              "yes",
+              "Yes, I'd use them"
+            ],
+            [
+              "no",
+              "No"
+            ]
+          ]
+        }
+      ],
+      "results": {
+        "failing": {
+          "title": "This check is for working machines",
+          "text": "If yours has a fault, start with the free checks in your manual, then use our guide to repairing or retiring an ageing Oracle. It walks through common faults and how to weigh a repair quote."
+        },
+        "keep": {
+          "title": "Keep your machine",
+          "text": "Nothing in your week points to a problem a new model removes. A sale price alone isn't a reason: one reviewer graded the Oracle Dual Boiler 'C- for value'. Spend nothing, and run the one-week log again if something starts to bug you."
+        },
+        "keep-simul": {
+          "title": "Keep it: you'd lose the thing you use most",
+          "text": "You steam while the shot runs or make milk drinks back to back, and your machine already does both at once. The Oracle Jet queues one step after the other, so it would slow you down, and the Oracle Dual Boiler only gives you back what you already have."
+        },
+        "jet-to-odb": {
+          "title": "Your routine backs the Oracle Dual Boiler",
+          "text": "Back-to-back milk drinks are where the Jet's queueing costs you: it does one step after the other. {{product:breville-oracle-dual-boiler}} brews and steams at the same time and adds Auto Dial-In and Manual Mode. If the queue doesn't really slow you down, keep your Jet.",
+          "productId": "breville-oracle-dual-boiler"
+        },
+        "odb-manual": {
+          "title": "Manual Mode is the Oracle Dual Boiler's clearest gain",
+          "text": "{{product:breville-oracle-dual-boiler}} adds a Manual Mode with a live pressure gauge and control of pre-infusion, blooming and extraction time, and it brews and steams at the same time. If steering the shot is what you want, it's the one to buy.",
+          "productId": "breville-oracle-dual-boiler"
+        },
+        "odb-auto": {
+          "title": "Add the automation without losing brew-and-steam",
+          "text": "{{product:breville-oracle-dual-boiler}} is the one model that adds automatic grind, dose, tamp and milk while still brewing and steaming at the same time, as your Dual Boiler does. The Oracle Jet adds the automation but queues milk and coffee one after the other.",
+          "productId": "breville-oracle-dual-boiler"
+        },
+        "dialin-weak": {
+          "title": "Dialling in is a weak reason to replace it",
+          "text": "The Oracle Dual Boiler's Auto Dial-In changes the grind itself; the Jet's Barista Guidance only suggests the change. But in one hands-on test it was no closer to dialled in after 4 shots. Keep your machine unless this is a real daily chore."
+        },
+        "grinder": {
+          "title": "Keep it: a new Oracle isn't a proven grinder fix",
+          "text": "One reviewer says the Jet and Oracle Dual Boiler share the same burrs, and nothing published shows them making a better cup than the Oracle Touch's. That's unknown, not better or worse. Original Oracle owners unhappy with the built-in grinder kept an external grinder instead."
+        },
+        "jet": {
+          "title": "Heat-up or cold coffee: only the Oracle Jet fixes that",
+          "text": "{{product:breville-oracle-jet}} is ready in seconds and adds Cold Brew and Cold Espresso. It fits only if you make one or two drinks at a time, because it queues milk and coffee instead of doing both at once. One review also found its hot water splashes when making an Americano.",
+          "productId": "breville-oracle-jet"
+        }
+      },
+      "rules": [
+        {
+          "when": {
+            "working": "failing"
+          },
+          "result": "failing"
+        },
+        {
+          "when": {
+            "own": "jet",
+            "simul": "yes"
+          },
+          "result": "jet-to-odb"
+        },
+        {
+          "when": {
+            "annoyance": "nothing",
+            "simul": "yes"
+          },
+          "result": "keep-simul"
+        },
+        {
+          "when": {
+            "annoyance": "automation"
+          },
+          "result": "odb-auto"
+        },
+        {
+          "when": {
+            "annoyance": "manual"
+          },
+          "result": "odb-manual"
+        },
+        {
+          "when": {
+            "annoyance": "dialin"
+          },
+          "result": "dialin-weak"
+        },
+        {
+          "when": {
+            "annoyance": "grinder"
+          },
+          "result": "grinder"
+        },
+        {
+          "when": {
+            "own": "jet"
+          },
+          "result": "keep"
+        },
+        {
+          "when": {
+            "simul": "yes"
+          },
+          "result": "keep-simul"
+        },
+        {
+          "when": {
+            "annoyance": "warmup"
+          },
+          "result": "jet"
+        },
+        {
+          "when": {
+            "cold": "yes"
+          },
+          "result": "jet"
+        }
+      ],
+      "default": "keep"
+    }
+  ],
+  "skipped": []
+}
