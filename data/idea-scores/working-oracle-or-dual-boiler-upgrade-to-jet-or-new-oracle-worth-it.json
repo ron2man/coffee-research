@@ -1,0 +1,28 @@
+{
+  "scores": {
+    "demandEvidence": {
+      "score": 3,
+      "reason": "I verified 2 recent signals on 2 sites. ozbargain.com.au/node/965440 (2026-06-28, opened): a Dual Boiler owner asks whether upgrading is worth it, and a reply agrees the cost is hard to justify, which the card renders roughly fairly as a side-grade. youtube.com/watch?v=wNZfGaBL83c (comment 2025-08-05, collected): a Jet owner asks whether the Dual Boiler is a must-have upgrade. A P8w3e7CuZp4 comment (2026-03-28) asking what the Dual Boiler upgrades over the Touch is support only. OzBargain is AU, the YouTube comments are market unknown and none is in the US market, so this stays below 4. Nodes 907945 and 948226 were not opened and would count as the same site anyway."
+    },
+    "competitorGap": {
+      "score": 4,
+      "reason": "I opened coffeeblog.co.uk/sage-oracle-review. It compares the Jet and the new Dual Boiler in detail for buyers choosing between them, but it gives no upgrade advice to owners of a BES920, BES980 or BES990. The ranking Barista Life Jet vs Touch post returns 404. Other results (TechRadar, Tom's Guide) are standalone reviews, judged from the search snippets."
+    },
+    "valueAddWithoutExperience": {
+      "score": 4,
+      "reason": "A gain/lose table keyed to the machine the reader owns, plus a check of what is actually bothering them that routes most readers to keeping their machine, can be built from published specs and owner reports without testing."
+    },
+    "evidenceFeasibility": {
+      "score": 4,
+      "reason": "I opened Breville's US BES995 product page. It confirms dual boilers with PID, simultaneous brew and steam, and an auto-adjusting grinder, but not the pump type or warm-up time. The coffeeblog comparison covers heat-up and queueing, but the older models' specs still need their manuals (try manualslib.mx)."
+    },
+    "commercialFit": {
+      "score": 4,
+      "reason": "There is an honest choice between keeping the machine (perhaps adding a grinder or basket), buying the Jet or buying the Dual Boiler, and the default answer is to keep what you have."
+    },
+    "overlap": {
+      "score": 4,
+      "reason": "The published ageing-oracle-touch-repair-or-replace post covers failing machines with repair quotes, and the published upgrade-from-barista-express-worth-it post covers a different owner. This card is for owners of a working dual-boiler machine."
+    }
+  }
+}
