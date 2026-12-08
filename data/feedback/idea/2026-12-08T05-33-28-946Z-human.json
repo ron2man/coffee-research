@@ -1,0 +1,16 @@
+{
+  "id": "2026-12-08T05-33-28-946Z-human",
+  "agent": "idea",
+  "source": "human",
+  "at": "2026-12-08T05:33:28.946Z",
+  "itemIds": [],
+  "findings": [
+    {
+      "severity": "major",
+      "problem": "Two judge rejections in a row for Australian-only demand: oracle-jet-water-filter-which-fits (one OzBargain deal thread) and dual-boiler-bes920-temperature-fault-triac-probe-or-replace (CoffeeSnobs, OzBargain, a Sydney YouTube owner). AU is not one of our markets (niche.json: US, GB), so CoffeeSnobs, OzBargain and ProductReview AU can support a card but cannot carry it. Before making a card, have at least one dated US or UK owner signal from another site (MoneySavingExpert and Singletrack worked for the Oracle Touch card); otherwise move on to another symptom.",
+      "evidence": "human note by root",
+      "suggestion": "Two judge rejections in a row for Australian-only demand: oracle-jet-water-filter-which-fits (one OzBargain deal thread) and dual-boiler-bes920-temperature-fault-triac-probe-or-replace (CoffeeSnobs, OzBargain, a Sydney YouTube owner). AU is not one of our markets (niche.json: US, GB), so CoffeeSnobs, OzBargain and ProductReview AU can support a card but cannot carry it. Before making a card, have at least one dated US or UK owner signal from another site (MoneySavingExpert and Singletrack worked for the Oracle Touch card); otherwise move on to another symptom."
+    }
+  ],
+  "addressedBy": null
+}
