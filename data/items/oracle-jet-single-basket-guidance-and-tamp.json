@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "oracle-jet-single-basket-guidance-and-tamp",
+  "type": "new-post",
+  "niche": "coffee",
+  "status": "idea",
+  "attempts": 0,
+  "revisions": 0,
+  "createdAt": "2026-12-08T22:08:32.518Z",
+  "updatedAt": "2026-12-08T22:08:32.518Z",
+  "artifacts": {
+    "idea": "data/ideas/oracle-jet-single-basket-guidance-and-tamp.json"
+  },
+  "history": [
+    {
+      "at": "2026-12-08T22:08:32.518Z",
+      "from": null,
+      "to": "idea",
+      "by": "idea",
+      "reason": "generated"
+    }
+  ]
+}

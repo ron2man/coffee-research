@@ -1,0 +1,37 @@
+{
+  "id": "oracle-jet-single-basket-guidance-and-tamp",
+  "question": "I switched my Breville (Sage) Oracle Jet from the double to the single basket, and now the dial-in guidance pushes the grind much coarser and the puck isn't tamped flat. Do I need to change a setting, how do I dial in a single, or should I just stay on the double?",
+  "audience": "Oracle Jet owners (sold as Sage in the UK and Europe) who want single shots or less caffeine and swap in the single basket that comes in the box. Most have no espresso experience and rely on the machine's dial-in guidance.",
+  "market": "US",
+  "language": "en",
+  "pain": "The single basket gives a wavy or uneven puck, and the dial-in guidance sends the grind coarser and coarser, so the single shot never settles even though the double works.",
+  "decision": "Make a few specific changes so the stock single basket works (the right setting, dose, grind direction and a check of the tamp), or stop chasing it and pull a double (or split one) instead. Buying anything is not the default.",
+  "contentType": "troubleshooter-tool",
+  "demand": {
+    "kind": "qualitative",
+    "signals": [
+      {
+        "url": "https://www.youtube.com/watch?v=IXvcgq3PCeM",
+        "date": "2025-12-14",
+        "note": "Comment from an Oracle Jet owner on a cleaning video: they switched from the double to the single basket. Following the machine's suggestion moved them from about grind 31 to 41, they now don't get a decent flat puck, and they ask whether they need to change a setting or tell the machine about the basket."
+      },
+      {
+        "url": "https://www.ozbargain.com.au/node/948226",
+        "date": "2026-02-14",
+        "note": "Deal thread. A commenter (bemybubble) who replaced a dead Oracle Touch with an Oracle Jet says the Jet is the best they've used, but the barista guidance doesn't seem to work for a single cup, and asks whether anyone else has noticed. No reply addressed it."
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=4_-vLW0j2Dk",
+        "date": "2024-12-16",
+        "note": "Support only (a resolved owner report, not a question): a new Oracle Jet owner says they were very worried about seeing waves in the tamp with the single basket, and the video explained where it comes from. This is on the same video platform as the first signal; the second site is OzBargain. CoffeeSnobs and CoffeeGeek searches found no Jet-specific thread, and Reddit, Home-Barista and coffeeforums.co.uk can't be reached from here."
+      }
+    ]
+  },
+  "competitorGap": "Opened BrevTech's 'Why you're getting a wavy tamp on your Breville Oracle' page. It covers the Oracle, the Touch and the Jet, but its fixes are aimed at the double basket (dampen the basket, sand the double basket, replace the fan through its parts shop). It mentions the single basket only in passing and says nothing about the Jet's dial-in guidance or what to change for a single. Breville's Jet instruction book (seen only as search snippets) covers tamping-fan seating, not single-basket dial-in. This revisits the basket area of the rejected oracle-jet-dual-boiler-basket-dose-auto-tamp card (smaller aftermarket baskets), but this card is about the stock single basket and the guidance. Its two counting signals (the Coffee Kev video comment from 2025-12 and the OzBargain comment from 2026-02) are new.",
+  "valueAdd": "A short diagnosis for the stock single basket on the Jet: confirm the basket and dose setting, why the guidance pushes the grind coarser with a smaller dose, which way to move the grind when the puck is wavy, and when a wavy puck points to the tamping fan rather than the grind. It ends with an honest rule: if the single still won't settle after a few shots, pull a double and keep what you have. Nothing needs buying.",
+  "commercialPath": [],
+  "overlapsWith": [
+    "oracle-jet-dual-boiler-basket-dose-auto-tamp",
+    "oracle-jet-shots-fast-watery-grind-setting"
+  ]
+}
