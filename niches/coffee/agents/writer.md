@@ -9,6 +9,7 @@
 ## Product names
 
 - Use tokens for every product, including ones mentioned in passing or as a comparison, such as the Barista Express Impress or the Smart Grinder Pro: `{{product:<product-id>}}`. If a product you want to mention has no card yet, describe it generically ("the manufacturer's standalone grinder") or leave it out, and note the missing card in `reason`.
+- After the first mention, write `{{short:<product-id>}}` ("Bambino Plus", "Oracle Jet", the same in every market) or "it", not the full Breville/Sage name again. Keep the full `{{product:…}}` in the title, the description and the first sentence that names it.
 - Sibling models need their own card token. Never write "{{product:barista-express}} Impress". Without an Impress card, say "the manufacturer's assisted-tamp model" or leave it out, and state none of its features without a claim.
 
 ## Buying caveats
