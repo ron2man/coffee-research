@@ -1,0 +1,250 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-07",
+  "ticks": 24,
+  "agents": {
+    "idea": {
+      "runs": 3,
+      "failed": 0,
+      "minutes": 9.8,
+      "costUsd": 3.63
+    },
+    "critic": {
+      "runs": 6,
+      "failed": 0,
+      "minutes": 5.7,
+      "costUsd": 2.38
+    },
+    "idea-judge": {
+      "runs": 1,
+      "failed": 0,
+      "minutes": 0.6,
+      "costUsd": 0.61
+    }
+  },
+  "failures": [
+    {
+      "at": "2026-12-07T00:06:19.537Z",
+      "workflow": "agent:idea",
+      "agent": "idea",
+      "itemId": null,
+      "error": "Claude CLI is not signed in (claude auth status failed). Run `claude auth login`."
+    },
+    {
+      "at": "2026-12-07T01:06:34.303Z",
+      "workflow": "agent:idea",
+      "agent": "idea",
+      "itemId": null,
+      "error": "Claude CLI is not signed in (claude auth status failed). Run `claude auth login`."
+    },
+    {
+      "at": "2026-12-07T02:06:13.750Z",
+      "workflow": "agent:idea",
+      "agent": "idea",
+      "itemId": null,
+      "error": "Claude CLI is not signed in (claude auth status failed). Run `claude auth login`."
+    },
+    {
+      "at": "2026-12-07T03:06:17.573Z",
+      "workflow": "agent:idea",
+      "agent": "idea",
+      "itemId": null,
+      "error": "Claude CLI is not signed in (claude auth status failed). Run `claude auth login`."
+    },
+    {
+      "at": "2026-12-07T04:06:12.234Z",
+      "workflow": "agent:idea",
+      "agent": "idea",
+      "itemId": null,
+      "error": "Claude CLI is not signed in (claude auth status failed). Run `claude auth login`."
+    },
+    {
+      "at": "2026-12-07T05:06:23.508Z",
+      "workflow": "agent:idea",
+      "agent": "idea",
+      "itemId": null,
+      "error": "Claude CLI is not signed in (claude auth status failed). Run `claude auth login`."
+    },
+    {
+      "at": "2026-12-07T06:06:17.656Z",
+      "workflow": "agent:idea",
+      "agent": "idea",
+      "itemId": null,
+      "error": "Claude CLI is not signed in (claude auth status failed). Run `claude auth login`."
+    }
+  ],
+  "runnerUnavailable": 7,
+  "transitions": [
+    {
+      "itemId": null,
+      "from": "4759f57a0f128dd08d277d8d962645e51785566c",
+      "to": "42a5fd65d6ee6be17f163c2edda91572249a983f",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": null,
+      "from": "42a5fd65d6ee6be17f163c2edda91572249a983f",
+      "to": "6c66a1cc3fb52706dc69630475b7febaed80f57b",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": null,
+      "from": "6c66a1cc3fb52706dc69630475b7febaed80f57b",
+      "to": "b507c53c16f61ca967dc5ad883b09eb44fe1ebbc",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": null,
+      "from": "b507c53c16f61ca967dc5ad883b09eb44fe1ebbc",
+      "to": "b26aca010877434491edb82b9e24c186d7504ba5",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": null,
+      "from": "b26aca010877434491edb82b9e24c186d7504ba5",
+      "to": "848d1f6b3f4694b8e2ca18d44bb13bb1150e362a",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": null,
+      "from": "848d1f6b3f4694b8e2ca18d44bb13bb1150e362a",
+      "to": "9d44a6de2e8d0c4e84ff2c22da1a3c9637e634db",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": null,
+      "from": "9d44a6de2e8d0c4e84ff2c22da1a3c9637e634db",
+      "to": "f804a5497a781df5e43e16b3b60dafe00dfb9bfa",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": null,
+      "from": "f804a5497a781df5e43e16b3b60dafe00dfb9bfa",
+      "to": "764ecbe6a34ae7dcb0f0e31fa8df8dc5cea4784b",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": null,
+      "from": "764ecbe6a34ae7dcb0f0e31fa8df8dc5cea4784b",
+      "to": "efd8a5ee616f7fc7282764b42487da8330d8e6fb",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": null,
+      "from": "efd8a5ee616f7fc7282764b42487da8330d8e6fb",
+      "to": "b99f9012de46a46c3aebb1a7642a55f59d643a71",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": null,
+      "from": "b99f9012de46a46c3aebb1a7642a55f59d643a71",
+      "to": "e529104f4077c694f72735feb476a2a83a173018",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": null,
+      "from": "e529104f4077c694f72735feb476a2a83a173018",
+      "to": "6ee9171645f7f35d5fef4af3a48124513e75e2f0",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": null,
+      "from": "6ee9171645f7f35d5fef4af3a48124513e75e2f0",
+      "to": "90c121a58a826f28d84d94edfccb000fea61c0d1",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": null,
+      "from": "90c121a58a826f28d84d94edfccb000fea61c0d1",
+      "to": "5e22735825a22eca05d3428ebf36ca5e72c9d8a8",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": "ageing-oracle-touch-repair-quote-or-replace",
+      "from": null,
+      "to": "published",
+      "by": "publish-sync"
+    },
+    {
+      "itemId": null,
+      "from": "5e22735825a22eca05d3428ebf36ca5e72c9d8a8",
+      "to": "20355a11a7e48349ca6f346f80f140626a4833a7",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": null,
+      "from": "20355a11a7e48349ca6f346f80f140626a4833a7",
+      "to": "afcfb19542e15028ff0462ddaf849c7b822b0e6f",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": null,
+      "from": "afcfb19542e15028ff0462ddaf849c7b822b0e6f",
+      "to": "c33f8f879f2b4a83ff33a27a87072c03a0abce76",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": null,
+      "from": "c33f8f879f2b4a83ff33a27a87072c03a0abce76",
+      "to": "5f96299d5132dca41c66874404ee831602162998",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": null,
+      "from": "5f96299d5132dca41c66874404ee831602162998",
+      "to": "29d07d3fc0a03188659f7ec88b7044052ce226f9",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": null,
+      "from": "29d07d3fc0a03188659f7ec88b7044052ce226f9",
+      "to": "436b63f6dd289110ff28935984580f185ed66e14",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": null,
+      "from": "436b63f6dd289110ff28935984580f185ed66e14",
+      "to": "a0a1b032500515981fd3d9eabc9c852bdb6c035b",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": null,
+      "from": "a0a1b032500515981fd3d9eabc9c852bdb6c035b",
+      "to": "b41d2d5f8ac4cad1d610d13953ced5d228c480e8",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": "dual-boiler-bes920-temperature-fault-triac-probe-or-replace",
+      "from": null,
+      "to": "idea",
+      "by": "idea"
+    },
+    {
+      "itemId": null,
+      "from": "b41d2d5f8ac4cad1d610d13953ced5d228c480e8",
+      "to": "35b29ea04b7b43ae24445d4d86a88dfb94602b76",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": "dual-boiler-bes920-temperature-fault-triac-probe-or-replace",
+      "from": "idea",
+      "to": "rejected",
+      "by": "idea-judge"
+    },
+    {
+      "itemId": null,
+      "from": "35b29ea04b7b43ae24445d4d86a88dfb94602b76",
+      "to": "beea715a95673aedff50794065067a7ed63801fe",
+      "by": "catalog-sync"
+    }
+  ],
+  "focus": [
+    {
+      "status": "completed",
+      "trigger": "idea queue empty",
+      "added": [],
+      "removed": [],
+      "error": null
+    }
+  ]
+}
