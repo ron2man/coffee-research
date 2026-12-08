@@ -1,47 +1,46 @@
 {
   "scores": {
     "readerValueVsCompetitors": {
-      "score": 4,
-      "reason": "The draft gives a one-week log the reader runs on their own machine and a rule that matches each annoyance to a model. Examples: \"You already own the feature that matters most here\" and \"Only the {{short:breville-oracle-jet}} removes it.\" None of the three competitors I opened does this. Seattle Coffee Gear and T3 sort models for new buyers, and coffeeblog compares the Jet with the Dual Boiler. It isn't a 5 because the grinder branch ends in \"will cover the choice\", which points to a guide that doesn't exist."
+      "score": 5,
+      "reason": "All three pages I opened are buyer reviews. coffeeblog frames the choice as workflow for new buyers, Expert Reviews only notes the old models are 'entering retirement', and Boss Hunting rates the machine without advising owners. The draft starts from the reader's own machine ('check what you'd be paying for twice'), gives a five-question log to fill in, and routes each annoyance to the one model that fixes it or to keeping the machine. Nothing is left blocking."
     },
     "distinctivenessVoice": {
       "score": 4,
-      "reason": "It commits from the first line: \"keep it. A sale price isn't a reason to replace it.\" The voice is human (\"the result I'd expect most often\"), and the annoyance branches are varied rather than built from one template. The verdict could land slightly harder in the Jet-owner branch, but this is a clear opinion, not a report."
+      "reason": "It holds one clear opinion from the first line: 'keep it. A sale price isn't a reason to replace it.' It also gives first-person judgements such as 'In my view, only the first changes a typical morning' and 'that's the step I'd take before replacing a working one.' The annoyance branches all follow the same bold-lead template, which reads a little mechanically."
     },
     "honestyAboutLimits": {
       "score": 5,
-      "reason": "It names the unknowns once and plainly: \"Nobody I found has compared the old and new grinders or their cups, so whether the new one is better is unknown\" and \"I did not test these products, and I found no recorded owner in our markets who replaced a working Oracle.\" It doesn't hedge every sentence."
+      "reason": "It states each unknown once and plainly. On the grinder: 'Nobody I found has compared the old and new grinders or their cups, so whether the new one is better is unknown.' On the external grinder: 'I haven't researched which grinder pairs best with an Oracle... so this guide doesn't name a model.' The sources section says 'I did not test these products' and that no in-market owner who upgraded was found."
     },
     "evidenceIntegrity": {
       "score": 4,
-      "reason": "Every product fact maps to a supported claim, with reviewer and owner quotes attributed (\"C- for value\", \"no closer to being dialled in after 4 shots\", \"a bit meh\"). The original Oracle's simultaneous brew and steam rests on one product page plus owner comments, and the draft scopes it to exactly that. \"It's the one model that adds all of that without taking anything away\" is editorial judgement, not a claim, but it reads fairly against the claims."
+      "reason": "Every product fact maps to a supported claim and keeps its attribution, for example Auto Queue (auto-queue-sequential), 'no closer to being dialled in after 4 shots' (review-auto-dial-in-slow) and 'C- for value' (review-warmup-and-value). One sentence may be slightly too strong: 'Nobody I found has compared the old and new grinders or their cups.' Boss Hunting's reviewer says the Oracle Touch 'pulled better shots', which is an informal comparison. No card currently records it."
     },
     "topicFit": {
       "score": 5,
-      "reason": "It answers the brief's thesis for its reader. Keeping the machine is the default, the Jet is ruled out for anyone who steams during a shot, and there are separate branches for BES920, Oracle, Touch and Jet owners, a link out for failing machines, and the reviewer's value grade."
+      "reason": "It answers the brief's thesis directly. It keeps the machine by default, says the Jet is a step down for anyone who steams while a shot runs, and the Oracle Dual Boiler is bought only for a named gap. It includes every mustInclude item: the per-model 'what you already have' lines, the one-week log, the Auto Dial-In caveat, the unknown grinder comparison, the C- value grade and the failing-machine link."
     }
   },
   "wouldForward": true,
   "competitorComparison": [
     {
-      "url": "https://seattlecoffeegear.com/blogs/scg-blog/which-breville-espresso-machine-is-right-for-you-updated",
-      "weGiveThatTheyDont": "A starting point for owners of the older machines: what a Touch, Oracle or Dual Boiler already has, a free one-week test, and which annoyance justifies which model. SCG doesn't mention the Oracle Touch or give any upgrade or keep-yours advice."
+      "url": "https://coffeeblog.co.uk/sage-oracle-review/",
+      "weGiveThatTheyDont": "coffeeblog is a Jet vs Dual Boiler review for new buyers with no advice for current owners. We start from the reader's working machine, give a one-week log to run on it, and make keeping the machine the default."
     },
     {
-      "url": "https://www.t3.com/home-living/coffee-machines/sage-the-oracle-jet-review",
-      "weGiveThatTheyDont": "The plain point that the Jet queues milk and coffee while every older dual-boiler machine does both at once. T3 doesn't discuss simultaneous brew and steam and gives existing owners no advice."
+      "url": "https://www.expertreviews.co.uk/kitchen/coffee-machines/sage-oracle-dual-boiler-review",
+      "weGiveThatTheyDont": "Expert Reviews says the old Oracle and Touch are 'entering retirement' but gives their owners nothing to act on. We spell out what each older model already does (simultaneous brew and steam) and which annoyance, if any, justifies the new Oracle Dual Boiler or the Jet."
     },
     {
-      "url": "https://coffeeblog.co.uk/sage-oracle-touch-bean-to-cup-espresso-machine/",
-      "weGiveThatTheyDont": "Coffeeblog has the same feature facts (queuing, Auto Dial-In, shared Baratza burrs) but frames them for a new buyer choosing between the Jet and the Dual Boiler. It never tells a Touch owner whether to keep the machine, or that a new grinder isn't a proven fix for the cup."
+      "url": "https://www.bosshunting.com.au/lifestyle/drink/breville-oracle-dual-boiler-review",
+      "weGiveThatTheyDont": "Boss Hunting gives a rating with no decision path for owners. We give a decision rule for each annoyance, including the Jet's queued workflow and the advice to add an external grinder when the cup is the complaint rather than replace the machine."
     }
   ],
-  "blockingActions": [
-    "Rewrite the grinder part of 'The smallest sensible purchase' so it doesn't depend on the unpublished guide. Remove \"{{guide:grinder-for-oracle-and-oracle-touch|Our guide to adding a grinder to an Oracle}} will cover the choice.\" and end that paragraph with a complete next step, for example that the step is a separate espresso grinder rather than a new machine, and that we haven't researched which grinder pairs best with an Oracle. If the branch can't stand alone, hold the post until that guide is published."
-  ],
+  "blockingActions": [],
   "optionalImprovements": [
-    "The ending recommends buying \"a separate grinder\", but no grinder card or offer backs it. Add an offer for an espresso grinder once that research exists.",
-    "The title names only the Oracle Touch (\"{{product:breville-oracle-touch}} still works? Keep it unless one thing bugs you\"), while the post also serves Dual Boiler and original Oracle owners. Consider something like \"Working Oracle or Dual Boiler? Keep it unless one thing bugs you\", which still reads well with both market names filled in.",
-    "In the Jet-owner branch, \"Only the first changes a typical morning\" is editorial. Mark it as your judgement, for example \"In my view, only the first...\"."
+    "The grinder branch recommends an external grinder ('added an external grinder... this guide doesn't name a model'), but no card or offer covers one. Add a grinder card and the grinder-for-oracle-and-oracle-touch guide, then give that branch an offer and a guide link.",
+    "Soften or add to 'Nobody I found has compared the old and new grinders or their cups'. Boss Hunting's Oracle Dual Boiler reviewer says the Oracle Touch 'pulled better shots'. Record that as an attributed, low-weight claim on a card, or reword the sentence to 'nobody has compared them side by side with measurements'.",
+    "Re-read the BES980 manual's features page so the original Oracle's simultaneous brew and steam can be stated as a manufacturer fact. It currently rests on 'The manufacturer's product page lists a dual boiler...' and owner comments.",
+    "Vary the structure of a few annoyance branches. Every one opens with a bold 'You ...' lead and closes with a verdict sentence, which starts to read like a template."
   ]
 }
