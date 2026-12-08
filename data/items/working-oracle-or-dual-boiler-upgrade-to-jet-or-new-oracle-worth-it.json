@@ -3,17 +3,18 @@
   "id": "working-oracle-or-dual-boiler-upgrade-to-jet-or-new-oracle-worth-it",
   "type": "new-post",
   "niche": "coffee",
-  "status": "briefed",
+  "status": "drafted",
   "attempts": 0,
   "revisions": 0,
   "createdAt": "2026-12-08T04:10:05.774Z",
-  "updatedAt": "2026-12-08T11:06:51.174Z",
+  "updatedAt": "2026-12-08T12:08:51.978Z",
   "artifacts": {
     "idea": "data/ideas/working-oracle-or-dual-boiler-upgrade-to-jet-or-new-oracle-worth-it.json",
     "idea-judge": "data/idea-scores/working-oracle-or-dual-boiler-upgrade-to-jet-or-new-oracle-worth-it.json",
     "research": "data/research/working-oracle-or-dual-boiler-upgrade-to-jet-or-new-oracle-worth-it.json",
     "angle": "data/briefs/working-oracle-or-dual-boiler-upgrade-to-jet-or-new-oracle-worth-it.json",
-    "toolsmith": "data/tools/working-oracle-or-dual-boiler-upgrade-to-jet-or-new-oracle-worth-it.json"
+    "toolsmith": "data/tools/working-oracle-or-dual-boiler-upgrade-to-jet-or-new-oracle-worth-it.json",
+    "writer": "content/drafts/working-oracle-or-dual-boiler-upgrade-to-jet-or-new-oracle-worth-it.json"
   },
   "history": [
     {
@@ -43,6 +44,13 @@
       "to": "briefed",
       "by": "angle",
       "reason": "There is a distinct contribution. Every page I opened (ECS Coffee, Expert Reviews, Seattle Coffee Gear), plus the three the research step read, compares the Oracle Jet and the new Oracle Dual Boiler for new buyers. None of them starts from the machine the reader already owns, and none tells someone with a working Dual Boiler, Oracle or Oracle Touch what they would gain or lose. Manufacturer manuals and hands-on reviews support a decision rule that depends on which machine you own and what annoys you, with keeping your machine as the default. The Jet gives up simultaneous brew and steam, which all three older machines have. The new Oracle Dual Boiler adds automation (Auto Dial-In, motorised grind), a Manual Mode with a pressure gauge and a bigger screen. Nothing measured shows that its grinder makes a better cup than the Touch's."
+    },
+    {
+      "at": "2026-12-08T12:08:51.978Z",
+      "from": "briefed",
+      "to": "drafted",
+      "by": "writer",
+      "reason": "Cards I opened: knowledge/machines/breville-oracle-jet.md, knowledge/machines/breville-oracle-dual-boiler.md, knowledge/machines/breville-oracle-touch.md, knowledge/machines/breville-oracle.md and knowledge/machines/sage-dual-boiler.md. Every claim ID cited is `supported` on its card. Two claims are not cited because they are unknown: breville-oracle-jet/simultaneous-brew-steam and breville-oracle-touch/burrs-vs-new-oracles. The burr comparison appears in the prose only as an unknown.\n\nThe description has no product tokens. With tokens, the raw string was over the 160-character schema limit, so I wrote 'Oracle' generically.\n\nNotes:\n\n(1) The brief says all three older machines brew and steam at once. The cards only show this for the Dual Boiler (product pages) and the Oracle Touch (manual). For the original Oracle, the cards support a dual boiler, auto grind/dose/tamp and Auto MilQ (from one product page), plus owners calling one-touch milk during extraction 'a game changer'. I scoped the Oracle line to exactly that. Please re-read the BES980 manual's features page so it can be stated as a manufacturer fact.\n\n(2) The market notes are in the sources section only. The body scopes the 40 mm Baratza detail to 'one edition of the Jet manual'. I didn't say the model numbers are the same in both markets: the Dual Boiler card lists BES920 and SES920.\n\n(3) No body text says the Oracles are still sold in other markets. That fact is only in a card note, not a claim statement.\n\n(4) I kept 'hands-on' out of the body, following the style guide.\n\n(5) offerIds follow the brief: the Oracle Dual Boiler is the pick and the Oracle Jet the alternative. The reader's own machines are not offered.\n\n(6) For readers whose complaint is the grinder, the smallest sensible purchase is a separate espresso grinder. No card covers grinder pairing or dosing for the Oracle or Touch, so I linked a guide that doesn't exist yet, `grinder-for-oracle-and-oracle-touch`. It needs research.\n\n(7) No inline links in the body.\n\nPre-return checks I ran:\n- Every product fact sentence maps to a claim with the same attribution.\n- Every claims entry has a body sentence.\n- Every product named is a token in productIds.\n- 'Breville', 'Sage', 'US' and 'UK' appear only in the sources section."
     }
   ]
 }

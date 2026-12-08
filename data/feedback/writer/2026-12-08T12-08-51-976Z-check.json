@@ -1,0 +1,18 @@
+{
+  "id": "2026-12-08T12-08-51-976Z-check",
+  "agent": "writer",
+  "source": "check",
+  "at": "2026-12-08T12:08:51.976Z",
+  "itemIds": [
+    "working-oracle-or-dual-boiler-upgrade-to-jet-or-new-oracle-worth-it"
+  ],
+  "findings": [
+    {
+      "severity": "minor",
+      "problem": "working-oracle-or-dual-boiler-upgrade-to-jet-or-new-oracle-worth-it: links to guide grinder-for-oracle-and-oracle-touch, which doesn't exist yet (rendered as plain text)",
+      "evidence": "deterministic check",
+      "suggestion": "Address in the prompt if it recurs."
+    }
+  ],
+  "addressedBy": null
+}
