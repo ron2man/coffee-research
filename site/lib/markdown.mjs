@@ -1,6 +1,6 @@
 // Small, strict Markdown renderer for posts. Everything is escaped; only known syntax becomes HTML.
 // Supports: ## / ### headings, paragraphs, - and 1. lists, > quotes, | tables |, **bold**, *italic*,
-// `code`, [links](https://…), and component markers on their own line: {{tool <id>}}, {{pricebox}}.
+// `code`, [links](https://…) and [links](/site/path/), and component markers on their own line: {{tool <id>}}, {{pricebox}}.
 export function escape(value) {
   return String(value).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]);
 }
@@ -8,10 +8,11 @@ export function escape(value) {
 export function inline(text) {
   let html = '';
   let cursor = 0;
-  const pattern = /\[([^\]]+)\]\((https?:\/\/[^\s)]+)\)|\*\*([^*]+)\*\*|\*([^*\s][^*]*)\*|`([^`]+)`/g;
+  // Links: absolute https URLs, or site paths ("/en-us/guides/…/") that {{guide:…}} tokens resolve to.
+  const pattern = /\[([^\]]+)\]\((https?:\/\/[^\s)]+|\/(?!\/)[^\s)]*)\)|\*\*([^*]+)\*\*|\*([^*\s][^*]*)\*|`([^`]+)`/g;
   for (const m of text.matchAll(pattern)) {
     html += escape(text.slice(cursor, m.index));
-    if (m[1]) html += `<a href="${escape(m[2])}" rel="noopener">${inline(m[1])}</a>`;
+    if (m[1]) html += `<a href="${escape(m[2])}"${m[2].startsWith('/') ? '' : ' rel="noopener"'}>${inline(m[1])}</a>`;
     else if (m[3]) html += `<strong>${escape(m[3])}</strong>`;
     else if (m[4]) html += `<em>${escape(m[4])}</em>`;
     else if (m[5]) html += `<code>${escape(m[5])}</code>`;

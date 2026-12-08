@@ -107,6 +107,7 @@ test('no built page shows an unresolved token or "<Brand> the <Model>"', () => {
         assert.doesNotMatch(data[1], /\{\{/, `${mode} ${page}: unresolved token in a tool`);
       }
       assert.doesNotMatch(html, /\b(Sage|Breville) the /, `${mode} ${page}: "<Brand> the <Model>"`);
+      assert.doesNotMatch(html, /\]\((https?:\/\/|\/)[^)\s]*\)/, `${mode} ${page}: a Markdown link shown as text`);
     }
   }
 });
@@ -376,6 +377,12 @@ test('markdown escapes HTML and only allows http links', () => {
   assert.doesNotMatch(blocks[0].html, /<script>/);
   assert.doesNotMatch(blocks[0].html, /href="javascript/);
   assert.match(blocks[0].html, /href="https:\/\/ok.test"/);
+});
+
+test('markdown: links to site paths (resolved {{guide:…}} tokens) become links; protocol-relative ones do not', () => {
+  const { blocks } = parseMarkdown('Descale it ([our routine](/en-us/guides/clean/) walks through it). [x](//evil.test/)');
+  assert.match(blocks[0].html, /\(<a href="\/en-us\/guides\/clean\/">our routine<\/a> walks/);
+  assert.doesNotMatch(blocks[0].html, /href="\/\/evil/);
 });
 
 test('markdown: a list right after a line of text is a list, as in CommonMark', () => {
