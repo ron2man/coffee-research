@@ -140,23 +140,30 @@ function productOffers({ site, market, productId, offers, now }) {
   };
 }
 // Read by site.js for the affiliate_click event (rebuild-spec 9).
-const trackAttrs = (productId, offer, market, position) => `data-product="${escape(productId)}" data-seller="${escape(offer.seller)}" data-market="${escape(market.id)}" data-position="${position}"`;
-const priceText = (offer, market) => formatPrice(offer.price, offer.currency, `${market.language}-${market.id}`);
-const checkedText = (offer) => `checked ${Math.max(1, Math.round(offer.ageHours))}h ago`;
+const trackAttrs = (productId, offer, market, position) => `data-product="${escape(productId)}" data-seller="${escape(offer.seller)}" data-market="${escape(market.id)}" data-position="${position}" data-link-type="${escape(offer.type ?? 'affiliate')}"`;
+const priceText = (offer, market) => `${offer.manual ? 'about ' : ''}${formatPrice(offer.price, offer.currency, `${market.language}-${market.id}`)}`;
+// A hand-entered price shows the day it was checked; a live one how many hours ago.
+const checkedText = (offer, market) => (offer.manual
+  ? `checked ${new Intl.DateTimeFormat(`${market.language}-${market.id}`, { day: 'numeric', month: 'short', timeZone: 'UTC' }).format(new Date(offer.checkedAt))}`
+  : `checked ${Math.max(1, Math.round(offer.ageHours))}h ago`);
+// Affiliate links are sponsored; a plain store link (no program yet) is not.
+const offerRel = (offer) => (offer.type === 'store' ? 'nofollow noopener' : 'sponsored nofollow noopener');
 const noOffersText = (market, sold) => (sold ? `No ${shortLabel(market)} listing tracked yet` : `No ${shortLabel(market)} model in our records yet`);
 
 export function priceBox({ site, market, productIds, offers, now }) {
   if (!productIds.length) return '';
+  let anyManual = false;
   const rows = productIds.map((productId) => {
     const { name, sold, list } = productOffers({ site, market, productId, offers, now });
+    if (list.some((offer) => offer.manual && offer.showPrice)) anyManual = true;
     let action;
     if (!sold || !list.length) action = `<span class="pb-none">${escape(noOffersText(market, sold))}</span>`;
     else {
       action = list.map((offer) => {
         const price = offer.showPrice
-          ? `<span class="pb-price">${escape(priceText(offer, market))}</span><span class="pb-age">${checkedText(offer)}</span>`
+          ? `<span class="pb-price">${escape(priceText(offer, market))}</span><span class="pb-age">${checkedText(offer, market)}</span>`
           : '<span class="pb-price pb-stale">Check current price</span>';
-        return `<span class="pb-offer"><a class="pb-button" href="${escape(offer.url)}" rel="sponsored nofollow noopener" target="_blank" ${trackAttrs(productId, offer, market, 'pricebox')}>${escape(offer.sellerName ?? offer.seller)}</a>${price}${offer.mock ? '<span class="pb-mock">mock</span>' : ''}</span>`;
+        return `<span class="pb-offer"><a class="pb-button" href="${escape(offer.url)}" rel="${offerRel(offer)}" target="_blank" ${trackAttrs(productId, offer, market, 'pricebox')}>${escape(offer.sellerName ?? offer.seller)}</a>${price}${offer.mock ? '<span class="pb-mock">mock</span>' : ''}</span>`;
       }).join('');
     }
     return `<li class="pb-row" id="buy-${escape(productId)}"><span class="pb-name">${escape(name)}</span><span class="pb-action">${action}</span></li>`;
@@ -164,7 +171,7 @@ export function priceBox({ site, market, productIds, offers, now }) {
   return `<aside class="pricebox" aria-label="Where to buy">
 <h2 class="pb-title">Where to buy <span>${escape(marketLabel(market))}</span></h2>
 <ul>${rows}</ul>
-<p class="pb-note">Prices older than 48 hours are hidden. The recommendation above doesn’t change with the price, and keeping what you have is always an option.</p>
+<p class="pb-note">${anyManual ? 'Prices marked “about” were checked by hand on the date shown; the shop has today’s price.' : 'Prices older than 48 hours are hidden.'} The recommendation above doesn’t change with the price, and keeping what you have is always an option.</p>
 </aside>`;
 }
 
@@ -192,6 +199,9 @@ export function picker(tool) {
 const SHORT_HONESTY = 'From manuals, published tests and owner reports, not our own testing. <a href="#how-made">How this guide was put together</a>.';
 const FULL_HONESTY = 'We haven’t tested these products ourselves. This guide is built from the makers’ manuals, published tests and owner reports, listed below. When a guide includes a measurement or a photo of our own, it names who took it and when.';
 
+// The collapsed sources section; the PriceBox goes right before it.
+const SOURCES_OPEN = '<details class="sources" id="how-made">';
+
 /** Render a post body: lead paragraph, components, and a collapsed sources section. */
 export function postBody({ post, site, market, offers, now }) {
   const { blocks, headings } = parseMarkdown(post.body);
@@ -202,7 +212,7 @@ export function postBody({ post, site, market, offers, now }) {
   for (const block of blocks) {
     if (block.type === 'heading' && /^how this guide was put together/i.test(block.text)) {
       inSources = true;
-      html += `<details class="sources" id="how-made"><summary>${inline(block.text)}</summary>`;
+      html += `${SOURCES_OPEN}<summary>${inline(block.text)}</summary>`;
       // The full honesty note; the top of the guide carries the short one (postPage).
       if (!post.humanData?.length) html += `<p class="sources-note">${FULL_HONESTY}</p>`;
       continue;
@@ -226,7 +236,7 @@ export function postBody({ post, site, market, offers, now }) {
   // Offers are what the guide recommends buying, never the product the reader already owns.
   if (!priceBoxShown && post.offerIds?.length) {
     const box = priceBox({ site, market, productIds: post.offerIds, offers, now });
-    html = inSources ? html.replace('<details class="sources">', `${box}<details class="sources">`) : html + box;
+    html = inSources ? html.replace(SOURCES_OPEN, `${box}${SOURCES_OPEN}`) : html + box;
   }
   return { html, headings: headings.filter((h) => h.level === 2 && !/^how this guide/i.test(h.text)) };
 }
@@ -237,15 +247,15 @@ export function pickCard({ site, market, productId, offers, now, keep }) {
   const { name, sold, list } = productOffers({ site, market, productId, offers, now });
   const offer = sold ? list[0] : null;
   const price = !offer ? `<p class="pick-none">${escape(noOffersText(market, sold))}</p>`
-    : offer.showPrice ? `<p class="pick-price-line"><span class="pick-price">${escape(priceText(offer, market))}</span> <span class="pick-age">${checkedText(offer)}</span></p>`
+    : offer.showPrice ? `<p class="pick-price-line"><span class="pick-price">${escape(priceText(offer, market))}</span> <span class="pick-age">${checkedText(offer, market)}</span></p>`
     : '<p class="pick-price-line"><span class="pick-price pick-stale">Check current price</span></p>';
-  const button = offer ? `<a class="pick-button" href="${escape(offer.url)}" rel="sponsored nofollow noopener" target="_blank" ${trackAttrs(productId, offer, market, 'pick')}>View at ${escape(offer.sellerName ?? offer.seller)}</a>${offer.mock ? ' <span class="pb-mock">mock</span>' : ''}` : '';
+  const button = offer ? `<a class="pick-button" href="${escape(offer.url)}" rel="${offerRel(offer)}" target="_blank" ${trackAttrs(productId, offer, market, 'pick')}>View at ${escape(offer.sellerName ?? offer.seller)}</a>${offer.mock ? ' <span class="pb-mock">mock</span>' : ''}` : '';
   const more = list.length > 1 ? `Compare ${list.length} sellers` : 'Where to buy';
   return `<section class="pick" aria-label="Our pick">
 <p class="pick-label">Our pick</p>
 <p class="pick-name">${escape(name)}</p>
 ${price}
-${offer ? '<p class="pick-note">Affiliate link: we may earn a commission. It never changes the pick.</p>' : ''}
+${offer?.type === 'affiliate' ? '<p class="pick-note">Affiliate link: we may earn a commission. It never changes the pick.</p>' : ''}
 ${button}
 <a class="pick-compare" href="#buy-${escape(productId)}">${more}</a>
 ${keep ? `<p class="pick-keep">Keep yours? <a href="#${keep.id}">${inline(keep.text)}</a></p>` : ''}

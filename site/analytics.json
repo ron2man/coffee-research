@@ -8,6 +8,7 @@
     { "parameterName": "product_id", "displayName": "Product", "description": "Product of an affiliate link" },
     { "parameterName": "seller", "displayName": "Seller", "description": "Seller of an affiliate link" },
     { "parameterName": "position", "displayName": "Link position", "description": "Where on the page the affiliate link was" },
+    { "parameterName": "link_type", "displayName": "Link type", "description": "affiliate, or store for a plain shop link before an affiliate program" },
     { "parameterName": "tool_state", "displayName": "Tool state", "description": "Result shown by the page's tool when a link was clicked" },
     { "parameterName": "tool_id", "displayName": "Tool", "description": "Interactive tool id" },
     { "parameterName": "result", "displayName": "Tool result", "description": "Result a reader reached in a tool" },

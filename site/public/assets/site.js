@@ -42,13 +42,15 @@
   var toolState = {};
 
   document.addEventListener('click', function (event) {
-    var link = event.target.closest && event.target.closest('a[rel~="sponsored"][data-product]');
+    // Every offer link, affiliate or a plain store link (data-link-type), so buying intent shows before programs exist.
+    var link = event.target.closest && event.target.closest('a[data-product][data-seller]');
     if (!link) return;
     track('affiliate_click', {
       product_id: link.getAttribute('data-product'),
       seller: link.getAttribute('data-seller'),
       market: link.getAttribute('data-market'),
       position: link.getAttribute('data-position'),
+      link_type: link.getAttribute('data-link-type') || 'affiliate',
       tool_state: toolState[link.getAttribute('data-product')] || 'none'
     });
   });

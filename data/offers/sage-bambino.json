@@ -1,0 +1,41 @@
+{
+  "productId": "sage-bambino",
+  "variants": [
+    {
+      "market": "US",
+      "sku": "BES450BSS1BUS1",
+      "offers": [
+        {
+          "seller": "breville-us",
+          "sellerName": "Breville",
+          "type": "store",
+          "priceSource": "manual",
+          "url": "https://www.breville.com/en-us/product/bes450?sku=BES450BSS1BUS1",
+          "price": 249.95,
+          "currency": "USD",
+          "availability": "in_stock",
+          "checkedAt": "2026-12-07T12:00:00Z",
+          "linkOk": true
+        }
+      ]
+    },
+    {
+      "market": "GB",
+      "sku": "SES450BSS4GUK1",
+      "offers": [
+        {
+          "seller": "sage-uk",
+          "sellerName": "Sage Appliances",
+          "type": "store",
+          "priceSource": "manual",
+          "url": "https://www.sageappliances.com/en-gb/product/bes450",
+          "price": 329.95,
+          "currency": "GBP",
+          "availability": "in_stock",
+          "checkedAt": "2026-12-08T12:00:00Z",
+          "linkOk": true
+        }
+      ]
+    }
+  ]
+}
