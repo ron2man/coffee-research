@@ -19,6 +19,14 @@
   }
   document.addEventListener('DOMContentLoaded', chooseMarket);
 
+  // A link to a collapsed section (#how-made) opens it, in browsers that don't do so themselves.
+  function openTarget() {
+    var target = location.hash && document.getElementById(location.hash.slice(1));
+    if (target && target.tagName === 'DETAILS') target.open = true;
+  }
+  document.addEventListener('DOMContentLoaded', openTarget);
+  window.addEventListener('hashchange', openTarget);
+
   document.addEventListener('click', function (event) {
     var link = event.target.closest && event.target.closest('[data-market]');
     if (link) set(link.getAttribute('data-market'));
