@@ -1,0 +1,147 @@
+{
+  "slug": "working-oracle-or-dual-boiler-upgrade-worth-it",
+  "itemId": "working-oracle-or-dual-boiler-upgrade-to-jet-or-new-oracle-worth-it",
+  "claims": [
+    {
+      "statement": "The Oracle Jet manual describes 'Auto Queue' as a feature that 'allows to sequence the next function during selected milk based drinks': 'Brew coffee first and queue milk texturing' or 'Texture milk first and queue coffee brewing.'",
+      "claimIds": [
+        "breville-oracle-jet/auto-queue-sequential"
+      ]
+    },
+    {
+      "statement": "A hands-on review of the Oracle Jet and Oracle Dual Boiler lists the Jet's 'Slower workflow: you can't make espresso and steam milk simultaneously' and 'Faster ready time: seconds, not minutes, as it has on-demand thermojet heaters, not boilers'. It concludes that 'The real plus for the Oracle Dual Boiler is workflow, with the ability to pull shots and steam milk at the same time', and that the heating difference 'doesn't affect cup quality'.",
+      "claimIds": [
+        "breville-oracle-jet/no-simultaneous-brew-steam-review"
+      ]
+    },
+    {
+      "statement": "The Oracle Jet heats with a ThermoJet ('Digitally printed heating circuit'), not boilers.",
+      "claimIds": [
+        "breville-oracle-jet/thermojet-not-boiler"
+      ]
+    },
+    {
+      "statement": "Sage and Breville US specify that the Dual Boiler heating system delivers simultaneous extraction and steam.",
+      "claimIds": [
+        "sage-dual-boiler/simultaneous-brewing-and-steaming",
+        "sage-dual-boiler/simultaneous-us"
+      ]
+    },
+    {
+      "statement": "The Dual Boiler has no built-in grinder in either market.",
+      "claimIds": [
+        "sage-dual-boiler/no-built-in-grinder"
+      ]
+    },
+    {
+      "statement": "The Oracle Touch manual's features page lists hands-free automatic grind, dose and tamp; a 'Grind size dial'; 'Precision conical burrs'; automatic hands-free milk texturing; 'Simultaneous coffee & steam' from two stainless steel boilers dedicated to espresso and steam; and dual pumps.",
+      "claimIds": [
+        "breville-oracle-touch/features-grind-dial-simultaneous"
+      ]
+    },
+    {
+      "statement": "Breville's US page for the original Oracle (BES980), which also had a dual boiler, auto grind/dose/tamp and Auto MilQ, says 'This model has been discontinued.'",
+      "claimIds": [
+        "breville-oracle-dual-boiler/original-oracle-discontinued-us"
+      ]
+    },
+    {
+      "statement": "In a November 2026 OzBargain thread, owners of the original Oracle called one-touch milk during extraction 'a game changer'; others called the built-in grinder 'a bit meh' and kept an external grinder; one said the grinder is 'only a pain with multiple coffees' because grinds after the first come out coarser and need about one step finer.",
+      "claimIds": [
+        "breville-oracle-dual-boiler/owner-oracle-workflow"
+      ]
+    },
+    {
+      "statement": "Breville's US page and Sage's UK page mark the Oracle Touch (BES990) and the original Oracle (BES980) as discontinued; a review of the current range says 'The range is now Oracle Jet and the Oracle Dual Boiler.'",
+      "claimIds": [
+        "breville-oracle-touch/discontinued-us-gb",
+        "breville-oracle/discontinued-us-gb"
+      ]
+    },
+    {
+      "statement": "The Oracle Dual Boiler's stainless steel dual boilers allow espresso extraction while steaming milk simultaneously.",
+      "claimIds": [
+        "breville-oracle-dual-boiler/dual-boilers-simultaneous"
+      ]
+    },
+    {
+      "statement": "The Oracle Jet manual says the ThermoJet heating system is 'Ready to go in seconds'.",
+      "claimIds": [
+        "breville-oracle-jet/thermojet-ready-seconds"
+      ]
+    },
+    {
+      "statement": "A hands-on review says the Oracle Dual Boiler 'is ready after just 5 minutes', that the portafilter and group take about 10 minutes to warm evenly, and rates it 'an A- for features, and a C- for value'.",
+      "claimIds": [
+        "breville-oracle-dual-boiler/review-warmup-and-value"
+      ]
+    },
+    {
+      "statement": "A hands-on reviewer (Coffee Kev) says 'the most important feature of the Oracle Dual Boiler over the Oracle Jet, is the dual user modes' (auto and manual), and recommends the Jet for one or two drinks at a time.",
+      "claimIds": [
+        "breville-oracle-dual-boiler/review-dual-modes"
+      ]
+    },
+    {
+      "statement": "The Oracle Dual Boiler manual describes an 'Auto Dial-In System' that 'monitors each espresso shot' and, if the shot 'was not ideal, it will make grind size adjustments automatically'; grind size is motorised.",
+      "claimIds": [
+        "breville-oracle-dual-boiler/auto-dial-in-motorised-grind"
+      ]
+    },
+    {
+      "statement": "On the Oracle Jet, 'Barista Guidance' helps you adjust the grind size; a hands-on review says 'It tells you what to change the grind size to, but it doesn't do it for you'.",
+      "claimIds": [
+        "breville-oracle-jet/barista-guidance-manual-grind"
+      ]
+    },
+    {
+      "statement": "In a hands-on test of the Oracle Dual Boiler's Auto Dial-In, the reviewer was 'no closer to being dialled in after 4 shots'.",
+      "claimIds": [
+        "breville-oracle-dual-boiler/review-auto-dial-in-slow"
+      ]
+    },
+    {
+      "statement": "The Oracle Dual Boiler manual describes a 'Manual Mode': 'View real-time feedback with the pressure gauge display and control your manual extraction by customising pre-infusion, blooming and extraction time.'",
+      "claimIds": [
+        "breville-oracle-dual-boiler/manual-mode-pressure-gauge"
+      ]
+    },
+    {
+      "statement": "The Oracle Dual Boiler manual lists a '5.7 INCH HD TOUCH SCREEN' and Auto MilQ with '9 texture levels'. The Oracle Jet manual lists a 5-inch screen and 8 texture levels.",
+      "claimIds": [
+        "breville-oracle-dual-boiler/screen-and-milq-levels"
+      ]
+    },
+    {
+      "statement": "A hands-on reviewer (Tom's Coffee Corner) writes that 'The Jet and Dual Boiler share the same Baratza burrs, 58mm portafilter, and 12 ounce bean hopper'.",
+      "claimIds": [
+        "breville-oracle-dual-boiler/review-touch-successor-shared-burrs"
+      ]
+    },
+    {
+      "statement": "The UK Oracle Jet manual describes a 'Fully-integrated hardened 40mm Baratza European precision burr grinder'. The US manual says 'Fully-integrated hardened precision conical burr grinder' without the size or the Baratza name.",
+      "claimIds": [
+        "breville-oracle-jet/grinder-burr-description"
+      ]
+    },
+    {
+      "statement": "The Oracle Jet manual lists 'Cold Brew' and 'Cold Espresso' features under 'Cold Coffee'.",
+      "claimIds": [
+        "breville-oracle-jet/cold-coffee-modes"
+      ]
+    },
+    {
+      "statement": "A hands-on review says of the Oracle Jet's hot water outlet: 'The force of this small jet of water creates a splash', and suggests making an Americano 'with water first; you'll still get splashes, but only hot water, not coffee.'",
+      "claimIds": [
+        "breville-oracle-jet/review-hot-water-splash"
+      ]
+    },
+    {
+      "statement": "The Oracle Dual Boiler automatically grinds, doses and tamps each puck, and its Auto MilQ 'delivers silky microfoam hands-free'.",
+      "claimIds": [
+        "breville-oracle-dual-boiler/auto-grind-dose-tamp",
+        "breville-oracle-dual-boiler/auto-milq"
+      ]
+    }
+  ]
+}
