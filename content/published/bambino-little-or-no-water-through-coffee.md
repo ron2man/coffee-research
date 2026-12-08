@@ -11,7 +11,7 @@ relatedQueries: ["bambino plus barely trickles","bambino no water through portaf
 publishedAt: "2026-12-02"
 updatedAt: "2026-12-02"
 productIds: ["sage-bambino","bambino-plus"]
-offerIds: []
+offerIds: ["breville-machine-descaler"]
 tools: ["bambino-no-flow-troubleshooter"]
 image: {"illustration": "blocked-water-path"}
 claimsFile: "content/published/bambino-little-or-no-water-through-coffee.claims.json"

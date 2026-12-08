@@ -12,6 +12,10 @@
 - After the first mention, write `{{short:<product-id>}}` ("Bambino Plus", "Oracle Jet", the same in every market) or "it", not the full Breville/Sage name again. Keep the full `{{product:…}}` in the title, the description and the first sentence that names it.
 - Sibling models need their own card token. Never write "{{product:barista-express}} Impress". Without an Impress card, say "the manufacturer's assisted-tamp model" or leave it out, and state none of its features without a claim.
 
+## What the steps need
+
+Accessory cards for steps that ask the reader to use something: `breville-machine-descaler` (descaling), `breville-cleaning-tablets` (the cleaning or back-flush cycle), `wacaco-exagram` (a dose or yield in grams), `breville-naked-portafilter` (a bottomless portafilter). The Bambino and Barista Express/Pro come with descaling powder in the box, and the Barista Express/Pro with cleaning tablets too, so offer these as the refill for when the supply from the box runs out.
+
 ## Buying caveats
 
 - Don't give advice on plugs (UK/EU), voltage, warranty or importing for a given market ("buy from a UK retailer"). The offers box handles retailers per market.
