@@ -1,0 +1,52 @@
+{
+  "id": "working-oracle-or-dual-boiler-upgrade-to-jet-or-new-oracle-worth-it",
+  "question": "My Breville (Sage) Dual Boiler, Oracle or Oracle Touch still works fine. Is the Oracle Jet or the new Oracle Dual Boiler a real upgrade over it, or a side-grade I should skip?",
+  "audience": "Owners of a working older Breville/Sage dual-boiler machine (Dual Boiler BES920, Oracle BES980, Oracle Touch BES990), plus early Oracle Jet owners, who are tempted by sale prices on the Oracle Jet or the 2025 Oracle Dual Boiler. Breville in the US and Australia, Sage in the UK and Europe.",
+  "market": "US",
+  "language": "en",
+  "pain": "Their machine works, but sale prices and new models make them wonder if they are missing out. The forum answers they get are one-line opinions ('thermoblock vs dual boiler', 'side-grade') that don't say what actually changes in the cup or in their routine.",
+  "decision": "Keep the current machine, possibly with a cheaper fix such as a better grinder or basket, or replace it with an Oracle Jet or the new Oracle Dual Boiler, and which one. This is for owners of a working machine. The published ageing-Oracle guide is for owners whose machine is failing and who have a repair quote.",
+  "contentType": "buying-decision",
+  "demand": {
+    "kind": "qualitative",
+    "signals": [
+      {
+        "url": "https://www.ozbargain.com.au/node/965440",
+        "date": "2026-06-28",
+        "note": "Oracle Touch deal thread. Commenter wendygao, who owns a Dual Boiler, asks whether it is worth upgrading from it. Counts. Supporting replies on the same day: noise36, another Dual Boiler owner, calls the move a side-grade that mainly makes the workflow easier and is hard to justify on cost. BarryBargain88, who owns the non-LCD Oracle, says they are waiting for the new Oracle Dual Boiler to drop to about $2,500 before upgrading."
+      },
+      {
+        "url": "https://www.ozbargain.com.au/node/907945",
+        "date": "2025-05-29",
+        "note": "Oracle Jet deal thread. aleayr has a second-hand Oracle Touch that has worked well for years and asks what about the Jet is better than that. Counts. A reply from Paudius (2025-05-31) points out that the Jet uses thermoblocks instead of a dual boiler and says they wouldn't swap the Oracle Touch for it."
+      },
+      {
+        "url": "https://www.ozbargain.com.au/node/948226",
+        "date": "2026-02-14",
+        "note": "Refurbished Oracle Jet deal thread. bxpressiv owns the original Oracle, says they would like a new one, and asks about the Jet splashing when making Americanos (citing reviews). This is a working-machine owner weighing the Jet, so it counts. Support only: bemybubble says they bought the Jet when their Oracle Touch died. That is a failed machine, a different situation."
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=wNZfGaBL83c",
+        "date": "2025-08-05",
+        "note": "Comment on a first-look review of the new Oracle Dual Boiler. An Oracle Jet owner asks whether the Dual Boiler is a must-have upgrade if they already have a Jet. Counts. This is a second site (YouTube comments) beside OzBargain."
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=P8w3e7CuZp4",
+        "date": "2026-03-28",
+        "note": "Support only: a comment on a 60-day Oracle Dual Boiler review asks what the real upgrades over the Oracle Touch are apart from the screen, and whether the grinder is any better. The commenter doesn't say they own a Touch."
+      }
+    ]
+  },
+  "competitorGap": "I opened CoffeeGeek's Oracle Jet introduction (2024-10-17). It compares the Jet with the Oracle Touch on price, heating (thermojets vs dual boiler) and features for prospective buyers, and says it gives no advice to existing owners on whether to upgrade. The OzBargain threads I read give only one-line verdicts ('side-grade', 'wouldn't swap'). Search results for Oracle Jet vs Touch or Dual Boiler were mostly buyer reviews and deal posts. No page I found works from the machine the reader already owns: what actually differs (simultaneous brew and steam, warm-up, grinder, auto-tamp, milk system, vibration pump) and whether any of it fixes a problem the reader really has. The published ageing-Oracle guide covers failing machines with repair quotes, not working ones.",
+  "valueAdd": "A decision table keyed to the machine you own (BES920, BES980, BES990, Jet). For each target model it lists what you gain and what you lose: for example, a Jet owner moving down from a dual boiler loses simultaneous brew and steam, and the Oracle Dual Boiler is largely an Oracle Touch with an updated grinder and screen. Then comes a 'what's actually bothering you' check (grinder, workflow, milk, reliability) that routes most readers to keeping their machine, with a cheaper targeted fix such as a separate grinder or a better basket. Keeping what you own is the default answer.",
+  "commercialPath": [
+    "external espresso grinder",
+    "precision basket",
+    "Breville Oracle Jet",
+    "Breville Oracle Dual Boiler"
+  ],
+  "overlapsWith": [
+    "ageing-oracle-touch-repair-quote-or-replace",
+    "upgrade-from-barista-express-worth-it"
+  ]
+}
