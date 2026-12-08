@@ -1,0 +1,40 @@
+{
+  "productId": "breville-oracle-dual-boiler",
+  "variants": [
+    {
+      "market": "US",
+      "sku": "BES995",
+      "offers": [
+        {
+          "seller": "breville-us",
+          "sellerName": "Breville",
+          "type": "store",
+          "priceSource": "manual",
+          "url": "https://www.breville.com/en-us/product/bes995",
+          "price": 2999.95,
+          "currency": "USD",
+          "availability": "in_stock",
+          "checkedAt": "2026-12-08T12:00:00Z",
+          "linkOk": true
+        }
+      ]
+    },
+    {
+      "market": "GB",
+      "offers": [
+        {
+          "seller": "sage-uk",
+          "sellerName": "Sage Appliances",
+          "type": "store",
+          "priceSource": "manual",
+          "url": "https://www.sageappliances.com/en-gb/product/bes995",
+          "price": 2499.95,
+          "currency": "GBP",
+          "availability": "in_stock",
+          "checkedAt": "2026-12-05T12:00:00Z",
+          "linkOk": true
+        }
+      ]
+    }
+  ]
+}

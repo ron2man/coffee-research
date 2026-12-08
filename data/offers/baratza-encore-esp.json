@@ -1,0 +1,41 @@
+{
+  "productId": "baratza-encore-esp",
+  "variants": [
+    {
+      "market": "US",
+      "sku": "ZCG495BLK1AUC1A",
+      "offers": [
+        {
+          "seller": "baratza-us",
+          "sellerName": "Baratza",
+          "type": "store",
+          "priceSource": "manual",
+          "url": "https://www.baratza.com/en-us/product/encoretm-esp-zcg495",
+          "price": 159.96,
+          "currency": "USD",
+          "availability": "in_stock",
+          "checkedAt": "2026-12-07T12:00:00Z",
+          "linkOk": true
+        }
+      ]
+    },
+    {
+      "market": "GB",
+      "sku": "ZCG495BLK4GUK1A",
+      "offers": [
+        {
+          "seller": "baratza-uk",
+          "sellerName": "Baratza",
+          "type": "store",
+          "priceSource": "manual",
+          "url": "https://www.baratza.com/en-gb/product/encoretm-esp-zcg495",
+          "price": 159.95,
+          "currency": "GBP",
+          "availability": "in_stock",
+          "checkedAt": "2026-12-07T12:00:00Z",
+          "linkOk": true
+        }
+      ]
+    }
+  ]
+}

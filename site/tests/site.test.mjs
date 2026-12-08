@@ -6,7 +6,8 @@ import { cpSync, existsSync, mkdirSync, mkdtempSync, readdirSync, readFileSync, 
 import { tmpdir } from 'node:os';
 import { basename, join } from 'node:path';
 import { DEFAULT_DISCLOSURE, loadSiteData, repoRoot, siteMode } from '../lib/site-data.mjs';
-import { offersFor, mockOffers } from '../lib/offers.mjs';
+import { loadOffers, offerFileProblems, offersFor, mockOffers } from '../lib/offers.mjs';
+import { pickCard, postBody, priceBox } from '../lib/templates.mjs';
 import { parseMarkdown } from '../lib/markdown.mjs';
 import { categoryCounts } from '../lib/content.mjs';
 
@@ -371,6 +372,45 @@ test('stale prices are hidden but the button stays', () => {
   const stale = offersFor(offers, 'b', 'GB', { now })[0];
   assert.equal(stale.showPrice, false);
   assert.ok(stale.url);
+});
+
+test('hand-entered prices: "about", the day checked, shown for 45 days; store links are not sponsored', () => {
+  const now = Date.parse('2026-12-08T12:00:00Z');
+  const US = { id: 'US', language: 'en', locale: 'en-us', currency: 'USD' };
+  const site = { cards: new Map([['grinder', { card: { name: 'Grinder', variants: [{ markets: ['US'], name: 'Acme Grinder', brand: 'Acme' }] } }]]) };
+  const offer = (checkedAt) => new Map([['grinder', { productId: 'grinder', variants: [{ market: 'US', sku: 'G1', offers: [
+    { seller: 'acme-us', sellerName: 'Acme store', type: 'store', priceSource: 'manual', url: 'https://acme.test/g', price: 199.95, currency: 'USD', availability: 'in_stock', checkedAt },
+  ] }] }]]);
+  const fresh = offer('2026-11-10T00:00:00Z');
+  assert.equal(offersFor(fresh, 'grinder', 'US', { now })[0].showPrice, true, '28 days old, still shown');
+  assert.equal(offersFor(offer('2026-10-20T00:00:00Z'), 'grinder', 'US', { now })[0].showPrice, false, '49 days old, hidden');
+  const box = priceBox({ site, market: US, productIds: ['grinder'], offers: fresh, now });
+  assert.match(box, /<span class="pb-price">about \$199\.95<\/span><span class="pb-age">checked Nov 10<\/span>/);
+  assert.match(box, /rel="nofollow noopener" target="_blank" data-product="grinder" data-seller="acme-us" data-market="US" data-position="pricebox" data-link-type="store"/);
+  assert.match(box, /Prices marked “about” were checked by hand/);
+  const pick = pickCard({ site, market: US, productId: 'grinder', offers: fresh, now });
+  assert.doesNotMatch(pick, /sponsored|Affiliate link/);
+});
+
+test('a guide without a {{pricebox}} marker gets its PriceBox right before the sources section', () => {
+  const US = { id: 'US', language: 'en', locale: 'en-us', currency: 'USD' };
+  const site = { cards: new Map([['grinder', { card: { name: 'Grinder', variants: [{ markets: ['US'], name: 'Acme Grinder', brand: 'Acme' }] } }]]), tools: new Map() };
+  const post = { body: 'Buy the grinder.\n\n## How this guide was put together\n\n- A source', offerIds: ['grinder'] };
+  const { html } = postBody({ post, site, market: US, offers: new Map(), now: Date.now() });
+  assert.match(html, /<\/aside><details class="sources" id="how-made">/);
+});
+
+test('every data/offers file is valid: a card, known markets, https links, the market currency', () => {
+  const { site, markets } = loadSiteData({ root: repoRoot, mode: 'production' });
+  const offers = loadOffers(join(repoRoot, 'data', 'offers'));
+  const problems = [];
+  for (const name of existsSync(join(repoRoot, 'data', 'offers')) ? readdirSync(join(repoRoot, 'data', 'offers')).filter((n) => n.endsWith('.json')) : []) {
+    problems.push(...offerFileProblems(JSON.parse(readFileSync(join(repoRoot, 'data', 'offers', name), 'utf8')), { file: name, cards: site.cards, markets }));
+  }
+  assert.deepEqual(problems, []);
+  assert.ok(offers instanceof Map);
+  const bad = offerFileProblems({ productId: 'nope', variants: [{ market: 'US', offers: [{ seller: 's', sellerName: 'S', url: 'http://x', price: 0, currency: 'GBP', checkedAt: 'x', type: 'free' }] }] }, { file: 'other.json', cards: site.cards, markets });
+  for (const expected of [/file name/, /no knowledge card/, /https/, /positive/, /currency GBP/, /checkedAt/, /type must be/]) assert.ok(bad.some((p) => expected.test(p)), expected);
 });
 
 test('markdown escapes HTML and only allows http links', () => {

@@ -1,0 +1,39 @@
+{
+  "productId": "turin-df54",
+  "variants": [
+    {
+      "market": "US",
+      "offers": [
+        {
+          "seller": "espresso-outlet-us",
+          "sellerName": "Espresso Outlet",
+          "type": "store",
+          "priceSource": "manual",
+          "url": "https://espressooutlet.com/collections/turin-grinders/products/turin-df54-single-dose-flat-burr-grinder",
+          "price": 212.0,
+          "currency": "USD",
+          "availability": "out_of_stock",
+          "checkedAt": "2026-12-08T12:00:00Z",
+          "linkOk": true
+        }
+      ]
+    },
+    {
+      "market": "GB",
+      "offers": [
+        {
+          "seller": "bella-barista-uk",
+          "sellerName": "Bella Barista",
+          "type": "store",
+          "priceSource": "manual",
+          "url": "https://bellabarista.co.uk/products/the-solo-df54",
+          "price": 249.0,
+          "currency": "GBP",
+          "availability": "in_stock",
+          "checkedAt": "2026-12-08T12:00:00Z",
+          "linkOk": true
+        }
+      ]
+    }
+  ]
+}
