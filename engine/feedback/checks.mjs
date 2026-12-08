@@ -119,7 +119,7 @@ const CHECKS = {
       for (const problem of marketWordProblems(marketWords(neutral, { cards: context.cards, productIds: draft.productIds ?? [], markets: context.markets ?? [] }))) {
         blocking.push(`${itemId}: ${problem}`);
       }
-      for (const [, kind, id] of text.matchAll(/\{\{(product|model|brand):([a-z0-9-]+)\}\}/g)) {
+      for (const [, kind, id] of text.matchAll(/\{\{(product|short|model|brand):([a-z0-9-]+)\}\}/g)) {
         if (!context.cards?.has(id)) blocking.push(`${itemId}: {{${kind}:${id}}} names a product with no knowledge card`);
         else if (!(draft.productIds ?? []).includes(id)) warnings.push(`${itemId}: {{${kind}:${id}}} is not in productIds`);
       }

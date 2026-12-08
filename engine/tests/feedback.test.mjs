@@ -164,6 +164,8 @@ test('writer checks: product tokens must have cards, untokenised products and mi
   const plain = runChecks('writer', [draft('Use the Machine A. See {{guide:other-guide|the other guide}}.')], { cards, existingContent: [] });
   assert.ok(plain.warnings.some((w) => /never named with \{\{product:machine-a\}\}/.test(w)));
   assert.ok(plain.warnings.some((w) => /guide other-guide, which doesn't exist yet/.test(w)));
+  const short = runChecks('writer', [draft('Use the {{product:machine-a}}, then the {{short:machine-z}}.')], { cards, existingContent: [] });
+  assert.ok(short.blocking.some((b) => /\{\{short:machine-z\}\} names a product with no knowledge card/.test(b)));
 });
 
 test('writer checks: no market name, market-only brand or price outside the sources section', () => {
