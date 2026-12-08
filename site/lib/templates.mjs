@@ -187,6 +187,11 @@ export function picker(tool) {
 </div>`;
 }
 
+// Honesty about testing: half a line under the opening answer, the full note inside the sources section.
+// Guides with human data (a named person, a date) carry neither.
+const SHORT_HONESTY = 'From manuals, published tests and owner reports, not our own testing. <a href="#how-made">How this guide was put together</a>.';
+const FULL_HONESTY = 'We haven’t tested these products ourselves. This guide is built from the makers’ manuals, published tests and owner reports, listed below. When a guide includes a measurement or a photo of our own, it names who took it and when.';
+
 /** Render a post body: lead paragraph, components, and a collapsed sources section. */
 export function postBody({ post, site, market, offers, now }) {
   const { blocks, headings } = parseMarkdown(post.body);
@@ -197,7 +202,9 @@ export function postBody({ post, site, market, offers, now }) {
   for (const block of blocks) {
     if (block.type === 'heading' && /^how this guide was put together/i.test(block.text)) {
       inSources = true;
-      html += `<details class="sources"><summary>${inline(block.text)}</summary>`;
+      html += `<details class="sources" id="how-made"><summary>${inline(block.text)}</summary>`;
+      // The full honesty note; the top of the guide carries the short one (postPage).
+      if (!post.humanData?.length) html += `<p class="sources-note">${FULL_HONESTY}</p>`;
       continue;
     }
     if (block.type === 'component') {
@@ -330,7 +337,7 @@ export function postPage({ site, market, post: source, offers, now, preview, pos
   const updated = post.updatedAt ? `Updated ${dateLabel(post, market)} · ` : '';
   const pickId = post.pick ?? post.offerIds?.[0] ?? null;
   const toc = headings.length ? `<nav class="toc" aria-label="On this page"><strong>On this page</strong><ol>${headings.map((h) => `<li><a href="#${h.id}">${inline(h.text)}</a></li>`).join('')}</ol></nav>` : '';
-  const honesty = post.humanData?.length ? '' : 'We haven’t tested these products ourselves. This guide is built from manuals, published tests and owner reports; how it was put together is at the end.';
+  const honesty = post.humanData?.length ? '' : SHORT_HONESTY;
   // The disclosure lives in the page footer only (Base layout), never above the content.
   const notes = [honesty].filter(Boolean);
   const topNotes = notes.length ? `<div class="post-notes">${notes.map((n) => `<p>${n}</p>`).join('')}</div>` : '';

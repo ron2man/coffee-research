@@ -38,7 +38,8 @@ test('preview build renders both markets, the picker, a pricebox and collapsed s
   const us = read('en-us/guides/which-grinder-for-bambino/index.html');
   const gb = read('en-gb/guides/which-grinder-for-bambino/index.html');
   assert.match(us, /class="picker" data-tool="bambino-grinder"/);
-  assert.match(us, /<details class="sources"><summary>How this guide was put together/);
+  assert.match(us, /<details class="sources" id="how-made"><summary>How this guide was put together<\/summary><p class="sources-note">We haven’t tested/);
+  assert.match(us, /<div class="post-notes"><p>From manuals, published tests and owner reports, not our own testing\. <a href="#how-made">/);
   assert.match(us, /\$[\d,]+\.\d\d/, 'US prices in dollars');
   // One post for every market: no "written for another market" notice (rebuild-spec principle 8).
   assert.doesNotMatch(gb, /Written for readers in/);
