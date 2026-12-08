@@ -3,15 +3,16 @@
   "id": "working-oracle-or-dual-boiler-upgrade-to-jet-or-new-oracle-worth-it",
   "type": "new-post",
   "niche": "coffee",
-  "status": "researched",
+  "status": "briefed",
   "attempts": 0,
   "revisions": 0,
   "createdAt": "2026-12-08T04:10:05.774Z",
-  "updatedAt": "2026-12-08T08:13:02.221Z",
+  "updatedAt": "2026-12-08T09:07:51.151Z",
   "artifacts": {
     "idea": "data/ideas/working-oracle-or-dual-boiler-upgrade-to-jet-or-new-oracle-worth-it.json",
     "idea-judge": "data/idea-scores/working-oracle-or-dual-boiler-upgrade-to-jet-or-new-oracle-worth-it.json",
-    "research": "data/research/working-oracle-or-dual-boiler-upgrade-to-jet-or-new-oracle-worth-it.json"
+    "research": "data/research/working-oracle-or-dual-boiler-upgrade-to-jet-or-new-oracle-worth-it.json",
+    "angle": "data/briefs/working-oracle-or-dual-boiler-upgrade-to-jet-or-new-oracle-worth-it.json"
   },
   "history": [
     {
@@ -34,6 +35,13 @@
       "to": "researched",
       "by": "research",
       "reason": "The decision can be answered from supported claims. The manufacturer manuals (US and UK editions) set out the differences an owner would notice. Older Oracle Touch, Oracle and Dual Boiler machines already brew and steam at the same time. The Jet queues one step after the other instead. What the Oracle Dual Boiler adds is Auto Dial-In with motorised grind adjustment, a Manual Mode with a pressure gauge and a bigger screen. The Jet adds near-instant heat-up and cold-coffee modes. Hands-on reviews add the workflow trade-offs, the dual boiler's warm-up time, and that auto dial-in was slow in one test. Keeping your machine is supportable as the default. One gap remains: no in-market US or UK owner has been recorded saying they upgraded from a working machine. It is listed in unknowns, and the post doesn't depend on it."
+    },
+    {
+      "at": "2026-12-08T09:07:51.151Z",
+      "from": "researched",
+      "to": "briefed",
+      "by": "angle",
+      "reason": "There is a distinct contribution. Every page I opened (ECS Coffee, Expert Reviews, Seattle Coffee Gear), plus the three the research step read, compares the Oracle Jet and the new Oracle Dual Boiler for new buyers. None of them starts from the machine the reader already owns, and none tells someone with a working Dual Boiler, Oracle or Oracle Touch what they would gain or lose. Manufacturer manuals and hands-on reviews support a decision rule that depends on which machine you own and what annoys you, with keeping your machine as the default. The Jet gives up simultaneous brew and steam, which all three older machines have. The new Oracle Dual Boiler adds automation (Auto Dial-In, motorised grind), a Manual Mode with a pressure gauge and a bigger screen. Nothing measured shows that its grinder makes a better cup than the Touch's."
     }
   ]
 }

@@ -1,0 +1,118 @@
+{
+  "thesis": "If your Dual Boiler, Oracle or Oracle Touch still works, keep it unless a specific daily annoyance is one the new Oracle Dual Boiler actually fixes, and don't swap it for the Oracle Jet if you ever steam milk while a shot runs.",
+  "reader": "An owner of a working older Breville/Sage dual-boiler machine (Dual Boiler BES920, Oracle BES980, Oracle Touch BES990) who is tempted by the Oracle Jet or the 2025 Oracle Dual Boiler, usually because of a sale price. Also, briefly, an Oracle Jet owner wondering whether the Oracle Dual Boiler is a must-have.",
+  "readerDecision": "Keep the current machine, or replace it with the Oracle Jet or the new Oracle Dual Boiler, and if so which one.",
+  "whatCompetitorsMiss": [
+    "None of the six comparisons (three opened in this run, three read by research) is organised around the machine the reader already owns. They compare the Jet and the Oracle Dual Boiler, or the Jet and the Touch, for someone buying new. Expert Reviews says the old Oracle and Touch are 'entering retirement' but gives their owners no advice.",
+    "None spells out that the Oracle Jet is a step down on one point for every older owner: the BES920, BES980 and BES990 all brew and steam at the same time, and the Jet queues one step after the other. ECS and Expert Reviews say the Jet can't do both at once, but only as a Jet-vs-Dual-Boiler buyer point.",
+    "None tells a Touch owner that nothing published shows the new Oracle's grinder makes a better cup than the Touch's. Expert Reviews and Tom's Coffee Corner name the new Baratza burrs but never compare them with the Touch's 'precision conical burrs'.",
+    "None turns the reviewers' mixed Auto Dial-In results (coffeeblog: not dialled in after 4 shots; Expert Reviews: closer by the third shot but still too strong) into a question for the reader: do you actually struggle to dial in a new bag?",
+    "None gives the reader a test to run on their own machine and routine before spending anything."
+  ],
+  "ourContribution": "decision-rule",
+  "contributionDetail": "The rule: keep the machine you have unless a one-week log of your own routine shows an annoyance that a new model removes. Then match the annoyance to the model.\n\nStep 1, what you own (one line each):\n- BES920 Dual Boiler: two boilers, brews and steams at the same time, no built-in grinder (sage-dual-boiler/simultaneous-us, simultaneous-brewing-and-steaming, no-built-in-grinder).\n- BES980 Oracle and BES990 Touch: two boilers, brew and steam at the same time, automatic grind, dose and tamp, automatic milk. The Touch has a manual grind dial and precision conical burrs (breville-oracle-touch/features-grind-dial-simultaneous; review-touch-successor-shared-burrs notes that all original Oracles were dual boilers). Both are discontinued in the US and UK (breville-oracle-touch/discontinued-us-gb, breville-oracle/discontinued-us-gb).\n\nStep 2, the one-week log on your own machine (the free test): every day for one week, note (a) whether you steam milk while the shot is running, (b) how many milk drinks you make back to back, (c) whether you wait for the machine to heat before the first shot, (d) how many shots it takes to dial in a new bag, and (e) whether you already use or want an external grinder.\n\nStep 3, the rule by annoyance:\n- Nothing on the list bothers you: keep it. This is the expected answer.\n- You steam while the shot runs, or make back-to-back milk drinks: you already have the thing that matters. Don't move to the Jet, whose Auto Queue does one step after the other (breville-oracle-jet/auto-queue-sequential, no-simultaneous-brew-steam-review). The Oracle Dual Boiler keeps simultaneous brew and steam (dual-boilers-simultaneous), so it is not a gain here either.\n- The wait for heat-up bothers you: only the Jet removes it ('ready to go in seconds', thermojet-ready-seconds). The Oracle Dual Boiler still needs minutes; one reviewer timed it ready in about 5 minutes and evenly warm in about 10 (review-warmup-and-value). The Jet fits only if you make one or two drinks at a time and don't steam while brewing (review-dual-modes; the fit is editorial judgement).\n- Dialling in each new bag is the chore: the Oracle Dual Boiler's Auto Dial-In changes the grind itself, and the Jet's Barista Guidance only suggests the change (auto-dial-in-motorised-grind, barista-guidance-manual-grind). One hands-on test was 'no closer to being dialled in after 4 shots' (review-auto-dial-in-slow), so this is a weak reason to replace a working machine. Editorial judgement.\n- You want to steer the shot yourself (pre-infusion, blooming, a live pressure gauge): this is the clearest real gain of the Oracle Dual Boiler (manual-mode-pressure-gauge, review-dual-modes).\n- The cup from the built-in grinder disappoints you: a new Oracle is not a proven fix. Nobody has compared the Touch's burrs with the new Baratza burrs (breville-oracle-touch/burrs-vs-new-oracles is unknown). Original-Oracle owners who found the grinder 'a bit meh' kept an external grinder instead (owner-oracle-workflow). Say this in prose only. How to dose an Oracle from an external grinder was not researched, so give no how-to.\n- You want cold brew or cold espresso: only the Jet has them (cold-coffee-modes). Weigh that against losing simultaneous brew and steam. The Jet's hot water also splashes in one review (review-hot-water-splash).\n- BES920 owner who wants the grind, tamp and milk done for them: the Oracle Dual Boiler is the one model that adds all of it without giving up simultaneous brew and steam (auto-grind-dose-tamp, auto-milq, dual-boilers-simultaneous). This is the strongest 'buy' branch. Editorial judgement.\n- Jet owner eyeing the Oracle Dual Boiler: it adds simultaneous brew and steam, Auto Dial-In and Manual Mode. Only the first matters if your log shows back-to-back milk drinks.\n- The machine is failing, not working: one line linking {{guide:ageing-oracle-touch-repair-or-replace|the repair-or-replace guide}} and the ageing-oracle-repair-or-replace tool. Don't repeat its steps.\n\nThe value verdict rests on one reviewer: 'A- for features, and a C- for value' (review-warmup-and-value).",
+  "mustInclude": [
+    "Recommendation in the first paragraph: a working Dual Boiler, Oracle or Oracle Touch is worth keeping by default, and the Jet is a step down for anyone who steams while a shot runs.",
+    "The one-week log of your own routine as the test the reader runs before buying anything: steaming during the shot, back-to-back milk drinks, waiting for heat-up, shots needed to dial in a new bag, external grinder use.",
+    "A short 'what you already have' line for each of BES920, BES980 and BES990, so readers see which features they would be paying for twice.",
+    "The plain fact that the Jet queues milk and coffee one after the other, and all three older machines do both at once.",
+    "What the Oracle Dual Boiler genuinely adds: Auto Dial-In with motorised grind, Manual Mode with a live pressure gauge and control of pre-infusion, blooming and extraction time, a bigger screen, and 9 milk texture levels against the Jet's 8.",
+    "The Auto Dial-In caveat: in one hands-on test it was not dialled in after 4 shots.",
+    "No evidence that the new grinder gives a better cup than the Touch's. Present this as unknown, not as 'same' or 'worse'.",
+    "Market notes: the machines are sold as Breville in the US and Sage in the UK under the same model numbers. The Oracle and Oracle Touch are discontinued in the US and UK but still listed in some other markets. The UK Jet manual names 40 mm Baratza burrs, while the US manual doesn't give the size or brand.",
+    "A 'When I'd choose differently' section: a BES920 owner who wants automation and keeps steaming while brewing (Oracle Dual Boiler); a one-or-two-drink household that hates the warm-up and wants cold coffee (Jet); someone who wants manual pressure control (Oracle Dual Boiler).",
+    "Ending, if the log shows a real annoyance: buy the one model that fixes it, and not the other. If the annoyance is grind quality, a new Oracle isn't the proven fix; owners in that position kept an external grinder.",
+    "For failing machines, link {{guide:ageing-oracle-touch-repair-or-replace|the ageing Oracle repair-or-replace guide}} in one line.",
+    "The reviewer's value grade for the Oracle Dual Boiler ('C- for value'), attributed to the reviewer."
+  ],
+  "leaveOut": [
+    "Prices, sale prices, trade-in or resale values in any currency.",
+    "Spec tables and the history of the Oracle line.",
+    "The Oracle Dual Boiler's auto-off range: the manuals and a reviewer disagree (5–60 vs 5–20 minutes).",
+    "The Jet's screen size beyond the manual's 5 inches. Reviews give 4.3 and 4.5 inches; don't cite those.",
+    "The Jet's Auto MilQ temperature range (the product page and manual disagree).",
+    "The Tom's Coffee Corner claim of about 30 minutes for the Jet's portafilter to heat (not verified).",
+    "The coffeeblog Q&A heat-up line attributed to the Jet (probably mislabelled).",
+    "Any claim that the new grinder is better than, or the same as, the Touch's burrs.",
+    "Step-by-step dosing from an external grinder into an Oracle, and precision basket fit with the auto-tamp fan (not researched).",
+    "Any claim of an in-market owner who replaced a working machine (none recorded); the Best Buy snippet about milk quality was not read.",
+    "ThermoJet energy-efficiency percentages.",
+    "Generic espresso tips and 'we tested' language."
+  ],
+  "assets": [
+    "working-oracle-upgrade-picker"
+  ],
+  "offerTouchpoints": [
+    {
+      "role": "dont-buy",
+      "productId": "breville-oracle-touch"
+    },
+    {
+      "role": "dont-buy",
+      "productId": "breville-oracle"
+    },
+    {
+      "role": "dont-buy",
+      "productId": "sage-dual-boiler"
+    },
+    {
+      "role": "primary",
+      "productId": "breville-oracle-dual-boiler"
+    },
+    {
+      "role": "alternative",
+      "productId": "breville-oracle-jet"
+    }
+  ],
+  "claimIds": [
+    "breville-oracle-touch/features-grind-dial-simultaneous",
+    "breville-oracle-touch/discontinued-us-gb",
+    "breville-oracle/discontinued-us-gb",
+    "breville-oracle-dual-boiler/dual-boilers-simultaneous",
+    "breville-oracle-dual-boiler/auto-dial-in-motorised-grind",
+    "breville-oracle-dual-boiler/manual-mode-pressure-gauge",
+    "breville-oracle-dual-boiler/screen-and-milq-levels",
+    "breville-oracle-dual-boiler/review-touch-successor-shared-burrs",
+    "breville-oracle-dual-boiler/review-warmup-and-value",
+    "breville-oracle-dual-boiler/review-auto-dial-in-slow",
+    "breville-oracle-dual-boiler/review-dual-modes",
+    "breville-oracle-dual-boiler/owner-oracle-workflow",
+    "breville-oracle-dual-boiler/grinder-auto-adjust",
+    "breville-oracle-dual-boiler/auto-grind-dose-tamp",
+    "breville-oracle-dual-boiler/auto-milq",
+    "breville-oracle-dual-boiler/original-oracle-discontinued-us",
+    "breville-oracle-jet/auto-queue-sequential",
+    "breville-oracle-jet/no-simultaneous-brew-steam-review",
+    "breville-oracle-jet/thermojet-ready-seconds",
+    "breville-oracle-jet/barista-guidance-manual-grind",
+    "breville-oracle-jet/grinder-burr-description",
+    "breville-oracle-jet/cold-coffee-modes",
+    "breville-oracle-jet/review-hot-water-splash",
+    "breville-oracle-jet/thermojet-not-boiler",
+    "breville-oracle-jet/auto-grind-dose-tamp",
+    "sage-dual-boiler/simultaneous-us",
+    "sage-dual-boiler/simultaneous-brewing-and-steaming",
+    "sage-dual-boiler/no-built-in-grinder"
+  ],
+  "competitorsReviewed": [
+    {
+      "url": "https://ecscoffee.com/blogs/ecs/breville-oracle-jet-vs-oracle-dual-boiler-which-one-is-right-for-you",
+      "summary": "Opened this run. A retailer's Jet vs Oracle Dual Boiler comparison (24 March 2026, CAD prices) for new buyers. It covers simultaneous brew and steam (Dual Boiler only), warm-up (Jet in seconds, Dual Boiler in minutes) and automation. It doesn't discuss Auto Dial-In and says nothing to owners of an older Oracle, Touch or Dual Boiler, nor about keeping a machine or using an external grinder."
+    },
+    {
+      "url": "https://www.expertreviews.co.uk/kitchen/coffee-machines/sage-oracle-dual-boiler-review",
+      "summary": "Opened this run. A UK hands-on review of the Oracle Dual Boiler (28 Oct 2025). It says the old Oracle and Touch are 'entering retirement', compares the Dual Boiler with the Jet (warm-up about 4 minutes against about 6 seconds, simultaneous brew and steam, cold brew only on the Jet), names Baratza M2 burrs, and finds Auto Dial-In closer by the third shot but still too strong. It has no comparison with the Touch's grinder or cup and no advice for owners of the older machines. It gives the Jet's screen as 4.3 inches, against 5 inches in the manual."
+    },
+    {
+      "url": "https://seattlecoffeegear.com/blogs/scg-blog/which-breville-espresso-machine-is-right-for-you-updated",
+      "summary": "Opened this run. A US retailer's line-up guide (9 June 2026). It describes the Jet as guided automation with ThermoJet, the Oracle Dual Boiler as the Jet plus a self-adjusting grinder and simultaneous brew and steam, and the BES920 Dual Boiler as the manual option without a grinder. It doesn't mention the Oracle Touch and gives no upgrade guidance for owners of older machines."
+    }
+  ],
+  "titleOptions": [
+    "Working Oracle or Dual Boiler? Why the Jet and new Oracle can wait",
+    "Is the new Oracle Dual Boiler an upgrade over your Oracle Touch?",
+    "Oracle Touch still works? Keep it unless one thing bugs you"
+  ],
+  "slug": "working-oracle-or-dual-boiler-upgrade-worth-it",
+  "metaDescription": "Own a working Oracle, Oracle Touch or Dual Boiler? What the Jet and new Oracle Dual Boiler change, and a one-week check before you replace it."
+}
