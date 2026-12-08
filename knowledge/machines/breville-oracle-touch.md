@@ -1,6 +1,6 @@
 # Oracle Touch (Breville / Sage)
 
-Discontinued dual-boiler Oracle with a touchscreen (BES990). Researched for the ageing-Oracle repair-or-replace decision.
+Discontinued dual-boiler Oracle with a touchscreen (BES990). Researched for the ageing-Oracle repair-or-replace decision and the working-Oracle upgrade decision.
 
 ```json
 {
@@ -8,7 +8,7 @@ Discontinued dual-boiler Oracle with a touchscreen (BES990). Researched for the 
   "id": "breville-oracle-touch",
   "name": "Oracle Touch",
   "category": "machines",
-  "updatedAt": "2026-12-05",
+  "updatedAt": "2026-12-08",
   "variants": [
     {"id": "bes990-us", "markets": ["US"], "name": "Breville Oracle Touch", "brand": "Breville"},
     {"id": "ses990-gb", "markets": ["GB"], "name": "Sage Oracle Touch", "brand": "Sage"}
@@ -16,14 +16,15 @@ Discontinued dual-boiler Oracle with a touchscreen (BES990). Researched for the 
   "sources": [
     {"id": "breville-us-bes990", "url": "https://www.breville.com/en-us/product/bes990", "type": "manufacturer", "accessedAt": "2026-11-26"},
     {"id": "sage-gb-bes990", "url": "https://www.sageappliances.com/en-gb/product/bes990", "type": "manufacturer", "accessedAt": "2026-11-26"},
-    {"id": "sage-gb-manual-2021", "url": "https://assets.sageappliances.com/BES990/SES990_UK_IB_2021.pdf", "type": "manufacturer", "accessedAt": "2026-12-05"},
-    {"id": "breville-us-manual-v26", "url": "https://assets.breville.com/BES990/BES990_USCM_IB_V26_LR.pdf", "type": "manufacturer", "accessedAt": "2026-12-05"},
+    {"id": "sage-gb-manual-2021", "url": "https://assets.sageappliances.com/BES990/SES990_UK_IB_2021.pdf", "type": "manufacturer", "accessedAt": "2026-12-08"},
+    {"id": "breville-us-manual-v26", "url": "https://assets.breville.com/BES990/BES990_USCM_IB_V26_LR.pdf", "type": "manufacturer", "accessedAt": "2026-12-08"},
     {"id": "sage-gb-guarantee", "url": "https://www.sageappliances.com/en-gb/support/guarantee", "type": "manufacturer", "accessedAt": "2026-12-05"},
     {"id": "breville-us-warranty", "url": "https://www.breville.com/en-us/support/warranty", "type": "manufacturer", "accessedAt": "2026-12-05"},
     {"id": "coffeeblog-oracle-review", "url": "https://coffeeblog.co.uk/sage-oracle-review/", "type": "professional-test", "accessedAt": "2026-12-05"},
     {"id": "productreview-au-bes990", "url": "https://www.productreview.com.au/listings/breville-the-oracle-touch-bes990bss-brushed-stainless-steel", "type": "owner-report", "accessedAt": "2026-12-05"},
     {"id": "mse-oracle-touch-repair", "url": "https://forums.moneysavingexpert.com/discussion/6539273/out-of-manufacturer-warranty-sage-oracle-coffee-machine-do-i-have-rights-for-no-cost-repair", "type": "owner-report", "accessedAt": "2026-12-05"},
-    {"id": "fixmycoffeemachine-oracle-touch", "url": "https://fixmycoffeemachine.com/machines/sage/oracle-touch/", "type": "merchant", "accessedAt": "2026-12-05"}
+    {"id": "fixmycoffeemachine-oracle-touch", "url": "https://fixmycoffeemachine.com/machines/sage/oracle-touch/", "type": "merchant", "accessedAt": "2026-12-05"},
+    {"id": "tomscoffeecorner-odb-review", "url": "https://tomscoffeecorner.com/sage-breville-oracle-dual-boiler-review/", "type": "professional-test", "accessedAt": "2026-12-08"}
   ],
   "claims": [
     {
@@ -140,6 +141,28 @@ Discontinued dual-boiler Oracle with a touchscreen (BES990). Researched for the 
         {"sourceId": "fixmycoffeemachine-oracle-touch", "locator": "'Is it worth repairing' answer; repair breakdown percentages; no-fix-no-fee and 100-day warranty text"}
       ],
       "note": "A repairer with an interest in the answer; its percentages are its own records, not a measured failure rate."
+    },
+    {
+      "id": "features-grind-dial-simultaneous",
+      "statement": "The Oracle Touch manual's features page lists hands-free automatic grind, dose and tamp; a 'Grind size dial' ('Adjustable grind settings from fine to coarse'); 'Precision conical burrs'; automatic hands-free milk texturing; 'Simultaneous coffee & steam' from two stainless steel boilers dedicated to espresso and steam; dual pumps; electronic PID temperature control; low-pressure pre-infusion; programmable shot temperature; and Auto Off 'from 0.5 to 8 hours'.",
+      "status": "supported",
+      "verifiedAt": "2026-12-08",
+      "evidence": [
+        {"sourceId": "breville-us-manual-v26", "locator": "p. 10, 'Oracle Touch Features': 'GRIND SIZE DIAL', 'PRECISION CONICAL BURRS', 'SIMULTANEOUS COFFEE & STEAM', 'Dual Pumps', 'Auto Off'"},
+        {"sourceId": "sage-gb-manual-2021", "locator": "p. 9, Features: 'GRIND SIZE DIAL', 'SIMULTANEOUS COFFEE & STEAM', 'Dual Pumps'"}
+      ],
+      "note": "The auto-off range was read in the US book only."
+    },
+    {
+      "id": "burrs-vs-new-oracles",
+      "statement": "Whether the Oracle Touch's grinder burrs are the same as the Baratza burrs used in the Oracle Jet and Oracle Dual Boiler, and whether the newer grinder gives a better cup.",
+      "status": "unknown",
+      "verifiedAt": "2026-12-08",
+      "evidence": [
+        {"sourceId": "breville-us-manual-v26", "locator": "p. 10, 'PRECISION CONICAL BURRS' (no burr maker or size named)"},
+        {"sourceId": "tomscoffeecorner-odb-review", "locator": "Grinder section: Jet and Dual Boiler 'share the same Baratza burrs'; no comparison with the Touch"}
+      ],
+      "note": "No manufacturer or test source read compares the Touch's burrs or grind quality with the newer Oracles. Don't claim the new grinder is better or the same."
     }
   ]
 }

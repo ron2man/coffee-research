@@ -1,6 +1,6 @@
 # Oracle Jet (Breville / Sage)
 
-Automated machine with a built-in grinder and auto milk, heated by a ThermoJet rather than boilers. Researched for the upgrade-from-Barista-Express decision, the aftermarket shower screen / portafilter fit question and the ageing-Oracle repair-or-replace decision.
+Automated machine with a built-in grinder and auto milk, heated by a ThermoJet rather than boilers. Researched for the upgrade-from-Barista-Express decision, the aftermarket shower screen / portafilter fit question, the ageing-Oracle repair-or-replace decision and the working-Oracle upgrade decision.
 
 ```json
 {
@@ -8,7 +8,7 @@ Automated machine with a built-in grinder and auto milk, heated by a ThermoJet r
   "id": "breville-oracle-jet",
   "name": "Oracle Jet",
   "category": "machines",
-  "updatedAt": "2026-12-05",
+  "updatedAt": "2026-12-08",
   "variants": [
     {"id": "bes985-us", "markets": ["US"], "name": "Breville Oracle Jet", "brand": "Breville", "sku": "BES985"},
     {"id": "ses985-gb", "markets": ["GB"], "name": "Sage Oracle Jet", "brand": "Sage"}
@@ -16,15 +16,15 @@ Automated machine with a built-in grinder and auto milk, heated by a ThermoJet r
   "sources": [
     {"id": "breville-us-bes985", "url": "https://www.breville.com/en-us/product/bes985", "type": "manufacturer", "accessedAt": "2026-11-25"},
     {"id": "sage-uk-bes985", "url": "https://prod-next.sageappliances.com/en-gb/product/bes985", "type": "manufacturer", "accessedAt": "2026-11-25"},
-    {"id": "breville-us-manual-e26", "url": "https://assets.breville.com/BES985/BES985_USCM_IB_E26.pdf", "type": "manufacturer", "accessedAt": "2026-12-05"},
-    {"id": "sage-uk-manual-h26", "url": "https://assets-dam.foodthinkers.com/ZKCA55LU/at/54sg69czwjx8m7pckbw9sgj/SES985_UK_UG2_H26_LR.pdf", "type": "manufacturer", "accessedAt": "2026-12-05"},
+    {"id": "breville-us-manual-e26", "url": "https://assets.breville.com/BES985/BES985_USCM_IB_E26.pdf", "type": "manufacturer", "accessedAt": "2026-12-08"},
+    {"id": "sage-uk-manual-h26", "url": "https://assets-dam.foodthinkers.com/ZKCA55LU/at/54sg69czwjx8m7pckbw9sgj/SES985_UK_UG2_H26_LR.pdf", "type": "manufacturer", "accessedAt": "2026-12-08"},
     {"id": "breville-us-naked-58", "url": "https://www.breville.com/en-us/product/bea304wlw0zna1", "type": "manufacturer", "accessedAt": "2026-12-05"},
     {"id": "sage-gb-naked-58", "url": "https://www.sageappliances.com/en-gb/product/sea304wlw0zeu1", "type": "manufacturer", "accessedAt": "2026-12-05"},
     {"id": "breville-au-support-loosening", "url": "https://www.breville.com/en-au/support/article/ka0QU000002knkXYAQ", "type": "manufacturer", "accessedAt": "2026-12-05"},
     {"id": "coffeenerd-au-pesado-review", "url": "https://coffeenerd.com.au/blogs/news/pesado-hd-shower-screen-review-is-it-worth-it-for-your-breville", "type": "merchant", "accessedAt": "2026-12-05"},
     {"id": "coffeenerd-uk-which-pesado", "url": "https://uk.coffeenerd.com/blogs/news/which-pesado-hd-screen-is-right-for-you", "type": "merchant", "accessedAt": "2026-12-05"},
     {"id": "pesado-jet-bundle", "url": "https://pesado585.com/products/breville-oracle-jet-58mm-extraction-bundle-mv-hd-high-diffusion-shower-screen-ep-basket-20g", "type": "merchant", "accessedAt": "2026-12-05"},
-    {"id": "coffeeblog-oracle-review", "url": "https://coffeeblog.co.uk/sage-oracle-review/", "type": "professional-test", "accessedAt": "2026-12-05"}
+    {"id": "coffeeblog-oracle-review", "url": "https://coffeeblog.co.uk/sage-oracle-review/", "type": "professional-test", "accessedAt": "2026-12-08"}
   ],
   "claims": [
     {
@@ -72,11 +72,11 @@ Automated machine with a built-in grinder and auto milk, heated by a ThermoJet r
       "id": "simultaneous-brew-steam",
       "statement": "Whether the Oracle Jet can extract espresso and steam milk at the same time.",
       "status": "unknown",
-      "verifiedAt": "2026-11-25",
+      "verifiedAt": "2026-12-08",
       "evidence": [
         {"sourceId": "breville-us-bes985", "locator": "'Auto Queue': 'Seamlessly initiate the automatic steaming of your milk or extraction of your espresso'"}
       ],
-      "note": "The page describes queued steps, not simultaneous operation, and doesn't say either way. The instruction booklet (SES985 EU UG8 C26) was not read. Update 2026-12-05: a hands-on review says the Jet can't do both at once; see no-simultaneous-brew-steam-review. No manufacturer source says so directly."
+      "note": "The page describes queued steps, not simultaneous operation, and doesn't say either way. Update 2026-12-05: a hands-on review says the Jet can't do both at once; see no-simultaneous-brew-steam-review. Update 2026-12-08: the US (E26) and UK (H26) manuals, p. 10, describe Auto Queue as sequencing one step after the other (see auto-queue-sequential) but still don't state outright that simultaneous operation is impossible."
     },
     {
       "id": "no-simultaneous-brew-steam-review",
@@ -172,6 +172,70 @@ Automated machine with a built-in grinder and auto milk, heated by a ThermoJet r
         {"sourceId": "breville-au-support-loosening", "locator": "Cause list beginning 'This can happen on any espresso machine and is typically caused by one of the following'"}
       ],
       "note": "The page loaded without its problem heading and names no models, and the fetch returned no fixes. Use it only as Breville acknowledging aftermarket parts and overdosing as causes."
+    },
+    {
+      "id": "auto-queue-sequential",
+      "statement": "The Oracle Jet manual describes 'Auto Queue' as a feature that 'allows to sequence the next function during selected milk based drinks': 'Brew coffee first and queue milk texturing' or 'Texture milk first and queue coffee brewing.'",
+      "status": "supported",
+      "verifiedAt": "2026-12-08",
+      "evidence": [
+        {"sourceId": "breville-us-manual-e26", "locator": "p. 10, Features: 'AUTO QUEUE'"},
+        {"sourceId": "sage-uk-manual-h26", "locator": "p. 10, Features: 'AUTO QUEUE'"}
+      ],
+      "note": "The manual describes sequencing, one step after the other. Read together with no-simultaneous-brew-steam-review for the 'can't do both at once' point."
+    },
+    {
+      "id": "thermojet-ready-seconds",
+      "statement": "The Oracle Jet manual says the ThermoJet heating system is 'Ready to go in seconds', and that the ThermoJet heated group head 'can be customised in +/- 1 degree' increments (Fahrenheit in the US book, Celsius in the UK book). It lists PID temperature control.",
+      "status": "supported",
+      "verifiedAt": "2026-12-08",
+      "evidence": [
+        {"sourceId": "breville-us-manual-e26", "locator": "p. 10, Features: 'THERMOJET HEATING SYSTEM', 'THERMOJET HEATED GROUP HEAD', 'PID TEMPERATURE CONTROL'"},
+        {"sourceId": "sage-uk-manual-h26", "locator": "p. 10, Features: same headings"}
+      ]
+    },
+    {
+      "id": "barista-guidance-manual-grind",
+      "statement": "On the Oracle Jet, 'Barista Guidance' detects an over- or under-extracted shot and 'helps you adjust the grind size to achieve a more ideal pour'. A hands-on review says 'It tells you what to change the grind size to, but it doesn't do it for you'.",
+      "status": "supported",
+      "verifiedAt": "2026-12-08",
+      "evidence": [
+        {"sourceId": "breville-us-manual-e26", "locator": "p. 10, Features: 'BARISTA GUIDANCE'"},
+        {"sourceId": "sage-uk-manual-h26", "locator": "p. 10, Features: 'BARISTA GUIDANCE'"},
+        {"sourceId": "coffeeblog-oracle-review", "locator": "Hands-on review, Barista Guidance passage: 'It tells you what to change the grind size to, but it doesn't do it for you'"}
+      ],
+      "note": "Contrast with the Oracle Dual Boiler's Auto Dial-In, which changes the grind itself (breville-oracle-dual-boiler/auto-dial-in-motorised-grind)."
+    },
+    {
+      "id": "grinder-burr-description",
+      "statement": "The UK Oracle Jet manual describes a 'Fully-integrated hardened 40mm Baratza European precision burr grinder'. The US manual says 'Fully-integrated hardened precision conical burr grinder' without the size or the Baratza name. Both say it grinds, doses and tamps 22 grams into the 58mm portafilter.",
+      "status": "supported",
+      "verifiedAt": "2026-12-08",
+      "evidence": [
+        {"sourceId": "sage-uk-manual-h26", "locator": "p. 10, Features: 'AUTO GRIND DOSE & TAMP'"},
+        {"sourceId": "breville-us-manual-e26", "locator": "p. 10, Features: 'AUTO GRIND DOSE & TAMP'"}
+      ],
+      "note": "The US product page (grinder-45-settings) does name Baratza European Precision Burrs."
+    },
+    {
+      "id": "cold-coffee-modes",
+      "statement": "The Oracle Jet manual lists 'Cold Brew' and 'Cold Espresso' features under 'Cold Coffee' (extraction at lower temperature).",
+      "status": "supported",
+      "verifiedAt": "2026-12-08",
+      "evidence": [
+        {"sourceId": "breville-us-manual-e26", "locator": "p. 10, Features: 'COLD COFFEE'"},
+        {"sourceId": "sage-uk-manual-h26", "locator": "p. 10, Features: 'COLD COFFEE'"}
+      ]
+    },
+    {
+      "id": "review-hot-water-splash",
+      "statement": "A hands-on review says of the Oracle Jet's hot water outlet: 'The force of this small jet of water creates a splash', and suggests making an Americano 'with water first; you'll still get splashes, but only hot water, not coffee.'",
+      "status": "supported",
+      "verifiedAt": "2026-12-08",
+      "evidence": [
+        {"sourceId": "coffeeblog-oracle-review", "locator": "Hands-on review, hot water / Americano passage: 'The force of this small jet of water creates a splash'"}
+      ],
+      "note": "One reviewer's experience. An Australian owner in an idea-stage OzBargain thread also asked about Jet splashing with Americanos (not recorded as a claim)."
     }
   ]
 }

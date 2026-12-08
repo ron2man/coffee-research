@@ -3,14 +3,15 @@
   "id": "working-oracle-or-dual-boiler-upgrade-to-jet-or-new-oracle-worth-it",
   "type": "new-post",
   "niche": "coffee",
-  "status": "idea_approved",
+  "status": "researched",
   "attempts": 0,
   "revisions": 0,
   "createdAt": "2026-12-08T04:10:05.774Z",
-  "updatedAt": "2026-12-08T05:06:46.161Z",
+  "updatedAt": "2026-12-08T08:13:02.221Z",
   "artifacts": {
     "idea": "data/ideas/working-oracle-or-dual-boiler-upgrade-to-jet-or-new-oracle-worth-it.json",
-    "idea-judge": "data/idea-scores/working-oracle-or-dual-boiler-upgrade-to-jet-or-new-oracle-worth-it.json"
+    "idea-judge": "data/idea-scores/working-oracle-or-dual-boiler-upgrade-to-jet-or-new-oracle-worth-it.json",
+    "research": "data/research/working-oracle-or-dual-boiler-upgrade-to-jet-or-new-oracle-worth-it.json"
   },
   "history": [
     {
@@ -26,6 +27,13 @@
       "to": "idea_approved",
       "by": "idea-judge",
       "reason": "Advance. It sits in the focus cluster (Oracle Jet and Oracle Dual Boiler), comes from two independent recent sites, and the ranking comparisons serve new buyers, not owners of a working machine. Research should treat the AU forum demand as one source, find an in-market US or UK owner signal, and keep keep-what-you-have as the default answer."
+    },
+    {
+      "at": "2026-12-08T08:13:02.221Z",
+      "from": "idea_approved",
+      "to": "researched",
+      "by": "research",
+      "reason": "The decision can be answered from supported claims. The manufacturer manuals (US and UK editions) set out the differences an owner would notice. Older Oracle Touch, Oracle and Dual Boiler machines already brew and steam at the same time. The Jet queues one step after the other instead. What the Oracle Dual Boiler adds is Auto Dial-In with motorised grind adjustment, a Manual Mode with a pressure gauge and a bigger screen. The Jet adds near-instant heat-up and cold-coffee modes. Hands-on reviews add the workflow trade-offs, the dual boiler's warm-up time, and that auto dial-in was slow in one test. Keeping your machine is supportable as the default. One gap remains: no in-market US or UK owner has been recorded saying they upgraded from a working machine. It is listed in unknowns, and the post doesn't depend on it."
     }
   ]
 }

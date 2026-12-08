@@ -1,6 +1,6 @@
 # Oracle Dual Boiler (Breville / Sage)
 
-The current dual-boiler Oracle. The original Oracle (BES980) is listed as discontinued on Breville US. Researched for the upgrade-from-Barista-Express decision and the aftermarket shower screen / portafilter fit question.
+The current dual-boiler Oracle. The original Oracle (BES980) is listed as discontinued on Breville US. Researched for the upgrade-from-Barista-Express decision, the aftermarket shower screen / portafilter fit question and the working-Oracle upgrade decision.
 
 ```json
 {
@@ -8,7 +8,7 @@ The current dual-boiler Oracle. The original Oracle (BES980) is listed as discon
   "id": "breville-oracle-dual-boiler",
   "name": "Oracle Dual Boiler",
   "category": "machines",
-  "updatedAt": "2026-12-05",
+  "updatedAt": "2026-12-08",
   "variants": [
     {"id": "bes995-us", "markets": ["US"], "name": "Breville Oracle Dual Boiler", "brand": "Breville", "sku": "BES995"},
     {"id": "ses995-gb", "markets": ["GB"], "name": "Sage Oracle Dual Boiler", "brand": "Sage"}
@@ -18,15 +18,18 @@ The current dual-boiler Oracle. The original Oracle (BES980) is listed as discon
     {"id": "sage-uk-bes995", "url": "https://www.sageappliances.com/en-gb/product/BES995", "type": "manufacturer", "accessedAt": "2026-11-25"},
     {"id": "breville-us-bes980", "url": "https://www.breville.com/en-us/product/bes980", "type": "manufacturer", "accessedAt": "2026-11-25"},
     {"id": "ozbargain-981985", "url": "https://www.ozbargain.com.au/node/981985", "type": "owner-report", "accessedAt": "2026-11-25"},
-    {"id": "breville-us-manual-d26", "url": "https://assets-dam.foodthinkers.com/ZKCA55LU/as/kbfnncc88s95tnwrwb4vf/BES995_USCM_IB_D26_LR", "type": "manufacturer", "accessedAt": "2026-12-05"},
-    {"id": "sage-uk-manual-e26", "url": "https://assets-dam.foodthinkers.com/ZKCA55LU/at/nhfwqzjzns6sqn5cpxc5bt8x/SES995_UK_UG2_E26_LR.pdf", "type": "manufacturer", "accessedAt": "2026-12-05"},
+    {"id": "breville-us-manual-d26", "url": "https://assets-dam.foodthinkers.com/ZKCA55LU/as/kbfnncc88s95tnwrwb4vf/BES995_USCM_IB_D26_LR", "type": "manufacturer", "accessedAt": "2026-12-08"},
+    {"id": "sage-uk-manual-e26", "url": "https://assets-dam.foodthinkers.com/ZKCA55LU/at/nhfwqzjzns6sqn5cpxc5bt8x/SES995_UK_UG2_E26_LR.pdf", "type": "manufacturer", "accessedAt": "2026-12-08"},
     {"id": "breville-us-naked-58", "url": "https://www.breville.com/en-us/product/bea304wlw0zna1", "type": "manufacturer", "accessedAt": "2026-12-05"},
     {"id": "sage-gb-naked-58", "url": "https://www.sageappliances.com/en-gb/product/sea304wlw0zeu1", "type": "manufacturer", "accessedAt": "2026-12-05"},
     {"id": "breville-au-support-loosening", "url": "https://www.breville.com/en-au/support/article/ka0QU000002knkXYAQ", "type": "manufacturer", "accessedAt": "2026-12-05"},
     {"id": "pesado-oracle-guide", "url": "https://pesado585.com/blogs/news/oracle-shower-screen-upgrade", "type": "merchant", "accessedAt": "2026-12-05"},
     {"id": "pesado-compat-guide", "url": "https://pesado585.com/pages/compatibility-guide", "type": "merchant", "accessedAt": "2026-12-05"},
     {"id": "coffeenerd-au-pesado-review", "url": "https://coffeenerd.com.au/blogs/news/pesado-hd-shower-screen-review-is-it-worth-it-for-your-breville", "type": "merchant", "accessedAt": "2026-12-05"},
-    {"id": "coffeenerd-uk-which-pesado", "url": "https://uk.coffeenerd.com/blogs/news/which-pesado-hd-screen-is-right-for-you", "type": "merchant", "accessedAt": "2026-12-05"}
+    {"id": "coffeenerd-uk-which-pesado", "url": "https://uk.coffeenerd.com/blogs/news/which-pesado-hd-screen-is-right-for-you", "type": "merchant", "accessedAt": "2026-12-05"},
+    {"id": "tomscoffeecorner-odb-review", "url": "https://tomscoffeecorner.com/sage-breville-oracle-dual-boiler-review/", "type": "professional-test", "accessedAt": "2026-12-08"},
+    {"id": "coffeeblog-oracle-review", "url": "https://coffeeblog.co.uk/sage-oracle-review/", "type": "professional-test", "accessedAt": "2026-12-08"},
+    {"id": "coffeekev-oracle-range", "url": "https://coffeekev.com/breville-oracle-range-review/", "type": "professional-test", "accessedAt": "2026-12-08"}
   ],
   "claims": [
     {
@@ -158,6 +161,89 @@ The current dual-boiler Oracle. The original Oracle (BES980) is listed as discon
         {"sourceId": "breville-au-support-loosening", "locator": "Cause list beginning 'This can happen on any espresso machine and is typically caused by one of the following'"}
       ],
       "note": "The page loaded without its problem heading and names no models, and the fetch returned no fixes."
+    },
+    {
+      "id": "auto-dial-in-motorised-grind",
+      "statement": "The Oracle Dual Boiler manual describes an 'Auto Dial-In System' that 'monitors each espresso shot' and, if the shot 'was not ideal, it will make grind size adjustments automatically to improve your next espresso shot'; it can be turned off in settings. Grind size is motorised: 'Adjust your grind settings easily from fine to coarse via the touch screen.'",
+      "status": "supported",
+      "verifiedAt": "2026-12-08",
+      "evidence": [
+        {"sourceId": "breville-us-manual-d26", "locator": "p. 10, Features: 'AUTO DIAL-IN SYSTEM'; 'MOTORISED GRIND SIZE ADJUSTMENT'"},
+        {"sourceId": "sage-uk-manual-e26", "locator": "p. 9, Features: 'AUTO DIAL-IN SYSTEM'; 'MOTORISED GRIND SIZE ADJUSTMENT'"}
+      ]
+    },
+    {
+      "id": "manual-mode-pressure-gauge",
+      "statement": "The Oracle Dual Boiler manual describes a 'Manual Mode' reached by swiping up on the coffee drinks screen: 'View real-time feedback with the pressure gauge display and control your manual extraction by customising pre-infusion, blooming and extraction time.' It also lists low-pressure pre-infusion and an over-pressure valve.",
+      "status": "supported",
+      "verifiedAt": "2026-12-08",
+      "evidence": [
+        {"sourceId": "breville-us-manual-d26", "locator": "p. 10, Features: 'MANUAL MODE'; 'Low Pressure Pre-Infusion'; 'Regulated Extraction Pressure'"},
+        {"sourceId": "sage-uk-manual-e26", "locator": "p. 9, Features: same headings"}
+      ]
+    },
+    {
+      "id": "screen-and-milq-levels",
+      "statement": "The Oracle Dual Boiler manual lists a '5.7 INCH HD TOUCH SCREEN' and Auto MilQ with adjustable temperatures from 45 °C to 75 °C (113 °F to 167 °F) and '9 texture levels'. The Oracle Jet manual lists a 5-inch screen and 8 texture levels.",
+      "status": "supported",
+      "verifiedAt": "2026-12-08",
+      "evidence": [
+        {"sourceId": "breville-us-manual-d26", "locator": "p. 10, Features: '5.7 INCH HD TOUCH SCREEN'; 'AUTO MILQ'"},
+        {"sourceId": "sage-uk-manual-e26", "locator": "p. 9, Features: '5.7 INCH HD TOUCH SCREEN'; 'AUTO MILQ'"}
+      ],
+      "note": "The Jet figures come from the Jet manuals (US E26 p. 10, UK H26 p. 10: '5 INCH HD TOUCH SCREEN', '8 texture levels'), recorded on the Oracle Jet card's sources."
+    },
+    {
+      "id": "review-touch-successor-shared-burrs",
+      "statement": "A hands-on reviewer (Tom's Coffee Corner, Oct 2025) writes that 'the new Oracle Dual Boiler is to me the replacement for the older Oracle Touch', noting that all original Oracle models were already dual boilers, and that 'The Jet and Dual Boiler share the same Baratza burrs, 58mm portafilter, and 12 ounce bean hopper'.",
+      "status": "supported",
+      "verifiedAt": "2026-12-08",
+      "evidence": [
+        {"sourceId": "tomscoffeecorner-odb-review", "locator": "Hands-on review (author's daily use, shot weights and drink volumes noted): introduction and grinder section; quoted phrases"}
+      ],
+      "note": "A reviewer's reading, not a manufacturer statement. The review doesn't compare the grinder to the Oracle Touch's."
+    },
+    {
+      "id": "review-warmup-and-value",
+      "statement": "The same hands-on review says 'the machine is ready after just 5 minutes, which is excellent for a dual boiler', that the portafilter and group take about 10 minutes to warm evenly, and rates it 'an A- for features, and a C- for value'. It also says the volume-based dosing means 'the doses can be inconsistent' (usually 18.5 g out, with outliers of 16 g or 20 g).",
+      "status": "supported",
+      "verifiedAt": "2026-12-08",
+      "evidence": [
+        {"sourceId": "tomscoffeecorner-odb-review", "locator": "Hands-on review: heating / warm-up section; dosing section; verdict 'A- for features, and a C- for value'"}
+      ],
+      "note": "Informal observations from one reviewer's use, not a structured test."
+    },
+    {
+      "id": "review-auto-dial-in-slow",
+      "statement": "In a hands-on test of the Oracle Dual Boiler's Auto Dial-In, the reviewer was 'no closer to being dialled in after 4 shots' and noted it 'doesn't prompt you to purge the grinder in between'. The same review timed two milk drinks at 'four minutes and 32 seconds', about 40 seconds to steam milk, and 27–28 seconds for 200 ml of hot water.",
+      "status": "supported",
+      "verifiedAt": "2026-12-08",
+      "evidence": [
+        {"sourceId": "coffeeblog-oracle-review", "locator": "Hands-on review (auto dial-in shots, timed milk drinks): auto dial-in passage 'no closer to being dialled in after 4 shots'; workflow timing 'four minutes and 32 seconds'"}
+      ],
+      "note": "The review's Q&A labels '3 minutes for brew, and about 4 minutes and 45 seconds for steam' as the Jet, which contradicts its own comparison table; not recorded."
+    },
+    {
+      "id": "review-dual-modes",
+      "statement": "A hands-on reviewer (Coffee Kev, May 2026) says 'the most important feature of the Oracle Dual Boiler over the Oracle Jet, is the dual user modes' (auto and manual), and recommends the Dual Boiler for households making several drinks at once and the Jet for one or two drinks at a time.",
+      "status": "supported",
+      "verifiedAt": "2026-12-08",
+      "evidence": [
+        {"sourceId": "coffeekev-oracle-range", "locator": "Hands-on review (auto dial-in trials, timed milk drinks): verdict section; quoted phrase"}
+      ],
+      "note": "Written for new buyers; it doesn't address owners of an older Oracle."
+    },
+    {
+      "id": "auto-off-range",
+      "statement": "How short the Oracle Dual Boiler's auto-off can be set.",
+      "status": "disputed",
+      "verifiedAt": "2026-12-08",
+      "evidence": [
+        {"sourceId": "breville-us-manual-d26", "locator": "p. 10, Features: 'AUTO OFF' — 'between 5 min and 60 min'"},
+        {"sourceId": "sage-uk-manual-e26", "locator": "p. 9, Features: 'AUTO OFF' — 'between 5 min and 60 min'"},
+        {"sourceId": "coffeekev-oracle-range", "locator": "Hands-on review: complaint about a mandatory 5–20 minute auto-off"}
+      ],
+      "note": "The manuals say auto-off can be set between 5 and 60 minutes; the reviewer describes a mandatory 5–20 minute range. A firmware change could explain the difference; unresolved. Either way it is far shorter than the Oracle Touch's 0.5 to 8 hours (breville-oracle-touch/features-grind-dial-simultaneous)."
     }
   ]
 }
