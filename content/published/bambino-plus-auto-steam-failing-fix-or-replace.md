@@ -11,7 +11,7 @@ relatedQueries: ["bambino plus milk lights flashing","bambino plus steam stops h
 publishedAt: "2026-12-02"
 updatedAt: "2026-12-02"
 productIds: ["bambino-plus","sage-bambino"]
-offerIds: ["sage-bambino"]
+offerIds: ["sage-bambino","breville-machine-descaler"]
 tools: ["bambino-plus-auto-steam-repair-or-replace"]
 image: {"illustration": "steam-wand-and-jug"}
 claimsFile: "content/published/bambino-plus-auto-steam-failing-fix-or-replace.claims.json"

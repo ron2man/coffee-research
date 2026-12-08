@@ -1,0 +1,41 @@
+{
+  "productId": "breville-machine-descaler",
+  "variants": [
+    {
+      "market": "US",
+      "sku": "BCC101NEU0ZNA1",
+      "offers": [
+        {
+          "seller": "breville-us",
+          "sellerName": "Breville",
+          "type": "store",
+          "priceSource": "manual",
+          "url": "https://www.breville.com/en-us/product/bcc101neu0zna1",
+          "price": 19.95,
+          "currency": "USD",
+          "availability": "in_stock",
+          "checkedAt": "2026-12-08T12:00:00Z",
+          "linkOk": true
+        }
+      ]
+    },
+    {
+      "market": "GB",
+      "sku": "SCC101NEU0ZEU1",
+      "offers": [
+        {
+          "seller": "sage-uk",
+          "sellerName": "Sage Appliances",
+          "type": "store",
+          "priceSource": "manual",
+          "url": "https://www.sageappliances.com/en-gb/product/scc101neu0zeu1",
+          "price": 16.95,
+          "currency": "GBP",
+          "availability": "in_stock",
+          "checkedAt": "2026-12-08T12:00:00Z",
+          "linkOk": true
+        }
+      ]
+    }
+  ]
+}

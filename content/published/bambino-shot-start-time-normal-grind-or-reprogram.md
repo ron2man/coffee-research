@@ -11,7 +11,7 @@ relatedQueries: ["bambino shot stops at different times","bambino steam during p
 publishedAt: "2026-12-03"
 updatedAt: "2026-12-03"
 productIds: ["sage-bambino","bambino-plus"]
-offerIds: []
+offerIds: ["wacaco-exagram","breville-machine-descaler"]
 tools: ["bambino-shot-timing-normal-or-not"]
 image: {"illustration": "preinfusion-soak"}
 claimsFile: "content/published/bambino-shot-start-time-normal-grind-or-reprogram.claims.json"

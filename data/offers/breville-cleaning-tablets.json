@@ -1,0 +1,41 @@
+{
+  "productId": "breville-cleaning-tablets",
+  "variants": [
+    {
+      "market": "US",
+      "sku": "BEC25000US1",
+      "offers": [
+        {
+          "seller": "whole-latte-love-us",
+          "sellerName": "Whole Latte Love",
+          "type": "store",
+          "priceSource": "manual",
+          "url": "https://www.wholelattelove.com/products/breville-espresso-cleaning-tablets",
+          "price": 14.95,
+          "currency": "USD",
+          "availability": "in_stock",
+          "checkedAt": "2026-12-08T12:00:00Z",
+          "linkOk": true
+        }
+      ]
+    },
+    {
+      "market": "GB",
+      "sku": "SEC250NEU0NEU1",
+      "offers": [
+        {
+          "seller": "harvey-norman-uk",
+          "sellerName": "Harvey Norman",
+          "type": "store",
+          "priceSource": "manual",
+          "url": "https://www.harveynorman.co.uk/products/sage-espresso-machine-cleaning-tablets-8-pack-en",
+          "price": 14.0,
+          "currency": "GBP",
+          "availability": "in_stock",
+          "checkedAt": "2026-12-08T12:00:00Z",
+          "linkOk": true
+        }
+      ]
+    }
+  ]
+}

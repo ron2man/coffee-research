@@ -11,7 +11,7 @@ relatedQueries: ["barista pro beeps 3 times and stops","barista pro hot water st
 publishedAt: "2026-11-28"
 updatedAt: "2026-11-28"
 productIds: ["barista-pro"]
-offerIds: []
+offerIds: ["breville-machine-descaler"]
 tools: ["barista-pro-cutout-troubleshooter"]
 image: {"illustration": "stop-and-beep"}
 claimsFile: "content/published/barista-pro-stops-after-seconds-three-beeps.claims.json"

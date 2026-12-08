@@ -12,7 +12,7 @@ publishedAt: "2026-11-25"
 updatedAt: "2026-11-25"
 productIds: ["barista-express","barista-pro"]
 setup: {"symptom":["maintenance-light"]}
-offerIds: []
+offerIds: ["breville-cleaning-tablets","breville-machine-descaler"]
 tools: ["barista-maintenance-alert-key","grind-fault-tree"]
 claimsFile: "content/published/barista-express-pro-clean-descale-routine.claims.json"
 disclosure: true

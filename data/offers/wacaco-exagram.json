@@ -1,0 +1,41 @@
+{
+  "productId": "wacaco-exagram",
+  "variants": [
+    {
+      "market": "US",
+      "sku": "EXAGRAM",
+      "offers": [
+        {
+          "seller": "prima-coffee-us",
+          "sellerName": "Prima Coffee",
+          "type": "store",
+          "priceSource": "manual",
+          "url": "https://prima-coffee.com/equipment/wacaco/exagram-wacac-sp",
+          "price": 34.9,
+          "currency": "USD",
+          "availability": "in_stock",
+          "checkedAt": "2026-12-08T12:00:00Z",
+          "linkOk": true
+        }
+      ]
+    },
+    {
+      "market": "GB",
+      "sku": "EXAGRAM",
+      "offers": [
+        {
+          "seller": "borough-kitchen-uk",
+          "sellerName": "Borough Kitchen",
+          "type": "store",
+          "priceSource": "manual",
+          "url": "https://www.boroughkitchen.com/products/wacaco-exagram-coffee-scale",
+          "price": 27.0,
+          "currency": "GBP",
+          "availability": "in_stock",
+          "checkedAt": "2026-12-08T12:00:00Z",
+          "linkOk": true
+        }
+      ]
+    }
+  ]
+}
