@@ -1,0 +1,193 @@
+{
+  "id": "oracle-jet-single-basket-troubleshooter",
+  "title": "Single basket won't dial in? What to check first",
+  "questions": [
+    {
+      "key": "basket",
+      "text": "Which basket is in your portafilter?",
+      "options": [
+        [
+          "single",
+          "The 1 Cup basket from the box"
+        ],
+        [
+          "double",
+          "The 2 Cup basket it came with"
+        ],
+        [
+          "other",
+          "A basket that didn't come with the machine"
+        ]
+      ]
+    },
+    {
+      "key": "fan",
+      "text": "Is anything off with the grinding or tamping?",
+      "options": [
+        [
+          "overfill",
+          "The portafilter overfills or the grinder keeps running"
+        ],
+        [
+          "uneven",
+          "The puck looks uneven and I haven't checked the fan yet"
+        ],
+        [
+          "ok",
+          "Neither, or I've already checked the fan"
+        ]
+      ]
+    },
+    {
+      "key": "target",
+      "text": "What shot size is your machine set to?",
+      "options": [
+        [
+          "doublesize",
+          "A double-size target, or I haven't changed it"
+        ],
+        [
+          "singlesize",
+          "A single-size target: Single, Ristretto, or a shorter time or volume"
+        ]
+      ]
+    },
+    {
+      "key": "tries",
+      "text": "Have you already pulled a few singles with a single-size target?",
+      "options": [
+        [
+          "no",
+          "No, not yet"
+        ],
+        [
+          "yes",
+          "Yes, and it still won't settle"
+        ]
+      ]
+    },
+    {
+      "key": "flow",
+      "text": "With Barista Guidance off, how does the single flow?",
+      "options": [
+        [
+          "notyet",
+          "I haven't pulled one with guidance off yet"
+        ],
+        [
+          "fast",
+          "It runs out too quickly"
+        ],
+        [
+          "drips",
+          "It only drips"
+        ],
+        [
+          "steady",
+          "It flows steadily"
+        ]
+      ]
+    }
+  ],
+  "results": {
+    "fan-check": {
+      "title": "Check the tamping fan is seated",
+      "text": "Your manual blames an overfilling portafilter or a grinder that keeps running on a tamping fan not refitted after cleaning: check it's assembled, in position and mounted on the drive shaft. Rotate the portafilter left to stop grinding. Changing tamp height is a customer-service job, not a home adjustment."
+    },
+    "stock-basket": {
+      "title": "Put a stock basket back in first",
+      "text": "{{product:breville-oracle-jet}} comes with two single-wall baskets, 1 Cup and 2 Cup, and this check only covers those. Refit the one you want to use, then run this check again."
+    },
+    "keep-double": {
+      "title": "Stay on the double: nothing to change",
+      "text": "The 2 Cup basket is the one installed at the factory, and the only dose the manufacturer publishes is 22 g. If you want less coffee, pull a double and share it or drink part of it. Keep what you have; there's nothing to buy."
+    },
+    "set-target": {
+      "title": "Set a single-size shot target before touching the grind",
+      "text": "There's no basket or dose setting on {{product:breville-oracle-jet}}. Some manuals print a size table that assumes the Single basket only for Ristretto and Single; if yours has none, lower the time or volume target. Our judgement: a double-size target on a single dose likely runs long, which may be why guidance keeps pushing coarser."
+    },
+    "back-double": {
+      "title": "Go back to the double basket you already have",
+      "text": "If the single won't settle after a few shots with a single-size target and a seated fan, stop chasing it. Refit the 2 Cup basket; the machine is set up around its 22 g dose. Drink less or share it. Want small drinks daily? Ask customer service about tamp depth. Nothing to buy."
+    },
+    "test-shot": {
+      "title": "Pull one single with Barista Guidance off",
+      "text": "Switch Barista Guidance off in Drink Settings; it only suggests a grind change, it doesn't make one. Pull one single at your usual grind and watch the flow, then compare it with one double at your old grind. Run this check again with what you saw."
+    },
+    "go-finer": {
+      "title": "Runs too fast: go to a lower number",
+      "text": "Your manual says espresso that flows out too quickly is ground too coarse: move to a lower number for a slightly finer grind. Change it a little at a time and pull another single, with guidance still off."
+    },
+    "go-coarser": {
+      "title": "Only drips: go to a higher number",
+      "text": "Your manual says a shot that only drips is ground too fine: move to a higher number for a slightly coarser grind. Change it a little at a time and pull another single, with guidance still off."
+    },
+    "keep-single": {
+      "title": "It's working: keep the single and leave guidance off",
+      "text": "With the target matched to the basket and a steady flow, your single is dialled in. Our judgement: if guidance still asks for coarser while the flow looks normal, leave it off rather than keep turning the dial. Nothing to buy."
+    }
+  },
+  "rules": [
+    {
+      "when": {
+        "fan": "overfill"
+      },
+      "result": "fan-check"
+    },
+    {
+      "when": {
+        "fan": "uneven"
+      },
+      "result": "fan-check"
+    },
+    {
+      "when": {
+        "basket": "other"
+      },
+      "result": "stock-basket"
+    },
+    {
+      "when": {
+        "basket": "double"
+      },
+      "result": "keep-double"
+    },
+    {
+      "when": {
+        "target": "doublesize"
+      },
+      "result": "set-target"
+    },
+    {
+      "when": {
+        "tries": "yes"
+      },
+      "result": "back-double"
+    },
+    {
+      "when": {
+        "flow": "notyet"
+      },
+      "result": "test-shot"
+    },
+    {
+      "when": {
+        "flow": "fast"
+      },
+      "result": "go-finer"
+    },
+    {
+      "when": {
+        "flow": "drips"
+      },
+      "result": "go-coarser"
+    },
+    {
+      "when": {
+        "flow": "steady"
+      },
+      "result": "keep-single"
+    }
+  ],
+  "default": "test-shot"
+}

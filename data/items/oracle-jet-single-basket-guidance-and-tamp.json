@@ -7,12 +7,13 @@
   "attempts": 0,
   "revisions": 0,
   "createdAt": "2026-12-08T22:08:32.518Z",
-  "updatedAt": "2026-12-09T06:07:15.120Z",
+  "updatedAt": "2026-12-09T09:06:29.234Z",
   "artifacts": {
     "idea": "data/ideas/oracle-jet-single-basket-guidance-and-tamp.json",
     "idea-judge": "data/idea-scores/oracle-jet-single-basket-guidance-and-tamp.json",
     "research": "data/research/oracle-jet-single-basket-guidance-and-tamp.json",
-    "angle": "data/briefs/oracle-jet-single-basket-guidance-and-tamp.json"
+    "angle": "data/briefs/oracle-jet-single-basket-guidance-and-tamp.json",
+    "toolsmith": "data/tools/oracle-jet-single-basket-guidance-and-tamp.json"
   },
   "history": [
     {
