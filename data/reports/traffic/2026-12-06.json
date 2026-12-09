@@ -1,0 +1,101 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-06",
+  "ga4": {
+    "pages": [
+      {
+        "path": "/",
+        "views": 1,
+        "users": 1,
+        "engagedSessions": 1,
+        "engagementSeconds": 0
+      },
+      {
+        "path": "/en-us/",
+        "views": 1,
+        "users": 1,
+        "engagedSessions": 1,
+        "engagementSeconds": 0
+      },
+      {
+        "path": "/en-us/guides/barista-pro-stops-after-seconds-three-beeps/",
+        "views": 1,
+        "users": 1,
+        "engagedSessions": 1,
+        "engagementSeconds": 209
+      }
+    ],
+    "channels": [
+      {
+        "channel": "Direct",
+        "sessions": 1,
+        "users": 1
+      },
+      {
+        "channel": "Organic Search",
+        "sessions": 1,
+        "users": 1
+      }
+    ],
+    "events": {
+      "scroll_depth": 4,
+      "page_view": 3,
+      "first_visit": 2,
+      "session_start": 2,
+      "user_engagement": 2
+    }
+  },
+  "searchConsole": {
+    "rows": [
+      {
+        "page": "https://yourcoffeesetup.com/en-us/guides/barista-express-pro-clean-descale-routine/",
+        "query": "breville barista express cleaning cycle",
+        "clicks": 0,
+        "impressions": 1,
+        "position": 50
+      },
+      {
+        "page": "https://yourcoffeesetup.com/en-us/guides/barista-express-pro-clean-descale-routine/",
+        "query": "breville descale light on after descaling",
+        "clicks": 0,
+        "impressions": 1,
+        "position": 9
+      },
+      {
+        "page": "https://yourcoffeesetup.com/en-us/guides/barista-express-pro-clean-descale-routine/",
+        "query": "clean light on breville espresso machine",
+        "clicks": 0,
+        "impressions": 1,
+        "position": 30
+      },
+      {
+        "page": "https://yourcoffeesetup.com/en-us/guides/barista-express-pro-clean-descale-routine/",
+        "query": "flush or descale breville first",
+        "clicks": 0,
+        "impressions": 1,
+        "position": 41
+      },
+      {
+        "page": "https://yourcoffeesetup.com/en-us/guides/barista-express-pro-clean-descale-routine/",
+        "query": "maintenance light indicator breville express impress",
+        "clicks": 0,
+        "impressions": 1,
+        "position": 55
+      },
+      {
+        "page": "https://yourcoffeesetup.com/en-us/guides/barista-express-pro-sour-bitter-what-to-change-first/",
+        "query": "breville barista express bitter shots",
+        "clicks": 0,
+        "impressions": 2,
+        "position": 20
+      },
+      {
+        "page": "https://yourcoffeesetup.com/en-us/guides/barista-pro-stops-after-seconds-three-beeps/",
+        "query": "breville barista pro only runs for 5 seconds",
+        "clicks": 0,
+        "impressions": 1,
+        "position": 10
+      }
+    ]
+  }
+}

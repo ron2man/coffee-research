@@ -1,0 +1,260 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-08",
+  "ticks": 24,
+  "agents": {
+    "idea": {
+      "runs": 2,
+      "failed": 0,
+      "minutes": 6.5,
+      "costUsd": 2.91
+    },
+    "idea-judge": {
+      "runs": 2,
+      "failed": 0,
+      "minutes": 1.8,
+      "costUsd": 1.4
+    },
+    "research": {
+      "runs": 1,
+      "failed": 0,
+      "minutes": 7.2,
+      "costUsd": 2.75
+    },
+    "angle": {
+      "runs": 1,
+      "failed": 0,
+      "minutes": 2.1,
+      "costUsd": 1.19
+    },
+    "toolsmith": {
+      "runs": 1,
+      "failed": 0,
+      "minutes": 1.1,
+      "costUsd": 0.57
+    },
+    "writer": {
+      "runs": 2,
+      "failed": 0,
+      "minutes": 4.4,
+      "costUsd": 2.85
+    },
+    "post-judge": {
+      "runs": 2,
+      "failed": 0,
+      "minutes": 2.9,
+      "costUsd": 1.8
+    },
+    "illustrator": {
+      "runs": 1,
+      "failed": 0,
+      "minutes": 0.3,
+      "costUsd": 0.23
+    }
+  },
+  "failures": [],
+  "runnerUnavailable": 0,
+  "transitions": [
+    {
+      "itemId": null,
+      "from": "beea715a95673aedff50794065067a7ed63801fe",
+      "to": "c3d7d9c49dc99b7839d1daed1c66e507637e1b3d",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": null,
+      "from": "c3d7d9c49dc99b7839d1daed1c66e507637e1b3d",
+      "to": "736e3dc023eed177c2f76e866f607983cbc16d36",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": null,
+      "from": "736e3dc023eed177c2f76e866f607983cbc16d36",
+      "to": "77e070399071ab9e1ed5c1fd039cf56e53ddc5ce",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": null,
+      "from": "77e070399071ab9e1ed5c1fd039cf56e53ddc5ce",
+      "to": "df1cc899d827f2cf7faaad28b9c022a7830175c1",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": null,
+      "from": "df1cc899d827f2cf7faaad28b9c022a7830175c1",
+      "to": "760a39781466db96bb2dad8678397c217f39253f",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": "working-oracle-or-dual-boiler-upgrade-to-jet-or-new-oracle-worth-it",
+      "from": null,
+      "to": "idea",
+      "by": "idea"
+    },
+    {
+      "itemId": null,
+      "from": "760a39781466db96bb2dad8678397c217f39253f",
+      "to": "fc0cdf07db5f5eb7000f0d2dbbede4185c7fc6e4",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": "working-oracle-or-dual-boiler-upgrade-to-jet-or-new-oracle-worth-it",
+      "from": "idea",
+      "to": "idea_approved",
+      "by": "idea-judge"
+    },
+    {
+      "itemId": null,
+      "from": "fc0cdf07db5f5eb7000f0d2dbbede4185c7fc6e4",
+      "to": "32276558ed0a8d3c291d660adf690d8d6a7e0c17",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": null,
+      "from": "32276558ed0a8d3c291d660adf690d8d6a7e0c17",
+      "to": "38c601474c7bea72e37f451e228efdb9a1f2c886",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": null,
+      "from": "38c601474c7bea72e37f451e228efdb9a1f2c886",
+      "to": "12b8c4f0ff7b5b9a8570a829af603d487c8dde56",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": "working-oracle-or-dual-boiler-upgrade-to-jet-or-new-oracle-worth-it",
+      "from": "idea_approved",
+      "to": "researched",
+      "by": "research"
+    },
+    {
+      "itemId": null,
+      "from": "12b8c4f0ff7b5b9a8570a829af603d487c8dde56",
+      "to": "3c2fc186b3ca5d7280b2f25eddf4adabc7b7d98d",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": "working-oracle-or-dual-boiler-upgrade-to-jet-or-new-oracle-worth-it",
+      "from": "researched",
+      "to": "briefed",
+      "by": "angle"
+    },
+    {
+      "itemId": null,
+      "from": "3c2fc186b3ca5d7280b2f25eddf4adabc7b7d98d",
+      "to": "a00f71fa9875d4d39200a78b49afda006bb204db",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": null,
+      "from": "a00f71fa9875d4d39200a78b49afda006bb204db",
+      "to": "438de51af1a6d63b374d46ecfff73160cc2b68f8",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": null,
+      "from": "438de51af1a6d63b374d46ecfff73160cc2b68f8",
+      "to": "57e75c1e0bf10da5335c29943d986d9602b48319",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": "working-oracle-or-dual-boiler-upgrade-to-jet-or-new-oracle-worth-it",
+      "from": "briefed",
+      "to": "drafted",
+      "by": "writer"
+    },
+    {
+      "itemId": null,
+      "from": "57e75c1e0bf10da5335c29943d986d9602b48319",
+      "to": "84a01681dae8ad38c0bc41c8584066dfc125f095",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": "working-oracle-or-dual-boiler-upgrade-to-jet-or-new-oracle-worth-it",
+      "from": "drafted",
+      "to": "briefed",
+      "by": "post-judge"
+    },
+    {
+      "itemId": null,
+      "from": "84a01681dae8ad38c0bc41c8584066dfc125f095",
+      "to": "01464731846b4c014d65097dc17c94ecfe518d31",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": "working-oracle-or-dual-boiler-upgrade-to-jet-or-new-oracle-worth-it",
+      "from": "briefed",
+      "to": "drafted",
+      "by": "writer"
+    },
+    {
+      "itemId": null,
+      "from": "01464731846b4c014d65097dc17c94ecfe518d31",
+      "to": "9dfc09b42345638e3e47cdb5f831001def46e03b",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": "working-oracle-or-dual-boiler-upgrade-to-jet-or-new-oracle-worth-it",
+      "from": "drafted",
+      "to": "passed",
+      "by": "post-judge"
+    },
+    {
+      "itemId": null,
+      "from": "9dfc09b42345638e3e47cdb5f831001def46e03b",
+      "to": "a1a1a9a5451da5f889bd96a9aaddf3d040fc861e",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": null,
+      "from": "a1a1a9a5451da5f889bd96a9aaddf3d040fc861e",
+      "to": "c3e38a195682e25cc5d0c69d04718bb3bdefce31",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": null,
+      "from": "c3e38a195682e25cc5d0c69d04718bb3bdefce31",
+      "to": "7a7da8fceafc440899743f65e50c5a9ec3843870",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": null,
+      "from": "7a7da8fceafc440899743f65e50c5a9ec3843870",
+      "to": "55c63c12c920f954ee320caf1617473cca5d119b",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": null,
+      "from": "55c63c12c920f954ee320caf1617473cca5d119b",
+      "to": "633e44bb358f0038301b77cddfb543efb84f3885",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": null,
+      "from": "633e44bb358f0038301b77cddfb543efb84f3885",
+      "to": "046146d73619974debd9f317a7edecbbddcc7e59",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": "oracle-jet-single-basket-guidance-and-tamp",
+      "from": null,
+      "to": "idea",
+      "by": "idea"
+    },
+    {
+      "itemId": "oracle-jet-single-basket-guidance-and-tamp",
+      "from": "idea",
+      "to": "idea_approved",
+      "by": "idea-judge"
+    }
+  ],
+  "focus": [
+    {
+      "status": "completed",
+      "trigger": "idea queue empty",
+      "added": [],
+      "removed": [],
+      "error": null
+    }
+  ]
+}
