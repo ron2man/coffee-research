@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "oracle-jet-purge-water-drip-tray-normal-or-leak",
+  "type": "new-post",
+  "niche": "coffee",
+  "status": "idea",
+  "attempts": 0,
+  "revisions": 0,
+  "createdAt": "2026-12-09T15:10:14.998Z",
+  "updatedAt": "2026-12-09T15:10:14.998Z",
+  "artifacts": {
+    "idea": "data/ideas/oracle-jet-purge-water-drip-tray-normal-or-leak.json"
+  },
+  "history": [
+    {
+      "at": "2026-12-09T15:10:14.998Z",
+      "from": null,
+      "to": "idea",
+      "by": "idea",
+      "reason": "generated"
+    }
+  ]
+}
