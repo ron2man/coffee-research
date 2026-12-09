@@ -3,11 +3,11 @@
   "id": "working-oracle-or-dual-boiler-upgrade-to-jet-or-new-oracle-worth-it",
   "type": "new-post",
   "niche": "coffee",
-  "status": "passed",
+  "status": "published",
   "attempts": 0,
   "revisions": 1,
   "createdAt": "2026-12-08T04:10:05.774Z",
-  "updatedAt": "2026-12-08T18:06:07.012Z",
+  "updatedAt": "2026-12-09T20:05:49.077Z",
   "artifacts": {
     "idea": "data/ideas/working-oracle-or-dual-boiler-upgrade-to-jet-or-new-oracle-worth-it.json",
     "idea-judge": "data/idea-scores/working-oracle-or-dual-boiler-upgrade-to-jet-or-new-oracle-worth-it.json",
@@ -74,6 +74,13 @@
       "to": "passed",
       "by": "post-judge",
       "reason": "I searched \"is the oracle jet or new oracle dual boiler worth upgrading from oracle touch\" and opened three competitor pages: coffeeblog's Oracle Jet and Oracle Dual Boiler review, Expert Reviews' Sage Oracle Dual Boiler review and Boss Hunting's Breville Oracle Dual Boiler review. I skipped home-barista.com (per the niche rule), Oracle JET software results (a different product) and coffeeblog's Jet vs Barista Touch Impress (a different model). Barista Life returned a 404, and coffeeforums.co.uk redirected to a paywall, so I dropped both.\n\nNone of the three pages works from the machine the reader already owns. None gives a test to run before buying, and none offers a keep-your-machine path. This draft does all three. Its one-week log and its \"Match the annoyance to the machine\" rule settle the decision better than any page I read.\n\nThe revision fixed the earlier blocker. The grinder branch no longer depends on the unpublished guide. It now says \"added an external grinder... this guide doesn't name a model\", so the ending stands alone.\n\nPurchase without an offer: that branch recommends an external grinder, and no card or offer covers one. A human reviewing the publish request should know this. It is listed as an optional improvement.\n\nOffers match the advice: the Oracle Dual Boiler is the primary pick and the Oracle Jet the alternative. Neither is a machine the reader already owns.\n\nLinks: the body has 0 inline links before the sources section and 1 guide link, {{guide:ageing-oracle-touch-repair-or-replace}}. That guide is published, so the draft is within budget. The tool working-oracle-upgrade-picker exists.\n\nMarket neutrality is fine. \"Breville in the US and Sage in the UK\" appears only in the sources section, and the title has no tokens, so it reads the same in both markets. No step gives a temperature.\n\nautomatedChecks.blocking is empty."
+    },
+    {
+      "at": "2026-12-09T20:05:49.077Z",
+      "from": "passed",
+      "to": "published",
+      "by": "scheduler",
+      "reason": "content/published/working-oracle-or-dual-boiler-upgrade-worth-it.md is on main"
     }
   ]
 }
