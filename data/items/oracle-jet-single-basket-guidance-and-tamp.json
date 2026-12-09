@@ -3,14 +3,15 @@
   "id": "oracle-jet-single-basket-guidance-and-tamp",
   "type": "new-post",
   "niche": "coffee",
-  "status": "idea_approved",
+  "status": "researched",
   "attempts": 0,
   "revisions": 0,
   "createdAt": "2026-12-08T22:08:32.518Z",
-  "updatedAt": "2026-12-08T23:06:37.821Z",
+  "updatedAt": "2026-12-09T05:09:33.598Z",
   "artifacts": {
     "idea": "data/ideas/oracle-jet-single-basket-guidance-and-tamp.json",
-    "idea-judge": "data/idea-scores/oracle-jet-single-basket-guidance-and-tamp.json"
+    "idea-judge": "data/idea-scores/oracle-jet-single-basket-guidance-and-tamp.json",
+    "research": "data/research/oracle-jet-single-basket-guidance-and-tamp.json"
   },
   "history": [
     {
@@ -26,6 +27,13 @@
       "to": "idea_approved",
       "by": "idea-judge",
       "reason": "Advanced narrowly at 20/30. It is in the Oracle Jet focus cluster, and two independent sites show the same unanswered problem (YouTube 2025-12-14 and OzBargain 2026-02-14). Research must work out whether the Jet's guidance knows about the single basket and dose without relying on the instruction book, which can't be read here, and must not claim a basket setting exists unless it confirms one."
+    },
+    {
+      "at": "2026-12-09T05:09:33.598Z",
+      "from": "idea_approved",
+      "to": "researched",
+      "by": "research",
+      "reason": "The decision can be answered from supported claims. Neither the US nor the UK manual lists a basket or dose setting. Drink Settings offer only Barista Guidance on/off, time or volume brew control, and temperature. The UK and EU manuals' shot-size table assumes the Single basket only for the Ristretto (22.5 g) and Single (30 g) sizes, which in practice is how you match the single basket. A hands-on review says the Jet fills the basket by volume until the grounds reach the tamping fan, which gives about 12 g in the single basket. Both manuals give the grind direction and the tamping-fan checks. Two things are still open (see unknowns): why the guidance pushes the grind coarser, and whether the US firmware uses the same size table. Neither blocks the 'match the size, ignore or switch off guidance, or pull a double' answer."
     }
   ]
 }

@@ -1,6 +1,6 @@
 # Oracle Jet (Breville / Sage)
 
-Automated machine with a built-in grinder and auto milk, heated by a ThermoJet rather than boilers. Researched for the upgrade-from-Barista-Express decision, the aftermarket shower screen / portafilter fit question, the ageing-Oracle repair-or-replace decision and the working-Oracle upgrade decision.
+Automated machine with a built-in grinder and auto milk, heated by a ThermoJet rather than boilers. Researched for the upgrade-from-Barista-Express decision, the aftermarket shower screen / portafilter fit question, the ageing-Oracle repair-or-replace decision, the working-Oracle upgrade decision and the single-basket dial-in question.
 
 ```json
 {
@@ -8,7 +8,7 @@ Automated machine with a built-in grinder and auto milk, heated by a ThermoJet r
   "id": "breville-oracle-jet",
   "name": "Oracle Jet",
   "category": "machines",
-  "updatedAt": "2026-12-08",
+  "updatedAt": "2026-12-09",
   "variants": [
     {"id": "bes985-us", "markets": ["US"], "name": "Breville Oracle Jet", "brand": "Breville", "sku": "BES985"},
     {"id": "ses985-gb", "markets": ["GB"], "name": "Sage Oracle Jet", "brand": "Sage"}
@@ -18,13 +18,15 @@ Automated machine with a built-in grinder and auto milk, heated by a ThermoJet r
     {"id": "sage-uk-bes985", "url": "https://prod-next.sageappliances.com/en-gb/product/bes985", "type": "manufacturer", "accessedAt": "2026-11-25"},
     {"id": "breville-us-manual-e26", "url": "https://assets.breville.com/BES985/BES985_USCM_IB_E26.pdf", "type": "manufacturer", "accessedAt": "2026-12-08"},
     {"id": "sage-uk-manual-h26", "url": "https://assets-dam.foodthinkers.com/ZKCA55LU/at/54sg69czwjx8m7pckbw9sgj/SES985_UK_UG2_H26_LR.pdf", "type": "manufacturer", "accessedAt": "2026-12-08"},
+    {"id": "sage-eu-manual-f26", "url": "https://assets-dam.foodthinkers.com/ZKCA55LU/at/tqm654snz6xgqs5nj8thx9b/SES985_EU_UG8_F26_LR.pdf", "type": "manufacturer", "accessedAt": "2026-12-09"},
     {"id": "breville-us-naked-58", "url": "https://www.breville.com/en-us/product/bea304wlw0zna1", "type": "manufacturer", "accessedAt": "2026-12-05"},
     {"id": "sage-gb-naked-58", "url": "https://www.sageappliances.com/en-gb/product/sea304wlw0zeu1", "type": "manufacturer", "accessedAt": "2026-12-05"},
     {"id": "breville-au-support-loosening", "url": "https://www.breville.com/en-au/support/article/ka0QU000002knkXYAQ", "type": "manufacturer", "accessedAt": "2026-12-05"},
     {"id": "coffeenerd-au-pesado-review", "url": "https://coffeenerd.com.au/blogs/news/pesado-hd-shower-screen-review-is-it-worth-it-for-your-breville", "type": "merchant", "accessedAt": "2026-12-05"},
     {"id": "coffeenerd-uk-which-pesado", "url": "https://uk.coffeenerd.com/blogs/news/which-pesado-hd-screen-is-right-for-you", "type": "merchant", "accessedAt": "2026-12-05"},
     {"id": "pesado-jet-bundle", "url": "https://pesado585.com/products/breville-oracle-jet-58mm-extraction-bundle-mv-hd-high-diffusion-shower-screen-ep-basket-20g", "type": "merchant", "accessedAt": "2026-12-05"},
-    {"id": "coffeeblog-oracle-review", "url": "https://coffeeblog.co.uk/sage-oracle-review/", "type": "professional-test", "accessedAt": "2026-12-08"}
+    {"id": "coffeeblog-oracle-review", "url": "https://coffeeblog.co.uk/sage-oracle-review/", "type": "professional-test", "accessedAt": "2026-12-08"},
+    {"id": "tomscoffeecorner-jet-review", "url": "https://tomscoffeecorner.com/breville-oracle-jet-review/", "type": "professional-test", "accessedAt": "2026-12-09"}
   ],
   "claims": [
     {
@@ -236,6 +238,71 @@ Automated machine with a built-in grinder and auto milk, heated by a ThermoJet r
         {"sourceId": "coffeeblog-oracle-review", "locator": "Hands-on review, hot water / Americano passage: 'The force of this small jet of water creates a splash'"}
       ],
       "note": "One reviewer's experience. An Australian owner in an idea-stage OzBargain thread also asked about Jet splashing with Americanos (not recorded as a claim)."
+    },
+    {
+      "id": "baskets-in-box",
+      "statement": "The Oracle Jet comes with a 'Single wall 1 Cup filter basket' and a 'Single wall 2 Cup filter basket'. The manual notes that the 2 Cup basket 'comes installed in the portafilter'.",
+      "status": "supported",
+      "verifiedAt": "2026-12-09",
+      "evidence": [
+        {"sourceId": "breville-us-manual-e26", "locator": "p. 9, Components: items 11 and 12, footnote '* Single wall 2 cup filter basket comes installed in the portafilter'"},
+        {"sourceId": "sage-uk-manual-h26", "locator": "p. 9, Components: items 11 and 12, same footnote"}
+      ],
+      "note": "Neither manual lists a dual-wall (pressurised) basket. A Seattle Coffee Gear guide says the 1 cup basket is pre-installed, which conflicts with both manuals."
+    },
+    {
+      "id": "drink-settings-no-basket",
+      "statement": "The Oracle Jet manual's Drink Settings list three items: 'Barista Guidance - Switch on for grind size recommendations during your extractions', 'Brew control settings - Switch between time or volumetric based brew output', and 'Temperature settings'. No basket-size or dose setting is listed.",
+      "status": "supported",
+      "verifiedAt": "2026-12-09",
+      "evidence": [
+        {"sourceId": "breville-us-manual-e26", "locator": "p. 12, Guide and Settings: 'Drink Settings'"},
+        {"sourceId": "sage-uk-manual-h26", "locator": "p. 23, Guide and Settings: 'Drink Settings'"}
+      ],
+      "note": "This is what the printed manuals list. A firmware update could add settings that aren't printed. The on-screen menu wasn't checked."
+    },
+    {
+      "id": "shot-size-assumed-basket",
+      "variantId": "ses985-gb",
+      "statement": "The UK Oracle Jet manual's espresso range table ('ESPRESSO: HOT & COLD', 15 to 120 g in 1 g steps; 'SHOT SIZE GUIDE = Single = 30 g | Double = 45 g | Lungo = 70 g') gives an 'Assumed Basket' for each brew size: Ristretto (1:2.25, 22.5 g output, range 15-24 g) and Single (1:3, 30 g, range 25-32 g) assume the Single basket. Single+ (1:1.7, 35 g), Double (1:2.1, 45 g), Double+ (55 g), Lungo (70 g) and Lungo+ (90 g) assume the Double basket.",
+      "status": "supported",
+      "verifiedAt": "2026-12-09",
+      "evidence": [
+        {"sourceId": "sage-uk-manual-h26", "locator": "p. 19, 'RANGE TABLE', 'ESPRESSO: HOT & COLD' g table"},
+        {"sourceId": "sage-eu-manual-f26", "locator": "p. 18, same 'RANGE TABLE' with 'Assumed Basket' column"}
+      ],
+      "note": "In the UK manual the table follows the Precision Scale Duo brew-by-weight pages (pp. 12-18), so it may describe brew-by-weight output targets. The US manual (E26, English pages 1-24) has no equivalent table, so it's unconfirmed whether US firmware uses the same sizes and basket assumptions."
+    },
+    {
+      "id": "volumetric-dose-to-fan-review",
+      "statement": "A hands-on review says the Oracle Jet's baskets 'are filled volumetrically, until the grounds reach the spinning tamper fan'. 'Once enough resistance is felt, the grinder stops, and the tamper fan polishes the puck.' Out of the box it was 'calibrated to make 22 gram pucks for the larger basket' and '12 gram pucks for the smaller basket'. After the reviewer adjusted the tamper fan depth, the dose went 'from 22 to 20 gram pucks'.",
+      "status": "supported",
+      "verifiedAt": "2026-12-09",
+      "evidence": [
+        {"sourceId": "tomscoffeecorner-jet-review", "locator": "Hands-on review, dose weighed per basket: 'How does the Auto Puck-Prep work?' and 'Setting the Dose' sections"}
+      ],
+      "note": "One reviewer's unit. Breville's manuals give only the 22 g figure. The UK size table's Single ratio (1:3 for 30 g) implies about 10 g. Tamp depth is a customer-service adjustment per the manual (tamp-height-via-service)."
+    },
+    {
+      "id": "grind-number-direction",
+      "statement": "The Oracle Jet manual's troubleshooting says that for 'Espresso flows out too quickly' (coffee ground too coarsely) you 'Adjust the grind size to a lower number to make the grind size slightly finer'. For 'Espresso only drips from the portafilter spouts, restricted flow' (ground too finely) you adjust 'to a higher number to make the grind size slightly coarser'.",
+      "status": "supported",
+      "verifiedAt": "2026-12-09",
+      "evidence": [
+        {"sourceId": "breville-us-manual-e26", "locator": "p. 21, Troubleshooting: 'Espresso only drips…' and 'Espresso flows out too quickly'"},
+        {"sourceId": "sage-uk-manual-h26", "locator": "p. 30, Troubleshooting: same rows"}
+      ]
+    },
+    {
+      "id": "tamping-fan-seating",
+      "statement": "The Oracle Jet manual lists 'Tamping fan was removed for cleaning and not replaced' as the cause of 'Portafilter overfills' and of the grinder running continuously, with the fix 'Check that the tamping fan is properly assembled, in position, and mounted correctly to the drive shaft.' It says to stop auto grind, dose & tamp by rotating the portafilter to the left.",
+      "status": "supported",
+      "verifiedAt": "2026-12-09",
+      "evidence": [
+        {"sourceId": "breville-us-manual-e26", "locator": "p. 19, Troubleshooting: 'Portafilter overfills', 'Grinder Emergency stop', 'Grinder running continuously'"},
+        {"sourceId": "sage-uk-manual-h26", "locator": "p. 28, Troubleshooting: same rows"}
+      ],
+      "note": "The manuals don't mention a wavy or uneven tamp surface."
     }
   ]
 }
