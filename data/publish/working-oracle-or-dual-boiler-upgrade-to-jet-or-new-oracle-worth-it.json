@@ -1,10 +1,12 @@
 {
   "itemId": "working-oracle-or-dual-boiler-upgrade-to-jet-or-new-oracle-worth-it",
   "slug": "working-oracle-or-dual-boiler-upgrade-worth-it",
-  "status": "open",
+  "status": "merged",
   "branch": "publish/working-oracle-or-dual-boiler-upgrade-worth-it",
   "sha": "ad3e2193fb4c949f2f3c6df999282f602b7deeaf",
   "prUrl": "https://github.com/ron2man/coffee-research/pull/58",
   "requestedBy": "scheduler (passed the judge)",
-  "at": "2026-12-08T18:06:07.911Z"
+  "at": "2026-12-08T18:06:07.911Z",
+  "mergedAt": "2026-12-09T19:05:48.000Z",
+  "mergedBy": "scheduler (veto window passed)"
 }
