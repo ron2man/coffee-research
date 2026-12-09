@@ -1,0 +1,45 @@
+{
+  "scores": {
+    "readerValueVsCompetitors": {
+      "score": 5,
+      "reason": "The three Breville pages I opened give only \"If espresso flows too fast, make the grind finer; if too slow, make it coarser\" and \"start at setting 22\". The draft settles the reader's decision. It says \"There's no basket setting to find\" and sends the reader to the table that pairs Ristretto/Single with the Single basket. Its test ends with \"Pull one double at your old grind… If the double still behaves the way it used to, the problem is the single setup\". The stop rule \"refit the 2 Cup basket\" is free."
+    },
+    "distinctivenessVoice": {
+      "score": 4,
+      "reason": "It commits in the first paragraph: \"stop turning the dial\" and \"That's a perfectly good answer\". It also flags its own judgement plainly: \"My own judgement, not the manufacturer's\". Sections vary in shape (prose, numbered test, short 'choose differently' cases). The title's \"Start here\" is generic next to the brief's sharper option."
+    },
+    "honestyAboutLimits": {
+      "score": 5,
+      "reason": "It states each unknown once: \"We read the printed manual, not the on-screen menu\", \"The manufacturer doesn't say what Barista Guidance measures\", \"I found no source that says whether waves in a small-basket puck matter\", and \"We did not test the Oracle Jet. The 12 g single-basket dose is one reviewer's figure\". Nothing is hedged in chains."
+    },
+    "evidenceIntegrity": {
+      "score": 5,
+      "reason": "Every factual sentence maps to a supported claim. The baskets in the box, the three Drink Settings, the Assumed Basket table scoped to \"one edition\", the reviewer's 12 g / 22 g with attribution, the flow-direction rows, the fan seating fix, tamp height via customer service, and the 22 g / 58 mm description all match. The 'double-size target' cause is labelled as the author's judgement, as the brief required."
+    },
+    "topicFit": {
+      "score": 5,
+      "reason": "It delivers the brief's thesis in order: no basket setting, match the shot target, judge by flow with guidance off, check the fan, go back to the double. It also covers every mustInclude: the per-edition table difference, the tamp-height route through customer service, 'When I'd choose differently', and the keep-yours ending. It respects the leaveOut items (no derived dose, no dual-wall or aftermarket baskets, no grind numbers from the owner report)."
+    }
+  },
+  "wouldForward": true,
+  "competitorComparison": [
+    {
+      "url": "https://www.breville.com/en-us/my-products/producthub/bes985/first-time-setup/how-to-adjust-grind-size",
+      "weGiveThatTheyDont": "This page only says to start at 22 and which way to turn the dial. We tell the reader there is no basket or dose setting, that the shot target must match the single basket, and that the double is a fine fallback."
+    },
+    {
+      "url": "https://www.breville.com/en-us/my-products/producthub/bes985/espresso-extraction/balancing-your-extraction",
+      "weGiveThatTheyDont": "This page gives only the generic finer/coarser rule. We explain why guidance may keep pushing coarser on a single (labelled as judgement), give a one-shot test with guidance switched off, and give the tamping-fan seating check."
+    },
+    {
+      "url": "https://www.breville.com/inspiration/en-ca/tutorials/the-oracle-jet/espresso-extraction/ideal-coffee-extraction",
+      "weGiveThatTheyDont": "This page is promotional text and video titles with no technique in the page text. We give the full diagnosis and stop rule for the 1 Cup basket."
+    }
+  ],
+  "blockingActions": [],
+  "optionalImprovements": [
+    "Consider the brief's sharper title, \"{{product:breville-oracle-jet}} single basket won't dial in? Check the shot size\", in place of \"…? Start here\". It names the actual fix in the search result.",
+    "In step 1, \"set a single-size target\", a no-experience reader may not know what that means on a US machine. A short pointer back to the table's Single (30 g out) as the reference would help without deriving a dose.",
+    "Step 2's \"It only recommends a grind change and never makes one, so you can still read the shot yourself\" reads slightly off. Say why switching it off helps (it stops prompting coarser while you judge the flow)."
+  ]
+}

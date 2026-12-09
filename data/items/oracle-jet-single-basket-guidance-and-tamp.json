@@ -3,18 +3,19 @@
   "id": "oracle-jet-single-basket-guidance-and-tamp",
   "type": "new-post",
   "niche": "coffee",
-  "status": "drafted",
+  "status": "passed",
   "attempts": 0,
   "revisions": 0,
   "createdAt": "2026-12-08T22:08:32.518Z",
-  "updatedAt": "2026-12-09T12:07:01.289Z",
+  "updatedAt": "2026-12-09T13:06:38.851Z",
   "artifacts": {
     "idea": "data/ideas/oracle-jet-single-basket-guidance-and-tamp.json",
     "idea-judge": "data/idea-scores/oracle-jet-single-basket-guidance-and-tamp.json",
     "research": "data/research/oracle-jet-single-basket-guidance-and-tamp.json",
     "angle": "data/briefs/oracle-jet-single-basket-guidance-and-tamp.json",
     "toolsmith": "data/tools/oracle-jet-single-basket-guidance-and-tamp.json",
-    "writer": "content/drafts/oracle-jet-single-basket-guidance-and-tamp.json"
+    "writer": "content/drafts/oracle-jet-single-basket-guidance-and-tamp.json",
+    "post-judge": "data/reviews/oracle-jet-single-basket-guidance-and-tamp.json"
   },
   "history": [
     {
@@ -51,6 +52,13 @@
       "to": "drafted",
       "by": "writer",
       "reason": "Card opened: knowledge/machines/breville-oracle-jet.md. I used only claims marked supported. The previous attempt failed lint on the phrase \"hands-on review\", and this draft fixes that. The phrase is gone from the body. It is also gone from the claim statements, which are otherwise in the card's wording. For volumetric-dose-to-fan-review and barista-guidance-manual-grind, \"A hands-on review\" became \"A reviewer's write-up\" / \"One reviewer\", which is the same attribution or narrower. The card's own statements still contain \"hands-on review\". If the lint scans card text, those card statements may need rewording.\n\nshot-size-assumed-basket comes from the GB/EU editions only. In the body it is scoped as \"one edition of the manual\", and readers without the table are told to lower their time or volume target. I don't claim that the other edition lacks the table, because that is only in the card's note, not a supported statement.\n\nTwo requests for research: (1) confirm whether the BES985 firmware or on-screen menu offers the Ristretto/Single sizes with the same basket assumption; (2) re-read a source on wavy tamps in the single basket. The body states the wavy-puck question as unknown. The idea that a double-size target makes the guidance push coarser is labelled as the author's judgement.\n\nofferIds is empty: the brief's only touchpoint is the owned machine (dont-buy), and the answer is to buy nothing. No {{guide:}} links, as the brief planned. Tool used: oracle-jet-single-basket-troubleshooter. Checks done: every product mention is a token for breville-oracle-jet, which is in productIds. No market names appear outside the sources section. There are no inline links in the body. Every entry in claims matches a sentence in the body."
+    },
+    {
+      "at": "2026-12-09T13:06:38.851Z",
+      "from": "drafted",
+      "to": "passed",
+      "by": "post-judge",
+      "reason": "I searched the primary query \"oracle jet single basket guidance keeps saying coarser\" and opened three competitor pages: Breville US \"how to adjust grind size\" (BES985), Breville US \"balancing your extraction\", and Breville's Oracle Jet \"ideal coffee extraction\" tutorial page. Most of the other results were regional copies of the same Breville pages or unrelated Oracle software docs. A home-barista.com thread was skipped (it returns 403 to the fetcher). None of the three pages mentions the single basket, Barista Guidance, dose, the tamping fan or shot size. The draft answers the reader's real question (\"do I need to tell the machine?\"), connects the shot target to the basket, gives a four-step test that needs no purchase, and ends with a free fallback: refit the 2 Cup basket. Link count: 0 inline links and 0 {{guide:}} links in the body. The 7 source URLs are all inside the \"How this guide was put together\" section, which is within budget. automatedChecks.blocking is empty. Market neutrality is fine. Products use {{product:}}, {{short:}} and {{brand:}} tokens (the {{brand:}} token is supported in site/lib/templates.mjs). The manual-edition difference is phrased as \"One edition of the manual\", and Breville/Sage only appear in the sources list. No temperatures appear. offerIds is empty, which is correct: the only touchpoint is the owned machine (dont-buy), and the post recommends buying nothing. The ending stands alone and depends on no unpublished guide; the tool it embeds, oracle-jet-single-basket-troubleshooter, exists."
     }
   ]
 }
