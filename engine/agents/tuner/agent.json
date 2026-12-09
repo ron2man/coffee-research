@@ -2,7 +2,7 @@
   "name": "tuner",
   "description": "Turns open feedback on one agent (critic findings, check warnings, human notes) into a proposed prompt change. A human applies or rejects it with npm run prompt.",
   "mode": "tune",
-  "priority": 7,
+  "priority": 8,
   "artifactDir": "data/prompt-proposals",
   "tune": {
     "minOpen": 2

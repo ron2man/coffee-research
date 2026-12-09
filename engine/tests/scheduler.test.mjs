@@ -561,3 +561,14 @@ test('the tick resumes a due blocked item and logs it', async (t) => {
   assert.equal(loadItems(root).items[0].status, 'researched');
   assert.ok(readRuns(root).some((r) => r.workflow === 'auto-resume' && r.itemId === 'stuck'));
 });
+
+test('on an idle tick the tuner uses open findings before the critic makes more', () => {
+  // The critic always has new outputs to review, so ranked first it took every idle run under the
+  // loop budget (6 critic runs and no tuner run on 2026-12-07). The tuner stops itself: an open
+  // proposal blocks its target for 48 hours, then the critic gets the idle ticks.
+  const loopAgents = allAgents.filter((agent) => ['review', 'tune'].includes(agent.mode));
+  const loop = { review: [{ target: 'writer', entries: [], oldest: '2026-12-07T00:00:00Z' }], tune: [{ target: 'idea', open: [] }] };
+  assert.equal(planTick({ agents: loopAgents, items: [], runs: [], loop }).chosen.agent.name, 'tuner');
+  assert.equal(planTick({ agents: loopAgents, items: [], runs: [], loop: { ...loop, tune: [] } }).chosen.agent.name, 'critic');
+  assert.match(planTick({ agents: loopAgents, items: [], runs: [], loop: { ...loop, budgetHeld: 'daily budget' } }).skipped[0].reason, /daily budget/);
+});
