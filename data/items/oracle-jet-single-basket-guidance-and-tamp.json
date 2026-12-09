@@ -4,10 +4,10 @@
   "type": "new-post",
   "niche": "coffee",
   "status": "briefed",
-  "attempts": 0,
+  "attempts": 1,
   "revisions": 0,
   "createdAt": "2026-12-08T22:08:32.518Z",
-  "updatedAt": "2026-12-09T09:06:29.234Z",
+  "updatedAt": "2026-12-09T10:06:50.073Z",
   "artifacts": {
     "idea": "data/ideas/oracle-jet-single-basket-guidance-and-tamp.json",
     "idea-judge": "data/idea-scores/oracle-jet-single-basket-guidance-and-tamp.json",
@@ -44,5 +44,6 @@
       "by": "angle",
       "reason": "There is something only this post can add. None of the pages I opened tells a Jet owner that the machine has no basket setting. None says which shot sizes the manuals pair with the single basket (UK/EU), or what to check before following Barista Guidance coarser. Breville's own pages give only the generic rule (too fast means finer, too slow means coarser). The retailer guide gets the installed basket wrong and suggests dual-wall baskets, which the Jet doesn't ship with. The 'too long against a double-size target' cause of the coarser push is our inference and is marked as such. The advice holds without it: match the target to the basket, then judge by flow. A forum-style Reddit search returned nothing about the Jet, and Home-Barista is blocked, so no forum page was opened in this run."
     }
-  ]
+  ],
+  "lastError": "quality checks failed: oracle-jet-single-basket-guidance-and-tamp: claims first-hand testing (\"hands-on review\") without human data"
 }

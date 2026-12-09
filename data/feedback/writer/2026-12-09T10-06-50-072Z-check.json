@@ -1,0 +1,18 @@
+{
+  "id": "2026-12-09T10-06-50-072Z-check",
+  "agent": "writer",
+  "source": "check",
+  "at": "2026-12-09T10:06:50.072Z",
+  "itemIds": [
+    "oracle-jet-single-basket-guidance-and-tamp"
+  ],
+  "findings": [
+    {
+      "severity": "major",
+      "problem": "oracle-jet-single-basket-guidance-and-tamp: claims first-hand testing (\"hands-on review\") without human data",
+      "evidence": "deterministic check (run rejected)",
+      "suggestion": "Fix in the prompt so the agent stops producing this."
+    }
+  ],
+  "addressedBy": null
+}
