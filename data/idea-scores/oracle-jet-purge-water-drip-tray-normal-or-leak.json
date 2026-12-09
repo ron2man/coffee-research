@@ -1,0 +1,28 @@
+{
+  "scores": {
+    "demandEvidence": {
+      "score": 2,
+      "reason": "Two verified signals, both Australian: the OzBargain thread https://www.ozbargain.com.au/node/890733 (comment by Wozza32 on 2025-01-27, under two years old, saying the reservoir needs constant emptying and refilling because the machine dumps water between serves; this is a deal-thread aside, not a direct question) and https://www.productreview.com.au/listings/breville-the-oracle-jet (Steve H., about 4 months ago, recent, reporting a cup of clear water in the drip tray per coffee and a pool of water at the rear left). The card's notes match what I read, but neither person asks whether the purge is normal, and every verified signal is off-market for a US card."
+    },
+    "competitorGap": {
+      "score": 4,
+      "reason": "My search for Oracle Jet drip tray purge water, normal or leak, returned only generic Philips, De'Longhi, KitchenAid and Seattle Coffee Gear drip-tray pages (Seattle Coffee Gear's Why Is Water Going Into My Drip Tray, from the search snippet). Nothing in the results was specific to the Oracle Jet or said how much purge water is normal for it."
+    },
+    "valueAddWithoutExperience": {
+      "score": 4,
+      "reason": "A diagnosis needs no hands-on testing: count the purge events per drink, check them against the manual, and use a dry-paper test under the machine to tell a real leak from overflow. Together these give a clear decision between normal, warranty claim and stop using it."
+    },
+    "evidenceFeasibility": {
+      "score": 3,
+      "reason": "I did not open the Oracle Jet manual (the card saw the Sage SES985 manual only as a search snippet), so it is unconfirmed that the manual describes each purge and its volume, and the score is capped at 3."
+    },
+    "commercialFit": {
+      "score": 3,
+      "reason": "The honest answer is mostly to keep the machine and change habits or claim warranty. There is a real keep-or-claim decision but little buying decision beyond that."
+    },
+    "overlap": {
+      "score": 5,
+      "reason": "No existing post or pending item covers Oracle Jet purge water or leaks. The published Oracle guides cover shower-screen fit and repair-or-replace for the older Oracle and Touch."
+    }
+  }
+}

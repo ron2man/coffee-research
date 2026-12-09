@@ -3,13 +3,14 @@
   "id": "oracle-jet-purge-water-drip-tray-normal-or-leak",
   "type": "new-post",
   "niche": "coffee",
-  "status": "idea",
+  "status": "rejected",
   "attempts": 0,
   "revisions": 0,
   "createdAt": "2026-12-09T15:10:14.998Z",
-  "updatedAt": "2026-12-09T15:10:14.998Z",
+  "updatedAt": "2026-12-09T16:06:20.688Z",
   "artifacts": {
-    "idea": "data/ideas/oracle-jet-purge-water-drip-tray-normal-or-leak.json"
+    "idea": "data/ideas/oracle-jet-purge-water-drip-tray-normal-or-leak.json",
+    "idea-judge": "data/idea-scores/oracle-jet-purge-water-drip-tray-normal-or-leak.json"
   },
   "history": [
     {
@@ -18,6 +19,13 @@
       "to": "idea",
       "by": "idea",
       "reason": "generated"
+    },
+    {
+      "at": "2026-12-09T16:06:20.688Z",
+      "from": "idea",
+      "to": "rejected",
+      "by": "idea-judge",
+      "reason": "Needs an in-market signal. Both signals check out, but both come from Australian sites (OzBargain and ProductReview.com.au), which are outside the site's US and GB markets, and one of them is a single reviewer. Re-score this card if a US or UK Oracle Jet owner asks the same question, for example in collected Reddit excerpts, YouTube comments that say Sage, CoffeeGeek or mumsnet."
     }
   ]
 }
