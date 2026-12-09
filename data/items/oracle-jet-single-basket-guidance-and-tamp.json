@@ -3,15 +3,16 @@
   "id": "oracle-jet-single-basket-guidance-and-tamp",
   "type": "new-post",
   "niche": "coffee",
-  "status": "researched",
+  "status": "briefed",
   "attempts": 0,
   "revisions": 0,
   "createdAt": "2026-12-08T22:08:32.518Z",
-  "updatedAt": "2026-12-09T05:09:33.598Z",
+  "updatedAt": "2026-12-09T06:07:15.120Z",
   "artifacts": {
     "idea": "data/ideas/oracle-jet-single-basket-guidance-and-tamp.json",
     "idea-judge": "data/idea-scores/oracle-jet-single-basket-guidance-and-tamp.json",
-    "research": "data/research/oracle-jet-single-basket-guidance-and-tamp.json"
+    "research": "data/research/oracle-jet-single-basket-guidance-and-tamp.json",
+    "angle": "data/briefs/oracle-jet-single-basket-guidance-and-tamp.json"
   },
   "history": [
     {
@@ -34,6 +35,13 @@
       "to": "researched",
       "by": "research",
       "reason": "The decision can be answered from supported claims. Neither the US nor the UK manual lists a basket or dose setting. Drink Settings offer only Barista Guidance on/off, time or volume brew control, and temperature. The UK and EU manuals' shot-size table assumes the Single basket only for the Ristretto (22.5 g) and Single (30 g) sizes, which in practice is how you match the single basket. A hands-on review says the Jet fills the basket by volume until the grounds reach the tamping fan, which gives about 12 g in the single basket. Both manuals give the grind direction and the tamping-fan checks. Two things are still open (see unknowns): why the guidance pushes the grind coarser, and whether the US firmware uses the same size table. Neither blocks the 'match the size, ignore or switch off guidance, or pull a double' answer."
+    },
+    {
+      "at": "2026-12-09T06:07:15.120Z",
+      "from": "researched",
+      "to": "briefed",
+      "by": "angle",
+      "reason": "There is something only this post can add. None of the pages I opened tells a Jet owner that the machine has no basket setting. None says which shot sizes the manuals pair with the single basket (UK/EU), or what to check before following Barista Guidance coarser. Breville's own pages give only the generic rule (too fast means finer, too slow means coarser). The retailer guide gets the installed basket wrong and suggests dual-wall baskets, which the Jet doesn't ship with. The 'too long against a double-size target' cause of the coarser push is our inference and is marked as such. The advice holds without it: match the target to the basket, then judge by flow. A forum-style Reddit search returned nothing about the Jet, and Home-Barista is blocked, so no forum page was opened in this run."
     }
   ]
 }

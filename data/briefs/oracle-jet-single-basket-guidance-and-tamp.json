@@ -1,0 +1,77 @@
+{
+  "thesis": "With the single basket on an Oracle Jet, don't follow the guidance coarser: there's no basket setting to find, so set a single-sized shot target, check the tamping fan, and if the single still won't settle, go back to the double you already have.",
+  "reader": "An Oracle Jet owner (Breville in the US, Sage in the UK/EU) with little espresso experience. They swapped in the 1 Cup basket for smaller or lower-caffeine drinks and now find Barista Guidance pushing the grind ever coarser and the puck looking wavy or uneven.",
+  "readerDecision": "Make a few specific checks so the stock single basket works (shot target, tamping fan, grind direction, guidance on or off), or stop chasing it and pull a double (or split one). Nothing needs buying.",
+  "whatCompetitorsMiss": [
+    "None of the pages reviewed says the Jet has no basket or dose setting. Drink Settings list only Barista Guidance on/off, time or volume brew control, and temperature, so the owner's 'do I need to tell the machine?' goes unanswered.",
+    "None links the shot output target to the basket. The UK/EU manual's size table assumes the Single basket only for Ristretto and Single and the Double for every larger size, which none of the reviewed pages mentions.",
+    "Breville's grind and extraction pages give only the generic 'too fast finer, too slow coarser' rule. They say nothing about the single basket, the dose, or when to stop following the guidance.",
+    "The retailer guide says the 1 cup basket comes pre-installed and suggests dual-wall baskets. Breville's manuals say the 2 Cup basket is installed and list only single-wall baskets, so its advice can send a reader the wrong way.",
+    "None of the pages reviewed covers an uneven or wavy puck on the Jet, or points to the manual's tamping-fan seating check as the one owner-side fan fix."
+  ],
+  "ourContribution": "diagnosis",
+  "contributionDetail": "A short diagnosis for the stock single basket, built as a troubleshooter (oracle-jet-single-basket-troubleshooter):\n1. Confirm the basket. The Jet ships with the 2 Cup basket installed and a 1 Cup basket in the box, both single-wall (baskets-in-box). If a dual-wall basket came from elsewhere, that's a different problem and is out of scope.\n2. There is no basket or dose setting to change. Drink Settings list Barista Guidance on/off, time or volume brew control, and temperature only (drink-settings-no-basket). The dose follows the basket and the fan depth. One hands-on review measured about 12 g in the small basket versus 22 g in the large (volumetric-dose-to-fan-review).\n3. Check the shot target. If it is still a double-size output (the UK/EU table's Double, 45 g) on the single basket, switch to a single-size target: Ristretto or Single in the UK/EU table (shot-size-assumed-basket). On a US machine, lower the time or volume target the same way. EDITORIAL JUDGEMENT, not a sourced fact: a double-size target on a single dose would make the shot run long, which could be why the guidance keeps pushing coarser. Present this as a likely explanation, not as Breville's logic.\n4. Check the tamping fan if the portafilter overfills, the grinder runs on, or the puck looks badly off. Per the manual, the fan should be properly assembled, in position and mounted on the drive shaft (tamping-fan-seating). Changing tamp height is a customer-service job on the Jet, not a home adjustment (tamp-height-via-service).\n5. Judge the shot by flow, not by the guidance prompt. Flows too quickly: go to a lower number (finer). Only drips: go to a higher number (coarser) (grind-number-direction). Barista Guidance only recommends a change and can be switched off in Drink Settings (barista-guidance-manual-grind). EDITORIAL JUDGEMENT: once the target matches the basket, a guidance prompt that keeps asking for coarser while the flow looks normal is a reason to turn guidance off, not to keep turning the dial.\n6. Stop rule: if the single still won't settle after a few shots with the right target and a seated fan, go back to the double basket, which the machine is set up around (22 g, auto-grind-dose-tamp), and drink less or share it. Keep the machine; buy nothing.",
+  "mustInclude": [
+    "The recommendation in the first paragraph: there's no basket setting to find. Match the shot target to the single basket before touching the grind, and pulling a double is a fine answer.",
+    "A test on what the owner already has: with the single basket in, set a single-size target, pull one shot with Barista Guidance switched off, and watch the flow against the manual's two rows (too fast means a lower number, only dripping means a higher number). Then compare it with one double at their old grind.",
+    "The per-market difference: the UK/EU manual prints the shot-size table that assumes the Single basket for Ristretto and Single only. The US manual has no such table, so US owners lower the time or volume target instead. Say this once, plainly, without naming a market-specific menu that isn't confirmed.",
+    "Mark the 'double-size target makes the guidance push coarser' explanation as the author's judgement (likely, not confirmed by Breville).",
+    "The single-basket dose figure (about 12 g) attributed to one hands-on review, not to Breville. Breville's only published dose is 22 g.",
+    "The tamping-fan seating check from the manual, and that tamp height changes go through customer service.",
+    "A 'When I'd choose differently' section: e.g. someone who wants smaller drinks every day and is willing to contact customer service about tamp depth, versus someone happy to split a double.",
+    "A keep-yours ending: the smallest step if the single won't settle is to go back to the double basket that came installed. Nothing to buy.",
+    "No existing guide covers the Jet's single basket or grinder guidance, so plan no {{guide:}} links. Use {{product:breville-oracle-jet}} for the machine name."
+  ],
+  "leaveOut": [
+    "Any claim that Breville's Barista Guidance knows or ignores the basket, or what it measures (time, flow or weight). This is unknown.",
+    "Stating the 'double-size target' explanation as fact.",
+    "Ratio arithmetic that turns the UK table's 1:3 Single into a dose (it implies about 10 g, which conflicts with the review's 12 g). Don't print either derived dose as a spec.",
+    "Claims that a wavy puck surface is harmless or normal. No source confirms this either way.",
+    "Advice on dual-wall/pressurised baskets, aftermarket smaller baskets (IMS etc.), DIY tamper-fan depth changes, or sanding baskets.",
+    "Seattle Coffee Gear's 'reduce dose by 1–2 g' and its '1 cup pre-installed' statement.",
+    "Specific grind numbers from the owner report (31 to 41) as targets, prices, retailers, and spec tables.",
+    "Any 'we tested' framing.",
+    "Mention of Precision Scale Duo or brew-by-weight accessories as a purchase."
+  ],
+  "assets": [
+    "oracle-jet-single-basket-troubleshooter"
+  ],
+  "offerTouchpoints": [
+    {
+      "productId": "breville-oracle-jet",
+      "role": "dont-buy"
+    }
+  ],
+  "claimIds": [
+    "breville-oracle-jet/baskets-in-box",
+    "breville-oracle-jet/drink-settings-no-basket",
+    "breville-oracle-jet/shot-size-assumed-basket",
+    "breville-oracle-jet/volumetric-dose-to-fan-review",
+    "breville-oracle-jet/grind-number-direction",
+    "breville-oracle-jet/tamping-fan-seating",
+    "breville-oracle-jet/tamp-height-via-service",
+    "breville-oracle-jet/barista-guidance-manual-grind",
+    "breville-oracle-jet/auto-grind-dose-tamp",
+    "breville-oracle-jet/grinder-45-settings"
+  ],
+  "competitorsReviewed": [
+    {
+      "url": "https://www.breville.com/en-us/my-products/producthub/bes985/first-time-setup/how-to-adjust-grind-size",
+      "summary": "Breville's US Jet setup page: start at factory setting 22, clockwise is coarser and anticlockwise finer, make small changes and re-dial with fresh beans. Nothing about the single basket, Barista Guidance, dose or tamping, so it can't tell this reader why the guidance keeps pushing coarser or what to change for a single."
+    },
+    {
+      "url": "https://www.breville.com/en-au/my-products/producthub/bes985/espresso-extraction/balancing-your-extraction",
+      "summary": "Short Breville promo page for the Jet: 'If espresso flows too fast, make the grind finer; if too slow, make it coarser.' No shot-time window, no single basket, no dose, no puck or tamping-fan content. It gives the generic rule but not the basket/target mismatch this reader hits."
+    },
+    {
+      "url": "https://www.seattlecoffeegear.com/pages/product-resources/breville-oracle-jet-espresso-machine-product-guide",
+      "summary": "Retailer guide. Says the 1 cup basket comes pre-installed (Breville's manuals say the 2 Cup), claims a consistent 22 g dose every shot, says Barista Guidance prompts a change when a shot is outside the ideal range, and suggests switching to dual-wall baskets for forgiving dial-in. Nothing on uneven pucks, the single basket's smaller dose, or matching the shot target to the basket."
+    }
+  ],
+  "titleOptions": [
+    "{{product:breville-oracle-jet}} single basket won't dial in? Check the shot size",
+    "{{product:breville-oracle-jet}} single basket going coarser? Start here"
+  ],
+  "slug": "oracle-jet-single-basket-dial-in",
+  "metaDescription": "There's no basket setting on the Oracle Jet. Match the shot target to the single basket, check the tamping fan, or go back to the double."
+}
