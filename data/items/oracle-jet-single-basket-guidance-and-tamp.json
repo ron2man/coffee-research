@@ -3,17 +3,18 @@
   "id": "oracle-jet-single-basket-guidance-and-tamp",
   "type": "new-post",
   "niche": "coffee",
-  "status": "briefed",
-  "attempts": 1,
+  "status": "drafted",
+  "attempts": 0,
   "revisions": 0,
   "createdAt": "2026-12-08T22:08:32.518Z",
-  "updatedAt": "2026-12-09T10:06:50.073Z",
+  "updatedAt": "2026-12-09T12:07:01.289Z",
   "artifacts": {
     "idea": "data/ideas/oracle-jet-single-basket-guidance-and-tamp.json",
     "idea-judge": "data/idea-scores/oracle-jet-single-basket-guidance-and-tamp.json",
     "research": "data/research/oracle-jet-single-basket-guidance-and-tamp.json",
     "angle": "data/briefs/oracle-jet-single-basket-guidance-and-tamp.json",
-    "toolsmith": "data/tools/oracle-jet-single-basket-guidance-and-tamp.json"
+    "toolsmith": "data/tools/oracle-jet-single-basket-guidance-and-tamp.json",
+    "writer": "content/drafts/oracle-jet-single-basket-guidance-and-tamp.json"
   },
   "history": [
     {
@@ -43,7 +44,13 @@
       "to": "briefed",
       "by": "angle",
       "reason": "There is something only this post can add. None of the pages I opened tells a Jet owner that the machine has no basket setting. None says which shot sizes the manuals pair with the single basket (UK/EU), or what to check before following Barista Guidance coarser. Breville's own pages give only the generic rule (too fast means finer, too slow means coarser). The retailer guide gets the installed basket wrong and suggests dual-wall baskets, which the Jet doesn't ship with. The 'too long against a double-size target' cause of the coarser push is our inference and is marked as such. The advice holds without it: match the target to the basket, then judge by flow. A forum-style Reddit search returned nothing about the Jet, and Home-Barista is blocked, so no forum page was opened in this run."
+    },
+    {
+      "at": "2026-12-09T12:07:01.289Z",
+      "from": "briefed",
+      "to": "drafted",
+      "by": "writer",
+      "reason": "Card opened: knowledge/machines/breville-oracle-jet.md. I used only claims marked supported. The previous attempt failed lint on the phrase \"hands-on review\", and this draft fixes that. The phrase is gone from the body. It is also gone from the claim statements, which are otherwise in the card's wording. For volumetric-dose-to-fan-review and barista-guidance-manual-grind, \"A hands-on review\" became \"A reviewer's write-up\" / \"One reviewer\", which is the same attribution or narrower. The card's own statements still contain \"hands-on review\". If the lint scans card text, those card statements may need rewording.\n\nshot-size-assumed-basket comes from the GB/EU editions only. In the body it is scoped as \"one edition of the manual\", and readers without the table are told to lower their time or volume target. I don't claim that the other edition lacks the table, because that is only in the card's note, not a supported statement.\n\nTwo requests for research: (1) confirm whether the BES985 firmware or on-screen menu offers the Ristretto/Single sizes with the same basket assumption; (2) re-read a source on wavy tamps in the single basket. The body states the wavy-puck question as unknown. The idea that a double-size target makes the guidance push coarser is labelled as the author's judgement.\n\nofferIds is empty: the brief's only touchpoint is the owned machine (dont-buy), and the answer is to buy nothing. No {{guide:}} links, as the brief planned. Tool used: oracle-jet-single-basket-troubleshooter. Checks done: every product mention is a token for breville-oracle-jet, which is in productIds. No market names appear outside the sources section. There are no inline links in the body. Every entry in claims matches a sentence in the body."
     }
-  ],
-  "lastError": "quality checks failed: oracle-jet-single-basket-guidance-and-tamp: claims first-hand testing (\"hands-on review\") without human data"
+  ]
 }
