@@ -25,7 +25,7 @@ The manual's troubleshooting table lists three causes for "espresso runs out too
 
 1. **Beans.** Look for a roasted-on date on the bag. The manufacturer says to use beans 5–20 days after roasting and warns that stale coffee pours too quickly and tastes bitter and watery. A bag with no roasted-on date can't be checked against that window, so use one that has a date for this test.
 2. **Dose and basket.** Use a single-wall basket, not the dual-wall one meant for pre-ground coffee. Dose until the tamper's metal cap sits level with the basket rim after tamping.
-3. **Clean the burrs.** Run the grinder empty, lift out the top burr, and brush both burrs and the chute as the booklet describes. The manual says this removes oil build-up that can impede performance.
+3. **Clean the burrs.** Run the grinder empty, unlock and lift out the top burr, and brush both burrs and the chute as the booklet describes. The manual says this removes oil build-up that can impede performance.
 4. **Step the upper burr finer.** The adjustable upper burr is a documented owner feature on both machines, meant for coffees that need a wider grind range. Move it one number finer, put it back and lock it, then pull a shot. Make one adjustment at a time, as the booklet says, and repeat until shots run in range.
 
 If you'd rather be walked through it, the troubleshooter covers the same steps in the same order:

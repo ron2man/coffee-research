@@ -9,7 +9,7 @@ category: "machines"
 primaryQuery: "bambino plus auto steam not working"
 relatedQueries: ["bambino plus milk lights flashing","bambino plus steam stops halfway","bambino plus no steam","bambino plus repair or replace","bambino plus milk too hot"]
 publishedAt: "2026-12-02"
-updatedAt: "2026-12-02"
+updatedAt: "2026-12-10"
 productIds: ["bambino-plus","sage-bambino"]
 offerIds: ["sage-bambino","breville-machine-descaler"]
 tools: ["bambino-plus-auto-steam-repair-or-replace"]
@@ -34,9 +34,9 @@ Try auto-steam again after each step.
 
 1. **Water and heat.** Fill the tank, push it in until it locks, and let the machine reach temperature. The manual lists an empty or unlocked tank, and a machine that hasn't reached operating temperature, as causes of no steam.
 2. **Purge.** With the wand lowered, hold STEAM for 5 seconds. The manual disagrees with itself here: the troubleshooting table says 3 seconds and the purging section says 5. Either starts a purge. From now on, always put the wand back down after milk so it can purge itself. The manual warns that skipping this can block the wand.
-3. **Clear the tip.** If the lights still flash, unscrew the steam tip with the cleaning tool stored at the back of the machine, under the water tank. Clear the holes with the tool, rinse the tip, screw it back on and purge again.
+3. **Clear the tip.** If the lights still flash, switch the machine off and let the wand cool, because the manual warns that steam can still escape after it's switched off. Then unscrew the steam tip with the cleaning tool stored at the back of the machine, under the water tank. Clear the holes with the tool, rinse the tip, screw it back on and purge again.
 4. **Milk too hot, or auto-steam won't stop?** Auto-milk only works with the supplied stainless steel jug resting on the temperature sensor on the drip tray, filled between MIN and MAX so the milk covers the tip. For milk that's too hot, the manual names just two things: how the jug is sitting on the sensor, and the milk temperature setting. Check both. The manual doesn't list a sensor fault at all.
-5. **Descale if the steam is still weak.** The manual lists scale as a cause of no steam. In short: empty the drip tray, take out the water filter, fill to the DESCALE line and add descaler, and put a 2 L container under the group head and the wand. With the machine off and fully cool, hold 1 CUP and STEAM for 5 seconds, then press either button once both lights are steady. If your machine has been flashing 1 CUP and STEAM together, alternating with 2 CUP, that's the descale alert, and it has been asking for this.
+5. **Descale if the steam is still weak.** The manual lists scale as a cause of no steam. In short: empty the drip tray, take out the water filter, fill to the DESCALE line and add descaler, and put a 2 L container under the group head and the wand. With the machine off and fully cool, hold 1 CUP and STEAM for 5 seconds, then press either button once both lights are steady. When the descaler runs out, the machine pauses. You're only halfway: refill the tank with fresh water to MAX, empty the container, and press either button again to rinse. If your machine has been flashing 1 CUP and STEAM together, alternating with 2 CUP, that's the descale alert, and it has been asking for this.
 
 ## The test that decides it: steam one jug by hand
 
