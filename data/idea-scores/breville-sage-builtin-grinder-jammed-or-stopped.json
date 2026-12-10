@@ -1,0 +1,28 @@
+{
+  "scores": {
+    "demandEvidence": {
+      "score": 3,
+      "reason": "BBB is one site, all US, and three signals are recent and verified: page 1, 11/04/2026 (Breville Touch grinder stopped, shipped for repair); page 5, 08/05/2026 (Barista Express grinder stuck, then stopped, clogged again after repair); and page 5, 07/15/2026 (grinder stopped, model not named). The page-4 09/08/2026 felt-washer complaint did not load, so it is unverified, and the coffeeforums.com BES870XL thread (2025-01-27, different symptom) was not opened."
+    },
+    "competitorGap": {
+      "score": 3,
+      "reason": "I opened Breville support article ka0QU000002TqA9YAK: it covers clearing the hopper, burrs, outlet and moisture plus a cool-down, but it never separates a jam from a failed part, never mentions repair or warranty, and refers to an advanced cleaning it doesn't describe. Home-Barista jam threads and the roastycoffee and baristalife guides were seen only in search results."
+    },
+    "valueAddWithoutExperience": {
+      "score": 4,
+      "reason": "A symptom-to-action tree (silent, hum with no grind, clicking, a jam that comes back after a full clean) that ends in clear it, stop, or claim beats the official article's cleaning-only list, and it needs no hands-on testing."
+    },
+    "evidenceFeasibility": {
+      "score": 4,
+      "reason": "I opened the Breville support article on a grinder that won't grind, which documents the home-clearing steps and the grinder overheat cut-out. The part-failure signs (for example the upper burr collar) rest on owner reports and iFixit, which are readable."
+    },
+    "commercialFit": {
+      "score": 3,
+      "reason": "The honest decision is clear it yourself or claim under warranty, which keeps the machine; buying anything comes up only once the grinder is out of warranty."
+    },
+    "overlap": {
+      "score": 4,
+      "reason": "The published guides barista-express-pro-grinder-too-fast-at-setting-1 and smart-grinder-pro-too-coarse-at-finest-setting cover a grinder that won't grind fine enough, not one that stops or jams. The Barista Touch and Express are covered products, not the current focus, so this is a scattered rather than a focus pick."
+    }
+  }
+}

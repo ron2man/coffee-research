@@ -1,0 +1,28 @@
+{
+  "scores": {
+    "demandEvidence": {
+      "score": 3,
+      "reason": "Three recent US signals, all on one site (BBB): page 2, 10/07/2026 (Barista Express leaks and trips GFCI, leaked again after two repairs); page 5, 06/29/2026 (Impress Touch leaks, shuts off at random, trips breakers); and page 8, 02/27/2026 (Barista Touch leaking and tripping breakers after a service). The iFixit RCD thread was not opened, and the 2024 singletrackworld post is old and UK."
+    },
+    "competitorGap": {
+      "score": 3,
+      "reason": "I opened Seattle Coffee Gear's 'Why Does My Espresso Machine Trip the Breaker?': it explains GFCI versus breaker trips, how to rule out the outlet, circuit and extension leads, and to stop using the machine until it is inspected. It is generic, with no Breville content, but it is correct for this reader."
+    },
+    "valueAddWithoutExperience": {
+      "score": 3,
+      "reason": "With opening the machine off the table, the safe answer comes down to the outlet check plus stop and claim, which the generic guide already covers. The Breville-specific claim path is the only added value."
+    },
+    "evidenceFeasibility": {
+      "score": 3,
+      "reason": "Capped at 3: I opened no Breville manual or support page on tripping or leaks. The opened Seattle Coffee Gear page is a retailer article, not the primary source."
+    },
+    "commercialFit": {
+      "score": 3,
+      "reason": "The honest decision is claim or repair versus replace, plus keep the machine if the outlet turns out to be at fault. That is a real decision, but there is no buying angle."
+    },
+    "overlap": {
+      "score": 3,
+      "reason": "The tripping-after-repair half overlaps breville-sage-warranty-repair-same-fault-accept-or-push-refund (status passed), and the published ageing-oracle-touch-repair-or-replace guide covers tripping on the Oracle."
+    }
+  }
+}

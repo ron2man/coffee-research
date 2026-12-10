@@ -3,13 +3,14 @@
   "id": "breville-sage-trips-breaker-rcd-leak-stop-or-socket",
   "type": "new-post",
   "niche": "coffee",
-  "status": "idea",
+  "status": "rejected",
   "attempts": 0,
   "revisions": 0,
   "createdAt": "2026-12-10T20:24:14.360Z",
-  "updatedAt": "2026-12-10T20:24:14.360Z",
+  "updatedAt": "2026-12-10T20:26:26.771Z",
   "artifacts": {
-    "idea": "data/ideas/breville-sage-trips-breaker-rcd-leak-stop-or-socket.json"
+    "idea": "data/ideas/breville-sage-trips-breaker-rcd-leak-stop-or-socket.json",
+    "idea-judge": "data/idea-scores/breville-sage-trips-breaker-rcd-leak-stop-or-socket.json"
   },
   "history": [
     {
@@ -18,6 +19,13 @@
       "to": "idea",
       "by": "idea",
       "reason": "generated"
+    },
+    {
+      "at": "2026-12-10T20:26:26.771Z",
+      "from": "idea",
+      "to": "rejected",
+      "by": "idea-judge",
+      "reason": "Rejected at 18 of 30. Seattle Coffee Gear's guide already gives the safe outlet-versus-machine check and says to stop using a machine that keeps tripping a GFCI. All the counting demand is on BBB, and the repaired-machine-trips-again angle belongs to the passed warranty repeat-fault guide."
     }
   ]
 }

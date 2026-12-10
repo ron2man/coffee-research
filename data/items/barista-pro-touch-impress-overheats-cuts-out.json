@@ -3,13 +3,14 @@
   "id": "barista-pro-touch-impress-overheats-cuts-out",
   "type": "new-post",
   "niche": "coffee",
-  "status": "idea",
+  "status": "rejected",
   "attempts": 0,
   "revisions": 0,
   "createdAt": "2026-12-10T20:24:14.362Z",
-  "updatedAt": "2026-12-10T20:24:14.362Z",
+  "updatedAt": "2026-12-10T20:26:26.770Z",
   "artifacts": {
-    "idea": "data/ideas/barista-pro-touch-impress-overheats-cuts-out.json"
+    "idea": "data/ideas/barista-pro-touch-impress-overheats-cuts-out.json",
+    "idea-judge": "data/idea-scores/barista-pro-touch-impress-overheats-cuts-out.json"
   },
   "history": [
     {
@@ -18,6 +19,13 @@
       "to": "idea",
       "by": "idea",
       "reason": "generated"
+    },
+    {
+      "at": "2026-12-10T20:26:26.770Z",
+      "from": "idea",
+      "to": "rejected",
+      "by": "idea-judge",
+      "reason": "Rejected at 19 of 30, just under the bar. The demand is real (one US and one UK signal), but the manual's advice to cool down for 30 to 60 minutes and contact support if it keeps happening already gives most of the decision. The claim path overlaps the passed warranty repeat-fault guide, and I couldn't open the Barista Pro manual to confirm how it treats Er."
     }
   ]
 }

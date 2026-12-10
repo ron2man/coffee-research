@@ -3,13 +3,14 @@
   "id": "breville-sage-builtin-grinder-jammed-or-stopped",
   "type": "new-post",
   "niche": "coffee",
-  "status": "idea",
+  "status": "idea_approved",
   "attempts": 0,
   "revisions": 0,
   "createdAt": "2026-12-10T20:24:14.361Z",
-  "updatedAt": "2026-12-10T20:24:14.361Z",
+  "updatedAt": "2026-12-10T20:26:26.769Z",
   "artifacts": {
-    "idea": "data/ideas/breville-sage-builtin-grinder-jammed-or-stopped.json"
+    "idea": "data/ideas/breville-sage-builtin-grinder-jammed-or-stopped.json",
+    "idea-judge": "data/idea-scores/breville-sage-builtin-grinder-jammed-or-stopped.json"
   },
   "history": [
     {
@@ -18,6 +19,13 @@
       "to": "idea",
       "by": "idea",
       "reason": "generated"
+    },
+    {
+      "at": "2026-12-10T20:26:26.769Z",
+      "from": "idea",
+      "to": "idea_approved",
+      "by": "idea-judge",
+      "reason": "Advance: three verified recent US grinder-stopped complaints, all on BBB. Breville's own support article lists cleaning steps but never says when a stop is a failed part or a warranty claim, so a diagnosis with clear stop points adds real value. Research must source the part-failure signs from owner reports and must not lean on the unverified page-4 complaint."
     }
   ]
 }

@@ -1,0 +1,28 @@
+{
+  "scores": {
+    "demandEvidence": {
+      "score": 4,
+      "reason": "Two verified recent signals from two independent sites: BBB page 8, 02/25/2026 (US, Barista Touch Impress BES881, overheats and shuts off weekly despite descaling, needs unplugging) and Trustpilot Sage page 9, 19 Oct 2026 (UK reviewer, Barista Pro shows ER and cuts out, needs 20 minutes unplugged, Currys replaced it). The card's note on both holds up."
+    },
+    "competitorGap": {
+      "score": 3,
+      "reason": "From search snippets, the BES870 and BES878 manual pages and the askmanual copy already say to switch off, unplug, cool for 30 to 60 minutes and call support if the problem persists. That is generic but covers the core decision, and I found no page tying Er to a pattern of repeated cut-outs."
+    },
+    "valueAddWithoutExperience": {
+      "score": 3,
+      "reason": "A one-off versus pattern rule plus whom to claim from in each market helps a little, but its key step (repeated cut-outs mean claim) is close to what the manual already says."
+    },
+    "evidenceFeasibility": {
+      "score": 3,
+      "reason": "Capped at 3: the manualslib.fr Sage Barista Pro troubleshooting page returned 403, the assets.breville.com PDF can't be read here, and no manualslib.mx copy turned up, so how the manual treats Er versus the thermal cut-out is unconfirmed."
+    },
+    "commercialFit": {
+      "score": 3,
+      "reason": "The honest decision is prevent the cut-out or claim a warranty replacement, which keeps the machine, with no purchase involved."
+    },
+    "overlap": {
+      "score": 3,
+      "reason": "The symptom differs from the published barista-pro-stops-after-seconds-three-beeps guide, but the claim-and-escalate half overlaps breville-sage-warranty-repair-same-fault-accept-or-push-refund (status passed)."
+    }
+  }
+}
