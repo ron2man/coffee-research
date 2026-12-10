@@ -1,0 +1,66 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-07",
+  "ga4": {
+    "pages": [
+      {
+        "path": "/en-us/",
+        "views": 1,
+        "users": 1,
+        "engagedSessions": 0,
+        "engagementSeconds": 0
+      }
+    ],
+    "channels": [
+      {
+        "channel": "Direct",
+        "sessions": 1,
+        "users": 1
+      }
+    ],
+    "events": {
+      "first_visit": 1,
+      "page_view": 1,
+      "session_start": 1
+    }
+  },
+  "searchConsole": {
+    "rows": [
+      {
+        "page": "https://yourcoffeesetup.com/en-us/guides/barista-express-pro-clean-descale-routine/",
+        "query": "breville coffee machine clean descale light on",
+        "clicks": 0,
+        "impressions": 1,
+        "position": 39
+      },
+      {
+        "page": "https://yourcoffeesetup.com/en-us/guides/barista-express-pro-clean-descale-routine/",
+        "query": "breville descale light on after descaling",
+        "clicks": 0,
+        "impressions": 2,
+        "position": 9
+      },
+      {
+        "page": "https://yourcoffeesetup.com/en-us/guides/barista-pro-stops-after-seconds-three-beeps/",
+        "query": "barista pro",
+        "clicks": 0,
+        "impressions": 1,
+        "position": 12
+      },
+      {
+        "page": "https://yourcoffeesetup.com/en-us/guides/barista-pro-stops-after-seconds-three-beeps/",
+        "query": "breville pro",
+        "clicks": 0,
+        "impressions": 1,
+        "position": 5
+      },
+      {
+        "page": "https://yourcoffeesetup.com/en-us/guides/barista-pro-stops-after-seconds-three-beeps/",
+        "query": "nothing works",
+        "clicks": 0,
+        "impressions": 1,
+        "position": 1
+      }
+    ]
+  }
+}

@@ -1,0 +1,118 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-09",
+  "ticks": 24,
+  "agents": {
+    "research": {
+      "runs": 1,
+      "failed": 0,
+      "minutes": 3.7,
+      "costUsd": 1.69
+    },
+    "angle": {
+      "runs": 1,
+      "failed": 0,
+      "minutes": 1.4,
+      "costUsd": 0.91
+    },
+    "toolsmith": {
+      "runs": 1,
+      "failed": 0,
+      "minutes": 0.7,
+      "costUsd": 0.37
+    },
+    "writer": {
+      "runs": 2,
+      "failed": 1,
+      "minutes": 2.2,
+      "costUsd": 1.88
+    },
+    "post-judge": {
+      "runs": 1,
+      "failed": 0,
+      "minutes": 0.9,
+      "costUsd": 0.77
+    },
+    "illustrator": {
+      "runs": 1,
+      "failed": 0,
+      "minutes": 0.2,
+      "costUsd": 0.19
+    },
+    "idea": {
+      "runs": 2,
+      "failed": 0,
+      "minutes": 6,
+      "costUsd": 2.81
+    },
+    "idea-judge": {
+      "runs": 1,
+      "failed": 0,
+      "minutes": 0.5,
+      "costUsd": 0.61
+    }
+  },
+  "failures": [
+    {
+      "at": "2026-12-09T10:06:50.074Z",
+      "workflow": "agent:writer",
+      "agent": "writer",
+      "itemId": "oracle-jet-single-basket-guidance-and-tamp",
+      "error": "quality checks failed: oracle-jet-single-basket-guidance-and-tamp: claims first-hand testing (\"hands-on review\") without human data"
+    }
+  ],
+  "runnerUnavailable": 0,
+  "transitions": [
+    {
+      "itemId": "oracle-jet-single-basket-guidance-and-tamp",
+      "from": "idea_approved",
+      "to": "researched",
+      "by": "research"
+    },
+    {
+      "itemId": "oracle-jet-single-basket-guidance-and-tamp",
+      "from": "researched",
+      "to": "briefed",
+      "by": "angle"
+    },
+    {
+      "itemId": "oracle-jet-single-basket-guidance-and-tamp",
+      "from": "briefed",
+      "to": "drafted",
+      "by": "writer"
+    },
+    {
+      "itemId": "oracle-jet-single-basket-guidance-and-tamp",
+      "from": "drafted",
+      "to": "passed",
+      "by": "post-judge"
+    },
+    {
+      "itemId": "oracle-jet-purge-water-drip-tray-normal-or-leak",
+      "from": null,
+      "to": "idea",
+      "by": "idea"
+    },
+    {
+      "itemId": "oracle-jet-purge-water-drip-tray-normal-or-leak",
+      "from": "idea",
+      "to": "rejected",
+      "by": "idea-judge"
+    },
+    {
+      "itemId": "working-oracle-or-dual-boiler-upgrade-to-jet-or-new-oracle-worth-it",
+      "from": null,
+      "to": "published",
+      "by": "publish-sync"
+    }
+  ],
+  "focus": [
+    {
+      "status": "completed",
+      "trigger": "idea queue empty",
+      "added": [],
+      "removed": [],
+      "error": null
+    }
+  ]
+}
