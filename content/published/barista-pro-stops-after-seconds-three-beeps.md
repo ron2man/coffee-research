@@ -9,7 +9,7 @@ category: "machines"
 primaryQuery: "barista pro stops after a few seconds and beeps three times"
 relatedQueries: ["barista pro beeps 3 times and stops","barista pro hot water stops after 5 seconds","barista pro shot cuts out after a few seconds","barista pro stops pouring and beeps","barista pro flow meter problem"]
 publishedAt: "2026-11-28"
-updatedAt: "2026-11-28"
+updatedAt: "2026-12-10"
 productIds: ["barista-pro"]
 offerIds: ["breville-machine-descaler"]
 tools: ["barista-pro-cutout-troubleshooter"]
@@ -19,6 +19,8 @@ disclosure: true
 ---
 
 Leave the grind dial alone for now. If your {{product:barista-pro}} starts, runs a few seconds, beeps and stops, first run hot water with no portafilter fitted. If that cuts out too, the coffee isn't the problem. Work through four free checks on the water side, in order: the tank, the water filter, a descale and a settings reset. If it still beeps and stops after all four, don't open the machine and don't buy parts. Contact {{brand:barista-pro}} support while you're under warranty. If you aren't, get a written quote before you decide anything.
+
+If the screen shows **Er**, skip all of this. The manual's only instruction for that is to contact support.
 
 The troubleshooter below asks what you've already tried and stops at your next step. The rest of the page explains why each check is in its place.
 

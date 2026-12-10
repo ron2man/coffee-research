@@ -139,11 +139,11 @@
     },
     "pro-leak": {
       "title": "Leak on the Pro: contact support",
-      "text": "The manufacturer publishes no seal-replacement procedure for the Barista Pro, and its troubleshooting table doesn't list the seal as a cause of leaks. Run any cycle the screen asks for, then contact support about the leak before buying parts."
+      "text": "Rule out the free causes first: turn the portafilter until it resists, wipe the basket rim, don't overfill the basket, and push the tank down until it locks. Run any cycle the screen asks for. Still leaking? Contact support before buying parts: the Pro booklet has no seal procedure and doesn't list the seal as a cause."
     },
     "descale": {
       "title": "Run a descale",
-      "text": "A steady CLEAN / DESCALE light or the DESCALE alert means scale needs removing. Take the water filter out first, and don't use bottled water. Express: hold 2-CUP and then POWER, run coffee, steam and hot water, then rinse with a full tank. Pro: MENU, then DESCALE, 3 stages plus a 3-stage rinse, turning the steam dial when the screen tells you to. Don't remove or empty the tank mid-cycle."
+      "text": "A steady CLEAN / DESCALE light or the DESCALE alert means scale needs removing. Take the water filter out first and don't use bottled water. Express: hold 2-CUP, then POWER; run coffee, steam and hot water, then rinse with a full tank. Pro: MENU, then DESCALE, 3 stages; pour out leftover descaler, then run the 3-stage rinse. Don't remove or empty the tank while a cycle runs."
     },
     "clean": {
       "title": "Run the cleaning cycle",
