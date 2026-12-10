@@ -1,0 +1,225 @@
+{
+  "id": "builtin-grinder-stopped-troubleshooter",
+  "title": "Built-in grinder stopped: clear it at home or call support?",
+  "questions": [
+    {
+      "key": "model",
+      "text": "Which machine is it?",
+      "options": [
+        [
+          "express",
+          "Barista Express"
+        ],
+        [
+          "touch",
+          "Barista Touch"
+        ]
+      ]
+    },
+    {
+      "key": "symptom",
+      "text": "What happens when you try to grind?",
+      "options": [
+        [
+          "leds",
+          "Both FILTER SIZE lights flash and nothing grinds",
+          {
+            "model": "express"
+          }
+        ],
+        [
+          "noise",
+          "It makes a loud noise"
+        ],
+        [
+          "little",
+          "It runs but little or no coffee comes out"
+        ],
+        [
+          "stopped",
+          "It, or the whole machine, stopped mid-use and won't restart"
+        ],
+        [
+          "jamsback",
+          "It worked after a clean, then jammed again"
+        ],
+        [
+          "fixed",
+          "It's grinding normally again after I cleared it"
+        ]
+      ]
+    },
+    {
+      "key": "beans",
+      "text": "Are there roasted beans in the hopper?",
+      "options": [
+        [
+          "yes",
+          "Yes"
+        ],
+        [
+          "no",
+          "No, or only a few"
+        ]
+      ]
+    },
+    {
+      "key": "done",
+      "text": "What have you already tried?",
+      "options": [
+        [
+          "nothing",
+          "Nothing yet"
+        ],
+        [
+          "clean",
+          "Cleared and dried the burrs and chute"
+        ],
+        [
+          "cool",
+          "That, plus unplugged it for 30–60 minutes"
+        ],
+        [
+          "advanced",
+          "All that, plus the manual's advanced cleaning"
+        ]
+      ]
+    },
+    {
+      "key": "manual",
+      "text": "Does your manual have an 'Advanced Cleaning' section for the grinder?",
+      "options": [
+        [
+          "yes",
+          "Yes"
+        ],
+        [
+          "no",
+          "No, or I can't find one"
+        ]
+      ]
+    },
+    {
+      "key": "comfortable",
+      "text": "Are you comfortable removing very sharp burrs with a 10 mm socket?",
+      "options": [
+        [
+          "yes",
+          "Yes"
+        ],
+        [
+          "no",
+          "No, I'd rather not open it further"
+        ]
+      ]
+    }
+  ],
+  "results": {
+    "reseat-hopper": {
+      "title": "Re-lock the hopper",
+      "text": "Both FILTER SIZE lights flashing means the hopper isn't attached correctly, and the grinder won't start. Remove it, check for debris underneath, then lock it back on. If it grinds, keep your machine: nothing needs fixing or buying."
+    },
+    "keep-it": {
+      "title": "Keep your machine: it was a jam",
+      "text": "A grinder that runs normally after clearing and drying was blocked, not broken. Nothing needs buying. Write down the date and what you did, so you have a record if it jams again; if it does, run this check again and pick that answer."
+    },
+    "fill-hopper": {
+      "title": "Fill the hopper with fresh roasted beans",
+      "text": "An empty hopper is your manual's first cause of no ground coffee. Use roasted beans only: the manufacturer warns that green or under-roasted beans can damage the burrs. If it grinds, keep your machine; if not, run this check again."
+    },
+    "clean-and-dry": {
+      "title": "Clear the chute and dry the burrs",
+      "text": "Unplug, remove the hopper and beans, take out the top burr and brush both burrs and the chute. Your manual blames a blockage, a foreign object or moisture, so dry everything fully; a hair dryer is allowed. Retry with fresh, dry roasted beans and note the date and result."
+    },
+    "cool-down": {
+      "title": "Unplug it and let it cool for 30–60 minutes",
+      "text": "Switch off, unplug and wait 30–60 minutes: your manual's cool-down for the safety thermal cut-out, which trips if the grinder overheats. Use that, not the 5 minutes in a general support article. Retry with fresh beans and note the result. If it still won't run, the manual says to call support."
+    },
+    "advanced-clean": {
+      "title": "Try the manual's advanced cleaning, then stop",
+      "text": "It's the manual's last home fix: 10 mm socket, long-nose pliers, lower burr out, chute cleared. The burrs are very sharp. Refit the felt washer, metal washer and grind fan in that order, then the lower burr with the drive pin aligned. Reset the grind size (5 on the Express, 15 on the Touch). If it still fails, call support."
+    },
+    "washers-then-call": {
+      "title": "Check the washers, then call support",
+      "text": "Check your manual's advanced-cleaning page: the felt washer, metal washer and grind fan should all be there, in that order. In one owner's repeat-jam case, the manufacturer said a felt washer was missing. Either way, jams that return after a full clean are a support call, in our judgement."
+    },
+    "call-support": {
+      "title": "Stop taking it apart and contact support",
+      "text": "No manual tells a jam from a failed part by sound, so stop on what you've done. Have the model and batch or serial number from the sticker, proof of purchase and your dated list of steps. Don't return it to the store. The warranty excludes repairs beyond the manual; check your receipt or product page for its length."
+    }
+  },
+  "rules": [
+    {
+      "when": {
+        "symptom": "leds"
+      },
+      "result": "reseat-hopper"
+    },
+    {
+      "when": {
+        "symptom": "fixed"
+      },
+      "result": "keep-it"
+    },
+    {
+      "when": {
+        "beans": "no"
+      },
+      "result": "fill-hopper"
+    },
+    {
+      "when": {
+        "symptom": "stopped",
+        "done": "nothing"
+      },
+      "result": "cool-down"
+    },
+    {
+      "when": {
+        "symptom": "stopped",
+        "done": "clean"
+      },
+      "result": "cool-down"
+    },
+    {
+      "when": {
+        "symptom": "stopped"
+      },
+      "result": "call-support"
+    },
+    {
+      "when": {
+        "done": "nothing"
+      },
+      "result": "clean-and-dry"
+    },
+    {
+      "when": {
+        "symptom": "jamsback",
+        "done": "advanced"
+      },
+      "result": "washers-then-call"
+    },
+    {
+      "when": {
+        "symptom": "jamsback"
+      },
+      "result": "call-support"
+    },
+    {
+      "when": {
+        "done": "clean"
+      },
+      "result": "cool-down"
+    },
+    {
+      "when": {
+        "done": "cool",
+        "manual": "yes",
+        "comfortable": "yes"
+      },
+      "result": "advanced-clean"
+    }
+  ],
+  "default": "call-support"
+}
