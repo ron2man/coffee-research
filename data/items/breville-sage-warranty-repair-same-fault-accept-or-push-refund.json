@@ -3,14 +3,15 @@
   "id": "breville-sage-warranty-repair-same-fault-accept-or-push-refund",
   "type": "new-post",
   "niche": "coffee",
-  "status": "idea_approved",
+  "status": "researched",
   "attempts": 0,
   "revisions": 0,
   "createdAt": "2026-12-10T18:11:16.964Z",
-  "updatedAt": "2026-12-10T19:06:32.080Z",
+  "updatedAt": "2026-12-10T20:10:16.330Z",
   "artifacts": {
     "idea": "data/ideas/breville-sage-warranty-repair-same-fault-accept-or-push-refund.json",
-    "idea-judge": "data/idea-scores/breville-sage-warranty-repair-same-fault-accept-or-push-refund.json"
+    "idea-judge": "data/idea-scores/breville-sage-warranty-repair-same-fault-accept-or-push-refund.json",
+    "research": "data/research/breville-sage-warranty-repair-same-fault-accept-or-push-refund.json"
   },
   "history": [
     {
@@ -26,6 +27,13 @@
       "to": "idea_approved",
       "by": "idea-judge",
       "reason": "Advance: verified repeat-failure complaints on BBB (US) and Trustpilot (UK). Breville's own US warranty allows repair, replacement or reimbursement at its discretion, which gives this guide a clear decision rule by market. Research should note that the Barista Touch BBB case was a paid repair, not a warranty one, and that it sits outside the current focus cluster."
+    },
+    {
+      "at": "2026-12-10T20:10:16.330Z",
+      "from": "idea_approved",
+      "to": "researched",
+      "by": "research",
+      "reason": "The decision can be answered from supported claims on the primary sources. US: Breville's warranty page lets Breville choose between repair, replacement (new or refurbished) and reimbursement of the purchase price. A repaired or replaced unit is covered for the rest of the warranty or 90 days, whichever is longer. Claims go to Breville, not the store. It is a limited warranty, so federal law doesn't force a refund or replacement after repeated repairs. UK: Sage's own guarantee covers repair or replacement only and is handled only by Sage. The Consumer Rights Act gives a refund or price reduction after one failed repair or replacement, and that claim is against the retailer, with no deduction for use in the first 6 months. One gap: the UK manual and Sage's web page disagree on whether the guarantee includes refunds. That is recorded as disputed."
     }
   ]
 }
