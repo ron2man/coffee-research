@@ -170,7 +170,7 @@
     },
     "inner-burr": {
       "title": "Move the inner burr one number finer",
-      "text": "With the outer dial at 1, the manufacturer's booklet shows how to move the upper (inner) burr: empty the hopper, run the grinder empty, lift out the burr and turn it one number finer. Do one number at a time, then retest the shot and the tamper-cap level."
+      "text": "With the outer dial at 1, the manufacturer's booklet shows how to move the upper (inner) burr: empty the hopper, run the grinder empty, unlock and lift out the burr, and turn it one number finer. Do one number at a time, then retest the shot and the tamper-cap level."
     },
     "fresh-beans": {
       "title": "Try fresh beans with a Roasted On date",
@@ -182,7 +182,7 @@
     },
     "temperature": {
       "title": "Now try one step hotter",
-      "text": "Temperature is the last and smallest lever. On the Express, use Advanced Temperature Mode (small steps, up to 4°F either way; holding PROGRAM until 3 beeps resets it). On the Pro, use SHOT TEMP in the menu. Change it one step, then retest."
+      "text": "Temperature is the last and smallest lever. On the Express, use Advanced Temperature Mode: machine off, hold PROGRAM, press POWER, then within 5 seconds 1 CUP for a step up or FILTER SIZE for a step down (holding PROGRAM until 3 beeps resets it). On the Pro, use SHOT TEMP in the menu. Change it one step, then retest."
     },
     "grinder": {
       "title": "The built-in grinder is your limit",

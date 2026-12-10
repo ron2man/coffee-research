@@ -135,7 +135,7 @@
     },
     "seal": {
       "title": "Replace the shower-screen seal",
-      "text": "The manufacturer lists a worn shower-screen seal as the cause of espresso running out around the portafilter edge and of water leaking. Unplug the machine, loosen the screen with the Allen key that came with it, pull out the old seal, fit the new one flat side first, and don't overtighten. If a cycle is also due, run that too."
+      "text": "Rule out the free causes first: turn the portafilter until it resists, wipe the basket rim, don't overfill the basket, and push the tank and drip tray fully in. Still leaking? Then suspect a worn shower-screen seal. Unplug, loosen the screen with the supplied Allen key, pull out the old seal, fit the new one flat side first, and don't overtighten. If a cycle is also due, run that too."
     },
     "pro-leak": {
       "title": "Leak on the Pro: contact support",
@@ -159,7 +159,7 @@
     },
     "burrs": {
       "title": "Clean the grinder burrs",
-      "text": "Empty the hopper, run the grinder empty, remove the top burr and brush both burrs and the chute. The manufacturer says this removes oil build-up that can impede performance. Only take out the lower burr if there's a blockage, and watch out because the burrs are very sharp. If shots are still too fast or slow after that, it's a grind setting problem, not a cleaning one."
+      "text": "Empty the hopper, run the grinder empty, unlock and remove the top burr, and brush both burrs and the chute. The manufacturer says this removes oil build-up that can impede performance. Only take out the lower burr if there's a blockage, and watch out because the burrs are very sharp. If shots are still too fast or slow after that, it's a grind setting problem, not a cleaning one."
     },
     "cm-calendar": {
       "title": "Nothing is due, but your light won't remind you to descale",

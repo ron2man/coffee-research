@@ -146,7 +146,7 @@
     },
     "clean-burrs": {
       "title": "Clean the burrs before you move them",
-      "text": "Empty the hopper, run the grinder empty, lift out the top burr and brush both burrs and the chute. The manual says this removes oil build-up that can impede performance. Skip the lower-burr removal, which is only for blockages. The burrs are very sharp, so hold them by the edges."
+      "text": "Empty the hopper, run the grinder empty, unlock and lift out the top burr, and brush both burrs and the chute. The manual says this removes oil build-up that can impede performance. Skip the lower-burr removal, which is only for blockages. The burrs are very sharp, so hold them by the edges."
     },
     "light-roast": {
       "title": "Light roasts: a separate grinder makes sense sooner",
@@ -154,7 +154,7 @@
     },
     "move-burr": {
       "title": "Move the upper burr one number toward FINE",
-      "text": "The manufacturer documents this as a feature. Lift the burr out by its wire handle (no tools), write down its number, turn the ring one number toward FINE, refit, lock and test again with the same beans and dose. Repeat one step at a time. If you hear metal contact or it stops helping, go back one number. Guides that say go coarser have it backwards."
+      "text": "The manufacturer documents this as a feature. Unlock the burr and lift it out by its wire handle (no tools), write down its number, turn the ring one number toward FINE, refit, lock and test again with the same beans and dose. Repeat one step at a time. If you hear metal contact or it stops helping, go back one number. Guides that say go coarser have it backwards."
     },
     "contact-support": {
       "title": "Check your date code and contact the manufacturer",

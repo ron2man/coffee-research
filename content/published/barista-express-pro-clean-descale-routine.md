@@ -9,7 +9,7 @@ category: "machines"
 primaryQuery: "barista express clean descale light meaning"
 relatedQueries: ["barista express clean light stays on","barista express flashing vs solid light","barista pro flush alert","how often to descale barista express","barista express cleaning cycle not working"]
 publishedAt: "2026-11-25"
-updatedAt: "2026-11-25"
+updatedAt: "2026-12-10"
 productIds: ["barista-express","barista-pro"]
 setup: {"symptom":["maintenance-light"]}
 offerIds: ["breville-cleaning-tablets","breville-machine-descaler"]
@@ -44,7 +44,7 @@ This is a real source of confusion. In an April 2026 owner thread, one owner had
 
 **Descale, both machines:** take the water filter out first. The guide for the CLEAN ME machine and the Pro booklet both say so. The booklet for the CLEAN / DESCALE machine doesn't, but taking it out is the safe move. Don't use bottled water to descale, and never remove or empty the tank partway through.
 
-- **{{product:barista-express}}:** dissolve one sachet of descaler in 1 L of water and fill the tank. Hold 2-CUP, then hold POWER to enter Descale mode. Once the lights go solid, press 1 CUP to descale the coffee side, then turn the dial to steam and then to hot water. Repeat until the tank is empty, then rinse with a full tank of fresh water the same way. The machine switches itself off after 5 minutes without input in this mode.
+- **{{product:barista-express}}:** dissolve one sachet of descaler in 1 L of water and fill the tank. Hold 2-CUP, then hold POWER to enter Descale mode. Once the lights go solid, press 1 CUP to descale the coffee side, then turn the dial to steam and then to hot water. Repeat until the tank is empty, then rinse with a full tank of fresh water the same way. Press POWER to finish. The machine switches itself off after 5 minutes without input in this mode.
 - **{{product:barista-pro}}:** fill the tank to the DESCALE line and add the descaler as its pack directs. The booklets don't say how much. Press MENU, select DESCALE and press 1 CUP. It runs in 3 stages (coffee, hot water, steam), and you turn the steam dial by hand when the screen tells you to. Then empty the tray, fill the tank to MAX and press 1 CUP for a 3-stage rinse.
 
 ## If the light won't go off
@@ -64,9 +64,9 @@ A {{product:barista-pro}} that runs for a few seconds, beeps and stops needs mor
 
 The manufacturer also says scale cuts brewing flow, temperature, the machine's power and the taste of the espresso. For *weak* steam (rather than none at all), the only evidence that descaling helps is owner reports. Try it first, but don't expect it to be a guaranteed fix.
 
-On the Express, **espresso running out around the edge of the portafilter, or water leaking**, points to a worn shower-screen seal. The manual says the seal will need replacing over time. Unplug the machine, remove the tank and drip tray, loosen the screen screw with the Allen key that came with the machine, and pull the old seal out. Fit the new seal flat side first and don't overtighten the screw. The Pro booklets have no seal procedure and don't list the seal as a cause of leaks, so on a Pro, contact support before you buy parts.
+On the Express, **espresso running out around the edge of the portafilter** has free causes to rule out first. Turn the portafilter until you feel it resist, wipe any grounds off the basket rim, and make sure the basket isn't overfilled. For **water leaking**, push the drip tray and the tank fully in; the machine also purges water into the tray after every shot, which is normal. If it still leaks after that, suspect a worn shower-screen seal. The manual says the seal will need replacing over time. Unplug the machine, remove the tank and drip tray, loosen the screen screw with the Allen key that came with the machine, and pull the old seal out. Fit the new seal flat side first and don't overtighten the screw. The Pro booklets have no seal procedure and don't list the seal as a cause of leaks, so on a Pro, contact support before you buy parts.
 
-A **grinder that is slow, loud or gives no grounds** needs its burrs cleaned. Empty the hopper, run the grinder empty, remove the top burr and brush both burrs and the chute. The manufacturer says this removes oil build-up that can impede performance. Only take out the lower burr if there's a blockage, and be careful: the burrs are very sharp. If shots still run too fast or too slow after maintenance, the problem is your grind, not dirt:
+A **grinder that is slow, loud or gives no grounds** needs its burrs cleaned. Empty the hopper, run the grinder empty, unlock and remove the top burr, and brush both burrs and the chute. The manufacturer says this removes oil build-up that can impede performance. Only take out the lower burr if there's a blockage, and be careful: the burrs are very sharp. If shots still run too fast or too slow after maintenance, the problem is your grind, not dirt:
 
 {{tool grind-fault-tree}}
 
@@ -91,7 +91,7 @@ Wash every part by hand, because none of them are dishwasher-safe. The Pro bookl
 
 ## What to do now
 
-If the free steps work, keep the machine and keep following the routine above. If they don't, the smallest sensible spend is consumables: cleaning tablets, descaler, a fresh water filter and, for an Express leaking at the portafilter edge, a new shower-screen seal. Don't pay for a repair or a new machine until you've descaled and run the cleaning cycle at least once.
+If the free steps work, keep the machine and keep following the routine above. If they don't, the smallest sensible spend is consumables: cleaning tablets, descaler, a fresh water filter and, for an Express that still leaks at the portafilter edge after the free checks, a new shower-screen seal. Don't pay for a repair or a new machine until you've descaled and run the cleaning cycle at least once.
 
 ## How this guide was put together
 

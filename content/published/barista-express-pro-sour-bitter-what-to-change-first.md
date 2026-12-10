@@ -9,7 +9,7 @@ category: "machines"
 primaryQuery: "barista express sour bitter fast shot pressure gauge not moving"
 relatedQueries: ["barista express shots too fast","barista express pressure gauge not moving","barista pro shot too fast sour","barista express grind finer more sour","barista express sour or bitter"]
 publishedAt: "2026-11-27"
-updatedAt: "2026-11-27"
+updatedAt: "2026-12-10"
 productIds: ["barista-express","barista-pro"]
 setup: {"symptom":["fast-sour"]}
 offerIds: []
@@ -51,7 +51,7 @@ Note the total time and the gauge zone (Express) or the second the flow starts (
 
 **4. The grind.** Go one step finer per shot. On the Express, 1 is finest and 16 coarsest. On the Pro, 1 is finest and 30 coarsest, and setting 15 is the default. Check the tamper cap again after every grind change. This is the "finer made it worse" trap: because GRIND AMOUNT runs by time, the booklet warns that a finer grind in a single-wall basket may need a larger grind amount. Grind finer without raising the dose and you end up with a half-empty basket that still gushes. One Express owner said grinding finer "just slows down the shot, makes it even more sour". It got better once they changed more than the grind dial.
 
-**5. The inner burr.** Only do this once the outer dial is at 1 and shots are still fast. The booklet presents the adjustable upper burr as a feature of both machines and gives an illustrated procedure. Empty the hopper, run the grinder empty, lift the burr out by its wire handle and move it one number finer. Do one number at a time, then retest. If you're at this point, use this tool first:
+**5. The inner burr.** Only do this once the outer dial is at 1 and shots are still fast. The booklet presents the adjustable upper burr as a feature of both machines and gives an illustrated procedure. Empty the hopper, run the grinder empty, unlock the burr, lift it out by its wire handle and move it one number finer. Do one number at a time, then retest. If you're at this point, use this tool first:
 
 {{tool grind-fault-tree}}
 
@@ -59,7 +59,7 @@ Note the total time and the gauge zone (Express) or the second the flow starts (
 
 **7. The routine.** The booklet says a cold portafilter and basket can cut the extraction temperature "enough to significantly affect the quality" of the shot. It also says moisture in the basket encourages channeling. Run a short flow through the group, warm the portafilter and basket, wipe the basket dry, then dose and brew.
 
-**8. Temperature, last.** It's the smallest lever, so it goes at the end. On the {{product:barista-express}}, use Advanced Temperature Mode: with the machine off, hold PROGRAM and press POWER. The booklet allows up to 4°F (about 2°C) either way, in 2°F (about 1°C) steps. Holding PROGRAM until it beeps three times resets the default temperature *and* your programmed shot volumes. On the {{product:barista-pro}}, use SHOT TEMP in the menu; the booklet doesn't give its range. One step, then retest.
+**8. Temperature, last.** It's the smallest lever, so it goes at the end. On the {{product:barista-express}}, use Advanced Temperature Mode: with the machine off, hold PROGRAM and press POWER. Then, within 5 seconds, press 1 CUP to go up one step or FILTER SIZE to go down one; two beeps confirm it. The booklet allows up to 4°F (about 2°C) either way, in 2°F (about 1°C) steps. Holding PROGRAM until it beeps three times resets the default temperature *and* your programmed shot volumes. On the {{product:barista-pro}}, use SHOT TEMP in the menu; the booklet doesn't give its range. One step, then retest.
 
 The {{product:barista-express}} Impress doses differently (it has an assisted tamp), so steps 2 and 4 may not apply to it as written.
 

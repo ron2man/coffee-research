@@ -9,7 +9,7 @@ category: "grinders"
 primaryQuery: "is it worth upgrading from barista express to dual boiler or oracle"
 relatedQueries: ["barista express upgrade or new grinder","barista express vs dual boiler upgrade","oracle jet vs oracle dual boiler for barista express owner","barista pro upgrade worth it","should I replace my old barista express"]
 publishedAt: "2026-11-28"
-updatedAt: "2026-11-28"
+updatedAt: "2026-12-10"
 productIds: ["barista-express","barista-pro","turin-df54","sage-dual-boiler","breville-oracle-jet","breville-oracle-dual-boiler"]
 offerIds: ["turin-df54","sage-dual-boiler","breville-oracle-jet","breville-oracle-dual-boiler"]
 tools: ["barista-upgrade-bottleneck-picker","barista-standalone-grinder-picker","grind-fault-tree"]
@@ -50,7 +50,7 @@ Pro owners can mostly skip this branch. The Pro's ThermoJet is listed with a 3-s
 
 ## Before you decide it's worn out
 
-Weak steam, shots that only drip and coffee that isn't hot enough all appear in the manual's own troubleshooting table, and the fix it gives for each is a descale. No source gives a lifespan for these machines, so an older machine with these symptoms isn't proven worn out. Descale it ({{guide:barista-express-pro-clean-descale-routine|our clean and descale routine}} walks through it), then run the test above again.
+No steam, shots that only drip and coffee that isn't hot enough all appear in the manual's own troubleshooting table, and a descale is one of the fixes it lists for each. For steam that is weak rather than gone, only owner reports say a descale helps, but it's still worth trying first. No source gives a lifespan for these machines, so an older machine with these symptoms isn't proven worn out. Descale it ({{guide:barista-express-pro-clean-descale-routine|our clean and descale routine}} walks through it), then run the test above again.
 
 ## Keep yours if the test comes back clean
 

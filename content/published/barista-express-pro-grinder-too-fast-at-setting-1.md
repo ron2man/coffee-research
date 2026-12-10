@@ -60,7 +60,7 @@ The procedure, condensed from the booklet:
 
 The manual recommends one adjustment at a time, and so do I. If one step slows the shot a little but not enough, repeat.
 
-A word on direction. When shots run fast, you want finer. At least one well-known retailer guide tells readers with fast shots at the finest setting to go coarser, which is the wrong way for your problem. The Pro booklet's illustrations show the ring marked FINE and COARSE, so follow the ring, not the forum.
+A word on direction. When shots run fast, you want finer. At least one well-known retailer guide tells readers with fast shots at the finest setting to go coarser, which is the wrong way for your problem. Both booklets' illustrations show the ring marked FINE and COARSE, so follow the ring, not the forum.
 
 **What the booklet doesn't say.** Neither booklet gives the range of numbers on the ring, the factory position, any warning about the burrs touching, or whether adjusting the burr affects the warranty. You'll see a factory number repeated online, but it comes from blogs, not the manufacturer, so don't rely on it. That's why you write down your starting number. My rule, which is my judgement and not the manual's: if the grinder starts to sound like metal on metal, or one more step finer makes no difference to the shot, go back one number and stop there.
 
