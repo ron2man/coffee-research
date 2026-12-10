@@ -55,7 +55,7 @@ The manual says nothing about a wavy or uneven tamp surface, and I found no sour
 
 If you want a small drink every day and the single still misbehaves with the right target and a seated fan, contact {{brand:breville-oracle-jet}} support and ask about tamp height. That's the route the manual gives, and it's worth it if you'd use the small basket every morning.
 
-If you put in a basket that didn't come with the machine, this guide doesn't apply. Put a stock basket back in first.
+If you put in a basket that didn't come with the machine, this guide doesn't apply. Put a stock basket back in first. If the trouble started with a new shower screen, {{guide:oracle-aftermarket-shower-screen-portafilter-fit|check that it fits your Oracle}}.
 
 If the double has started misbehaving too, don't blame the small basket. Go through the fan check and the manual's two flow rules with the 2 Cup basket in.
 

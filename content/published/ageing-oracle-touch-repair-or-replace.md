@@ -32,7 +32,7 @@ Each of these is a row in both models' troubleshooting tables, and none costs an
 - **Grinder clicking (Touch) or a loud racket (original).** The manuals give three causes: a foreign item, a blocked chute or moisture. Switch off and clear it.
 - **No steam.** Let the machine reach temperature and clean a blocked steam wand. The edition of the {{product:breville-oracle-touch}} manual whose rows say to contact "Customer Service" (the 2021 edition) adds: "You may have a blockage in scale. Please run the descale process." The "Consumer Support" edition (V26) doesn't have that line. If yours has it, descale before anything else.
 
-If one of these fixes it, you're done. Keep the machine and spend nothing.
+If one of these fixes it, you're done. Keep the machine and spend nothing. If a newer model still tempts you, {{guide:working-oracle-or-dual-boiler-upgrade-worth-it|check what you'd actually gain}} first.
 
 ## Step 2: find out who should pay
 

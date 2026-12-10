@@ -1,0 +1,46 @@
+{
+  "$comment": "Numbered diagrams inside guides: {{figure <id>}} on its own line in a post. The SVG is site/public/assets/figures/<id>.svg (numbers only, no words, brands or product looks); `key` explains the numbers in order and is real text on the page. Every part and instruction comes from the manual or source the guide already cites. Simplified drawings, labelled as illustrations. Checked by site/tests/figures.test.mjs.",
+  "figures": {
+    "upper-burr-parts": {
+      "alt": "Line drawing of a built-in coffee grinder taken apart from top to bottom: the bean hopper, the upper burr with its wire handle and a numbered ring in red, and the lower burr left inside the machine.",
+      "key": [
+        "**Hopper.** Empty it, then lift it off.",
+        "**Wire handle.** Lift the upper burr out by it, then unclip it.",
+        "**Numbered ring.** Turn it one number toward finer, then line that number up with the handle opening.",
+        "**Lower burr.** It stays in the machine."
+      ],
+      "caption": "Simplified, top to bottom. Your ring may be marked differently."
+    },
+    "steam-checks": {
+      "alt": "Line drawing of an espresso machine from the side with five numbered spots: the water tank, a cleaning tool in red under the tank, the steam tip enlarged with its holes in red, the milk jug, and a sensor in red under the jug.",
+      "key": [
+        "**Water tank.** Full and pushed in until it locks.",
+        "**Cleaning tool.** Stored at the back, under the tank.",
+        "**Steam tip.** Unscrew it and clear the holes.",
+        "**Milk jug.** Filled between MIN and MAX, so the milk covers the tip.",
+        "**Temperature sensor.** On the drip tray, under the jug."
+      ],
+      "caption": "Where the free fixes are. Simplified, and not the machine's exact shape."
+    },
+    "headroom-above-puck": {
+      "alt": "Two line drawings of a filter basket cut in half under a shower screen. On the left a thin screen leaves a gap above the coffee, marked with a red arrow. On the right a thicker screen, in red, touches the coffee.",
+      "key": [
+        "**Stock shower screen.**",
+        "**The space above the puck.**",
+        "**The puck,** after tamping.",
+        "**A thicker screen.** It sits lower, so the same puck can touch it."
+      ],
+      "caption": "Why an empty basket locks and a full one doesn't. The gap is exaggerated."
+    },
+    "four-flow-tests": {
+      "alt": "Four line drawings of the same machine, one per test, with the part each test adds in red: water from the empty group head, hot water from the wand, an empty basket, and a basket with coffee in it.",
+      "key": [
+        "**Empty group head.** Water with nothing in its way.",
+        "**Hot water through the wand.** A second outlet to compare.",
+        "**Empty basket.** Adds the basket's holes.",
+        "**A normal shot.** Adds the coffee."
+      ],
+      "caption": "Red marks what each test adds. The first one that fails points to the cause."
+    }
+  }
+}

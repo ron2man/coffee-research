@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 420" width="480" height="420" fill="none" stroke="#111" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+<path d="M50 20h150v28h-150z"/><path d="M85 48h80v12h-80z"/><path d="M107 76v12M125 82v12M143 76v12" stroke="#d92b22"/><path d="M100 130h50v16a14 14 0 0 1-14 14h-22a14 14 0 0 1-14-14z"/>
+<path d="M290 20h150v28h-150z"/><path d="M400 48v34l-16 44" stroke="#d92b22" stroke-width="7"/><path d="M380 138v10M370 142l-2 8M390 142l2 8" stroke-width="3"/><path d="M354 160h50v16a14 14 0 0 1-14 14h-22a14 14 0 0 1-14-14z"/>
+<path d="M50 230h150v28h-150z"/><path d="M85 258h80v12h-80z"/><path d="M79 278h92M85 278v26a8 8 0 0 0 8 8h64a8 8 0 0 0 8-8v-26" stroke="#d92b22"/><path d="M171 286h34" stroke-width="8"/><path d="M107 322v12M125 328v12M143 322v12" stroke="#111"/><path d="M100 356h50v16a14 14 0 0 1-14 14h-22a14 14 0 0 1-14-14z"/>
+<path d="M290 230h150v28h-150z"/><path d="M325 258h80v12h-80z"/><path d="M319 278h92M325 278v26a8 8 0 0 0 8 8h64a8 8 0 0 0 8-8v-26" /><path d="M411 286h34" stroke-width="8"/><path d="M331 290h68v14h-68z" fill="#d92b22" stroke="#d92b22"/><path d="M347 322v12M365 328v12M383 322v12" stroke="#111"/><path d="M340 356h50v16a14 14 0 0 1-14 14h-22a14 14 0 0 1-14-14z"/>
+<circle cx="22" cy="34" r="16" fill="#111" stroke="none"/><text x="22" y="41" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="20" font-weight="700" fill="#fff" stroke="none">1</text>
+<circle cx="262" cy="34" r="16" fill="#111" stroke="none"/><text x="262" y="41" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="20" font-weight="700" fill="#fff" stroke="none">2</text>
+<circle cx="22" cy="244" r="16" fill="#111" stroke="none"/><text x="22" y="251" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="20" font-weight="700" fill="#fff" stroke="none">3</text>
+<circle cx="262" cy="244" r="16" fill="#111" stroke="none"/><text x="262" y="251" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="20" font-weight="700" fill="#fff" stroke="none">4</text>
+</svg>

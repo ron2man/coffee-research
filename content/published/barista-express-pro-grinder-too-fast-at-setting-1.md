@@ -50,6 +50,8 @@ Forum threads are full of "never touch the internal burr" and "shim it." The man
 
 The procedure, condensed from the booklet:
 
+{{figure upper-burr-parts}}
+
 1. Unlock the hopper, empty the beans into a container, refit the hopper and run the grinder until it's empty.
 2. Remove the hopper, then lift out the upper burr by its wire handle. On the Express the booklet shows no tools for this, and the Allen key in the box is for the shower-screen seal.
 3. Unclip the wire handle, write down the number the burr is on now, and turn the adjustable ring **one number toward finer**.
