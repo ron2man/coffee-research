@@ -1,0 +1,31 @@
+{
+  "id": "oracle-jet-maintenance-alerts-wont-clear",
+  "question": "My Breville (Sage) Oracle Jet keeps showing clean, filter and descale notifications, and I can't find a way to clear or change them in Settings. Do I really have to factory reset it, or is there a setting that controls them?",
+  "audience": "Owners of the Breville Oracle Jet (sold as the Sage Oracle Jet in the UK) who keep getting maintenance prompts that don't seem to match what they have already done. The problem is the same in every market.",
+  "market": "US",
+  "language": "en",
+  "pain": "The maintenance prompts keep coming back after the owner has done the work. The owner can't find how to reset or space them out, so they think the only fix is a factory reset that wipes their settings.",
+  "decision": "Whether to clear the prompts through the right cycle or reset (and whether the water-hardness and filter settings are driving them), whether to do a factory reset, or whether to contact support because something is actually wrong.",
+  "contentType": "maintenance-guide",
+  "demand": {
+    "kind": "unmeasured",
+    "signals": [
+      {
+        "url": "https://www.productreview.com.au/listings/breville-the-oracle-jet",
+        "date": "2026-08-10",
+        "note": "Owner review by 'Steve H.' (the page shows '4 months ago', so the date is approximate). They say the cleaning, filter and descaling 'Notifications' kept coming back, could not be changed in Settings, and could only be cleared with a factory reset. The same review also complains that it is a 'wet machine' that pooled water underneath, but that is a separate issue and not counted here. This is the only counting signal: Reddit, Home-Barista and Coffee Forums UK can't be reached from here, and searches on CoffeeSnobs, Mumsnet, iFixit and OzBargain found no matching Oracle Jet thread. Autocomplete for 'breville/sage oracle factory reset' in both markets supports the phrasing but is not demand."
+      }
+    ]
+  },
+  "competitorGap": "I opened Espresso Outlet's 'Breville Oracle Jet Setup & Maintenance' guide. It says to run the matching cycle and 'reset the reminder', but it never says what triggers each prompt, how to reset the filter or clean reminders, that a water-hardness setting exists, or whether a factory reset is ever needed. It sends readers to the manual instead. Search results pointed to the manual and third-party repair pages, which I didn't open, and none of them clearly answered the 'won't clear' case.",
+  "valueAdd": "One table built from the Oracle Jet manual: each prompt (clean, filter, descale), what it is likely to count, how to complete and clear it, and which settings (water hardness, filter on or off) change how often it appears. Then a short order of steps that puts a factory reset last. Most readers need to buy nothing, and the honest path is to keep the machine and change a setting.",
+  "commercialPath": [
+    "water filter cartridge",
+    "cleaning tablets",
+    "descaler"
+  ],
+  "overlapsWith": [
+    "oracle-jet-water-filter-which-fits",
+    "oracle-jet-purge-water-drip-tray-normal-or-leak"
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "oracle-jet-maintenance-alerts-wont-clear",
+  "type": "new-post",
+  "niche": "coffee",
+  "status": "idea",
+  "attempts": 0,
+  "revisions": 0,
+  "createdAt": "2026-12-10T05:10:35.276Z",
+  "updatedAt": "2026-12-10T05:10:35.276Z",
+  "artifacts": {
+    "idea": "data/ideas/oracle-jet-maintenance-alerts-wont-clear.json"
+  },
+  "history": [
+    {
+      "at": "2026-12-10T05:10:35.276Z",
+      "from": null,
+      "to": "idea",
+      "by": "idea",
+      "reason": "generated"
+    }
+  ]
+}
