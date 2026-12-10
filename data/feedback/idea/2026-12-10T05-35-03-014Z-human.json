@@ -1,0 +1,16 @@
+{
+  "id": "2026-12-10T05-35-03-014Z-human",
+  "agent": "idea",
+  "source": "human",
+  "at": "2026-12-10T05:35:03.014Z",
+  "itemIds": [],
+  "findings": [
+    {
+      "severity": "major",
+      "problem": "Note from the daily operator. Third judge rejection for Australian-only demand: oracle-jet-purge-water-drip-tray-normal-or-leak (OzBargain + ProductReview AU), after oracle-jet-water-filter-which-fits and dual-boiler-bes920-temperature-fault-triac-probe-or-replace. The next card, oracle-jet-maintenance-alerts-wont-clear, rests on one ProductReview AU review that the rejected purge-water card already used. AU sites can support a card but can't carry it: our markets are US and GB, so a card needs at least one dated US or UK owner signal, and a signal URL already used on a rejected card doesn't count again. [niche] Best Buy owner reviews are a US source that loads (bestbuy.com/site/reviews/..., relative dates, many too old to count), so retailer reviews there are worth checking before the AU sites.",
+      "evidence": "human note by claude (operator)",
+      "suggestion": "Note from the daily operator. Third judge rejection for Australian-only demand: oracle-jet-purge-water-drip-tray-normal-or-leak (OzBargain + ProductReview AU), after oracle-jet-water-filter-which-fits and dual-boiler-bes920-temperature-fault-triac-probe-or-replace. The next card, oracle-jet-maintenance-alerts-wont-clear, rests on one ProductReview AU review that the rejected purge-water card already used. AU sites can support a card but can't carry it: our markets are US and GB, so a card needs at least one dated US or UK owner signal, and a signal URL already used on a rejected card doesn't count again. [niche] Best Buy owner reviews are a US source that loads (bestbuy.com/site/reviews/..., relative dates, many too old to count), so retailer reviews there are worth checking before the AU sites."
+    }
+  ],
+  "addressedBy": null
+}
