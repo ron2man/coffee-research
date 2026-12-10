@@ -1,0 +1,211 @@
+{
+  "tools": [
+    {
+      "id": "warranty-repeat-fault-next-step",
+      "title": "Same fault after a warranty repair: what to ask for, and who",
+      "questions": [
+        {
+          "key": "fault",
+          "text": "After the warranty repair, is the same fault back?",
+          "options": [
+            [
+              "back",
+              "Yes, and I've filmed it with the date showing"
+            ],
+            [
+              "unrecorded",
+              "Yes, but I haven't filmed it or found the repair paperwork"
+            ],
+            [
+              "maybe",
+              "Not sure: it might be cleaning, descaling or grind"
+            ],
+            [
+              "fixed",
+              "No, the repair fixed it; only the wait hurt"
+            ]
+          ]
+        },
+        {
+          "key": "repairs",
+          "text": "How many times has this fault been repaired under warranty?",
+          "options": [
+            [
+              "once",
+              "Once"
+            ],
+            [
+              "more",
+              "Twice or more"
+            ]
+          ]
+        },
+        {
+          "key": "law",
+          "text": "Where you bought it, who owes you a fix?",
+          "options": [
+            [
+              "maker",
+              "The maker only: its warranty says contact it, not the store"
+            ],
+            [
+              "seller",
+              "The shop too: the law gives the seller one repair, then a refund"
+            ],
+            [
+              "unsure",
+              "I'm not sure"
+            ]
+          ]
+        },
+        {
+          "key": "bought",
+          "text": "When did you buy the machine?",
+          "options": [
+            [
+              "d30",
+              "Less than 30 days ago"
+            ],
+            [
+              "m6",
+              "Between 30 days and 6 months ago"
+            ],
+            [
+              "later",
+              "More than 6 months ago"
+            ]
+          ]
+        },
+        {
+          "key": "cover",
+          "text": "How long is left on your warranty cover after the last repair?",
+          "options": [
+            [
+              "room",
+              "Weeks or months, with time to claim again"
+            ],
+            [
+              "short",
+              "It ends soon, or I don't know"
+            ]
+          ]
+        },
+        {
+          "key": "speed",
+          "text": "Do you need a working machine quickly?",
+          "options": [
+            [
+              "yes",
+              "Yes, I can't wait weeks for a refund"
+            ],
+            [
+              "no",
+              "No, I can wait to get it resolved properly"
+            ]
+          ]
+        }
+      ],
+      "results": {
+        "keep": {
+          "title": "Keep it and note when your cover ends",
+          "text": "If the repair fixed it and only the wait hurt, keep your machine. Write down the repair date, the case number and the date your cover ends: some warranties cover a repaired unit for the rest of the original period or 90 days, whichever is longer. If the fault returns before then, film it and claim again."
+        },
+        "maint-check": {
+          "title": "Rule out maintenance before you claim",
+          "text": "Some repeat symptoms come from cleaning, descale alerts or grind, not a defect. Run your manual's clean and descale steps and check your grind; the guide links the steps for each fault. If the fault is still there, film it and run this check again."
+        },
+        "record-first": {
+          "title": "Record the fault and find the paperwork first",
+          "text": "Film the fault happening with the date showing, and find the repair paperwork with the service date and case number. That is your proof it's the same fault. Then run this check again."
+        },
+        "reject-30": {
+          "title": "Take it back to the shop for a full refund",
+          "text": "If your law gives a 30-day right to reject, you're inside it: write to the shop that sold it and reject the machine for a full refund. Attach the video, dates and case numbers. Don't run a maker claim at the same time; some makers don't process duplicate claims."
+        },
+        "seller-refund": {
+          "title": "Ask the shop for a refund or a price reduction",
+          "text": "Write to the shop that sold it: the repair failed, so ask for a refund or a price reduction, with your video, dates and case numbers. Within 6 months no deduction for use applies. Whether the maker's repair counts as the shop's one repair isn't settled, so ask anyway. Don't claim with the maker at the same time."
+        },
+        "seller-late": {
+          "title": "Ask the shop, but expect a deduction for use",
+          "text": "Write to the shop that sold it and ask for a refund or price reduction, with your video, dates and case numbers. After 6 months the shop can deduct for use and you must show the fault was there from the start. Whether the maker's repair counts as the shop's one repair isn't settled. Don't claim with the maker at the same time."
+        },
+        "maker-ask": {
+          "title": "Ask the maker in writing for a replacement or refund",
+          "text": "Your maker picks the remedy, but some warranties list replacement and reimbursement of the price next to repair. Our advice: write to the maker, list the repair dates and case numbers, attach the video and ask for a replacement or reimbursement. Claim with the maker, not the store, unless your warranty page says otherwise."
+        },
+        "one-more": {
+          "title": "Accept one more repair or a refurbished unit",
+          "text": "Accepting one more repair or a refurbished unit is reasonable when you need coffee soon or your cover leaves time to claim again. Some warranties cover a repaired unit for the rest of the original period or 90 days, whichever is longer; a replacement may not extend it. Write down the date your cover ends and keep the video and case numbers."
+        },
+        "check-terms": {
+          "title": "Check your warranty page, then pick one route",
+          "text": "Read your warranty page. If it says to contact the maker, not the store, ask the maker in writing for a replacement or reimbursement. If your consumer law makes the seller fix it, write to the shop instead. Run one claim at a time, and keep the video, dates and case numbers."
+        }
+      },
+      "rules": [
+        {
+          "when": {
+            "fault": "fixed"
+          },
+          "result": "keep"
+        },
+        {
+          "when": {
+            "fault": "maybe"
+          },
+          "result": "maint-check"
+        },
+        {
+          "when": {
+            "fault": "unrecorded"
+          },
+          "result": "record-first"
+        },
+        {
+          "when": {
+            "law": "seller",
+            "bought": "d30"
+          },
+          "result": "reject-30"
+        },
+        {
+          "when": {
+            "speed": "yes"
+          },
+          "result": "one-more"
+        },
+        {
+          "when": {
+            "law": "seller",
+            "bought": "m6"
+          },
+          "result": "seller-refund"
+        },
+        {
+          "when": {
+            "law": "seller",
+            "bought": "later"
+          },
+          "result": "seller-late"
+        },
+        {
+          "when": {
+            "law": "maker",
+            "repairs": "once",
+            "cover": "room"
+          },
+          "result": "one-more"
+        },
+        {
+          "when": {
+            "law": "maker"
+          },
+          "result": "maker-ask"
+        }
+      ],
+      "default": "check-terms"
+    }
+  ],
+  "skipped": []
+}

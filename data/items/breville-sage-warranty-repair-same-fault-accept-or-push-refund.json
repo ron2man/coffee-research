@@ -7,12 +7,13 @@
   "attempts": 0,
   "revisions": 0,
   "createdAt": "2026-12-10T18:11:16.964Z",
-  "updatedAt": "2026-12-10T20:13:32.845Z",
+  "updatedAt": "2026-12-10T20:15:04.632Z",
   "artifacts": {
     "idea": "data/ideas/breville-sage-warranty-repair-same-fault-accept-or-push-refund.json",
     "idea-judge": "data/idea-scores/breville-sage-warranty-repair-same-fault-accept-or-push-refund.json",
     "research": "data/research/breville-sage-warranty-repair-same-fault-accept-or-push-refund.json",
-    "angle": "data/briefs/breville-sage-warranty-repair-same-fault-accept-or-push-refund.json"
+    "angle": "data/briefs/breville-sage-warranty-repair-same-fault-accept-or-push-refund.json",
+    "toolsmith": "data/tools/breville-sage-warranty-repair-same-fault-accept-or-push-refund.json"
   },
   "history": [
     {
