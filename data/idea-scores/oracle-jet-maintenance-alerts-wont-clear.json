@@ -1,0 +1,28 @@
+{
+  "scores": {
+    "demandEvidence": {
+      "score": 2,
+      "reason": "One verified signal: the Steve H. review on productreview.com.au (about 2026-08, shown as 4 months ago) does say the clean, filter and descale notifications kept returning and only a factory reset stopped them, but it is AU, outside the US/GB markets, and no second venue was found or collected (collectedEvidence.found is empty)."
+    },
+    "competitorGap": {
+      "score": 3,
+      "reason": "My search on this question surfaced Breville's own Oracle Jet descale tutorial (breville.com/inspiration/en-au/.../the-oracle-jet/cleaning-guides/how-to-perform-a-descale, from the search snippet only) and no page answering the won't-clear case, so there may be a gap, but I didn't confirm it by opening a page."
+    },
+    "valueAddWithoutExperience": {
+      "score": 3,
+      "reason": "A prompt-by-prompt table built from the manual could help, but the reviewer was told by Breville that these notifications can't be changed in Settings or by a software update, so the guide may only be able to say run the cycle, with a reset as the last step."
+    },
+    "evidenceFeasibility": {
+      "score": 3,
+      "reason": "Capped at 3: I didn't open the Oracle Jet manual, and the claim that water hardness or filter settings drive the prompts is unconfirmed; Breville's Jet descale tutorial exists only as a search result, and those URLs often 404."
+    },
+    "commercialFit": {
+      "score": 3,
+      "reason": "The honest answer is mostly keep the machine and run the cycle; filters, tablets and descaler are small consumables, not a real buying decision."
+    },
+    "overlap": {
+      "score": 4,
+      "reason": "No published post covers Oracle Jet maintenance prompts; the card's related items oracle-jet-water-filter-which-fits and oracle-jet-purge-water-drip-tray-normal-or-leak have no status in the input and cover different problems."
+    }
+  }
+}
