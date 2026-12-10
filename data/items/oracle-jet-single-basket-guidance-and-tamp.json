@@ -3,11 +3,11 @@
   "id": "oracle-jet-single-basket-guidance-and-tamp",
   "type": "new-post",
   "niche": "coffee",
-  "status": "passed",
+  "status": "published",
   "attempts": 0,
   "revisions": 0,
   "createdAt": "2026-12-08T22:08:32.518Z",
-  "updatedAt": "2026-12-09T14:05:59.615Z",
+  "updatedAt": "2026-12-10T15:05:47.834Z",
   "artifacts": {
     "idea": "data/ideas/oracle-jet-single-basket-guidance-and-tamp.json",
     "idea-judge": "data/idea-scores/oracle-jet-single-basket-guidance-and-tamp.json",
@@ -60,6 +60,13 @@
       "to": "passed",
       "by": "post-judge",
       "reason": "I searched the primary query \"oracle jet single basket guidance keeps saying coarser\" and opened three competitor pages: Breville US \"how to adjust grind size\" (BES985), Breville US \"balancing your extraction\", and Breville's Oracle Jet \"ideal coffee extraction\" tutorial page. Most of the other results were regional copies of the same Breville pages or unrelated Oracle software docs. A home-barista.com thread was skipped (it returns 403 to the fetcher). None of the three pages mentions the single basket, Barista Guidance, dose, the tamping fan or shot size. The draft answers the reader's real question (\"do I need to tell the machine?\"), connects the shot target to the basket, gives a four-step test that needs no purchase, and ends with a free fallback: refit the 2 Cup basket. Link count: 0 inline links and 0 {{guide:}} links in the body. The 7 source URLs are all inside the \"How this guide was put together\" section, which is within budget. automatedChecks.blocking is empty. Market neutrality is fine. Products use {{product:}}, {{short:}} and {{brand:}} tokens (the {{brand:}} token is supported in site/lib/templates.mjs). The manual-edition difference is phrased as \"One edition of the manual\", and Breville/Sage only appear in the sources list. No temperatures appear. offerIds is empty, which is correct: the only touchpoint is the owned machine (dont-buy), and the post recommends buying nothing. The ending stands alone and depends on no unpublished guide; the tool it embeds, oracle-jet-single-basket-troubleshooter, exists."
+    },
+    {
+      "at": "2026-12-10T15:05:47.834Z",
+      "from": "passed",
+      "to": "published",
+      "by": "scheduler",
+      "reason": "content/published/oracle-jet-single-basket-dial-in.md is on main"
     }
   ]
 }
