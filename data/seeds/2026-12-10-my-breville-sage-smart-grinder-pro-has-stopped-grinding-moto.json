@@ -4,8 +4,8 @@
   "note": "Operator 2026-12-10. The judge called the earlier card smart-grinder-pro-stopped-grinding-repair-or-replace its closest miss (19/30) and asked for owner signals from another venue, such as iFixit or retailer Q&A. Two places to check that the earlier card did not use: Best Buy owner reviews of the BCG820 (a US site; the review pages load, for example https://www.bestbuy.com/site/reviews/breville-smart-grinder-pro-12-cup-coffee-grinder-stainless-steel/6216364?page=27, where one owner reports loud clicking and no grinding after the third use, about 1 year ago, and many reviews are too old to count), and iFixit question 955449 (2026-05-16, a Sage Smart Grinder Pro owner in Germany whose motor slowed and stopped). These are leads, not proof: open them, check the dates, and look for more. The judge also said iFixit's wiki already covers the impeller and drive gear, so the new card needs a clearer repair-or-replace decision. Same evidence bar as any card.",
   "by": "claude (operator)",
   "at": "2026-12-10T05:34:59.949Z",
-  "status": "open",
-  "considered": 2,
+  "status": "no-demand",
+  "considered": 3,
   "itemIds": [],
   "attempts": [
     {
@@ -17,6 +17,11 @@
       "at": "2026-12-10T14:13:36.761Z",
       "cards": [],
       "why": "No card this run: only one new counting signal, and the earlier rejected card (smart-grinder-pro-stopped-grinding-repair-or-replace) needs at least two. Counts: iFixit Answers 955449 (2026-05-16, opened and read). A Sage Smart Grinder Pro owner in Germany says the motor slowed and then stopped. The display counts down but the motor is silent, with no burnt smell. In their own answer they report that old, stuck grease in the gearbox was the cause and that a two-hour strip-down and clean fixed it. Best Buy BCG820 reviews (page=27, page=1, and 1-star sorted by newest) timed out three times, so the lead is unchecked and should be retried. Opened but too old (before 2024-12-10): OzBargain nodes 818191 (2023-12-04, a stripped gear; Breville referred the owner to a third party asking $100 to assess, with no gear available) and 786465 (2023-07-09, one motor failed). Also too old: CoffeeSnobs threads 37345 (pages 9 and 21, 2015-2021), 931956/931939 (2022, motor gear stalling) and 904282 (2022, impeller). Opened but not counting: a CoffeeSnobs Fiorenzato review (2025-01-26) only says the poster's Smart Grinder Pro died after about seven years and was replaced, with no question or symptoms. The coffeeblog.co.uk 9-year review has one reader comment describing a stop after cleaning, but it has no date; the review itself calls the drive gear the weak, under-£10 part, which is useful for a future competitor gap. Not reached: Amazon replacement-gear listing (503), Reddit (not fetchable; a June 2026 thread appeared in search but wasn't in demandSignals), Home-Barista (403), Coffee Forums UK (skipped). Mumsnet and Singletrack searches found nothing recent. A card becomes viable if one dated Best Buy or other retailer review from after 2024-12-10 describes the stop, ideally with a repair-or-replace question."
+    },
+    {
+      "at": "2026-12-10T18:11:16.961Z",
+      "cards": [],
+      "why": "No card. iFixit 955449 (2026-05-16) is a Sage Smart Grinder Pro whose motor slowed and stopped. The fix in the answer was hardened gearbox grease. But the poster appears to be in Germany, so it can't carry the card. The Best Buy BCG820 review page 27 timed out. The earlier card was rejected for lack of a US or UK venue, and this run didn't find one."
     }
   ]
 }

@@ -1,0 +1,49 @@
+{
+  "id": "breville-sage-warranty-repair-same-fault-accept-or-push-refund",
+  "seedId": "2026-12-10-my-breville-sage-espresso-machine-came-back-from-a-warranty-",
+  "question": "My Breville (Sage) espresso machine came back from a warranty repair with the same fault, and they're offering another repair or a refurbished unit. Do I accept, or push for a replacement or refund, and do I ask Breville/Sage or the shop I bought it from?",
+  "audience": "US owners of a Breville Barista Express, Pro, Touch or Impress, and UK owners of the same machines sold as Sage (including the Bambino Plus). The machine is still under warranty, has already been repaired once or twice, and the same fault (leak, grinder, steam, cold water) has come back.",
+  "market": "US",
+  "language": "en",
+  "pain": "The machine has failed again after one or more warranty repairs, they're without coffee for weeks each time, and the only offer is another mail-in repair, a refurbished unit or a small discount.",
+  "decision": "Accept another repair or refurbished unit, or escalate to a replacement or refund, and through which route: the manufacturer's warranty in the US, or the retailer under the Consumer Rights Act in the UK, where a failed repair opens the right to a refund. Faults differ; the card is about the decision, not the fault.",
+  "contentType": "buying-decision",
+  "demand": {
+    "kind": "qualitative",
+    "signals": [
+      {
+        "url": "https://www.bbb.org/us/ca/torrance/profile/commercial-manufacturers/breville-usa-1216-100012605/complaints?page=4",
+        "date": "2026-09-08",
+        "note": "US BBB complaint: the Barista Touch owner has an internal leak, paid a $179.28 estimate, and got the machine back still leaking. It came back worse after a second trip. They ask for a replacement or credit. Support only, same page: a 2026-08-11 complaint where the steamer failed again within two weeks of a repair and Breville offered $61 off a new machine."
+      },
+      {
+        "url": "https://www.bbb.org/us/ca/torrance/profile/commercial-manufacturers/breville-usa-1216-100012605/complaints?page=2",
+        "date": "2026-10-07",
+        "note": "US BBB complaint: the Barista Express owner has a leak that trips the GFCI. The first repair replaced seals and a solenoid kit, and the leak was back in 8 days. A second free repair replaced a safety valve, and the leak was back in 9 days. They no longer accept a third repair. Support only, same page: a 2026-10-06 Barista Express Impress whose grinder problem came back after a repair."
+      },
+      {
+        "url": "https://www.bbb.org/us/ca/torrance/profile/commercial-manufacturers/breville-usa-1216-100012605/complaints?page=1",
+        "date": "2026-11-03",
+        "note": "US BBB complaint (product named only as a machine with a milk frother): the first repair came back with the same issue, and the second came back with a misadjusted grinder and a too-tight portafilter. They were then told it was out of warranty and offered a paid estimate."
+      },
+      {
+        "url": "https://www.trustpilot.com/review/www.sageappliances.com?page=7",
+        "date": "2026-11-09",
+        "note": "UK Trustpilot review (Piotr, United Kingdom): the Sage Barista Pro grinder fault keeps returning despite repairs and a grinder replacement. A replacement machine was offered and then withdrawn."
+      },
+      {
+        "url": "https://www.trustpilot.com/review/www.sageappliances.com?page=4",
+        "date": "2026-11-25",
+        "note": "UK (GB) Trustpilot review: the Sage Bambino Plus gives cold water intermittently. A temporary fix lasted about a week, and the fault kept coming back over about two months. The owner says a replacement was refused within the two-year warranty and Sage insisted on an engineer visit. Sage replied that someone would follow up."
+      }
+    ]
+  },
+  "competitorGap": "I opened Which?'s Consumer Rights Act page. It explains that after one failed repair or replacement the buyer can claim a refund or price reduction, and that claims go to the retailer. It doesn't mention manufacturer warranties, how that interacts with Sage's own two-year warranty, or US owners, where no equivalent statute applies and the Breville warranty terms decide. I didn't open Breville's US warranty page or Sage's UK warranty page in this run. The research step needs both. None of the owner complaints I read shows the owner knew which party to ask or what to ask for.",
+  "valueAdd": "A decision rule by market and by how many times the machine has failed. UK: after a failed repair, go to the retailer under the Consumer Rights Act for a refund or price reduction, and use the timeline (30 days, 6 months, after). US: escalation steps under Breville's warranty, and what to ask for in writing. Plus when accepting a refurbished unit is reasonable, and what to record (dates, case numbers, video) before sending the machine back. Keeping the repaired machine is a valid outcome when the fault was fixed and only the delay hurt.",
+  "commercialPath": [],
+  "overlapsWith": [
+    "ageing-oracle-touch-repair-quote-or-replace",
+    "bambino-plus-ageing-steam-failing-repair-or-replace",
+    "barista-pro-stops-after-seconds-three-beeps"
+  ]
+}

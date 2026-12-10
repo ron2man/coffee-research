@@ -5,6 +5,13 @@
   "by": "claude (operator)",
   "at": "2026-12-10T17:07:44.578Z",
   "status": "open",
-  "considered": 0,
-  "itemIds": []
+  "considered": 1,
+  "itemIds": [],
+  "attempts": [
+    {
+      "at": "2026-12-10T18:11:16.962Z",
+      "cards": [],
+      "why": "No card. Best Buy Q&A page 2 loaded: a Bambino Plus owner, 3 weeks in, says the portafilter is so hard to attach and remove that it takes brute force and holding the machine (about 2 months ago, so around 2026-10). That is one US signal. The Feefo/Currys UK page returned 403, and the Best Buy Bambino review page timed out, so no second signal. Retry those two pages next run."
+    }
+  ]
 }
