@@ -1,0 +1,8 @@
+{
+  "drawing": {
+    "id": "repair-tag-repeat-leak",
+    "alt": "Line drawing of an espresso machine with a repair tag tied on. A leak drip under the group head and a looping return arrow are in red.",
+    "caption": "A repair tag and the same leak again: once the fault comes back, ask in writing for a replacement or refund.",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 180\" width=\"240\" height=\"180\" fill=\"none\" stroke=\"#111\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n<rect x=\"28\" y=\"22\" width=\"124\" height=\"140\" rx=\"8\"/>\n<path d=\"M58 52h56v12a8 8 0 0 1-8 8h-40a8 8 0 0 1-8-8z\"/>\n<path d=\"M110 62l28 4\" stroke-width=\"9\"/>\n<rect x=\"44\" y=\"136\" width=\"92\" height=\"14\" rx=\"3\"/>\n<path d=\"M86 92c-5 8-7 12-7 15a7 7 0 0 0 14 0c0-3-2-7-7-15z\" stroke=\"#d92b22\"/>\n<path d=\"M152 36c14 0 40 8 52 22\"/>\n<path d=\"M166 50h40l12 14-12 14h-40z\"/>\n<circle cx=\"206\" cy=\"64\" r=\"3\"/>\n<path d=\"M174 60h20M174 68h14\"/>\n<path d=\"M209 140a22 22 0 1 0-34 0M175 128v12h-12\" stroke=\"#d92b22\"/>\n</svg>"
+  }
+}
