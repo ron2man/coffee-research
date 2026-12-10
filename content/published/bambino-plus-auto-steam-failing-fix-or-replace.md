@@ -30,6 +30,8 @@ So "it flashes and clunks out halfway" is, by the manufacturer's own account, wh
 
 Try auto-steam again after each step.
 
+{{figure steam-checks}}
+
 1. **Water and heat.** Fill the tank, push it in until it locks, and let the machine reach temperature. The manual lists an empty or unlocked tank, and a machine that hasn't reached operating temperature, as causes of no steam.
 2. **Purge.** With the wand lowered, hold STEAM for 5 seconds. The manual disagrees with itself here: the troubleshooting table says 3 seconds and the purging section says 5. Either starts a purge. From now on, always put the wand back down after milk so it can purge itself. The manual warns that skipping this can block the wand.
 3. **Clear the tip.** If the lights still flash, unscrew the steam tip with the cleaning tool stored at the back of the machine, under the water tank. Clear the holes with the tool, rinse the tip, screw it back on and purge again.

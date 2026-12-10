@@ -48,6 +48,8 @@ Put a clean, dry, empty basket in your stock portafilter, then wipe the basket r
 
 That means the puck sits too close to the screen. The screen maker says it plainly: Pesado's Oracle guide says its HD screen is thicker than stock and "sits slightly lower into the available space above the puck". Work through these in order.
 
+{{figure headroom-above-puck}}
+
 **1. The dose.** Both machines grind, dose and tamp into a 58mm portafilter that the manufacturer says holds a 22g dose. Pesado says to keep the dose right for the basket. The manufacturer's support article says the grounds in an overdosed basket expand and press against the shower screen. Don't dose above what your basket is made for.
 
 **2. The puck.** After tamping, look for a mark pressed into the puck by the screen. That's Pesado's check, and a mark means there isn't enough room.

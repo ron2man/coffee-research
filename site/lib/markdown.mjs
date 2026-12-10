@@ -1,6 +1,6 @@
 // Small, strict Markdown renderer for posts. Everything is escaped; only known syntax becomes HTML.
 // Supports: ## / ### headings, paragraphs, - and 1. lists, > quotes, | tables |, **bold**, *italic*,
-// `code`, [links](https://…) and [links](/site/path/), and component markers on their own line: {{tool <id>}}, {{pricebox}}.
+// `code`, [links](https://…) and [links](/site/path/), and component markers on their own line: {{tool <id>}}, {{figure <id>}}, {{pricebox}}.
 export function escape(value) {
   return String(value).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]);
 }
@@ -34,7 +34,7 @@ export function parseMarkdown(markdown) {
   for (const raw of markdown.trim().split(/\r?\n\s*\r?\n/)) {
     const block = raw.trim();
     if (!block) continue;
-    const component = block.match(/^\{\{\s*(tool|pricebox)(?:\s+([a-z0-9-]+))?\s*\}\}$/);
+    const component = block.match(/^\{\{\s*(tool|pricebox|figure)(?:\s+([a-z0-9-]+))?\s*\}\}$/);
     if (component) {
       blocks.push({ type: 'component', name: component[1], arg: component[2] ?? null });
       continue;

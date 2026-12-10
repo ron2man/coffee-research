@@ -49,13 +49,15 @@ Once the target matches the basket and the single flows steadily, keep guidance 
 
 The manual gives one fix you can do yourself for the fan. If the portafilter overfills or the grinder keeps running, the manual's cause is a tamping fan that was removed for cleaning and not put back properly. Check that it's assembled, in position and mounted on the drive shaft. To stop the grinder mid-dose, rotate the portafilter to the left.
 
+{{figure tamping-fan-seated}}
+
 The manual says nothing about a wavy or uneven tamp surface, and I found no source that says whether waves in a small-basket puck matter. Don't try to change the tamp depth yourself. The manual gives no home procedure and tells you to contact customer service for instructions.
 
 ## When I'd choose differently
 
 If you want a small drink every day and the single still misbehaves with the right target and a seated fan, contact {{brand:breville-oracle-jet}} support and ask about tamp height. That's the route the manual gives, and it's worth it if you'd use the small basket every morning.
 
-If you put in a basket that didn't come with the machine, this guide doesn't apply. Put a stock basket back in first.
+If you put in a basket that didn't come with the machine, this guide doesn't apply. Put a stock basket back in first. If the trouble started with a new shower screen, {{guide:oracle-aftermarket-shower-screen-portafilter-fit|check that it fits your Oracle}}.
 
 If the double has started misbehaving too, don't blame the small basket. Go through the fan check and the manual's two flow rules with the 2 Cup basket in.
 

@@ -2,6 +2,7 @@
 // The Astro pages in src/ wrap these; the page shell (head, nav, footer) is src/layouts/Base.astro.
 import { escape, inline, parseMarkdown } from './markdown.mjs';
 import { formatPrice, offersFor } from './offers.mjs';
+import { figurePath } from './figures.mjs';
 import { localizeFinder } from './finder.mjs';
 import { ILLUSTRATION_SIZE, illustrationFile, illustrationPath } from './illustrations.mjs';
 import { productName as engineProductName, resolveTokens as engineResolveTokens } from '../../engine/state/tokens.mjs';
@@ -202,6 +203,14 @@ const FULL_HONESTY = 'We haven’t tested these products ourselves. This guide i
 // The collapsed sources section; the PriceBox goes right before it.
 const SOURCES_OPEN = '<details class="sources" id="how-made">';
 
+/** A numbered diagram with its key. */
+export function diagram(id, figure) {
+  if (!figure) throw new Error(`Unknown figure ${id}: add it to site/figures.json`);
+  return `<figure class="diagram"><div class="diagram-tile"><img src="${assetUrl(figurePath(id))}" alt="${escape(figure.alt)}" width="${figure.width}" height="${figure.height}" loading="lazy"></div>
+<ol class="diagram-key">${figure.key.map((text) => `<li>${inline(text)}</li>`).join('')}</ol>
+<figcaption>Illustration. ${escape(figure.caption)}</figcaption></figure>`;
+}
+
 /** Render a post body: lead paragraph, components, and a collapsed sources section. */
 export function postBody({ post, site, market, offers, now }) {
   const { blocks, headings } = parseMarkdown(post.body);
@@ -219,6 +228,7 @@ export function postBody({ post, site, market, offers, now }) {
     }
     if (block.type === 'component') {
       if (block.name === 'tool') html += picker(toolFor(site.tools.get(block.arg), { site, market }));
+      if (block.name === 'figure') html += diagram(block.arg, site.figures?.[block.arg]);
       if (block.name === 'pricebox') {
         html += priceBox({ site, market, productIds: block.arg ? [block.arg] : post.offerIds ?? [], offers, now });
         priceBoxShown = true;

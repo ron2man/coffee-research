@@ -33,6 +33,8 @@ Fill the tank above MIN and push it down until it locks. Then:
 
 Each test adds one part to the water's path, so the first one that fails points to the cause.
 
+{{figure four-flow-tests}}
+
 {{tool bambino-no-flow-troubleshooter}}
 
 ## What your results mean
@@ -48,9 +50,11 @@ Each test adds one part to the water's path, so the first one that fails points 
 **The empty basket flows, but coffee only drips.** The machine is fine. The coffee is choking it. Go in this order:
 
 - **Did you hold the button?** Holding 1 CUP or 2 CUP for more than a second runs the pump at pre-infusion pressure for as long as you hold it. The shot only starts when you let go. So a long hold with a few drips isn't a failed shot. The shot hadn't started yet.
-- **Time the flow.** The manual's guide is that espresso starts to flow after 8 to 12 seconds. Drips with no real flow by 12 seconds means the grind is too fine. A grind that looks like powder and feels like flour stops water even under pressure.
+- **Time the flow.** The manual's guide is that espresso starts to flow after 8 to 12 seconds. Drips with no real flow by 12 seconds means the grind is too fine. A grind that looks like powder and feels like flour stops water even under pressure. If it does flow but starts late, {{guide:bambino-shot-start-time-normal-grind-or-reprogram|check what counts as a normal start}}.
 - **Then change one thing at a time.** Grind slightly coarser. Keep the double basket within 16 to 19 g (the single takes 8 to 11 g). Check your tamp, because the two machines' manuals give different targets: about 15–20 kg (30–40 lb) on the {{product:sage-bambino}}, and a lighter 10–15 kg (22–33 lb) on the {{product:bambino-plus}}.
-- **Match the basket to the coffee.** The single-wall basket is for freshly ground beans. The dual-wall basket is for pre-ground coffee, and the {{product:bambino-plus}} manual also puts beans more than 30 days from roast in the dual-wall basket.
+- **Match the basket to the coffee.** The single-wall basket is for freshly ground beans. The dual-wall basket is for pre-ground coffee, and the {{product:bambino-plus}} manual also puts beans more than 30 days from roast in the dual-wall basket. Not sure which one you have? {{guide:bambino-leave-pressurized-basket-for-your-grinder|Start with the basket check}}.
+
+**Everything flows, and only the milk side fails.** On the {{product:bambino-plus}} that's a different problem, so go to {{guide:bambino-plus-auto-steam-failing-fix-or-replace|the auto-steam guide}}.
 
 Most readers stop here, with a coarser grind, a lighter tamp, a cleared basket or a wiped screen, and nothing to buy.
 

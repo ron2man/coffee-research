@@ -220,6 +220,13 @@ figcaption, .photo-credit { margin-top: .5rem; font-size: 13px; color: var(--mut
 .prose p { margin: 1rem 0; }
 .prose ul, .prose ol { padding-left: 1.3rem; } .prose li { margin: .35rem 0; }
 .prose strong { font-weight: 700; }
+/* Numbered diagram inside a guide ({{figure id}}): drawing, then what each number is */
+.diagram { margin: 2rem 0; }
+.diagram-tile { display: flex; justify-content: center; padding: 1.25rem; background: var(--paper); }
+.diagram-tile img { display: block; width: 100%; max-width: 30rem; height: auto; }
+.prose .diagram-key { list-style: none; counter-reset: part; margin: .9rem 0 0; padding: 0; font-size: 16px; }
+.prose .diagram-key li { counter-increment: part; position: relative; margin: .5rem 0; padding-left: 2.2rem; }
+.diagram-key li::before { content: counter(part); position: absolute; left: 0; top: .05rem; width: 1.5rem; height: 1.5rem; border-radius: 50%; background: var(--fg); color: var(--bg); font: 700 14px/1.5rem var(--sans); text-align: center; }
 .prose blockquote { margin: 2rem 0; padding: 0; font: 700 1.5rem/1.3 var(--sans); letter-spacing: -.015em; }
 .prose code { font-size: .9em; background: var(--surface); padding: .1em .35em; }
 .table-scroll { overflow-x: auto; margin: 1.75rem 0; }

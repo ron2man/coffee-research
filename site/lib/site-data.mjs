@@ -3,6 +3,7 @@
 //   preview     drafts, the quality reference and archived drafts (badged), mock offers and photos, noindex
 //   production  content/published only, real data/offers, disclosure from niche.json or the footer placeholder
 import { finderProblems, guideTags, loadFinder } from './finder.mjs';
+import { loadFigures } from './figures.mjs';
 import { guideIllustration, illustrationFile, illustrationProblems, loadIllustrations } from './illustrations.mjs';
 import { existsSync, readFileSync } from 'node:fs';
 import { join, resolve } from 'node:path';
@@ -81,7 +82,7 @@ export function loadSiteData({ root = repoRoot, mode = siteMode(), now = Date.no
 
   const categories = categoryCounts(niche.categories ?? [], posts);
   const site = {
-    name: niche.name, markets, cards, tools: loadTools(root), disclosure, categories, finder,
+    name: niche.name, markets, cards, tools: loadTools(root), figures: loadFigures(siteDir), disclosure, categories, finder,
     allCategories: niche.categories ?? [], mock: preview ? loadMock() : null, pages: new Set(),
     guideAliases: guideAliases(root),
     illustrationFile: (id) => illustrationFile(id, { siteDir, root }),

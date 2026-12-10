@@ -60,6 +60,8 @@ Check these before paying for a repair. The manufacturer's troubleshooting table
 - no steam
 - on the Express, coffee that isn't hot enough
 
+A {{product:barista-pro}} that runs for a few seconds, beeps and stops needs more than a descale. {{guide:barista-pro-stops-after-seconds-three-beeps|That fault has its own guide}}.
+
 The manufacturer also says scale cuts brewing flow, temperature, the machine's power and the taste of the espresso. For *weak* steam (rather than none at all), the only evidence that descaling helps is owner reports. Try it first, but don't expect it to be a guaranteed fix.
 
 On the Express, **espresso running out around the edge of the portafilter, or water leaking**, points to a worn shower-screen seal. The manual says the seal will need replacing over time. Unplug the machine, remove the tank and drip tray, loosen the screen screw with the Allen key that came with the machine, and pull the old seal out. Fit the new seal flat side first and don't overtighten the screw. The Pro booklets have no seal procedure and don't list the seal as a cause of leaks, so on a Pro, contact support before you buy parts.

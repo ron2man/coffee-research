@@ -1,0 +1,56 @@
+{
+  "$comment": "Numbered diagrams inside guides: {{figure <id>}} on its own line in a post. The SVG is site/public/assets/figures/<id>.svg (numbers only, no words, brands or product looks); `key` explains the numbers in order and is real text on the page. Every part and instruction comes from the manual or source the guide already cites. Simplified drawings, labelled as illustrations. Checked by site/tests/figures.test.mjs.",
+  "figures": {
+    "upper-burr-parts": {
+      "alt": "Line drawing of a built-in coffee grinder taken apart from top to bottom: the bean hopper, the upper burr with its wire handle, and the lower burr inside the machine. A close-up of the upper burr's ring from above shows the small handle opening in red with a number mark under it.",
+      "key": [
+        "**Hopper.** Empty it, then lift it off.",
+        "**Upper burr and wire handle.** Turn the burr to unlock it, lift it out by the handle, then unclip the handle from both sides.",
+        "**Handle opening.** The number that lines up with it is your setting. Move it one number toward FINE.",
+        "**Lower burr.** It stays in the machine."
+      ],
+      "caption": "Simplified from the manual's pictures. The close-up shows the ring from above."
+    },
+    "steam-checks": {
+      "alt": "Line drawing of an espresso machine from the side with five numbered spots: the water tank, a cleaning tool in red under the tank, the steam tip enlarged with its holes in red, the milk jug, and a sensor in red under the jug.",
+      "key": [
+        "**Water tank.** Full and pushed in until it locks.",
+        "**Cleaning tool.** Stored at the back, under the tank.",
+        "**Steam tip.** Unscrew it and clear the holes.",
+        "**Milk jug.** Filled between MIN and MAX, so the milk covers the tip.",
+        "**Temperature sensor.** On the drip tray, under the jug."
+      ],
+      "caption": "Where the free fixes are, seen from the side. Simplified from the manual's pictures."
+    },
+    "headroom-above-puck": {
+      "alt": "Two line drawings of a filter basket cut in half under a shower screen. On the left a thin screen leaves a gap above the coffee, marked with a red arrow. On the right a thicker screen, in red, touches the coffee.",
+      "key": [
+        "**Stock shower screen.**",
+        "**The space above the puck.**",
+        "**The puck,** after tamping.",
+        "**A thicker screen.** It sits lower, so the same puck can touch it."
+      ],
+      "caption": "Why an empty basket locks and a full one doesn't. The gap is exaggerated."
+    },
+    "four-flow-tests": {
+      "alt": "Four line drawings of the same machine, one per test, with the part each test adds in red: water from the empty group head, hot water from the wand, an empty basket, and a basket with coffee in it.",
+      "key": [
+        "**Empty group head.** Water with nothing in its way.",
+        "**Hot water through the wand.** A second outlet to compare.",
+        "**Empty basket.** Adds the basket's holes.",
+        "**A normal shot.** Adds the coffee."
+      ],
+      "caption": "Red marks what each test adds. The first one that fails points to the cause."
+    },
+    "tamping-fan-seated": {
+      "alt": "Two line drawings of a grind outlet. On the left the tamping fan hangs below the outlet, with the small removal magnet under it. On the right the fan, in red, sits up against the outlet, with a red arrow pointing up.",
+      "key": [
+        "**Grind outlet.**",
+        "**Tamping fan, taken out.** The hub faces up and the blades face down.",
+        "**Removal magnet.** It's on the handle of the grind outlet brush and pulls the fan down.",
+        "**Fan back in place.** Push it up by hand until it sits on the drive shaft."
+      ],
+      "caption": "Simplified from the manual's pictures."
+    }
+  }
+}
