@@ -3,18 +3,19 @@
   "id": "breville-sage-warranty-repair-same-fault-accept-or-push-refund",
   "type": "new-post",
   "niche": "coffee",
-  "status": "drafted",
+  "status": "passed",
   "attempts": 0,
   "revisions": 0,
   "createdAt": "2026-12-10T18:11:16.964Z",
-  "updatedAt": "2026-12-10T20:16:55.068Z",
+  "updatedAt": "2026-12-10T20:18:31.507Z",
   "artifacts": {
     "idea": "data/ideas/breville-sage-warranty-repair-same-fault-accept-or-push-refund.json",
     "idea-judge": "data/idea-scores/breville-sage-warranty-repair-same-fault-accept-or-push-refund.json",
     "research": "data/research/breville-sage-warranty-repair-same-fault-accept-or-push-refund.json",
     "angle": "data/briefs/breville-sage-warranty-repair-same-fault-accept-or-push-refund.json",
     "toolsmith": "data/tools/breville-sage-warranty-repair-same-fault-accept-or-push-refund.json",
-    "writer": "content/drafts/breville-sage-warranty-repair-same-fault-accept-or-push-refund.json"
+    "writer": "content/drafts/breville-sage-warranty-repair-same-fault-accept-or-push-refund.json",
+    "post-judge": "data/reviews/breville-sage-warranty-repair-same-fault-accept-or-push-refund.json"
   },
   "history": [
     {
@@ -51,6 +52,13 @@
       "to": "drafted",
       "by": "writer",
       "reason": "Cards opened: knowledge/machines/breville-oracle.md (holds all eight brief claims; all eight are `supported`). I also checked that knowledge/machines/barista-express.md, barista-pro.md and bambino-plus.md exist, because those machines are named once in the opening as tokens. No facts about them are stated. Market handling: the same body runs in every market, so the per-market split is written by what the reader can see on their own warranty page. One edition says \"DO NOT RETURN PRODUCT TO THE STORE\"; the other says service is \"provided exclusively by\" the manufacturer. The Consumer Rights Act 2015 is named as the law, and no country names are used. Sources are named only in the last section. Deviations from the brief: (1) mustInclude says a refurbished replacement is allowed under both brands' terms. The card supports that only for the \"do not return to the store\" edition; for the guarantee-page edition the card notes the page doesn't say. So the body says the second page doesn't say, and nothing more. Please research whether the guarantee page allows refurbished replacements. (2) \"If you bought direct from the manufacturer, it is also the retailer\" comes only from a card note, not a claim statement. I wrote it as plain reasoning (\"if it sold you the machine, it is the seller\") with no claim ID. (3) After 6 months the claim statement supports only that the no-deduction rule is limited to the first 6 months and that the buyer must prove the fault was there at the start. So the body doesn't promise a specific fair-use deduction. The disputed refund-wording claim is not used. Lemon-law and state-law rights are stated as not researched. offerIds is empty because the answer is to buy nothing. The barista-express touchpoint is dont-buy. Suggested follow-ups: a shared brand-policy card for warranty claims, and research for other markets."
+    },
+    {
+      "at": "2026-12-10T20:18:31.507Z",
+      "from": "drafted",
+      "to": "passed",
+      "by": "post-judge",
+      "reason": "I searched \"espresso machine same fault after warranty repair refund or replacement\" and opened 3 competitor pages: a Mumsnet thread, Nespresso's France warranty FAQ and an Irish Times consumer column. I skipped the home-barista.com results (they return 403 to the fetcher) and the Which? coffee-machine brand rankings, which cover a different problem. An MSE thread also returned 403, so I dropped it. None of the three pages tells an owner who to claim from after a failed warranty repair or what to ask for. The draft does, with a clear rule: \"the second time the same fault appears, stop accepting a repair by default\". It also gives a CRA timeline, an honest gap note and a keep-it path.\n\nLinks: 0 inline links before the sources section and 4 guide links. All 4 point to published guides (barista-express-pro-clean-descale-routine, barista-pro-stops-after-seconds-three-beeps, bambino-little-or-no-water-through-coffee, ageing-oracle-touch-repair-or-replace). That is within budget. The embedded tool warranty-repeat-fault-next-step exists.\n\nMarket neutrality: the draft keys each branch off the wording on the reader's own warranty page instead of naming markets. It uses {{brand:breville-oracle}}, a valid template token. The legal names (Magnuson-Moss/FTC, California, Consumer Rights Act 2015) are real per-variant differences and are scoped to their branch. The title reads well in both markets.\n\nOffers: offerIds is empty because the post says to buy nothing, which is consistent with its advice. The ending stands alone: it covers out-of-warranty repair by authorised servicers, says to quote the one failing part, and links a published guide. Automated checks: no blocking items. The warning that breville-oracle is never named with a product token is moot, because it is used only as a {{brand:}} token.\n\nMinor issues are listed in optionalImprovements."
     }
   ]
 }

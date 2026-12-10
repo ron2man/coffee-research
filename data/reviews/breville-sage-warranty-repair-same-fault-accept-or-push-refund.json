@@ -1,0 +1,45 @@
+{
+  "scores": {
+    "readerValueVsCompetitors": {
+      "score": 5,
+      "reason": "The competitors I opened are an unresolved Mumsnet thread (\"it's not guaranteed that the issue is the same\"), Nespresso's France-only repair/exchange FAQ, and a 2000 Irish Times column about a single repair. The draft settles the actual decision: who to ask (\"send it to whoever actually owes you one\"), what to ask for, the CRA timeline (30 days, one repair, price reduction or final right to reject, the 6-month rule), the 90-day cover check, and when to accept another repair."
+    },
+    "distinctivenessVoice": {
+      "score": 4,
+      "reason": "It takes a clear position, \"don't just book another repair. Put a request in writing\", and has a named rule: \"My rule (editorial judgement, not the manufacturer's): the second time the same fault appears, stop accepting a repair by default.\" The 'If it says…' framing makes it read a little legalistic in places, and some sentences restate the source pages almost verbatim."
+    },
+    "honestyAboutLimits": {
+      "score": 5,
+      "reason": "It states its unknowns once and plainly: \"This guide didn't research state laws, so it can't tell you what those rights are\", \"One honest gap: the sources don't settle whether a repair done by the manufacturer… counts as the retailer's 'one repair'\", and \"The page doesn't say whether a replacement can be refurbished.\" It makes no testing claims."
+    },
+    "evidenceIntegrity": {
+      "score": 4,
+      "reason": "Every factual statement maps to the eight supported claims (remedies, 90-day cover, claim route and California exception, limited vs full warranty, the guarantee's route and limits, CRA timeline, out-of-warranty servicers). Advice is labelled as editorial. One small unsupported generalisation: \"A refund argument can take longer than a repair.\""
+    },
+    "topicFit": {
+      "score": 5,
+      "reason": "It answers the brief's thesis directly: ask the manufacturer for replacement or reimbursement where the warranty says not to return to the store, and go to the retailer under the CRA otherwise. It includes every mustInclude item: the evidence test, the duplicate-claims warning, the written checklist, 'When I'd choose differently', the keep path and the out-of-warranty link."
+    }
+  },
+  "wouldForward": true,
+  "competitorComparison": [
+    {
+      "url": "https://www.mumsnet.com/talk/am_i_being_unreasonable/5438889-espresso-machine-keeps-developing-faults-warranty-about-to-expire",
+      "weGiveThatTheyDont": "The thread has the same problem (a second warranty repair, with the seller refusing a replacement) but no answer. We give the CRA route against the retailer after one failed repair, the 6-month rule, what to put in writing, and why not to run two claims at once."
+    },
+    {
+      "url": "https://www.contact.nespresso.com/faq/fr/en/detail/10839",
+      "weGiveThatTheyDont": "This is only Nespresso France's repair-or-refurbished-exchange policy, with nothing on repeat faults or refunds. We cover repeat-fault escalation, the reimbursement option on the maker's own remedy list, and statutory refund rights."
+    },
+    {
+      "url": "https://www.irishtimes.com/news/faulty-espresso-maker-1.1118993",
+      "weGiveThatTheyDont": "A dated one-off case about getting a first repair across borders. We give a current, market-specific decision rule for when a repair has already failed, plus a keep-it path and an out-of-warranty path."
+    }
+  ],
+  "blockingActions": [],
+  "optionalImprovements": [
+    "Cut or soften \"A refund argument can take longer than a repair\" (no claim supports it). Try \"If you need coffee this week, another repair may get you there sooner.\"",
+    "The opening asks the reader to work out their branch from abstract wording (\"If your warranty page tells you not to return the machine to the store… If you bought where the Consumer Rights Act 2015 applies\"). Consider a one-line orientation such as \"Most readers will recognise their page in one of the two headings below\" so readers know which section is theirs before they read on.",
+    "The 'How this guide was put together' source list labels entries \"Breville, US Limited Product Warranty\" and \"Sage, UK Manufacturer Guarantee\". This is incidental and outside any step the reader acts on, but these labels could use the brand token or neutral labels for consistency."
+  ]
+}
