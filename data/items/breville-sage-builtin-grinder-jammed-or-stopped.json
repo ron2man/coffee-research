@@ -3,14 +3,15 @@
   "id": "breville-sage-builtin-grinder-jammed-or-stopped",
   "type": "new-post",
   "niche": "coffee",
-  "status": "idea_approved",
+  "status": "researched",
   "attempts": 0,
   "revisions": 0,
   "createdAt": "2026-12-10T20:24:14.361Z",
-  "updatedAt": "2026-12-10T20:26:26.769Z",
+  "updatedAt": "2026-12-10T20:33:30.116Z",
   "artifacts": {
     "idea": "data/ideas/breville-sage-builtin-grinder-jammed-or-stopped.json",
-    "idea-judge": "data/idea-scores/breville-sage-builtin-grinder-jammed-or-stopped.json"
+    "idea-judge": "data/idea-scores/breville-sage-builtin-grinder-jammed-or-stopped.json",
+    "research": "data/research/breville-sage-builtin-grinder-jammed-or-stopped.json"
   },
   "history": [
     {
@@ -26,6 +27,13 @@
       "to": "idea_approved",
       "by": "idea-judge",
       "reason": "Advance: three verified recent US grinder-stopped complaints, all on BBB. Breville's own support article lists cleaning steps but never says when a stop is a failed part or a warranty claim, so a diagnosis with clear stop points adds real value. Research must source the part-failure signs from owner reports and must not lean on the unverified page-4 complaint."
+    },
+    {
+      "at": "2026-12-10T20:33:30.116Z",
+      "from": "idea_approved",
+      "to": "researched",
+      "by": "research",
+      "reason": "The writer can build the clear-it / stop / claim diagnosis from supported claims. In both markets, the Barista Express and Barista Touch manuals give the same causes for a grinder that delivers nothing: empty hopper, blocked chamber or chute, moisture. They also cover the loud-noise row (a blockage or foreign object), the hopper-interlock row (Express only) and the thermal cut-out row (cool 30–60 minutes, then call support). The advanced-cleaning procedure, including the felt washer, is in the Express (US and UK) and Barista Touch US manuals. Breville's support article and the US warranty claim process were read. Two BBB owner reports were read: a Barista Touch that jammed twice, then stopped, with Breville naming a missing felt washer; and a Barista Touch whose grinder stopped. What the writer cannot state: no source gives signs that separate a jam from a failed part (hum, clicking, silence). There is no manufacturer source for a slipping clutch on these machines, and US warranty lengths are not confirmed. These are listed as unknowns."
     }
   ]
 }
