@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 400" width="480" height="400" fill="none" stroke="#111" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
 <path d="M60 70h40v206h-40a10 10 0 0 1-10-10V80a10 10 0 0 1 10-10z"/><path d="M50 128h50" stroke-width="3"/>
 <path d="M100 56h190a10 10 0 0 1 10 10v50h-120v224h-80z"/>
-<path d="M54 296h34M88 290v12" stroke="#d92b22"/>
+<path d="M58 290h24a8 8 0 0 1 0 16h-24a8 8 0 0 1 0-16zM90 298h8" stroke="#d92b22"/>
 <path d="M50 340h300v28H50z"/>
 <path d="M262 116v40l-10 100" stroke-width="7"/>
 <path d="M206 232h92l-6 92h-80z"/><path d="M298 250h14a12 12 0 0 1 12 12v20a12 12 0 0 1-12 12h-16"/><path d="M212 272h30M262 272h32" stroke-width="3"/>
@@ -11,8 +11,8 @@
 <path d="M258 252L350 152" stroke-width="2" stroke-dasharray="2 8"/>
 <path d="M75 66L75 44" stroke-width="2"/>
 <circle cx="75" cy="28" r="16" fill="#111" stroke="none"/><text x="75" y="35" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="20" font-weight="700" fill="#fff" stroke="none">1</text>
-<path d="M44 296L34 296" stroke-width="2"/>
-<circle cx="18" cy="296" r="16" fill="#111" stroke="none"/><text x="18" y="303" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="20" font-weight="700" fill="#fff" stroke="none">2</text>
+<path d="M48 298L36 298" stroke-width="2"/>
+<circle cx="18" cy="298" r="16" fill="#111" stroke="none"/><text x="18" y="305" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="20" font-weight="700" fill="#fff" stroke="none">2</text>
 <path d="M398 178L398 192" stroke-width="2"/>
 <circle cx="398" cy="208" r="16" fill="#111" stroke="none"/><text x="398" y="215" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="20" font-weight="700" fill="#fff" stroke="none">3</text>
 <path d="M324 272L380 272" stroke-width="2"/>

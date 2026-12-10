@@ -49,6 +49,8 @@ Once the target matches the basket and the single flows steadily, keep guidance 
 
 The manual gives one fix you can do yourself for the fan. If the portafilter overfills or the grinder keeps running, the manual's cause is a tamping fan that was removed for cleaning and not put back properly. Check that it's assembled, in position and mounted on the drive shaft. To stop the grinder mid-dose, rotate the portafilter to the left.
 
+{{figure tamping-fan-seated}}
+
 The manual says nothing about a wavy or uneven tamp surface, and I found no source that says whether waves in a small-basket puck matter. Don't try to change the tamp depth yourself. The manual gives no home procedure and tells you to contact customer service for instructions.
 
 ## When I'd choose differently
