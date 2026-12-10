@@ -69,7 +69,7 @@
       ]
     }
   ],
-  "addressedBy": null,
+  "addressedBy": "idea-2026-12-10T15-07-02-338Z",
   "summary": "The evidence in this batch is honest. All three sources I opened (Singletrack, OzBargain node 908891, the ProductReview Oracle Touch page) say what the cards claim, dates and attributions included. Older and support-only signals are labelled correctly, and every card has a keep-what-you-have path. The main problem is yield: the agent has narrowed onto the Oracle Jet and Oracle family, where readable owner threads are scarce. It produces three 'unmeasured' cards and two 'qualitative' cards that rest only on YouTube comments, and it reruns the same dead-end searches every run (the 12-07 run returned nothing). The fix is to rotate away from a product once its sub-area keeps coming up empty, and to stop repeating searches that already failed.",
   "keep": [
     "Signal notes are accurate and properly attributed. The spot-checked Singletrack, OzBargain and ProductReview pages match every claim, date and quoted figure, and the notes separate counting signals from support-only ones by name.",

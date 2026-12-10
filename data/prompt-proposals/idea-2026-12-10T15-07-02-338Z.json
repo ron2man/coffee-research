@@ -1,7 +1,7 @@
 {
   "id": "idea-2026-12-10T15-07-02-338Z",
   "agent": "idea",
-  "status": "open",
+  "status": "applied",
   "at": "2026-12-10T15:07:02.338Z",
   "summary": "Adds a market rule to the shared idea prompt: sources outside niche.markets can support a card but can't carry it. Also handles relative `age` dates, makes creator content requests support-only, requires a cross-site check before a one-site card can be 'qualitative', and makes the agent move to other focus products after repeated rejections. The niche guidance now lists the sites that load (MoneySavingExpert, Best Buy reviews, Singletrack, ProductReview AU as support only), marks AU sources as support-only and says to look beyond Oracle machines.",
   "changes": [
@@ -35,5 +35,7 @@
       "why": "Same check as the 2026-12-05 warning: an older OzBargain signal on a card that was already rejected for Australian-only demand. The prompt already requires 'Older:' labelling and bars older signals from counting. The market rule added here covers the real cause of the rejection, and the check's handling of labelled older signals needs a code change."
     }
   ],
-  "niche": "coffee"
+  "niche": "coffee",
+  "appliedAt": "2026-12-10T17:07:41.758Z",
+  "appliedBy": "claude (operator)"
 }
