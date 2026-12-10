@@ -1,0 +1,33 @@
+{
+  "id": "barista-pro-touch-impress-overheats-cuts-out",
+  "seedId": "2026-12-10-my-breville-sage-barista-pro-or-touch-impress-overheats-or-s",
+  "question": "My Breville (Sage) Barista Pro or Barista Touch Impress overheats and shuts itself off, sometimes showing ER, and only works again after I unplug it for a while. Is there anything I can do, or do I claim?",
+  "audience": "Owners of a fairly new Breville Barista Pro or Barista Touch Impress, still under warranty, in the US (Breville) and the UK (Sage), whose machine keeps cutting out from overheating.",
+  "market": "US",
+  "language": "en",
+  "pain": "The machine works for days, then overheats and shuts down until it is unplugged. Descaling hasn't stopped it, and support asks for proof and videos.",
+  "decision": "Whether this is a one-off thermal cut-out they can prevent (cool-down, ventilation, steam and back-to-back use, scale) or a recurring fault or ER code they should take to Breville/Sage or to the retailer for a replacement while still in warranty.",
+  "contentType": "troubleshooter-tool",
+  "demand": {
+    "kind": "qualitative",
+    "signals": [
+      {
+        "url": "https://www.bbb.org/us/ca/torrance/profile/commercial-manufacturers/breville-usa-1216-100012605/complaints?page=8",
+        "date": "2026-02-25",
+        "note": "BBB complaint (US), dated 02/25/2026, about a Barista Touch Impress (BES881BSS1BNA1), within its 2-year warranty. The owner says it overheats and shuts down about once a week despite repeated descaling, and asks for a replacement or upgrade. Counts."
+      },
+      {
+        "url": "https://www.trustpilot.com/review/www.sageappliances.com?page=9",
+        "date": "2026-10-19",
+        "note": "Trustpilot review by a UK reviewer, posted 19 Oct 2026, about a Sage Barista Pro: an overheating error (ER with no number) shut the machine down, Sage support kept asking for proof of purchase, and the retailer replaced it. Counts, with a caveat: the ER display may point to a different fault from a plain thermal cut-out, but both owners face the same fix-or-claim decision."
+      }
+    ]
+  },
+  "competitorGap": "According to the seed note (we didn't open the manual), the Barista Pro manual treats 'Er' (contact support) and the thermal cut-out (switch off, unplug, cool 30 to 60 minutes) as separate cases. No page we found joins the two up or tells an owner when a repeated cut-out stops being normal. The search turned up only a JustAnswer answer about ER05 on the Barista Touch (seen as a snippet, not opened) and threads about other brands. The 'Why is my Breville coffee machine overheating?' Google question has no answer snippet in our data. Our published guide on the Barista Pro's three beeps covers a different symptom.",
+  "valueAdd": "A decision rule that separates a one-off cut-out after heavy steaming or back-to-back shots (cool down, ventilation, descale if due) from a pattern (weekly cut-outs, any Er or ER code, cut-outs at idle) that means stop troubleshooting and claim. Then the right person to claim from in each market: the retailer or Breville/Sage, with what to record (dates, video). No purchase needed.",
+  "commercialPath": [],
+  "overlapsWith": [
+    "barista-pro-stops-after-seconds-three-beeps",
+    "breville-sage-warranty-repair-same-fault-accept-or-push-refund"
+  ]
+}

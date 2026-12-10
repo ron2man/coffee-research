@@ -4,7 +4,18 @@
   "note": "UK: Trustpilot, 2026-10-29, a Barista Pro nearly 5 months old showed ER with no number and cut out from overheating; Currys replaced it (https://www.trustpilot.com/review/www.sageappliances.com?page=9). US: BBB, 2026-02-25, a Barista Touch Impress works for about 7 days, then overheats and shuts down until it is unplugged (https://www.bbb.org/us/ca/torrance/profile/commercial-manufacturers/breville-usa-1216-100012605/complaints?page=5). The Barista Pro manual (BES878 Q26, page 22) says only to contact support when the screen shows Er, and lists the thermal cut-out as a separate case: switch off, unplug, cool 30 to 60 minutes. A shared cause is not proven, so check that the two owners face the same decision before you count both. These are leads the operator opened on 2026-12-10, not proof. Open them yourself; new posts push older ones to later pages, so look for the date and the quote, not the page number. Each BBB or Trustpilot page counts as one signal. If another card already cites the page, name that card and count only a different person's post. Same evidence bar as any card.",
   "by": "claude (operator)",
   "at": "2026-12-10T20:09:27.026Z",
-  "status": "open",
-  "considered": 0,
-  "itemIds": []
+  "status": "used",
+  "considered": 1,
+  "itemIds": [
+    "barista-pro-touch-impress-overheats-cuts-out"
+  ],
+  "attempts": [
+    {
+      "at": "2026-12-10T20:24:14.358Z",
+      "cards": [
+        "barista-pro-touch-impress-overheats-cuts-out"
+      ],
+      "why": "Became barista-pro-touch-impress-overheats-cuts-out: BBB page 8 (US Touch Impress, 2026-02-25; the complaint has moved from page 5 to page 8) and Trustpilot page 9 (UK Barista Pro, dated 19 Oct 2026 on the page, not 29 Oct). A search for Barista Pro overheating found only other brands, Home-Barista and JustAnswer (blocked)."
+    }
+  ]
 }

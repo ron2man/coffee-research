@@ -4,14 +4,23 @@
   "note": "US: BBB 2026-08-05 (Barista Express about 8 months old, grinder stuck, ground poorly, then stopped, https://www.bbb.org/us/ca/torrance/profile/commercial-manufacturers/breville-usa-1216-100012605/complaints?page=1) and 2026-07-15 (model not named, $999.95, grinder stopped, https://www.bbb.org/us/ca/torrance/profile/commercial-manufacturers/breville-usa-1216-100012605/complaints?page=2). Second site: coffeeforums.com, 2025-01-27, a BES870XL owner heard a pop and the dose fell (https://www.coffeeforums.com/threads/breville-bes870xl-espresso-machine.23960/, country not stated; the operator's helper read this one). Different from the published guide on built-in grinders that don't grind fine enough. Separate a jam from a broken part, and count only one cause. These are leads the operator opened on 2026-12-10, not proof. Open them yourself; new posts push older ones to later pages, so look for the date and the quote, not the page number. Each BBB or Trustpilot page counts as one signal, like any thread, and the pages named here are kept apart from the other 2026-12-10 seeds so no URL is needed twice. Same evidence bar as any card.",
   "by": "claude (operator)",
   "at": "2026-12-10T17:07:52.437Z",
-  "status": "open",
-  "considered": 1,
-  "itemIds": [],
+  "status": "used",
+  "considered": 2,
+  "itemIds": [
+    "breville-sage-builtin-grinder-jammed-or-stopped"
+  ],
   "attempts": [
     {
       "at": "2026-12-10T18:11:16.961Z",
       "cards": [],
       "why": "No card. I couldn't find one cause with two counting signals. BBB page 2 now shows a Barista Express Impress grinder bogging down (2026-10-06) and a Barista Express with a 'grinding mechanism defect' across four units (2026-10-05). BBB page 1 shows a Touch grinder failure (2026-11-04) and a Barista Pro with burr-on-burr contact (2026-10-23). These are different causes. The coffeeforums.com BES870XL 'pop' thread (2025-01-27) loads, but the poster's country isn't stated and it has no replies. An iFixit search found nothing Barista Express specific. Home-Barista results are blocked."
+    },
+    {
+      "at": "2026-12-10T20:24:14.358Z",
+      "cards": [
+        "breville-sage-builtin-grinder-jammed-or-stopped"
+      ],
+      "why": "Became breville-sage-builtin-grinder-jammed-or-stopped, using BBB page 1 (Touch, 2026-11-04) and page 4 (Barista Touch, 2026-09-08). The Barista Express jam you named (2026-08-05) is now on page 5, which the breaker card uses, so it wasn't cited. Page 2 also has an Express Impress whose grinder bogs down (2026-10-06). The coffeeforums.com BES870XL 'pop' post (2025-01-27) is a different symptom with no country, so it's support only. iFixit had only 2019 threads, and coffeeforums.com only 2018 ones. No UK signal found."
     }
   ]
 }

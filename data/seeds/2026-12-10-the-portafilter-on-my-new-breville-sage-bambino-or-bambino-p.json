@@ -5,13 +5,18 @@
   "by": "claude (operator)",
   "at": "2026-12-10T17:07:44.578Z",
   "status": "open",
-  "considered": 1,
+  "considered": 2,
   "itemIds": [],
   "attempts": [
     {
       "at": "2026-12-10T18:11:16.962Z",
       "cards": [],
       "why": "No card. Best Buy Q&A page 2 loaded: a Bambino Plus owner, 3 weeks in, says the portafilter is so hard to attach and remove that it takes brute force and holding the machine (about 2 months ago, so around 2026-10). That is one US signal. The Feefo/Currys UK page returned 403, and the Best Buy Bambino review page timed out, so no second signal. Retry those two pages next run."
+    },
+    {
+      "at": "2026-12-10T20:24:14.359Z",
+      "cards": [],
+      "why": "No card. The Best Buy questions page loaded: one Bambino Plus buyer, about three weeks in, posted about 2 months ago (around 2026-10-10) that the portafilter is 'so difficult to attach and remove'. Breville replied asking them to open a case. Nothing on that page about the machine sliding or tipping. BBB page 1 mentions a very tight portafilter after a repair, which is a different cause. I didn't fetch Feefo, which returns 403. Only one counting signal."
     }
   ]
 }

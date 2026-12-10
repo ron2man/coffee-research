@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "breville-sage-builtin-grinder-jammed-or-stopped",
+  "type": "new-post",
+  "niche": "coffee",
+  "status": "idea",
+  "attempts": 0,
+  "revisions": 0,
+  "createdAt": "2026-12-10T20:24:14.361Z",
+  "updatedAt": "2026-12-10T20:24:14.361Z",
+  "artifacts": {
+    "idea": "data/ideas/breville-sage-builtin-grinder-jammed-or-stopped.json"
+  },
+  "history": [
+    {
+      "at": "2026-12-10T20:24:14.361Z",
+      "from": null,
+      "to": "idea",
+      "by": "idea",
+      "reason": "generated"
+    }
+  ]
+}

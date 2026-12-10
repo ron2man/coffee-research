@@ -5,13 +5,18 @@
   "by": "claude (operator)",
   "at": "2026-12-10T17:07:49.848Z",
   "status": "open",
-  "considered": 1,
+  "considered": 2,
   "itemIds": [],
   "attempts": [
     {
       "at": "2026-12-10T18:11:16.960Z",
       "cards": [],
       "why": "No card. US evidence is BBB only: page 8 (2026-03-16, a Barista Pro failed a third time; a second repair was paid; 25% off a new machine offered) and page 6 (2026-05-26, an Oracle out-of-warranty repair at $477 with a 50% discount offer; the Oracle side overlaps the published Oracle guide). Page 11 showed no complaints. The UK singletrackworld thread (Sage Barista Pro, £200–250 estimate) is from 2024-07-21, which is too old to count. The MoneySavingExpert Oracle thread returned 403. No second current site was found. Retry with Best Buy reviews or iFixit Answers."
+    },
+    {
+      "at": "2026-12-10T20:24:14.357Z",
+      "cards": [],
+      "why": "No card. I opened BBB pages 1 to 6 and 8. Page 8 now has the Barista Pro owner offered 25% off a new machine (03/16/2026, paid repair amount not stated), but that page is used by the overheating card. Page 4 has a Barista Touch with a $179.28 paid leak repair, and page 6 an Oracle at $477 (covered by the published Oracle guide). One search for out-of-warranty repair worth it found only Home-Barista (unreadable) and Australian repair shops. No UK or second US site. Strong overlap with the passed card breville-sage-warranty-repair-same-fault-accept-or-push-refund."
     }
   ]
 }

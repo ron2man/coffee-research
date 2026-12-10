@@ -1,0 +1,39 @@
+{
+  "id": "breville-sage-builtin-grinder-jammed-or-stopped",
+  "seedId": "2026-12-10-the-built-in-grinder-on-my-breville-sage-barista-express-pro",
+  "question": "The built-in grinder on my Breville (Sage) Barista Touch or Express jammed and has now stopped grinding. Is it a jam I can clear, or a broken part that needs a warranty repair?",
+  "audience": "US owners of Breville Barista Touch, Barista Express and similar machines with a built-in grinder (Sage in the UK), usually within the first year or two, whose grinder jams, bogs down or stops completely.",
+  "market": "US",
+  "language": "en",
+  "pain": "The machine powers on but the grinder won't grind, so there's no coffee, and support calls are slow.",
+  "decision": "Whether to clear a jam or blockage at home (hopper, burrs, chute, moisture, the cool-down after a motor cut-out) or stop and claim, because repeated jams and a dead motor point to a part failure.",
+  "contentType": "troubleshooter-tool",
+  "demand": {
+    "kind": "qualitative",
+    "signals": [
+      {
+        "url": "https://www.bbb.org/us/ca/torrance/profile/commercial-manufacturers/breville-usa-1216-100012605/complaints?page=1",
+        "date": "2026-11-04",
+        "note": "BBB complaint (US), dated 11/04/2026, about a 'Breville Touch Espresso Machine': the grinder stopped working, and after a two-hour support call Breville asked for the unit to be shipped in for repair. Counts."
+      },
+      {
+        "url": "https://www.bbb.org/us/ca/torrance/profile/commercial-manufacturers/breville-usa-1216-100012605/complaints?page=4",
+        "date": "2026-09-08",
+        "note": "BBB complaint (US), dated 09/08/2026, about a Barista Touch: the grinder jammed twice, then stopped working. The owner reports being told a felt washer part was missing. Counts."
+      },
+      {
+        "url": "https://www.coffeeforums.com/threads/breville-bes870xl-espresso-machine.23960/",
+        "date": "2025-01-27",
+        "note": "Support only (different symptom, country not stated): a BES870XL owner heard a 'pop', after which the grind amount had to go almost to maximum to get a little under a double. Two full cleanings didn't help. No replies. Also checked: iFixit Answers (only a 2019 Breville grinder thread) and a 2018 coffeeforums.com Barista Express thread (too old). Both counting signals come from one site (BBB)."
+      }
+    ]
+  },
+  "competitorGap": "Breville's own support article on a grinder that won't grind (ka0QU000002TqA9YAK, opened) lists cleaning steps and a cool-down, but it doesn't say how to tell a clearable jam from a failed part, and it never mentions repair or warranty. Its last step points to an 'advanced grinder cleaning' it doesn't describe. Our published guide covers grinders that won't grind fine enough, not grinders that stop. JustAnswer and other troubleshooting pages were seen only as search snippets.",
+  "valueAdd": "A diagnosis order with clear stop points: hopper lock and beans, a cleared chute, burrs out and dried, a 5-minute cool-down. Then what the symptom means: silence, a hum with no grind, clicking (the safety clutch slipping), or jams that come back after cleaning. Each ends in clear it, stop, or claim, with what to tell support. You keep your machine, and nothing needs buying if it's a jam.",
+  "commercialPath": [],
+  "overlapsWith": [
+    "breville-builtin-grinder-wont-grind-fine-enough",
+    "smart-grinder-pro-stopped-grinding-repair-or-replace",
+    "standalone-grinder-for-barista-express-pro"
+  ]
+}

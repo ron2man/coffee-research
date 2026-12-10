@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "barista-pro-touch-impress-overheats-cuts-out",
+  "type": "new-post",
+  "niche": "coffee",
+  "status": "idea",
+  "attempts": 0,
+  "revisions": 0,
+  "createdAt": "2026-12-10T20:24:14.362Z",
+  "updatedAt": "2026-12-10T20:24:14.362Z",
+  "artifacts": {
+    "idea": "data/ideas/barista-pro-touch-impress-overheats-cuts-out.json"
+  },
+  "history": [
+    {
+      "at": "2026-12-10T20:24:14.362Z",
+      "from": null,
+      "to": "idea",
+      "by": "idea",
+      "reason": "generated"
+    }
+  ]
+}

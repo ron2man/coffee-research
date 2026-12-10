@@ -1,0 +1,43 @@
+{
+  "id": "breville-sage-trips-breaker-rcd-leak-stop-or-socket",
+  "seedId": "2026-12-10-my-breville-sage-espresso-machine-trips-the-breaker-or-rcd-w",
+  "question": "My Breville (Sage) espresso machine trips the breaker, GFCI or RCD when I switch it on or brew, and there's water under it. Is it my socket, a leak inside, and should I stop using it?",
+  "audience": "US owners of Breville Barista Express, Barista Touch or Touch Impress machines (sold as Sage in the UK) whose machine has started tripping a GFCI outlet, breaker or RCD, often with water appearing under the machine. Some of them are just back from a repair.",
+  "market": "US",
+  "language": "en",
+  "pain": "Every time the machine heats or brews it cuts power to the kitchen, and there's water underneath, so the owner doesn't know whether the machine is safe or whether the outlet is the problem.",
+  "decision": "Whether to stop using the machine now and claim or book a repair, or first rule out the outlet or circuit with a safe check (another outlet on a different circuit, no extension lead, nothing else on the circuit). The guide must never suggest opening the machine or bypassing a GFCI or RCD.",
+  "contentType": "troubleshooter-tool",
+  "demand": {
+    "kind": "qualitative",
+    "signals": [
+      {
+        "url": "https://www.bbb.org/us/ca/torrance/profile/commercial-manufacturers/breville-usa-1216-100012605/complaints?page=2",
+        "date": "2026-10-07",
+        "note": "BBB complaint (US), dated 10/07/2026 (Barista Express, case R105029338). The owner says the machine leaked water and tripped GFCI outlets, and calls it an electrical safety concern. They paid $261.80 for a repair, and it leaked again eight days after it came back. Counts."
+      },
+      {
+        "url": "https://www.bbb.org/us/ca/torrance/profile/commercial-manufacturers/breville-usa-1216-100012605/complaints?page=5",
+        "date": "2026-06-29",
+        "note": "BBB complaint (US), dated 06/29/2026, about an 'Impress Touch' bought in February 2025 from Target and still under warranty. The owner says it makes a loud noise, leaks from the bottom and inside, shuts off at random and trips breakers. Counts (same leak-and-trip pattern)."
+      },
+      {
+        "url": "https://www.ifixit.com/Answers/View/934664/Machine+trips+RCD+when+turning+on",
+        "date": "2026-01-07",
+        "note": "Support only (likely a different cause): an iFixit Answers poster runs a US-spec Barista Express through a transformer in the UK and says it now trips the RCD at switch-on after a house move. No leak is mentioned. The one reply suggests a neutral-to-earth fault in the heating element or line filter."
+      },
+      {
+        "url": "https://singletrackworld.com/forum/off-topic/sage-coffee-machine-psa/paged/3/",
+        "date": "2024-12-10",
+        "note": "Older: support only, posted at the 24-month limit, from a UK off-topic board used because no better UK source loaded. A poster says a replacement Sage unit tripped the breaker and cut the kitchen sockets when first plugged in. Model not named. Also checked: a forums.moneysavingexpert.com 'electrical fault' thread returned 403, and renewableheatinghub.co.uk is a 2022 Jura thread. Both counting signals come from one site (BBB)."
+      }
+    ]
+  },
+  "competitorGap": "Seattle Coffee Gear's 'Why Does My Espresso Machine Trip the Breaker?' (opened) explains GFCI trips versus overloads and says to stop using a machine that keeps tripping a GFCI. It doesn't cover Breville thermocoil and thermojet machines, water seen under the machine, or a machine that starts tripping after a repair. Its advice to have a technician descale applies to heat exchanger and dual boiler machines, not to these models. Our published Oracle repair guide covers tripping on the Oracle only. Home-Barista threads on Barista Express tripping are DIY teardowns (not readable from here).",
+  "valueAdd": "A short safety-first diagnosis: what tripped (GFCI or RCD versus a breaker), when it trips (at plug-in, while heating, or at the end of a shot), and whether there's water under the machine. Each answer leads to one action: rule out the outlet or circuit, or stop using the machine. Then a claim path depending on warranty status, including what to do when a repaired machine trips again. No opening the machine. Keeping the machine is possible if the outlet turns out to be the cause.",
+  "commercialPath": [],
+  "overlapsWith": [
+    "ageing-oracle-touch-repair-quote-or-replace",
+    "breville-sage-warranty-repair-same-fault-accept-or-push-refund"
+  ]
+}

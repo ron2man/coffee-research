@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "breville-sage-trips-breaker-rcd-leak-stop-or-socket",
+  "type": "new-post",
+  "niche": "coffee",
+  "status": "idea",
+  "attempts": 0,
+  "revisions": 0,
+  "createdAt": "2026-12-10T20:24:14.360Z",
+  "updatedAt": "2026-12-10T20:24:14.360Z",
+  "artifacts": {
+    "idea": "data/ideas/breville-sage-trips-breaker-rcd-leak-stop-or-socket.json"
+  },
+  "history": [
+    {
+      "at": "2026-12-10T20:24:14.360Z",
+      "from": null,
+      "to": "idea",
+      "by": "idea",
+      "reason": "generated"
+    }
+  ]
+}
