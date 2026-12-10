@@ -1,0 +1,98 @@
+{
+  "thesis": "If your Barista Express or Touch grinder still won't grind after the manual's own fixes and a full 30–60 minute cool-down, or it jams again after a proper clean, stop taking it apart and call Breville or Sage with a record of what you tried.",
+  "reader": "A US or UK owner of a Breville/Sage Barista Express or Barista Touch, often in the first year or two, whose built-in grinder has jammed, bogged down or stopped while the machine still powers on.",
+  "readerDecision": "Clear it at home (hopper, beans, chute, moisture, burrs, cool-down, advanced cleaning) or stop and contact Breville/Sage support for a repair or warranty claim.",
+  "whatCompetitorsMiss": [
+    "Breville's own grinder-blockage article ends with 'try the advanced grinder cleaning' but never describes it. It never says what to do if that fails, and never mentions support, repair or warranty.",
+    "Breville's article gives a 5-minute rest for 'some models'. Roasty says 20 minutes (Smart Grinder Pro only) and Seattle Coffee Gear says 10–15 minutes for grinders in general. None gives the 30–60 minute thermal cut-out cool-down from the Barista Express and Touch manuals, which is also the only grinder-related troubleshooting row that sends owners to support.",
+    "None of the three pages is about the built-in grinder on the Express or Touch. Roasty covers only the Smart Grinder Pro, and Seattle Coffee Gear names no model. Both mention a hopper interlock, but neither ties it to the Express's flashing FILTER SIZE LEDs.",
+    "None mentions the felt washer, metal washer and grind fan that the advanced cleaning removes and must refit in order. None mentions that in one US owner's repeat-jam case Breville named a missing felt washer.",
+    "Roasty (warranty replacement) and Seattle Coffee Gear (seized motor or a problem that persists) mention contacting the maker only in passing. Neither gives a clear point to stop, what to have ready (model, batch or serial sticker, proof of purchase), or Breville's instruction not to return the machine to the store.",
+    "Seattle Coffee Gear's hum-vs-silence rules and Roasty's slipping-clutch explanation aren't documented for the Express or Touch grinder. Our post says plainly that the sound doesn't tell you which part has failed, and bases the stop rule on what you've already done."
+  ],
+  "ourContribution": "diagnosis",
+  "contributionDetail": "A diagnosis in a fixed order. Each step ends in one of three outcomes: CLEARED, KEEP GOING or STOP AND CALL. The troubleshooter 'builtin-grinder-stopped-troubleshooter' asks the same questions.\n\n1. What does the machine show when you start a grind? Express with both FILTER SIZE LEDs flashing: the hopper isn't attached correctly. Remove it, check for debris and re-lock it (manufacturer, Express only). Touch: skip to step 2.\n2. Are there beans in the hopper, and are they feeding? An empty hopper is the first listed cause of 'No ground coffee coming from grinder' (manufacturer, both machines, both markets).\n3. Is the grinder making a loud noise? The manuals give one cause: a blockage or foreign object. Switch off, remove the hopper, and clear the chamber and chute using the ordinary burr cleaning (top burr out, brush both burrs and the chute) (manufacturer).\n4. Does it run but deliver little or nothing? The manuals list a blocked chamber or chute, or moisture. Clean and clear it, and get the burrs fully dry before reassembly (a hair dryer is allowed) (manufacturer). Test with fresh, dry, roasted beans. Breville says the machine is for roasted beans only, and green or under-roasted beans can damage the burrs.\n5. Did the machine or grinder stop mid-use? That is the safety thermal cut-out row. Switch off, unplug, and let it cool 30–60 minutes. Use this figure, not the support article's 5 minutes, because it is the figure in these machines' manuals (manufacturer). If it still won't run after the cool-down: STOP AND CALL. This is the only grinder-related row where the manual sends you to support.\n6. Still nothing after steps 3–4? The advanced cleaning (10 mm socket, long-nose pliers, lower burr out, chute cleared with a brush or pipe cleaner) is the manual's last home fix. It is in the US and UK Express manuals and the US Touch manual. One line on what it involves, plus the order the parts must go back in: felt washer, metal washer, grind fan, then lower burr with drive pin aligned. Don't write out all 14 steps; point to the manual page. Editorial judgement: if you're not comfortable with very sharp burrs and a socket, skip it and STOP AND CALL. UK Touch owners: the F23 guide points to the ordinary burr cleaning, and we found no advanced section in it, so after step 4 they go straight to Sage support.\n7. Did the jams come back after a proper clean (or after an advanced clean)? First check that the felt washer, metal washer and grind fan are all present and in order. The order is from the manual; that one owner's repeat jams were blamed by Breville on a missing felt washer is owner evidence, one report. Then STOP AND CALL. Treating repeat jams after a full clean as a support call is editorial judgement, not a manufacturer rule.\n\nThe call: what to have ready. US: model, batch or serial number from the base or back sticker, proof of purchase, and your dated list of steps tried. Call 1-866-273-8455 or use the Support page, and don't return the machine to the store. Breville decides whether to repair, replace or reimburse, and qualifying claims get a prepaid label (up to 10 business days plus shipping). UK Express: Sage Customer Service on 0808 178 1650. UK Touch: Sage support. Why stop at the manual's procedure: the warranty excludes repairs by unauthorized parties and misuse contrary to the manual, so going beyond the manual risks the claim.",
+  "mustInclude": [
+    "Recommendation in the first paragraph: run the manual's grinder fixes in order (hopper, beans, clear and dry, 30–60 minute cool-down, advanced cleaning where your manual has it). If it still won't grind, or jams again after a proper clean, stop and call Breville or Sage. Nothing needs buying to clear a jam.",
+    "A test the reader can run now on the machine they own. Remove the hopper and check the beans and chute. Clean and fully dry the burrs, then unplug and let the machine cool 30–60 minutes. Retry with fresh dry beans, and write down the date and the result of each step as the record for a support call.",
+    "The Express-only signal: flashing FILTER SIZE LEDs mean the hopper isn't attached correctly.",
+    "Use the 30–60 minute cool-down from the Express and Touch manuals, not the 5 minutes in Breville's general support article, and say why in one line.",
+    "A plain statement that no manual or support article tells you which part has failed from the sound (hum, silence, clicking). The post bases the stop on what you've already done, not on noises.",
+    "The refit order after advanced cleaning (felt washer, metal washer, grind fan, then lower burr with drive pin aligned), with the one BBB owner report where Breville named a missing felt washer, labelled as one owner's account.",
+    "Per-market notes: the US warranty claim steps (sticker numbers, proof of purchase, 1-866-273-8455, don't return to the store, prepaid label for qualifying claims, up to 10 business days plus shipping). The UK Express Sage number 0808 178 1650. The UK Touch F23 guide points to ordinary burr cleaning, and we found no advanced section in it, so UK Touch owners go to Sage support after that. Settings to reset after advanced cleaning: 5 on the Express, 15 on the Touch.",
+    "Why not to go further than the manual's procedure: the warranty excludes unauthorized repairs and misuse contrary to the manual.",
+    "The ending as the smallest step: if the free fixes fail, make the support or warranty call. Tell the reader to check their own receipt or product page for warranty length, because we don't state one. If the grinder fails again after a repair, point to the 'warranty-repeat-fault-next-step' tool.",
+    "A 'When I'd choose differently' section. For example, skip the advanced cleaning and call straight away if you're not comfortable handling the sharp burrs, or if the machine is new enough that you'd rather not open it at all.",
+    "Disambiguation links: {{guide:barista-express-pro-grinder-too-fast-at-setting-1|grinder runs but shots are fast at setting 1}} for a grinder that runs but isn't fine enough. {{guide:barista-express-pro-clean-descale-routine|what the cleaning lights mean}} for routine maintenance. {{guide:grinder-for-barista-express-and-pro|whether a separate grinder makes sense}} only as an out-of-warranty footnote, framed as the reader's choice, not a recommendation.",
+    "Products named only with {{product:barista-express}} and {{product:breville-barista-touch}}, so they resolve as Breville in the US and Sage in the UK."
+  ],
+  "leaveOut": [
+    "Warranty length for either machine in either market: unknown (third-party 1-year and 2-year figures conflict and aren't from the manufacturer).",
+    "Any mapping of sounds to failed parts (a hum means a seized motor, silence means X, clicking means the safety clutch slipping). Unsourced for the Express and Touch. The clutch explanation is Smart Grinder Pro–only.",
+    "The 5-minute rest as the rule for these machines.",
+    "The unverified detail of the 11/04/2026 BBB complaint (a two-hour call, a request to ship the unit in). Only 'grinder stopped working' is confirmed.",
+    "Part numbers, part prices and part availability for the felt washer, grind fan and lower burr: unknown.",
+    "Third-party tips that conflict with Breville or are unsupported: damp-cloth cleaning, grinding rice, sharpening burrs, checking outlet voltage, a 'Rule of 5', resetting the inner burr to a default 6, grinder cleaning tablets as the fix for a jam.",
+    "Claims about the Barista Pro, Barista Express Impress, Touch Impress or Oracle grinders. The post covers the Express and Touch only and tells owners of other built-in-grinder models to check their own manual's table.",
+    "Spec tables, grinder history, the burr-size comparison beyond the reset settings, and 'we tested' language.",
+    "Home-Barista threads (403, not read)."
+  ],
+  "assets": [
+    "builtin-grinder-stopped-troubleshooter",
+    "warranty-repeat-fault-next-step"
+  ],
+  "offerTouchpoints": [
+    {
+      "productId": "barista-express",
+      "role": "dont-buy"
+    },
+    {
+      "productId": "breville-barista-touch",
+      "role": "dont-buy"
+    }
+  ],
+  "claimIds": [
+    "barista-express/grinder-no-ground-coffee-rows",
+    "barista-express/grinder-loud-noise-and-hopper-leds",
+    "barista-express/thermal-cutout-gb",
+    "barista-express/troubleshooting-only-thermal-cutout-to-support",
+    "barista-express/advanced-grinder-cleaning-parts",
+    "barista-express/support-article-grinder-blockage",
+    "barista-express/us-warranty-claim-process",
+    "barista-express/burr-cleaning-cycle",
+    "barista-express/grind-dial-1-finest-16-coarsest",
+    "barista-express/warranty-scope",
+    "barista-express/no-green-or-under-roasted-beans",
+    "breville-barista-touch/grinder-30-settings",
+    "breville-barista-touch/troubleshooting-no-ground-coffee",
+    "breville-barista-touch/troubleshooting-loud-noise",
+    "breville-barista-touch/thermal-cutout-then-support",
+    "breville-barista-touch/advanced-cleaning-felt-washer",
+    "breville-barista-touch/support-article-grinder-blockage",
+    "breville-barista-touch/us-warranty-claim-process",
+    "breville-barista-touch/owner-bbb-jammed-twice-felt-washer",
+    "breville-barista-touch/owner-bbb-grinder-stopped",
+    "breville-barista-touch/sold-us-and-gb"
+  ],
+  "competitorsReviewed": [
+    {
+      "url": "https://www.breville.com/en-us/support/article/ka0QU000002TqA9YAK",
+      "summary": "Breville's own grinder-blockage article (no model named). It lists the symptoms (little or no grounds, clicking or rattling, beans not feeding, repeated jams, stopping mid-use) and gives unplug, clear, dry and brush steps, plus a rest per the instruction book (5 minutes on 'some models'). It ends with 'try the advanced grinder cleaning' without describing it. It says nothing about support, repair or warranty, and doesn't separate a jam from a failed part. Its 5 minutes also conflicts with the 30–60 minutes in the Express and Touch manuals."
+    },
+    {
+      "url": "https://www.roastycoffee.com/breville-grinder-troubleshooting",
+      "summary": "Covers only the standalone Smart Grinder Pro: hopper lock, clearing the chute, a 20-minute thermal cool-down, a ratcheting slipper clutch, and a one-line note to contact Breville under the warranty (it says at least one year). Nothing on the Barista Express or Touch built-in grinder, the felt washer, the lower-burr procedure, or what to have ready for a claim. Its clutch explanation doesn't carry over to these machines."
+    },
+    {
+      "url": "https://www.seattlecoffeegear.com/blogs/learning-center/why-is-my-grinder-not-grinding",
+      "summary": "A generic grinder troubleshooting article covering chute clogs, foreign objects, oil buildup, static, hopper interlock and a 10–15 minute thermal cool-down. It also gives general hum-vs-silence rules and says to contact the maker if the motor seizes or the problem persists. It names no model, so it misses the Express hopper LEDs, the 30–60 minute cut-out in these manuals, the advanced cleaning and felt washer, and the warranty claim steps. Its sound rules aren't documented for Breville's built-in grinders."
+    }
+  ],
+  "titleOptions": [
+    "Breville Barista Express or Touch grinder stopped? Clear it or claim",
+    "Built-in grinder jammed or dead? When to stop and call support",
+    "Breville Barista Touch grinder won't grind? One round, then call"
+  ],
+  "slug": "builtin-grinder-stopped-clear-it-or-call-support",
+  "metaDescription": "Barista Express or Touch grinder stopped? Run the manual's fixes in order, and know exactly when to stop and call Breville or Sage support."
+}

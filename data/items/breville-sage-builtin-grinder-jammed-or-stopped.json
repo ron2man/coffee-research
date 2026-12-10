@@ -3,15 +3,16 @@
   "id": "breville-sage-builtin-grinder-jammed-or-stopped",
   "type": "new-post",
   "niche": "coffee",
-  "status": "researched",
+  "status": "briefed",
   "attempts": 0,
   "revisions": 0,
   "createdAt": "2026-12-10T20:24:14.361Z",
-  "updatedAt": "2026-12-10T20:33:30.116Z",
+  "updatedAt": "2026-12-10T20:35:50.337Z",
   "artifacts": {
     "idea": "data/ideas/breville-sage-builtin-grinder-jammed-or-stopped.json",
     "idea-judge": "data/idea-scores/breville-sage-builtin-grinder-jammed-or-stopped.json",
-    "research": "data/research/breville-sage-builtin-grinder-jammed-or-stopped.json"
+    "research": "data/research/breville-sage-builtin-grinder-jammed-or-stopped.json",
+    "angle": "data/briefs/breville-sage-builtin-grinder-jammed-or-stopped.json"
   },
   "history": [
     {
@@ -34,6 +35,13 @@
       "to": "researched",
       "by": "research",
       "reason": "The writer can build the clear-it / stop / claim diagnosis from supported claims. In both markets, the Barista Express and Barista Touch manuals give the same causes for a grinder that delivers nothing: empty hopper, blocked chamber or chute, moisture. They also cover the loud-noise row (a blockage or foreign object), the hopper-interlock row (Express only) and the thermal cut-out row (cool 30–60 minutes, then call support). The advanced-cleaning procedure, including the felt washer, is in the Express (US and UK) and Barista Touch US manuals. Breville's support article and the US warranty claim process were read. Two BBB owner reports were read: a Barista Touch that jammed twice, then stopped, with Breville naming a missing felt washer; and a Barista Touch whose grinder stopped. What the writer cannot state: no source gives signs that separate a jam from a failed part (hum, clicking, silence). There is no manufacturer source for a slipping clutch on these machines, and US warranty lengths are not confirmed. These are listed as unknowns."
+    },
+    {
+      "at": "2026-12-10T20:35:50.337Z",
+      "from": "researched",
+      "to": "briefed",
+      "by": "angle",
+      "reason": "This post can offer something the top pages don't. Breville's own article stops at an undescribed \"advanced grinder cleaning\" and never mentions support or warranty. Roasty Coffee covers only the Smart Grinder Pro. Seattle Coffee Gear is generic and names no model. Our post gives a stop rule built from the Barista Express and Touch manuals: run their grinder fixes in order, and if the grinder still fails after the 30–60 minute thermal cut-out cool-down or the jams come back after a full clean, call Breville or Sage. It also says what to have ready for that call. The sources don't map sounds to failed parts, so the post bases the stop on what the owner has already done, not on what the grinder sounds like."
     }
   ]
 }
