@@ -3,13 +3,14 @@
   "id": "breville-sage-warranty-repair-same-fault-accept-or-push-refund",
   "type": "new-post",
   "niche": "coffee",
-  "status": "idea",
+  "status": "idea_approved",
   "attempts": 0,
   "revisions": 0,
   "createdAt": "2026-12-10T18:11:16.964Z",
-  "updatedAt": "2026-12-10T18:11:16.964Z",
+  "updatedAt": "2026-12-10T19:06:32.080Z",
   "artifacts": {
-    "idea": "data/ideas/breville-sage-warranty-repair-same-fault-accept-or-push-refund.json"
+    "idea": "data/ideas/breville-sage-warranty-repair-same-fault-accept-or-push-refund.json",
+    "idea-judge": "data/idea-scores/breville-sage-warranty-repair-same-fault-accept-or-push-refund.json"
   },
   "history": [
     {
@@ -18,6 +19,13 @@
       "to": "idea",
       "by": "idea",
       "reason": "generated"
+    },
+    {
+      "at": "2026-12-10T19:06:32.080Z",
+      "from": "idea",
+      "to": "idea_approved",
+      "by": "idea-judge",
+      "reason": "Advance: verified repeat-failure complaints on BBB (US) and Trustpilot (UK). Breville's own US warranty allows repair, replacement or reimbursement at its discretion, which gives this guide a clear decision rule by market. Research should note that the Barista Touch BBB case was a paid repair, not a warranty one, and that it sits outside the current focus cluster."
     }
   ]
 }

@@ -1,0 +1,28 @@
+{
+  "scores": {
+    "demandEvidence": {
+      "score": 4,
+      "reason": "I opened 3 signals: BBB page 2 (2026-10-07, US, Barista Express leak back 9 days after a second repair, plus a 2026-10-06 Impress grinder fault back after repair), BBB page 4 (2026-09-08, US, Barista Touch still leaking after repair, but it was a paid $179.28 estimate, so the card's under-warranty framing is overstated for it; 2026-08-11 steamer failure again within 2 weeks, model unnamed) and Trustpilot page 4 (2026-11-25, GB, Bambino Plus intermittent cold water, replacement refused within the 2-year warranty), so 3 signals from two independent sites, all recent, with BBB page 1 and Trustpilot page 7 not opened and not counted."
+    },
+    "competitorGap": {
+      "score": 4,
+      "reason": "The search on this question returned Breville's US Limited Product Warranty page (opened), which lists the remedies but no escalation path, plus Trustpilot reviews and Home-Barista after-warranty threads (from the search snippet) that are anecdotes, and the card's Which? CRA page is UK-only, so nothing ranking combines a market-specific route with a repeat-failure decision."
+    },
+    "valueAddWithoutExperience": {
+      "score": 4,
+      "reason": "A decision rule built from published warranty terms (Breville's discretion to repair, replace or reimburse, and its 90-day-or-balance cover on repairs) and the UK Consumer Rights Act route via the retailer after a failed repair needs no hands-on testing."
+    },
+    "evidenceFeasibility": {
+      "score": 4,
+      "reason": "I opened breville.com/us/en/support/warranty.html: it covers repair, replacement or reimbursement at Breville's sole discretion and the longer of 90 days or the original balance after service, but not the warranty length, and Sage's UK warranty page and the CRA text still need to be opened in research."
+    },
+    "commercialFit": {
+      "score": 3,
+      "reason": "There is a real accept, keep or replace decision, and keeping a fixed machine is a valid outcome, but the card has no commercial path and the advice must stay consumer-rights-first rather than lean toward a new purchase."
+    },
+    "overlap": {
+      "score": 4,
+      "reason": "The published ageing-oracle-touch-repair-or-replace covers out-of-warranty old machines and the published bambino-plus-auto-steam-failing-fix-or-replace is about one fault, so neither covers repeat warranty failures and which party to ask; the overlapsWith ids on the card don't match existing slugs."
+    }
+  }
+}
