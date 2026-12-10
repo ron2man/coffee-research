@@ -1,0 +1,54 @@
+{
+  "slug": "breville-sage-warranty-repair-same-fault-refund-or-replace",
+  "itemId": "breville-sage-warranty-repair-same-fault-accept-or-push-refund",
+  "claims": [
+    {
+      "statement": "Breville's US warranty page tells owners 'DO NOT RETURN PRODUCT TO THE STORE'; they should have the model number, batch code or serial number and the sales receipt ready and contact Breville Consumer Support, which may send a prepaid shipping label. The page gives a turnaround of up to 10 business days plus shipping. California residents may instead return the product to the original retailer or to another retailer that sells the same Breville product.",
+      "claimIds": [
+        "breville-oracle/breville-us-claim-route"
+      ]
+    },
+    {
+      "statement": "Breville's US Limited Product Warranty page says that within the warranty period Breville may, at its sole discretion, repair the product with new or refurbished parts, replace it with a new or refurbished product, or reimburse the consumer the amount of the original purchase price; this is the 'SOLE AND EXCLUSIVE REMEDY UNDER THIS WARRANTY'. The page also says consumers 'MAY ALSO HAVE OTHER APPLICABLE RIGHTS WITH REGARD TO THE PRODUCT'.",
+      "claimIds": [
+        "breville-oracle/breville-us-warranty-remedies"
+      ]
+    },
+    {
+      "statement": "Under the US federal warranty law (Magnuson-Moss), the FTC's business guide says a warranty is 'full' only if the consumer gets, at the consumer's choice, a replacement or a full refund when the product can't be repaired after a reasonable number of tries. Breville's US warranty is a limited warranty, so a US owner has no right under the written warranty to choose a refund or replacement after repeated failed repairs.",
+      "claimIds": [
+        "breville-oracle/us-limited-warranty-no-lemon-right"
+      ]
+    },
+    {
+      "statement": "Breville's US warranty page says repaired or replaced products or parts will be warranted for the balance of the original warranty period or ninety (90) days from the date of warranty service, whichever is longer.",
+      "claimIds": [
+        "breville-oracle/breville-us-repaired-90-days"
+      ]
+    },
+    {
+      "statement": "Sage's UK guarantee page says the guarantee applies for 2 years from the date of original purchase unless stated otherwise.",
+      "claimIds": [
+        "breville-oracle/sage-uk-guarantee"
+      ]
+    },
+    {
+      "statement": "Sage's UK guarantee page says Sage will repair or replace the product or defective part at its sole discretion; if a product is replaced, the original guarantee period continues from the original purchase date and is not extended; service under the guarantee is provided exclusively by Sage and is not available through retailers. An owner who has already started a seller or retailer process should continue it, because duplicate claims aren't processed, and this doesn't affect their legal rights against the seller.",
+      "claimIds": [
+        "breville-oracle/sage-uk-guarantee-route-and-limits"
+      ]
+    },
+    {
+      "statement": "Under the UK Consumer Rights Act 2015, rights are against the retailer that sold the goods, not the manufacturer. There is a 30-day right to reject for a full refund; after 30 days the retailer gets one chance to repair or replace, normally picking whichever is cheaper or easier. If after one repair or one replacement the goods still don't conform, the consumer may use the price reduction or the final right to reject (one, not both). No deduction may be made for use if the final right to reject is used in the first 6 months. A consumer who still prefers a repair or replacement can ask the retailer for further attempts instead of a refund. After six months the buyer must prove the fault was there at the start.",
+      "claimIds": [
+        "breville-oracle/uk-cra-failed-repair-refund"
+      ]
+    },
+    {
+      "statement": "Breville's US warranty page says that after the warranty expires consumers may still buy replacement parts or have products repaired by one of Breville's authorized servicers. It lists no fees.",
+      "claimIds": [
+        "breville-oracle/breville-us-out-of-warranty"
+      ]
+    }
+  ]
+}
