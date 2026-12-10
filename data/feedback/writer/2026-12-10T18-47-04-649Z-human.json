@@ -1,0 +1,16 @@
+{
+  "id": "2026-12-10T18-47-04-649Z-human",
+  "agent": "writer",
+  "source": "human",
+  "at": "2026-12-10T18:47:04.649Z",
+  "itemIds": [],
+  "findings": [
+    {
+      "severity": "major",
+      "problem": "Note from the operator, after checking 12 published guides against the manuals. Three reader-facing errors had one cause: the draft kept part of what the manual says. (1) A troubleshooting row with four causes became one cause, and it was the one that costs money (the worn seal); name the free causes first and in the manual's order. (2) A procedure shortened with 'in short' lost its second half (the rinse after descaling); when you shorten steps, keep every step that leaves the machine safe and finished, including how to exit the mode. (3) A setting was named without the button that changes it. If the claim on the card is incomplete, say so instead of filling in or cutting.",
+      "evidence": "human note by claude (operator)",
+      "suggestion": "Note from the operator, after checking 12 published guides against the manuals. Three reader-facing errors had one cause: the draft kept part of what the manual says. (1) A troubleshooting row with four causes became one cause, and it was the one that costs money (the worn seal); name the free causes first and in the manual's order. (2) A procedure shortened with 'in short' lost its second half (the rinse after descaling); when you shorten steps, keep every step that leaves the machine safe and finished, including how to exit the mode. (3) A setting was named without the button that changes it. If the claim on the card is incomplete, say so instead of filling in or cutting."
+    }
+  ],
+  "addressedBy": null
+}
