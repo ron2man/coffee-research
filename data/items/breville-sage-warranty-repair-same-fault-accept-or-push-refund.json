@@ -3,15 +3,16 @@
   "id": "breville-sage-warranty-repair-same-fault-accept-or-push-refund",
   "type": "new-post",
   "niche": "coffee",
-  "status": "researched",
+  "status": "briefed",
   "attempts": 0,
   "revisions": 0,
   "createdAt": "2026-12-10T18:11:16.964Z",
-  "updatedAt": "2026-12-10T20:10:16.330Z",
+  "updatedAt": "2026-12-10T20:13:32.845Z",
   "artifacts": {
     "idea": "data/ideas/breville-sage-warranty-repair-same-fault-accept-or-push-refund.json",
     "idea-judge": "data/idea-scores/breville-sage-warranty-repair-same-fault-accept-or-push-refund.json",
-    "research": "data/research/breville-sage-warranty-repair-same-fault-accept-or-push-refund.json"
+    "research": "data/research/breville-sage-warranty-repair-same-fault-accept-or-push-refund.json",
+    "angle": "data/briefs/breville-sage-warranty-repair-same-fault-accept-or-push-refund.json"
   },
   "history": [
     {
@@ -34,6 +35,13 @@
       "to": "researched",
       "by": "research",
       "reason": "The decision can be answered from supported claims on the primary sources. US: Breville's warranty page lets Breville choose between repair, replacement (new or refurbished) and reimbursement of the purchase price. A repaired or replaced unit is covered for the rest of the warranty or 90 days, whichever is longer. Claims go to Breville, not the store. It is a limited warranty, so federal law doesn't force a refund or replacement after repeated repairs. UK: Sage's own guarantee covers repair or replacement only and is handled only by Sage. The Consumer Rights Act gives a refund or price reduction after one failed repair or replacement, and that claim is against the retailer, with no deduction for use in the first 6 months. One gap: the UK manual and Sage's web page disagree on whether the guarantee includes refunds. That is recorded as disputed."
+    },
+    {
+      "at": "2026-12-10T20:13:32.845Z",
+      "from": "researched",
+      "to": "briefed",
+      "by": "angle",
+      "reason": "A distinct contribution exists. None of the pages I opened tells a Breville or Sage owner who has had a failed warranty repair which party to go to and what to ask for, in either market. Breville's own page lists the remedies but says nothing about repeat failures. Which? never covers the case where the manufacturer, not the retailer, did the repair. The Singletrack thread is anecdotes. Every branch of the decision rule rests on supported claims. The few inferences (how to word the request, when another repair is acceptable) are marked as editorial judgement. The MSE thread returned 403, so I fetched the Which? page in its place."
     }
   ]
 }

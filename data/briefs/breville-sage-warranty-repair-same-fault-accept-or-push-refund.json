@@ -1,0 +1,82 @@
+{
+  "thesis": "When the same fault comes back after a warranty repair, stop asking only for another repair: in the US ask Breville in writing to use its replacement or reimbursement option, and in the UK take the repeat fault to the shop that sold it, because Sage's guarantee gives you no right to a refund and the Consumer Rights Act does.",
+  "reader": "An owner of a Breville (US) or Sage (UK) espresso machine, mainly a Barista Express, Pro, Touch, Impress or Bambino Plus, that is still under warranty, has been repaired once or twice, and has the same fault (leak, grinder, steam, cold water) again. They are being offered another mail-in repair or a refurbished unit.",
+  "readerDecision": "Accept another repair or a refurbished unit, or push for a replacement or refund. Also decide who to ask: Breville or Sage, or the shop they bought it from.",
+  "whatCompetitorsMiss": [
+    "Breville's US warranty page lists reimbursement of the purchase price as a remedy but gives no guidance on repeated failed repairs. It sends the owner to the phone line. None of the reviewed pages tells a US owner to ask Breville, in writing, to use that option.",
+    "Which?'s faulty-goods guide covers failed repairs by the retailer. It never covers the common case where Sage, not the retailer, did the repair, and it doesn't mention Sage or coffee machines.",
+    "None of the reviewed pages says that Sage's UK guarantee is repair-or-replace at Sage's choice, is handled only by Sage, and doesn't extend the guarantee period when the machine is replaced. None says that this is why a refund has to come through the retailer instead.",
+    "Breville's page states the 'balance of warranty or 90 days' cover after a repair. None of the reviewed pages turns that into a check on whether to accept another repair or a refurbished unit.",
+    "The Singletrack thread advises dealing with the seller rather than Sage, but only as one owner's experience. No reviewed page gives a market-by-market rule (US vs UK, and the 30-day, 6-month and after-6-months windows in the UK)."
+  ],
+  "ourContribution": "decision-rule",
+  "contributionDetail": "A decision rule by market, with a keep-it path.\n\nStep 0, for both markets: confirm it really is the same fault. Use the reader's own machine and paperwork: film the fault happening, with the date showing, and find the service paperwork with the repair date and case number. If the symptom might be maintenance (cleaning or descale alerts, grind), rule that out with our existing guides in one line each before you claim. Don't rewrite their steps.\n\nUS (Breville):\n(a) Claim with Breville Consumer Support, not the store. California residents may instead go to the original retailer or another retailer that sells the same product (breville-us-claim-route).\n(b) Breville chooses repair (new or refurbished parts), replacement (new or refurbished) or reimbursement of the purchase price. The owner can't demand one, but reimbursement is on Breville's own list (breville-us-warranty-remedies).\n(c) It is a limited warranty, so the written warranty gives no right to choose a refund after repeated failed repairs. The page also says owners 'may also have other applicable rights' (us-limited-warranty-no-lemon-right).\n(d) Editorial judgement: after the second appearance of the same fault, ask in writing for replacement or reimbursement, list the dates and case numbers, and attach the video.\n(e) If you accept another repair or a refurbished unit, it is covered for the rest of the original warranty or 90 days, whichever is longer (breville-us-repaired-90-days). Editorial judgement: accepting is reasonable when that cover still gives you room to send it back again. Write down the date that cover ends.\n\nUK (Sage):\n(a) Sage's guarantee is repair or replace at Sage's choice, handled only by Sage. A replacement doesn't extend the 2-year period. Don't run a Sage claim and a retailer claim at the same time, because duplicate claims aren't processed (sage-uk-guarantee-route-and-limits, sage-uk-guarantee).\n(b) The refund route is the Consumer Rights Act against the retailer. Within 30 days you can reject the machine for a full refund. After that, the retailer gets one repair or replacement. If that fails, you choose a price reduction or the final right to reject, with no deduction for use in the first 6 months. After 6 months a fair-use deduction can apply and you must show the fault was there from the start (uk-cra-failed-repair-refund).\n(c) Say plainly that the sources don't settle whether a repair done by Sage counts as the retailer's 'one repair'. Editorial judgement: write to the retailer anyway, describe the failed repair, and ask for a refund or price reduction.\n(d) If you bought from Sage directly, Sage is also the retailer.\n(e) The keep path in both markets: if the fault is now fixed and only the delay hurt, keep the machine and log the date its cover ends.\n\nOther markets: the post covers only US and UK terms and tells other readers to check their local warranty page.\n\nEnding: if the machine is out of warranty, Breville offers parts or repair by its authorised servicers (breville-us-out-of-warranty). Link the repair-or-replace guide for that decision.",
+  "mustInclude": [
+    "Recommendation in the first paragraph: after the same fault returns, ask for a replacement or refund from the party that owes you one. That is Breville in the US and the retailer in the UK. Don't just book another repair by default.",
+    "The test the reader runs on what they own: film the fault with the date visible, and find the repair paperwork with the service date and case number. In the US, work out when the 'rest of warranty or 90 days, whichever is longer' cover ends.",
+    "The US/UK split, stated as a real per-market difference. US: claim with Breville, not the store, with the California retailer exception. Breville picks repair, replacement or reimbursement, and the limited warranty gives no right to choose. UK: Sage's guarantee is repair-or-replace, handled only by Sage, and a replacement doesn't extend the period. Refund rights under the Consumer Rights Act are against the retailer.",
+    "The UK timeline as numbers: 30-day right to reject, one repair or replacement by the retailer, then a price reduction or final right to reject. No deduction for use in the first 6 months. After 6 months, a fair-use deduction and the burden of proof is on the buyer.",
+    "An honest caveat that the sources don't settle whether a repair done by Sage counts as the retailer's one repair under the Act.",
+    "Don't run a Sage guarantee claim and a retailer claim at the same time: Sage says duplicate claims aren't processed.",
+    "A refurbished replacement is allowed under both brands' terms. In the US its cover is the rest of the warranty or 90 days. In the UK a replacement doesn't extend the original period.",
+    "A short written-request checklist (dates, case numbers, video, what you are asking for), marked as editorial advice.",
+    "A 'When I'd choose differently' section: accept one more repair or a refurbished unit when the cover window still leaves room to claim again, or when you need a working machine fast.",
+    "Keep-yours path: if the repair actually fixed it and only the wait hurt, keep it and note the date your cover ends.",
+    "A one-line note that readers outside the US and UK should check their local warranty terms, because this post covers only those two.",
+    "Link {{guide:ageing-oracle-touch-repair-or-replace|repair or replace an out-of-warranty machine}} for the case where the warranty has run out.",
+    "Where a symptom might be maintenance or dial-in rather than a defect, give one line each linking {{guide:barista-express-pro-clean-descale-routine}}, {{guide:barista-pro-stops-after-seconds-three-beeps}} or {{guide:bambino-little-or-no-water-through-coffee}}. Don't rewrite their steps."
+  ],
+  "leaveOut": [
+    "Any claim that Sage's UK guarantee includes refunds. The manual and the web page disagree, so the claim is disputed.",
+    "Any statement that US owners have no legal rights at all. State lemon laws and implied-warranty (UCC) claims were not researched.",
+    "Any number of failed repairs after which Breville switches to replacement (an unverified forum snippet).",
+    "The claim that a gift or prize machine has no Consumer Rights Act claim (unverified).",
+    "Credit card chargebacks, Section 75 and small-claims procedure details. Section 75 wasn't carded.",
+    "Australian, Canadian or other market consumer law (not researched).",
+    "Specific BBB or Trustpilot complaint amounts and discount offers (not carded).",
+    "Whether a refurbished unit's condition is disclosed (unknown).",
+    "Prices, repair costs, model-by-model warranty lengths and spec tables.",
+    "Any 'we tested' or first-hand repair experience.",
+    "Fault-specific troubleshooting steps. Link the existing guides instead."
+  ],
+  "assets": [
+    "warranty-repeat-fault-next-step"
+  ],
+  "offerTouchpoints": [
+    {
+      "productId": "barista-express",
+      "role": "dont-buy"
+    }
+  ],
+  "claimIds": [
+    "breville-oracle/breville-us-warranty-remedies",
+    "breville-oracle/breville-us-repaired-90-days",
+    "breville-oracle/breville-us-claim-route",
+    "breville-oracle/us-limited-warranty-no-lemon-right",
+    "breville-oracle/sage-uk-guarantee-route-and-limits",
+    "breville-oracle/uk-cra-failed-repair-refund",
+    "breville-oracle/sage-uk-guarantee",
+    "breville-oracle/breville-us-out-of-warranty"
+  ],
+  "competitorsReviewed": [
+    {
+      "url": "https://www.breville.com/en-us/support/warranty",
+      "summary": "Opened in this run. Breville's US limited warranty: at its sole discretion, Breville repairs (new or refurbished parts), replaces (new or refurbished) or reimburses the purchase price. Repaired units are covered for the rest of the warranty or 90 days. Owners must claim with Breville, not the store (California excepted). Misses: no guidance on what happens after repeated failed repairs, and nothing on how to ask for the reimbursement option. It refers owners to the phone line."
+    },
+    {
+      "url": "https://www.which.co.uk/consumer-rights/advice/how-to-get-a-faulty-product-replaced-or-repaired",
+      "summary": "Opened in this run (fetched in place of an MSE thread that returned 403). A generic UK faulty-goods guide: rights are against the retailer, a manufacturer guarantee is a separate contract, a failed repair opens a refund or price reduction, there's no deduction in the first 6 months, and complaints should be written. Misses: doesn't cover a manufacturer having already done the repair, doesn't mention Sage or coffee machines, and gives no rule for choosing between Sage and the retailer."
+    },
+    {
+      "url": "https://singletrackworld.com/forum/off-topic/sage-coffee-machine-psa/paged/3/",
+      "summary": "Opened in this run. A UK owner thread: a replacement machine from the seller tripped the consumer unit within seconds, Sage didn't answer emails, the poster distrusts 'refurbished' claims and advises putting refund demands to the seller in writing. Misses: only anecdotes. No mention of the Consumer Rights Act timeline, Sage's guarantee terms, or the US situation, and the thread ends without a resolution."
+    }
+  ],
+  "titleOptions": [
+    "Same fault after a warranty repair? Who to ask for a refund",
+    "Espresso machine broke again after repair: accept it or push back?",
+    "Breville or Sage repair failed? Ask the right party for a refund"
+  ],
+  "slug": "breville-sage-warranty-repair-same-fault-refund-or-replace",
+  "metaDescription": "Breville or Sage machine failed again after a warranty repair? Who to ask, what to ask for, and when one more repair is fine."
+}
