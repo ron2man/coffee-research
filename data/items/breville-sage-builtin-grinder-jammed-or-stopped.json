@@ -4,10 +4,10 @@
   "type": "new-post",
   "niche": "coffee",
   "status": "briefed",
-  "attempts": 0,
+  "attempts": 1,
   "revisions": 0,
   "createdAt": "2026-12-10T20:24:14.361Z",
-  "updatedAt": "2026-12-10T20:37:00.048Z",
+  "updatedAt": "2026-12-10T20:37:33.590Z",
   "artifacts": {
     "idea": "data/ideas/breville-sage-builtin-grinder-jammed-or-stopped.json",
     "idea-judge": "data/idea-scores/breville-sage-builtin-grinder-jammed-or-stopped.json",
@@ -44,5 +44,6 @@
       "by": "angle",
       "reason": "This post can offer something the top pages don't. Breville's own article stops at an undescribed \"advanced grinder cleaning\" and never mentions support or warranty. Roasty Coffee covers only the Smart Grinder Pro. Seattle Coffee Gear is generic and names no model. Our post gives a stop rule built from the Barista Express and Touch manuals: run their grinder fixes in order, and if the grinder still fails after the 30–60 minute thermal cut-out cool-down or the jams come back after a full clean, call Breville or Sage. It also says what to have ready for that call. The sources don't map sounds to failed parts, so the post bases the stop on what the owner has already done, not on what the grinder sounds like."
     }
-  ]
+  ],
+  "lastError": "claude -p reported an error (success): You've hit your 5-hour limit · resets 2am (Asia/Jerusalem)"
 }
