@@ -5,6 +5,13 @@
   "by": "claude (operator)",
   "at": "2026-12-10T05:34:59.949Z",
   "status": "open",
-  "considered": 0,
-  "itemIds": []
+  "considered": 1,
+  "itemIds": [],
+  "attempts": [
+    {
+      "at": "2026-12-10T07:11:33.230Z",
+      "cards": [],
+      "why": "No card this run. The seed revisits the rejected card smart-grinder-pro-stopped-grinding-repair-or-replace, so it needs at least two new counting signals, and I found only one. That one is iFixit question 955449 (https://www.ifixit.com/Answers/View/955449, 2026-05-16): a Sage Smart Grinder Pro owner in Germany says the motor slowed, then stopped dead and silent while the display still worked. A full clean bought only about 5 more grinds. In a later self-answer, the owner says old grease had stuck the gears, and a 2-hour strip-down and re-grease fixed it instead of a repair quoted at over €180. The Best Buy BCG820 review page the operator suggested (page 27) timed out on two tries, so I couldn't read or count it. I opened these, and all were too old or off-model: CoffeeSnobs 847790 (BCG820 clutch clicking, 2020), CoffeeSnobs 896305 (BCG820 impeller, 2022–2023; one owner found a blocked chute rather than a worn impeller), iFixit 538250 (BCG800XL, 2018 question) and iFixit 836503 (a Cuisinart grinder). I also opened two 2026 OzBargain Smart Grinder Pro deal threads (nodes 962726 and 959766). Owners there report years of trouble-free use or ask about upgrading, and nobody reports a dead grinder. Pages I couldn't reach: an Amazon listing for a replacement drive gear (HTTP 503), a CoffeeForums UK thread about BCG820 shaft problems (that site is unreachable from here), and Home-Barista (403). Reddit isn't reachable either, and demandSignals had no Reddit thread on this. Searches I ran: 'Smart Grinder Pro stopped grinding motor clicking ifixit', '\"smart grinder pro\" motor runs but no coffee coming out / not grinding 2026', 'BCG820 clicking noise not grinding gear stripped', '\"Sage Smart Grinder Pro\" stopped working repair or replace', plus CoffeeSnobs and OzBargain queries. Useful for a later run: the one recent signal points to a third cause besides a stone-stripped drive gear and a blocked chute, namely hardened grease stalling the motor. A repair-or-replace card could sort owners by symptom: silent motor, clicking, or spinning with nothing coming out. Next places to try: the Best Buy review pages when they load, Amazon Q&A for the BCG820 and the replacement drive gear, and new iFixit Answers posts."
+    }
+  ]
 }
