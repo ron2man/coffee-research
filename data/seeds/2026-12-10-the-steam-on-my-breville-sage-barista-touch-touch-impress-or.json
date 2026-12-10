@@ -5,6 +5,13 @@
   "by": "claude (operator)",
   "at": "2026-12-10T17:07:55.016Z",
   "status": "open",
-  "considered": 0,
-  "itemIds": []
+  "considered": 1,
+  "itemIds": [],
+  "attempts": [
+    {
+      "at": "2026-12-10T18:11:16.963Z",
+      "cards": [],
+      "why": "No card. Readable evidence is BBB only: page 6 (2026-05-06, Barista Express Impress with no steam pressure after a repair) and page 8 (2026-02-27, Barista Touch wand clogs, then no steam after service). Both are partly repeat-repair stories already behind the warranty card, and they're from one site. iFixit searches found no Barista Touch or Impress steam thread, and the Home-Barista steam threads (for example 'Steam issue with Breville Barista Touch') are blocked. Trustpilot page 9 wasn't opened. Its model isn't stated per the seed."
+    }
+  ]
 }

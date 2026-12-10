@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "breville-sage-warranty-repair-same-fault-accept-or-push-refund",
+  "type": "new-post",
+  "niche": "coffee",
+  "status": "idea",
+  "attempts": 0,
+  "revisions": 0,
+  "createdAt": "2026-12-10T18:11:16.964Z",
+  "updatedAt": "2026-12-10T18:11:16.964Z",
+  "artifacts": {
+    "idea": "data/ideas/breville-sage-warranty-repair-same-fault-accept-or-push-refund.json"
+  },
+  "history": [
+    {
+      "at": "2026-12-10T18:11:16.964Z",
+      "from": null,
+      "to": "idea",
+      "by": "idea",
+      "reason": "generated"
+    }
+  ]
+}

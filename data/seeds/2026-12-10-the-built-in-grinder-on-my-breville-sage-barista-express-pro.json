@@ -5,6 +5,13 @@
   "by": "claude (operator)",
   "at": "2026-12-10T17:07:52.437Z",
   "status": "open",
-  "considered": 0,
-  "itemIds": []
+  "considered": 1,
+  "itemIds": [],
+  "attempts": [
+    {
+      "at": "2026-12-10T18:11:16.961Z",
+      "cards": [],
+      "why": "No card. I couldn't find one cause with two counting signals. BBB page 2 now shows a Barista Express Impress grinder bogging down (2026-10-06) and a Barista Express with a 'grinding mechanism defect' across four units (2026-10-05). BBB page 1 shows a Touch grinder failure (2026-11-04) and a Barista Pro with burr-on-burr contact (2026-10-23). These are different causes. The coffeeforums.com BES870XL 'pop' thread (2025-01-27) loads, but the poster's country isn't stated and it has no replies. An iFixit search found nothing Barista Express specific. Home-Barista results are blocked."
+    }
+  ]
 }
