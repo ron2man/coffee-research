@@ -1,6 +1,7 @@
 // The feedback loop: checks → critic → tuner → human applies or rejects.
 import test from 'node:test';
 import assert from 'node:assert/strict';
+import { spawnSync } from 'node:child_process';
 import { cpSync, mkdirSync, mkdtempSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
@@ -11,6 +12,7 @@ import { tick } from '../scheduler/tick.mjs';
 import { listFeedback, listProposals, openFeedback, readReviewState } from '../feedback/store.mjs';
 import { addHumanNote, applyProposal, diffProposal, rejectProposal } from '../feedback/cli.mjs';
 import { runChecks } from '../feedback/checks.mjs';
+import { artifactOfRun } from '../feedback/loop.mjs';
 
 const fixture = (name) => JSON.parse(readFileSync(join(repoRoot, 'engine/agents', name, 'fixtures', 'valid.json'), 'utf8'));
 // Give the loop agents a prompt so the planner does not skip them.
@@ -249,4 +251,38 @@ test('open proposals apply themselves after the veto window unless held, stale o
   assert.deepEqual(status, { 'idea-due': 'applied', 'idea-young': 'open', 'idea-held': 'open', 'idea-stale': 'rejected', 'idea-broken': 'rejected' });
   assert.ok(written.includes(files[0]) && !written.includes(files[4]));
   assert.match(listProposals(root).find((p) => p.id === 'idea-broken').rejectionReason, /engine check failed/);
+});
+
+test('the critic gets the artifact each run wrote, not the latest one twice', (t) => {
+  // 2026-12-07: the post judge's revise and its later pass showed the same (second) review.
+  const root = sandbox(t);
+  const path = 'data/reviews/x.json';
+  const runGit = (args, at) => {
+    const result = spawnSync('git', ['-c', 'user.name=t', '-c', 'user.email=t@t.test', '-c', 'commit.gpgsign=false', ...args], { cwd: root, encoding: 'utf8', env: { ...process.env, ...(at ? { GIT_AUTHOR_DATE: at, GIT_COMMITTER_DATE: '2026-12-09T00:00:00Z' } : {}) } });
+    assert.equal(result.status, 0, result.stderr);
+  };
+  const commit = (value, at) => {
+    writeFileSync(join(root, path), JSON.stringify({ verdict: value }));
+    runGit(['add', path]);
+    runGit(['commit', '-qm', value], at);
+  };
+  const entry = (at, to) => ({ at, by: 'post-judge', from: 'drafted', to, reason: to });
+  const [first, second, third] = [entry('2026-12-06T06:07:02.364Z', 'briefed'), entry('2026-12-06T11:07:51.122Z', 'briefed'), entry('2026-12-06T15:00:00.500Z', 'passed')];
+  const item = { id: 'x', artifacts: { 'post-judge': path }, history: [first, { ...entry('2026-12-06T10:00:00.000Z', 'drafted'), by: 'writer' }, second, third] };
+  mkdirSync(join(root, 'data/reviews'), { recursive: true });
+
+  writeFileSync(join(root, path), JSON.stringify({ verdict: 'latest' }));
+  assert.deepEqual(artifactOfRun(root, item, 'post-judge', third).artifact, { verdict: 'latest' }, 'works without git');
+  assert.equal(artifactOfRun(root, item, 'post-judge', first).artifact, null, 'without history an earlier run has no artifact');
+
+  runGit(['init', '-q']);
+  commit('at the cut', '2026-12-06T06:30:00Z'); // the first commit of a shallow clone says nothing about a run
+  assert.equal(artifactOfRun(root, item, 'post-judge', first).artifact, null);
+  commit('revise', '2026-12-06T06:07:02Z'); // same second as the run; a rebase moved the committer date
+  commit('pass', '2026-12-06T15:00:01Z');
+  assert.deepEqual(artifactOfRun(root, item, 'post-judge', first).artifact, { verdict: 'revise' });
+  assert.deepEqual(artifactOfRun(root, item, 'post-judge', third).artifact, { verdict: 'pass' });
+  const lost = artifactOfRun(root, item, 'post-judge', second);
+  assert.equal(lost.artifact, null, 'a run whose text was never committed does not borrow another run\'s');
+  assert.match(lost.note, /later run replaced/);
 });

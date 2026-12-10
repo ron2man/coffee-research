@@ -1,5 +1,6 @@
 // The feedback loop: the critic reviews each pipeline agent's recent outputs, the tuner turns
 // open feedback into a prompt proposal, and a human applies or rejects it (npm run prompt).
+import { spawnSync } from 'node:child_process';
 import { createHash } from 'node:crypto';
 import { existsSync, readFileSync } from 'node:fs';
 import { join } from 'node:path';
@@ -9,7 +10,37 @@ import { addFeedback, listProposals, openFeedback, proposalId, readReviewState, 
 
 const hourMs = 3_600_000;
 
-/** Every output an agent produced after `since`, newest artifact per item. */
+const git = (root, args) => {
+  const result = spawnSync('git', args, { cwd: root, encoding: 'utf8', maxBuffer: 20_000_000 });
+  return result.status === 0 ? result.stdout : null;
+};
+
+/**
+ * The artifact one run wrote. Artifacts keep one file per item, so a second run (a redraft, a second
+ * review) replaces the first one's text. The latest run's artifact is the current file; an earlier
+ * run's is read from the commit its tick made: the first one that touched the file after the run and
+ * before the same agent's next run. Author dates, because a rebase moves committer dates. A commit
+ * without a parent is skipped: in a shallow clone it holds whatever the file was at the cut.
+ * Returns { artifact, note? }; artifact is null when that run's text can't be found, never another run's.
+ */
+export function artifactOfRun(root, item, agentName, entry) {
+  const path = item.artifacts[agentName];
+  if (!path) return { artifact: null };
+  const next = item.history.filter((h) => h.by === agentName && h.at > entry.at).map((h) => h.at).sort()[0];
+  if (!next) return { artifact: existsSync(join(root, path)) ? readJson(join(root, path)) : null };
+  const seconds = (at) => Math.floor(Date.parse(at) / 1000);
+  const commits = (git(root, ['log', '--format=%H%x09%at%x09%P', '--', path]) ?? '').split('\n').filter(Boolean)
+    .map((line) => line.split('\t')).filter(([, , parents]) => parents)
+    .map(([hash, at]) => ({ hash, at: Number(at) })).sort((a, b) => a.at - b.at);
+  const own = commits.find((c) => c.at >= seconds(entry.at) && c.at < seconds(next));
+  const text = own ? git(root, ['show', `${own.hash}:${path}`]) : null;
+  try {
+    if (text) return { artifact: JSON.parse(text) };
+  } catch { /* not readable as this run's artifact */ }
+  return { artifact: null, note: 'A later run replaced this artifact and its text was not found. Judge this output by its reason only.' };
+}
+
+/** Every output an agent produced after `since`, oldest first. */
 function outputsSince(agentName, items, since) {
   const out = [];
   for (const item of items) {
@@ -59,14 +90,10 @@ export function buildReviewInput({ root, niche, agents, candidate }) {
   return {
     today: new Date().toISOString().slice(0, 10),
     target: { name: target.name, description: target.description, instructions: instructionsFor(target, root, niche.id) },
-    outputs: candidate.entries.map(({ item, entry }) => ({
-      itemId: item.id,
-      at: entry.at,
-      movedTo: entry.to,
-      reason: entry.reason,
-      artifact: item.artifacts[target.name] && existsSync(join(root, item.artifacts[target.name]))
-        ? readJson(join(root, item.artifacts[target.name])) : null,
-    })),
+    outputs: candidate.entries.map(({ item, entry }) => {
+      const { artifact, note } = artifactOfRun(root, item, target.name, entry);
+      return { itemId: item.id, at: entry.at, movedTo: entry.to, reason: entry.reason, artifact, ...(note ? { artifactNote: note } : {}) };
+    }),
     openFeedback: openFeedback(root, target.name).map(entryView),
     // What the agent actually searched, fetched and read in its recent runs, and what failed.
     recentRuns: readRunLogs(root, { agent: target.name, limit: 5 }).map((log) => ({
