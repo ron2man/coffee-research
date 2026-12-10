@@ -1,0 +1,18 @@
+{
+  "id": "2026-12-10T20-16-55-066Z-check",
+  "agent": "writer",
+  "source": "check",
+  "at": "2026-12-10T20:16:55.066Z",
+  "itemIds": [
+    "breville-sage-warranty-repair-same-fault-accept-or-push-refund"
+  ],
+  "findings": [
+    {
+      "severity": "minor",
+      "problem": "breville-sage-warranty-repair-same-fault-accept-or-push-refund: product breville-oracle is never named with {{product:breville-oracle}}, so its name won't adapt per market",
+      "evidence": "deterministic check",
+      "suggestion": "Address in the prompt if it recurs."
+    }
+  ],
+  "addressedBy": null
+}

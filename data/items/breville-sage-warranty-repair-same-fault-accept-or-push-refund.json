@@ -3,17 +3,18 @@
   "id": "breville-sage-warranty-repair-same-fault-accept-or-push-refund",
   "type": "new-post",
   "niche": "coffee",
-  "status": "briefed",
+  "status": "drafted",
   "attempts": 0,
   "revisions": 0,
   "createdAt": "2026-12-10T18:11:16.964Z",
-  "updatedAt": "2026-12-10T20:15:04.632Z",
+  "updatedAt": "2026-12-10T20:16:55.068Z",
   "artifacts": {
     "idea": "data/ideas/breville-sage-warranty-repair-same-fault-accept-or-push-refund.json",
     "idea-judge": "data/idea-scores/breville-sage-warranty-repair-same-fault-accept-or-push-refund.json",
     "research": "data/research/breville-sage-warranty-repair-same-fault-accept-or-push-refund.json",
     "angle": "data/briefs/breville-sage-warranty-repair-same-fault-accept-or-push-refund.json",
-    "toolsmith": "data/tools/breville-sage-warranty-repair-same-fault-accept-or-push-refund.json"
+    "toolsmith": "data/tools/breville-sage-warranty-repair-same-fault-accept-or-push-refund.json",
+    "writer": "content/drafts/breville-sage-warranty-repair-same-fault-accept-or-push-refund.json"
   },
   "history": [
     {
@@ -43,6 +44,13 @@
       "to": "briefed",
       "by": "angle",
       "reason": "A distinct contribution exists. None of the pages I opened tells a Breville or Sage owner who has had a failed warranty repair which party to go to and what to ask for, in either market. Breville's own page lists the remedies but says nothing about repeat failures. Which? never covers the case where the manufacturer, not the retailer, did the repair. The Singletrack thread is anecdotes. Every branch of the decision rule rests on supported claims. The few inferences (how to word the request, when another repair is acceptable) are marked as editorial judgement. The MSE thread returned 403, so I fetched the Which? page in its place."
+    },
+    {
+      "at": "2026-12-10T20:16:55.068Z",
+      "from": "briefed",
+      "to": "drafted",
+      "by": "writer",
+      "reason": "Cards opened: knowledge/machines/breville-oracle.md (holds all eight brief claims; all eight are `supported`). I also checked that knowledge/machines/barista-express.md, barista-pro.md and bambino-plus.md exist, because those machines are named once in the opening as tokens. No facts about them are stated. Market handling: the same body runs in every market, so the per-market split is written by what the reader can see on their own warranty page. One edition says \"DO NOT RETURN PRODUCT TO THE STORE\"; the other says service is \"provided exclusively by\" the manufacturer. The Consumer Rights Act 2015 is named as the law, and no country names are used. Sources are named only in the last section. Deviations from the brief: (1) mustInclude says a refurbished replacement is allowed under both brands' terms. The card supports that only for the \"do not return to the store\" edition; for the guarantee-page edition the card notes the page doesn't say. So the body says the second page doesn't say, and nothing more. Please research whether the guarantee page allows refurbished replacements. (2) \"If you bought direct from the manufacturer, it is also the retailer\" comes only from a card note, not a claim statement. I wrote it as plain reasoning (\"if it sold you the machine, it is the seller\") with no claim ID. (3) After 6 months the claim statement supports only that the no-deduction rule is limited to the first 6 months and that the buyer must prove the fault was there at the start. So the body doesn't promise a specific fair-use deduction. The disputed refund-wording claim is not used. Lemon-law and state-law rights are stated as not researched. offerIds is empty because the answer is to buy nothing. The barista-express touchpoint is dont-buy. Suggested follow-ups: a shared brand-policy card for warranty claims, and research for other markets."
     }
   ]
 }
