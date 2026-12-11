@@ -3,11 +3,11 @@
   "id": "breville-sage-builtin-grinder-jammed-or-stopped",
   "type": "new-post",
   "niche": "coffee",
-  "status": "briefed",
+  "status": "drafted",
   "attempts": 0,
   "revisions": 1,
   "createdAt": "2026-12-10T20:24:14.361Z",
-  "updatedAt": "2026-12-11T08:06:33.714Z",
+  "updatedAt": "2026-12-11T10:06:58.390Z",
   "artifacts": {
     "idea": "data/ideas/breville-sage-builtin-grinder-jammed-or-stopped.json",
     "idea-judge": "data/idea-scores/breville-sage-builtin-grinder-jammed-or-stopped.json",
@@ -59,6 +59,13 @@
       "to": "briefed",
       "by": "post-judge",
       "reason": "I searched \"barista express grinder stopped working\" and opened four competitor pages. Two answer the reader's question: Breville's own support article and howtofixit.net. The top result, an iFixit Answers thread, is about a different problem: dose control that won't stop grinding, with no answers posted. So I also opened Roasty Coffee, which is Smart Grinder Pro–only. Home-barista.com was skipped (403). The draft beats all of them on the reader's real decision. It gives a fixed order of the manual's fixes, uses the 30–60 minute cut-out from these machines' manuals instead of a generic 5 or 20 minutes, includes the Express FILTER SIZE LED signal, gives the felt washer / metal washer / grind fan refit order, and sets a clear rule for when to stop and call support. It also says plainly that the grinder's sound doesn't tell you which part has failed. The voice is human and honest, and the ending stands alone (\"Making the call\" plus the warranty-repeat-fault tool, which exists). Nothing is offered for sale, which is correct for a jam.\n\nLinks: 0 inline links in the prose, 3 {{guide:…}} links (all published), and 7 source URLs inside the \"How this guide was put together\" section. That is within budget and in line with published posts. No temperatures. Products use tokens; market-specific names appear only in the sources section.\n\nOne blocking problem: step 7 says the Touch owner's grinder \"jammed twice, months apart and on different beans\". The card and the claim support \"jammed twice on different beans\" but not \"months apart\", so that detail is invented. It is a one-phrase fix. There are no automated blocking checks."
+    },
+    {
+      "at": "2026-12-11T10:06:58.390Z",
+      "from": "briefed",
+      "to": "drafted",
+      "by": "writer",
+      "reason": "Revision for the post-judge's blocking action. Cards opened in this run: /home/ron/projects/coffee-research-bot/knowledge/machines/barista-express.md and /home/ron/projects/coffee-research-bot/knowledge/machines/breville-barista-touch.md. I also opened the previous draft (content/drafts/breville-sage-builtin-grinder-jammed-or-stopped.json) to compare. Every claim ID in `claims` comes from these two cards and has status `supported`. The warranty length, sound-to-part mapping and part numbers are `unknown` in the cards. They appear in the prose only as unknowns, with no claim IDs.\n\nChanges I made (all others are unchanged from the previous draft):\n1. Blocking fix, step 7: \"a Touch owner's grinder jammed twice, months apart and on different beans, then stopped completely\" is now \"a Touch owner's grinder jammed twice, on different beans, then stopped completely\". The matching `claims` statement already read \"jammed twice on different beans\" and is unchanged.\n2. Optional, warranty section: \"repairs by unauthorised parties\" is now \"repairs by unauthorized parties\" (this also changes the matching `claims` statement).\n3. Optional, step 6: \"or to 15 on the Touch (that's the edition of the Touch manual that has this section)\" is now \"or to 15 on the Touch, per the Touch manual edition that includes this section\".\n4. Optional, the \"Keep yours\" section no longer repeats steps 2–5. It now reads: \"You can run this tonight on the machine you already have: work through steps 2 to 5 above, and after each one write down the date and what happened. If it grinds normally again, the grinder was blocked, not broken, so keep using it. If it doesn't, those dated notes are exactly what support will want to hear.\"\n\nThe title, seoTitle, description, tools, offerIds (still empty, because a jam needs nothing bought and both touchpoints are dont-buy), productIds and the sources section are unchanged.\n\nResearch requests carried over: Sage's grinder warranty and claim terms, and whether any current Sage Barista Touch document has the advanced grinder cleaning.\n\nChecks done in this run:\n(1) The changed sentences map to the same claims with the same attribution.\n(2) Every `claims` entry has a body sentence and comes from the two cards above.\n(3) Products appear only as product/short/brand tokens, and the full product name appears once in the body.\n(4) No market name or market-only brand appears before the sources section.\n(5) The phrase \"hands-on review\" appears nowhere.\nThere are 0 inline links before the sources section."
     }
   ]
 }
