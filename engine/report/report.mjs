@@ -29,13 +29,24 @@ function tickStarts(root) {
 /** One day's digest from run events and tick starts. Pure. */
 export function dailyDigest(date, runs, ticks = []) {
   const events = runs.filter((r) => day(r.timestamp) === date);
+  // One agent run can log several events (one per idea created or item decided), each carrying
+  // the run's usage. Events of one run share its run log, so each run is counted once.
+  const byRun = new Map();
+  for (const [index, r] of events.entries()) {
+    if (!r.agent || r.runnerUnavailable) continue;
+    const key = r.runLog ?? `#${index}`;
+    byRun.set(key, [...(byRun.get(key) ?? []), r]);
+  }
   const agents = {};
-  for (const r of events.filter((e) => e.agent && !e.runnerUnavailable)) {
+  for (const group of byRun.values()) {
+    const r = group[0];
     const a = (agents[r.agent] ??= { runs: 0, failed: 0, minutes: 0, costUsd: 0 });
     a.runs += 1;
-    if (r.status === 'failed') a.failed += 1;
-    a.minutes = round(a.minutes + (r.durationMs ?? 0) / 60_000, 1);
+    if (group.some((e) => e.status === 'failed')) a.failed += 1;
+    a.minutes = round(a.minutes + Math.max(...group.map((e) => e.durationMs ?? 0)) / 60_000, 1);
     a.costUsd = round(a.costUsd + (r.usage?.costUsd ?? 0));
+    // Ended without a result (timed out): it used tokens but the CLI gave no price.
+    if (r.usage?.partial) a.unpriced = (a.unpriced ?? 0) + 1;
   }
   return {
     schemaVersion: 1,
@@ -106,6 +117,7 @@ export function weekReport(root, { to = new Date(), days = 7 } = {}) {
     for (const [name, a] of Object.entries(d.agents)) {
       const t = (agents[name] ??= { runs: 0, failed: 0, minutes: 0, costUsd: 0 });
       t.runs += a.runs; t.failed += a.failed; t.minutes = round(t.minutes + a.minutes, 1); t.costUsd = round(t.costUsd + a.costUsd);
+      if (a.unpriced) t.unpriced = (t.unpriced ?? 0) + a.unpriced;
     }
   }
   const coveredDays = new Set(digests.map((d) => d.date));
@@ -190,7 +202,7 @@ export function weekMarkdown(r) {
     '',
     '## Runs and cost',
     `- ${r.runs.ticks} ticks; estimated cost $${r.runs.costUsd} at API prices (not the subscription bill)`,
-    ...Object.entries(r.runs.agents).map(([name, a]) => `- ${name}: ${a.runs} runs, ${a.failed} failed, ${a.minutes} min, $${a.costUsd}`),
+    ...Object.entries(r.runs.agents).map(([name, a]) => `- ${name}: ${a.runs} runs, ${a.failed} failed, ${a.minutes} min, $${a.costUsd}${a.unpriced ? ` + ${a.unpriced} timed out without a price` : ''}`),
     '',
     '## Focus',
     ...(r.focus ? [`- Active: ${r.focus.active.join(', ')}`, ...r.focus.changes.map((c) => `- ${c.at.slice(0, 10)} ${c.trigger}: +${c.added.join(' +') || '-'} -${c.removed.join(' -') || '-'}${c.undone ? ' (undone)' : ''}`)] : ['- No focus state yet.']),

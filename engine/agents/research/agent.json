@@ -13,6 +13,7 @@
     "idea"
   ],
   "artifactDir": "data/research",
+  "catalog": true,
   "runner": {
     "type": "claude",
     "tools": [

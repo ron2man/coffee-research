@@ -7,6 +7,7 @@
 import { existsSync } from 'node:fs';
 import { join } from 'node:path';
 import { readJson, saveItem, writeJsonAtomic, writeTextAtomic } from '../state/store.mjs';
+import { artifactForInput } from '../state/artifact-input.mjs';
 import { listTools, toolProblems, TOOLS_DIR } from '../state/tools.mjs';
 import { drawingProblems, exampleIllustrations, ILLUSTRATIONS_DIR, svgRoot, takenIllustrationIds } from '../state/illustrations.mjs';
 
@@ -40,7 +41,7 @@ export function buildAssistInput({ root, niche, agent, candidate }) {
     today: new Date().toISOString().slice(0, 10),
     item: { id: item.id, status: item.status },
     missingTools: candidate.missing,
-    artifacts: Object.fromEntries((agent.inputArtifacts ?? []).map((name) => [name, read(root, item, name)]).filter(([, v]) => v)),
+    artifacts: Object.fromEntries((agent.inputArtifacts ?? []).map((name) => [name, artifactForInput(read(root, item, name))]).filter(([, v]) => v)),
     exampleTool: listTools(root)[0] ?? null,
     ...previousFailuresField(item, agent.name),
   };

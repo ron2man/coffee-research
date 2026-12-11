@@ -269,6 +269,10 @@
         "illustration"
       ]
     },
+    "catalog": {
+      "type": "boolean",
+      "description": "Give the agent the product catalog listing (niche.json `catalog`) in its input. Off by default: the listing has every product and is large, and only agents that look products up need it."
+    },
     "collectedEvidence": {
       "type": "boolean",
       "description": "Give the agent, per item, what the demand collector already read for the idea card's signals (YouTube comments, search snippets), so it can verify signals it can't reopen."
