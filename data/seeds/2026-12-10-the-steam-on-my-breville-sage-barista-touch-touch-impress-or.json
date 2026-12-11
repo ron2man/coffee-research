@@ -4,9 +4,11 @@
   "note": "US, all BBB: 2025-11-04 ('impress touch', steam stops at 3 seconds, https://www.bbb.org/us/ca/torrance/profile/commercial-manufacturers/breville-usa-1216-100012605/complaints?page=9), 2026-05-06 (Barista Express Impress, no steam pressure even after a repair, https://www.bbb.org/us/ca/torrance/profile/commercial-manufacturers/breville-usa-1216-100012605/complaints?page=3) and 2026-02-27 (Barista Touch, wand clogged, then stopped, https://www.bbb.org/us/ca/torrance/profile/commercial-manufacturers/breville-usa-1216-100012605/complaints?page=5). UK: Trustpilot 2026-10-26, 'inoperative steam wand', model not stated (https://www.trustpilot.com/review/www.sageappliances.com?page=9). Look for a second site that names the model. The published guide covers only the Bambino Plus auto-steam fault. A technique card on microfoam was rejected earlier; this one is about a fault. These are leads the operator opened on 2026-12-10, not proof. Open them yourself; new posts push older ones to later pages, so look for the date and the quote, not the page number. Each BBB or Trustpilot page counts as one signal, like any thread, and the pages named here are kept apart from the other 2026-12-10 seeds so no URL is needed twice. Same evidence bar as any card.",
   "by": "claude (operator)",
   "at": "2026-12-10T17:07:55.016Z",
-  "status": "open",
-  "considered": 2,
-  "itemIds": [],
+  "status": "used",
+  "considered": 3,
+  "itemIds": [
+    "barista-impress-touch-steam-weak-or-dead-clear-or-claim"
+  ],
   "attempts": [
     {
       "at": "2026-12-10T18:11:16.963Z",
@@ -17,6 +19,13 @@
       "at": "2026-12-10T20:24:14.359Z",
       "cards": [],
       "why": "No card. The steam signals I opened rarely name the model. BBB page 6 has a Barista Express Impress with no steam pressure after a repair (2026-05-06). Page 4 (2026-08-11) and page 5 (2026-08-03) have steam faults with no model named. Trustpilot page 9 has a UK 'steam wand inoperative' with no model (fixed by phone), and that page is used by the overheating card. The 2025-11-04 'impress touch' complaint is no longer on page 9 of BBB (I didn't open it). Not enough model-named, same-cause signals that are free to use."
+    },
+    {
+      "at": "2026-12-11T13:09:29.914Z",
+      "cards": [
+        "barista-impress-touch-steam-weak-or-dead-clear-or-claim"
+      ],
+      "why": "Became barista-impress-touch-steam-weak-or-dead-clear-or-claim, using BBB page 6 (US Express Impress, 2026-05-06) and Trustpilot page 9 (GB Express Impress, 2026-10-30). The seed's 'steam stops at 3 seconds' and 'Barista Touch wand clogged' posts have moved to other BBB pages, and those pages went to the repair card, so they're not reused. Searches of iFixit and MSE found no recent Barista Touch or Impress steam thread. The Home-Barista threads (blocked) are where the detailed reports are. Thin evidence with unconfirmed causes."
     }
   ]
 }

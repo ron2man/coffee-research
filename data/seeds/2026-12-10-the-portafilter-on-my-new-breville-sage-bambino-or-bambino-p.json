@@ -4,8 +4,8 @@
   "note": "US: a Bambino Plus owner asks on Best Buy Q&A, about 2026-09-29, 'The portafilter is so difficult to attach and remove' (https://www.bestbuy.com/site/questions/breville-the-bambino-plus-espresso-machine-with-15-bars-of-pressure-and-milk-frother-stainless-steel/6302559?page=2); reviews of the plain Bambino say it tips over (https://bestbuy.com/site/reviews/breville-bambino-brushed-stainless-steel/6494620). UK: a Currys buyer, 2025-04-08, 'quite stiff but this seems true of many' (https://www.feefo.com/en-GB/reviews/currys/products/sage-the-bambino-plus-ses500-coffee-machine-black-stainless-steel?sku=10224960). Best Buy has timed out in earlier runs. Breville lists a BES500 support article titled 'Difficulty inserting or removing the portafilter', but the page showed no text, so check the manuals. These are leads the operator opened on 2026-12-10, not proof. Open them yourself; new posts push older ones to later pages, so look for the date and the quote, not the page number. Each BBB or Trustpilot page counts as one signal, like any thread, and the pages named here are kept apart from the other 2026-12-10 seeds so no URL is needed twice. Same evidence bar as any card.",
   "by": "claude (operator)",
   "at": "2026-12-10T17:07:44.578Z",
-  "status": "open",
-  "considered": 2,
+  "status": "no-demand",
+  "considered": 3,
   "itemIds": [],
   "attempts": [
     {
@@ -17,6 +17,11 @@
       "at": "2026-12-10T20:24:14.359Z",
       "cards": [],
       "why": "No card. The Best Buy questions page loaded: one Bambino Plus buyer, about three weeks in, posted about 2 months ago (around 2026-10-10) that the portafilter is 'so difficult to attach and remove'. Breville replied asking them to open a case. Nothing on that page about the machine sliding or tipping. BBB page 1 mentions a very tight portafilter after a repair, which is a different cause. I didn't fetch Feefo, which returns 403. Only one counting signal."
+    },
+    {
+      "at": "2026-12-11T13:09:29.914Z",
+      "cards": [],
+      "why": "No card. The Best Buy Q&A loaded and has one US Bambino Plus owner ('so difficult to attach and remove', about 2026-10-11), but nobody there mentions sliding or tipping. OzBargain node 785400 has a Bambino owner and repliers describing the same tightness, but it's from 2023-07 and Australian, so it's support only. Searching for stiff or hard-to-lock Bambino portafilters found only Breville and Clive support pages and Home-Barista threads (blocked). I didn't try Feefo/Currys (403 per guidance) or the Best Buy review pages (they time out). That leaves one counting signal, so the seed stays open."
     }
   ]
 }

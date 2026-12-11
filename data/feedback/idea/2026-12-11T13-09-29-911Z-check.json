@@ -1,0 +1,19 @@
+{
+  "id": "2026-12-11T13-09-29-911Z-check",
+  "agent": "idea",
+  "source": "check",
+  "at": "2026-12-11T13:09:29.911Z",
+  "itemIds": [
+    "breville-out-of-warranty-repair-quote-or-discount-on-new",
+    "barista-impress-touch-steam-weak-or-dead-clear-or-claim"
+  ],
+  "findings": [
+    {
+      "severity": "minor",
+      "problem": "breville-out-of-warranty-repair-quote-or-discount-on-new: signal from 2024-07-21 is older than 24 months (https://singletrackworld.com/forum/off-topic/sage-coffee-repairers-recommendations)",
+      "evidence": "deterministic check",
+      "suggestion": "Address in the prompt if it recurs."
+    }
+  ],
+  "addressedBy": null
+}

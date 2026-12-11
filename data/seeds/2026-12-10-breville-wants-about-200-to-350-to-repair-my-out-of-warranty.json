@@ -4,9 +4,11 @@
   "note": "US only so far, all BBB: 2025-11-20 (Barista Pro, $278.91 paid, fault still there; a second owner was quoted near $300 and offered 25% off another machine, https://www.bbb.org/us/ca/torrance/profile/commercial-manufacturers/breville-usa-1216-100012605/complaints?page=8), 2026-02-02 (Bambino Plus from 2022, $191.75, https://www.bbb.org/us/ca/torrance/profile/commercial-manufacturers/breville-usa-1216-100012605/complaints?page=6) and 2025-01-23 (Barista Express, $243.57, fault back within the 6-month repair warranty, https://www.bbb.org/us/ca/torrance/profile/commercial-manufacturers/breville-usa-1216-100012605/complaints?page=11). BBB skews towards repairs that went wrong, and one site is not enough for a strong card: look for a UK or second US site. The published guides on the ageing Oracle and the Bambino Plus steam fault overlap; this card would be about the Barista machines. These are leads the operator opened on 2026-12-10, not proof. Open them yourself; new posts push older ones to later pages, so look for the date and the quote, not the page number. Each BBB or Trustpilot page counts as one signal, like any thread, and the pages named here are kept apart from the other 2026-12-10 seeds so no URL is needed twice. Same evidence bar as any card.",
   "by": "claude (operator)",
   "at": "2026-12-10T17:07:49.848Z",
-  "status": "open",
-  "considered": 2,
-  "itemIds": [],
+  "status": "used",
+  "considered": 3,
+  "itemIds": [
+    "breville-out-of-warranty-repair-quote-or-discount-on-new"
+  ],
   "attempts": [
     {
       "at": "2026-12-10T18:11:16.960Z",
@@ -17,6 +19,13 @@
       "at": "2026-12-10T20:24:14.357Z",
       "cards": [],
       "why": "No card. I opened BBB pages 1 to 6 and 8. Page 8 now has the Barista Pro owner offered 25% off a new machine (03/16/2026, paid repair amount not stated), but that page is used by the overheating card. Page 4 has a Barista Touch with a $179.28 paid leak repair, and page 6 an Oracle at $477 (covered by the published Oracle guide). One search for out-of-warranty repair worth it found only Home-Barista (unreadable) and Australian repair shops. No UK or second US site. Strong overlap with the passed card breville-sage-warranty-repair-same-fault-accept-or-push-refund."
+    },
+    {
+      "at": "2026-12-11T13:09:29.913Z",
+      "cards": [
+        "breville-out-of-warranty-repair-quote-or-discount-on-new"
+      ],
+      "why": "Became breville-out-of-warranty-repair-quote-or-discount-on-new. The BBB pages have shifted since 2026-12-10, so the cited posts are on different pages now: page 8 has a 2026-03-16 Barista Pro with a 25% discount offer, page 3 a 2026-09-09 35% discount offer, page 9 the $341.92 and $191.75 repairs, and page 6 a $477 Oracle repair with a 50% discount offer. All recent counting evidence is from BBB. The UK search found only an older Singletrackworld thread from 2024-07 (£200-300 quotes), and MSE thread 6461009 returned 403. Searches for recent mumsnet threads and independent US forums turned up nothing. Expect a lower score because it rests on one site."
     }
   ]
 }

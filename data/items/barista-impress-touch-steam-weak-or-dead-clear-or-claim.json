@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "barista-impress-touch-steam-weak-or-dead-clear-or-claim",
+  "type": "new-post",
+  "niche": "coffee",
+  "status": "idea",
+  "attempts": 0,
+  "revisions": 0,
+  "createdAt": "2026-12-11T13:09:29.916Z",
+  "updatedAt": "2026-12-11T13:09:29.916Z",
+  "artifacts": {
+    "idea": "data/ideas/barista-impress-touch-steam-weak-or-dead-clear-or-claim.json"
+  },
+  "history": [
+    {
+      "at": "2026-12-11T13:09:29.916Z",
+      "from": null,
+      "to": "idea",
+      "by": "idea",
+      "reason": "generated"
+    }
+  ]
+}

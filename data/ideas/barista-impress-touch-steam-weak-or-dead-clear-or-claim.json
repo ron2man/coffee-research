@@ -1,0 +1,37 @@
+{
+  "id": "barista-impress-touch-steam-weak-or-dead-clear-or-claim",
+  "seedId": "2026-12-10-the-steam-on-my-breville-sage-barista-touch-touch-impress-or",
+  "question": "The steam wand on my Breville (Sage) Barista Express Impress or Touch has gone weak or stopped steaming. Is it a blockage I can clear, or a fault I should claim for?",
+  "audience": "Owners of a Breville Barista Express Impress, Barista Touch or Touch Impress (sold as Sage in the UK) whose steam has weakened or stopped, in or just out of warranty.",
+  "market": "US",
+  "language": "en",
+  "pain": "No usable steam for milk drinks, and owners can't tell whether cleaning will fix it or the machine needs to go back.",
+  "decision": "Run a home diagnosis (unblock the tip, purge, descale) or open a warranty claim or repair right away.",
+  "contentType": "troubleshooter-tool",
+  "demand": {
+    "kind": "qualitative",
+    "signals": [
+      {
+        "url": "https://www.bbb.org/us/ca/torrance/profile/commercial-manufacturers/breville-usa-1216-100012605/complaints?page=6",
+        "date": "2026-05-06",
+        "note": "US Barista Express Impress owner's complaint: lost steam pressure, and it was still gone after a professional repair; they bought parts themselves and missed a video appointment. Counts. Same page has a 2026-05-26 Oracle repair billed $477 with a 50% discount offer (not used here)."
+      },
+      {
+        "url": "https://www.trustpilot.com/review/www.sageappliances.com?page=9",
+        "date": "2026-10-30",
+        "note": "GB reviewer (Mr David Coleman) with a Sage Barista Express Impress reports a steam wand and dial fault that support fixed; cause not stated. Counts. Same page: GB reviewer Paul Savage (2026-10-26) had an 'inoperative steam wand', model not named, resolved by phone (support only); an AE Barista Pro owner reports weak steam (outside our markets, support only)."
+      }
+    ]
+  },
+  "competitorGap": "Breville's own 'cleaning and unblocking the steam wand' guides for the Touch Impress and Express Impress came up in search (snippet only, not opened) and cover cleaning, not when to stop and claim. The iFixit answer I opened (186137) is from 2014 and about a Saeco machine: it lists low boiler water, a clog or scale as causes but isn't specific to Breville's thermojet machines. The Barista Touch threads with these symptoms are on Home-Barista, which is unreachable here. Only two counting signals, and the causes in them aren't confirmed, so the evidence is thin.",
+  "valueAdd": "A short diagnosis order specific to thermojet Barista machines: the tip-hole and needle check, purge behaviour, what descaling can and can't fix, and the signs that point to a valve or thermojet fault, which mean stop and claim. Includes what to write in a warranty claim. No purchase needed if it's a blockage.",
+  "commercialPath": [
+    "descaler",
+    "steam wand tip replacement"
+  ],
+  "overlapsWith": [
+    "bambino-plus-ageing-steam-failing-repair-or-replace",
+    "barista-express-pro-steam-wand-microfoam",
+    "breville-out-of-warranty-repair-quote-or-discount-on-new"
+  ]
+}

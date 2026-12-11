@@ -1,0 +1,48 @@
+{
+  "id": "breville-out-of-warranty-repair-quote-or-discount-on-new",
+  "seedId": "2026-12-10-breville-wants-about-200-to-350-to-repair-my-out-of-warranty",
+  "question": "My Breville (Sage) Barista Express, Pro or Touch is out of warranty, Breville quotes a few hundred dollars to repair it or offers a percentage off a new machine. Should I pay for the repair, take the discount, go to an independent repairer, or buy something else?",
+  "audience": "US owners of an out-of-warranty Breville Barista-series machine (Barista Express, Pro, Touch, Impress) who have a quote or discount offer from Breville in hand; the same decision applies to UK Sage owners.",
+  "market": "US",
+  "language": "en",
+  "pain": "A flat-rate factory repair costs a large share of a new machine, comes with a short repair warranty, and some owners say the fault came back afterwards, while the alternative offered is a discount on another Breville.",
+  "decision": "Pay Breville's out-of-warranty repair, take the discount on a new machine, use an independent repairer or DIY part, or replace it with a different brand.",
+  "contentType": "buying-decision",
+  "demand": {
+    "kind": "qualitative",
+    "signals": [
+      {
+        "url": "https://www.bbb.org/us/ca/torrance/profile/commercial-manufacturers/breville-usa-1216-100012605/complaints?page=8",
+        "date": "2026-03-16",
+        "note": "US Barista Pro owner's complaint: the machine failed a third time after two repairs, one under warranty and one they paid for themselves; Breville offered 25% off a new machine. Counts: the owner's own repair-or-discount situation."
+      },
+      {
+        "url": "https://www.bbb.org/us/ca/torrance/profile/commercial-manufacturers/breville-usa-1216-100012605/complaints?page=3",
+        "date": "2026-09-09",
+        "note": "US owner, model not named: the machine wouldn't build pressure, Breville declined the repair as 'contamination' and offered 'a 35% discount offer toward a new purchase'; the owner asks for a free repair or a replacement instead. Counts. Same page also has a Bambino Plus owner (2026-09-16) quoted '$150 for labor on a quick fix' (support only)."
+      },
+      {
+        "url": "https://www.bbb.org/us/ca/torrance/profile/commercial-manufacturers/breville-usa-1216-100012605/complaints?page=9",
+        "date": "2026-01-30",
+        "note": "US owner, model not named: billed $341.92 for a new pump, solenoid valve and O-rings after the machine tripped breakers, and the shower seal came back badly fitted; asks for the charge to be waived. Counts. Same page, 2026-02-02: a Bambino Plus bought in 2022 was charged $191.75 and the steam wand was still faulty afterwards (support only; Bambino Plus steam is covered by a published guide)."
+      },
+      {
+        "url": "https://singletrackworld.com/forum/off-topic/sage-coffee-repairers-recommendations",
+        "date": "2024-07-21",
+        "note": "Older: UK owner of a ~5-year-old Sage Barista Pro that stopped heating asks for repairers and says they'd repair 'if it costs less than half of a new one'; replies quote about £300 for a Coffee Classics repair and £200 before parts from a service agent. Off-topic board of a cycling forum, used because no recent UK enthusiast thread could be read. Support only (older than 24 months). Also checked: MoneySavingExpert thread 6461009 (Sage Barista Express fault recurring after repair) returned 403; MSE 6539273 is about an Oracle (seen only as a search snippet); searches for recent mumsnet threads found none. All counting signals come from one site (BBB), and BBB collects bad outcomes, so this says nothing about how often repairs fail."
+      }
+    ]
+  },
+  "competitorGap": "brewerrepair.com's 'Is a Breville Barista Express worth repairing?' (updated 2026-09-17, opened) gives a 50%-of-replacement rule and part prices, but doesn't cover Breville's own flat-rate out-of-warranty service, the 25-50% discount-on-new offers owners report, or the repair warranty. Search results led to Breville's support pages and an old Home-Barista after-warranty thread (blocked here, seen only as a snippet) that quotes outdated flat fees. Nothing compares the four real options side by side for a Barista-series owner. Overlaps the published Oracle and Bambino Plus repair-or-replace guides, but the angle is the Barista series and the discount offer.",
+  "valueAdd": "A decision rule built on the quote: what Breville's flat rate typically covers, what a repair warranty means if the fault comes back, when a DIY part (gasket, steam tip, grinder burr) or an independent repairer beats both offers, and when a discount on another Breville is worse value than a different machine. Includes an honest 'keep it and fix the cheap part yourself' path.",
+  "commercialPath": [
+    "replacement espresso machine",
+    "replacement parts (gaskets, burrs, steam tips)"
+  ],
+  "overlapsWith": [
+    "ageing-oracle-touch-repair-quote-or-replace",
+    "bambino-plus-ageing-steam-failing-repair-or-replace",
+    "breville-sage-warranty-repair-same-fault-accept-or-push-refund",
+    "upgrade-from-barista-express-worth-it"
+  ]
+}

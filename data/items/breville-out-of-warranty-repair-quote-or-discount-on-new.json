@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "breville-out-of-warranty-repair-quote-or-discount-on-new",
+  "type": "new-post",
+  "niche": "coffee",
+  "status": "idea",
+  "attempts": 0,
+  "revisions": 0,
+  "createdAt": "2026-12-11T13:09:29.915Z",
+  "updatedAt": "2026-12-11T13:09:29.915Z",
+  "artifacts": {
+    "idea": "data/ideas/breville-out-of-warranty-repair-quote-or-discount-on-new.json"
+  },
+  "history": [
+    {
+      "at": "2026-12-11T13:09:29.915Z",
+      "from": null,
+      "to": "idea",
+      "by": "idea",
+      "reason": "generated"
+    }
+  ]
+}
