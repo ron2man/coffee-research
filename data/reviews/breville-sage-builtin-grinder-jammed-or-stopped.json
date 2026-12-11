@@ -1,0 +1,47 @@
+{
+  "scores": {
+    "readerValueVsCompetitors": {
+      "score": 5,
+      "reason": "It settles 'clear it or call' better than every page opened. Breville's article ends at 'try the advanced grinder cleaning' and gives a 5-minute rest. The draft explains the advanced cleaning, its refit order, the 30–60 minute cut-out and 'If it still won't run after cooling down, the manuals tell you to call support.' Howtofixit gives unsupported advice (rice, damp cloth, grind size 5 for a stall) and Roasty covers a different grinder."
+    },
+    "distinctivenessVoice": {
+      "score": 4,
+      "reason": "One clear opinion up front ('give it one careful round of the manual's own fixes… then stop taking it apart and call') and a first-person voice ('That's my judgement, not a rule from the manual'). The 'Keep yours' section partly repeats steps 2–5, which reads a little like a template."
+    },
+    "honestyAboutLimits": {
+      "score": 5,
+      "reason": "It says what is unknown once and plainly: 'None of the manuals or support articles I read says which part has failed based on what you hear', 'I don't give a warranty length because I couldn't confirm one', and 'I did not test these machines.' The one owner report is labelled 'one account, not a pattern.'"
+    },
+    "evidenceIntegrity": {
+      "score": 4,
+      "reason": "Nearly every sentence maps to a claim with the right scope ('one edition of the Express manual', 'warranty page for one market'). One unsupported detail: 'a Touch owner's grinder jammed twice, months apart and on different beans'. The claim and card say only 'jammed twice on different beans'; 'months apart' isn't in the evidence."
+    },
+    "topicFit": {
+      "score": 5,
+      "reason": "It delivers the brief's thesis in the first paragraph, covers every mustInclude point (LEDs, cool-down and why, no sound mapping, refit order with the felt-washer report, why to stop at the manual, 'When I'd choose differently', the three guide links) and keeps per-market details scoped to the sources section."
+    }
+  },
+  "wouldForward": true,
+  "competitorComparison": [
+    {
+      "url": "https://www.breville.com/en-au/support/article/ka0QU000002TqA9YAK",
+      "weGiveThatTheyDont": "What the 'advanced grinder cleaning' involves and the order the parts go back in, the 30–60 minute cut-out from the Express and Touch manuals instead of a 5-minute rest for unnamed models, the Express FILTER SIZE LED signal, and a clear point to stop and contact support with a dated record."
+    },
+    {
+      "url": "https://howtofixit.net/why-breville-espresso-machine-grinder-is-not-working-troubleshooting-guide/",
+      "weGiveThatTheyDont": "Steps taken from the machines' own manuals instead of risky or unsupported tips (sharpening burrs with rice, wiping with a damp cloth, oiling burrs, 'set the dial to 5' for a stall). It is also honest that sounds don't identify a failed part, and it explains why going beyond the manual can put the warranty claim at risk."
+    },
+    {
+      "url": "https://www.roastycoffee.com/breville-grinder-troubleshooting",
+      "weGiveThatTheyDont": "Coverage of the Barista Express and Touch built-in grinder at all (Roasty covers only the standalone Smart Grinder Pro and its clutch), the manuals' cool-down figure for these machines, and what to have ready for the support call."
+    }
+  ],
+  "blockingActions": [
+    "In step 7, change \"a Touch owner's grinder jammed twice, months apart and on different beans\" to \"a Touch owner's grinder jammed twice, on different beans\". The claim and the card don't support \"months apart\"."
+  ],
+  "optionalImprovements": [
+    "Change \"unauthorised\" to \"unauthorized\" in 'Why stop at the manual's procedure': the post's primary market is US.",
+    "Tighten the awkward parenthetical in step 6, \"or to 15 on the Touch (that's the edition of the Touch manual that has this section)\". For example: \"or to 15 on the Touch, per the Touch manual edition that includes this section.\"",
+    "'Keep yours: the test to run tonight' repeats steps 2–5 almost word for word. Cut it to the two new points, writing down each step with its date and 'if it grinds normally again, it was blocked, not broken', so it doesn't read as a summary of the section above."
+  ]
+}

@@ -3,18 +3,19 @@
   "id": "breville-sage-builtin-grinder-jammed-or-stopped",
   "type": "new-post",
   "niche": "coffee",
-  "status": "drafted",
+  "status": "briefed",
   "attempts": 0,
-  "revisions": 0,
+  "revisions": 1,
   "createdAt": "2026-12-10T20:24:14.361Z",
-  "updatedAt": "2026-12-11T07:07:35.446Z",
+  "updatedAt": "2026-12-11T08:06:33.714Z",
   "artifacts": {
     "idea": "data/ideas/breville-sage-builtin-grinder-jammed-or-stopped.json",
     "idea-judge": "data/idea-scores/breville-sage-builtin-grinder-jammed-or-stopped.json",
     "research": "data/research/breville-sage-builtin-grinder-jammed-or-stopped.json",
     "angle": "data/briefs/breville-sage-builtin-grinder-jammed-or-stopped.json",
     "toolsmith": "data/tools/breville-sage-builtin-grinder-jammed-or-stopped.json",
-    "writer": "content/drafts/breville-sage-builtin-grinder-jammed-or-stopped.json"
+    "writer": "content/drafts/breville-sage-builtin-grinder-jammed-or-stopped.json",
+    "post-judge": "data/reviews/breville-sage-builtin-grinder-jammed-or-stopped.json"
   },
   "history": [
     {
@@ -51,6 +52,13 @@
       "to": "drafted",
       "by": "writer",
       "reason": "Cards opened in this run: /home/ron/projects/coffee-research-bot/knowledge/machines/barista-express.md and /home/ron/projects/coffee-research-bot/knowledge/machines/breville-barista-touch.md. Every claim ID in `claims` comes from these two cards and is `supported`. Unknowns (the warranty length, what a sound means, part numbers) appear in the prose as unknowns and have no claim IDs.\n\npreviousFailures was only a usage-limit error with no content problem, so this is a normal first draft.\n\nWhere I departed from the brief, and why:\n1. The brief asked for per-market call details in the body: the claim phone numbers, \"don't return it to the store\", the prepaid label and the 10-business-day turnaround. I left them out. The niche guidance says that unless the cards hold a claim process for every market, the post should say \"contact {{brand}} support or the shop you bought it from, with your receipt and model number\" and not describe the process. The cards hold a full claim process for one market only; the other has just a phone number. \"Don't return it to the store\" could also mislead readers in a market where the retailer handles faults first. These details now appear only in the sources section, scoped to the document they come from.\n2. The warranty exclusions (unauthorised repairs, misuse contrary to the manual) and the repair/replace/reimburse choice come from a warranty page for one market. In the body they are scoped to \"the manufacturer's warranty page for one market\".\n3. The green-beans warning is scoped to \"one edition of the Express manual\".\n4. The \"only troubleshooting row that sends you to support\" fact is scoped to \"one edition of the Express manual\".\n5. The Touch advanced cleaning and its reset to 15 are scoped to \"the edition of the Touch manual that has this section\".\n6. The fact that one Touch manual edition has no advanced section in its extracted pages is a card note, not a claim. The body handles it as advice (\"if your manual has no such section, stop after step 4 and call\") and says nothing about which edition lacks it.\n7. I left the second, thinner owner report (grinder 'stopped working') out of the body because it adds nothing a reader can act on.\n\nofferIds is empty on purpose. Both offer touchpoints are 'dont-buy', a jam needs nothing bought, and no accessory card covers the brush or pipe cleaner. Tools used: builtin-grinder-stopped-troubleshooter and warranty-repeat-fault-next-step, both in availableTools. Guide links: the three from mustInclude.\n\nResearch requests:\n- Sage's grinder warranty and claim terms, so the call section can say more than \"support or the shop\".\n- Whether any current Sage Barista Touch document has the advanced grinder cleaning.\n\nChecks done:\n(1) Every product, cause or frequency sentence maps to a claim with the same attribution. The felt-washer story says the outcome is not recorded.\n(2) Every entry in `claims` has a matching body sentence and comes from the two cards above.\n(3) Products are named only with bare product, short and brand tokens. The full product name appears once in the body, plus the title area (description).\n(4) No market name or market-only brand appears before the sources section. I checked for US, UK, Breville and Sage in the prose.\n(5) The phrase \"hands-on review\" is absent.\nThere are no inline links before the sources section."
+    },
+    {
+      "at": "2026-12-11T08:06:33.714Z",
+      "from": "drafted",
+      "to": "briefed",
+      "by": "post-judge",
+      "reason": "I searched \"barista express grinder stopped working\" and opened four competitor pages. Two answer the reader's question: Breville's own support article and howtofixit.net. The top result, an iFixit Answers thread, is about a different problem: dose control that won't stop grinding, with no answers posted. So I also opened Roasty Coffee, which is Smart Grinder Pro–only. Home-barista.com was skipped (403). The draft beats all of them on the reader's real decision. It gives a fixed order of the manual's fixes, uses the 30–60 minute cut-out from these machines' manuals instead of a generic 5 or 20 minutes, includes the Express FILTER SIZE LED signal, gives the felt washer / metal washer / grind fan refit order, and sets a clear rule for when to stop and call support. It also says plainly that the grinder's sound doesn't tell you which part has failed. The voice is human and honest, and the ending stands alone (\"Making the call\" plus the warranty-repeat-fault tool, which exists). Nothing is offered for sale, which is correct for a jam.\n\nLinks: 0 inline links in the prose, 3 {{guide:…}} links (all published), and 7 source URLs inside the \"How this guide was put together\" section. That is within budget and in line with published posts. No temperatures. Products use tokens; market-specific names appear only in the sources section.\n\nOne blocking problem: step 7 says the Touch owner's grinder \"jammed twice, months apart and on different beans\". The card and the claim support \"jammed twice on different beans\" but not \"months apart\", so that detail is invented. It is a one-phrase fix. There are no automated blocking checks."
     }
   ]
 }
