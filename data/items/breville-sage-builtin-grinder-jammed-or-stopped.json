@@ -3,11 +3,11 @@
   "id": "breville-sage-builtin-grinder-jammed-or-stopped",
   "type": "new-post",
   "niche": "coffee",
-  "status": "drafted",
+  "status": "passed",
   "attempts": 0,
   "revisions": 1,
   "createdAt": "2026-12-10T20:24:14.361Z",
-  "updatedAt": "2026-12-11T10:06:58.390Z",
+  "updatedAt": "2026-12-11T11:06:26.492Z",
   "artifacts": {
     "idea": "data/ideas/breville-sage-builtin-grinder-jammed-or-stopped.json",
     "idea-judge": "data/idea-scores/breville-sage-builtin-grinder-jammed-or-stopped.json",
@@ -66,6 +66,13 @@
       "to": "drafted",
       "by": "writer",
       "reason": "Revision for the post-judge's blocking action. Cards opened in this run: /home/ron/projects/coffee-research-bot/knowledge/machines/barista-express.md and /home/ron/projects/coffee-research-bot/knowledge/machines/breville-barista-touch.md. I also opened the previous draft (content/drafts/breville-sage-builtin-grinder-jammed-or-stopped.json) to compare. Every claim ID in `claims` comes from these two cards and has status `supported`. The warranty length, sound-to-part mapping and part numbers are `unknown` in the cards. They appear in the prose only as unknowns, with no claim IDs.\n\nChanges I made (all others are unchanged from the previous draft):\n1. Blocking fix, step 7: \"a Touch owner's grinder jammed twice, months apart and on different beans, then stopped completely\" is now \"a Touch owner's grinder jammed twice, on different beans, then stopped completely\". The matching `claims` statement already read \"jammed twice on different beans\" and is unchanged.\n2. Optional, warranty section: \"repairs by unauthorised parties\" is now \"repairs by unauthorized parties\" (this also changes the matching `claims` statement).\n3. Optional, step 6: \"or to 15 on the Touch (that's the edition of the Touch manual that has this section)\" is now \"or to 15 on the Touch, per the Touch manual edition that includes this section\".\n4. Optional, the \"Keep yours\" section no longer repeats steps 2–5. It now reads: \"You can run this tonight on the machine you already have: work through steps 2 to 5 above, and after each one write down the date and what happened. If it grinds normally again, the grinder was blocked, not broken, so keep using it. If it doesn't, those dated notes are exactly what support will want to hear.\"\n\nThe title, seoTitle, description, tools, offerIds (still empty, because a jam needs nothing bought and both touchpoints are dont-buy), productIds and the sources section are unchanged.\n\nResearch requests carried over: Sage's grinder warranty and claim terms, and whether any current Sage Barista Touch document has the advanced grinder cleaning.\n\nChecks done in this run:\n(1) The changed sentences map to the same claims with the same attribution.\n(2) Every `claims` entry has a body sentence and comes from the two cards above.\n(3) Products appear only as product/short/brand tokens, and the full product name appears once in the body.\n(4) No market name or market-only brand appears before the sources section.\n(5) The phrase \"hands-on review\" appears nowhere.\nThere are 0 inline links before the sources section."
+    },
+    {
+      "at": "2026-12-11T11:06:26.492Z",
+      "from": "drafted",
+      "to": "passed",
+      "by": "post-judge",
+      "reason": "This passes. I searched \"barista express grinder stopped working\" and opened five results. Three of them answer the reader's question, and those are the competitor rows: Breville's own support article, howtofixit.net and Roasty Coffee. Roasty covers only the Smart Grinder Pro, but it is the nearest grinder-stopped page that loaded. The top result, an iFixit Answers thread, is about a different problem: dose control that won't stop grinding, with no answers posted. JustAnswer returned 403. I skipped the home-barista.com threads, per the niche guidance.\n\nThe draft beats all three on the reader's real decision: clear the grinder at home, or stop and call. It gives the fixes in a fixed order and uses the 30–60 minute cut-out from these two machines' manuals, not a generic 5 or 20 minutes. It includes the Express-only FILTER SIZE signal. It gives the refit order after the advanced cleaning (felt washer, metal washer, grind fan) and a clear point to stop and call. It also says plainly that the sound doesn't tell you which part failed.\n\nLast round's one blocking problem is fixed. Step 7 now reads \"jammed twice, on different beans, then stopped completely\", which matches the claim. The automated checks report no blocking issues.\n\nLinks: 0 inline links in the prose and 3 {{guide:…}} links, all to published guides. The 7 source URLs sit inside \"How this guide was put together\". That is within budget.\n\nMarket neutrality: products and the brand use tokens, and Breville/Sage names appear only in the sources section. The title has no brand, so it reads the same in both markets. There are no temperatures.\n\nThe ending stands alone. \"Making the call\" tells the reader what to have ready, and the warranty-repeat-fault-next-step tool exists. offerIds is empty, which is correct: clearing a jam needs no purchase, and the post recommends no buy that lacks a card."
     }
   ]
 }

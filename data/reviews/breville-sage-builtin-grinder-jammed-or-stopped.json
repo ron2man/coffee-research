@@ -2,46 +2,44 @@
   "scores": {
     "readerValueVsCompetitors": {
       "score": 5,
-      "reason": "It settles 'clear it or call' better than every page opened. Breville's article ends at 'try the advanced grinder cleaning' and gives a 5-minute rest. The draft explains the advanced cleaning, its refit order, the 30–60 minute cut-out and 'If it still won't run after cooling down, the manuals tell you to call support.' Howtofixit gives unsupported advice (rice, damp cloth, grind size 5 for a stall) and Roasty covers a different grinder."
+      "reason": "I read three pages that answer the reader's question. Breville's article ends at \"try the advanced grinder cleaning\" and never mentions support. howtofixit is generic and suggests grinding rice and checking outlet voltage. Roasty covers only the Smart Grinder Pro, with a 20-minute cool-down. The draft is the only page with a stop rule for the Express and Touch: \"If it still won't grind after that, or it jams again after a proper clean, stop taking it apart and call\". It also cites the machines' own figure, \"The manuals for these two machines say 30–60 minutes, so go by those\"."
     },
     "distinctivenessVoice": {
       "score": 4,
-      "reason": "One clear opinion up front ('give it one careful round of the manual's own fixes… then stop taking it apart and call') and a first-person voice ('That's my judgement, not a rule from the manual'). The 'Keep yours' section partly repeats steps 2–5, which reads a little like a template."
+      "reason": "The post commits early, in a human voice: \"don't try to diagnose it by the noise\". It separates judgement from manual rules: \"That's my judgement, not a rule from the manual.\" A few sentences carry edition-scoping that slows the reading, for example \"per the Touch manual edition that includes this section\"."
     },
     "honestyAboutLimits": {
       "score": 5,
-      "reason": "It says what is unknown once and plainly: 'None of the manuals or support articles I read says which part has failed based on what you hear', 'I don't give a warranty length because I couldn't confirm one', and 'I did not test these machines.' The one owner report is labelled 'one account, not a pattern.'"
+      "reason": "It states the unknowns once and plainly. \"I don't give a warranty length because I couldn't confirm one from the manufacturer\". The owner report is \"one account, not a pattern\". The sources section says \"I did not test these machines\". It doesn't hedge every step."
     },
     "evidenceIntegrity": {
-      "score": 4,
-      "reason": "Nearly every sentence maps to a claim with the right scope ('one edition of the Express manual', 'warranty page for one market'). One unsupported detail: 'a Touch owner's grinder jammed twice, months apart and on different beans'. The claim and card say only 'jammed twice on different beans'; 'months apart' isn't in the evidence."
+      "score": 5,
+      "reason": "Every factual step maps to a supported claim with the same scope: the Express FILTER SIZE LEDs, the three no-ground-coffee causes, the 30–60 minute cut-out, the advanced-cleaning refit order, and the reset to 5 or 15. The invented phrase \"months apart\" has been removed. The warranty exclusions are scoped to \"the manufacturer's warranty page for one market\"."
     },
     "topicFit": {
       "score": 5,
-      "reason": "It delivers the brief's thesis in the first paragraph, covers every mustInclude point (LEDs, cool-down and why, no sound mapping, refit order with the felt-washer report, why to stop at the manual, 'When I'd choose differently', the three guide links) and keeps per-market details scoped to the sources section."
+      "reason": "It answers the brief's thesis directly for an Express or Touch owner whose grinder has stopped. The order runs hopper, beans, clear and dry, cool-down, advanced cleaning, then call support with a dated record. It covers every item on the brief's mustInclude list, and the brief's leaveOut items stay out."
     }
   },
   "wouldForward": true,
   "competitorComparison": [
     {
-      "url": "https://www.breville.com/en-au/support/article/ka0QU000002TqA9YAK",
-      "weGiveThatTheyDont": "What the 'advanced grinder cleaning' involves and the order the parts go back in, the 30–60 minute cut-out from the Express and Touch manuals instead of a 5-minute rest for unnamed models, the Express FILTER SIZE LED signal, and a clear point to stop and contact support with a dated record."
+      "url": "https://www.breville.com/en-us/support/article/ka0QU000002TqA9YAK",
+      "weGiveThatTheyDont": "We explain the advanced cleaning the article only names, including the refit order. We give the 30–60 minute cut-out for these models instead of a 5-minute rest for unnamed \"some models\". We add a clear point to stop and call support and what to have ready, which the article never mentions."
     },
     {
       "url": "https://howtofixit.net/why-breville-espresso-machine-grinder-is-not-working-troubleshooting-guide/",
-      "weGiveThatTheyDont": "Steps taken from the machines' own manuals instead of risky or unsupported tips (sharpening burrs with rice, wiping with a damp cloth, oiling burrs, 'set the dial to 5' for a stall). It is also honest that sounds don't identify a failed part, and it explains why going beyond the manual can put the warranty claim at risk."
+      "weGiveThatTheyDont": "We give steps specific to these two machines, taken from their manuals: the Express hopper LEDs, the thermal cut-out row and the felt washer. We leave out unsupported tips such as grinding rice to sharpen burrs or checking outlet voltage. We add a clear rule for when to call, with warranty-safe limits."
     },
     {
       "url": "https://www.roastycoffee.com/breville-grinder-troubleshooting",
-      "weGiveThatTheyDont": "Coverage of the Barista Express and Touch built-in grinder at all (Roasty covers only the standalone Smart Grinder Pro and its clutch), the manuals' cool-down figure for these machines, and what to have ready for the support call."
+      "weGiveThatTheyDont": "Roasty covers only the standalone Smart Grinder Pro and mentions warranty in one line. We cover the built-in grinders on the Express and Touch, the cool-down from their own manuals and the advanced-cleaning parts. We also say what to have ready for a claim and why not to go beyond the manual."
     }
   ],
-  "blockingActions": [
-    "In step 7, change \"a Touch owner's grinder jammed twice, months apart and on different beans\" to \"a Touch owner's grinder jammed twice, on different beans\". The claim and the card don't support \"months apart\"."
-  ],
+  "blockingActions": [],
   "optionalImprovements": [
-    "Change \"unauthorised\" to \"unauthorized\" in 'Why stop at the manual's procedure': the post's primary market is US.",
-    "Tighten the awkward parenthetical in step 6, \"or to 15 on the Touch (that's the edition of the Touch manual that has this section)\". For example: \"or to 15 on the Touch, per the Touch manual edition that includes this section.\"",
-    "'Keep yours: the test to run tonight' repeats steps 2–5 almost word for word. Cut it to the two new points, writing down each step with its date and 'if it grinds normally again, it was blocked, not broken', so it doesn't read as a summary of the section above."
+    "Tighten the scoping in step 6. \"or to 15 on the Touch, per the Touch manual edition that includes this section. Both Express editions I read have it.\" could read \"or 15 on the Touch (not every Touch manual has this section)\".",
+    "The opening paragraph \"One thing up front: don't try to diagnose it by the noise…\" runs four sentences. Two would land harder, for example \"No manual or support article ties a hum, silence or clicking to a failed part, so stop based on what you've tried, not what you hear.\"",
+    "The \"Keep yours\" section mostly repeats the steps above with a note-taking instruction. Consider folding it into the line just before the tool so the post doesn't restate the routine."
   ]
 }

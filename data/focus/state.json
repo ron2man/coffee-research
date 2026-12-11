@@ -44,7 +44,7 @@
     }
   ],
   "excluded": [],
-  "lastReviewAt": "2026-12-10T10:05:43.911Z",
+  "lastReviewAt": "2026-12-11T11:05:22.979Z",
   "history": [
     {
       "at": "2026-11-28T17:05:14.718Z",
@@ -336,6 +336,15 @@
     },
     {
       "at": "2026-12-10T10:05:43.911Z",
+      "trigger": "idea queue empty",
+      "added": [],
+      "removed": [],
+      "scores": [],
+      "probe": null,
+      "note": "no change"
+    },
+    {
+      "at": "2026-12-11T11:05:22.979Z",
       "trigger": "idea queue empty",
       "added": [],
       "removed": [],
