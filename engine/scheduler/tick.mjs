@@ -42,6 +42,7 @@ import { newItem, transition } from '../state/machine.mjs';
 import { defaultNicheId, loadNiche, repoRoot } from '../state/niche.mjs';
 import { appendRun, loadItems, readJson, readRuns, saveItem, writeJsonAtomic, writeRunLog, writeTextAtomic } from '../state/store.mjs';
 import { assertValid } from '../state/validate.mjs';
+import { artifactsForInput } from '../state/artifact-input.mjs';
 import { RunnerUnavailableError, runnerFor } from '../runner/index.mjs';
 import { assertFresh, commitInternal, commitMessage, fileChangedSince, headCommit, remoteStatus, syncMain } from './git.mjs';
 import { LockedError, acquireLock } from './lock.mjs';
@@ -205,7 +206,7 @@ function buildInput(root, niche, agent, chosenItems, allItems) {
     return index && signals.length ? { collectedEvidence: collectedEvidence(index, signals) } : {};
   };
   const entries = chosenItems.map((item) => {
-    const artifacts = loadArtifacts(root, item, agent.inputArtifacts);
+    const artifacts = artifactsForInput(loadArtifacts(root, item, agent.inputArtifacts));
     const automatedChecks = recheck(item, artifacts);
     return { item, artifacts, humanNotes: notes(item), ...previousFailuresField(item, agent.name), ...evidence(artifacts), ...(automatedChecks ? { automatedChecks } : {}) };
   });
@@ -214,7 +215,8 @@ function buildInput(root, niche, agent, chosenItems, allItems) {
   const wanted = wantedGuides(root);
   const availableTools = listTools(root).map(({ id, title }) => ({ id, title }));
   const library = libraryCatalog(root);
-  const catalog = catalogListing(root, niche, { cardIds: knowledgeCardIds(root, niche) });
+  // The catalog listing is large (every product): only agents that look products up ask for it.
+  const catalog = agent.catalog ? catalogListing(root, niche, { cardIds: knowledgeCardIds(root, niche) }) : null;
   const shared = { niche, today, existingContent, wantedGuides: wanted, availableTools, library, ...(catalog ? { catalog } : {}) };
   return agent.mode === 'batch' ? { ...shared, items: entries } : { ...shared, ...entries[0] };
 }
@@ -598,15 +600,19 @@ export async function tick({ root = repoRoot, runner, now = new Date(), nicheId,
     };
     response = await runnerFor(agent, runner).run(request);
   } catch (error) {
+    // A run that ended without a result (timed out, crashed) still used tokens: error.usage has
+    // what the stream showed (partial, no price) so the run log and the reports don't count it as free.
+    let failedRunLog;
     if (!(error instanceof RunnerUnavailableError)) {
-      writeRunLog(root, { agent: agent.name, itemIds: chosenItems.map((i) => i.id), status: 'failed', error: error.message, durationMs: Date.now() - started, trace: error.trace ?? null });
+      failedRunLog = writeRunLog(root, { agent: agent.name, itemIds: chosenItems.map((i) => i.id), status: 'failed', error: error.message, durationMs: Date.now() - started, usage: error.usage ?? null, trace: error.trace ?? null });
     }
     if (error instanceof RunnerUnavailableError) {
       appendRun(root, { ...meta(), itemId: null, status: 'failed', error: error.message, runnerUnavailable: true });
       return { ...summary, error: error.message, runnerUnavailable: true };
     }
     recordScheduledRun(root, agent, new Date().toISOString(), 'failed', written);
-    return { ...summary, error: error.message, failures: recordFailure(root, agent, chosenItems, error, meta(), maxAttempts, written) };
+    const failedMeta = { ...meta(), usage: error.usage ?? null, runLog: failedRunLog };
+    return { ...summary, error: error.message, failures: recordFailure(root, agent, chosenItems, error, failedMeta, maxAttempts, written) };
   }
   recordScheduledRun(root, agent, new Date().toISOString(), 'completed', written);
   const runLog = writeRunLog(root, {

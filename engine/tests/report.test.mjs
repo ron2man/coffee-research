@@ -28,6 +28,20 @@ test('a daily digest counts runs, failures, cost, ticks and moves for that day o
   assert.deepEqual(dailyDigest('2026-12-02', runs).focus, [{ status: 'completed', trigger: 'weekly', added: ['x'], removed: [], error: null }]);
 });
 
+test('a daily digest counts each agent run once, and a timed-out run as unpriced', () => {
+  const idea = { workflow: 'agent:idea', agent: 'idea', status: 'completed', outcome: 'created', durationMs: 90_000, usage: { costUsd: 1.5 }, runLog: '.backoffice/run-logs/x-idea.json' };
+  const events = [
+    { ...idea, timestamp: '2026-12-05T09:00:00.000Z', itemId: 'one' },
+    { ...idea, timestamp: '2026-12-05T09:00:00.001Z', itemId: 'two' },
+    { ...idea, timestamp: '2026-12-05T09:00:00.002Z', itemId: 'three' },
+    { timestamp: '2026-12-05T10:00:00.000Z', workflow: 'agent:research', agent: 'research', itemId: 'b', status: 'failed', error: 'claude -p timed out after 30 minutes', durationMs: 1_800_000,
+      usage: { costUsd: null, tokens: { output_tokens: 900 }, partial: true }, runLog: '.backoffice/run-logs/y-research.json' },
+  ];
+  const d = dailyDigest('2026-12-05', events);
+  assert.deepEqual(d.agents.idea, { runs: 1, failed: 0, minutes: 1.5, costUsd: 1.5 }, 'one run that created three ideas');
+  assert.deepEqual(d.agents.research, { runs: 1, failed: 1, minutes: 30, costUsd: 0, unpriced: 1 });
+});
+
 test('digests are written for finished days only, once each', (t) => {
   const root = mkdtempSync(join(tmpdir(), 'report-'));
   t.after(() => rmSync(root, { recursive: true, force: true }));

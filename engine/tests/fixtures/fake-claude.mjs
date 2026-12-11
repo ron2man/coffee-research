@@ -13,9 +13,9 @@ const stdin = readFileSync(0, 'utf8');
 writeFileSync(process.env.FAKE_CLAUDE_LOG, JSON.stringify({ args, stdin, apiKey: process.env.ANTHROPIC_API_KEY ?? null, cwd: process.cwd() }));
 const emit = (event) => console.log(JSON.stringify(event));
 emit({ type: 'system', subtype: 'init' });
-emit({ type: 'assistant', message: { content: [{ type: 'tool_use', id: 't1', name: 'WebSearch', input: { query: 'grinder too fast' } }] } });
+emit({ type: 'assistant', message: { id: 'm1', usage: { input_tokens: 5, cache_creation_input_tokens: 1000, cache_read_input_tokens: 0, output_tokens: 30 }, content: [{ type: 'tool_use', id: 't1', name: 'WebSearch', input: { query: 'grinder too fast' } }] } });
 emit({ type: 'user', message: { content: [{ type: 'tool_result', tool_use_id: 't1', content: 'results' }] } });
-emit({ type: 'assistant', message: { content: [{ type: 'tool_use', id: 't2', name: 'WebFetch', input: { url: 'https://www.reddit.com/r/x/' } }] } });
+emit({ type: 'assistant', message: { id: 'm2', usage: { input_tokens: 1, cache_creation_input_tokens: 200, cache_read_input_tokens: 1000, output_tokens: 25 }, content: [{ type: 'tool_use', id: 't2', name: 'WebFetch', input: { url: 'https://www.reddit.com/r/x/' } }] } });
 emit({ type: 'user', message: { content: [{ type: 'tool_result', tool_use_id: 't2', content: [{ type: 'text', text: 'Request failed with status code 403' }] }] } });
 if (process.env.FAKE_CLAUDE_HANG) setInterval(() => {}, 1000);
 else {

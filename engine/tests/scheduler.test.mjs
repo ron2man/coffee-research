@@ -284,6 +284,44 @@ test('research card changes are validated, cannot drop claims, and make new clai
   assert.ok(listFeedback(root, 'research').some((entry) => entry.source === 'check'), 'blocking checks are logged as feedback');
 });
 
+test('later agents get card changes without the card text; only agents that ask get the catalog', async (t) => {
+  const { writeJsonAtomic } = await import('../state/store.mjs');
+  const { buildAssistInput } = await import('../scheduler/assist.mjs');
+  const { loadNiche } = await import('../state/niche.mjs');
+  const root = sandbox(t);
+  writeJsonAtomic(join(root, 'catalog/catalog.json'), { schemaVersion: 1, products: [{ id: 'brand-x', brand: 'Brand', name: 'X', category: 'grinders', status: 'current', versions: [] }] });
+  saveItem(root, newItem({ id: 'sour-shots', niche: 'coffee', status: 'idea_approved', by: 'test' }));
+  const card = `# Test Grinder\n\n\`\`\`json\n${JSON.stringify({
+    schemaVersion: 1, id: 'test-grinder', name: 'Test Grinder', category: 'grinders', updatedAt: '2026-11-21',
+    variants: [{ id: 'us', markets: ['US'] }],
+    sources: [{ id: 'manual', url: 'https://example.com/manual', type: 'manufacturer', accessedAt: '2026-11-21' }],
+    claims: [{ id: 'burr-size', statement: 'Claim burr-size.', status: 'supported', verifiedAt: '2026-11-21', evidence: [{ sourceId: 'manual', locator: 'p. 2' }] }],
+  }, null, 2)}\n\`\`\`\n`;
+  const research = { ...fixture('research'), artifact: { ...fixture('research').artifact, claimIds: ['test-grinder/burr-size'],
+    cardChanges: [{ path: 'knowledge/grinders/test-grinder.md', content: card, summary: 'New card' }] } };
+  const inputs = {};
+  const record = (name, output) => (input) => { inputs[name] = input; return output; };
+  const two = agents.filter((agent) => ['research', 'angle'].includes(agent.name));
+  const runner = fakeRunner(handlers({ research: record('research', research), angle: record('angle', fixture('angle')) }));
+
+  const first = await tick({ root, agents: two, runner });
+  assert.equal(first.ran, 'research', first.error);
+  assert.equal(first.error, undefined, first.error);
+  assert.equal(inputs.research.catalog.products[0].id, 'brand-x', 'research asks for the catalog');
+
+  await tick({ root, agents: two, runner });
+  assert.ok(inputs.angle, 'angle ran on the researched item');
+  assert.equal(inputs.angle.catalog, undefined, 'angle does not get the catalog');
+  assert.deepEqual(inputs.angle.artifacts.research.cardChanges, [{ path: 'knowledge/grinders/test-grinder.md', summary: 'New card' }]);
+  assert.deepEqual(inputs.angle.artifacts.research.claimIds, ['test-grinder/burr-size'], 'the rest of the artifact is unchanged');
+  assert.match(readFileSync(join(root, 'data/research/sour-shots.json'), 'utf8'), /Claim burr-size/, 'the stored artifact keeps the card text');
+
+  const toolsmith = allAgents.find((agent) => agent.name === 'toolsmith');
+  const [item] = loadItems(root).items;
+  const assist = buildAssistInput({ root, niche: loadNiche('coffee', root), agent: toolsmith, candidate: { item, missing: [] } });
+  assert.deepEqual(assist.artifacts.research.cardChanges, [{ path: 'knowledge/grinders/test-grinder.md', summary: 'New card' }]);
+});
+
 test('writer lint: inline links, invented testing and unsupported claims fail the draft', async (t) => {
   const root = sandbox(t);
   saveItem(root, newItem({ id: 'sour-shots', niche: 'coffee', status: 'briefed', by: 'test' }));

@@ -63,7 +63,7 @@ export function buildPrompt(request) {
     '',
     'Input:',
     '```json',
-    JSON.stringify(request.input, null, 2),
+    JSON.stringify(request.input), // compact: indentation was about 40% of a large listing's tokens
     '```',
   ].join('\n');
 }
@@ -94,14 +94,53 @@ export function parseResult(stdout) {
       throw new Error('claude -p returned no structured output');
     }
   }
-  const usage = {
-    costUsd: result.total_cost_usd ?? null,
-    turns: result.num_turns ?? null,
-    durationMs: result.duration_ms ?? null,
-    tokens: result.usage ?? null,
-    sessionId: result.session_id ?? null,
-  };
-  return { output, usage };
+  return { output, usage: usageOf(result) };
+}
+
+const usageOf = (result) => ({
+  costUsd: result.total_cost_usd ?? null,
+  turns: result.num_turns ?? null,
+  durationMs: result.duration_ms ?? null,
+  tokens: result.usage ?? null,
+  sessionId: result.session_id ?? null,
+});
+
+/** Usage from a result event that was an error (the run still cost what it reports), or null. */
+function resultUsage(line) {
+  try {
+    const result = JSON.parse(line);
+    return result?.type === 'result' || result?.total_cost_usd !== undefined ? usageOf(result) : null;
+  } catch {
+    return null;
+  }
+}
+
+const TOKEN_FIELDS = ['input_tokens', 'cache_creation_input_tokens', 'cache_read_input_tokens', 'output_tokens'];
+
+/**
+ * Tokens summed from the stream's assistant messages, for a run that ended without a result event
+ * (timed out or crashed). The CLI reports cost only in the result, so `costUsd` is null, and the
+ * numbers are a floor (`partial`): a message cut off mid-stream reports fewer output tokens.
+ * One message can arrive as several events with the same id; each is counted once.
+ */
+export function usageFromEvents(lines) {
+  const messages = new Map();
+  for (const [index, line] of lines.entries()) {
+    let event;
+    try {
+      event = JSON.parse(line);
+    } catch {
+      continue;
+    }
+    const usage = event.type === 'assistant' ? event.message?.usage : null;
+    if (!usage) continue;
+    const key = event.message.id ?? `#${index}`;
+    const seen = messages.get(key) ?? {};
+    messages.set(key, Object.fromEntries(TOKEN_FIELDS.map((field) => [field, Math.max(seen[field] ?? 0, usage[field] ?? 0)])));
+  }
+  if (!messages.size) return null;
+  const tokens = Object.fromEntries(TOKEN_FIELDS.map((field) => [field, [...messages.values()].reduce((n, u) => n + u[field], 0)]));
+  return { costUsd: null, turns: null, durationMs: null, tokens, sessionId: null, messages: messages.size, partial: true };
 }
 
 const FAILED_FETCH = /\b(403|404|429|5\d\d|forbidden|blocked|access denied|unable to fetch|failed to fetch|could not fetch|timed out|captcha)\b/i;
@@ -159,6 +198,7 @@ export function claudeRunner({ bin = process.env.CLAUDE_BIN ?? 'claude', env = p
         let pending = '';
         const fail = (error) => {
           error.trace = traceFromEvents(lines);
+          error.usage = usageFromEvents(lines);
           reject(error);
         };
         const timer = setTimeout(() => {
@@ -206,6 +246,7 @@ export function claudeRunner({ bin = process.env.CLAUDE_BIN ?? 'claude', env = p
         return { ...parseResult(resultLine), trace };
       } catch (error) {
         error.trace = trace;
+        error.usage = resultUsage(resultLine) ?? usageFromEvents(lines);
         throw error;
       }
     },
