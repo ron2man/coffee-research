@@ -1,0 +1,8 @@
+{
+  "drawing": {
+    "id": "blocked-chute-and-cooldown-clock",
+    "alt": "Line drawing of a grinder hopper over its burr chamber with a blocked exit chute, the blockage in red, beside a clock with its cool-down hand in red.",
+    "caption": "Clear the chute, let it cool for the full time, and call support if it still won't grind.",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 180\" width=\"240\" height=\"180\" fill=\"none\" stroke=\"#111\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n<path d=\"M40 16h110l-22 40h-66z\"/>\n<path d=\"M80 56v8M110 56v8\"/>\n<rect x=\"52\" y=\"64\" width=\"86\" height=\"38\" rx=\"6\"/>\n<path d=\"M64 80l8-6 8 6 8-6 8 6 8-6 8 6 8-6 8 6\"/>\n<path d=\"M64 90h62\"/>\n<path d=\"M84 102l-12 54M106 102l-12 54\"/>\n<path d=\"M78 126a5 5 0 1 0 10 0a5 5 0 1 0-10 0M90 118a4 4 0 1 0 8 0a4 4 0 1 0-8 0M86 136a4 4 0 1 0 8 0a4 4 0 1 0-8 0\" stroke=\"#d92b22\"/>\n<path d=\"M56 164h60\"/>\n<circle cx=\"186\" cy=\"118\" r=\"30\"/>\n<path d=\"M180 80h12M186 80v8\"/>\n<path d=\"M186 118v-18\"/>\n<path d=\"M186 118l14 10\" stroke=\"#d92b22\"/>\n</svg>"
+  }
+}

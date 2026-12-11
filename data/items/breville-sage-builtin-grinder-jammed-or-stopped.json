@@ -7,7 +7,7 @@
   "attempts": 0,
   "revisions": 1,
   "createdAt": "2026-12-10T20:24:14.361Z",
-  "updatedAt": "2026-12-11T11:06:26.492Z",
+  "updatedAt": "2026-12-11T12:05:45.237Z",
   "artifacts": {
     "idea": "data/ideas/breville-sage-builtin-grinder-jammed-or-stopped.json",
     "idea-judge": "data/idea-scores/breville-sage-builtin-grinder-jammed-or-stopped.json",
@@ -15,7 +15,8 @@
     "angle": "data/briefs/breville-sage-builtin-grinder-jammed-or-stopped.json",
     "toolsmith": "data/tools/breville-sage-builtin-grinder-jammed-or-stopped.json",
     "writer": "content/drafts/breville-sage-builtin-grinder-jammed-or-stopped.json",
-    "post-judge": "data/reviews/breville-sage-builtin-grinder-jammed-or-stopped.json"
+    "post-judge": "data/reviews/breville-sage-builtin-grinder-jammed-or-stopped.json",
+    "illustrator": "data/illustrations/breville-sage-builtin-grinder-jammed-or-stopped.json"
   },
   "history": [
     {
