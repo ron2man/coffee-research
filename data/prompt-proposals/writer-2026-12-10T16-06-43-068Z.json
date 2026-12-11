@@ -1,7 +1,7 @@
 {
   "id": "writer-2026-12-10T16-06-43-068Z",
   "agent": "writer",
-  "status": "open",
+  "status": "applied",
   "at": "2026-12-10T16:06:43.068Z",
   "summary": "Writer prompt: re-open and list cards on every run (revisions included), ban the phrase \"hands-on review\" even when it's about someone else's review, send readers to a diagnosis or written quote before any replacement when the only evidence is owner anecdotes, keep research housekeeping out of the body, and keep single-edition sentences scoped. The niche guidance gets one line on writing about authorised service agents without the brand name.",
   "changes": [
@@ -31,5 +31,7 @@
       "why": "This is intended behaviour. The prompt tells the writer to link a natural next read even before that guide exists, and the link shows as plain text until the guide is published. It's a single minor warning, not a pattern. Getting the missing grinder guide written is a research or idea task, not a writer prompt change. (The critic's finding about the outputs log storing only the latest artifact also needs an engine change, but it sits inside the critic entry, which this proposal addresses.)"
     }
   ],
-  "niche": "coffee"
+  "niche": "coffee",
+  "appliedAt": "2026-12-11T05:34:23.142Z",
+  "appliedBy": "root"
 }
