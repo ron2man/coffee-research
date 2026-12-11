@@ -1,0 +1,28 @@
+{
+  "scores": {
+    "demandEvidence": {
+      "score": 3,
+      "reason": "I opened 2 recent US BBB complaints: page 8 (2026-03-16, a Barista Pro that failed a third time after a self-paid repair, offered 25% off a new machine) and page 3 (2026-09-09, model not named, repair declined as contamination, 35% discount offered). Page 9 is unopened, the singletrackworld thread (2024-07-21, UK) is old, so 2 recent signals on 1 site, and they are complaints rather than questions."
+    },
+    "competitorGap": {
+      "score": 3,
+      "reason": "From the search snippet: the top results are the Home-Barista 'Breville After-Warranty Service - please post your experiences' thread (blocked here) and idrinkcoffee.com/repairs. They cover owner anecdotes and independent repair, not a side-by-side of the four options, so there is some gap."
+    },
+    "valueAddWithoutExperience": {
+      "score": 3,
+      "reason": "A decision rule built on quote versus replacement cost and repair warranty can help, but the core numbers vary by case and owners can only report them."
+    },
+    "evidenceFeasibility": {
+      "score": 2,
+      "reason": "Breville publishes no out-of-warranty flat rates or discount policy, and I opened no primary source that covers them. The evidence would rest on scattered BBB anecdotes that select for bad outcomes."
+    },
+    "commercialFit": {
+      "score": 4,
+      "reason": "A real buy-or-keep decision: repair, discount on a new machine, an independent repair, or a different brand, with an honest keep-and-fix path."
+    },
+    "overlap": {
+      "score": 3,
+      "reason": "Partly overlaps the published ageing-oracle-touch-repair-or-replace and upgrade-from-barista-express-worth-it guides, and the existing warranty-repeat-fault-next-step tool, though the Barista-series discount angle is new."
+    }
+  }
+}

@@ -3,13 +3,14 @@
   "id": "barista-impress-touch-steam-weak-or-dead-clear-or-claim",
   "type": "new-post",
   "niche": "coffee",
-  "status": "idea",
+  "status": "rejected",
   "attempts": 0,
   "revisions": 0,
   "createdAt": "2026-12-11T13:09:29.916Z",
-  "updatedAt": "2026-12-11T13:09:29.916Z",
+  "updatedAt": "2026-12-11T15:06:43.146Z",
   "artifacts": {
-    "idea": "data/ideas/barista-impress-touch-steam-weak-or-dead-clear-or-claim.json"
+    "idea": "data/ideas/barista-impress-touch-steam-weak-or-dead-clear-or-claim.json",
+    "idea-judge": "data/idea-scores/barista-impress-touch-steam-weak-or-dead-clear-or-claim.json"
   },
   "history": [
     {
@@ -18,6 +19,13 @@
       "to": "idea",
       "by": "idea",
       "reason": "generated"
+    },
+    {
+      "at": "2026-12-11T15:06:43.146Z",
+      "from": "idea",
+      "to": "rejected",
+      "by": "idea-judge",
+      "reason": "Total is 19/30, below the bar, and the Barista Touch/Impress line is outside the current focus. Both verified signals are complaints or reviews where the steam fault needed a repair, so nobody is shown asking whether to clear it or claim, and the guide would rest on owner reports this setup can't reach."
     }
   ]
 }

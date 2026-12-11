@@ -3,13 +3,14 @@
   "id": "breville-out-of-warranty-repair-quote-or-discount-on-new",
   "type": "new-post",
   "niche": "coffee",
-  "status": "idea",
+  "status": "rejected",
   "attempts": 0,
   "revisions": 0,
   "createdAt": "2026-12-11T13:09:29.915Z",
-  "updatedAt": "2026-12-11T13:09:29.915Z",
+  "updatedAt": "2026-12-11T15:06:43.145Z",
   "artifacts": {
-    "idea": "data/ideas/breville-out-of-warranty-repair-quote-or-discount-on-new.json"
+    "idea": "data/ideas/breville-out-of-warranty-repair-quote-or-discount-on-new.json",
+    "idea-judge": "data/idea-scores/breville-out-of-warranty-repair-quote-or-discount-on-new.json"
   },
   "history": [
     {
@@ -18,6 +19,13 @@
       "to": "idea",
       "by": "idea",
       "reason": "generated"
+    },
+    {
+      "at": "2026-12-11T15:06:43.145Z",
+      "from": "idea",
+      "to": "rejected",
+      "by": "idea-judge",
+      "reason": "All recent demand comes from one site (BBB complaints, not questions), and the answer depends on Breville's unpublished flat rates and discount offers. It also partly repeats the published Oracle repair-or-replace and Barista Express upgrade guides. Re-score if a non-BBB in-market owner asks this, for example on coffeeforums.com, CoffeeGeek or in a YouTube comment."
     }
   ]
 }

@@ -1,0 +1,28 @@
+{
+  "scores": {
+    "demandEvidence": {
+      "score": 3,
+      "reason": "2 verified recent signals from 2 sites. BBB page 6 (2026-05-06, US): a Barista Express Impress still had no steam pressure after a professional repair. Trustpilot Sage page 9 (2026-10-30, GB): a Barista Express Impress steam wand and dial fault that support fixed, cause not stated. Neither person asks the clear-or-claim question, so I score it below 4."
+    },
+    "competitorGap": {
+      "score": 4,
+      "reason": "I opened Breville's BES881 'how to clean and unblock the steam wand' page: it only points to the machine menu and a video and never says when to stop and contact support. The Home-Barista Barista Touch steam threads were seen only as search titles."
+    },
+    "valueAddWithoutExperience": {
+      "score": 3,
+      "reason": "A clear-then-claim order is useful, but telling a thermojet or valve fault from a blockage depends on owner repair reports that are mostly on unreachable forums."
+    },
+    "evidenceFeasibility": {
+      "score": 3,
+      "reason": "The Breville BES881 support page is readable but thin, and the unblocking steps sit in the machine menu and a video, so I cap this at 3."
+    },
+    "commercialFit": {
+      "score": 2,
+      "reason": "Mostly informational: a descaler or tip at most, and the real outcome is a warranty claim, so there is little buying decision."
+    },
+    "overlap": {
+      "score": 4,
+      "reason": "Different machines from the published bambino-plus-auto-steam-failing-fix-or-replace guide, but it touches the pending idea breville-out-of-warranty-repair-quote-or-discount-on-new (rejected in this run) on the claim side."
+    }
+  }
+}
