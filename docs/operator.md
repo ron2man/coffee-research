@@ -11,8 +11,9 @@ The pipeline itself already heals the common cases without the operator: assist 
 3. Is the scheduler alive? Ticks come every hour (a `tick(...)` commit or a daily digest). No commit from the scheduler for more than 3 hours is an outage: say so first, with the last tick's time. The operator can't reach the scheduler's machine; that one is for the project lead (`npm run schedule -- doctor` there).
 4. Find what is stuck and why. Look for a cause, not a symptom: the same rejection reason three times, an agent failing the same check, an item waiting more than a day in one status, the judge approving nothing for two days, the runner hitting the usage limit.
 5. Act within the limits below. Prefer the smallest change that removes the cause. One cause, one change.
-6. Write the log (`data/reports/operator/<date>.md`): what happened, what you did and why (with item ids, commit or PR links), what you are watching, and anything for the project lead. Commit it with `report: operator <date>` to main.
-7. End with the daily story (below).
+6. On Thursdays, prepare the weekly sprint (docs/operations.md, "The weekly sprint"): from 22:00 it runs ticks back to back until the usage reset. Make sure it will have work: approved ideas, or open seeds with leads you checked, from reader questions as usual. On Fridays, report what the sprint did (`.backoffice/sprint.log` isn't committed, so read the night's `tick(...)` commits).
+7. Write the log (`data/reports/operator/<date>.md`): what happened, what you did and why (with item ids, commit or PR links), what you are watching, and anything for the project lead. Commit it with `report: operator <date>` to main.
+8. End with the daily story (below).
 
 ## What the operator may do
 

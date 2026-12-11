@@ -14,6 +14,8 @@ CONFIG="$HOME/.config/yourcoffeesetup"
 #  - $CONFIG/env: KEY=value lines. Loaded first, so bws values win where both have a key, and the
 #    tick still has these if Bitwarden can't be reached.
 if [ -f "$CONFIG/env" ]; then set -a; . "$CONFIG/env"; set +a; fi
+# The weekly sprint (ops/sprint.sh) runs ticks back to back before the usage reset, above the daily cap.
+if [ -n "${TICK_SPRINT:-}" ]; then export TICK_MAX_RUNS_PER_DAY="${TICK_SPRINT_MAX_RUNS:-40}"; fi
 # Read without exporting: only bws itself gets the token, never the tick or the agents.
 BWS_ACCESS_TOKEN="" BWS_PROJECT_ID=""
 if [ -f "$CONFIG/bws" ]; then . "$CONFIG/bws"; fi

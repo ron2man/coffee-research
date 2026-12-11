@@ -14,7 +14,7 @@
 // Elsewhere (no launchd or systemd), run ops/tick.sh from cron (see docs/operations.md).
 import { spawnSync } from 'node:child_process';
 import { existsSync, mkdirSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
-import { basename, join, resolve } from 'node:path';
+import { basename, dirname, join, resolve } from 'node:path';
 import { homedir, platform, userInfo } from 'node:os';
 import { parseArgs } from 'node:util';
 import { fileURLToPath } from 'node:url';
@@ -100,6 +100,112 @@ Unit=${name}.service
 WantedBy=timers.target
 `;
   return { service, timer };
+}
+
+// The weekly sprint (ops/sprint.sh): ticks back to back in the last hours before the
+// subscription's weekly usage resets, so the week's leftover goes into guides instead of expiring.
+export const DAYS = ['sun', 'mon', 'tue', 'wed', 'thu', 'fri', 'sat'];
+const HHMM = /^([01]\d|2[0-3]):([0-5]\d)$/;
+
+/** Sprint length in minutes from a start and an end clock time (the end may be after midnight). */
+export function sprintMinutes(from, until) {
+  const [f, u] = [from, until].map((t) => {
+    const m = HHMM.exec(t);
+    if (!m) throw new Error(`Times are HH:MM (24 h), got ${t}`);
+    return Number(m[1]) * 60 + Number(m[2]);
+  });
+  const minutes = (u - f + 1440) % 1440;
+  if (minutes < 30) throw new Error('A sprint needs at least 30 minutes');
+  return minutes;
+}
+
+/** systemd units for the sprint: one run a week in local time, never caught up after a missed slot. */
+export function sprintUnits({ day, from, until, dir = root }) {
+  if (!DAYS.includes(day)) throw new Error(`--day must be one of ${DAYS.join(', ')}`);
+  const minutes = sprintMinutes(from, until);
+  const service = `[Unit]
+Description=Research engine weekly sprint (${dir})
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=oneshot
+WorkingDirectory=${dir}
+ExecStart=/bin/bash ${join(dir, 'ops', 'sprint.sh')} ${minutes}
+TimeoutStartSec=${Math.ceil(minutes / 60) + 1}h
+Nice=10
+`;
+  const timer = `[Unit]
+Description=Research engine weekly sprint (${dir})
+
+[Timer]
+OnCalendar=${day[0].toUpperCase()}${day.slice(1)} *-*-* ${from}:00
+Persistent=false
+Unit=${name}-sprint.service
+
+[Install]
+WantedBy=timers.target
+`;
+  return { service, timer, minutes };
+}
+
+/** launchd job for the sprint (macOS). Weekday: 0 is Sunday. */
+export function sprintPlist({ day, from, until }) {
+  const minutes = sprintMinutes(from, until);
+  const [hour, minute] = from.split(':').map(Number);
+  return `<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+  <key>Label</key><string>${label}.sprint</string>
+  <key>ProgramArguments</key>
+  <array><string>/bin/bash</string><string>${escape(join(root, 'ops', 'sprint.sh'))}</string><string>${minutes}</string></array>
+  <key>WorkingDirectory</key><string>${escape(root)}</string>
+  <key>StartCalendarInterval</key>
+  <dict><key>Weekday</key><integer>${DAYS.indexOf(day)}</integer><key>Hour</key><integer>${hour}</integer><key>Minute</key><integer>${minute}</integer></dict>
+  <key>RunAtLoad</key><false/>
+  <key>StandardOutPath</key><string>${escape(join(root, '.backoffice', 'launchd.sprint.log'))}</string>
+  <key>StandardErrorPath</key><string>${escape(join(root, '.backoffice', 'launchd.sprint.log'))}</string>
+  <key>ProcessType</key><string>Background</string>
+</dict>
+</plist>
+`;
+}
+
+function sprintCommand(action, options) {
+  const sprintLog = join(root, '.backoffice', 'sprint.log');
+  if (platform() === 'darwin') {
+    const path = join(homedir(), 'Library', 'LaunchAgents', `${label}.sprint.plist`);
+    run('launchctl', ['bootout', `${domain()}/${label}.sprint`]);
+    if (action === 'uninstall') { rmSync(path, { force: true }); return `Removed ${label}.sprint`; }
+    if (action === 'status') return existsSync(path) ? `${label}.sprint is installed\n  log: ${sprintLog}` : `${label}.sprint is not installed`;
+    mkdirSync(dirname(path), { recursive: true });
+    writeFileSync(path, sprintPlist(options));
+    const result = run('launchctl', ['bootstrap', domain(), path]);
+    if (result.status !== 0) throw new Error(`launchctl bootstrap failed: ${result.stderr.trim()}`);
+    return `Installed ${label}.sprint: every ${options.day} ${options.from} to ${options.until}, local time. A sprint missed while the Mac sleeps is skipped.\nLog: ${sprintLog}`;
+  }
+  backend(); // throws without a systemd user session
+  const unit = `${name}-sprint`;
+  if (action === 'uninstall') {
+    run('systemctl', ['--user', 'disable', '--now', `${unit}.timer`]);
+    for (const ext of ['service', 'timer']) rmSync(join(unitDir, `${unit}.${ext}`), { force: true });
+    run('systemctl', ['--user', 'daemon-reload']);
+    return `Removed ${unit}.timer`;
+  }
+  if (action === 'status') {
+    const timer = run('systemctl', ['--user', 'list-timers', '--all', `${unit}.timer`, '--no-pager']).stdout.trim();
+    return timer.includes(unit) ? `${timer}\n  log: ${sprintLog}` : `${unit}.timer is not installed`;
+  }
+  const { service, timer } = sprintUnits(options);
+  mkdirSync(unitDir, { recursive: true });
+  writeFileSync(join(unitDir, `${unit}.service`), service);
+  writeFileSync(join(unitDir, `${unit}.timer`), timer);
+  run('systemctl', ['--user', 'daemon-reload']);
+  const result = run('systemctl', ['--user', 'enable', '--now', `${unit}.timer`]);
+  if (result.status !== 0) throw new Error(`systemctl --user enable failed: ${result.stderr.trim()}`);
+  const next = run('systemctl', ['--user', 'list-timers', `${unit}.timer`, '--no-pager']).stdout.split('\n')[1]?.trim();
+  return `Installed ${unit}.timer: every ${options.day} ${options.from} to ${options.until}, local time. A sprint missed while the machine is off is skipped.\n  next: ${next ?? 'see npm run schedule -- sprint status'}\nLog: ${sprintLog}`;
 }
 
 const lastTick = () => (existsSync(log) ? [...readFileSync(log, 'utf8').matchAll(/^=== (\S+) tick ===$/gm)].at(-1)?.[1] : null);
@@ -211,7 +317,7 @@ export function doctor({ exec = run, env = process.env, home = homedir() } = {})
 }
 
 async function main() {
-  const { values, positionals } = parseArgs({ allowPositionals: true, options: { 'interval-minutes': { type: 'string' } } });
+  const { values, positionals } = parseArgs({ allowPositionals: true, options: { 'interval-minutes': { type: 'string' }, day: { type: 'string' }, from: { type: 'string' }, until: { type: 'string' } } });
   const command = positionals[0] ?? 'status';
   if (command === 'logs') return console.log(existsSync(log) ? readFileSync(log, 'utf8').split('\n').slice(-60).join('\n') : 'No log yet');
   if (command === 'doctor') {
@@ -225,6 +331,11 @@ async function main() {
   if (command === 'claim') {
     const { claimScheduler } = await import('./claim.mjs');
     return console.log(await claimScheduler(root));
+  }
+  if (command === 'sprint') {
+    const action = positionals[1] ?? 'status';
+    if (!['install', 'uninstall', 'status'].includes(action)) throw new Error('Usage: npm run schedule -- sprint install [--day thu --from 22:00 --until 01:40] | uninstall | status');
+    return console.log(sprintCommand(action, { day: values.day ?? 'thu', from: values.from ?? '22:00', until: values.until ?? '01:40' }));
   }
   const b = backend();
   if (command === 'install') {
