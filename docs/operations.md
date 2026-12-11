@@ -77,6 +77,25 @@ The target is one guide a day: about 6 agent runs per guide (research, angle, to
 - **Daily budget:** a tick doesn't start an agent once 12 agent runs happened in the last 24 hours (each is about 8% of a usage window). Change it with `TICK_MAX_RUNS_PER_DAY` in `~/.config/yourcoffeesetup/env`.
 - The critic and tuner run only when the pipeline has nothing else to do, and only while fewer than 8 agent runs happened in the last 24 hours: they leave the last 4 runs of the budget for items, so an item approved after a quiet stretch doesn't wait for their runs to age out. Change the reserve with `TICK_LOOP_RESERVE`. The idea agent runs when fewer than 4 ideas are waiting, at most every 6 hours (seeds bring it forward). Demand data is collected once a day: later idea runs that day reuse it, so they spend no search API budget, unless the focus products or the open seeds changed since.
 
+## The weekly sprint (before the usage reset)
+
+The subscription's weekly usage resets on Friday at 02:00 Israel time, and whatever is left of it then is lost. The sprint spends that leftover on guides: on Thursday from 22:00 it runs ticks back to back (`ops/sprint.sh`) and starts its last one at 01:40. On 2026-12-10 one guide went from approved idea to a publishing PR in 9 minutes this way, and 12 agent runs fit in 28 minutes.
+
+```sh
+npm run schedule -- sprint install                       # in the scheduler's clone; Thursday 22:00 to 01:40
+npm run schedule -- sprint install --day thu --from 20:00 --until 01:40   # other times
+npm run schedule -- sprint status | uninstall
+bash ops/sprint.sh 120                                   # a sprint now, for 120 minutes
+touch .backoffice/sprint.stop                            # stop after the tick in progress
+```
+
+- Its ticks may make up to 40 agent runs in 24 hours (`TICK_SPRINT_MAX_RUNS`), whatever the env file says. The hourly ticks keep their own cap, so on Friday the agents mostly rest until the sprint's runs are 24 hours old. Publishing and reports carry on.
+- The 5-hour usage window still applies, and it is shared with anything else you run on the account. When it runs out, the sprint retries every 15 minutes. A run stopped by the limit costs an item no attempt (`engine/runner/claude.mjs` reports it as runner-unavailable). On 2026-12-10 the window ran out at 22:37, after a day of interactive work, so a sprint that starts earlier gets a second window, but it also takes the account's usage on Thursday evening.
+- A sprint missed while the machine is off is skipped, so it never starts after the reset. It stops after 3 failed ticks in a row, and waits 5 minutes when there is nothing to do.
+- It needs work waiting: approved ideas or fresh seeds. The operator's Thursday run makes sure there is some (docs/operator.md).
+- Log: `.backoffice/sprint.log`, one line per tick.
+- The reset time comes from the account (the limit message says when it resets). If it moves, for example with the clocks in spring, reinstall with new times.
+
 ## Focus: which products ideas start from
 
 The idea agent and the demand collector start from the **focus**: a few products whose owners' problems the site covers next (spec section 2: build around equipment, one product at a time). `niches/coffee/niche.json` `focus.products` is only the starting list; the live list is `data/focus/state.json`, kept by a review in the tick (`engine/focus/focus.mjs`, no AI):

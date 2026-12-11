@@ -38,6 +38,7 @@ npm run prompt -- list | show|apply|reject|hold|unhold <id> # prompt proposals (
 npm run site:preview                       # preview site on http://127.0.0.1:4321 (mock prices; restart to pick up content changes)
 npm run site:build:production              # what the live site builds (published posts only)
 npm run schedule -- doctor|claim|install|status|logs   # the scheduler job (run in the scheduler's own clone)
+npm run schedule -- sprint install|status|uninstall    # weekly sprint: ticks back to back before the usage reset (Thu 22:00-01:40)
 node backoffice/server.mjs                 # dashboard
 ```
 

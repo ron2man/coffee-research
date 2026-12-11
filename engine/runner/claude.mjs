@@ -68,6 +68,11 @@ export function buildPrompt(request) {
   ].join('\n');
 }
 
+// The subscription's usage limit ("You've hit your 5-hour limit · resets 2am"). Not the agent's
+// fault: the run is retried later without costing the item an attempt or the agent its interval.
+export const USAGE_LIMIT = /\b(hit|reached) (your|the) [\w -]{0,30}limit\b|usage limit/i;
+const limitError = (text) => (USAGE_LIMIT.test(text) ? new RunnerUnavailableError(`Usage limit: ${text.trim().slice(0, 200)}`) : null);
+
 /** Turn the CLI's JSON result into { output, usage }. Throws on an error result or unreadable output. */
 export function parseResult(stdout) {
   let result;
@@ -76,8 +81,12 @@ export function parseResult(stdout) {
   } catch {
     throw new Error(`claude -p did not return JSON: ${stdout.slice(0, 200)}`);
   }
-  if (result.is_error) throw new Error(`claude -p reported an error (${result.subtype ?? 'error'}): ${String(result.result ?? '').slice(0, 500)}`);
+  if (result.is_error) throw limitError(String(result.result ?? '')) ?? new Error(`claude -p reported an error (${result.subtype ?? 'error'}): ${String(result.result ?? '').slice(0, 500)}`);
   let output = result.structured_output;
+  if (output === undefined) {
+    const limit = limitError(String(result.result ?? ''));
+    if (limit) throw limit;
+  }
   if (output === undefined) {
     try {
       output = JSON.parse(result.result);
@@ -179,7 +188,7 @@ export function claudeRunner({ bin = process.env.CLAUDE_BIN ?? 'claude', env = p
           clearTimeout(timer);
           if (pending.trim()) lines.push(pending.trim());
           if (code === 0 || out.trim().startsWith('{')) resolve(out);
-          else fail(new Error(`claude -p exited ${code}: ${(err || out).trim().slice(0, 500)}`));
+          else fail(limitError(err || out) ?? new Error(`claude -p exited ${code}: ${(err || out).trim().slice(0, 500)}`));
         });
         child.stdin.end(buildPrompt(request));
       });
