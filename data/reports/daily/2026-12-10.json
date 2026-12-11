@@ -1,0 +1,274 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-10",
+  "ticks": 35,
+  "agents": {
+    "idea": {
+      "runs": 7,
+      "failed": 0,
+      "minutes": 34,
+      "costUsd": 9.47
+    },
+    "idea-judge": {
+      "runs": 5,
+      "failed": 0,
+      "minutes": 6.5,
+      "costUsd": 4.08
+    },
+    "tuner": {
+      "runs": 3,
+      "failed": 0,
+      "minutes": 2.7,
+      "costUsd": 0.84
+    },
+    "research": {
+      "runs": 2,
+      "failed": 0,
+      "minutes": 11.1,
+      "costUsd": 4.27
+    },
+    "angle": {
+      "runs": 2,
+      "failed": 0,
+      "minutes": 3.6,
+      "costUsd": 1.94
+    },
+    "toolsmith": {
+      "runs": 2,
+      "failed": 0,
+      "minutes": 2,
+      "costUsd": 0.97
+    },
+    "writer": {
+      "runs": 2,
+      "failed": 1,
+      "minutes": 1.7,
+      "costUsd": 0.97
+    },
+    "post-judge": {
+      "runs": 1,
+      "failed": 0,
+      "minutes": 1.2,
+      "costUsd": 0.86
+    },
+    "illustrator": {
+      "runs": 1,
+      "failed": 0,
+      "minutes": 0.4,
+      "costUsd": 0.22
+    }
+  },
+  "failures": [
+    {
+      "at": "2026-12-10T20:37:33.591Z",
+      "workflow": "agent:writer",
+      "agent": "writer",
+      "itemId": "breville-sage-builtin-grinder-jammed-or-stopped",
+      "error": "claude -p reported an error (success): You've hit your 5-hour limit · resets 2am (Asia/Jerusalem)"
+    }
+  ],
+  "runnerUnavailable": 0,
+  "transitions": [
+    {
+      "itemId": "oracle-jet-maintenance-alerts-wont-clear",
+      "from": null,
+      "to": "idea",
+      "by": "idea"
+    },
+    {
+      "itemId": "oracle-jet-maintenance-alerts-wont-clear",
+      "from": "idea",
+      "to": "rejected",
+      "by": "idea-judge"
+    },
+    {
+      "itemId": null,
+      "from": "046146d73619974debd9f317a7edecbbddcc7e59",
+      "to": "4131d8e24581fc340ac26a1d7c8872888dde4d22",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": null,
+      "from": "4131d8e24581fc340ac26a1d7c8872888dde4d22",
+      "to": "e0404ef3054caeb6a520362f461bd9b093bf4141",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": null,
+      "from": "e0404ef3054caeb6a520362f461bd9b093bf4141",
+      "to": "52e8f901eb05d2028aede37444cc553a97c4aae8",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": null,
+      "from": "52e8f901eb05d2028aede37444cc553a97c4aae8",
+      "to": "6c542673a50e0068c44b525d600c464cbb722b1f",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": null,
+      "from": "6c542673a50e0068c44b525d600c464cbb722b1f",
+      "to": "83fea788ed31e4ff883b2ed0752b6e95bb4ca67d",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": null,
+      "from": "83fea788ed31e4ff883b2ed0752b6e95bb4ca67d",
+      "to": "0f9462dc8f9175e4737bc00249de35a401194e2d",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": null,
+      "from": "0f9462dc8f9175e4737bc00249de35a401194e2d",
+      "to": "ef45ad2beb1501d0cccaa71f03c639a55b1319af",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": "oracle-jet-single-basket-guidance-and-tamp",
+      "from": null,
+      "to": "published",
+      "by": "publish-sync"
+    },
+    {
+      "itemId": null,
+      "from": "ef45ad2beb1501d0cccaa71f03c639a55b1319af",
+      "to": "f3b6ff21e7c5974fcb03f834b6cf84aed15b6a8b",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": null,
+      "from": "f3b6ff21e7c5974fcb03f834b6cf84aed15b6a8b",
+      "to": "f65dfa525b7162749f393ce5b55a9b33e2fd5a2a",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": null,
+      "from": "f65dfa525b7162749f393ce5b55a9b33e2fd5a2a",
+      "to": "5f3ab73151c4dbd0baa50742803ebb5050f2e462",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": "breville-sage-warranty-repair-same-fault-accept-or-push-refund",
+      "from": null,
+      "to": "idea",
+      "by": "idea"
+    },
+    {
+      "itemId": null,
+      "from": "5f3ab73151c4dbd0baa50742803ebb5050f2e462",
+      "to": "7540e1071ef69540d179f0d7fa239d2f9ebaaab8",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": "breville-sage-warranty-repair-same-fault-accept-or-push-refund",
+      "from": "idea",
+      "to": "idea_approved",
+      "by": "idea-judge"
+    },
+    {
+      "itemId": null,
+      "from": "7540e1071ef69540d179f0d7fa239d2f9ebaaab8",
+      "to": "add6acdf5fb7d6d9283486d65066d69262b328ec",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": "breville-sage-warranty-repair-same-fault-accept-or-push-refund",
+      "from": "idea_approved",
+      "to": "researched",
+      "by": "research"
+    },
+    {
+      "itemId": "breville-sage-warranty-repair-same-fault-accept-or-push-refund",
+      "from": "researched",
+      "to": "briefed",
+      "by": "angle"
+    },
+    {
+      "itemId": null,
+      "from": "add6acdf5fb7d6d9283486d65066d69262b328ec",
+      "to": "8a0ee81d10269e6886ac7c119740c8e79865a435",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": "breville-sage-warranty-repair-same-fault-accept-or-push-refund",
+      "from": "briefed",
+      "to": "drafted",
+      "by": "writer"
+    },
+    {
+      "itemId": "breville-sage-warranty-repair-same-fault-accept-or-push-refund",
+      "from": "drafted",
+      "to": "passed",
+      "by": "post-judge"
+    },
+    {
+      "itemId": "breville-sage-trips-breaker-rcd-leak-stop-or-socket",
+      "from": null,
+      "to": "idea",
+      "by": "idea"
+    },
+    {
+      "itemId": "breville-sage-builtin-grinder-jammed-or-stopped",
+      "from": null,
+      "to": "idea",
+      "by": "idea"
+    },
+    {
+      "itemId": "barista-pro-touch-impress-overheats-cuts-out",
+      "from": null,
+      "to": "idea",
+      "by": "idea"
+    },
+    {
+      "itemId": "breville-sage-builtin-grinder-jammed-or-stopped",
+      "from": "idea",
+      "to": "idea_approved",
+      "by": "idea-judge"
+    },
+    {
+      "itemId": "barista-pro-touch-impress-overheats-cuts-out",
+      "from": "idea",
+      "to": "rejected",
+      "by": "idea-judge"
+    },
+    {
+      "itemId": "breville-sage-trips-breaker-rcd-leak-stop-or-socket",
+      "from": "idea",
+      "to": "rejected",
+      "by": "idea-judge"
+    },
+    {
+      "itemId": "breville-sage-builtin-grinder-jammed-or-stopped",
+      "from": "idea_approved",
+      "to": "researched",
+      "by": "research"
+    },
+    {
+      "itemId": "breville-sage-builtin-grinder-jammed-or-stopped",
+      "from": "researched",
+      "to": "briefed",
+      "by": "angle"
+    },
+    {
+      "itemId": null,
+      "from": "8a0ee81d10269e6886ac7c119740c8e79865a435",
+      "to": "ef2ae0d6e6a22194ccc44c068dfd8ab36c767147",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": null,
+      "from": "ef2ae0d6e6a22194ccc44c068dfd8ab36c767147",
+      "to": "70afdc7764dfe8074e2d531de9c390fe2b696321",
+      "by": "catalog-sync"
+    }
+  ],
+  "focus": [
+    {
+      "status": "completed",
+      "trigger": "idea queue empty",
+      "added": [],
+      "removed": [],
+      "error": null
+    }
+  ]
+}
