@@ -1,0 +1,120 @@
+{
+  "id": "2026-12-12T14-06-40-420Z-critic",
+  "agent": "angle",
+  "source": "critic",
+  "at": "2026-12-12T14:06:40.420Z",
+  "itemIds": [
+    "working-oracle-or-dual-boiler-upgrade-to-jet-or-new-oracle-worth-it",
+    "oracle-jet-single-basket-guidance-and-tamp",
+    "breville-sage-warranty-repair-same-fault-accept-or-push-refund",
+    "breville-sage-builtin-grinder-jammed-or-stopped",
+    "smart-grinder-pro-dosing-funnel-fit"
+  ],
+  "findings": [
+    {
+      "severity": "major",
+      "itemIds": [
+        "oracle-jet-single-basket-guidance-and-tamp",
+        "breville-sage-warranty-repair-same-fault-accept-or-push-refund",
+        "breville-sage-builtin-grinder-jammed-or-stopped",
+        "working-oracle-or-dual-boiler-upgrade-to-jet-or-new-oracle-worth-it"
+      ],
+      "problem": "Four of five theses are still procedures or two claims joined together, not one opinion. This is the third review in a row to flag it. The prompt says 'one sentence', but the model meets that with long sentences full of commas and 'and if'.",
+      "evidence": "Jet thesis: '...don't follow the guidance coarser: there's no basket setting to find, so set a single-sized shot target, check the tamping fan, and if the single still won't settle, go back to the double you already have.' Warranty thesis (~55 words) gives both markets' routes plus the legal reason. Grinder thesis: 'still won't grind after the manual's own fixes and a full 30–60 minute cool-down, or it jams again after a proper clean, stop taking it apart and call...'. The funnel thesis is the closest to right.",
+      "suggestion": "Cap the thesis at about 25–30 words with one verb of advice and no step lists. Examples: 'On an Oracle Jet's single basket, the shot target is the problem, not the grind.' / 'When a warranty repair fails twice, stop accepting repairs and ask whoever owes you a refund.' Put the steps in contributionDetail."
+    },
+    {
+      "severity": "major",
+      "itemIds": [
+        "working-oracle-or-dual-boiler-upgrade-to-jet-or-new-oracle-worth-it",
+        "breville-sage-builtin-grinder-jammed-or-stopped",
+        "breville-sage-warranty-repair-same-fault-accept-or-push-refund",
+        "smart-grinder-pro-dosing-funnel-fit"
+      ],
+      "problem": "The briefs are too heavy for the writer to make one point, and this was flagged in the last review too. mustInclude repeats contributionDetail almost line for line, and claimIds includes claims no branch uses.",
+      "evidence": "Oracle brief: 28 claimIds and 12 mustInclude entries, including 'thermojet-not-boiler', 'grinder-burr-description' and 'original-oracle-discontinued-us', which the decision rule doesn't need. Grinder brief: 21 claimIds and 12 mustInclude entries. Warranty brief: 13 mustInclude entries. Funnel brief: 14 mustInclude entries, one of them the standard 'How this guide was put together' section that the style guide already requires.",
+      "suggestion": "Limit mustInclude to the elements without which the post fails, about 6–8. Don't restate contributionDetail or standard style rules. Only list a claimId if the thesis or a tool branch uses it."
+    },
+    {
+      "severity": "major",
+      "itemIds": [
+        "breville-sage-builtin-grinder-jammed-or-stopped",
+        "smart-grinder-pro-dosing-funnel-fit"
+      ],
+      "problem": "Titles and meta descriptions still hardcode the market brand 'Breville', so UK readers would see the wrong brand on a post meant for every market. This is the third review to flag it, and the prompt still doesn't forbid it.",
+      "evidence": "Grinder titleOptions: 'Breville Barista Express or Touch grinder stopped? Clear it or claim', 'Breville Barista Touch grinder won't grind? One round, then call'. Funnel titleOptions: 'Funnel for a Breville Smart Grinder Pro? Try two free fixes first', 'Will Breville's dosing funnel fit the Smart Grinder Pro?...'. Funnel metaDescription: 'Breville's 54 mm funnel'. The Oracle brief gets it right with brand-free 'Oracle' and 'Dual Boiler'.",
+      "suggestion": "In titles and metaDescription, use {{product:<id>}} or a brand-free model name. 'Breville or Sage' is acceptable only when the post is about the brand itself, as in the warranty post."
+    },
+    {
+      "severity": "minor",
+      "itemIds": [
+        "working-oracle-or-dual-boiler-upgrade-to-jet-or-new-oracle-worth-it",
+        "oracle-jet-single-basket-guidance-and-tamp",
+        "breville-sage-builtin-grinder-jammed-or-stopped",
+        "smart-grinder-pro-dosing-funnel-fit"
+      ],
+      "problem": "Only one of five briefs reviewed a forum thread, so the competitor sets lean on manufacturer and retailer pages. In the Jet brief, two of the three 'competitors' are Breville's own help pages, which are sources, not rival answers.",
+      "evidence": "Jet competitorsReviewed: breville.com/en-us/.../how-to-adjust-grind-size, breville.com/en-au/.../balancing-your-extraction, seattlecoffeegear.com product guide. Grinder: Breville, Roasty, SCG. Funnel: Best Buy, Breville US, Sage IE. Only the warranty brief opened a forum (Singletrack). The Jet run's reason says 'A forum-style Reddit search returned nothing about the Jet', and its run log shows 4 searches but only 3 fetches.",
+      "suggestion": "Make one of the three competitors a forum thread whenever the forum-style search returns one that loads, and spend a fetch trying. Count the manufacturer's own support pages as sources, not competitors, unless they are what ranks first for the question."
+    },
+    {
+      "severity": "minor",
+      "itemIds": [
+        "smart-grinder-pro-dosing-funnel-fit",
+        "working-oracle-or-dual-boiler-upgrade-to-jet-or-new-oracle-worth-it"
+      ],
+      "problem": "Fetches are wasted on sites known to fail: the same rate-limited URL is retried right away, the same timed-out page is tried on a sister domain, and Home-Barista is still being fetched.",
+      "evidence": "Funnel run: 14 fetches, 9 failed. seattlecoffeegear.com/breville-dosing-funnel-54mm returned 429 twice, plus a third SCG URL and wholelattelove also returned 429. galaxus.ch and galaxus.at both timed out. Home-Barista returned 403. The Oracle run also fetched Home-Barista (403).",
+      "suggestion": "After a 429 or a timeout, don't refetch the same host in this run; move to a different site. Don't fetch Home-Barista at all."
+    },
+    {
+      "severity": "minor",
+      "itemIds": [
+        "oracle-jet-single-basket-guidance-and-tamp",
+        "breville-sage-builtin-grinder-jammed-or-stopped"
+      ],
+      "problem": "Two of five briefs don't say whether each competitor summary came from a page opened in this run. The other three do. Fetch counts allow it both times, but a reader of the brief can't tell.",
+      "evidence": "The Oracle, warranty and funnel summaries start with 'Opened this run'. The Jet summaries start with 'Breville's US Jet setup page...' and the grinder summaries with 'Breville's own grinder-blockage article...'.",
+      "suggestion": "Start every summary with 'Opened this run' or 'From research artifact (not fetched this run)'."
+    },
+    {
+      "severity": "minor",
+      "itemIds": [
+        "breville-sage-warranty-repair-same-fault-accept-or-push-refund",
+        "breville-sage-builtin-grinder-jammed-or-stopped"
+      ],
+      "problem": "A guide link's anchor text doesn't match the guide, and market-specific support phone numbers are planned into a post shown in every market.",
+      "evidence": "Warranty brief: '{{guide:ageing-oracle-touch-repair-or-replace|repair or replace an out-of-warranty machine}}' sends Barista Express and Bambino owners to an Oracle Touch guide under a generic label. Grinder mustInclude: 'Call 1-866-273-8455', 'Sage Customer Service on 0808 178 1650'.",
+      "suggestion": "Anchor text must say what the linked guide actually covers. If no guide fits the reader's machine, leave the link out. Point readers to 'Breville/Sage support' instead of printing per-market phone numbers."
+    },
+    {
+      "severity": "minor",
+      "itemIds": [],
+      "problem": "Earlier open feedback that is now resolved and can be closed: 'only one search per run' and 'unread Home-Barista page counted as a competitor'.",
+      "evidence": "recentRuns: 5, 2, 2, 4 and 3 searches. In every run the second search was forum-style. A failed fetch (MSE 403, baristalife 404) was replaced by the next result, and the warranty reason names the swap. No 403 page appears in any competitorsReviewed. Spot-checks confirmed the claims: Breville article ka0QU000002TqA9YAK gives 5 minutes for 'some models', ends with 'try the advanced grinder cleaning' without describing it, and has no support or warranty mention. The SCG Jet guide says '1 cup pre-installed' and suggests dual-wall baskets. On Best Buy, Breville support says 'not compatible with the stand-alone grinders', and its Touch Impress answers conflict.",
+      "suggestion": "Close the search-count and Home-Barista-counting findings from the 2026-12-04 critic review. Keep the rules that fixed them."
+    }
+  ],
+  "addressedBy": null,
+  "summary": "A strong, honest batch. All five briefs argue something a reader can act on, keep a real keep-yours path, label editorial judgement and unknowns branch by branch, and the three competitor pages I spot-checked say what the briefs claim. The earlier search problems are fixed: every run did at least two searches, and no unread page was counted as a competitor. The main fix is still the shape of the brief. Theses keep turning into 40–55-word procedures, and the briefs carry 12–13 mustInclude points and up to 28 claimIds, which pushes the writer toward listing facts. Both problems were flagged twice before and haven't reached the prompt.",
+  "keep": [
+    "At least two searches per run, the second forum-style, with failed fetches replaced by the next result and the swap named in `reason`.",
+    "Competitor summaries are accurate and specific: all three spot-checked pages (Breville grinder article, SCG Jet guide, Best Buy funnel Q&A) say exactly what the briefs claim, including the SCG basket error.",
+    "Branch-by-branch labels for manufacturer fact, owner report (e.g. 'one BBB owner report') and editorial judgement.",
+    "Unknowns and disputed figures go into leaveOut rather than the post (Oracle auto-off range, funnel fit in the 50–54 mm cradle, warranty lengths, sound-to-part mapping).",
+    "A real keep-yours path in every brief, several of which recommend buying nothing, and a free test the reader runs on what they own (the one-week log, the pause-vs-normal grind comparison).",
+    "Reusing existing tools and guides with one line instead of repeating them (the grinder brief reuses warranty-repeat-fault-next-step; the Oracle brief links the repair-or-replace guide for failing machines).",
+    "'Opened this run' labels on competitor summaries (Oracle, warranty and funnel briefs)."
+  ],
+  "promptChanges": [
+    "In step 2: 'The thesis is one opinion of at most about 30 words. If it lists checks, uses \"then\" or \"and if\", or argues two things, it is a procedure: keep only the claim and move the steps to contributionDetail.'",
+    "In step 5: 'mustInclude holds only what the post fails without, usually 6–8 entries. Don't restate contributionDetail branches or standard style rules (recommendation first, sources section). claimIds lists only claims the thesis or a tool branch uses.'",
+    "In step 10: 'In titles and metaDescription, name products with {{product:<id>}} or a brand-free model name. Never write a market brand literally unless the post is about both brands.'",
+    "In step 1: 'Start each competitor summary with \"Opened this run\" or \"From research artifact (not fetched this run)\".'",
+    "In step 1: 'At least one of the three competitors should be a forum thread from the forum-style results, if one loads. The manufacturer's own help pages are sources, not competitors, unless they rank first for the reader's question.'",
+    "In step 1: 'After a 429, 403 or timeout, don't fetch that host again in this run; move to a result from another site.'",
+    "In step 9: 'Anchor text for a {{guide:}} link must describe what that guide covers. If no existing guide fits the reader's machine, don't link one.'",
+    "In step 9: 'Don't plan per-market phone numbers, addresses or retailer names into the post; say \"contact Breville/Sage support\" and let the reader find their market's contact.'",
+    "[niche] Don't fetch Home-Barista (always 403). Seattle Coffee Gear and Whole Latte Love product pages often return 429; if one does, skip that host for the rest of the run. For forum views use Reddit r/espresso, CoffeeGeek or coffeeforums.co.uk threads."
+  ]
+}
