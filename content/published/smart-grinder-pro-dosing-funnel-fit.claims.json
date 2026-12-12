@@ -1,0 +1,102 @@
+{
+  "slug": "smart-grinder-pro-dosing-funnel-fit",
+  "itemId": "smart-grinder-pro-dosing-funnel-fit",
+  "claims": [
+    {
+      "statement": "Breville says it is normal for the correct amount of coffee to appear overfilled in the portafilter, because untamped coffee is about three times the volume of tamped coffee.",
+      "claimIds": [
+        "breville-smart-grinder-pro/overfill-is-normal"
+      ]
+    },
+    {
+      "statement": "Pressing START|PAUSE|CANCEL during grinding pauses it for 10 seconds, which Breville says lets you 'collapse or settle the coffee in the portafilter'. Pressing again within that time grinds the rest of the dose.",
+      "claimIds": [
+        "breville-smart-grinder-pro/pause-to-settle"
+      ]
+    },
+    {
+      "statement": "To grind into the grinds container, Breville says to slide the cradle out from under the grind outlet, then slide the grinds container (cap open) directly under the outlet.",
+      "claimIds": [
+        "breville-smart-grinder-pro/grind-into-container"
+      ]
+    },
+    {
+      "statement": "Breville's North American manual says you can grind into the grinds container without the lid, but recommends keeping the lid on to prevent coffee grinds from escaping.",
+      "claimIds": [
+        "breville-smart-grinder-pro/container-lid-us"
+      ]
+    },
+    {
+      "statement": "Breville's instruction books for the Dosing Funnel 54 show it fitting 54 mm portafilters (tick) and not 58 mm portafilters (cross).",
+      "claimIds": [
+        "breville-dosing-funnel/fits-54mm-not-58mm"
+      ]
+    },
+    {
+      "statement": "Breville US describes the funnel as compatible with its 54 mm portafilters and as working 'in the grind cradle of the machines', with a Works With list of Barista-range machines and no standalone grinder.",
+      "claimIds": [
+        "breville-dosing-funnel/us-compat-barista-54mm"
+      ]
+    },
+    {
+      "statement": "Sage UK describes the funnel as compatible with Sage 54 mm portafilters and as working 'in the grind cradle of the machines'. Its Works With list includes the Bambino (BES450) and the Baratza Encore ESP x Bambino Plus bundle, and no Sage standalone grinder.",
+      "claimIds": [
+        "breville-dosing-funnel/gb-compat-54mm"
+      ]
+    },
+    {
+      "statement": "On Best Buy's US Q&A, asked whether the funnel works on the Smart Grinder Pro, an answer labelled Breville Consumer Support says: 'It is not compatible with the stand-alone grinders.'",
+      "claimIds": [
+        "breville-dosing-funnel/support-not-for-standalone-grinders"
+      ]
+    },
+    {
+      "statement": "On the same Best Buy Q&A, Breville Consumer Support answers that the Dosing Funnel is compatible with the Bambino BES450.",
+      "claimIds": [
+        "breville-dosing-funnel/support-bambino-yes"
+      ]
+    },
+    {
+      "statement": "Seattle Coffee Gear's listing says the funnel will 'still retain the posts needed to activate Barista Express, Barista Pro, Barista Touch, and Smart Grinder Pro cradles.'",
+      "claimIds": [
+        "breville-dosing-funnel/scg-listing-claims-sgp-activation"
+      ]
+    },
+    {
+      "statement": "A Seattle Coffee Gear reviewer who has had a Smart Grinder Pro 'for a few years' says the funnel fits the 54 mm portafilter of their Bambino Plus and 'rests perfectly using the 58mm portafilter cradle'.",
+      "claimIds": [
+        "breville-dosing-funnel/owner-sgp-58-cradle-works"
+      ]
+    },
+    {
+      "statement": "Another Seattle Coffee Gear reviewer says the funnel 'worked better than expected' but doesn't fit the grinder with the portafilter attached, though it keeps the grinder base clean. The reviewer doesn't name the grinder.",
+      "claimIds": [
+        "breville-dosing-funnel/owner-does-not-fit-grinder-unnamed"
+      ]
+    },
+    {
+      "statement": "The Smart Grinder Pro comes with two portafilter cradles, a small one for 50–54 mm portafilters and a large one for 58 mm.",
+      "claimIds": [
+        "breville-smart-grinder-pro/portafilter-cradles"
+      ]
+    },
+    {
+      "statement": "The grinder can be started either by pressing and releasing the START|PAUSE|CANCEL button or by pushing the portafilter handle once against the portafilter activation switch.",
+      "claimIds": [
+        "breville-smart-grinder-pro/start-button-or-portafilter-switch"
+      ]
+    },
+    {
+      "statement": "The funnel's instruction books warn against inserting the portafilter into the group head with the funnel attached, and give a removal sequence if it gets stuck: insert the portafilter into the stuck funnel, twist and pull it, and catch the funnel by hand.",
+      "claimIds": [
+        "breville-dosing-funnel/not-for-group-head"
+      ]
+    },
+    {
+      "statement": "Two owners report that a Barista Touch Impress, not the Smart Grinder Pro, doesn't recognise the portafilter with the funnel attached.",
+      "claimIds": [
+        "breville-dosing-funnel/owner-touch-impress-not-detected"
+      ]
+    }
+  ]
+}
