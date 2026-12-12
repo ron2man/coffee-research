@@ -1,0 +1,256 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-11",
+  "ticks": 24,
+  "agents": {
+    "writer": {
+      "runs": 2,
+      "failed": 0,
+      "minutes": 2.7,
+      "costUsd": 2.59
+    },
+    "post-judge": {
+      "runs": 2,
+      "failed": 0,
+      "minutes": 2.2,
+      "costUsd": 1.69
+    },
+    "illustrator": {
+      "runs": 1,
+      "failed": 0,
+      "minutes": 0.3,
+      "costUsd": 0.22
+    },
+    "idea": {
+      "runs": 2,
+      "failed": 0,
+      "minutes": 8.9,
+      "costUsd": 2.92
+    },
+    "idea-judge": {
+      "runs": 1,
+      "failed": 0,
+      "minutes": 1.3,
+      "costUsd": 0.78
+    },
+    "tuner": {
+      "runs": 3,
+      "failed": 0,
+      "minutes": 2,
+      "costUsd": 0.69
+    }
+  },
+  "failures": [
+    {
+      "at": "2026-12-11T09:05:28.938Z",
+      "workflow": "agent:writer",
+      "agent": "writer",
+      "itemId": null,
+      "error": "Usage limit: You've hit your 5-hour limit · resets 11:50am (Asia/Jerusalem)"
+    }
+  ],
+  "runnerUnavailable": 1,
+  "transitions": [
+    {
+      "itemId": null,
+      "from": "70afdc7764dfe8074e2d531de9c390fe2b696321",
+      "to": "4735d9da92f8bf027cb11e48e29ee7ac648781b4",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": null,
+      "from": "4735d9da92f8bf027cb11e48e29ee7ac648781b4",
+      "to": "f49d01d2d043cf32603bed91074d5a97f819eacb",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": null,
+      "from": "f49d01d2d043cf32603bed91074d5a97f819eacb",
+      "to": "1b4fdc9f53c41bf3de822d5d86eeecaff6a56fe1",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": null,
+      "from": "1b4fdc9f53c41bf3de822d5d86eeecaff6a56fe1",
+      "to": "83d01d95b1571e5f41211c19c132d434833d72a5",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": null,
+      "from": "83d01d95b1571e5f41211c19c132d434833d72a5",
+      "to": "5c7508a43624c2de84e3584b1687969932817385",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": null,
+      "from": "5c7508a43624c2de84e3584b1687969932817385",
+      "to": "02e7a1c655bdb2dc191f01e6cbffbe291e8caa38",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": null,
+      "from": "02e7a1c655bdb2dc191f01e6cbffbe291e8caa38",
+      "to": "b8c5f6a034ed2828d34c59ae8cd0ad0da7e65bb4",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": null,
+      "from": "b8c5f6a034ed2828d34c59ae8cd0ad0da7e65bb4",
+      "to": "ce16fca8cd4b8c286f8daa1e8a4c34ecc2088bfd",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": "breville-sage-builtin-grinder-jammed-or-stopped",
+      "from": "briefed",
+      "to": "drafted",
+      "by": "writer"
+    },
+    {
+      "itemId": null,
+      "from": "ce16fca8cd4b8c286f8daa1e8a4c34ecc2088bfd",
+      "to": "fc8b48adbc845ba1a4140074921a69b18c2922d9",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": "breville-sage-builtin-grinder-jammed-or-stopped",
+      "from": "drafted",
+      "to": "briefed",
+      "by": "post-judge"
+    },
+    {
+      "itemId": null,
+      "from": "fc8b48adbc845ba1a4140074921a69b18c2922d9",
+      "to": "5bbbaa70ef807179bcade9d3eb5d589a6f7d588c",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": "breville-sage-builtin-grinder-jammed-or-stopped",
+      "from": "briefed",
+      "to": "drafted",
+      "by": "writer"
+    },
+    {
+      "itemId": null,
+      "from": "5bbbaa70ef807179bcade9d3eb5d589a6f7d588c",
+      "to": "3e1f4551c80e77cdd6c9577bda738103cec70480",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": "breville-sage-builtin-grinder-jammed-or-stopped",
+      "from": "drafted",
+      "to": "passed",
+      "by": "post-judge"
+    },
+    {
+      "itemId": null,
+      "from": "3e1f4551c80e77cdd6c9577bda738103cec70480",
+      "to": "64f8e5b02f941a60d58d470d1fb5d3efbe3bf22e",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": null,
+      "from": "64f8e5b02f941a60d58d470d1fb5d3efbe3bf22e",
+      "to": "9d2d325b6f6ffc98123b85f5cd251ff3aec30157",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": "breville-out-of-warranty-repair-quote-or-discount-on-new",
+      "from": null,
+      "to": "idea",
+      "by": "idea"
+    },
+    {
+      "itemId": "barista-impress-touch-steam-weak-or-dead-clear-or-claim",
+      "from": null,
+      "to": "idea",
+      "by": "idea"
+    },
+    {
+      "itemId": null,
+      "from": "9d2d325b6f6ffc98123b85f5cd251ff3aec30157",
+      "to": "80e831074a9c366afaf571290765c8daf6748062",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": null,
+      "from": "80e831074a9c366afaf571290765c8daf6748062",
+      "to": "96b1b27b4a83fe9f9bc3a418d6d0be7df7bc9e80",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": "breville-out-of-warranty-repair-quote-or-discount-on-new",
+      "from": "idea",
+      "to": "rejected",
+      "by": "idea-judge"
+    },
+    {
+      "itemId": "barista-impress-touch-steam-weak-or-dead-clear-or-claim",
+      "from": "idea",
+      "to": "rejected",
+      "by": "idea-judge"
+    },
+    {
+      "itemId": null,
+      "from": "96b1b27b4a83fe9f9bc3a418d6d0be7df7bc9e80",
+      "to": "52229806654464cd8c39f46fb14740d02d69afb9",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": null,
+      "from": "52229806654464cd8c39f46fb14740d02d69afb9",
+      "to": "a51e51d16623e3117125502285a9a0891f82cc41",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": null,
+      "from": "a51e51d16623e3117125502285a9a0891f82cc41",
+      "to": "fe9957967d73513df0b684a023be566de4303c2b",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": null,
+      "from": "fe9957967d73513df0b684a023be566de4303c2b",
+      "to": "d2e2791e80691b5037e5d7c90399c8d65781fb13",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": null,
+      "from": "d2e2791e80691b5037e5d7c90399c8d65781fb13",
+      "to": "79c9927ab50dba09908645f93aefe71e78a4bd57",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": null,
+      "from": "79c9927ab50dba09908645f93aefe71e78a4bd57",
+      "to": "93fa5b6a3ffe5a1a310195ac8177272bea982283",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": null,
+      "from": "93fa5b6a3ffe5a1a310195ac8177272bea982283",
+      "to": "4cce96c7675eadb4468eca2edd3ccf4ab9ea4924",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": "breville-sage-warranty-repair-same-fault-accept-or-push-refund",
+      "from": null,
+      "to": "published",
+      "by": "publish-sync"
+    },
+    {
+      "itemId": null,
+      "from": "4cce96c7675eadb4468eca2edd3ccf4ab9ea4924",
+      "to": "71721335df28d9da236ff7fe586802b9ea442ada",
+      "by": "catalog-sync"
+    }
+  ],
+  "focus": [
+    {
+      "status": "completed",
+      "trigger": "idea queue empty",
+      "added": [],
+      "removed": [],
+      "error": null
+    }
+  ]
+}

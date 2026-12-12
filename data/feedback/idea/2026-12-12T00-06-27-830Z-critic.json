@@ -1,0 +1,115 @@
+{
+  "id": "2026-12-12T00-06-27-830Z-critic",
+  "agent": "idea",
+  "source": "critic",
+  "at": "2026-12-12T00:06:27.830Z",
+  "itemIds": [
+    "dual-boiler-bes920-temperature-fault-triac-probe-or-replace",
+    "working-oracle-or-dual-boiler-upgrade-to-jet-or-new-oracle-worth-it",
+    "oracle-jet-single-basket-guidance-and-tamp",
+    "oracle-jet-purge-water-drip-tray-normal-or-leak",
+    "oracle-jet-maintenance-alerts-wont-clear",
+    "breville-sage-warranty-repair-same-fault-accept-or-push-refund",
+    "breville-sage-trips-breaker-rcd-leak-stop-or-socket",
+    "breville-sage-builtin-grinder-jammed-or-stopped",
+    "barista-pro-touch-impress-overheats-cuts-out",
+    "breville-out-of-warranty-repair-quote-or-discount-on-new"
+  ],
+  "findings": [
+    {
+      "severity": "major",
+      "itemIds": [
+        "working-oracle-or-dual-boiler-upgrade-to-jet-or-new-oracle-worth-it",
+        "oracle-jet-purge-water-drip-tray-normal-or-leak",
+        "dual-boiler-bes920-temperature-fault-triac-probe-or-replace",
+        "oracle-jet-single-basket-guidance-and-tamp",
+        "oracle-jet-maintenance-alerts-wont-clear"
+      ],
+      "problem": "Five Oracle and Dual Boiler cards have no counting signal from a US or UK owner. The prompt and the niche guidance both say a card like that must be dropped. The agent labels them qualitative anyway and sets market: US.",
+      "evidence": "Purge card: both counting signals are Australian (ozbargain 890733 and productreview.com.au), and its audience says 'The signals come from Australian owners'. Dual Boiler card: both counting signals are on coffeesnobs.com.au. Upgrade card: three OzBargain threads plus a YouTube comment with no stated location. Single-basket card: a YouTube comment with no location plus OzBargain. I opened ozbargain 965440: wendygao's question is real, but it is an Australian deal thread.",
+      "suggestion": "Before returning a card, name the counting signal that comes from a US or UK owner and say how the market is known (the site, or the poster says so). A YouTube comment with no location does not count for the market. If no such signal exists, drop the card. Setting market: US does not fix this."
+    },
+    {
+      "severity": "major",
+      "itemIds": [
+        "breville-sage-warranty-repair-same-fault-accept-or-push-refund",
+        "breville-sage-trips-breaker-rcd-leak-stop-or-socket"
+      ],
+      "problem": "The same complaint counts on two cards. The 2026-10-07 Barista Express complaint (leaking, GFCI trips, repairs that failed) is a counting signal on the warranty-repair card and on the breaker-trip card. More generally, the BBB listing URLs (complaints?page=1, 2, 4, 8) show up as signals on two or three cards each.",
+      "evidence": "I opened bbb.org/.../complaints?page=2. The 10/07/2026 complaint (case R105029338) is there and matches the description. Both cards cite it with the same URL and date. page=4 (2026-09-08) appears on the warranty and grinder cards, page=1 on the warranty and grinder cards, and page=8 on the overheats and out-of-warranty cards.",
+      "suggestion": "Treat a BBB or Trustpilot listing page URL as one signal, used on one card only, as the reuse rule already says. If several cards need complaints from the same listing, merge the cards or find evidence on another site. Never count one complaint on two cards."
+    },
+    {
+      "severity": "major",
+      "itemIds": [
+        "breville-sage-trips-breaker-rcd-leak-stop-or-socket",
+        "breville-sage-builtin-grinder-jammed-or-stopped",
+        "breville-out-of-warranty-repair-quote-or-discount-on-new",
+        "barista-pro-touch-impress-overheats-cuts-out"
+      ],
+      "problem": "Four seed cards are labelled qualitative although every counting signal comes from BBB, or from BBB plus a single Trustpilot review. The niche guidance says BBB and Trustpilot collect mostly bad outcomes and to 'look for a second site'. These sites also show only the complaint, not whether the question is common or what the owner tried first.",
+      "evidence": "Breaker-trip card note: 'Both counting signals come from one site (BBB).' Grinder card note: 'Both counting signals come from one site (BBB).' Out-of-warranty card: 'All counting signals come from one site (BBB)'. Overheats card: one BBB complaint plus one Trustpilot review.",
+      "suggestion": "When the counting signals come from complaint sites only (BBB, Trustpilot), mark the card unmeasured unless a forum, Q&A or retailer-Q&A post has a counting signal too. If the seed's evidence sits only on complaint sites, say so in seedNotes and don't make a card."
+    },
+    {
+      "severity": "major",
+      "itemIds": [
+        "oracle-jet-maintenance-alerts-wont-clear",
+        "oracle-jet-purge-water-drip-tray-normal-or-leak"
+      ],
+      "problem": "One ProductReview review (Steve H.) carries two cards, made on different days. The note on the later card treats that as fine because it counts a different symptom. The reuse rule allows a URL already used on an existing card only for a different person's post. The review's approximate date also differs between the two cards (2026-08-09 and 2026-08-10).",
+      "evidence": "I opened productreview.com.au/listings/breville-the-oracle-jet. Steve H.'s review ('4mo') covers both the 'wet machine' and pooling water and the notifications that could only be cleared with a factory reset.",
+      "suggestion": "When a URL is already on an existing card, it can't count again unless the post comes from a different person. One reviewer who describes two problems supports one card. If no other evidence exists, drop the second card instead of returning it as unmeasured."
+    },
+    {
+      "severity": "minor",
+      "itemIds": [
+        "working-oracle-or-dual-boiler-upgrade-to-jet-or-new-oracle-worth-it",
+        "oracle-jet-single-basket-guidance-and-tamp",
+        "oracle-jet-purge-water-drip-tray-normal-or-leak",
+        "oracle-jet-maintenance-alerts-wont-clear",
+        "dual-boiler-bes920-temperature-fault-triac-probe-or-replace"
+      ],
+      "problem": "Runs keep going back to the Oracle line even though the niche guidance says to move to products with larger owner bases when Oracle searches come up empty. Five of ten cards are Oracle or Dual Boiler cards with weak evidence. In recent runs, Oracle Jet tamp, grinder and steam searches failed again and again.",
+      "evidence": "recentRuns on 12-10 and 12-11: 'Oracle Jet tamper not tamping problem forum', 'Oracle Jet tamp OR tamping problem forum owner coffeegeek...', 'Oracle Jet grinder overheating light roast' (run twice), 'Oracle Jet steam wand not working' (run twice).",
+      "suggestion": "Before searching, count the rejected and empty-handed Oracle ideas in existing. If Oracle searches return no US or UK thread, switch that run to the Bambino, the Barista Express or the Smart Grinder Pro, or to pod upgraders. Don't repeat an Oracle search that failed in an earlier run."
+    },
+    {
+      "severity": "minor",
+      "itemIds": [
+        "barista-pro-touch-impress-overheats-cuts-out",
+        "breville-sage-warranty-repair-same-fault-accept-or-push-refund"
+      ],
+      "problem": "The competitorGap fields build on pages the agent did not open. The overheats card's gap rests on what the seed note says about the manual. The warranty card leaves Breville's and Sage's warranty pages for 'the research step'.",
+      "evidence": "Overheats card: 'According to the seed note (we didn't open the manual)…'. Warranty card: 'I didn't open Breville's US warranty page or Sage's UK warranty page in this run.'",
+      "suggestion": "Open at least one competing or official page before writing competitorGap. A seed's description of a page is a lead, not something the agent read."
+    },
+    {
+      "severity": "minor",
+      "itemIds": [
+        "breville-out-of-warranty-repair-quote-or-discount-on-new"
+      ],
+      "problem": "The open check warning about the 2024-07-21 singletrackworld signal is harmless. The note starts with 'Older:' and marks the signal as support only, exactly as the prompt asks. The check can be closed.",
+      "evidence": "Note: 'Older: UK owner of a ~5-year-old Sage Barista Pro … Support only (older than 24 months).'",
+      "suggestion": "No prompt change needed. The tuner can close this check finding."
+    }
+  ],
+  "addressedBy": null,
+  "summary": "Notes are careful and honest. They say who is posting, mark replies and repair reports as support only, list blocked sites, and the three sources I opened say what the cards claim. But the batch breaks two hard rules again and again. The Oracle cards rely on counting signals from Australian sites only, and the seed cards count the same BBB complaint pages, and in one case the same complaint, on several cards. The most important fix is the market rule: every card needs at least one counting signal from a US or UK owner, and Australian sites can never be that signal.",
+  "keep": [
+    "Notes say who is posting and what they ask, attribute each reply by name, and label support-only signals with the reason (repair report, failed machine, different situation, reply).",
+    "Blocked and failed sites are listed in the notes and seedNotes, so 'nobody asks this' can be told apart from 'couldn't reach where they ask'.",
+    "Every card carries a keep-what-you-have path. Many have commercialPath [], which is honest.",
+    "competitorGap names pages the agent opened and says which pages it saw only as snippets.",
+    "Sources are described accurately: ozbargain 965440, BBB complaints page 2 and the ProductReview Oracle Jet page all say what the cards claim.",
+    "Safety framing on the breaker-trip card (never open the machine or bypass the GFCI or RCD)."
+  ],
+  "promptChanges": [
+    "In 'Before you return' step 2, add: 'Name which counting signal is from a US or UK owner and how you know (a site that serves that market, or the poster says so). A video comment with no location is not a market signal. Setting `market` does not satisfy this rule.'",
+    "Add under Evidence rules: 'Complaint and review sites (consumer-complaint boards, review aggregators) show bad outcomes, not how common a question is. A card whose counting signals all come from such sites is `unmeasured` unless at least one counting signal comes from a forum, Q&A or retailer Q&A post.'",
+    "Clarify the reuse rule: 'A listing page with many posts (for example ?page=N on a complaint or review site) is one signal and can appear on only one card. One person's post never counts on two cards, even for different symptoms.'",
+    "Add: 'Don't rerun a search that appears in your earlier runs and found nothing. Before searching, check which products came up empty in recent runs, and spend this run elsewhere.'",
+    "[niche] In the coffee guidance, change the BBB/Trustpilot entry to: 'BBB and Trustpilot cannot carry a card alone. Pair them with an iFixit Answers, CoffeeGeek, coffeeforums.com, MoneySavingExpert or Reddit post from `demandSignals.web`.'",
+    "[niche] In the Oracle paragraph, add: 'An Oracle card needs a counting signal from a US or UK source. OzBargain, CoffeeSnobs, ProductReview and YouTube comments with no location never satisfy this. If none turns up, make no Oracle card in this run.'"
+  ]
+}
