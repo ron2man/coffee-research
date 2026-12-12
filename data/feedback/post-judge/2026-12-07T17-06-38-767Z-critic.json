@@ -62,7 +62,7 @@
       "suggestion": "Keep the explicit rule that ties rows to fetched pages, so this doesn't regress."
     }
   ],
-  "addressedBy": null,
+  "addressedBy": "post-judge-2026-12-10T17-06-24-610Z",
   "summary": "The competitor work is clearly better than in the last batch. Every run fetched at least three real pages, the judge re-searched when the primary query returned Oracle Corp results, and the three pages I opened say what the judge claimed they say. The main problem is that the revise output for ageing-oracle-touch-repair-quote-or-replace repeats a pattern from the last batch: its reason names a blocking issue, but blockingActions is empty and the stored artifact is word for word the later pass review. Fix that in the engine first: reject a revise with empty blockingActions and stop the second review overwriting the first. Then deal with the remaining score inflation and with vague titles that only get an optional note.",
   "keep": [
     "The reason names the query, says how many pages were opened, and lists the pages it dropped and why (403, 'Article is unavailable', off-topic portfolio, a different machine).",

@@ -86,7 +86,7 @@
       "suggestion": "Reserve 5 for a draft that clearly beats three pages opened in this run with no open issues. If the judge lists an optional improvement that fixes a real reader problem (units, a title), the matching score is at most 4."
     }
   ],
-  "addressedBy": null,
+  "addressedBy": "post-judge-2026-12-10T17-06-24-610Z",
   "summary": "The later reviews (slow-start, pressurized basket) are solid: they name the query, open three real pages, count links and flag purchases that have no card or offer. The spot-checked competitor descriptions are accurate. But two of the five passes scored readerValueVsCompetitors 5 when the run logs show the judge opened no competitor page at all, and one pass downgraded a niche blocking rule (a temperature in one unit) to optional. The main fix is to tie scores and the pass outcome to pages actually fetched, and to apply the niche unit rules the same way every time.",
   "keep": [
     "The competitor research in the later reviews: it notices when top results cover a different problem (warm-up time, basket cleaning), runs a second search and opens pages that answer the reader's question. The spot-checked Breville blog and Coffeeblog descriptions were accurate (\"horses for courses\", no timing test).",

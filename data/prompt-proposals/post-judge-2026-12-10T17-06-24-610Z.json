@@ -1,7 +1,7 @@
 {
   "id": "post-judge-2026-12-10T17-06-24-610Z",
   "agent": "post-judge",
-  "status": "open",
+  "status": "applied",
   "at": "2026-12-10T17:06:24.611Z",
   "summary": "Post-judge rules change so that a passing verdict only counts what the judge actually did and found in that run. Competitor rows must come from pages fetched in this run, and fewer than three pages means the post can't pass. Every niche blocking rule must be checked before the outcome. A revise must list at least one blocking action. A title the judge itself calls vague, or a source used for the wrong symptom, becomes blocking. A score of 5 means nothing reader-facing is left. Coffee guidance now requires both metric and US units for every measurement the reader acts on, and never allows a home-barista.com row. The engine fixes the critics asked for (reject a revise with empty blockingActions, store each review's artifact per run) need code changes and aren't part of this proposal.",
   "changes": [
@@ -25,5 +25,7 @@
     "2026-12-07T17-06-38-767Z-critic"
   ],
   "notAddressed": [],
-  "niche": "coffee"
+  "niche": "coffee",
+  "appliedAt": "2026-12-12T18:05:32.038Z",
+  "appliedBy": "scheduler (no veto in 48h)"
 }
