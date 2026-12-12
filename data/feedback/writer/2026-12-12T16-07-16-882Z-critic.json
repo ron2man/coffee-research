@@ -1,0 +1,102 @@
+{
+  "id": "2026-12-12T16-07-16-882Z-critic",
+  "agent": "writer",
+  "source": "critic",
+  "at": "2026-12-12T16:07:16.882Z",
+  "itemIds": [
+    "working-oracle-or-dual-boiler-upgrade-to-jet-or-new-oracle-worth-it",
+    "oracle-jet-single-basket-guidance-and-tamp",
+    "breville-sage-warranty-repair-same-fault-accept-or-push-refund",
+    "breville-sage-builtin-grinder-jammed-or-stopped",
+    "smart-grinder-pro-dosing-funnel-fit"
+  ],
+  "findings": [
+    {
+      "severity": "major",
+      "itemIds": [
+        "working-oracle-or-dual-boiler-upgrade-to-jet-or-new-oracle-worth-it",
+        "smart-grinder-pro-dosing-funnel-fit"
+      ],
+      "problem": "The first sentence of the post tells the reader to keep their machine or not buy, but `offerIds` still fills the \"Our pick\" card with a purchase. The Oracle upgrade post's verdict is \"keep it\" and \"the smallest purchase is none\", yet its pick card is the new Oracle Dual Boiler, the costliest option. That works against the \"don't buy\" principle. The funnel post opens with \"Don't buy a funnel yet\" and quotes manufacturer support saying the funnel is \"not compatible with the stand-alone grinders\", yet the funnel is its only offer and so becomes \"Our pick\".",
+      "evidence": "Oracle post: offerIds [\"breville-oracle-dual-boiler\",\"breville-oracle-jet\"], with the body opening \"keep it. A sale price isn't a reason to replace it.\" The reason says \"offerIds follow the brief: the Oracle Dual Boiler is the pick\". Funnel post: offerIds [\"breville-dosing-funnel\"], with the body opening \"Don't buy a funnel yet.\"",
+      "suggestion": "Decide `offerIds` from the post's own verdict, not only from the brief's touchpoints. If the first paragraph says keep or buy nothing, leave `offerIds` empty, or offer only what the free fix needs. Name conditional upgrades in prose. If the brief's touchpoints conflict with the verdict, follow the verdict and say so in `reason`."
+    },
+    {
+      "severity": "major",
+      "itemIds": [
+        "working-oracle-or-dual-boiler-upgrade-to-jet-or-new-oracle-worth-it"
+      ],
+      "problem": "The revision did not re-open the cards behind its claims, which the prompt requires on every run. Of five cards, it read two in full, grepped three, and checked every other cited claim against the research artifact's cardChanges, not the cards. Its pre-return check then says every claim maps to a supported card statement.",
+      "evidence": "Revision reason: \"plus a grep of knowledge/machines/breville-oracle-dual-boiler.md, breville-oracle-jet.md and breville-oracle-touch.md… Every other cited claim was checked against the card content in the research cardChanges\".",
+      "suggestion": "Before each revision, open every card behind a cited claim in full, even when the body change is small. A grep or the research artifact does not count. If a card can't be read in full, drop its claims or report the gap, and don't say the check passed."
+    },
+    {
+      "severity": "major",
+      "itemIds": [
+        "oracle-jet-single-basket-guidance-and-tamp"
+      ],
+      "problem": "Two attribution errors sit in the passage the post's thesis rests on. (1) The body says \"The manufacturer doesn't say what Barista Guidance measures\", but the cited card statement quotes the manual saying Barista Guidance \"detects an over- or under-extracted shot\". (2) The body states as fact that Guidance \"only recommends a grind change and never makes one\", but on the card that is one reviewer's line (\"It tells you what to change the grind size to, but it doesn't do it for you\").",
+      "evidence": "knowledge/machines/breville-oracle-jet.md, claim barista-guidance-manual-grind: \"'Barista Guidance' detects an over- or under-extracted shot and 'helps you adjust the grind size…' A hands-on review says 'It tells you what to change…'\". The body cites this ID for \"It only recommends a grind change and never makes one\" and also says \"The manufacturer doesn't say what Barista Guidance measures\".",
+      "suggestion": "Before stating that a source is silent on something, check that no cited claim says it. When a claim combines a manufacturer fact with a reviewer quote, keep each half attributed to its own source in the body."
+    },
+    {
+      "severity": "minor",
+      "itemIds": [
+        "working-oracle-or-dual-boiler-upgrade-to-jet-or-new-oracle-worth-it",
+        "smart-grinder-pro-dosing-funnel-fit"
+      ],
+      "problem": "Descriptions with `{{product:…}}` tokens keep exceeding the schema's 160-character limit, which counts the raw string. One run failed the schema. In the Oracle post the writer dropped tokens from the description, then from the revised title.",
+      "evidence": "recentRuns 2026-12-12: \"/artifact/description: must NOT have more than 160 characters (got 177)\". Oracle reason: \"With tokens, the raw string was over the 160-character schema limit, so I wrote 'Oracle' generically.\"",
+      "suggestion": "Write the description with `{{short:…}}` or a single `{{product:…}}` token, and check the raw string is 160 characters or fewer before returning. Remove a clause before removing a token."
+    },
+    {
+      "severity": "minor",
+      "itemIds": [
+        "working-oracle-or-dual-boiler-upgrade-to-jet-or-new-oracle-worth-it",
+        "oracle-jet-single-basket-guidance-and-tamp"
+      ],
+      "problem": "Two rules conflict: write claim statements in the card's own words, and never write \"hands-on review\". The Oracle upgrade draft copied \"A hands-on review…\" into eight claim statements and was not rejected. The Jet basket draft failed lint on the same phrase and had to reword its claims. The behaviour is inconsistent, and the phrase comes from the cards themselves.",
+      "evidence": "Oracle claims: \"A hands-on review says the Oracle Dual Boiler 'is ready after just 5 minutes'…\", \"A hands-on reviewer (Coffee Kev)…\". Jet basket reason: \"The previous attempt failed lint on the phrase 'hands-on review'… The card's own statements still contain 'hands-on review'.\"",
+      "suggestion": "In claim statements, always replace \"hands-on review\" with \"a review that used the machine\" (an allowed narrowing), and report the card wording in `reason` so research can fix the card."
+    },
+    {
+      "severity": "minor",
+      "itemIds": [
+        "breville-sage-warranty-repair-same-fault-accept-or-push-refund"
+      ],
+      "problem": "The body names market-specific laws and places (\"Consumer Rights Act 2015\", \"federal warranty law (Magnuson-Moss)\", \"the FTC's guide\", \"California residents\", \"state laws\"). These are market names in practice, and one appears in the opening paragraph that every reader sees. Scoping each section by the warranty page's own wording was the right approach. The problem is the opening: \"If you bought where the Consumer Rights Act 2015 applies\" reads oddly to a reader in the other market.",
+      "evidence": "First paragraph: \"If you bought where the Consumer Rights Act 2015 applies, it's the shop that sold it to you\". Section text: \"Under federal warranty law (Magnuson-Moss), the FTC's guide says…\"",
+      "suggestion": "Keep statute and regulator names inside sections already scoped to one warranty page's wording. In the opening and the decision sections, describe the routes by what the reader can see (\"if your guarantee page says service is only through the manufacturer…\"). The prompt should say plainly whether named laws count as market names."
+    },
+    {
+      "severity": "minor",
+      "itemIds": [
+        "working-oracle-or-dual-boiler-upgrade-to-jet-or-new-oracle-worth-it",
+        "oracle-jet-single-basket-guidance-and-tamp"
+      ],
+      "problem": "Small slips in strength and voice. The Oracle post turns a reviewer's \"recommends the Jet for one or two drinks at a time\" into a rule: \"The Jet suits you only if you make one or two drinks at a time\". The Jet basket post switches between \"We read the printed manual\" and \"My own judgement\" in the reader prose, and calls the same person \"the author\" in the sources section.",
+      "evidence": "Oracle body: \"The Jet suits you only if you make one or two drinks at a time, which is how another reviewer frames it too.\" Jet basket body: \"We read the printed manual, not the on-screen menu…\" then \"My own judgement, not the manufacturer's\".",
+      "suggestion": "Keep \"only\" and \"never\" for what a claim states outright. Use one voice (I or we) across the whole post, not only in the sources section."
+    }
+  ],
+  "addressedBy": null,
+  "summary": "A strong batch. The writer puts free fixes first, scopes facts to the right manual edition, labels its own judgement, keeps the manual's full cause lists and procedures, and writes revision notes that match the actual diffs. Every review quote I checked on Coffeeblog and Tom's Coffee Corner is accurate. The most important fix: the first `offerIds` entry becomes an \"Our pick\" card. Two posts whose verdict is \"keep yours\" or \"try the free fixes first\" still put a purchase there, in one case a new flagship machine.",
+  "keep": [
+    "Free fixes in the manual's order come before any purchase, and each post has a real test to run on the reader's own machine (the one-week log, the paused dose, one single with Guidance off, the dated steps 2–5).",
+    "Facts from one edition are scoped by what the reader can see (\"one edition of the manual\", \"if your manual has no advanced cleaning section\"), and the regional document names stay in the sources section.",
+    "Editorial judgement is labelled as such (\"my judgement, not a rule from the manual\"), and unknowns are stated once (sound-to-part mapping, the funnel in the 50–54 mm cradle, old versus new burrs).",
+    "Owner stories keep their real outcome and how much they prove, for example the felt washer report: \"The complaint doesn't say whether that fixed it, and it's one account, not a pattern\".",
+    "Revision reasons quote each changed sentence and match the actual diff, which I checked on both redrafts.",
+    "Quotes are accurate. Checked on coffeeblog.co.uk/sage-oracle-review (\"doesn't affect cup quality\", \"no closer to being dialled in after 4 shots\", \"it doesn't do it for you\", \"creates a splash\") and tomscoffeecorner.com Oracle Dual Boiler review (\"ready after just 5 minutes\", \"A- for features, and a C- for value\", shared Baratza burrs, about 10 minutes to warm evenly). The seattlecoffeegear.com listing returned HTTP 429 and was not verified.",
+    "Research gaps are pushed back into `reason` as concrete requests (BES980 features page, a grinder card, and a grinder guide slug), not filled from memory."
+  ],
+  "promptChanges": [
+    "In `offerIds`, add: \"The first offer shows as 'Our pick'. If your first paragraph tells the reader to keep what they have or buy nothing, leave `offerIds` empty, apart from consumables the free fix uses. Name conditional upgrades in prose. If the brief's touchpoints conflict with your verdict, follow the verdict and say so in `reason`.\"",
+    "Under Revisions, add: \"Open every card behind every cited claim in full on this run, as on a first draft. A grep, the research artifact or the previous draft does not count as opening a card.\"",
+    "Under Hard rules, add: \"Before writing that a source doesn't say something, check that none of your cited claims says it. When one claim holds both a manufacturer fact and a reviewer quote, attribute each half to its own source in the body.\"",
+    "Under Titles, add: \"`description` is checked at 160 characters on the raw string, tokens included. Use `{{short:…}}` or a single `{{product:…}}` there and count before returning. Cut a clause before cutting a token.\"",
+    "Under Hard rules, add: \"In claim statements, replace the card's 'hands-on review' with 'a review that used the machine'. This narrowing is allowed. Note the card wording in `reason` so research can fix the card.\"",
+    "Under One post for every market, add: \"Names of laws, regulators or states (a consumer rights act, a federal warranty law, one state's residents) count as market names. Use them only inside a section already scoped by what the reader sees on their own warranty or guarantee page, never in the opening or the decision sections.\"",
+    "Under Shape of the post, add: \"Use one voice (I or we) in the whole post, not only in the sources section.\""
+  ]
+}
