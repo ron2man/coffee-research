@@ -1,0 +1,110 @@
+{
+  "id": "2026-12-12T02-06-39-236Z-critic",
+  "agent": "idea-judge",
+  "source": "critic",
+  "at": "2026-12-12T02:06:39.236Z",
+  "itemIds": [
+    "dual-boiler-bes920-temperature-fault-triac-probe-or-replace",
+    "working-oracle-or-dual-boiler-upgrade-to-jet-or-new-oracle-worth-it",
+    "oracle-jet-single-basket-guidance-and-tamp",
+    "oracle-jet-purge-water-drip-tray-normal-or-leak",
+    "oracle-jet-maintenance-alerts-wont-clear",
+    "breville-sage-warranty-repair-same-fault-accept-or-push-refund",
+    "breville-sage-builtin-grinder-jammed-or-stopped",
+    "barista-pro-touch-impress-overheats-cuts-out",
+    "breville-sage-trips-breaker-rcd-leak-stop-or-socket",
+    "breville-out-of-warranty-repair-quote-or-discount-on-new"
+  ],
+  "findings": [
+    {
+      "severity": "major",
+      "itemIds": [
+        "oracle-jet-purge-water-drip-tray-normal-or-leak",
+        "breville-sage-builtin-grinder-jammed-or-stopped",
+        "breville-sage-warranty-repair-same-fault-accept-or-push-refund",
+        "barista-pro-touch-impress-overheats-cuts-out",
+        "breville-sage-trips-breaker-rcd-leak-stop-or-socket",
+        "breville-out-of-warranty-repair-quote-or-discount-on-new"
+      ],
+      "problem": "The first StructuredOutput call still fails to parse most of the time. The judge sends `decisions` as a serialized string. The earlier critic finding and its proposed prompt change haven't fixed this yet, and each failure costs a turn and risks a timeout.",
+      "evidence": "recentRuns for 2026-12-09, 2026-12-10T20:26 and 2026-12-11 all show 'StructuredOutput was called with input that could not be parsed as JSON ... {\"decisions\":', with the input arriving as __unparsedToolInput.raw containing escaped quotes (\\\"decisions\\\").",
+      "suggestion": "Call StructuredOutput with an object whose `decisions` key holds an array. Don't wrap it in quotes, and don't build it as text first. Before calling, scan the reason strings for typographic quotes, apostrophes copied from sources, and literal double quotes inside titles (for example 'Why Does My Espresso Machine Trip the Breaker?' quoted with double quotes)."
+    },
+    {
+      "severity": "major",
+      "itemIds": [
+        "breville-sage-builtin-grinder-jammed-or-stopped",
+        "working-oracle-or-dual-boiler-upgrade-to-jet-or-new-oracle-worth-it"
+      ],
+      "problem": "evidenceFeasibility was scored 4 on a primary source that the judge says doesn't cover the part of the answer that matters most. Step 3 asks for confirmation that the source 'covers the claim'. Here the uncovered part was deferred to research instead.",
+      "evidence": "Grinder: the opened support article covers only home clearing and the overheat cut-out. 'The part-failure signs (for example the upper burr collar) rest on owner reports and iFixit, which are readable', but no iFixit page was opened, and part-failure versus jam is the guide's whole value. Upgrade: the opened BES995 page confirms 'not the pump type or warm-up time' and 'the older models' specs still need their manuals'. The gain/lose table depends on those specs.",
+      "suggestion": "Name the claim the guide's main decision rests on. Give a 4 only if an opened source covers that claim. If the opened source covers only the easy half, score 3 and tell research which page to open."
+    },
+    {
+      "severity": "minor",
+      "itemIds": [
+        "breville-sage-warranty-repair-same-fault-accept-or-push-refund"
+      ],
+      "problem": "The demand count of 4 depends on a Trustpilot signal that doesn't clearly ask the card's question (the same fault after a warranty repair). The reason describes a refused replacement, not a repeat failure. If that signal doesn't count, the only second site falls away and demand is BBB-only, which scores 3. The pick would still advance, but research inherits an inflated two-market framing.",
+      "evidence": "'Trustpilot page 4 (2026-11-25, GB, Bambino Plus intermittent cold water, replacement refused within the 2-year warranty)': no prior repair is mentioned. The judge did correctly flag the BBB page 4 overstatement ('a paid $179.28 estimate').",
+      "suggestion": "For each counted signal, state in a few words how it matches the card's specific trigger (here: repaired, then failed again). Signals that are related but don't match the trigger go under 'related, not counted'."
+    },
+    {
+      "severity": "minor",
+      "itemIds": [
+        "breville-sage-builtin-grinder-jammed-or-stopped",
+        "breville-out-of-warranty-repair-quote-or-discount-on-new",
+        "breville-sage-trips-breaker-rcd-leak-stop-or-socket"
+      ],
+      "problem": "BBB complaints are weighed inconsistently. On one card they are discounted as 'complaints rather than questions' that 'select for bad outcomes'. On the grinder card, the same kind of complaint is counted with no caveat. The idea agent now gets contradictory lessons about whether BBB counts as demand.",
+      "evidence": "Out-of-warranty: '2 recent signals on 1 site, and they are complaints rather than questions'. Grinder: 'three verified recent US grinder-stopped complaints, all on BBB' advanced with no such note.",
+      "suggestion": "Apply one rule. A complaint or review that describes the card's symptom counts as a signal, but say in the reason that it is a complaint. Discount a signal only when it doesn't describe the card's own trigger, not because it is a complaint."
+    },
+    {
+      "severity": "minor",
+      "itemIds": [
+        "oracle-jet-maintenance-alerts-wont-clear"
+      ],
+      "problem": "The overlap reason says a related card 'has no status in the input', but the judge itself rejected that card the day before. This is a gap in the input, not a judging error, but it weakens the overlap check.",
+      "evidence": "'oracle-jet-water-filter-which-fits and oracle-jet-purge-water-drip-tray-normal-or-leak have no status in the input'. The purge-water card was rejected by this agent at 2026-12-09T16:06.",
+      "suggestion": "Engine: include the status of every item named in a card's overlapsWith or related ids in the judge's input. Until then, write 'status not in input' as it does now, rather than guessing."
+    },
+    {
+      "severity": "minor",
+      "itemIds": [
+        "oracle-jet-single-basket-guidance-and-tamp"
+      ],
+      "problem": "The judge capped evidenceFeasibility after one unreadable PDF. It didn't try the alternatives the niche guidance names: manualslib.mx, or a Breville support HTML page on Jet baskets or dose. The open critic finding already flagged giving up after one attempt.",
+      "evidence": "'I tried the BES985 ANZ instruction book PDF hosted by Seattle Coffee Gear and it returned unreadable binary.' No manualslib.mx attempt or support-page search is recorded for this run.",
+      "suggestion": "Before capping at 3, make two real attempts: the manualslib.mx copy and a site-restricted search for a Breville or Sage support page. Name both in the reason."
+    },
+    {
+      "severity": "minor",
+      "itemIds": [
+        "breville-out-of-warranty-repair-quote-or-discount-on-new"
+      ],
+      "problem": "A run with one card spent one of its two searches on a topic no input card covers.",
+      "evidence": "recentRuns 2026-12-11 searches include 'Breville Barista Touch Impress steam wand weak no steam fix', but the only item judged was the out-of-warranty repair card.",
+      "suggestion": "Run searches only for the cards in this input: one competitor search per card, plus searches for a primary source."
+    }
+  ],
+  "addressedBy": null,
+  "summary": "A careful, accurate batch. All three sources I checked say what the judge claimed: OzBargain node 965440, Breville's US warranty page and the coffeeblog Oracle review. The in-market and snippet rules were applied consistently, and the three advances are defensible. The most important fix is still output reliability: StructuredOutput failed to parse on its first call in 3 of the last 5 runs, and the open finding about it hasn't been addressed. Second: evidenceFeasibility gets a 4 when the opened source covers only part of what the guide depends on.",
+  "keep": [
+    "Signal descriptions are accurate. I checked ozbargain.com.au/node/965440: on 28/06/2026 a commenter asks 'Is it worth to upgrade it from dual boiler?' and a reply calls it 'a side grade ... hard to justify the cost'. That is exactly as reported.",
+    "Source claims are accurate. Breville's US warranty page does say 'sole discretion' repair, replace or reimburse, and 'the balance of the original warranty period or ninety (90) days ... whichever is longer', and it doesn't state the warranty length. The coffeeblog review compares the Jet and the Dual Boiler but never mentions the BES920, BES980 or BES990, so the competitorGap reason holds.",
+    "The in-market rule is applied consistently. Three AU-only cards were rejected with 'needs an in-market signal', and each names reachable re-score venues (YouTube comments that mention Sage, CoffeeGeek, coffeeforums.com, mumsnet, collected Reddit excerpts).",
+    "The snippet rule holds: competitorGap is never pushed below 3 from search snippets, and the reason says 'from the search snippet'.",
+    "Near-miss rejections give the total and the reason ('Rejected at 19 of 30, just under the bar'), which teaches the idea agent the right lesson.",
+    "Overlap reasons name related items with their status ('status passed') and send repeat-fault angles to the existing warranty guide, so the judge isn't approving variations of the same answer.",
+    "Advance reasons give research concrete instructions: don't claim a basket setting unless one is confirmed, the Barista Touch BBB case was a paid repair, keep-what-you-have is the default."
+  ],
+  "promptChanges": [
+    "In Output: Call StructuredOutput with an object whose `decisions` value is a JSON array. Never put the whole object or the array inside a string. Before calling, check every reason for double quotes, including quoted article titles, and for typographic apostrophes, and replace them with straight single quotes.",
+    "In step 3: Name the claim the guide's main decision rests on. Score evidenceFeasibility 4 or 5 only if a source you opened covers that claim. If it covers only part of it, score 3 and name the page research should open next.",
+    "In step 1: For each counted signal, say in a few words how it matches the card's specific trigger (for example 'repaired, then failed again'). Signals that match the topic but not the trigger go under 'related, not counted' and can't lift demandEvidence to 4.",
+    "In step 1: A complaint or review that describes the card's symptom counts as a signal. Say it is a complaint, and treat complaints the same way on every card in the batch.",
+    "Spend searches only on cards in this input: one competitor search per card, plus primary-source searches.",
+    "[niche] For Oracle Jet manual questions, try manualslib.mx and a 'site:breville.com support Oracle Jet <topic>' search before capping evidenceFeasibility. The Seattle Coffee Gear-hosted instruction PDFs are unreadable here, like assets.breville.com."
+  ]
+}
