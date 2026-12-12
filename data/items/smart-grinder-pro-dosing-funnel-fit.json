@@ -3,15 +3,16 @@
   "id": "smart-grinder-pro-dosing-funnel-fit",
   "type": "new-post",
   "niche": "coffee",
-  "status": "researched",
+  "status": "briefed",
   "attempts": 0,
   "revisions": 0,
   "createdAt": "2026-12-12T03:08:39.221Z",
-  "updatedAt": "2026-12-12T05:11:31.221Z",
+  "updatedAt": "2026-12-12T06:09:49.679Z",
   "artifacts": {
     "idea": "data/ideas/smart-grinder-pro-dosing-funnel-fit.json",
     "idea-judge": "data/idea-scores/smart-grinder-pro-dosing-funnel-fit.json",
-    "research": "data/research/smart-grinder-pro-dosing-funnel-fit.json"
+    "research": "data/research/smart-grinder-pro-dosing-funnel-fit.json",
+    "angle": "data/briefs/smart-grinder-pro-dosing-funnel-fit.json"
   },
   "history": [
     {
@@ -34,6 +35,13 @@
       "to": "researched",
       "by": "research",
       "reason": "The decision can be answered from supported claims. Breville's manuals say a 54 mm Breville or Sage dosing funnel fits only 54 mm portafilters. Breville's product pages list it for the grind cradles of the Barista machines. Breville Consumer Support, answering on Best Buy US, says it is not compatible with standalone grinders. The Smart Grinder Pro manuals (US and UK) say the grinder can be started from the START button as well as the portafilter switch. They also describe pausing the grind to settle the coffee, say a portafilter that looks overfilled is normal, and describe removing the cradle to grind into the grinds container. Owner reports on whether the funnel physically sits in the Smart Grinder Pro cradle are split. Those are recorded as separate supported owner claims plus one disputed summary claim, so the writer can give a decision rule without claiming it fits."
+    },
+    {
+      "at": "2026-12-12T06:09:49.679Z",
+      "from": "researched",
+      "to": "briefed",
+      "by": "angle",
+      "reason": "There is a clear contribution that no page we opened gives. Breville's pages and its support answer only say \"not listed\" or \"not compatible\". This post gives Smart Grinder Pro owners a decision rule: check whether the \"spill\" is just the normal overfill, then try the two free fixes from the manual (pause to settle, and grind into the container). Only after that buy Breville's 54 mm funnel, knowing it is unsupported and that the START button works if the cradle switch won't trigger. Every branch rests on supported claims. The fit in the 50–54 mm cradle is unknown and stays labelled that way."
     }
   ]
 }
