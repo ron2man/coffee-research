@@ -1,0 +1,45 @@
+{
+  "scores": {
+    "readerValueVsCompetitors": {
+      "score": 5,
+      "reason": "All three pages I opened stop at 'not listed' or 'not compatible'. The draft turns that into a next step: 'Grind the next dose, and partway through press START|PAUSE|CANCEL…', then the container route. If the reader still buys the funnel, they have 'If the switch won't trigger, use the button', and 'Buy it from a shop where returns are easy'."
+    },
+    "distinctivenessVoice": {
+      "score": 4,
+      "reason": "It takes one clear position from the first line ('Don't buy a funnel yet') and labels its judgement in first person ('My own rule of thumb…', 'I think pouring from the container is the tidier route'). The funnel section runs five bold-lead paragraphs back to back, which reads a bit like a template."
+    },
+    "honestyAboutLimits": {
+      "score": 5,
+      "reason": "It states the unknown once and plainly: 'nobody I found reports on the funnel in the small cradle'. It also labels sales copy ('That's sales copy, not a test') and separates editorial suggestions from the manual ('my suggestion, not the manual's'). The sources section says 'I did not test the funnel, the grinder or any portafilter.'"
+    },
+    "evidenceIntegrity": {
+      "score": 5,
+      "reason": "Every factual statement maps to a supported claim: the overfill ratio, the 10-second pause, the container procedure with the lid note scoped to 'One edition of the manual', 54 mm only, support's 'not compatible' quote, the SCG listing and both reviewers, the cradle sizes, the START button, the group-head warning and the Touch Impress complaints. The disputed fit claim is left out, as the brief asked."
+    },
+    "topicFit": {
+      "score": 5,
+      "reason": "It delivers the brief's thesis and its four-step rule in order: is it really a spill, pause, container, then the funnel with its caveats. 'When I'd choose differently' covers the 58 mm and Barista-machine cases the brief asked for."
+    }
+  },
+  "wouldForward": true,
+  "competitorComparison": [
+    {
+      "url": "https://www.bestbuy.com/site/questions/breville-the-dosing-funnel-clear/6594656",
+      "weGiveThatTheyDont": "Support only says 'not compatible with the stand-alone grinders'. We give the free fixes from the manual (pause and settle, grind into the container), the START-button workaround if the cradle switch won't trigger, and the point that the 'not detected' complaints are about a different machine."
+    },
+    {
+      "url": "https://www.breville.com/en-us/product/bea201neu0zna1",
+      "weGiveThatTheyDont": "The page lists only Barista machines and is silent on the Smart Grinder Pro. We say what is known and unknown about the grinder's two cradles, rule out 58 mm portafilters, and give a buy-or-skip rule."
+    },
+    {
+      "url": "https://www.breville.com/en-au/product/bea201neu0zan1?sku=BEA201NEU0ZAN1",
+      "weGiveThatTheyDont": "Like the US page, it gives a Works With list and no answer for standalone-grinder owners. We give a test to run tonight and a fallback if the funnel doesn't fit."
+    }
+  ],
+  "blockingActions": [],
+  "optionalImprovements": [
+    "Vary the funnel section so it doesn't run five bold-lead paragraphs in a row ('**It's for 54 mm portafilters only.**' through '**Never lock it into your machine's group head.**'). For example, merge 'The manufacturer doesn't list this grinder' and 'Support says no' into one paragraph.",
+    "'a different machine from the manufacturer's Barista range' is vague. Add a knowledge card for the Barista Touch Impress so the post can name it with a token.",
+    "The title's 'Try this before a funnel' is a bit vague. 'Try two free fixes before a funnel' makes the promise more concrete, if the title stays within the length limit."
+  ]
+}

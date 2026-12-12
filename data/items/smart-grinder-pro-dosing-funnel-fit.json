@@ -3,18 +3,19 @@
   "id": "smart-grinder-pro-dosing-funnel-fit",
   "type": "new-post",
   "niche": "coffee",
-  "status": "drafted",
+  "status": "passed",
   "attempts": 0,
   "revisions": 0,
   "createdAt": "2026-12-12T03:08:39.221Z",
-  "updatedAt": "2026-12-12T08:07:42.861Z",
+  "updatedAt": "2026-12-12T09:06:31.727Z",
   "artifacts": {
     "idea": "data/ideas/smart-grinder-pro-dosing-funnel-fit.json",
     "idea-judge": "data/idea-scores/smart-grinder-pro-dosing-funnel-fit.json",
     "research": "data/research/smart-grinder-pro-dosing-funnel-fit.json",
     "angle": "data/briefs/smart-grinder-pro-dosing-funnel-fit.json",
     "toolsmith": "data/tools/smart-grinder-pro-dosing-funnel-fit.json",
-    "writer": "content/drafts/smart-grinder-pro-dosing-funnel-fit.json"
+    "writer": "content/drafts/smart-grinder-pro-dosing-funnel-fit.json",
+    "post-judge": "data/reviews/smart-grinder-pro-dosing-funnel-fit.json"
   },
   "history": [
     {
@@ -51,6 +52,13 @@
       "to": "drafted",
       "by": "writer",
       "reason": "Cards opened this run: knowledge/accessories/breville-dosing-funnel.md and knowledge/grinders/breville-smart-grinder-pro.md. Every claim ID in `claims` comes from these two cards and has status `supported`. I left out the disputed `breville-dosing-funnel/sgp-cradle-fit` and the unknown `dimensions`. The gap about the 50–54 mm cradle is written in the prose as an unknown, with no claim ID. The Bambino and Bambino Plus are named with tokens and listed in productIds. Their facts here come only from the funnel card's claims, so I did not open their own cards. The Barista Touch Impress has no card, so the body calls it \"a different machine from the manufacturer's Barista range\". Please add a card if it should be named. Market-scoped claims are written with matching scope: us-compat/gb-compat as \"the manufacturer's page for one market… for the other\", support answers as \"a retailer's Q&A in one market\", and container-lid-us as \"one edition of the manual\". offerIds holds only the funnel (the brief's alternative). The owned grinder is not offered. Settling technique, the \"few grounds vs a heap\" threshold and \"buy where returns are easy\" are labelled as my judgement in the body. The pause claim doesn't say what happens if you don't press again within 10 seconds. Please ask research to complete it if it matters. Change from my first attempt, which the schema rejected: the description was over 160 characters with tokens unfilled, so I shortened it to \"Grounds spilling at your grinder? Two free fixes from the manual, and what's known about the 54 mm {{product:breville-dosing-funnel}} first.\" Checks I ran: no market names outside the sources section; \"hands-on review\" doesn't appear; no inline links (only guide tokens); the group-head warning keeps the stuck-funnel removal sequence; the container procedure keeps both manual steps."
+    },
+    {
+      "at": "2026-12-12T09:06:31.727Z",
+      "from": "drafted",
+      "to": "passed",
+      "by": "post-judge",
+      "reason": "Searched \"dosing funnel for breville smart grinder pro\". Opened three competitor pages this run: the Best Buy US Q&A, Breville US's funnel page and Breville AU's funnel page. Four other results could not be read: three Seattle Coffee Gear URLs and wholelattelove.com returned 429, and bestbuy.ca and binglee returned 403. None of the pages I opened tells a Smart Grinder Pro owner what to do. Best Buy's support answer stops at \"not compatible with the stand-alone grinders\", and both Breville pages list only Barista machines without saying whether \"not listed\" means \"won't fit\". The draft answers in its first paragraph (\"Don't buy a funnel yet\"). It gives a test the reader can run on their next two doses, a keep-what-you-have path (grind into the container) and the START-button workaround. It ends with the smallest purchase, bought where returns are easy. Links: 0 inline links and 2 guide links, both to published guides, so within budget. The tool smart-grinder-pro-funnel-picker exists. There are no temperatures. With each market's names filled in, the title reads fine. The only offer is the funnel, which is the brief's alternative; the grinder the reader owns is not offered. No automated blocking items. Claims match the cards. The disputed and unknown fit is labelled as unknown, and nothing says it fits."
     }
   ]
 }
