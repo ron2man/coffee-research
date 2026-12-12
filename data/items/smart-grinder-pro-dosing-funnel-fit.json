@@ -3,17 +3,18 @@
   "id": "smart-grinder-pro-dosing-funnel-fit",
   "type": "new-post",
   "niche": "coffee",
-  "status": "briefed",
+  "status": "drafted",
   "attempts": 0,
   "revisions": 0,
   "createdAt": "2026-12-12T03:08:39.221Z",
-  "updatedAt": "2026-12-12T07:05:55.131Z",
+  "updatedAt": "2026-12-12T08:07:42.861Z",
   "artifacts": {
     "idea": "data/ideas/smart-grinder-pro-dosing-funnel-fit.json",
     "idea-judge": "data/idea-scores/smart-grinder-pro-dosing-funnel-fit.json",
     "research": "data/research/smart-grinder-pro-dosing-funnel-fit.json",
     "angle": "data/briefs/smart-grinder-pro-dosing-funnel-fit.json",
-    "toolsmith": "data/tools/smart-grinder-pro-dosing-funnel-fit.json"
+    "toolsmith": "data/tools/smart-grinder-pro-dosing-funnel-fit.json",
+    "writer": "content/drafts/smart-grinder-pro-dosing-funnel-fit.json"
   },
   "history": [
     {
@@ -43,6 +44,13 @@
       "to": "briefed",
       "by": "angle",
       "reason": "There is a clear contribution that no page we opened gives. Breville's pages and its support answer only say \"not listed\" or \"not compatible\". This post gives Smart Grinder Pro owners a decision rule: check whether the \"spill\" is just the normal overfill, then try the two free fixes from the manual (pause to settle, and grind into the container). Only after that buy Breville's 54 mm funnel, knowing it is unsupported and that the START button works if the cradle switch won't trigger. Every branch rests on supported claims. The fit in the 50–54 mm cradle is unknown and stays labelled that way."
+    },
+    {
+      "at": "2026-12-12T08:07:42.861Z",
+      "from": "briefed",
+      "to": "drafted",
+      "by": "writer",
+      "reason": "Cards opened this run: knowledge/accessories/breville-dosing-funnel.md and knowledge/grinders/breville-smart-grinder-pro.md. Every claim ID in `claims` comes from these two cards and has status `supported`. I left out the disputed `breville-dosing-funnel/sgp-cradle-fit` and the unknown `dimensions`. The gap about the 50–54 mm cradle is written in the prose as an unknown, with no claim ID. The Bambino and Bambino Plus are named with tokens and listed in productIds. Their facts here come only from the funnel card's claims, so I did not open their own cards. The Barista Touch Impress has no card, so the body calls it \"a different machine from the manufacturer's Barista range\". Please add a card if it should be named. Market-scoped claims are written with matching scope: us-compat/gb-compat as \"the manufacturer's page for one market… for the other\", support answers as \"a retailer's Q&A in one market\", and container-lid-us as \"one edition of the manual\". offerIds holds only the funnel (the brief's alternative). The owned grinder is not offered. Settling technique, the \"few grounds vs a heap\" threshold and \"buy where returns are easy\" are labelled as my judgement in the body. The pause claim doesn't say what happens if you don't press again within 10 seconds. Please ask research to complete it if it matters. Change from my first attempt, which the schema rejected: the description was over 160 characters with tokens unfilled, so I shortened it to \"Grounds spilling at your grinder? Two free fixes from the manual, and what's known about the 54 mm {{product:breville-dosing-funnel}} first.\" Checks I ran: no market names outside the sources section; \"hands-on review\" doesn't appear; no inline links (only guide tokens); the group-head warning keeps the stuck-funnel removal sequence; the container procedure keeps both manual steps."
     }
   ]
 }
