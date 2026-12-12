@@ -1,10 +1,12 @@
 {
   "itemId": "breville-sage-builtin-grinder-jammed-or-stopped",
   "slug": "builtin-grinder-stopped-clear-it-or-call-support",
-  "status": "open",
+  "status": "merged",
   "branch": "publish/builtin-grinder-stopped-clear-it-or-call-support",
   "sha": "29cd9d34f0c5101200fd2b3d159a97171b77cb7c",
   "prUrl": "https://github.com/ron2man/coffee-research/pull/68",
   "requestedBy": "scheduler (passed the judge)",
-  "at": "2026-12-11T12:05:46.634Z"
+  "at": "2026-12-11T12:05:46.634Z",
+  "mergedAt": "2026-12-12T12:06:11.790Z",
+  "mergedBy": "scheduler (veto window passed)"
 }
