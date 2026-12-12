@@ -1,0 +1,104 @@
+{
+  "id": "2026-12-12T22-06-37-097Z-critic",
+  "agent": "post-judge",
+  "source": "critic",
+  "at": "2026-12-12T22:06:37.097Z",
+  "itemIds": [
+    "working-oracle-or-dual-boiler-upgrade-to-jet-or-new-oracle-worth-it",
+    "oracle-jet-single-basket-guidance-and-tamp",
+    "breville-sage-warranty-repair-same-fault-accept-or-push-refund",
+    "breville-sage-builtin-grinder-jammed-or-stopped",
+    "smart-grinder-pro-dosing-funnel-fit"
+  ],
+  "findings": [
+    {
+      "severity": "major",
+      "itemIds": [
+        "smart-grinder-pro-dosing-funnel-fit",
+        "oracle-jet-single-basket-guidance-and-tamp"
+      ],
+      "problem": "In two posts the judge called the title vague or generic, then passed the post with the rewrite left as an optional improvement. The prompt says: \"If your own words anywhere call the title vague, unfinished, two-part or ending weakly, the rewrite is a blockingAction.\"",
+      "evidence": "Dosing funnel: \"The title's 'Try this before a funnel' is a bit vague.\" This is in optionalImprovements, and the outcome is pass. Single basket: the distinctivenessVoice reason says \"The title's 'Start here' is generic next to the brief's sharper option\", and the rewrite is only optional.",
+      "suggestion": "Before choosing the outcome, search your own reason, score reasons and optionalImprovements for words like vague, generic, weak or unclear used about the title. If you find one, the title rewrite is a blockingAction and the outcome can't be pass."
+    },
+    {
+      "severity": "major",
+      "itemIds": [
+        "working-oracle-or-dual-boiler-upgrade-to-jet-or-new-oracle-worth-it"
+      ],
+      "problem": "The judge passed a draft that says \"Nobody I found has compared the old and new grinders or their cups\", even though a competitor it opened in the same run makes exactly that comparison. The judge noticed this, but scored evidenceIntegrity 4, kept the fix optional, and wrote \"Nothing is left blocking\". Readers get an \"unknown\" that one of our own competitor pages contradicts.",
+      "evidence": "I checked bosshunting.com.au/lifestyle/drink/breville-oracle-dual-boiler-review. The reviewer writes that \"the older Oracle Touch – which I reviewed years ago – pulled better shots and felt more reliable… delivered more consistency for less money.\" The judge's own optional item quotes this.",
+      "suggestion": "If a page opened in this run contradicts a factual or 'nobody has…' statement in the draft, make it a blockingAction. Either reword the statement or add the attributed counter-evidence. Only softening a generalisation that no source contradicts can stay optional."
+    },
+    {
+      "severity": "major",
+      "itemIds": [
+        "smart-grinder-pro-dosing-funnel-fit",
+        "oracle-jet-single-basket-guidance-and-tamp",
+        "breville-sage-warranty-repair-same-fault-accept-or-push-refund"
+      ],
+      "problem": "Competitor sets are often weak or duplicates, so readerValueVsCompetitors=5 comes too easily. Every one of the 5 passes scored 5. The dosing funnel set counts the same Breville product page twice (US and AU). The single-basket set is three manufacturer help pages. The warranty set includes a Nespresso France FAQ and a consumer column from 2000. The judge ran only one search for the dosing funnel, after five retailer pages failed.",
+      "evidence": "Dosing funnel: breville.com/en-us/product/bea201neu0zna1 and breville.com/en-au/product/bea201neu0zan1. The judge's own row for the second says \"Like the US page\". recentRuns 2026-12-12 shows searches: 1, with five failures, all retailer product pages.",
+      "suggestion": "Count regional copies of one page as a single competitor. Shop listings and product pages count only if they answer the reader's question. If the top results are mostly manufacturer or retail pages, run a second query aimed at the reader's own words or a forum (for example adding 'reddit') before scoring. Give a 5 only when at least two of the opened pages actually try to answer the same question."
+    },
+    {
+      "severity": "minor",
+      "itemIds": [
+        "working-oracle-or-dual-boiler-upgrade-to-jet-or-new-oracle-worth-it",
+        "oracle-jet-single-basket-guidance-and-tamp",
+        "breville-sage-warranty-repair-same-fault-accept-or-push-refund",
+        "breville-sage-builtin-grinder-jammed-or-stopped",
+        "smart-grinder-pro-dosing-funnel-fit"
+      ],
+      "problem": "None of the 7 outputs starts its reason with the required line \"Query: …; pages opened: N (urls); links: X inline, Y guide (budget B).\" The information is spread through prose, and the link budget is never stated.",
+      "evidence": "Every reason opens with prose such as \"I searched …\" or \"This passes. I searched …\". None contains \"(budget\".",
+      "suggestion": "Make the fixed first line mandatory and put it before any prose, so the human reviewing the publish request can scan it."
+    },
+    {
+      "severity": "minor",
+      "itemIds": [
+        "breville-sage-warranty-repair-same-fault-accept-or-push-refund"
+      ],
+      "problem": "It is unclear whether {{guide:}} links count toward the link budget. The style guide says \"at most 2 inline links\", and the prompt says to count inline and guide links against the budget. The warranty post has 4 guide links and was judged within budget, and other posts were treated the same way. That reading may be intended, but it isn't written down.",
+      "evidence": "Warranty reason: \"0 inline links before the sources section and 4 guide links … That is within budget.\"",
+      "suggestion": "State the budget explicitly in the prompt or niche guidance: either guide links are unlimited, or they have their own cap (for example at most 3). Then apply it the same way every time."
+    },
+    {
+      "severity": "minor",
+      "itemIds": [
+        "breville-sage-builtin-grinder-jammed-or-stopped"
+      ],
+      "problem": "The judge called the post's primary market US and suggested US spelling. The prompt says one post is shown in every market, so 'the primary market' framing contradicts market neutrality. The spelling change itself is harmless.",
+      "evidence": "\"Change \\\"unauthorised\\\" to \\\"unauthorized\\\" in 'Why stop at the manual's procedure': the post's primary market is US.\"",
+      "suggestion": "Don't reason from a 'primary market'. Raise spelling only if the house style sets one spelling. If it doesn't, leave it out."
+    },
+    {
+      "severity": "minor",
+      "itemIds": [
+        "breville-sage-builtin-grinder-jammed-or-stopped"
+      ],
+      "problem": "recentRuns lists the roastycoffee.com fetch as failed, but its note contains the page summary, so the page did load. Counting it as opened was correct. This is a quirk of how runs are logged, not a mistake by the judge.",
+      "evidence": "recentRuns 2026-12-11T08:06 failed entry for roastycoffee.com, with the note \"**Models covered:** Only the Breville Smart Grinder Pro…\"",
+      "suggestion": "No change to the judge's prompt is needed. Whoever maintains the run log should look at how a fetch whose result is a summary gets flagged as failed."
+    }
+  ],
+  "addressedBy": null,
+  "summary": "This is a solid batch. All three competitor pages I spot-checked exist and say what the judge claimed. The two revise calls caught real problems: an ending that depended on an unpublished guide, and an invented \"months apart\" detail. The judge skips home-barista.com correctly. The weakness is that passes come too easily. Every pass scores readerValueVsCompetitors 5, often against weak or duplicate competitor pages. The judge left vague titles as optional, which its rules forbid. In one case it let through a statement that a page it had opened contradicts. The most important fix is to apply the escalation rules the prompt already has: a title the judge itself calls vague or generic, and a draft statement that an opened source contradicts, must both be blocking.",
+  "keep": [
+    "Catching the ending that depended on an unpublished guide ({{guide:grinder-for-oracle-and-oracle-touch}}) and turning it into one concrete blockingAction, with the human-hold fallback stated.",
+    "Line-level evidence checks against cards, such as \"months apart\" not appearing in the claim, which make for precise one-phrase blocking fixes.",
+    "Re-reviews judge from scratch: new competitor rows, new quotes from the current draft, and confirmation that the earlier blocker is fixed.",
+    "Skipping home-barista.com and reporting dropped, 403/404/429 and off-topic pages by name and reason.",
+    "Checking that guides and tools are published or exist, that offerIds don't include the owned machine, and that an empty offer list is correct for 'buy nothing' posts.",
+    "weGiveThatTheyDont rows are specific and quote the competitor. All three I spot-checked (coffeeblog Oracle review, Boss Hunting, Best Buy Q&A) say what the judge claimed."
+  ],
+  "promptChanges": [
+    "Under Title: \"Before choosing the outcome, check every reason and optionalImprovement for words describing the title as vague, generic, weak or unclear. If any appear, move the title rewrite to blockingActions; the post can't pass.\"",
+    "Under evidenceIntegrity: \"If a competitor page you opened in this run contradicts a factual statement or a 'nobody has…/unknown' statement in the draft, that is a blockingAction: reword the statement or add the attributed counter-evidence.\"",
+    "Under step 2: \"Regional copies of the same page count as one competitor. Product listings and shop pages count only if they answer the reader's question. If the top results are mostly manufacturer or retail pages, run a second query in the reader's words (for example with 'reddit' or 'forum' added) before you score.\"",
+    "Under readerValueVsCompetitors: \"A 5 needs at least two opened pages that actually attempt the reader's question. Beating listings, unrelated FAQs or outdated articles caps the score at 4.\"",
+    "Under Reason: \"The first line of reason must be exactly `Query: …; pages opened: N (urls); links: X inline, Y guide (budget B).` with no prose before it.\"",
+    "Under step 9 or in the style guide: state whether {{guide:}} links count toward the 2-link budget or have their own cap, and apply it the same way in every post.",
+    "Under Market neutrality: \"There is no primary market; don't base suggestions on one market's spelling or conventions unless the style guide sets them.\""
+  ]
+}
