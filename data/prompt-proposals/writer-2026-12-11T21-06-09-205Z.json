@@ -1,7 +1,7 @@
 {
   "id": "writer-2026-12-11T21-06-09-205Z",
   "agent": "writer",
-  "status": "open",
+  "status": "applied",
   "at": "2026-12-11T21:06:09.205Z",
   "summary": "Add one hard rule and one pre-return check to the writer's shared prompt so drafts don't keep only part of the manual. Under the rule, a draft lists every cause the manual gives with the free ones first, keeps the closing steps of a shortened procedure, names the control for each setting, and says so when a card's claim is incomplete.",
   "changes": [
@@ -22,5 +22,7 @@
       "why": "This is a single minor check warning on one item. The shared prompt already requires a `{{product:…}}` token for every product named, including ones mentioned in passing, and the niche guidance says the same. The check said to change the prompt only if this recurs, so no change for now."
     }
   ],
-  "niche": "coffee"
+  "niche": "coffee",
+  "appliedAt": "2026-12-12T05:34:08.585Z",
+  "appliedBy": "root"
 }
