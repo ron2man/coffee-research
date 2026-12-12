@@ -1,0 +1,124 @@
+{
+  "tools": [
+    {
+      "id": "smart-grinder-pro-funnel-picker",
+      "title": "Grounds spilling at the grinder: free fix or a dosing funnel?",
+      "questions": [
+        {
+          "key": "size",
+          "text": "What size is your portafilter?",
+          "options": [
+            [
+              "54",
+              "54 mm (Bambino or Barista machines)"
+            ],
+            [
+              "58",
+              "58 mm"
+            ]
+          ]
+        },
+        {
+          "key": "mess",
+          "text": "When you grind straight into the portafilter, where do the grounds go?",
+          "options": [
+            [
+              "mound",
+              "A tall mound stays on the basket; only a few grounds drop"
+            ],
+            [
+              "spill",
+              "A lot falls over the rim onto the cradle"
+            ]
+          ]
+        },
+        {
+          "key": "tried",
+          "text": "Have you tried pausing mid-grind to let the coffee settle?",
+          "options": [
+            [
+              "no",
+              "Not yet"
+            ],
+            [
+              "yes",
+              "Yes, and it still spills"
+            ]
+          ]
+        },
+        {
+          "key": "workflow",
+          "text": "Would you mind grinding into the grinds container and pouring it in?",
+          "options": [
+            [
+              "ok",
+              "That's fine with me"
+            ],
+            [
+              "keep",
+              "I'd rather keep grinding straight into the portafilter"
+            ]
+          ]
+        }
+      ],
+      "results": {
+        "normal": {
+          "title": "A tall mound is normal: keep what you have",
+          "text": "The manual says the right dose looks overfilled because untamped coffee is about three times its tamped volume. If the mound stays on the basket and only a few grounds drop, nothing needs fixing. Tamp as usual and keep your setup."
+        },
+        "pause": {
+          "title": "Use the pause button partway through the grind",
+          "text": "Press START|PAUSE|CANCEL partway through. The grinder pauses for 10 seconds so the coffee can settle in the basket; press again within that time to grind the rest. Compare how much lands on the cradle with your usual grind. If it's less, you don't need to buy anything."
+        },
+        "container": {
+          "title": "Grind into the grinds container and pour it in",
+          "text": "Slide the cradle out, put the grinds container under the outlet with the cap open, grind, then pour into the basket. Some versions of the manual suggest keeping the lid on so grounds don't escape. It works with any portafilter size and costs nothing."
+        },
+        "skip-funnel-58": {
+          "title": "Skip the funnel: it's made for 54 mm only",
+          "text": "The funnel's instruction book shows a cross over 58 mm portafilters, so it isn't for yours. Grind into the grinds container with the cradle slid out and pour into the basket, or keep using the pause to settle. There's nothing to buy."
+        },
+        "funnel-gamble": {
+          "title": "The 54 mm funnel is a reasonable gamble, not a sure fit",
+          "text": "{{product:breville-dosing-funnel}} is made for 54 mm portafilters, but the manufacturer's support says it isn't compatible with standalone grinders, and nobody reports on the 50–54 mm cradle. If the switch won't trigger, start with the START button. Never lock it into the group head. Buy it only where returns are easy.",
+          "productId": "breville-dosing-funnel"
+        }
+      },
+      "rules": [
+        {
+          "when": {
+            "mess": "mound"
+          },
+          "result": "normal"
+        },
+        {
+          "when": {
+            "tried": "no"
+          },
+          "result": "pause"
+        },
+        {
+          "when": {
+            "size": "58"
+          },
+          "result": "skip-funnel-58"
+        },
+        {
+          "when": {
+            "workflow": "ok"
+          },
+          "result": "container"
+        },
+        {
+          "when": {
+            "size": "54",
+            "workflow": "keep"
+          },
+          "result": "funnel-gamble"
+        }
+      ],
+      "default": "container"
+    }
+  ],
+  "skipped": []
+}

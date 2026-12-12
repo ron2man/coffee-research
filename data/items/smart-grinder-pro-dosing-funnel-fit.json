@@ -7,12 +7,13 @@
   "attempts": 0,
   "revisions": 0,
   "createdAt": "2026-12-12T03:08:39.221Z",
-  "updatedAt": "2026-12-12T06:09:49.679Z",
+  "updatedAt": "2026-12-12T07:05:55.131Z",
   "artifacts": {
     "idea": "data/ideas/smart-grinder-pro-dosing-funnel-fit.json",
     "idea-judge": "data/idea-scores/smart-grinder-pro-dosing-funnel-fit.json",
     "research": "data/research/smart-grinder-pro-dosing-funnel-fit.json",
-    "angle": "data/briefs/smart-grinder-pro-dosing-funnel-fit.json"
+    "angle": "data/briefs/smart-grinder-pro-dosing-funnel-fit.json",
+    "toolsmith": "data/tools/smart-grinder-pro-dosing-funnel-fit.json"
   },
   "history": [
     {
