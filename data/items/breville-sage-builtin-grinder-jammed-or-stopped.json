@@ -3,11 +3,11 @@
   "id": "breville-sage-builtin-grinder-jammed-or-stopped",
   "type": "new-post",
   "niche": "coffee",
-  "status": "passed",
+  "status": "published",
   "attempts": 0,
   "revisions": 1,
   "createdAt": "2026-12-10T20:24:14.361Z",
-  "updatedAt": "2026-12-11T12:05:45.237Z",
+  "updatedAt": "2026-12-12T13:05:27.285Z",
   "artifacts": {
     "idea": "data/ideas/breville-sage-builtin-grinder-jammed-or-stopped.json",
     "idea-judge": "data/idea-scores/breville-sage-builtin-grinder-jammed-or-stopped.json",
@@ -74,6 +74,13 @@
       "to": "passed",
       "by": "post-judge",
       "reason": "This passes. I searched \"barista express grinder stopped working\" and opened five results. Three of them answer the reader's question, and those are the competitor rows: Breville's own support article, howtofixit.net and Roasty Coffee. Roasty covers only the Smart Grinder Pro, but it is the nearest grinder-stopped page that loaded. The top result, an iFixit Answers thread, is about a different problem: dose control that won't stop grinding, with no answers posted. JustAnswer returned 403. I skipped the home-barista.com threads, per the niche guidance.\n\nThe draft beats all three on the reader's real decision: clear the grinder at home, or stop and call. It gives the fixes in a fixed order and uses the 30–60 minute cut-out from these two machines' manuals, not a generic 5 or 20 minutes. It includes the Express-only FILTER SIZE signal. It gives the refit order after the advanced cleaning (felt washer, metal washer, grind fan) and a clear point to stop and call. It also says plainly that the sound doesn't tell you which part failed.\n\nLast round's one blocking problem is fixed. Step 7 now reads \"jammed twice, on different beans, then stopped completely\", which matches the claim. The automated checks report no blocking issues.\n\nLinks: 0 inline links in the prose and 3 {{guide:…}} links, all to published guides. The 7 source URLs sit inside \"How this guide was put together\". That is within budget.\n\nMarket neutrality: products and the brand use tokens, and Breville/Sage names appear only in the sources section. The title has no brand, so it reads the same in both markets. There are no temperatures.\n\nThe ending stands alone. \"Making the call\" tells the reader what to have ready, and the warranty-repeat-fault-next-step tool exists. offerIds is empty, which is correct: clearing a jam needs no purchase, and the post recommends no buy that lacks a card."
+    },
+    {
+      "at": "2026-12-12T13:05:27.285Z",
+      "from": "passed",
+      "to": "published",
+      "by": "scheduler",
+      "reason": "content/published/builtin-grinder-stopped-clear-it-or-call-support.md is on main"
     }
   ]
 }

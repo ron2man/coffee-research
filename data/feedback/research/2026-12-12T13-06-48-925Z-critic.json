@@ -1,0 +1,104 @@
+{
+  "id": "2026-12-12T13-06-48-925Z-critic",
+  "agent": "research",
+  "source": "critic",
+  "at": "2026-12-12T13:06:48.925Z",
+  "itemIds": [
+    "working-oracle-or-dual-boiler-upgrade-to-jet-or-new-oracle-worth-it",
+    "oracle-jet-single-basket-guidance-and-tamp",
+    "breville-sage-warranty-repair-same-fault-accept-or-push-refund",
+    "breville-sage-builtin-grinder-jammed-or-stopped",
+    "smart-grinder-pro-dosing-funnel-fit"
+  ],
+  "findings": [
+    {
+      "severity": "major",
+      "itemIds": [
+        "working-oracle-or-dual-boiler-upgrade-to-jet-or-new-oracle-worth-it"
+      ],
+      "problem": "A timing from a two-machine review is credited to the wrong machine. Claim breville-oracle-dual-boiler/review-auto-dial-in-slow says 'The same review timed two milk drinks at four minutes and 32 seconds', and the learned entry repeats it for the Dual Boiler. Coffee Blog gives that time for the Oracle Jet, the machine that queues instead of brewing and steaming at once. Readers would be told the Dual Boiler takes 4:32 for two milk drinks, which undercuts the Dual Boiler's real workflow advantage in exactly the decision this post is about. The agent had already noticed the page's model labels were unreliable (its own unknowns flag a mislabelled Q&A line) but didn't re-check this figure.",
+      "evidence": "WebFetch of coffeeblog.co.uk/sage-oracle-review/: the 'four minutes and 32 seconds' passage is about the Oracle Jet. Only the 'no closer to being dialled in after 4 shots' passage is about the Oracle Dual Boiler. The card puts both on the Dual Boiler card under one claim.",
+      "suggestion": "When a source reviews several models, give each figure its own claim, scoped to the model named in the paragraph it comes from, and quote that paragraph's model name in the locator. Don't bundle figures from different sections into one 'the same review' claim. The Dual Boiler card claim needs a correction: retire it with a note, and add a Jet-scoped timing claim."
+    },
+    {
+      "severity": "major",
+      "itemIds": [
+        "working-oracle-or-dual-boiler-upgrade-to-jet-or-new-oracle-worth-it"
+      ],
+      "problem": "coffeekev.com and coffeeblog.co.uk are treated as independent sources, but both are written by the same reviewer (Kev). They fill two of the three competitor slots, and the note on the disputed auto-off claim calls them 'a hands-on reviewer' as if separate. The auto-off dispute (manual says 5–60 min, reviewer says a fixed 5–20 min) is real, but Coffee Blog also says 5–20 and is cited only for other claims. The research note overstates how many independent hands-on views exist.",
+      "evidence": "WebFetch of coffeeblog.co.uk/sage-oracle-review/ names the author as 'Kev (also known as \"Coffee Kev\")'. Both pages contain the same 'no closer to being dialled in after 4 shots' sentence. competitors[0] is coffeekev.com and competitors[2] is coffeeblog.co.uk.",
+      "suggestion": "Before counting sources or competitors, check the author. Count the same author's pages on different sites as one voice, give a competitor slot to only one of them, and cite both on a claim only as 'one reviewer (two pages)'."
+    },
+    {
+      "severity": "major",
+      "itemIds": [
+        "breville-sage-warranty-repair-same-fault-accept-or-push-refund",
+        "breville-sage-builtin-grinder-jammed-or-stopped"
+      ],
+      "problem": "Brand-wide policy is scattered and mis-scoped across product cards. The warranty run put the Breville US warranty, the Sage UK guarantee, the FTC full-vs-limited rule and the UK Consumer Rights Act on the original Oracle card (BES980), scoped to variantId bes980-us or ses980-gb, for a post about the Barista Express, Pro and Bambino Plus. Twenty minutes later the grinder run re-carded the same Breville warranty page as us-warranty-claim-process on both the Barista Express and Barista Touch cards. The writer now gets the same terms from three places, one of them a discontinued machine. The agent did flag the placement in unknowns, but the prompt gave it no better option, and the 25-claim card rule pushed it toward an unrelated small card.",
+      "evidence": "breville-oracle.md intro: 'Also holds the brand-wide Breville US warranty / Sage UK guarantee and consumer-law claims'. Claim uk-cra-failed-repair-refund has variantId 'ses980-gb'. The barista-express and breville-barista-touch cards each add a 'us-warranty-claim-process' claim citing the same warranty page.",
+      "suggestion": "Put claims that apply to a whole brand or market (warranty, guarantee, consumer law) on one shared card and cite it from every post. If no such card or category exists, stop with needs_human and ask for one. Don't add the claims to an unrelated product card, and don't copy them onto each product card."
+    },
+    {
+      "severity": "minor",
+      "itemIds": [
+        "working-oracle-or-dual-boiler-upgrade-to-jet-or-new-oracle-worth-it",
+        "oracle-jet-single-basket-guidance-and-tamp",
+        "breville-sage-builtin-grinder-jammed-or-stopped"
+      ],
+      "problem": "Large card rewrites and padded claimIds continue, as in the open 12-04 and 12-07 critic findings. The Oracle Jet card (now 26 claims) was re-emitted in full twice in two days. barista-express (44 claims) was re-emitted as one minified line to add 9 claims. The grinder item hands the writer claims that don't bear on a stopped grinder: no-green-or-under-roasted-beans, warranty-scope (superseded by us-warranty-claim-process) and burr-cleaning-cycle alongside advanced-grinder-cleaning-parts. The upgrade item lists 26 claimIds, including pid-triple-heating and auto-grind-dose-tamp. No parse failures occurred this batch, so that part of the open size warning can close for now, but the growth hasn't stopped.",
+      "evidence": "claimIds for the grinder item include 'barista-express/no-green-or-under-roasted-beans' and 'barista-express/warranty-scope'. unknowns: 'barista-express now holds 44 claims', 'breville-oracle-jet card now holds 26 claims'.",
+      "suggestion": "Keep claimIds to the claims the writer will cite for this decision. When a card is already over the claim limit, raise the split in `reason` rather than only in unknowns."
+    },
+    {
+      "severity": "minor",
+      "itemIds": [
+        "working-oracle-or-dual-boiler-upgrade-to-jet-or-new-oracle-worth-it",
+        "oracle-jet-single-basket-guidance-and-tamp"
+      ],
+      "problem": "The staging URL is still on the Oracle Jet card. Both rewrites kept sage-uk-bes985 at prod-next.sageappliances.com, even though an earlier run had confirmed the canonical www.sageappliances.com/en-gb/product/BES985 page. This is the open 12-07 finding, still not acted on.",
+      "evidence": "breville-oracle-jet.md sources: {\"id\": \"sage-uk-bes985\", \"url\": \"https://prod-next.sageappliances.com/en-gb/product/bes985\"} in both the 12-08 and 12-09 cardChanges.",
+      "suggestion": "When rewriting a card anyway, replace a staging, hosting or redirect URL with the canonical URL once that page has been confirmed, and update accessedAt. Leave claim wording unchanged."
+    },
+    {
+      "severity": "minor",
+      "itemIds": [
+        "smart-grinder-pro-dosing-funnel-fit",
+        "breville-sage-warranty-repair-same-fault-accept-or-push-refund"
+      ],
+      "problem": "Competitor slots go to pages that aren't editorial answers: a Best Buy Q&A thread, Breville's own funnel product page and Breville's own warranty page. Their critiques ('silent on the Smart Grinder Pro') are accurate, but these pages show nothing about how other publishers answer the reader, and the Q&A is owner and support evidence. The prior critic asked for the same change. The agent did correctly say that no US editorial page was found.",
+      "evidence": "The funnel item's competitors are bestbuy.com/site/questions/..., seattlecoffeegear.com/breville-dosing-funnel-54mm and breville.com/en-us/product/bea201neu0zna1. The warranty item's competitors[2] is breville.com/en-us/support/warranty.",
+      "suggestion": "Competitors are editorial or retailer pages that answer the question. Treat manufacturer pages and Q&A threads as evidence, not competitors. If fewer than three competitors remain, list fewer and say so."
+    },
+    {
+      "severity": "minor",
+      "itemIds": [
+        "breville-sage-warranty-repair-same-fault-accept-or-push-refund"
+      ],
+      "problem": "The schema has no source type for statute or government guidance, so legislation.gov.uk, ftc.gov and Which? are typed `merchant`. The agent handled this correctly: it used the lowest tier, didn't promote, and explained in notes and unknowns. But a published guide may then present the law as 'retailer' evidence. This is an engine and schema gap, not a prompt problem.",
+      "evidence": "sources uk-cra-2015-s24 and ftc-warranty-guide have type 'merchant'. Note: 'recorded as merchant only because the schema has no type for government guidance'.",
+      "suggestion": "No change to agent behaviour. Route this to a human: add a source type such as `official` for statute, regulators and consumer bodies."
+    }
+  ],
+  "addressedBy": null,
+  "summary": "A solid batch: manual claims are read in both the US and GB books with page locators, gaps go to explicit unknown claims with 'don't say X' notes, and all five runs returned. None of the earlier JSON parse failures came back. Three of my four spot-checks match the outputs exactly (Tom's Coffee Corner Jet review, Coffee Kev's range review, Breville's grinder-blockage article). The fourth found a misattribution: Coffee Blog's 4:32 two-milk-drink timing is for the Oracle Jet, but the agent carded it on the Oracle Dual Boiler. That matters because workflow speed is the whole point of the upgrade comparison. The main fix is to check which product a figure belongs to when one review covers several models, and to stop scattering brand-wide policy claims across product cards.",
+  "keep": [
+    "Reading the same section in the US and GB manuals and noting edition differences, e.g. the 'Assumed Basket' table only in UK/EU H26/F26, the UK Touch F23 pointing to ordinary rather than advanced burr cleaning, and the container-lid note only in the US Smart Grinder Pro manual.",
+    "Unknown and disputed claims that tell the writer what not to say ('Don't claim the new grinder is better or the same', 'Tell readers Breville doesn't support it', 'use the manual figure' for 30–60 min vs 5 min).",
+    "Keep-what-you-have paths drawn from manufacturer text: the START button instead of the funnel, pause-to-settle, 'overfill is normal', switching off Barista Guidance, and the default verdict of keeping the working Oracle.",
+    "Recording the same URL twice with different types when a page has both retailer copy and owner reviews (scg-funnel-listing vs scg-funnel-reviews).",
+    "Owner reports quoted exactly, with name, date and market, and scoped carefully (El L.'s unnamed grinder, Pamela H.'s 58 mm cradle 'Don't assume it is a typo').",
+    "Competitor critiques that name concrete errors, checked against manuals (Seattle Coffee Gear says the 1 Cup basket comes installed; howtofixit says to use a damp cloth).",
+    "Searches now avoid reddit and include CoffeeGeek, and blocked or 429 sites were not fetched repeatedly in this batch.",
+    "Hypotheses that rest on unread sources stay in unknowns (Best Buy snippet, MSE 403, the prize-machine CRA gap)."
+  ],
+  "promptChanges": [
+    "In Research rules: \"When one source covers several models, give each figure its own claim scoped to the model named in the paragraph it comes from, and put that model name in the locator. Never combine figures from different sections into one claim.\"",
+    "In Research rules: \"Check who wrote each page. Pages by the same author on different sites count as one source: cite them together as one reviewer, and use only one of them as a competitor.\"",
+    "In Card changes: \"Claims that apply to a whole brand or market (warranty terms, guarantees, consumer law) belong on one shared card, not on a product card or copied onto several. If no suitable card exists, return needs_human and ask for one instead of using an unrelated product's card.\"",
+    "In Research note → claimIds: \"List only claims the writer will cite for this decision. Leave out superseded claims and general specs that don't bear on the question.\"",
+    "In Research note → competitors: \"Manufacturer pages and retailer Q&A threads are evidence, not competitors.\"",
+    "[niche] Add to the coffee guidance: \"coffeekev.com and coffeeblog.co.uk are by the same reviewer (Kev). Treat them as one voice. Coffee Blog's Oracle review mixes Jet and Dual Boiler figures, so check which model each number is for.\"",
+    "[niche] Add: \"The Sage UK Oracle Jet page is www.sageappliances.com/en-gb/product/BES985. Replace prod-next.sageappliances.com on any card you rewrite.\""
+  ]
+}
