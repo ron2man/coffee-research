@@ -1,0 +1,79 @@
+{
+  "slug": "builtin-grinder-stopped-clear-it-or-call-support",
+  "itemId": "breville-sage-builtin-grinder-jammed-or-stopped",
+  "claims": [
+    {
+      "statement": "On the Express, flashing FILTER SIZE lights mean the bean hopper is not attached correctly: remove the hopper, check for debris and re-lock it.",
+      "claimIds": [
+        "barista-express/grinder-loud-noise-and-hopper-leds"
+      ]
+    },
+    {
+      "statement": "Both machines' troubleshooting tables give 'No ground coffee coming from grinder' three causes: no coffee beans in the hopper, a blocked grinder chamber or chute, and water or moisture in the grinder chamber and chute; the burrs must be thoroughly dry before re-assembly, and a hair dryer can be used to blow air into the grinder chamber.",
+      "claimIds": [
+        "barista-express/grinder-no-ground-coffee-rows",
+        "breville-barista-touch/troubleshooting-no-ground-coffee"
+      ]
+    },
+    {
+      "statement": "One edition of the Express manual says the machine is designed only for whole roasted beans and warns that unroasted green or under-roasted beans can damage or break burr grinders.",
+      "claimIds": [
+        "barista-express/no-green-or-under-roasted-beans"
+      ]
+    },
+    {
+      "statement": "For 'Grinder is making a loud noise', both machines' tables give one cause, a blockage or foreign object in the grinder: remove the hopper, check for debris or blockage and clean and clear the grinder chamber and chute.",
+      "claimIds": [
+        "barista-express/grinder-loud-noise-and-hopper-leds",
+        "breville-barista-touch/troubleshooting-loud-noise"
+      ]
+    },
+    {
+      "statement": "The manufacturer's grinder-blockage support article names no model; its steps are to unplug, remove the hopper and beans, check for moisture, remove the upper burr and brush both burrs, clear the grind outlet, dry everything and test with fresh dry beans; it mentions a 5-minute rest for 'some models', ends with 'try the advanced grinder cleaning' without describing it, and does not mention repair, warranty or support.",
+      "claimIds": [
+        "barista-express/support-article-grinder-blockage",
+        "breville-barista-touch/support-article-grinder-blockage"
+      ]
+    },
+    {
+      "statement": "For 'Machine is on but ceases to operate', the manuals for both machines say the safety thermal cut-out may have activated because the pump or grinder overheated: press POWER, unplug, let the machine cool for about 30–60 minutes, and call support if the problem persists.",
+      "claimIds": [
+        "barista-express/troubleshooting-only-thermal-cutout-to-support",
+        "barista-express/thermal-cutout-gb",
+        "breville-barista-touch/thermal-cutout-then-support"
+      ]
+    },
+    {
+      "statement": "In one edition of the Barista Express manual, the thermal cut-out row is the only troubleshooting row that tells the owner to call support.",
+      "claimIds": [
+        "barista-express/troubleshooting-only-thermal-cutout-to-support"
+      ]
+    },
+    {
+      "statement": "The Express advanced cleaning for the conical burr grinder, in both editions read, is only required if there is a blockage between the burrs and the grinder outlet; it uses a 10 mm socket and long-nose pliers, removes the lower burr, grind fan and washers, clears the exit chute with the brush or a pipe cleaner, refits the felt washer, metal washer and grind fan in that order, then the lower burr with drive pin and cavity aligned, and ends at GRIND SIZE 5; the burrs are extremely sharp.",
+      "claimIds": [
+        "barista-express/advanced-grinder-cleaning-parts"
+      ]
+    },
+    {
+      "statement": "The edition of the Barista Touch manual that has the advanced cleaning describes the same procedure and parts (felt washer, metal washer, grind fan in that order) and sets the grinder back to 15 afterwards.",
+      "claimIds": [
+        "breville-barista-touch/advanced-cleaning-felt-washer",
+        "breville-barista-touch/grinder-30-settings"
+      ]
+    },
+    {
+      "statement": "One Barista Touch owner reported the grinder jammed twice on different beans, then stopped completely; cleaning helped only temporarily; on a video call the manufacturer said a felt washer was missing from the grinder and proposed mailing the part. The outcome after that is not recorded.",
+      "claimIds": [
+        "breville-barista-touch/owner-bbb-jammed-twice-felt-washer"
+      ]
+    },
+    {
+      "statement": "The manufacturer's warranty page for one market says the manufacturer decides whether to repair, replace or reimburse, and excludes repairs by unauthorized parties and misuse contrary to the instruction manual.",
+      "claimIds": [
+        "barista-express/us-warranty-claim-process",
+        "breville-barista-touch/us-warranty-claim-process"
+      ]
+    }
+  ]
+}
