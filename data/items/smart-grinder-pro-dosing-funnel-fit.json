@@ -3,14 +3,15 @@
   "id": "smart-grinder-pro-dosing-funnel-fit",
   "type": "new-post",
   "niche": "coffee",
-  "status": "idea_approved",
+  "status": "researched",
   "attempts": 0,
   "revisions": 0,
   "createdAt": "2026-12-12T03:08:39.221Z",
-  "updatedAt": "2026-12-12T04:06:08.033Z",
+  "updatedAt": "2026-12-12T05:11:31.221Z",
   "artifacts": {
     "idea": "data/ideas/smart-grinder-pro-dosing-funnel-fit.json",
-    "idea-judge": "data/idea-scores/smart-grinder-pro-dosing-funnel-fit.json"
+    "idea-judge": "data/idea-scores/smart-grinder-pro-dosing-funnel-fit.json",
+    "research": "data/research/smart-grinder-pro-dosing-funnel-fit.json"
   },
   "history": [
     {
@@ -26,6 +27,13 @@
       "to": "idea_approved",
       "by": "idea-judge",
       "reason": "Clears the bar at 21/30 and is in the Smart Grinder Pro focus cluster: two independent recent asks (Best Buy US Q&A, YouTube 2026-12-11), and the top results disagree without resolving it. Research must keep the facts straight: Breville support says the funnel is not compatible with standalone grinders, Seattle Coffee Gear reviews conflict on cradle detection, and the detection complaint on Best Buy is about a Barista Touch Impress, not this grinder."
+    },
+    {
+      "at": "2026-12-12T05:11:31.221Z",
+      "from": "idea_approved",
+      "to": "researched",
+      "by": "research",
+      "reason": "The decision can be answered from supported claims. Breville's manuals say a 54 mm Breville or Sage dosing funnel fits only 54 mm portafilters. Breville's product pages list it for the grind cradles of the Barista machines. Breville Consumer Support, answering on Best Buy US, says it is not compatible with standalone grinders. The Smart Grinder Pro manuals (US and UK) say the grinder can be started from the START button as well as the portafilter switch. They also describe pausing the grind to settle the coffee, say a portafilter that looks overfilled is normal, and describe removing the cradle to grind into the grinds container. Owner reports on whether the funnel physically sits in the Smart Grinder Pro cradle are split. Those are recorded as separate supported owner claims plus one disputed summary claim, so the writer can give a decision rule without claiming it fits."
     }
   ]
 }

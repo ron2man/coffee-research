@@ -1,6 +1,6 @@
 # Breville / Sage Smart Grinder Pro
 
-First researched for the standalone-grinder guide for Barista Express and Pro owners. Updated 2026-11-28 for the 'too coarse at the finest setting' troubleshooter. The espresso range, baskets, upper-burr procedure and cleaning come from Breville's manuals. The number of upper-burr positions and the factory default come from a review, an editorial guide and an owner report. The default is disputed.
+First researched for the standalone-grinder guide for Barista Express and Pro owners. Updated 2026-11-28 for the 'too coarse at the finest setting' troubleshooter. Updated 2026-12-12 for the dosing-funnel fit question: the START button and the portafilter switch, pausing to settle, grinding into the container. The espresso range, baskets, upper-burr procedure and cleaning come from Breville's manuals. The number of upper-burr positions and the factory default come from a review, an editorial guide and an owner report. The default is disputed.
 
 ```json
 {
@@ -8,7 +8,7 @@ First researched for the standalone-grinder guide for Barista Express and Pro ow
   "id": "breville-smart-grinder-pro",
   "name": "Smart Grinder Pro",
   "category": "grinders",
-  "updatedAt": "2026-11-28",
+  "updatedAt": "2026-12-12",
   "variants": [
     {"id": "bcg820-us", "sku": "BCG820BSSXL", "markets": ["US"], "name": "Breville Smart Grinder Pro", "brand": "Breville"},
     {"id": "bcg820-gb", "sku": "BCG820BSSUK", "markets": ["GB"], "name": "Sage Smart Grinder Pro", "brand": "Sage"}
@@ -20,8 +20,8 @@ First researched for the standalone-grinder guide for Barista Express and Pro ow
     {"id": "scg-express-vs-sgp", "url": "https://www.seattlecoffeegear.com/blogs/scg-blog/crew-comparison-breville-barista-express-vs-smart-grinder-pro", "type": "merchant", "accessedAt": "2026-11-24"},
     {"id": "ozbargain-899121", "url": "https://www.ozbargain.com.au/node/899121", "type": "owner-report", "accessedAt": "2026-11-24"},
     {"id": "breville-us-bes878", "url": "https://www.breville.com/en-us/product/bes878", "type": "manufacturer", "accessedAt": "2026-11-24"},
-    {"id": "breville-na-manual-l26", "url": "https://assets.breville.com/BCG820/BCG820_USCM_IB_L26_LR.pdf", "type": "manufacturer", "accessedAt": "2026-11-28"},
-    {"id": "sage-uk-manual-b22", "url": "https://assets.sageappliances.com/BCG820/SCG820_UK_UG1_B22_LR.pdf", "type": "manufacturer", "accessedAt": "2026-11-28"},
+    {"id": "breville-na-manual-l26", "url": "https://assets.breville.com/BCG820/BCG820_USCM_IB_L26_LR.pdf", "type": "manufacturer", "accessedAt": "2026-12-12"},
+    {"id": "sage-uk-manual-b22", "url": "https://assets.sageappliances.com/BCG820/SCG820_UK_UG1_B22_LR.pdf", "type": "manufacturer", "accessedAt": "2026-12-12"},
     {"id": "breville-us-adjust-burrs-page", "url": "https://www.breville.com/en-us/my-products/producthub/bcg820/customizing-your-machine/how-to-adjust-the-conical-burrs", "type": "manufacturer", "accessedAt": "2026-11-28"},
     {"id": "breville-us-grinder-parts", "url": "https://www.breville.com/en-us/shop/coffee-grinders/parts/bcg820", "type": "manufacturer", "accessedAt": "2026-11-28"},
     {"id": "sage-uk-grinder-parts", "url": "https://www.sageappliances.com/en-gb/shop/coffee-grinders/parts", "type": "manufacturer", "accessedAt": "2026-11-28"},
@@ -241,6 +241,67 @@ First researched for the standalone-grinder guide for Barista Express and Pro ow
         {"sourceId": "sage-uk-grinder-parts", "locator": "Category page; no SCG820 parts or SKUs shown"}
       ],
       "note": "PartSelect (US) returned 403. Retailer naming for SP0008611 conflicts ('inner' vs 'outer' burr). A separate lower burr part was not confirmed."
+    },
+    {
+      "id": "start-button-or-portafilter-switch",
+      "statement": "The grinder can be started either by pressing and releasing the START|PAUSE|CANCEL button or by pushing the portafilter handle once against the portafilter activation switch. Manual grinding works the same way with press-and-hold on either one. The switch is not the only way to start a grind.",
+      "status": "supported",
+      "verifiedAt": "2026-12-12",
+      "evidence": [
+        {"sourceId": "breville-na-manual-l26", "locator": "p. 7, Components K 'Portafilter Activation Switch: Activates or cancels grinder with a press of the portafilter'; p. 11, Automatic Grinding: 'Press and release either the START|PAUSE|CANCEL button or push the handle of your portafilter once'; p. 12, Manual Grinding"},
+        {"sourceId": "sage-uk-manual-b22", "locator": "p. 5, Components K 'Portafilter Activation Switch'; p. 8, Automatic Grinding, same 'either ... or' text; p. 9, Manual Grinding"}
+      ]
+    },
+    {
+      "id": "pause-to-settle",
+      "statement": "Pressing START|PAUSE|CANCEL during grinding pauses it for 10 seconds, which Breville says lets you 'collapse or settle the coffee in the portafilter'. Pressing again within that time grinds the rest of the dose.",
+      "status": "supported",
+      "verifiedAt": "2026-12-12",
+      "evidence": [
+        {"sourceId": "breville-na-manual-l26", "locator": "p. 12, Pause Function"},
+        {"sourceId": "sage-uk-manual-b22", "locator": "p. 8, Pause Function"}
+      ]
+    },
+    {
+      "id": "overfill-is-normal",
+      "statement": "Breville says it is normal for the correct amount of coffee to appear overfilled in the portafilter, because untamped coffee is about three times the volume of tamped coffee.",
+      "status": "supported",
+      "verifiedAt": "2026-12-12",
+      "evidence": [
+        {"sourceId": "breville-na-manual-l26", "locator": "p. 11, Automatic Grinding note; p. 17, Troubleshooting 'Portafilter overfills'"},
+        {"sourceId": "sage-uk-manual-b22", "locator": "p. 12, Troubleshooting 'Portafilter overfills'"}
+      ]
+    },
+    {
+      "id": "grind-into-container",
+      "statement": "To grind into the grinds container or a coffee filter, Breville says to slide the cradle out from under the grind outlet, then slide the grinds container (cap open) or filter directly under the outlet.",
+      "status": "supported",
+      "verifiedAt": "2026-12-12",
+      "evidence": [
+        {"sourceId": "breville-na-manual-l26", "locator": "p. 10, 'Grinding into a grinds container or coffee filter': 'Remove cradle by sliding out from under the grind outlet'; 'Slide in grinds container with cap open'"},
+        {"sourceId": "sage-uk-manual-b22", "locator": "p. 7, 'Grinding into grinds container or coffee filter', steps 1–2"}
+      ]
+    },
+    {
+      "id": "container-lid-us",
+      "variantId": "bcg820-us",
+      "statement": "Breville's North American manual says you can grind into the grinds container without the lid, but recommends keeping the lid on to prevent coffee grinds from escaping.",
+      "status": "supported",
+      "verifiedAt": "2026-12-12",
+      "evidence": [
+        {"sourceId": "breville-na-manual-l26", "locator": "p. 11: 'You can grind into grinds container without the lid. However, we recommend keeping the lid on to prevent coffee grinds from escaping.'"}
+      ],
+      "note": "Not found in the UK B22 quick-start (pp. 6–9 checked)."
+    },
+    {
+      "id": "cradle-max-two-shots",
+      "statement": "With a portafilter cradle inserted, the maximum number of shots the grinder will dose is 2.",
+      "status": "supported",
+      "verifiedAt": "2026-12-12",
+      "evidence": [
+        {"sourceId": "breville-na-manual-l26", "locator": "p. 9, Note: 'Maximum number of shots with the cradle inserted is 2.'"},
+        {"sourceId": "sage-uk-manual-b22", "locator": "p. 6, Note: 'Maximum number of shots with the cradle inserted is 2.'"}
+      ]
     }
   ]
 }
