@@ -1,0 +1,28 @@
+{
+  "scores": {
+    "demandEvidence": {
+      "score": 4,
+      "reason": "I count 2 verified recent signals on 2 independent sites. The first is a Best Buy Q&A (https://www.bestbuy.com/site/questions/breville-the-dosing-funnel-clear/6594656, about 2025-12, US, opened), where Tina asks if the funnel works on the Smart Grinder Pro and Breville support answers no. The second is a YouTube comment on gXykS2todPs (2026-12-11, collected, market unknown) from a new owner asking if any dosing funnel fits; the card correctly flags the Odeques detection report as a different product."
+    },
+    "competitorGap": {
+      "score": 4,
+      "reason": "The top results are retailer pages that contradict each other: Breville's own Dosing Funnel page (opened) lists only Barista models and never mentions the Smart Grinder Pro, the Best Buy support answer says not compatible without saying why or what to use instead, and the Seattle Coffee Gear listing (from the search snippet, since the page returned 429) claims it activates the Smart Grinder Pro while one reviewer says the grinder won't detect the portafilter."
+    },
+    "valueAddWithoutExperience": {
+      "score": 3,
+      "reason": "A rule by portafilter size and cradle, plus a dosing-cup fallback, can beat the conflicting snippets, but whether the activation switch triggers with a funnel fitted rests on owner reports that disagree, and we can't settle it by testing."
+    },
+    "evidenceFeasibility": {
+      "score": 3,
+      "reason": "I opened Breville's Dosing Funnel product page (breville.com/en-ca/product/bea201neu0zna1), which confirms the 54 mm fit and the Barista-only compatibility list. The cradle-switch question depends on conflicting retailer reviews that I couldn't read (Seattle Coffee Gear returned 429), and I didn't open the grinder manual's cradle section, so the score is capped at 3."
+    },
+    "commercialFit": {
+      "score": 3,
+      "reason": "It is a small but honest choice between Breville's funnel, a third-party 54 or 58 mm funnel, and a dosing cup or grinding into the container you already have, and the keep-what-you-have path is real."
+    },
+    "overlap": {
+      "score": 4,
+      "reason": "It doesn't duplicate any post: the published smart-grinder-pro-too-coarse-at-finest-setting covers grind range, and best-grinder-for-bambino is archived. smart-grinder-pro-starting-setting-by-machine-and-basket is not in the input, and it covers dial-in rather than funnel fit."
+    }
+  }
+}

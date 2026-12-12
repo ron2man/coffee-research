@@ -3,13 +3,14 @@
   "id": "smart-grinder-pro-dosing-funnel-fit",
   "type": "new-post",
   "niche": "coffee",
-  "status": "idea",
+  "status": "idea_approved",
   "attempts": 0,
   "revisions": 0,
   "createdAt": "2026-12-12T03:08:39.221Z",
-  "updatedAt": "2026-12-12T03:08:39.221Z",
+  "updatedAt": "2026-12-12T04:06:08.033Z",
   "artifacts": {
-    "idea": "data/ideas/smart-grinder-pro-dosing-funnel-fit.json"
+    "idea": "data/ideas/smart-grinder-pro-dosing-funnel-fit.json",
+    "idea-judge": "data/idea-scores/smart-grinder-pro-dosing-funnel-fit.json"
   },
   "history": [
     {
@@ -18,6 +19,13 @@
       "to": "idea",
       "by": "idea",
       "reason": "generated"
+    },
+    {
+      "at": "2026-12-12T04:06:08.033Z",
+      "from": "idea",
+      "to": "idea_approved",
+      "by": "idea-judge",
+      "reason": "Clears the bar at 21/30 and is in the Smart Grinder Pro focus cluster: two independent recent asks (Best Buy US Q&A, YouTube 2026-12-11), and the top results disagree without resolving it. Research must keep the facts straight: Breville support says the funnel is not compatible with standalone grinders, Seattle Coffee Gear reviews conflict on cradle detection, and the detection complaint on Best Buy is about a Barista Touch Impress, not this grinder."
     }
   ]
 }
