@@ -4,7 +4,8 @@
   "note": "Direction from Ron (2026-12-13): upgrade journeys, starting with people coming from capsules. Leads the operator opened on 2026-12-13, not proof: Singletrack 'Expresso Machine' (https://singletrackworld.com/forum/off-topic/expresso-machine/, opening post 2026-08-14, UK: their Nespresso died, they want the cheapest espresso machine that is any good, ask about the Gaggia Classic, want 'a coffee' not a hobby and won't buy a grinder) and MoneySavingExpert 6617643 (https://forums.moneysavingexpert.com/discussion/6617643/bean-to-cup-coffee-machine, 2025-07-12, UK: Nespresso leaking after 4 years, wants to stop using pods, bean-to-cup under £200 or a separate grinder and machine). Mumsnet 5433494 (2025-10-26, a 20-year Nespresso user who bought a bean-to-cup and was then confused by it) is already on the rejected card uk-nespresso-to-beans-bean-to-cup-or-espresso-machine, so it is support only. That card lost because UK retailer and coffeeblog guides already sort pods vs bean-to-cup vs manual in general: make the card one specific reader and decision (what they drink, milk or not, budget, effort, grinder or no grinder) with a keep-the-pod-machine path, not a roundup. Same evidence bar as any card.",
   "by": "root",
   "at": "2026-12-13T09:17:57.811Z",
-  "status": "open",
+  "status": "closed",
   "considered": 0,
-  "itemIds": []
+  "itemIds": [],
+  "closedReason": "Covered by pod-to-espresso-without-grinder-pre-ground, approved 2026-12-13 09:06 UTC (pre-ground, ESE pods, bean-to-cup, add a grinder, or keep the pods), which already uses the Singletrack 2026-08-14 lead. MoneySavingExpert 6617643 (2025-07-12, Nespresso leaking, bean-to-cup under £200 or a separate grinder and machine) is a useful extra source for that item's research, not a second card."
 }
