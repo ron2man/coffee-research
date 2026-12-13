@@ -3,11 +3,11 @@
   "id": "smart-grinder-pro-dosing-funnel-fit",
   "type": "new-post",
   "niche": "coffee",
-  "status": "passed",
+  "status": "published",
   "attempts": 0,
   "revisions": 0,
   "createdAt": "2026-12-12T03:08:39.221Z",
-  "updatedAt": "2026-12-12T10:05:49.326Z",
+  "updatedAt": "2026-12-13T11:05:27.749Z",
   "artifacts": {
     "idea": "data/ideas/smart-grinder-pro-dosing-funnel-fit.json",
     "idea-judge": "data/idea-scores/smart-grinder-pro-dosing-funnel-fit.json",
@@ -60,6 +60,13 @@
       "to": "passed",
       "by": "post-judge",
       "reason": "Searched \"dosing funnel for breville smart grinder pro\". Opened three competitor pages this run: the Best Buy US Q&A, Breville US's funnel page and Breville AU's funnel page. Four other results could not be read: three Seattle Coffee Gear URLs and wholelattelove.com returned 429, and bestbuy.ca and binglee returned 403. None of the pages I opened tells a Smart Grinder Pro owner what to do. Best Buy's support answer stops at \"not compatible with the stand-alone grinders\", and both Breville pages list only Barista machines without saying whether \"not listed\" means \"won't fit\". The draft answers in its first paragraph (\"Don't buy a funnel yet\"). It gives a test the reader can run on their next two doses, a keep-what-you-have path (grind into the container) and the START-button workaround. It ends with the smallest purchase, bought where returns are easy. Links: 0 inline links and 2 guide links, both to published guides, so within budget. The tool smart-grinder-pro-funnel-picker exists. There are no temperatures. With each market's names filled in, the title reads fine. The only offer is the funnel, which is the brief's alternative; the grinder the reader owns is not offered. No automated blocking items. Claims match the cards. The disputed and unknown fit is labelled as unknown, and nothing says it fits."
+    },
+    {
+      "at": "2026-12-13T11:05:27.749Z",
+      "from": "passed",
+      "to": "published",
+      "by": "scheduler",
+      "reason": "content/published/smart-grinder-pro-dosing-funnel-fit.md is on main"
     }
   ]
 }

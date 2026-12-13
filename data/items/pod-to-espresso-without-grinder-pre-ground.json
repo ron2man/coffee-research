@@ -3,15 +3,16 @@
   "id": "pod-to-espresso-without-grinder-pre-ground",
   "type": "new-post",
   "niche": "coffee",
-  "status": "researched",
+  "status": "briefed",
   "attempts": 0,
   "revisions": 0,
   "createdAt": "2026-12-13T08:10:05.131Z",
-  "updatedAt": "2026-12-13T10:09:19.139Z",
+  "updatedAt": "2026-12-13T11:08:59.909Z",
   "artifacts": {
     "idea": "data/ideas/pod-to-espresso-without-grinder-pre-ground.json",
     "idea-judge": "data/idea-scores/pod-to-espresso-without-grinder-pre-ground.json",
-    "research": "data/research/pod-to-espresso-without-grinder-pre-ground.json"
+    "research": "data/research/pod-to-espresso-without-grinder-pre-ground.json",
+    "angle": "data/briefs/pod-to-espresso-without-grinder-pre-ground.json"
   },
   "history": [
     {
@@ -34,6 +35,13 @@
       "to": "researched",
       "by": "research",
       "reason": "The core decision (a no-grinder espresso setup run on pre-ground coffee) can be answered from manufacturer evidence. Breville/Sage tell owners to use dual-wall baskets with pre-ground coffee because they regulate pressure whatever the grind, dose, tamp or freshness. They say to use pre-ground within a week of grinding, and to use single-wall baskets with fresh beans. On the ESE side, De'Longhi documents ESE pod brewing on the Dedica EC685M, the reader's typical current machine. Gaps are listed in unknowns: the Bambino and Bambino Plus booklets never mention ESE pods, Gaggia's pod basket fit was not confirmed, and we have no bean-to-cup evidence."
+    },
+    {
+      "at": "2026-12-13T11:08:59.909Z",
+      "from": "researched",
+      "to": "briefed",
+      "by": "angle",
+      "reason": "There is a distinct, honest contribution here. Breville/Sage's own booklets back a specific no-grinder routine: swap to the dual-wall basket, which the maker says 'regulates the pressure' regardless of grind, dose, tamp or freshness, and use pre-ground coffee within a week. De'Longhi documents both ground coffee and ESE pods on the Dedica, so a Dedica owner can test the plan before buying anything. None of the pages I opened (CHOICE, Stark Insider, the Singletrack thread) puts pre-ground, ESE, bean-to-cup and keep-your-pods side by side for someone who has ruled out a grinder. None mentions that the single-wall basket comes fitted on the Bambino machines either. The bean-to-cup and milk-only branches rest on editorial judgement only: we have no cards for them, so they carry no product claims."
     }
   ]
 }

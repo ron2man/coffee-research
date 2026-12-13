@@ -1,0 +1,91 @@
+{
+  "thesis": "If you won't buy a grinder, an espresso machine is only worth it if you'll run it on its dual-wall (pressurised) basket with pre-ground coffee you finish within a week, so test that routine on what you already own before buying anything.",
+  "reader": "Someone leaving a capsule machine or an ageing entry espresso machine (typically a De'Longhi Dedica) who wants better morning espresso or milk drinks but has firmly ruled out a grinder because mornings are busy and dialling in sounds complicated.",
+  "readerDecision": "Whether to keep what they have, buy an entry espresso machine and run it on pre-ground coffee in dual-wall baskets (with ESE pods only where the maker documents them), go to bean-to-cup instead, or accept a grinder after all.",
+  "whatCompetitorsMiss": [
+    "Only Stark Insider mentions pressurised baskets, and only in passing as 'meant for pre-ground'. None of the three pages says that Breville/Sage, the makers of the machines these readers are being steered to, tell pre-ground users to use the dual-wall basket, or that the single-wall basket comes fitted in the portafilter, so the owner has to swap it first.",
+    "None gives a manufacturer freshness window for pre-ground coffee. CHOICE says only that it 'goes stale quickly', and a Singletrack reply claims it dries out in a day or two. The Bambino booklets say to use it within a week of grinding, which turns into a concrete buying habit: small bags, often.",
+    "None offers a test on the machine the reader already owns before they buy. A Dedica owner can try pre-ground coffee, and ESE pods, which De'Longhi documents for the EC685M, for a week first.",
+    "None puts 'keep your current machine' alongside pre-ground espresso, ESE pods and bean-to-cup as a real outcome for someone who has ruled out a grinder. The Singletrack replies push grinders and bean-to-cup, and CHOICE argues for upgrading to a manual machine.",
+    "None warns that ESE pods are not documented on the Bambino machines that forum replies suggest for pods. Stark Insider's ESE test is on a Gaggia, and the other two pages don't cover ESE use in a portafilter at all."
+  ],
+  "ourContribution": "decision-rule",
+  "contributionDetail": "A five-branch decision rule. The reader enters through the picker (no-grinder-espresso-picker), which asks: (1) what do you use now: a Dedica or another machine whose maker documents ground coffee/ESE pods, a capsule machine, or nothing? (2) what actually bugs you: the taste of the espresso, the milk drinks, cost/waste, or morning time? (3) will you buy a small bag of coffee every week or so? (4) will you put coffee into a basket and press it every morning, or do you want one button?\n\nBranch A, Keep yours and test first (dont-buy). If you own a Dedica, run a week on a small bag of fresh pre-ground coffee, and try ESE pods if you like. De'Longhi's UK support page documents both on the EC685M (delonghi-dedica/gb-ground-and-ese-supported). If the drink is what you wanted, stop there. Editorial judgement: if the complaint is mainly milk drinks from a capsule machine, an espresso machine may not be the fix. Say this as a judgement with no product claims.\n\nBranch B, Entry machine plus pre-ground coffee (the main path). Buy an entry machine whose maker tells pre-ground users to use the dual-wall basket. The Bambino and Bambino Plus booklets do this, saying it 'regulates the pressure' regardless of grind, dose, tamp or freshness (sage-bambino/us-basket-use, sage-bambino/gb-basket-use, bambino-plus/us-dose-tamp-basket-use, bambino-plus/gb-basket-use). Step one on day one: swap out the single-wall basket that ships fitted (sage-bambino/us-single-wall-installed, bambino-plus/single-wall-installed). The routine: use pre-ground within a week of grinding (sage-bambino/us-preground-within-a-week, sage-bambino/gb-preground-within-a-week), so buy small bags often. In the UK booklet, no crema with pre-ground coffee in a single-wall basket is a named fault (bambino-plus/gb-no-crema-single-wall-preground).\n\nBranch C, ESE pods. Only on a machine whose maker documents them, such as the Dedica (GB page). The Bambino booklets don't mention ESE pods (unknown claim sage-bambino/ese-pods-not-documented), so don't buy a Bambino planning to use pods.\n\nBranch D, Bean-to-cup (editorial judgement, no product claims). If the answer to Q4 is 'one button' and you want beans without managing freshness or baskets, this is the route. We have no product evidence, so it gets a single honest paragraph.\n\nBranch E, Add a grinder later (editorial judgement). The signs are: the drink tastes noticeably flat by the end of a bag, or you want to use the single-wall basket. CoffeeGeek's Bambino Plus review tells grinder owners to put the dual-wall baskets 'in a drawer' and says 'the better the grinder, the better the espresso' (bambino-plus/pro-review-basket-dose-and-grinder). Link {{guide:bambino-leave-pressurized-basket-for-your-grinder}} for that step rather than repeating it.",
+  "mustInclude": [
+    "Recommendation in the first paragraph: a no-grinder espresso setup works if you run the dual-wall basket and finish pre-ground coffee within a week. Test it on what you own first.",
+    "The test on what you own: Dedica owners run one week on a small bag of fresh pre-ground coffee (and ESE pods if they like) before buying anything. Capsule owners first name what bugs them (taste, milk, cost/waste, time).",
+    "Day-one step for Bambino/Bambino Plus buyers: the 2-cup single-wall basket comes fitted in the portafilter, so swap in the dual-wall basket before the first pre-ground shot.",
+    "Breville/Sage's wording that dual-wall baskets 'regulate the pressure' regardless of grind, dose, tamp or freshness, attributed to the manufacturer's booklet.",
+    "'Use pre-ground within a week of grinding' from the Bambino booklets (US and UK), as the reason to buy small bags often. Scope it to the Bambino booklets.",
+    "Per-market note: only the UK Bambino Plus booklet lists 'single-wall basket with pre-ground coffee' as a cause of no crema. The US table leaves that row out, and the basket advice is the same in both.",
+    "ESE caveat: the Bambino booklets don't mention ESE pods, so don't plan pods on a Bambino. De'Longhi's UK page documents ESE pods for the Dedica EC685M. The card has only a GB Dedica variant, so describe the Dedica in plain words wherever {{product:delonghi-dedica}} would not resolve for US readers.",
+    "Bean-to-cup and 'it's really the milk' paths written as plain decision rules marked as our judgement, with no product names or claims.",
+    "A 'When I'd choose differently' section covering bean-to-cup for one-button mornings and a grinder once the signs appear.",
+    "Ending: if the week-long test on your current machine is good enough, keep it. If not, the smallest sensible purchase is an entry machine with dual-wall baskets run on pre-ground coffee, not a machine plus grinder bundle.",
+    "Link {{guide:bambino-leave-pressurized-basket-for-your-grinder}} for the later 'added a grinder' step.",
+    "Explain in one line that it's the dual-wall basket, not the machine, that makes pre-ground coffee workable."
+  ],
+  "leaveOut": [
+    "Prices, cost-per-cup and pod cost per kg (vary by market and aren't on our cards).",
+    "Any claim about how much worse pre-ground or ESE espresso tastes than fresh-ground. No source quantifies it, and Stark Insider's two-person blind test is an anecdote, not evidence.",
+    "ESE pod fit or brewing in Bambino or Bambino Plus baskets (undocumented).",
+    "Gaggia Classic Pro/Evo Pro pod or Perfect Crema baskets (not confirmed by a manufacturer page).",
+    "Dedica filter names, which filter takes pods, and the 'one pod at a time' rule (unconfirmed; snippet-level only).",
+    "Any bean-to-cup model names, features or claims (no cards).",
+    "Milk frother product recommendations (no evidence).",
+    "Forum claims that pre-ground 'dries out in a day or two'.",
+    "Spec tables, espresso history, generic dialling-in tips, grinder recommendations or grinder model names.",
+    "Any 'we tested' or hands-on wording."
+  ],
+  "assets": [
+    "no-grinder-espresso-picker"
+  ],
+  "offerTouchpoints": [
+    {
+      "productId": "delonghi-dedica",
+      "role": "dont-buy"
+    },
+    {
+      "productId": "sage-bambino",
+      "role": "primary"
+    },
+    {
+      "productId": "bambino-plus",
+      "role": "alternative"
+    }
+  ],
+  "claimIds": [
+    "sage-bambino/us-basket-use",
+    "sage-bambino/gb-basket-use",
+    "sage-bambino/us-single-wall-installed",
+    "sage-bambino/us-preground-within-a-week",
+    "sage-bambino/gb-preground-within-a-week",
+    "bambino-plus/us-dose-tamp-basket-use",
+    "bambino-plus/gb-basket-use",
+    "bambino-plus/single-wall-installed",
+    "bambino-plus/gb-no-crema-single-wall-preground",
+    "bambino-plus/pro-review-basket-dose-and-grinder",
+    "delonghi-dedica/gb-ground-and-ese-supported"
+  ],
+  "competitorsReviewed": [
+    {
+      "url": "https://choice.com.au/home-and-living/kitchen/coffee-machines/articles/should-i-upgrade-from-pod-to-manual-espresso-machine",
+      "summary": "CHOICE (Australia) argues for moving from pods to a manual machine. Its expert says a well-made shot from pre-ground coffee 'will still be delicious' but a grinder improves it, and it warns that automatic machines are pricey and bulky. It doesn't mention ESE pods, pressurised baskets, any freshness window for pre-ground coffee, or keeping the pod machine, so a reader who has ruled out a grinder gets no routine to follow."
+    },
+    {
+      "url": "https://www.starkinsider.com/2023/05/are-ese-espresso-pods-worth-it-test-illy-gaggia-classic-pro.html",
+      "summary": "Stark Insider brewed Illy ESE pods in the Gaggia Classic Pro's non-pressurised single basket and liked the result in an informal blind tasting. It says the pressurised basket let water run around the pod, that pressurised baskets are meant for pre-ground coffee, and that a pod makes about an ounce. It's useful only to owners of that machine. It doesn't help someone choosing between pre-ground, pods, bean-to-cup or keeping what they have, and it says nothing about Breville/Sage baskets."
+    },
+    {
+      "url": "https://singletrackworld.com/forum/off-topic/expresso-machine/",
+      "summary": "UK forum thread (14–15 Aug 2026). A Nespresso owner who refuses a grinder and plans to buy café-ground coffee weekly asks for the cheapest decent machine. Replies push grinders (several models), a Gaggia Classic, bean-to-cup machines and pour-over, and one reply claims pre-ground dries out in a day or two. Nobody mentions pressurised baskets or ESE pods, and the asker ends up leaning towards replacing the Nespresso with no clear setup. This is exactly the gap a no-grinder routine fills."
+    }
+  ],
+  "titleOptions": [
+    "Espresso machine but no grinder? How to make pre-ground work",
+    "Leaving pods without buying a grinder? Test this before you buy",
+    "No grinder? Run pre-ground in the dual-wall basket, or skip it"
+  ],
+  "slug": "pod-to-espresso-without-grinder-pre-ground",
+  "metaDescription": "Want better espresso than pods without a grinder? A week-long test on your current machine, then the dual-wall basket routine that makes pre-ground work."
+}
