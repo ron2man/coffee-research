@@ -3,17 +3,18 @@
   "id": "pod-to-espresso-without-grinder-pre-ground",
   "type": "new-post",
   "niche": "coffee",
-  "status": "briefed",
+  "status": "drafted",
   "attempts": 0,
   "revisions": 0,
   "createdAt": "2026-12-13T08:10:05.131Z",
-  "updatedAt": "2026-12-13T13:06:25.729Z",
+  "updatedAt": "2026-12-13T14:07:02.147Z",
   "artifacts": {
     "idea": "data/ideas/pod-to-espresso-without-grinder-pre-ground.json",
     "idea-judge": "data/idea-scores/pod-to-espresso-without-grinder-pre-ground.json",
     "research": "data/research/pod-to-espresso-without-grinder-pre-ground.json",
     "angle": "data/briefs/pod-to-espresso-without-grinder-pre-ground.json",
-    "toolsmith": "data/tools/pod-to-espresso-without-grinder-pre-ground.json"
+    "toolsmith": "data/tools/pod-to-espresso-without-grinder-pre-ground.json",
+    "writer": "content/drafts/pod-to-espresso-without-grinder-pre-ground.json"
   },
   "history": [
     {
@@ -43,6 +44,13 @@
       "to": "briefed",
       "by": "angle",
       "reason": "There is a distinct, honest contribution here. Breville/Sage's own booklets back a specific no-grinder routine: swap to the dual-wall basket, which the maker says 'regulates the pressure' regardless of grind, dose, tamp or freshness, and use pre-ground coffee within a week. De'Longhi documents both ground coffee and ESE pods on the Dedica, so a Dedica owner can test the plan before buying anything. None of the pages I opened (CHOICE, Stark Insider, the Singletrack thread) puts pre-ground, ESE, bean-to-cup and keep-your-pods side by side for someone who has ruled out a grinder. None mentions that the single-wall basket comes fitted on the Bambino machines either. The bean-to-cup and milk-only branches rest on editorial judgement only: we have no cards for them, so they carry no product claims."
+    },
+    {
+      "at": "2026-12-13T14:07:02.147Z",
+      "from": "briefed",
+      "to": "drafted",
+      "by": "writer",
+      "reason": "Card files opened in this run: knowledge/machines/sage-bambino.md, knowledge/machines/bambino-plus.md, knowledge/machines/delonghi-dedica.md. Every claim in `claims` comes from these three cards and has status `supported`. The unknown claims (sage-bambino/ese-pods-not-documented, delonghi-dedica/ese-filter-details-unknown) are written in the prose as gaps and are not cited.\n\nChoices I made:\n- The Dedica card has only a GB variant, so the body never names the Dedica or uses its token. It says \"the manufacturer's support page for one popular slim entry machine, in one market\". The EC685M is named only in the sources section. delonghi-dedica is in productIds because the post cites its claim. It is not offered, since it's the reader's own machine (role dont-buy). Research request: read the US De'Longhi page for the Dedica and add a US variant so the body can name it.\n- Single-wall fitted: the Bambino Plus claim covers both editions, but for the Bambino only the US M26 edition says so (the G21 note says it doesn't say). The body scopes this to \"Both editions of the Bambino Plus manual, and one edition of the Bambino manual\". It doesn't add a \"check anyway\" instruction. It only tells the reader to fit the dual-wall basket, which both editions' basket-use advice supports.\n- The GB-only no-crema row is scoped to \"one edition of the Bambino Plus manual\". All the other causes in the row are listed too.\n- The within-a-week freshness advice is scoped to the Bambino manuals, as the brief asks.\n- The bean-to-cup, milk-first and add-a-grinder branches are marked as my judgement and carry no product claims.\n- offerIds = sage-bambino (primary) and bambino-plus (alternative), as in the brief. No consumable is offered, because no step uses one. The bean-to-cup and milk-frother paths have no cards. If they get offers later, they need research on bean-to-cup machines and milk frothers (no guide slug exists for them).\n- No inline links. One guide link: bambino-leave-pressurized-basket-for-your-grinder. Tool used: no-grinder-espresso-picker.\n- Checks I ran: every product fact maps to a supported claim with the same attribution. CoffeeGeek's captions are quoted as a reviewer's opinion. No market names appear outside the sources. The phrase \"hands-on review\" isn't used. There are no time estimates. The title is under 60 characters with no product tokens, and the seoTitle is under 60."
     }
   ]
 }
