@@ -1,0 +1,16 @@
+{
+  "id": "2026-12-13T09-22-29-434Z-human",
+  "agent": "idea-judge",
+  "source": "human",
+  "at": "2026-12-13T09:22:29.434Z",
+  "itemIds": [],
+  "findings": [
+    {
+      "severity": "major",
+      "problem": "Direction from Ron (2026-12-13): niche.focus gains journeys (PR #72, niche.json focus.journeys). Once it is merged, an idea about a journey's reader (pods to espresso, a first grinder, built-in to separate grinder) is inside the focus for the focus preference, like a focus product. pod-to-espresso-without-grinder-pre-ground was approved on 2026-12-13 with 'outside the Breville focus cluster' in its reason; under the journeys it would not be. A generic roundup of the transition is still covered by competitors and should score that way on competitorGap. Thresholds unchanged.",
+      "evidence": "human note by root",
+      "suggestion": "Direction from Ron (2026-12-13): niche.focus gains journeys (PR #72, niche.json focus.journeys). Once it is merged, an idea about a journey's reader (pods to espresso, a first grinder, built-in to separate grinder) is inside the focus for the focus preference, like a focus product. pod-to-espresso-without-grinder-pre-ground was approved on 2026-12-13 with 'outside the Breville focus cluster' in its reason; under the journeys it would not be. A generic roundup of the transition is still covered by competitors and should score that way on competitorGap. Thresholds unchanged."
+    }
+  ],
+  "addressedBy": null
+}
