@@ -65,6 +65,28 @@ test('a full cap still keeps every English seed, so today\'s collection can be r
   assert.ok(reusableDemand(root, full, { seeds, today: '2026-12-07' }), 'a later run the same day reuses it');
 });
 
+test('journeys take turns with the products, per market, with product names resolved', () => {
+  const withJourney = { ...niche, demand: { ...niche.demand, querySuffixes: [''], maxQueries: 6 }, focus: { ...niche.focus, journeys: [
+    { id: 'j1', reader: 'r', decision: 'd', queries: ['upgrade from pods', 'grinder for {product:m}', 'third phrase'] },
+  ] } };
+  const q = demandQueries(withJourney, { cards });
+  assert.deepEqual(q.map((x) => `${x.source} ${x.market}:${x.q}`), [
+    'focus:m US:brand m', 'journey:j1 US:upgrade from pods',
+    'focus:m GB:other m', 'journey:j1 GB:upgrade from pods',
+    'journey:j1 US:grinder for brand m', 'journey:j1 GB:grinder for other m',
+  ]);
+});
+
+test('today\'s collection is reused only when it covers every journey', () => {
+  const withJourney = { ...niche, focus: { ...niche.focus, journeys: [{ id: 'j1', reader: 'r', decision: 'd', queries: ['upgrade from pods'] }] } };
+  const root = mkdtempSync(join(tmpdir(), 'demand-journey-'));
+  mkdirSync(join(root, 'data', 'demand'), { recursive: true });
+  writeFileSync(join(root, 'data', 'demand', '2026-12-13T05-06-23-222Z.json'), JSON.stringify({ date: '2026-12-13', queries: demandQueries(niche, { cards }) }));
+  assert.equal(reusableDemand(root, withJourney, { today: '2026-12-13' }), null, 'a collection from before the journey was added');
+  writeFileSync(join(root, 'data', 'demand', '2026-12-13T06-06-23-222Z.json'), JSON.stringify({ date: '2026-12-13', queries: demandQueries(withJourney, { cards }) }));
+  assert.ok(reusableDemand(root, withJourney, { today: '2026-12-13' }));
+});
+
 test('rotate moves through the list day by day and never repeats within a run', () => {
   const list = ['a', 'b', 'c', 'd', 'e'];
   const day1 = rotate(list, 2, '2026-11-25');

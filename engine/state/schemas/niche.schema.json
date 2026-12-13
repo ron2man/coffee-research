@@ -184,6 +184,47 @@
           },
           "description": "Kinds of owner questions to look for."
         },
+        "journeys": {
+          "type": "array",
+          "maxItems": 5,
+          "description": "Readers in transition rather than owners of one product (for example someone moving from one kind of product to another, or outgrowing a part of their setup). They are part of the focus beside the products: demand collection searches their queries every run, and the idea agent and judge read them in niche.focus. The focus review never rotates them; a human adds or removes them here.",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "id",
+              "reader",
+              "decision",
+              "queries"
+            ],
+            "properties": {
+              "id": {
+                "type": "string",
+                "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+              },
+              "reader": {
+                "type": "string",
+                "minLength": 1,
+                "description": "Who is moving from what to what, in one sentence."
+              },
+              "decision": {
+                "type": "string",
+                "minLength": 1,
+                "description": "The decisions guides for this reader settle, including keeping what they have."
+              },
+              "queries": {
+                "type": "array",
+                "minItems": 1,
+                "maxItems": 8,
+                "items": {
+                  "type": "string",
+                  "minLength": 2
+                },
+                "description": "Search phrases for demand collection, searched in every market. {product:<id>} becomes that product's name in the market."
+              }
+            }
+          }
+        },
         "pinned": {
           "type": "array",
           "items": {

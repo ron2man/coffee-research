@@ -562,7 +562,11 @@ test('a second idea run the same day reuses that day\'s demand data unless the f
   const today = now.toISOString().slice(0, 10);
   let collected = 0;
   const products = JSON.parse(readFileSync(join(root, 'niches/coffee/niche.json'), 'utf8')).focus.products;
-  const collector = async (niche) => { collected += 1; return { date: today, queries: niche.focus.products.map((id) => ({ q: id, source: `focus:${id}`, suggestions: [] })), sources: {} }; };
+  const collector = async (niche) => {
+    collected += 1;
+    const queries = [...niche.focus.products.map((id) => ({ q: id, source: `focus:${id}`, suggestions: [] })), ...(niche.focus.journeys ?? []).map((j) => ({ q: j.id, source: `journey:${j.id}`, suggestions: [] }))];
+    return { date: today, queries, sources: {} };
+  };
   const idea = agents.filter((a) => a.name === 'idea');
   const run = () => tick({ root, now, agents: idea, ignoreSchedule: true, demandCollector: collector, focusReview: null, runner: fakeRunner({ idea: () => ({ items: [] }) }) });
   await run();
