@@ -1,6 +1,6 @@
 # Sage Bambino
 
-UK brushed stainless steel variant, plus the US Breville Bambino. No-flow, slow-drip, shot-timing, volumetric-programming and basket claims come from the US M26 and UK G21 booklets. Whether group-head steam during preinfusion is normal is recorded as unknown.
+UK brushed stainless steel variant, plus the US Breville Bambino. No-flow, slow-drip, shot-timing, volumetric-programming, basket and pre-ground freshness claims come from the US M26 and UK G21 booklets. Whether group-head steam during preinfusion is normal, and whether ESE pods are supported, are recorded as unknown.
 
 ```json
 {
@@ -8,7 +8,7 @@ UK brushed stainless steel variant, plus the US Breville Bambino. No-flow, slow-
   "id": "sage-bambino",
   "name": "Sage Bambino",
   "category": "machines",
-  "updatedAt": "2026-12-03",
+  "updatedAt": "2026-12-13",
   "variants": [
     {
       "id": "ses450bss4guk1",
@@ -630,6 +630,50 @@ UK brushed stainless steel variant, plus the US Breville Bambino. No-flow, slow-
         }
       ],
       "note": "Page numbers follow the catalog copy's PDF page markers. Older units or other booklet editions may differ."
+    },
+    {
+      "id": "us-preground-within-a-week",
+      "variantId": "bes450bss1bus1",
+      "statement": "The US M26 troubleshooting table lists 'Coffee beans or pre-ground coffee are not fresh' as a cause of 'No crema'. The fix is to use freshly roasted beans with a 'Roasted On' date and consume them 5–20 days after that date, or, 'If using pre-ground coffee, use within a week of grinding.'",
+      "status": "supported",
+      "verifiedAt": "2026-12-13",
+      "evidence": [
+        {
+          "sourceId": "breville-us-bambino-manual",
+          "locator": "p. 19, Troubleshooting — No crema: 'If using pre-ground coffee, use within a week of grinding.'"
+        }
+      ],
+      "note": "Page number follows the catalog copy's PDF page markers."
+    },
+    {
+      "id": "gb-preground-within-a-week",
+      "variantId": "ses450bss4guk1",
+      "statement": "The UK G21 troubleshooting table gives the same 'No crema' guidance: beans should be consumed 5–20 days after the 'Roasted On' date, and 'If using pre-ground coffee, use within a week of grinding.'",
+      "status": "supported",
+      "verifiedAt": "2026-12-13",
+      "evidence": [
+        {
+          "sourceId": "sage-gb-bambino-manual-g21",
+          "locator": "p. 21, Troubleshooting — No crema: 'If using pre-ground coffee, use within a week of grinding.'"
+        }
+      ]
+    },
+    {
+      "id": "ese-pods-not-documented",
+      "statement": "Neither the US M26 nor the UK G21 Bambino booklet mentions ESE (Easy Serve Espresso) pods. Whether ESE pods are supported in the Bambino's 54 mm baskets is not documented by Breville/Sage in the sources checked.",
+      "status": "unknown",
+      "verifiedAt": "2026-12-13",
+      "evidence": [
+        {
+          "sourceId": "breville-us-bambino-manual",
+          "locator": "Full text searched for 'pod' and 'E.S.E.': no matches"
+        },
+        {
+          "sourceId": "sage-gb-bambino-manual-g21",
+          "locator": "Full text searched for 'pod' and 'E.S.E.': no matches (only in other-language disclaimer text)"
+        }
+      ],
+      "note": "The Bambino Plus US Y25 and UK K25 booklets also have no mention of pods. A Mumsnet reply in the idea's demand signals suggests a Bambino with ESE pods, but no manufacturer or test source confirms that pods fit or brew well. Don't tell readers the Bambino takes ESE pods."
     }
   ]
 }

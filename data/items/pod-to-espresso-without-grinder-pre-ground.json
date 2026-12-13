@@ -3,14 +3,15 @@
   "id": "pod-to-espresso-without-grinder-pre-ground",
   "type": "new-post",
   "niche": "coffee",
-  "status": "idea_approved",
+  "status": "researched",
   "attempts": 0,
   "revisions": 0,
   "createdAt": "2026-12-13T08:10:05.131Z",
-  "updatedAt": "2026-12-13T09:06:10.853Z",
+  "updatedAt": "2026-12-13T10:09:19.139Z",
   "artifacts": {
     "idea": "data/ideas/pod-to-espresso-without-grinder-pre-ground.json",
-    "idea-judge": "data/idea-scores/pod-to-espresso-without-grinder-pre-ground.json"
+    "idea-judge": "data/idea-scores/pod-to-espresso-without-grinder-pre-ground.json",
+    "research": "data/research/pod-to-espresso-without-grinder-pre-ground.json"
   },
   "history": [
     {
@@ -26,6 +27,13 @@
       "to": "idea_approved",
       "by": "idea-judge",
       "reason": "Advanced: two recent, verified UK signals from two independent sites (Mumsnet 2026-01-19, Singletrack 2026-08-14) where both askers rule out a grinder, and the top results answer pre-ground, ESE pods and bean-to-cup separately rather than as one decision. The card is outside the Breville focus cluster, and research must check per machine whether ESE pods and pressurised baskets are supported, since that evidence was not opened here."
+    },
+    {
+      "at": "2026-12-13T10:09:19.139Z",
+      "from": "idea_approved",
+      "to": "researched",
+      "by": "research",
+      "reason": "The core decision (a no-grinder espresso setup run on pre-ground coffee) can be answered from manufacturer evidence. Breville/Sage tell owners to use dual-wall baskets with pre-ground coffee because they regulate pressure whatever the grind, dose, tamp or freshness. They say to use pre-ground within a week of grinding, and to use single-wall baskets with fresh beans. On the ESE side, De'Longhi documents ESE pod brewing on the Dedica EC685M, the reader's typical current machine. Gaps are listed in unknowns: the Bambino and Bambino Plus booklets never mention ESE pods, Gaggia's pod basket fit was not confirmed, and we have no bean-to-cup evidence."
     }
   ]
 }
