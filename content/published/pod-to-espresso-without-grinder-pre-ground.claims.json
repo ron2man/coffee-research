@@ -1,0 +1,68 @@
+{
+  "slug": "pod-to-espresso-without-grinder-pre-ground",
+  "itemId": "pod-to-espresso-without-grinder-pre-ground",
+  "claims": [
+    {
+      "statement": "The Bambino manual recommends the single-wall basket for freshly ground whole beans and the dual-wall basket for pre-ground coffee.",
+      "claimIds": [
+        "sage-bambino/us-basket-use"
+      ]
+    },
+    {
+      "statement": "The Bambino booklet says dual-wall baskets should be used with pre-ground coffee and 'regulate the pressure and helps to optimise the extraction regardless of the grind, dose and tamp pressure or freshness'; single-wall baskets are for grinding fresh whole beans.",
+      "claimIds": [
+        "sage-bambino/gb-basket-use"
+      ]
+    },
+    {
+      "statement": "The Bambino Plus booklets say to use single-wall baskets for fresh whole beans and dual-wall baskets for pre-ground coffee, and that dual-wall baskets 'regulate the pressure' regardless of grind, dose, tamp or freshness.",
+      "claimIds": [
+        "bambino-plus/us-dose-tamp-basket-use",
+        "bambino-plus/gb-basket-use"
+      ]
+    },
+    {
+      "statement": "Both editions of the Bambino Plus manual say the 2-cup single-wall filter basket comes installed in the portafilter, with the dual-wall baskets supplied separately.",
+      "claimIds": [
+        "bambino-plus/single-wall-installed"
+      ]
+    },
+    {
+      "statement": "One edition of the Bambino manual says the 2-cup single-wall filter basket 'comes installed in the portafilter', with the dual-wall baskets listed separately for pre-ground coffee, and that dual-wall baskets 'regulate the pressure and help to optimize the extraction regardless of the grind, dose, tamp pressure or freshness'.",
+      "claimIds": [
+        "sage-bambino/us-single-wall-installed"
+      ]
+    },
+    {
+      "statement": "One edition of the Bambino Plus manual lists 'Single Wall filter baskets are being used with pre-ground coffee' as a cause of 'No crema', with the fix 'Ensure you use Dual Wall filter baskets with pre-ground coffee'; the row's other causes are too light a tamp, too coarse a grind, stale beans or pre-ground coffee, and a blocked basket. The other edition's row does not list the single-wall/pre-ground cause.",
+      "claimIds": [
+        "bambino-plus/gb-no-crema-single-wall-preground"
+      ]
+    },
+    {
+      "statement": "Both editions of the Bambino manual say, 'If using pre-ground coffee, use within a week of grinding', and to consume beans 5–20 days after the 'Roasted On' date.",
+      "claimIds": [
+        "sage-bambino/us-preground-within-a-week",
+        "sage-bambino/gb-preground-within-a-week"
+      ]
+    },
+    {
+      "statement": "The manufacturer's support page for one entry machine (De'Longhi Dedica DeLuxe EC685M, UK page) lists guides for making espresso with ground coffee and with E.S.E pods.",
+      "claimIds": [
+        "delonghi-dedica/gb-ground-and-ese-supported"
+      ]
+    },
+    {
+      "statement": "CoffeeGeek's Bambino Plus first look captions the dual-wall baskets 'The double wall filters, if you use a basic grinder or preground coffee. Put these in a drawer.' and captions its grinder photo 'The better the grinder, the better the espresso output of the Bambino Plus.'",
+      "claimIds": [
+        "bambino-plus/pro-review-basket-dose-and-grinder"
+      ]
+    },
+    {
+      "statement": "The Bambino Plus offers automatic milk texturing at a selected temperature and texture.",
+      "claimIds": [
+        "bambino-plus/automatic-milk-texturing"
+      ]
+    }
+  ]
+}
