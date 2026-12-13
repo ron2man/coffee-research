@@ -7,7 +7,7 @@
   "attempts": 0,
   "revisions": 1,
   "createdAt": "2026-12-13T08:10:05.131Z",
-  "updatedAt": "2026-12-13T17:06:30.873Z",
+  "updatedAt": "2026-12-13T18:05:49.510Z",
   "artifacts": {
     "idea": "data/ideas/pod-to-espresso-without-grinder-pre-ground.json",
     "idea-judge": "data/idea-scores/pod-to-espresso-without-grinder-pre-ground.json",
@@ -15,7 +15,8 @@
     "angle": "data/briefs/pod-to-espresso-without-grinder-pre-ground.json",
     "toolsmith": "data/tools/pod-to-espresso-without-grinder-pre-ground.json",
     "writer": "content/drafts/pod-to-espresso-without-grinder-pre-ground.json",
-    "post-judge": "data/reviews/pod-to-espresso-without-grinder-pre-ground.json"
+    "post-judge": "data/reviews/pod-to-espresso-without-grinder-pre-ground.json",
+    "illustrator": "data/illustrations/pod-to-espresso-without-grinder-pre-ground.json"
   },
   "history": [
     {

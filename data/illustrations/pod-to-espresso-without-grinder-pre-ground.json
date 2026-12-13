@@ -1,0 +1,8 @@
+{
+  "drawing": {
+    "id": "dual-wall-basket-swap",
+    "alt": "Line drawing of a filter basket being lowered into an empty portafilter beside a small coffee bag; the basket's inner wall and single hole are in red.",
+    "caption": "Fit the dual-wall basket before your first pre-ground shot; it's what makes no-grinder espresso work.",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 180\" width=\"240\" height=\"180\" fill=\"none\" stroke=\"#111\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n<path d=\"M40 24h90\"/>\n<path d=\"M46 24h78l-7 38a10 10 0 0 1-10 8h-44a10 10 0 0 1-10-8z\"/>\n<path d=\"M58 34h54l-5 26h-44z\" stroke=\"#d92b22\"/>\n<circle cx=\"85\" cy=\"70\" r=\"4\" fill=\"#d92b22\" stroke=\"#d92b22\"/>\n<path d=\"M85 82v18M78 93l7 7 7-7\"/>\n<path d=\"M36 112h98v12a18 18 0 0 1-18 18h-62a18 18 0 0 1-18-18z\"/>\n<path d=\"M134 120l72 16\" stroke-width=\"10\"/>\n<path d=\"M76 142v12M94 142v12\"/>\n<path d=\"M162 34l6-12h36l6 12\"/>\n<path d=\"M162 34h48l4 64h-56z\"/>\n<ellipse cx=\"186\" cy=\"66\" rx=\"9\" ry=\"13\"/>\n<path d=\"M186 54c-4 8 4 16 0 24\"/>\n</svg>"
+  }
+}
