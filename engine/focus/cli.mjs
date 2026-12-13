@@ -25,6 +25,7 @@ export function focusSummary(root, niche) {
     active: state.active,
     covered: state.covered,
     excluded: state.excluded,
+    journeys: niche.focus?.journeys ?? [],
     lastReviewAt: state.lastReviewAt,
     changes: (state.history ?? []).filter((h) => h.added?.length || h.removed?.length).slice(-5).reverse(),
     canUndo: (state.history ?? []).some((h) => !h.undo && !h.undone && (h.added?.length || h.removed?.length)),
@@ -56,6 +57,7 @@ if (process.argv[1] && resolve(process.argv[1]) === fileURLToPath(import.meta.ur
       const s = focusSummary(root, niche);
       console.log(`Active (last review ${s.lastReviewAt ?? 'never'}):`);
       for (const a of s.active) console.log(`  ${a.productId}\tsince ${a.since.slice(0, 10)}\t${a.reason}`);
+      if (s.journeys.length) console.log(`Journeys (niche.json, not rotated):\n${s.journeys.map((j) => `  ${j.id}\t${j.reader}`).join('\n')}`);
       if (s.covered.length) console.log(`Covered:\n${s.covered.map((c) => `  ${c.productId}\t${c.at.slice(0, 10)}\t${c.reason}`).join('\n')}`);
       if (s.excluded.length) console.log(`Excluded:\n${s.excluded.map((e) => `  ${e.productId}\t${e.reason}`).join('\n')}`);
       for (const h of s.changes) console.log(`${h.at.slice(0, 16)} ${h.trigger}: +${h.added.join(' +') || '-'}  -${h.removed.map((r) => r.productId).join(' -') || '-'}${h.undone ? ' (undone)' : ''}`);

@@ -58,7 +58,7 @@
       "bambino-plus",
       "breville-smart-grinder-pro"
     ],
-    "why": "The best-selling home espresso machines with a built-in grinder: a large owner base with recurring problems and real upgrade decisions. The site built this cluster first. Next (2026-11-28): the Bambino and Bambino Plus, the other best-selling entry machines, and the Smart Grinder Pro, the grinder their owners most often add. Keep adding machines and grinders one at a time.",
+    "why": "The best-selling home espresso machines with a built-in grinder: a large owner base with recurring problems and real upgrade decisions. The site built this cluster first. Next (2026-11-28): the Bambino and Bambino Plus, the other best-selling entry machines, and the Smart Grinder Pro, the grinder their owners most often add. Keep adding machines and grinders one at a time. From 2026-12-13 (Ron) the focus also holds journeys: readers moving to espresso from pods, buying a first grinder for a machine without one, or outgrowing a built-in grinder. Their upgrade questions count as in focus like owners' problems do, and every upgrade guide keeps a keep-what-you-have path.",
     "angles": [
       "fixing a problem (sour, bitter, fast, slow, no pressure, grinder)",
       "maintenance and cleaning",
@@ -66,6 +66,26 @@
       "accessories that actually help",
       "when to replace the machine or add a grinder",
       "getting a drink right (milk, ratios, beans for this machine)"
+    ],
+    "journeys": [
+      {
+        "id": "pods-to-espresso",
+        "reader": "Someone who has used a pod machine (Nespresso, Dolce Gusto, Tassimo) for years and wants better coffee from real beans.",
+        "decision": "Entry espresso machine with or without a grinder, bean-to-cup, a better way to use the pod machine, or keeping it as it is.",
+        "queries": ["upgrade from nespresso", "nespresso to espresso machine", "switching from nespresso to", "nespresso vs bean to cup"]
+      },
+      {
+        "id": "first-grinder",
+        "reader": "A new owner of an entry espresso machine without a grinder (for example a Bambino) who runs it on pre-ground coffee.",
+        "decision": "Which first grinder, how much to spend, hand or electric, or staying on pre-ground for now.",
+        "queries": ["grinder for {product:sage-bambino}", "do i need a grinder for {product:sage-bambino}", "first espresso grinder", "pre ground coffee for espresso machine"]
+      },
+      {
+        "id": "built-in-to-separate-grinder",
+        "reader": "An owner of a machine with a built-in grinder who wonders whether the grinder is what limits their shots.",
+        "decision": "Check the built-in grinder first, add a separate grinder (which one), or replace the machine.",
+        "queries": ["{product:breville-barista-touch} grinder upgrade", "{product:barista-express} separate grinder", "built in grinder vs separate grinder"]
+      }
     ],
     "rotation": {
       "maxActive": 3,

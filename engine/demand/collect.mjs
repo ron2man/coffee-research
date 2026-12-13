@@ -38,9 +38,17 @@ export function demandQueries(niche, { cards, seeds = [] }) {
     const phrasings = [...suffixes.map((suffix) => (name) => `${name}${suffix}`), ...prefixes.map((prefix) => (name) => `${prefix.trim()} ${name}`)];
     return phrasings.flatMap((phrase) => niche.markets.map((market) => ({ market: market.id, q: phrase(productName(cards, market, productId).toLowerCase()), source: `focus:${productId}` })));
   });
+  // Journeys (readers in transition) take turns with the products: each phrase in every market,
+  // with {product:<id>} as that product's name there.
+  const perJourney = (niche.focus?.journeys ?? []).map((journey) => journey.queries.flatMap((phrase) => niche.markets.map((market) => ({
+    market: market.id,
+    q: phrase.replace(/\{product:([a-z0-9-]+)\}/g, (_, id) => productName(cards, market, id)).toLowerCase(),
+    source: `journey:${journey.id}`,
+  }))));
+  const lists = [...perProduct, ...perJourney];
   const queries = [];
-  for (let i = 0; perProduct.some((list) => i < list.length); i += 1) {
-    for (const list of perProduct) if (i < list.length) queries.push(list[i]);
+  for (let i = 0; lists.some((list) => i < list.length); i += 1) {
+    for (const list of lists) if (i < list.length) queries.push(list[i]);
   }
   const seedQueries = [];
   for (const seed of seeds) {
@@ -74,6 +82,7 @@ export function reusableDemand(root, niche, { seeds = [], today = new Date().toI
     if (data.date !== today) continue;
     const sources = new Set((data.queries ?? []).map((q) => q.source));
     const covers = (niche.focus?.products ?? []).every((id) => sources.has(`focus:${id}`))
+      && (niche.focus?.journeys ?? []).every((journey) => sources.has(`journey:${journey.id}`))
       && seeds.every((seed) => sources.has(`seed:${seed.id}`) || !isAscii(seed.text.split(/[?.!(]/)[0].trim()));
     return covers ? { path: `data/demand/${file}`, data } : null; // only the latest of today counts
   }
