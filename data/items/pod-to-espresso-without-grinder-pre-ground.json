@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "pod-to-espresso-without-grinder-pre-ground",
+  "type": "new-post",
+  "niche": "coffee",
+  "status": "idea",
+  "attempts": 0,
+  "revisions": 0,
+  "createdAt": "2026-12-13T08:10:05.131Z",
+  "updatedAt": "2026-12-13T08:10:05.131Z",
+  "artifacts": {
+    "idea": "data/ideas/pod-to-espresso-without-grinder-pre-ground.json"
+  },
+  "history": [
+    {
+      "at": "2026-12-13T08:10:05.131Z",
+      "from": null,
+      "to": "idea",
+      "by": "idea",
+      "reason": "generated"
+    }
+  ]
+}
