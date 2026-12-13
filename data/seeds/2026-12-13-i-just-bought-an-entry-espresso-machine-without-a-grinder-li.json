@@ -5,13 +5,18 @@
   "by": "root",
   "at": "2026-12-13T09:18:00.280Z",
   "status": "open",
-  "considered": 1,
+  "considered": 2,
   "itemIds": [],
   "attempts": [
     {
       "at": "2026-12-13T12:07:43.737Z",
       "cards": [],
       "why": "No card. I found no owner question from the last 24 months that would count toward the two-signal minimum. Searches: Bambino Plus first-grinder questions on forums; Bambino grinder on Mumsnet, Singletrack and CoffeeGeek; UK forums (Mumsnet, Singletrack, MSE, Overclockers, PistonHeads, AVForums) with a £200 budget; Best Buy Bambino questions; and an extended search for 'just bought Bambino, need a grinder'. Pages I opened: (1) Mumsnet 4394404 'Sage Bambino coffee machine'. It is from 2021-11-06, so too old, and the poster was a gift buyer who decided to try pre-ground first and buy a grinder later. That is the 'put it off' decision, but the post can only be support. (2) The Best Buy Bambino questions page loaded. The only grinder question is 'can I attach a coffee grinder to it?', asked about a year ago. It is not a which-grinder or how-much question. (3) Singletrack 'Do I want a Sage Oracle Jet?' (2024-12-08). Several replies there recommend a Bambino plus a separate grinder, but the poster is a would-be Oracle Jet buyer, not a Bambino owner, so it doesn't count. The extended search returned only affiliate roundups, and the OzBargain thread 626675 (Australian) only appeared as a snippet. Ruled out on the guidance rules: Home-Barista returns 403, and Reddit and coffeeforums.co.uk can't be reached. demandSignals had no Bambino-owner grinder-choice question. The closest was a Bambino owner asking for SGP settings on Tom's Coffee Corner (2025-03-16), which matches the rejected starting-setting card, not this seed. Next run, try YouTube comments on Bambino beginner videos (the scheduler's youtube source), or Reddit Bambino threads if they appear in demandSignals.web."
+    },
+    {
+      "at": "2026-12-13T19:09:08.736Z",
+      "cards": [],
+      "why": "No card. I found no recent (last 24 months), readable owner question from the US or UK about which first grinder to buy for a Bambino or Bambino Plus, how much to spend, or whether to wait. Searches: Bambino Plus first grinder on a budget; Mumsnet Bambino grinder; CoffeeGeek first grinder for Bambino; Best Buy Bambino questions; Singletrack Bambino grinder; Overclockers Bambino Plus grinder 2025; Bambino hand vs electric grinder under $200 on coffeeforums.com and CoffeeGeek. Pages I opened: Best Buy Q&A for the Bambino BES450 (page 1 has 'can a grinder be attached', about a year ago, and a no-flow question, about 3 months ago; neither is about choosing a grinder) and the Bambino Plus 13179305 (no grinder questions on page 1, no dates). Also opened: Singletrack 'before I buy a Sage Bambino' (2024-09-02, older than 24 months; the OP already owns a grinder) and Mumsnet 5205218 (2024-11-08, older, about a moka pot, not espresso). Mumsnet 5478070 (2026-01-19, UK) is a Dedica owner who wants to stay on pre-ground; that fits the passed card pod-to-espresso-without-grinder-pre-ground, not this seed. Failed or skipped: the Overclockers post link returned 403; CoffeeGeek and coffeeforums.com threads never came up in search; Slickdeals is blocked; I didn't search Reddit or Home-Barista, per the guidance. The OzBargain node 626675 is Australian, support only. Also, choosing a grinder for the Bambino is already covered by the archived draft best-grinder-for-bambino, so a card needs at least two new counting signals. Next run: try Bambino YouTube comment sections and the Reddit threads the scheduler collects (demandSignals.web came back empty for r/espresso and r/Coffee this run)."
     }
   ]
 }
