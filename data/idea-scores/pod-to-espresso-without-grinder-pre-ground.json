@@ -1,0 +1,28 @@
+{
+  "scores": {
+    "demandEvidence": {
+      "score": 4,
+      "reason": "I counted 2 verified signals, both recent and both GB: Mumsnet 5478070 (2026-01-19) has a Dedica owner with a 600 GBP budget who will use pre-ground because of busy mornings, and a reply suggests a Bambino with ESE pods; Singletrack expresso-machine (2026-08-14) has an asker who says 'I wont be getting a grinder' and later says they will replace the Nespresso. Two overstatements: the Singletrack asker never asks for a single dial-in, and the Mumsnet poster calls the Sage itself too much faff rather than saying grind settings seem complicated. Mumsnet 5442640 and 5480905 were not opened and count for nothing."
+    },
+    "competitorGap": {
+      "score": 3,
+      "reason": "My search on this question returned coffeeblog.co.uk 'What are ESE Coffee Pods', Whole Latte Love 'Pod Espresso vs Ground Espresso' and Expert Reviews 'Espresso machine vs coffee pod machine', all from the search snippet. Each covers one comparison but not a single decision rule for a reader who has ruled out a grinder, so I score 3 without opening them."
+    },
+    "valueAddWithoutExperience": {
+      "score": 4,
+      "reason": "A rule that sorts pre-ground in a pressurised basket, ESE pods, bean-to-cup, adding a grinder later, or keeping the capsules plus a frother fits the stated pain. Building it needs no hands-on testing, only published compatibility and freshness facts."
+    },
+    "evidenceFeasibility": {
+      "score": 3,
+      "reason": "Capped at 3: I did not open the key source, which is a manufacturer page confirming pressurised-basket or ESE pod support on the candidate machines. Bambino-family manual coverage may need the readable manualslib.mx copy."
+    },
+    "commercialFit": {
+      "score": 4,
+      "reason": "There is an honest choice between an entry machine, a bean-to-cup, adding a grinder later, or keeping the capsule machine and adding a frother, and none of those answers needs the advice bent."
+    },
+    "overlap": {
+      "score": 4,
+      "reason": "This narrows the rejected uk-nespresso-to-beans-bean-to-cup-or-espresso-machine card to grinder-refusers and adds two new 2026 signals. It touches the published bambino-leave-pressurized-basket-for-your-grinder post, which is for owners who already have a grinder, and the archived best-grinder-for-bambino draft, but it is a different reader and decision."
+    }
+  }
+}
