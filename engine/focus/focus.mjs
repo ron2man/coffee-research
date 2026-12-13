@@ -31,6 +31,9 @@ export const ROTATION_DEFAULTS = {
   coveredAfterGuides: 6,
   reviewEveryDays: 7,
   probeCandidates: 8,
+  // After this many reviews in a row that found the idea queue empty and changed nothing, an empty queue
+  // retires the most covered active product even below half the guides (it needs one), so the focus can't stall.
+  dryReviewsBeforeRotating: 3,
   // Problem phrasings for the demand probe; {name} is the product's name in that market.
   probeQueries: ['why is my {name}', '{name} problems', '{name} not working'],
 };
@@ -191,9 +194,15 @@ export async function reviewFocus({ root, niche, cards, items, state, now = new 
   }
   if (!removed.length && trigger === 'idea queue empty' && next.active.length >= rotation.maxActive) {
     const most = state.active.filter((a) => !pinned.has(a.productId))
-      .map((a) => ({ productId: a.productId, guides: guides[a.productId] ?? 0 }))
-      .sort((a, b) => b.guides - a.guides)[0];
-    if (most && most.guides >= Math.ceil(rotation.coveredAfterGuides / 2)) removed.push({ ...most, reason: `idea queue empty; most covered active product (${most.guides} guides)` });
+      .map((a) => ({ productId: a.productId, guides: guides[a.productId] ?? 0, since: Date.parse(a.since) || 0 }))
+      // Most guides first; on a tie, the one active longest.
+      .sort((a, b) => b.guides - a.guides || a.since - b.since)[0];
+    const streak = dryStreak(state.history);
+    if (most && most.guides >= Math.ceil(rotation.coveredAfterGuides / 2)) {
+      removed.push({ productId: most.productId, guides: most.guides, reason: `idea queue empty; most covered active product (${most.guides} guides)` });
+    } else if (most && most.guides >= 1 && streak >= rotation.dryReviewsBeforeRotating) {
+      removed.push({ productId: most.productId, guides: most.guides, reason: `idea queue empty for ${streak + 1} reviews in a row; most covered active product (${most.guides} guides)` });
+    }
   }
   const gone = new Set(removed.map((r) => r.productId));
   next.active = next.active.filter((a) => !gone.has(a.productId));
@@ -231,6 +240,16 @@ export async function reviewFocus({ root, niche, cards, items, state, now = new 
   const change = added.length || removed.length ? { at, trigger, added, removed, scores: scores.slice(0, 5), probe } : null;
   next.history = [...(state.history ?? []), change ?? { at, trigger, added: [], removed: [], scores: scores.slice(0, 5), probe, note: 'no change' }];
   return { state: next, change };
+}
+
+/** Reviews in a row, at the end of the history, that found the idea queue empty and changed nothing. */
+export function dryStreak(history = []) {
+  let n = 0;
+  for (const h of [...history].reverse()) {
+    if (h.trigger !== 'idea queue empty' || h.added?.length || h.removed?.length) break;
+    n += 1;
+  }
+  return n;
 }
 
 /** Undo the last change: its removed products come back, its added products are excluded. */

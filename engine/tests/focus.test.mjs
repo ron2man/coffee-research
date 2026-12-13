@@ -4,7 +4,7 @@ import { cpSync, mkdirSync, mkdtempSync, readFileSync, rmSync, writeFileSync } f
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import {
-  FOCUS_PATH, allowProduct, focusCandidates, guidesPerProduct, initialFocus, readFocus, reviewDue, reviewFocus, undoLastChange, withFocus,
+  FOCUS_PATH, allowProduct, dryStreak, focusCandidates, guidesPerProduct, initialFocus, readFocus, reviewDue, reviewFocus, undoLastChange, withFocus,
 } from '../focus/focus.mjs';
 import { commitMessage } from '../scheduler/git.mjs';
 import { repoRoot } from '../state/niche.mjs';
@@ -103,6 +103,31 @@ test('an empty idea queue retires the most covered product early, if it has at l
   assert.match(change.removed[0].reason, /idea queue empty/);
   const weekly = await reviewFocus({ root, niche: wide, cards, items: [], state: initialFocus(wide), trigger: 'weekly', autocomplete, listing });
   assert.equal(weekly.change, null, 'on a weekly review 2 of 4 guides is not covered');
+});
+
+test('a focus stalled by an empty idea queue rotates the most covered product even below half the guides', async (t) => {
+  const wide = { ...niche, focus: { ...niche.focus, products: ['alpha', 'beta'], rotation: { ...niche.focus.rotation, coveredAfterGuides: 6, maxActive: 2 } } };
+  const root = sandbox(t, { g1: ['alpha'], g2: ['beta'] });
+  const dry = (at) => ({ at, trigger: 'idea queue empty', added: [], removed: [], scores: [], probe: null, note: 'no change' });
+  const base = initialFocus(wide, new Date('2026-12-01T00:00:00Z'));
+  base.active = [{ productId: 'beta', since: '2026-12-03T00:00:00Z' }, { productId: 'alpha', since: '2026-12-01T00:00:00Z' }];
+  const fresh = await reviewFocus({ root, niche: wide, cards, items: [], state: { ...base, history: [dry('a'), dry('b')] }, trigger: 'idea queue empty', autocomplete, listing });
+  assert.equal(fresh.change, null, 'two dry reviews: 1 of 6 guides is still too early');
+  const stalled = await reviewFocus({ root, niche: wide, cards, items: [], state: { ...base, history: [dry('a'), dry('b'), dry('c')] }, trigger: 'idea queue empty', autocomplete, listing });
+  assert.deepEqual(stalled.change.removed.map((r) => r.productId), ['alpha'], 'a tie on guides goes to the product active longest');
+  assert.match(stalled.change.removed[0].reason, /idea queue empty for 4 reviews in a row/);
+  assert.equal(stalled.state.active.length, 2, 'a candidate fills the place');
+  const weekly = await reviewFocus({ root, niche: wide, cards, items: [], state: { ...base, history: [dry('a'), dry('b'), dry('c')] }, trigger: 'weekly', autocomplete, listing });
+  assert.equal(weekly.change, null, 'only an empty queue rotates early');
+  const unread = await reviewFocus({ root: sandbox(t), niche: wide, cards, items: [], state: { ...base, history: [dry('a'), dry('b'), dry('c')] }, trigger: 'idea queue empty', autocomplete, listing });
+  assert.equal(unread.change, null, 'a product with no guide yet is not rotated');
+});
+
+test('the dry streak counts only trailing empty-queue reviews that changed nothing', () => {
+  const dry = { trigger: 'idea queue empty', added: [], removed: [] };
+  assert.equal(dryStreak([]), 0);
+  assert.equal(dryStreak([dry, { trigger: 'weekly', added: [], removed: [] }, dry, dry]), 2);
+  assert.equal(dryStreak([dry, { trigger: 'idea queue empty', added: ['x'], removed: [] }]), 0);
 });
 
 test('undo restores what was retired and excludes what was added, until allowed again', async (t) => {
