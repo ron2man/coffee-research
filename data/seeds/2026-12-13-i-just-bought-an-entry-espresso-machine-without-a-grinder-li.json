@@ -5,6 +5,13 @@
   "by": "root",
   "at": "2026-12-13T09:18:00.280Z",
   "status": "open",
-  "considered": 0,
-  "itemIds": []
+  "considered": 1,
+  "itemIds": [],
+  "attempts": [
+    {
+      "at": "2026-12-13T12:07:43.737Z",
+      "cards": [],
+      "why": "No card. I found no owner question from the last 24 months that would count toward the two-signal minimum. Searches: Bambino Plus first-grinder questions on forums; Bambino grinder on Mumsnet, Singletrack and CoffeeGeek; UK forums (Mumsnet, Singletrack, MSE, Overclockers, PistonHeads, AVForums) with a £200 budget; Best Buy Bambino questions; and an extended search for 'just bought Bambino, need a grinder'. Pages I opened: (1) Mumsnet 4394404 'Sage Bambino coffee machine'. It is from 2021-11-06, so too old, and the poster was a gift buyer who decided to try pre-ground first and buy a grinder later. That is the 'put it off' decision, but the post can only be support. (2) The Best Buy Bambino questions page loaded. The only grinder question is 'can I attach a coffee grinder to it?', asked about a year ago. It is not a which-grinder or how-much question. (3) Singletrack 'Do I want a Sage Oracle Jet?' (2024-12-08). Several replies there recommend a Bambino plus a separate grinder, but the poster is a would-be Oracle Jet buyer, not a Bambino owner, so it doesn't count. The extended search returned only affiliate roundups, and the OzBargain thread 626675 (Australian) only appeared as a snippet. Ruled out on the guidance rules: Home-Barista returns 403, and Reddit and coffeeforums.co.uk can't be reached. demandSignals had no Bambino-owner grinder-choice question. The closest was a Bambino owner asking for SGP settings on Tom's Coffee Corner (2025-03-16), which matches the rejected starting-setting card, not this seed. Next run, try YouTube comments on Bambino beginner videos (the scheduler's youtube source), or Reddit Bambino threads if they appear in demandSignals.web."
+    }
+  ]
 }

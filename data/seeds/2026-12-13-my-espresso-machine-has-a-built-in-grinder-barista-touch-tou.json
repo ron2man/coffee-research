@@ -5,6 +5,13 @@
   "by": "root",
   "at": "2026-12-13T09:18:02.474Z",
   "status": "open",
-  "considered": 0,
-  "itemIds": []
+  "considered": 1,
+  "itemIds": [],
+  "attempts": [
+    {
+      "at": "2026-12-13T12:07:43.738Z",
+      "cards": [],
+      "why": "No card. I found no readable, dated US or UK owner question in the last 24 months asking whether their built-in grinder (Barista Touch, Touch Impress, Express Impress, Oracle) is holding them back. Searches: Touch Impress built-in grinder vs adding a separate grinder on forums; an extended search for Touch Impress plus 'external grinder'; Barista Touch grinder inconsistency on CoffeeGeek, coffeeforums.com, Singletrack, iFixit, PistonHeads and Overclockers; Oracle Jet grinder on iFixit, CoffeeGeek, coffeeforums.com, Singletrack and MSE. These returned mainly reviews and retailer pages, which aren't demand. I opened Singletrack 'Do I want a Sage Oracle Jet?' (2024-12-08, UK). A Barista Touch owner there (engltayl2, 2024-12-12) says it was inconsistent and they would now buy a separate grinder, but that is a reply in a would-be buyer's thread, so support only. Leads I could not use: the demandSignals Home-Barista thread 'Oracle Jet with external grinder? Possible?' has no date and Home-Barista returns 403. The Home-Barista thread 'Barista Touch Impress grinder issues' only appeared as a search snippet. YouTube comments in demandSignals (an Oracle Touch owner who switched to an external grinder, 2024-09-15; a truncated Touch Impress-to-Jet comment, 2024-12-15) are reports or cut off, and all sit on one video platform. Next run, try Reddit threads in demandSignals for Touch Impress or Express Impress owners, or YouTube comments on Touch Impress long-term review videos."
+    }
+  ]
 }
