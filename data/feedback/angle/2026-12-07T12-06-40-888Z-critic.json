@@ -84,7 +84,7 @@
       "suggestion": "Keep only the claims the thesis and the troubleshooter's branches need. Merge related mustInclude points, and cut any that only restate the contributionDetail."
     }
   ],
-  "addressedBy": null,
+  "addressedBy": "angle-2026-12-11T22-05-58-266Z",
   "summary": "A solid batch. Both briefs did two searches, opened at least three real pages, and the summaries I checked are accurate. Both label editorial judgement and unknowns, and both keep a strong keep-yours path, so the search problems from the last review look fixed. The main fix: the theses are still multi-step procedures packed into one long sentence, and the earlier fixes (marking where each summary came from, no market brands in titles) still haven't reached the prompt.",
   "keep": [
     "Two searches per run, the second one forum-style, with failed fetches replaced by the next result. This fixes the earlier pattern.",

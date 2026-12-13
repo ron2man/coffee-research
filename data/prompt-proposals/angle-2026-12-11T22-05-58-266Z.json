@@ -1,7 +1,7 @@
 {
   "id": "angle-2026-12-11T22-05-58-266Z",
   "agent": "angle",
-  "status": "open",
+  "status": "applied",
   "at": "2026-12-11T22:05:58.266Z",
   "summary": "Tightens the angle prompt on the problems two critic reviews raised more than once: theses that turn into step-by-step procedures, competitor summaries that don't say whether the page was opened, unread pages counted as reviewed, market brands written into titles, and buy touchpoints that don't match the planned ending. It also adds checklist items for metaDescription length, extra schema fields, guide anchor text and brief size, plus a niche note on Sage/Breville naming and forum sites that load.",
   "changes": [
@@ -25,5 +25,7 @@
     "2026-12-07T12-06-40-888Z-critic"
   ],
   "notAddressed": [],
-  "niche": "coffee"
+  "niche": "coffee",
+  "appliedAt": "2026-12-13T23:05:30.179Z",
+  "appliedBy": "scheduler (no veto in 48h)"
 }

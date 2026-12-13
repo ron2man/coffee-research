@@ -88,7 +88,7 @@
       "suggestion": "Add the metaDescription length (≤160 characters, counted) to the 'Before returning' checklist."
     }
   ],
-  "addressedBy": null,
+  "addressedBy": "angle-2026-12-11T22-05-58-266Z",
   "summary": "Strong batch overall: all four briefs make a real, actionable argument, have a keep-yours path, label owner reports and unknowns, and the competitor pages I spot-checked mostly say what the briefs claim. The biggest fix is the competitor review: three of four runs did one search instead of two, and two briefs count a Home-Barista thread that returned 403 (or was never fetched) as a reviewed competitor. Those competitor sets are thinner than they look. The second fix: the theses keep growing into three-sentence procedures.",
   "keep": [
     "Unknowns are stated openly and routed into leaveOut (US warranty length, part numbers, group steam during preinfusion), with no guessing.",
