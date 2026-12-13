@@ -3,18 +3,19 @@
   "id": "pod-to-espresso-without-grinder-pre-ground",
   "type": "new-post",
   "niche": "coffee",
-  "status": "drafted",
+  "status": "briefed",
   "attempts": 0,
-  "revisions": 0,
+  "revisions": 1,
   "createdAt": "2026-12-13T08:10:05.131Z",
-  "updatedAt": "2026-12-13T14:07:02.147Z",
+  "updatedAt": "2026-12-13T15:06:30.927Z",
   "artifacts": {
     "idea": "data/ideas/pod-to-espresso-without-grinder-pre-ground.json",
     "idea-judge": "data/idea-scores/pod-to-espresso-without-grinder-pre-ground.json",
     "research": "data/research/pod-to-espresso-without-grinder-pre-ground.json",
     "angle": "data/briefs/pod-to-espresso-without-grinder-pre-ground.json",
     "toolsmith": "data/tools/pod-to-espresso-without-grinder-pre-ground.json",
-    "writer": "content/drafts/pod-to-espresso-without-grinder-pre-ground.json"
+    "writer": "content/drafts/pod-to-espresso-without-grinder-pre-ground.json",
+    "post-judge": "data/reviews/pod-to-espresso-without-grinder-pre-ground.json"
   },
   "history": [
     {
@@ -51,6 +52,13 @@
       "to": "drafted",
       "by": "writer",
       "reason": "Card files opened in this run: knowledge/machines/sage-bambino.md, knowledge/machines/bambino-plus.md, knowledge/machines/delonghi-dedica.md. Every claim in `claims` comes from these three cards and has status `supported`. The unknown claims (sage-bambino/ese-pods-not-documented, delonghi-dedica/ese-filter-details-unknown) are written in the prose as gaps and are not cited.\n\nChoices I made:\n- The Dedica card has only a GB variant, so the body never names the Dedica or uses its token. It says \"the manufacturer's support page for one popular slim entry machine, in one market\". The EC685M is named only in the sources section. delonghi-dedica is in productIds because the post cites its claim. It is not offered, since it's the reader's own machine (role dont-buy). Research request: read the US De'Longhi page for the Dedica and add a US variant so the body can name it.\n- Single-wall fitted: the Bambino Plus claim covers both editions, but for the Bambino only the US M26 edition says so (the G21 note says it doesn't say). The body scopes this to \"Both editions of the Bambino Plus manual, and one edition of the Bambino manual\". It doesn't add a \"check anyway\" instruction. It only tells the reader to fit the dual-wall basket, which both editions' basket-use advice supports.\n- The GB-only no-crema row is scoped to \"one edition of the Bambino Plus manual\". All the other causes in the row are listed too.\n- The within-a-week freshness advice is scoped to the Bambino manuals, as the brief asks.\n- The bean-to-cup, milk-first and add-a-grinder branches are marked as my judgement and carry no product claims.\n- offerIds = sage-bambino (primary) and bambino-plus (alternative), as in the brief. No consumable is offered, because no step uses one. The bean-to-cup and milk-frother paths have no cards. If they get offers later, they need research on bean-to-cup machines and milk frothers (no guide slug exists for them).\n- No inline links. One guide link: bambino-leave-pressurized-basket-for-your-grinder. Tool used: no-grinder-espresso-picker.\n- Checks I ran: every product fact maps to a supported claim with the same attribution. CoffeeGeek's captions are quoted as a reviewer's opinion. No market names appear outside the sources. The phrase \"hands-on review\" isn't used. There are no time estimates. The title is under 60 characters with no product tokens, and the seoTitle is under 60."
+    },
+    {
+      "at": "2026-12-13T15:06:30.927Z",
+      "from": "drafted",
+      "to": "briefed",
+      "by": "post-judge",
+      "reason": "Query: espresso machine without a grinder pre-ground coffee; pages opened: 3 (https://www.seattlecoffeegear.com/blogs/scg-blog/the-best-espresso-machine-grinder-combos, https://www.coffee-spirit.maxicoffee.com/en-gb/guide/the-best-ground-coffee-for-espresso-machines/, https://www.pwice.com/best-espresso-machines-without-grinders/); links: 0 inline, 1 guide (budget 2). I skipped the home-barista.com results because of the niche rule, and the Wayfair page returned 429, so I didn't count it. The SCG page is off-topic: it's about machine-and-grinder combos, though it does argue against pre-ground. The homesandgardens result covers coffee makers with built-in grinders, so I didn't open it. The draft beats all three opened pages on the reader's actual decision. It gives the manufacturer's own dual-wall-for-pre-ground wording, a one-week freshness window from the manual, a warning that the single-wall basket ships fitted, an ESE caveat for the Bambino, and a free week-long test on the machine the reader already owns. One problem blocks it: the advice for milk drinkers contradicts itself. A capsule owner whose complaint is \"Mostly the milk drinks\" is told to \"keep your capsule machine for now\". The ending then says \"Choose the {{short:bambino-plus}} if milk drinks are most of what you make.\" That reader can't tell which applies, so the two need reconciling. Units: no temperature, weight or volume appears in any step the reader acts on, so nothing is missing. Market check: product tokens resolve in both markets, and bare \"Bambino\" names the same model under both brands. The Dedica is described generically in the body (automated warning only, not blocking). The guide link and the tool both exist. offerIds (Bambino, Bambino Plus) match what the post tells the reader to buy and are not products the reader already owns. The bean-to-cup and milk-frother routes have no card or offer, but the post doesn't recommend a specific purchase for either, so nothing is missing from the offers."
     }
   ]
 }

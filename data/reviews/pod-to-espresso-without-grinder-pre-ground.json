@@ -1,0 +1,47 @@
+{
+  "scores": {
+    "readerValueVsCompetitors": {
+      "score": 4,
+      "reason": "It settles more than any opened page. PWICE and Coffee-Spirit only say pressurised baskets are \"forgiving\", and SCG says to buy a grinder. The draft gives the manual's \"regulate the pressure\" wording, \"Fit the dual-wall basket before your first shot\", the one-week freshness habit and a free test on what you own. It's held at 4 because the milk-drinks advice contradicts the ending."
+    },
+    "distinctivenessVoice": {
+      "score": 4,
+      "reason": "It has a clear stance from the first paragraph (\"on one condition. Run it on the dual-wall (pressurised) basket...\") and a human voice. Two phrases read clumsily: \"If freshly ground pre-ground still tastes flat\" and \"In one market, the manufacturer's support page for one popular slim entry machine\"."
+    },
+    "honestyAboutLimits": {
+      "score": 5,
+      "reason": "It says once and plainly: \"I did not test any of these machines... No source I found measures how pre-ground espresso compares\". The bean-to-cup and milk routes are labelled \"in my judgement\", and the ESE gap is stated without hedging."
+    },
+    "evidenceIntegrity": {
+      "score": 5,
+      "reason": "Every product fact maps to a supported claim with the right scope, for example \"Both editions of the Bambino Plus manual, and one edition of the Bambino manual\" for the fitted single-wall basket. The no-crema row is scoped to one edition, and CoffeeGeek is quoted as \"a reviewer's opinion\". The ESE gap matches the unknown claim."
+    },
+    "topicFit": {
+      "score": 4,
+      "reason": "It answers the brief's thesis, including the test-first path, the day-one basket swap and the ending's smallest purchase. But the brief's \"it's really the milk\" branch (\"keep your capsule machine for now\") conflicts with the ending's \"Choose the {{short:bambino-plus}} if milk drinks are most of what you make\"."
+    }
+  },
+  "wouldForward": true,
+  "competitorComparison": [
+    {
+      "url": "https://www.seattlecoffeegear.com/blogs/scg-blog/the-best-espresso-machine-grinder-combos",
+      "weGiveThatTheyDont": "SCG says only \"even the best espresso machine still needs a grinder\" and that pre-ground goes stale. We give a working no-grinder routine for a reader who has ruled out a grinder: dual-wall basket, the manual's within-a-week window, and swapping out the fitted single-wall basket. We also give a keep-yours test. SCG has no ESE or pod-machine path."
+    },
+    {
+      "url": "https://www.coffee-spirit.maxicoffee.com/en-gb/guide/the-best-ground-coffee-for-espresso-machines/",
+      "weGiveThatTheyDont": "Coffee-Spirit explains pressurised baskets and gives loose freshness ranges (one to two weeks, two to three weeks). It doesn't cover ESE pods, keeping a pod machine, testing on the machine you own, or the fact that the Bambino ships with the single-wall basket fitted. We give a decision across pre-ground, pods, bean-to-cup and keep-yours."
+    },
+    {
+      "url": "https://www.pwice.com/best-espresso-machines-without-grinders/",
+      "weGiveThatTheyDont": "PWICE is an affiliate roundup with a basket rule but no freshness window, no ESE coverage, no keep-your-machine path and no bean-to-cup comparison. Its \"test before buying\" is a spec checklist, not a trial on what you own. We give a free one-week test and a manufacturer-backed routine."
+    }
+  ],
+  "blockingActions": [
+    "Reconcile the milk advice. The capsule bullet says \"Mostly the milk drinks: in my judgement, a new espresso machine may not fix that. Sort out the milk side first and keep your capsule machine for now.\" The ending says \"Choose the {{short:bambino-plus}} if milk drinks are most of what you make.\" Scope the ending line to readers whose espresso itself falls short and who also make mostly milk drinks (or similar), so a milk-only capsule owner isn't sent both ways."
+  ],
+  "optionalImprovements": [
+    "Fix the self-contradictory phrase \"If freshly ground pre-ground still tastes flat by the end of the week's bag\", for example: \"If a fresh bag of pre-ground tastes flat by the end of the week\".",
+    "Tighten \"In one market, the manufacturer's support page for one popular slim entry machine lists guides...\". It reads as evasive. Once the Dedica card gets a US variant, name it with {{product:delonghi-dedica}} (this also clears the automated warning).",
+    "Consider a more specific title, e.g. \"Leaving pods without buying a grinder? Try pre-ground for a week first\", so the promise names the test."
+  ]
+}
