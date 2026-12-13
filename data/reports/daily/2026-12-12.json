@@ -1,0 +1,260 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-12",
+  "ticks": 24,
+  "agents": {
+    "critic": {
+      "runs": 6,
+      "failed": 0,
+      "minutes": 7.6,
+      "costUsd": 3.91
+    },
+    "tuner": {
+      "runs": 2,
+      "failed": 0,
+      "minutes": 1.8,
+      "costUsd": 0.63
+    },
+    "idea": {
+      "runs": 3,
+      "failed": 0,
+      "minutes": 7.8,
+      "costUsd": 3.53
+    },
+    "idea-judge": {
+      "runs": 1,
+      "failed": 0,
+      "minutes": 0.7,
+      "costUsd": 0.25
+    },
+    "research": {
+      "runs": 1,
+      "failed": 0,
+      "minutes": 6.1,
+      "costUsd": 2.05
+    },
+    "angle": {
+      "runs": 1,
+      "failed": 0,
+      "minutes": 4.3,
+      "costUsd": 0.75
+    },
+    "toolsmith": {
+      "runs": 1,
+      "failed": 0,
+      "minutes": 0.5,
+      "costUsd": 0.3
+    },
+    "writer": {
+      "runs": 1,
+      "failed": 0,
+      "minutes": 2.3,
+      "costUsd": 0.86
+    },
+    "post-judge": {
+      "runs": 1,
+      "failed": 0,
+      "minutes": 1.1,
+      "costUsd": 0.42
+    },
+    "illustrator": {
+      "runs": 1,
+      "failed": 0,
+      "minutes": 0.3,
+      "costUsd": 0.24
+    }
+  },
+  "failures": [],
+  "runnerUnavailable": 0,
+  "transitions": [
+    {
+      "itemId": null,
+      "from": "71721335df28d9da236ff7fe586802b9ea442ada",
+      "to": "86693932e1d7ed54f853be4c679a8ae0f4146e5d",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": null,
+      "from": "86693932e1d7ed54f853be4c679a8ae0f4146e5d",
+      "to": "3aae13d379e49045b8b19618468087c9d57e92bc",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": null,
+      "from": "3aae13d379e49045b8b19618468087c9d57e92bc",
+      "to": "19fd0af2a0a4b8fc5e64bb51e6bba4e653f087b5",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": null,
+      "from": "19fd0af2a0a4b8fc5e64bb51e6bba4e653f087b5",
+      "to": "b5e6239ed31de2e3bce5e0de1e26f81de742a06e",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": "smart-grinder-pro-dosing-funnel-fit",
+      "from": null,
+      "to": "idea",
+      "by": "idea"
+    },
+    {
+      "itemId": null,
+      "from": "b5e6239ed31de2e3bce5e0de1e26f81de742a06e",
+      "to": "33f02435d6af479f32788d333e6ce15d5b251619",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": "smart-grinder-pro-dosing-funnel-fit",
+      "from": "idea",
+      "to": "idea_approved",
+      "by": "idea-judge"
+    },
+    {
+      "itemId": null,
+      "from": "33f02435d6af479f32788d333e6ce15d5b251619",
+      "to": "66db5e0528e57170b178ac593b2247c011d516b4",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": "smart-grinder-pro-dosing-funnel-fit",
+      "from": "idea_approved",
+      "to": "researched",
+      "by": "research"
+    },
+    {
+      "itemId": null,
+      "from": "66db5e0528e57170b178ac593b2247c011d516b4",
+      "to": "adb1071730e926a317b4636203f3ef42946d259b",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": "smart-grinder-pro-dosing-funnel-fit",
+      "from": "researched",
+      "to": "briefed",
+      "by": "angle"
+    },
+    {
+      "itemId": null,
+      "from": "adb1071730e926a317b4636203f3ef42946d259b",
+      "to": "27caef193f2bf776496f92799a8d63e71ae13ac8",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": null,
+      "from": "27caef193f2bf776496f92799a8d63e71ae13ac8",
+      "to": "3bbecbe929d23f50373b1398351afaa64f5aeff8",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": "smart-grinder-pro-dosing-funnel-fit",
+      "from": "briefed",
+      "to": "drafted",
+      "by": "writer"
+    },
+    {
+      "itemId": null,
+      "from": "3bbecbe929d23f50373b1398351afaa64f5aeff8",
+      "to": "8d19d54feefb30468329e359eff90d83ed985674",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": "smart-grinder-pro-dosing-funnel-fit",
+      "from": "drafted",
+      "to": "passed",
+      "by": "post-judge"
+    },
+    {
+      "itemId": null,
+      "from": "8d19d54feefb30468329e359eff90d83ed985674",
+      "to": "7445dc667b0f68f3136532767a5492c86b0beebf",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": null,
+      "from": "7445dc667b0f68f3136532767a5492c86b0beebf",
+      "to": "20bfe004beec850c4b3ceadbf9a896ccf48af171",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": null,
+      "from": "20bfe004beec850c4b3ceadbf9a896ccf48af171",
+      "to": "123863280198a8bd631241db12518e2fe4c2023c",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": null,
+      "from": "123863280198a8bd631241db12518e2fe4c2023c",
+      "to": "7b14bf1796e4859b12241e6d5fb5540f7925c636",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": "breville-sage-builtin-grinder-jammed-or-stopped",
+      "from": null,
+      "to": "published",
+      "by": "publish-sync"
+    },
+    {
+      "itemId": null,
+      "from": "7b14bf1796e4859b12241e6d5fb5540f7925c636",
+      "to": "f5e92b54d48baffc83b99c32e753947609283032",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": null,
+      "from": "f5e92b54d48baffc83b99c32e753947609283032",
+      "to": "740432043485b21623438ad27f6f367778e7033d",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": null,
+      "from": "740432043485b21623438ad27f6f367778e7033d",
+      "to": "cb822ed77b4e8ebe3a4d8579df9ea52165d7fbd7",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": null,
+      "from": "cb822ed77b4e8ebe3a4d8579df9ea52165d7fbd7",
+      "to": "3f561f324599d2b9a62e3e76cc6029085c00e533",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": null,
+      "from": "3f561f324599d2b9a62e3e76cc6029085c00e533",
+      "to": "837d43afe8b2502c168a9b44d0b484753f8a71e4",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": null,
+      "from": "837d43afe8b2502c168a9b44d0b484753f8a71e4",
+      "to": "50eb4e02d65c87877e919dd1a72b35741b32fac1",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": null,
+      "from": "50eb4e02d65c87877e919dd1a72b35741b32fac1",
+      "to": "189e53fb390c8bbe376ce01346e606910795fda3",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": null,
+      "from": "189e53fb390c8bbe376ce01346e606910795fda3",
+      "to": "9914fbd956ce85d16592585774260db7adc510fe",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": null,
+      "from": "9914fbd956ce85d16592585774260db7adc510fe",
+      "to": "0a032089fa48b1943cd216fdd7901215d6522021",
+      "by": "catalog-sync"
+    }
+  ],
+  "focus": [
+    {
+      "status": "completed",
+      "trigger": "idea queue empty",
+      "added": [],
+      "removed": [],
+      "error": null
+    }
+  ]
+}

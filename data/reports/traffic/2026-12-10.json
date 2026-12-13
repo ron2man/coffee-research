@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-10",
+  "ga4": {
+    "pages": [
+      {
+        "path": "/",
+        "views": 1,
+        "users": 1,
+        "engagedSessions": 1,
+        "engagementSeconds": 0
+      },
+      {
+        "path": "/en-us/",
+        "views": 1,
+        "users": 1,
+        "engagedSessions": 1,
+        "engagementSeconds": 0
+      }
+    ],
+    "channels": [
+      {
+        "channel": "Direct",
+        "sessions": 1,
+        "users": 1
+      }
+    ],
+    "events": {
+      "page_view": 2,
+      "first_visit": 1,
+      "session_start": 1
+    }
+  },
+  "searchConsole": {
+    "rows": [
+      {
+        "page": "https://yourcoffeesetup.com/en-us/guides/barista-express-pro-clean-descale-routine/",
+        "query": "breville barista express descale",
+        "clicks": 0,
+        "impressions": 1,
+        "position": 64
+      },
+      {
+        "page": "https://yourcoffeesetup.com/en-us/guides/barista-express-pro-clean-descale-routine/",
+        "query": "breville barista impress descale",
+        "clicks": 0,
+        "impressions": 1,
+        "position": 62
+      },
+      {
+        "page": "https://yourcoffeesetup.com/en-us/guides/barista-express-pro-clean-descale-routine/",
+        "query": "descale breville barista express",
+        "clicks": 0,
+        "impressions": 1,
+        "position": 60
+      },
+      {
+        "page": "https://yourcoffeesetup.com/en-us/guides/barista-express-pro-clean-descale-routine/",
+        "query": "descale breville barista pro",
+        "clicks": 0,
+        "impressions": 2,
+        "position": 30.5
+      },
+      {
+        "page": "https://yourcoffeesetup.com/en-us/guides/barista-express-pro-clean-descale-routine/",
+        "query": "descaling breville barista pro",
+        "clicks": 0,
+        "impressions": 1,
+        "position": 53
+      },
+      {
+        "page": "https://yourcoffeesetup.com/en-us/guides/upgrade-from-barista-express-worth-it/",
+        "query": "best upgrade from breville barista express",
+        "clicks": 0,
+        "impressions": 1,
+        "position": 13
+      },
+      {
+        "page": "https://yourcoffeesetup.com/en-us/how-we-work/",
+        "query": "coffeesetup1",
+        "clicks": 0,
+        "impressions": 1,
+        "position": 89
+      }
+    ]
+  }
+}
