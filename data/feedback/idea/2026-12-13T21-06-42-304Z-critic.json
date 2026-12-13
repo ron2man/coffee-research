@@ -1,0 +1,93 @@
+{
+  "id": "2026-12-13T21-06-42-304Z-critic",
+  "agent": "idea",
+  "source": "critic",
+  "at": "2026-12-13T21:06:42.304Z",
+  "itemIds": [
+    "barista-impress-touch-steam-weak-or-dead-clear-or-claim",
+    "smart-grinder-pro-dosing-funnel-fit",
+    "pod-to-espresso-without-grinder-pre-ground"
+  ],
+  "findings": [
+    {
+      "severity": "major",
+      "itemIds": [
+        "barista-impress-touch-steam-weak-or-dead-clear-or-claim"
+      ],
+      "problem": "The card is labelled qualitative, but neither counting signal is an owner asking 'blockage or claim?'. Both are outcome reports from complaint and review sites. The prompt excludes 'a finished how-I-fixed-it report', and the open critic finding already asked that BBB/Trustpilot-only cards be marked unmeasured. The agent's own competitorGap says 'the evidence is thin'.",
+      "evidence": "I opened trustpilot.com/review/www.sageappliances.com?page=9. Mr David Coleman (GB, 2026-10-30, 5 stars) praises support for getting his Express Impress working again after a 'steam wand and dial' problem: a resolved report, not a question. The BBB signal is a complaint that steam was still gone after a professional repair: also an outcome. I couldn't find the 'Paul Savage, inoperative steam wand' support review on that page today. Listing pages shift, so this may be page drift, but the note should carry enough words to find it again.",
+      "suggestion": "Before counting a review or complaint, ask whether the poster is asking the card's question or describing an unresolved problem they must decide on. Resolved reports and repair-outcome complaints are support only. If no forum, Q&A or retailer-Q&A post asks the question, mark the card unmeasured, or drop it and explain why in seedNotes."
+    },
+    {
+      "severity": "major",
+      "itemIds": [
+        "barista-impress-touch-steam-weak-or-dead-clear-or-claim"
+      ],
+      "problem": "An open critic finding (2026-12-12) asked the agent to stop building seed cards from BBB and Trustpilot alone. This card, made on 12-11 before that finding, repeats the pattern, so the prompt change has not landed yet. It is still the top pattern to fix.",
+      "evidence": "Signals: bbb.org/.../complaints?page=6 and trustpilot.com/...?page=9. No other site counts. competitorGap: 'The Barista Touch threads with these symptoms are on Home-Barista, which is unreachable here.'",
+      "suggestion": "Apply the earlier proposed rule: a card whose counting signals all come from complaint or review aggregators is unmeasured unless a forum, Q&A or retailer-Q&A post counts too."
+    },
+    {
+      "severity": "minor",
+      "itemIds": [
+        "smart-grinder-pro-dosing-funnel-fit"
+      ],
+      "problem": "The pain field states as fact a claim from a page the agent couldn't open, and one support note may overstate a question. The pain says 'One owner reports the grinder doesn't detect the portafilter with a funnel fitted'. That comes from a Seattle Coffee Gear snippet (the page returned 429). The Odeques note says their Touch Impress 'doesn't detect the portafilter with the funnel on'.",
+      "evidence": "I opened bestbuy.com/site/questions/breville-the-dosing-funnel-clear/6594656. Tina's Smart Grinder Pro question and Breville's 'not compatible with the stand-alone grinders' answer are there, as the note says. Odeques's entry reads as a compatibility question ('Does it work with the Barista Touch Impress?'), answered by Breville; I saw no detection complaint. The page also shows Breville giving contradictory answers about the Touch Impress, which would have been a sharper competitorGap.",
+      "suggestion": "Keep snippet-only claims out of pain, question and audience. Put them in competitorGap marked as 'snippet only'. Paraphrase questions as questions, not as reported faults."
+    },
+    {
+      "severity": "minor",
+      "itemIds": [
+        "smart-grinder-pro-dosing-funnel-fit"
+      ],
+      "problem": "The second counting signal is a YouTube comment with no stated location. The card passes the market rule only because the Best Buy question is US. That is fine here, but the note doesn't say which signal satisfies the market rule.",
+      "evidence": "Note: 'Comments on a Smart Grinder Pro explainer video. A commenter writes that they have just bought the grinder…' No location is given. The Best Buy note says 'US Best Buy Q&A' but doesn't tie it to the market check.",
+      "suggestion": "End the evidence with a short line naming the US/UK counting signal and how its market is known."
+    },
+    {
+      "severity": "minor",
+      "itemIds": [],
+      "problem": "Recent runs repeat searches that already failed, including Oracle searches the last critic said to drop, and they guess BBB profile URLs that return 404. On 12-13 two runs returned no cards after near-identical Bambino-grinder searches.",
+      "evidence": "recentRuns: 'Oracle Jet tamper not tamping…' (12-12, 12-13 01:08, 12-13 08:10), 'Oracle Jet grinder overheating…' (12-13 01:08 and 08:10), 'Oracle Jet grinder not grinding' (12-13 12:07). 'Bambino Plus which grinder to buy first forum 2025' (12:07) became '…budget forum 2025' (19:09). 'bestbuy.com questions Breville Bambino…' appears in both runs. Three different guessed BBB URLs (…-13158917, …-13158059, …-13187640) returned 404. The working one is …/commercial-manufacturers/breville-usa-1216-100012605/complaints.",
+      "suggestion": "List the searches from recent runs that came up empty and don't rerun them or close rewordings. Use the exact BBB URL from the niche guidance instead of guessing profile paths."
+    },
+    {
+      "severity": "minor",
+      "itemIds": [],
+      "problem": "The 12-13 runs spent most of their searches on 'first grinder for a Bambino', which is already covered by best-grinder-for-bambino. That probably explains why they returned nothing. The new journeys direction (first grinder, outgrowing a built-in grinder) needs guidance on finding the narrower decision inside a covered topic.",
+      "evidence": "12-13 19:09: 'bambino plus which grinder to buy first budget', 'coffeegeek forums first grinder for Bambino', 'mumsnet bambino grinder recommendation'. Commit log: 'tick(idea): no new items'.",
+      "suggestion": "When a journey overlaps existing coverage, search for a specific sub-decision (hand vs electric at a set budget, whether a built-in grinder is the bottleneck, keep the built-in grinder) instead of the covered roundup."
+    },
+    {
+      "severity": "minor",
+      "itemIds": [
+        "pod-to-espresso-without-grinder-pre-ground"
+      ],
+      "problem": "There are no problems with this card. Signals are accurate and the revisit rule is followed. I'm recording it so the tuner keeps it as the reference example the human named.",
+      "evidence": "I opened mumsnet 5478070: the 2026-01-19 poster has a 10-year-old Dedica and a £600 budget, wants pre-ground for chaotic mornings, and a reply suggests a Bambino with ESE pods, as the note says. The note leaves out that the poster called a Bambino or Express 'too much faffing', which would have sharpened the decision. competitorGap names the rejected card and the two new 2026 signals.",
+      "suggestion": "Use this card as the in-prompt example of a good journey card."
+    }
+  ],
+  "addressedBy": null,
+  "summary": "Mixed batch. The pod-to-espresso card is the model to copy: two UK owners asking the question themselves, a revisit justified by new signals, an opened competitor page and an honest keep-your-pods path. The human approved it. The steam card is the opposite: both of its counting signals come from complaint sites, and both are outcome reports rather than an owner asking the question, yet it is labelled qualitative. Recent runs also keep repeating failed searches, including Oracle ones, and guessing BBB URLs. The most important fix is to enforce the signal-type rules (no outcome reports, no complaint-site-only cards) before a card can be labelled qualitative.",
+  "keep": [
+    "Support-only signals are labelled with the reason (a reply on a different decision, recommendations, not the card's question), as on the pod card.",
+    "The revisit rule works: competitorGap names the rejected id and the new counting signals with dates.",
+    "competitorGap separates pages the agent opened from snippet-only and failed pages (Kairos opened, Steam & Shot snippet, Seattle Coffee Gear 429).",
+    "Off-topic boards are used only with a note saying why (Singletrack).",
+    "Approximate dates from relative ages are worked out and flagged in the note.",
+    "Every card has a keep-what-you-have or no-purchase path, and commercialPath stays modest.",
+    "Sources described match what I read: Mumsnet 5478070, Best Buy Smart Grinder Pro Q&A, Trustpilot Coleman review."
+  ],
+  "promptChanges": [
+    "Under 'What counts as a signal', add: 'A review or complaint that reports how the problem ended (fixed by support, repair failed, refund refused) is an outcome report, not the question. It's support only, even when the same fault is named.'",
+    "Add under Evidence rules: 'If every counting signal comes from complaint or review aggregators, the card is `unmeasured` unless a forum, Q&A or retailer-Q&A post also counts.'",
+    "Add: 'Facts in `question`, `audience` and `pain` must come from pages you opened or from `demandSignals`. Claims seen only in a snippet belong in `competitorGap`, marked as snippet-only.'",
+    "In 'Before you return' step 2, add: 'Name the US/UK counting signal and how its market is known. A video comment with no location does not count for the market.'",
+    "Add: 'Before searching, check your recent runs for searches that came up empty. Don't rerun them or close rewordings, and spend the run on another product, journey or site.'",
+    "Add (once journeys are merged): 'A card for a reader in one of `niche.focus.journeys` counts as in focus. `demandSignals` queries with source `journey:<id>` are that journey's phrasing. A journey card still needs one specific reader and one decision, not a roundup, and a keep-what-you-have option. When a journey overlaps existing coverage, look for the narrower sub-decision rather than the covered question.'",
+    "[niche] Give the exact BBB URL: 'https://www.bbb.org/us/ca/torrance/profile/commercial-manufacturers/breville-usa-1216-100012605/complaints?page=N. Don't guess other BBB profile paths; they return 404.'",
+    "[niche] Add pod-to-espresso-without-grinder-pre-ground as the example of a good journey card: two UK owners who rule out a grinder, Mumsnet plus an off-topic board with the reason given, and a keep-your-pods path."
+  ]
+}
