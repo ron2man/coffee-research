@@ -1,0 +1,157 @@
+{
+  "tools": [
+    {
+      "id": "no-grinder-espresso-picker",
+      "title": "No grinder: new espresso machine, bean-to-cup or keep yours?",
+      "questions": [
+        {
+          "key": "now",
+          "text": "What do you make coffee with now?",
+          "options": [
+            [
+              "espresso",
+              "An entry espresso machine that takes ground coffee"
+            ],
+            [
+              "capsule",
+              "A capsule machine"
+            ],
+            [
+              "nothing",
+              "Nothing yet, or instant coffee"
+            ]
+          ]
+        },
+        {
+          "key": "bug",
+          "text": "What bugs you most about what you drink now?",
+          "options": [
+            [
+              "taste",
+              "The espresso tastes flat or weak"
+            ],
+            [
+              "stale",
+              "Even fresh pre-ground in it tastes flat by the end of the bag",
+              {
+                "now": "espresso"
+              }
+            ],
+            [
+              "milk",
+              "Mostly the milk drinks"
+            ],
+            [
+              "waste",
+              "Cost or capsule waste",
+              {
+                "now": "capsule"
+              }
+            ],
+            [
+              "time",
+              "The time it takes in the morning"
+            ]
+          ]
+        },
+        {
+          "key": "fresh",
+          "text": "Will you buy a small bag of ground coffee every week or so?",
+          "options": [
+            [
+              "yes",
+              "Yes, I can do that"
+            ],
+            [
+              "no",
+              "No, I'd rather buy coffee less often"
+            ]
+          ]
+        },
+        {
+          "key": "routine",
+          "text": "Each morning, will you fill a basket and press the coffee yourself?",
+          "options": [
+            [
+              "basket",
+              "Yes, that's fine"
+            ],
+            [
+              "button",
+              "No, I want one button"
+            ]
+          ]
+        }
+      ],
+      "results": {
+        "add-grinder": {
+          "title": "Think about a grinder, not a new machine",
+          "text": "Our judgement: if fresh pre-ground still tastes flat by the end of the bag, it's time to think about a grinder. A grinder lets you use a single-wall basket; one professional review of the Bambino Plus says to put the dual-wall baskets in a drawer once you have one. Add the grinder to the machine you have before replacing it."
+        },
+        "keep-test": {
+          "title": "Keep yours: test a week of fresh pre-ground first",
+          "text": "Before buying anything, run one week on a small bag of fresh pre-ground in the machine you have. If your manual covers ESE pods, try those too. If the drink is what you wanted, stop there and keep yours. If it still tastes flat, run this picker again."
+        },
+        "milk-first": {
+          "title": "It may be the milk, not the espresso",
+          "text": "Our judgement: if the milk drinks are what bugs you, a new espresso machine may not fix it. Keep your capsule machine for now and sort out the milk side first. If the espresso itself later feels like the problem, run this picker again."
+        },
+        "bean-to-cup": {
+          "title": "Want one button? Look at bean-to-cup instead",
+          "text": "Our judgement: if you won't fill and press a basket each morning, a manual espresso machine will feel like a chore. A bean-to-cup machine grinds and brews at one button, so look there instead. We don't cover specific models, so check reviews before you buy."
+        },
+        "keep-yours": {
+          "title": "Keep what you have for now",
+          "text": "Our judgement: on your answers, a no-grinder espresso machine adds work without fixing your main complaint. It means filling a basket each morning and buying small bags often, since the Bambino booklets say to use pre-ground within a week of grinding. Keep yours, and run this again if that changes."
+        },
+        "entry-machine": {
+          "title": "Buy an entry machine and run pre-ground in the dual-wall basket",
+          "text": "The {{product:sage-bambino}} booklet tells pre-ground users to use the dual-wall basket, which it says regulates the pressure whatever the grind, dose, tamp or freshness. The single-wall basket comes fitted, so swap it on day one. Use pre-ground within a week of grinding: buy small bags often. Don't plan on ESE pods; the booklet doesn't mention them.",
+          "productId": "sage-bambino"
+        }
+      },
+      "rules": [
+        {
+          "when": {
+            "now": "espresso",
+            "bug": "stale"
+          },
+          "result": "add-grinder"
+        },
+        {
+          "when": {
+            "now": "espresso"
+          },
+          "result": "keep-test"
+        },
+        {
+          "when": {
+            "now": "capsule",
+            "bug": "milk"
+          },
+          "result": "milk-first"
+        },
+        {
+          "when": {
+            "routine": "button"
+          },
+          "result": "bean-to-cup"
+        },
+        {
+          "when": {
+            "fresh": "no"
+          },
+          "result": "keep-yours"
+        },
+        {
+          "when": {
+            "bug": "time"
+          },
+          "result": "keep-yours"
+        }
+      ],
+      "default": "entry-machine"
+    }
+  ],
+  "skipped": []
+}
