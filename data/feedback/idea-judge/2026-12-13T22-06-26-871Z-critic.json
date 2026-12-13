@@ -1,0 +1,86 @@
+{
+  "id": "2026-12-13T22-06-26-871Z-critic",
+  "agent": "idea-judge",
+  "source": "critic",
+  "at": "2026-12-13T22:06:26.871Z",
+  "itemIds": [
+    "barista-impress-touch-steam-weak-or-dead-clear-or-claim",
+    "smart-grinder-pro-dosing-funnel-fit",
+    "pod-to-espresso-without-grinder-pre-ground"
+  ],
+  "findings": [
+    {
+      "severity": "major",
+      "itemIds": [
+        "pod-to-espresso-without-grinder-pre-ground",
+        "barista-impress-touch-steam-weak-or-dead-clear-or-claim"
+      ],
+      "problem": "The judge still passes `decisions` to StructuredOutput as a serialized string, so the first call fails. This is the third critic report of the problem. Two earlier findings and their proposed prompt changes have not fixed it.",
+      "evidence": "recentRuns 2026-12-13T09:06 and 2026-12-11T15:06 both show 'StructuredOutput was called with input that could not be parsed as JSON ... {\"decisions\":', with input arriving as __unparsedToolInput.raw containing \\\"decisions\\\". The 2026-12-10 run failed the same way. Only the 2026-12-12 run succeeded on its first call.",
+      "suggestion": "Put the output rule last in the prompt and make it a short checklist, with a minimal literal example of the call shape: an object whose decisions key holds an array, not a string. If a prompt-only fix keeps failing, the engine should accept a stringified decisions value and parse it."
+    },
+    {
+      "severity": "major",
+      "itemIds": [
+        "pod-to-espresso-without-grinder-pre-ground"
+      ],
+      "problem": "The judge advanced a card without trying to open the primary source or any competitor page. The run made 2 fetches, both on the demand signals, and 0 failed. The cap at 3 is honest, but no attempt was made. The pod card's whole decision rule depends on which machines accept ESE pods and pressurised baskets, and research inherits that gap unexamined. This repeats the open 2026-12-07 finding about giving up on primary sources, except this time nothing was tried at all.",
+      "evidence": "evidenceFeasibility: 'Capped at 3: I did not open the key source, which is a manufacturer page confirming pressurised-basket or ESE pod support'. competitorGap: 'all from the search snippet ... I score 3 without opening them'. recentRuns 2026-12-13: searches 1, fetches 2, failedFetches 0.",
+      "suggestion": "Before advancing a card, make at least one real attempt at the primary source and open the top competitor result you name. If both stay unopened, write that the advance rests on unverified feasibility and gap, and weigh that when choosing."
+    },
+    {
+      "severity": "major",
+      "itemIds": [
+        "pod-to-espresso-without-grinder-pre-ground",
+        "barista-impress-touch-steam-weak-or-dead-clear-or-claim"
+      ],
+      "problem": "Focus is applied as the product cluster only. The human direction of 2026-12-13 adds reader journeys to niche.focus (pods to espresso, a first grinder, built-in to separate grinder). Under that rule the pod card is inside the focus, not 'outside the Breville focus cluster'. The steam card's rejection also cites being outside the focus as a factor, but the prompt says focus only breaks ties when evidence is comparable.",
+      "evidence": "Pod advance reason: 'The card is outside the Breville focus cluster'. Steam reject reason: 'and the Barista Touch/Impress line is outside the current focus' (total 19, so the bar alone decided it). Open human note 2026-12-13T09:22 asks for journeys to count once PR #72 is merged.",
+      "suggestion": "Read niche.focus.journeys as well as focus products. Cite focus only as a tiebreak between cards that cleared the bar, never as an added reason to reject one below it. For journey topics, score competitorGap against generic transition roundups, which usually already cover the topic."
+    },
+    {
+      "severity": "minor",
+      "itemIds": [
+        "smart-grinder-pro-dosing-funnel-fit"
+      ],
+      "problem": "After a 429 the judge didn't retry and didn't open the grinder manual's cradle section, although the cradle switch is the claim the guide depends on. The open 2026-12-07 finding asked for a retry after a 429. The 3 cap is correct, but research gets a gap the judge could have closed.",
+      "evidence": "recentRuns 2026-12-12: seattlecoffeegear.com/products/breville-dosing-funnel-54mm returned 'HTTP 429 ... Retry-After: 60', with no second attempt. evidenceFeasibility: 'I didn't open the grinder manual's cradle section'.",
+      "suggestion": "Retry a 429 once. Name the decisive claim (here, whether the cradle switch triggers with a funnel fitted) and make one attempt at its source, such as the manualslib.mx copy of the Smart Grinder Pro manual, before capping."
+    },
+    {
+      "severity": "minor",
+      "itemIds": [
+        "smart-grinder-pro-dosing-funnel-fit"
+      ],
+      "problem": "Spot-check passed: no problem found. Both funnel sources say what the judge claimed.",
+      "evidence": "The Best Buy Q&A 6594656 has Tina asking about the Smart Grinder Pro, and Breville support answers 'not compatible with stand-alone grinders', 54mm, BES870/878/880. It is dated '1 year ago', which matches 'about 2025-12'. Breville's en-ca bea201neu0zna1 lists only the Barista models (BES880, 878, 876, 881, 870) and never names the Smart Grinder Pro.",
+      "suggestion": "Keep describing sources this precisely."
+    },
+    {
+      "severity": "minor",
+      "itemIds": [
+        "barista-impress-touch-steam-weak-or-dead-clear-or-claim"
+      ],
+      "problem": "The open finding 2026-12-12 said the 2026-12-11 run spent a search on 'Breville Barista Touch Impress steam wand weak no steam fix', a topic no input card covered. That was wrong: the same run judged the steam card (output at 2026-12-11T15:06:43). The search was that card's competitor search, as step 2 requires.",
+      "evidence": "outputs: barista-impress-touch-steam-weak-or-dead-clear-or-claim at 2026-12-11T15:06:43, matching recentRuns 2026-12-11T15:06:43 with searches for both the out-of-warranty card and the steam card.",
+      "suggestion": "Tuner: close that finding and drop the 'Spend searches only on cards in this input' prompt change, since the judge already does this."
+    }
+  ],
+  "addressedBy": null,
+  "summary": "The decisions in this batch are sound and accurate. The steam card was rejected correctly because no signal matched its trigger. The funnel card's claims checked out against Best Buy and Breville. The pod card's advance is defensible on two UK signals. The biggest fix is still output reliability: StructuredOutput failed to parse on the first call again on 2026-12-11 and 2026-12-13, after two critic findings. Second, the judge advances cards without trying to open the primary source or the top competitor page.",
+  "keep": [
+    "Trigger matching on signals: the steam card's demand stayed at 3 because 'neither person asks the clear-or-claim question', and the pod card's reason flags two specific overstatements (no single dial-in ask, 'the Sage itself too much faff') so research doesn't inherit them.",
+    "Unopened signals are named and excluded ('Mumsnet 5442640 and 5480905 were not opened and count for nothing').",
+    "The snippet rule holds: competitorGap never drops below 3 on snippets, and the reason says 'from the search snippet'.",
+    "Advance reasons give research precise warnings (Breville says not compatible with standalone grinders, the Seattle Coffee Gear reviews conflict, the Best Buy detection complaint is about a Barista Touch Impress).",
+    "Signal markets are stated per signal (US, GB, market unknown), and related items are cited with their status ('rejected in this run', 'published', 'archived')."
+  ],
+  "promptChanges": [
+    "In Output: End the prompt with a checklist: (1) build the decisions array as a value, not text; (2) call StructuredOutput with { decisions: [ ... ] }, never with a string; (3) replace any double quote or typographic quote in a reason with a straight single quote before calling.",
+    "In Choosing: Before advancing a card, make at least one attempt at its primary source and open the competitor result you name. If neither was opened, say in the advance reason that feasibility and gap are unverified.",
+    "In How to judge: niche.focus includes products and reader journeys. An idea about a journey's reader is inside the focus. Focus is only a tiebreak between cards that clear the bar, never a reason to reject one below it.",
+    "In step 2: For a journey or transition topic (switching from pods, a first grinder), check whether a generic roundup already answers it. Score competitorGap above 3 only if the card's specific reader or constraint is missing from results you opened.",
+    "Remove the earlier proposed change 'Spend searches only on cards in this input'. It came from a misread of a two-card run.",
+    "[niche] For Smart Grinder Pro questions, try the manualslib.mx copy of the grinder manual. Seattle Coffee Gear product pages return 429 with Retry-After 60, so retry once."
+  ]
+}
