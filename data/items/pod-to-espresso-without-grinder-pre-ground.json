@@ -3,11 +3,11 @@
   "id": "pod-to-espresso-without-grinder-pre-ground",
   "type": "new-post",
   "niche": "coffee",
-  "status": "passed",
+  "status": "published",
   "attempts": 0,
   "revisions": 1,
   "createdAt": "2026-12-13T08:10:05.131Z",
-  "updatedAt": "2026-12-13T18:05:49.510Z",
+  "updatedAt": "2026-12-14T19:05:28.852Z",
   "artifacts": {
     "idea": "data/ideas/pod-to-espresso-without-grinder-pre-ground.json",
     "idea-judge": "data/idea-scores/pod-to-espresso-without-grinder-pre-ground.json",
@@ -74,6 +74,13 @@
       "to": "passed",
       "by": "post-judge",
       "reason": "Query: espresso machine without a grinder pre-ground coffee; pages opened: 3 (https://www.seattlecoffeegear.com/blogs/scg-blog/the-best-espresso-machine-grinder-combos, https://www.pwice.com/best-espresso-machines-without-grinders/, https://www.coffee-spirit.maxicoffee.com/en-gb/guide/the-best-ground-coffee-for-espresso-machines/); links: 0 inline, 1 guide (budget 2).\n\nPages I dropped:\n- The home-barista.com results, under the niche rule.\n- Wayfair, which returned 429.\n- Tom's Guide. The fetch came back truncated to navigation only, and the headline is about upgrades for cheap machines, which is off-topic.\n\nThe maxicoffee page did not rank in the snippet list (only its en-gb root did), so I opened the guide itself. I also opened faucetfam.com/best-espresso-machine-without-grinder. It's an affiliate roundup with no basket or ESE content, and I didn't use it as one of the three.\n\nThe revision fixed the previous blocking problem. The milk advice now agrees with itself. The capsule bullet reads \"Mostly the milk drinks, and the espresso under them is fine\". The ending reads \"If the espresso itself is what falls short and most of what you make is milk drinks, choose the {{short:bambino-plus}}\".\n\nThe post beats all three opened pages on the reader's actual decision:\n- the maker's own \"regulate the pressure\" wording for dual-wall baskets\n- a day-one warning that the single-wall basket comes fitted\n- a one-week freshness window from the manual\n- an ESE caveat for the Bambino machines\n- a free week-long test on the machine the reader already owns\n\nUnits: no temperature, weight, volume or tamp force appears in any step the reader acts on. Market check: tokens resolve in both markets, and a bare \"Bambino\" or \"Bambino Plus\" names the same model under both brands. The Dedica is described generically, so the automated warning is non-blocking. The guide bambino-leave-pressurized-basket-for-your-grinder is published, and the tool no-grinder-espresso-picker exists.\n\nofferIds (sage-bambino, bambino-plus) match what the post tells the reader to buy and aren't products the reader owns. The bean-to-cup route has no card or offer. The post doesn't name a model for it, so no offer is missing. It does still steer some readers toward a bean-to-cup purchase that has no card, and the optional items record this. The automated checks have no blocking items."
+    },
+    {
+      "at": "2026-12-14T19:05:28.852Z",
+      "from": "passed",
+      "to": "published",
+      "by": "scheduler",
+      "reason": "content/published/pod-to-espresso-without-grinder-pre-ground.md is on main"
     }
   ]
 }

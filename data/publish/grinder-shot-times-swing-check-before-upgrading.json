@@ -1,0 +1,10 @@
+{
+  "itemId": "grinder-shot-times-swing-check-before-upgrading",
+  "slug": "grinder-shot-times-swing-check-before-upgrading",
+  "status": "open",
+  "branch": "publish/grinder-shot-times-swing-check-before-upgrading",
+  "sha": "48a738eee124144b2fc94f1d3d8d8e352fce635c",
+  "prUrl": "https://github.com/ron2man/coffee-research/pull/78",
+  "requestedBy": "scheduler (passed the judge)",
+  "at": "2026-12-14T19:05:51.335Z"
+}

@@ -7,7 +7,7 @@
   "attempts": 0,
   "revisions": 0,
   "createdAt": "2026-12-14T12:09:19.821Z",
-  "updatedAt": "2026-12-14T18:06:45.920Z",
+  "updatedAt": "2026-12-14T19:05:50.707Z",
   "artifacts": {
     "idea": "data/ideas/grinder-shot-times-swing-check-before-upgrading.json",
     "idea-judge": "data/idea-scores/grinder-shot-times-swing-check-before-upgrading.json",
@@ -15,7 +15,8 @@
     "angle": "data/briefs/grinder-shot-times-swing-check-before-upgrading.json",
     "toolsmith": "data/tools/grinder-shot-times-swing-check-before-upgrading.json",
     "writer": "content/drafts/grinder-shot-times-swing-check-before-upgrading.json",
-    "post-judge": "data/reviews/grinder-shot-times-swing-check-before-upgrading.json"
+    "post-judge": "data/reviews/grinder-shot-times-swing-check-before-upgrading.json",
+    "illustrator": "data/illustrations/grinder-shot-times-swing-check-before-upgrading.json"
   },
   "history": [
     {

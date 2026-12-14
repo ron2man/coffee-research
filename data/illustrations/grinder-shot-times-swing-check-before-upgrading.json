@@ -1,0 +1,8 @@
+{
+  "drawing": {
+    "id": "slipped-zero-and-two-shots",
+    "alt": "Line drawing of a grinder dial with its pointer turned off the zero mark, beside two cups under unequal coffee streams. The pointer and both streams are red.",
+    "caption": "Same setting, different shots: check the dial's zero point before you blame the grinder.",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 180\" width=\"240\" height=\"180\" fill=\"none\" stroke=\"#111\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n<circle cx=\"80\" cy=\"96\" r=\"50\"/>\n<polygon points=\"72,28 88,28 80,40\"/>\n<path d=\"M80 54v6M56 54l3 6M104 54l-3 6M38 72l6 3M122 72l-6 3\"/>\n<circle cx=\"80\" cy=\"96\" r=\"5\" fill=\"#111\"/>\n<path d=\"M80 96l18-30\" stroke=\"#d92b22\"/>\n<path d=\"M150 56h20M194 56h20\"/>\n<path d=\"M160 64v56\" stroke=\"#d92b22\"/>\n<path d=\"M204 64v8M204 82v8M204 100v8\" stroke=\"#d92b22\"/>\n<path d=\"M144 128h32v12a10 10 0 0 1-10 10h-12a10 10 0 0 1-10-10z\"/>\n<path d=\"M188 128h32v12a10 10 0 0 1-10 10h-12a10 10 0 0 1-10-10z\"/>\n<path d=\"M136 162h94\"/>\n</svg>"
+  }
+}
