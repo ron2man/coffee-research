@@ -3,15 +3,16 @@
   "id": "grinder-shot-times-swing-check-before-upgrading",
   "type": "new-post",
   "niche": "coffee",
-  "status": "researched",
+  "status": "briefed",
   "attempts": 0,
   "revisions": 0,
   "createdAt": "2026-12-14T12:09:19.821Z",
-  "updatedAt": "2026-12-14T14:09:12.889Z",
+  "updatedAt": "2026-12-14T15:07:10.508Z",
   "artifacts": {
     "idea": "data/ideas/grinder-shot-times-swing-check-before-upgrading.json",
     "idea-judge": "data/idea-scores/grinder-shot-times-swing-check-before-upgrading.json",
-    "research": "data/research/grinder-shot-times-swing-check-before-upgrading.json"
+    "research": "data/research/grinder-shot-times-swing-check-before-upgrading.json",
+    "angle": "data/briefs/grinder-shot-times-swing-check-before-upgrading.json"
   },
   "history": [
     {
@@ -34,6 +35,13 @@
       "to": "researched",
       "by": "research",
       "reason": "The check-before-upgrading path is now supported by evidence. The manufacturers' documents cover four of the checks. The Mazzer Philos manual gives a full adjustment-disk zeroing procedure, a dial-tension gasket against drift, and a line that dose weight and filter cleaning affect flow. Niche's calibration page and manual say a misaligned zero point grinds coarser than the dial shows, and they say when to recalibrate. Eureka's handbook says a neglected grinder loses dose and grind precision, and it gives no user calibration procedure. Owner reports cover the symptoms: the Philos owner's recalibration helped, the Niche owner's second back-to-back shot ran faster (a reply suggested purging), the Eureka owner still saw variation after cleaning and alignment, and the Atom owner's shot times changed as the hopper emptied. All owner evidence still comes from Coffee Time; no second venue turned up readable threads. No professional measurement sets a threshold for 'the grinder really is the limit', so the writer should present the upgrade rule as a decision rule, not a measured finding. There are two new cards: mazzer-philos (catalog gap) and a one-claim eureka-atom-75 card."
+    },
+    {
+      "at": "2026-12-14T15:07:10.508Z",
+      "from": "researched",
+      "to": "briefed",
+      "by": "angle",
+      "reason": "There is a distinct contribution. None of the three opened competitors mentions zero-point calibration, hopper level or a rule for when an upgrade is justified, and our evidence includes manufacturer zeroing and calibration procedures plus one owner whose swing improved after recalibrating. Searches run: the reader's question as written, a Reddit-style forum query, a CoffeeSnobs site: query and a second Reddit-style query. No Reddit or CoffeeSnobs page came back; the results were mostly Home-Barista (403, not used) and Clive Coffee. Clive Coffee's 'Why your espresso shots are never the same' returned 403 and was replaced. Three pages were opened this run: Espresso Outlet, the Complete Home Barista FAQ and Coffee Time thread 4009 (the forum page). All owner evidence is still from one UK forum. There is no measured threshold for 'the grinder is the limit', so the upgrade branch is written as an editorial decision rule, and the split-batch test is editorial judgement, not a sourced procedure."
     }
   ]
 }

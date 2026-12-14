@@ -1,0 +1,89 @@
+{
+  "thesis": "If your shot times swing at the same grind setting, recalibrate the grinder and pin down your inputs before buying a new one: an upgrade won't fix causes it doesn't control.",
+  "reader": "Owners of a separate prosumer grinder (Eureka Mignon Specialità or Atom 75, Mazzer Philos, Niche Zero) who weigh their dose but see shot times swing by 10 to 25 s or more at the same setting, and are pricing an upgrade such as a Niche Zero. UK and US alike.",
+  "readerDecision": "Whether the grinder really is the cause and an upgrade is justified, or whether a free check (calibration, purging, hopper level, dose and yield, prep) explains the swing, with the current grinder kept.",
+  "whatCompetitorsMiss": [
+    "None of the three opened pages mentions zero-point calibration, even though Niche says a misaligned zero grinds coarser than the dial shows and Mazzer prints a home zeroing procedure. Espresso Outlet only checks whether the adjustment collar is drifting.",
+    "None of the three tells the reader that the right calibration step depends on the grinder: Philos and Niche owners can zero at home from the manual, but Eureka's Mignon handbook has no user calibration procedure and refers owners to specialist personnel.",
+    "None of the three pages mentions hopper level (shot times changing as a hopper runs down). Espresso Outlet mentions coffee ageing only in passing, as a cause of slowing over days, not as a step.",
+    "None gives a rule for when the grinder really is the limit, or warns that an owner of a 'virtually zero retention' grinder (Niche Zero) reports the same back-to-back symptom. The Coffee Time thread ends with recalibration helping, but gives no diagnostic order.",
+    "None sorts the checks by when the swing happens (first versus second shot, after a setting change or clean, as the hopper empties, day to day), which is how owners describe the problem."
+  ],
+  "ourContribution": "diagnosis",
+  "contributionDetail": "A pattern-first diagnosis delivered as a troubleshooter (grinder-shot-swing-troubleshooter). Q1: Are dose and yield weighed every shot? If not, start there: Mazzer's manual says dose weight and filter cleaning affect flow, not just grind (mazzer-philos/percolation-conditions). Q2: When does the swing happen? (a) Right after a grind change, a deep clean or burr work: calibration branch. Niche recommends recalibrating after disassembly or a deep clean, every 3 to 6 months, or when settings feel slipped (niche-zero/calibration-when). A misaligned zero grinds coarser than the dial shows (niche-zero/calibration-zero-point), and the Niche manual names incorrect calibration as the cause when the grind doesn't match the setting (niche-zero/manual-grind-mismatch). Philos: follow Mazzer's adjustment-disk zeroing (mazzer-philos/adjustment-disk-zeroing), clean the mating surfaces when refitting the burr carrier (mazzer-philos/alignment-clean-mating-surfaces), and if the dial seems to move, raise the adjustment-gasket resistance and re-zero (mazzer-philos/adjustment-strength-gasket). Mignon: the handbook has no user calibration procedure, so this is a dealer or service question, not a home step (eureka-mignon-specialita/no-user-calibration-procedure). Keep it clean, since Eureka says neglect costs dose and grind precision (eureka-mignon-specialita/cleaning-affects-precision). Supporting case: one Philos owner's 42 s / 15 s swing became more consistent after recalibrating to the manufacturer's instructions (mazzer-philos/owner-recalibration-helped). (b) First and second back-to-back shots differ: retention and purge branch. One Niche Zero owner reports exactly this, and another owner suggested a 2 to 3 g purge at the start of the day; the fix is unconfirmed (niche-zero/owner-second-shot-faster). Try a purge before the first shot as a free test (editorial judgement). (c) Times drift as a hopper empties: keep the hopper topped up or single-dose (eureka-atom-75/owner-hopper-level). (d) None of these, or variation persists after cleaning and alignment (eureka-mignon-specialita/owner-variation-after-alignment): run the split-batch test. Q3, the split-batch test (editorial judgement, not a sourced procedure): grind one batch big enough for two doses, stir it, weigh out two identical doses and pull both shots with identical prep. If the two shots still differ a lot, the grinder isn't the main cause, so look at prep and the machine. If they now match but separately ground doses don't, the grinder's output is the variable. The upgrade rule is an editorial decision rule with no measured threshold: consider a new grinder only when the grinder is calibrated (or, for a Mignon, checked by service), inputs are weighed, purging and hopper level are handled, and the split-batch test points at the grinder. Even then, a Niche Zero is not a guaranteed fix: Niche calls it 'virtually zero retention' (manufacturer wording, niche-zero/retention-manufacturer), and an owner still reports the back-to-back symptom. No existing guide on the site covers separate-grinder calibration, so the post carries no {{guide:}} links.",
+  "mustInclude": [
+    "Recommendation in the first paragraph: before you price a new grinder, recalibrate the one you own (or have it checked) and weigh dose and yield every shot. Most swings in the owner reports have causes a grinder swap wouldn't fix, and recalibrating helped one owner.",
+    "Triage by when the swing happens (after a change or clean / first vs second shot / as the hopper empties / persists anyway), each with one free test the reader can run on their own grinder today.",
+    "Per-grinder calibration line: Philos and Niche Zero owners can zero at home from the manufacturer's own procedure (link the manual in sources, don't reprint every step). For the Mignon, the handbook gives no user procedure, so it's a dealer or service check.",
+    "The split-batch test (one batch ground for two doses, stirred and split), framed as our own suggested test, not a manufacturer procedure, with what each result means.",
+    "The upgrade rule, stated plainly as our decision rule with no measured threshold behind it, plus the honest caveat that a Niche Zero owner reports the same back-to-back symptom, so 'virtually zero retention' is manufacturer wording, not a fix guarantee.",
+    "Keep-yours path and ending: if the free checks fix it, keep the grinder. If the split-batch test points at the grinder, contact the dealer or service first (especially for a Mignon) before buying. Only then consider an upgrade.",
+    "'When I'd choose differently': the reader has done every check, the split-batch test points at the grinder and service found nothing. Then a different grinder is reasonable, chosen on calibration access and single-dose workflow, not on a retention claim alone.",
+    "One post for both markets: the advice is the same in the UK and US. Name the Philos, Mignon Specialità and Atom 75 by plain model name (their cards have no market variants), and use {{product:niche-zero}} for the Niche."
+  ],
+  "leaveOut": [
+    "Prices and price comparisons between grinders.",
+    "Retention figures in grams for any grinder (none measured or verified; the Balance Journal 2.1 g figure is unknown).",
+    "Complete Home Barista's 5-shot spread bands (under 2 s / 2-5 s / 5+ s): unsourced, so no seconds threshold for 'grinder at fault'.",
+    "Any claim that a Niche Zero or any single-dose grinder fixes shot-time swings.",
+    "Humidity and hygrometer advice, burr temperature theories and bean ageing or degassing detail: no manufacturer source for these grinders. At most, one line that the same bag changes over days, labelled as general.",
+    "Home-Barista thread anecdotes and the Clive Coffee guides (not readable; snippets only).",
+    "Eureka zero-point reset procedures from unofficial sources (none verified).",
+    "Spec tables, burr sizes, grinder history, generic puck-prep tutorials beyond one line.",
+    "'We tested' or any measured shot times of our own."
+  ],
+  "assets": [
+    "grinder-shot-swing-troubleshooter"
+  ],
+  "offerTouchpoints": [
+    {
+      "role": "dont-buy",
+      "productId": "eureka-mignon-specialita"
+    },
+    {
+      "role": "dont-buy",
+      "productId": "mazzer-philos"
+    },
+    {
+      "role": "alternative",
+      "productId": "niche-zero"
+    }
+  ],
+  "claimIds": [
+    "mazzer-philos/adjustment-disk-zeroing",
+    "mazzer-philos/percolation-conditions",
+    "mazzer-philos/adjustment-strength-gasket",
+    "mazzer-philos/alignment-clean-mating-surfaces",
+    "mazzer-philos/owner-recalibration-helped",
+    "niche-zero/calibration-zero-point",
+    "niche-zero/calibration-when",
+    "niche-zero/manual-grind-mismatch",
+    "niche-zero/retention-manufacturer",
+    "niche-zero/owner-second-shot-faster",
+    "eureka-mignon-specialita/cleaning-affects-precision",
+    "eureka-mignon-specialita/no-user-calibration-procedure",
+    "eureka-mignon-specialita/owner-variation-after-alignment",
+    "eureka-atom-75/owner-hopper-level"
+  ],
+  "competitorsReviewed": [
+    {
+      "url": "https://espressooutlet.com/blogs/news/reasons-for-espresso-shot-variation-inconsistencies-and-imperfections",
+      "summary": "Opened this run. A retailer blog with a sound input-first order: weigh dose and yield, purge after grind changes, check the adjustment collar isn't drifting, puck prep, warm-up, cleaning, then mechanical faults. It misses zero-point calibration, hopper level, the per-grinder difference in who can calibrate, and any guidance on when a grinder upgrade is justified. Coffee ageing appears only in passing."
+    },
+    {
+      "url": "https://completehomebarista.com/faqs/troubleshooting/espresso-inconsistent-shot-times/",
+      "summary": "Opened this run. An editorial FAQ that ranks retention first, then dose, tamping, temperature and channeling, with fixes such as single-dosing, a 0.1 g scale, WDT and a 1-2 g purge. It never mentions calibration or the zero point, hopper level, bean age or setting drift, and says nothing on when to replace the grinder. For this reader, who already weighs and has cleaned, it stops short."
+    },
+    {
+      "url": "https://coffeetime.freeflarum.com/api/discussions/4009",
+      "summary": "Opened this run (forum). A Mazzer Philos owner on a Profitec Move 2 gets 42 s at setting 34 and 15 s back at 35. Only the opening post and their later post were visible: shots became 'a little more consistent' after recalibrating to the manufacturer's instructions, and they find dose finishing necessary for now. It shows the reader's exact situation but gives no diagnostic order and no upgrade rule."
+    }
+  ],
+  "titleOptions": [
+    "Shot times swinging at the same grind setting? Check before upgrading",
+    "Thinking of a {{product:niche-zero}} for shot swings? Calibrate first",
+    "Same grind setting, different shot times? It may not be your grinder"
+  ],
+  "slug": "grinder-shot-times-swing-check-before-upgrading",
+  "metaDescription": "Shots swing at one grind setting? A short troubleshooter: zero point, purging, hopper level and a split-dose test before you buy a new grinder."
+}
