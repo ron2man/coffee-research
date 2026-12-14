@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "single-boiler-owner-dual-boiler-worth-it-for-your-drinks",
+  "type": "new-post",
+  "niche": "coffee",
+  "status": "idea",
+  "attempts": 0,
+  "revisions": 0,
+  "createdAt": "2026-12-14T20:10:09.113Z",
+  "updatedAt": "2026-12-14T20:10:09.113Z",
+  "artifacts": {
+    "idea": "data/ideas/single-boiler-owner-dual-boiler-worth-it-for-your-drinks.json"
+  },
+  "history": [
+    {
+      "at": "2026-12-14T20:10:09.113Z",
+      "from": null,
+      "to": "idea",
+      "by": "idea",
+      "reason": "generated"
+    }
+  ]
+}

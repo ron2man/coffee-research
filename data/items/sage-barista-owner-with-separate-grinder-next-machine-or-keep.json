@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "sage-barista-owner-with-separate-grinder-next-machine-or-keep",
+  "type": "new-post",
+  "niche": "coffee",
+  "status": "idea",
+  "attempts": 0,
+  "revisions": 0,
+  "createdAt": "2026-12-14T20:10:09.112Z",
+  "updatedAt": "2026-12-14T20:10:09.112Z",
+  "artifacts": {
+    "idea": "data/ideas/sage-barista-owner-with-separate-grinder-next-machine-or-keep.json"
+  },
+  "history": [
+    {
+      "at": "2026-12-14T20:10:09.112Z",
+      "from": null,
+      "to": "idea",
+      "by": "idea",
+      "reason": "generated"
+    }
+  ]
+}

@@ -4,14 +4,23 @@
   "note": "Operator, 2026-12-14, Ron's direction to go beyond Breville and into premium gear. Leads opened today: Coffee Time 3995 'Time for a new Machine' (Sargan, 2026-11-18, UK forum: Sage Barista Pro owner who now uses a separate DF54, wants a machine without a grinder, with PID and good milk for flat whites, up to GBP 1,000, weighing a Bambino Plus against a Lelit Victoria). Support only, overlaps the published guide upgrade-from-barista-express-worth-it (which covers grinder first, dual boiler or Oracle): Coffee Time 3903 'Upgrade time' (Arron24, 2026-09-02, Sage Barista Express owner whose partner now drinks lattes; wants fast heat-up and to steam while brewing; shortlist Wendougee Lita, Gemilai Ele, Sage Dual Boiler). The new angle is the reader who already did the grinder step. Keep-yours path: keep the Barista Pro and use it with the new grinder. Find a US signal too (Reddit posts in demandSignals.web). Coffee Time (coffeetime.freeflarum.com) is a UK enthusiast forum (prices in GBP, Bella Barista as the shop) that loads from here; the thread pages hide dates, so open https://coffeetime.freeflarum.com/api/discussions/<id> to read the opening post with its createdAt date, and /api/discussions?filter[q]=<words>&sort=-createdAt to find threads. Only the opening post and a few replies come back in full, so count only what you can read. Same evidence bar as any card.",
   "by": "root",
   "at": "2026-12-14T11:30:16.888Z",
-  "status": "open",
-  "considered": 1,
-  "itemIds": [],
+  "status": "used",
+  "considered": 2,
+  "itemIds": [
+    "sage-barista-owner-with-separate-grinder-next-machine-or-keep"
+  ],
   "attempts": [
     {
       "at": "2026-12-14T12:09:19.818Z",
       "cards": [],
       "why": "No card. Opened Coffee Time 3995 (Sargan, 2026-11-18: Sage Barista Pro plus a DF54, Bambino Plus vs Lelit Victoria up to GBP 1,000) as one counting signal. 3903 (Arron24, Sage Barista Express, 2026-09-02) doesn't say they already use a separate grinder, so it's support only and overlaps the published upgrade-from-barista-express-worth-it guide. The coffeeforums.co.uk thread with the same Barista Pro plus DF54 text in demandSignals can't be read and looks like the same poster. Coffee Time searches for 'Sage upgrade machine' and 'Barista Express' turned up no second owner. A web search for a US owner found only publisher comparisons and a Home-Barista 'Bambino Plus vs single boiler' snippet (unreadable). No demandSignals Reddit posts cover it. Leave the seed open."
+    },
+    {
+      "at": "2026-12-14T20:10:09.110Z",
+      "cards": [
+        "sage-barista-owner-with-separate-grinder-next-machine-or-keep"
+      ],
+      "why": "Became the card sage-barista-owner-with-separate-grinder-next-machine-or-keep. I opened the Coffee Time API for 3995 (Sargan, Barista Pro + DF54, counting) and searched Coffee Time for 'bambino', 'sage upgrade' and 'dual boiler upgrade'. That found 3974/3971: Dazzer12, a UK Oracle Jet owner who stopped using the built-in grinder, bought a Fellow Opus 2, sold the Jet and is choosing a fast-heating dual boiler, counted once. 3506 (Barista Express owner with no separate grinder) is support only. 3903 (Arron24) wasn't reopened, because the operator marked it support only and it overlaps the published Barista Express upgrade guide. I found no US signal: coffeegeek.com and coffeeforums.com searches turned up only old threads or first-time buyers, and demandSignals.web has no Reddit post on this. The only other lead is a coffeeforums.co.uk snippet with Sargan's wording, which can't be read from here. Reddit and Home-Barista weren't searched (unreachable). Both counting signals are from Coffee Time (UK)."
     }
   ]
 }

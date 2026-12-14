@@ -4,14 +4,23 @@
   "note": "Operator, 2026-12-14, Ron's direction to cover premium gear. Leads opened today: Coffee Time 3701 'Lelit Elizabeth or Bianca' (foggydrake, 2026-03-18, UK forum: four years on a Rancilio Silvia, wants a dual boiler, unsure about the Elizabeth's learning curve or going straight to the Bianca; drinks espresso, long blacks and flat whites; a later post by the same person on 2026-03-26 says they ordered the Bianca, so only the opening post is the question). Coffee Time 3361 'c.GBP 1500 - what espresso machine to buy?' (smallblueplanet, 2025-06-04, UK forum: Gaggia Classic clogged with scale, one Americano a day and the odd cappuccino, wants PID and easy upkeep; a reply from delta76 on 2025-10-22 says a single boiler is enough without milk drinks and to spend on the grinder). Coffee Time 3550 (2025-11-06) is from India, support only. The decision: does what you drink (milk or not, how many) justify a dual boiler, and keep-yours path: keep the single boiler (add a PID or a better grinder). Coffee Time (coffeetime.freeflarum.com) is a UK enthusiast forum (prices in GBP, Bella Barista as the shop) that loads from here; the thread pages hide dates, so open https://coffeetime.freeflarum.com/api/discussions/<id> to read the opening post with its createdAt date, and /api/discussions?filter[q]=<words>&sort=-createdAt to find threads. Only the opening post and a few replies come back in full, so count only what you can read. Same evidence bar as any card.",
   "by": "root",
   "at": "2026-12-14T11:30:19.306Z",
-  "status": "open",
-  "considered": 1,
-  "itemIds": [],
+  "status": "used",
+  "considered": 2,
+  "itemIds": [
+    "single-boiler-owner-dual-boiler-worth-it-for-your-drinks"
+  ],
   "attempts": [
     {
       "at": "2026-12-14T12:09:19.818Z",
       "cards": [],
       "why": "No card. Opened Coffee Time 3701: foggydrake had already decided on a dual boiler and asks Elizabeth vs Bianca, not whether a dual boiler is worth it for what they drink, so it's support only. Opened 3361: smallblueplanet's Gaggia Classic had died and they are choosing a replacement (a buyer, not keeping a working single boiler). A delta76 reply says a single boiler is enough without milk drinks, which is a recommendation, support only. Didn't find a second owner of a working single boiler asking the 'is it worth it' question this run. Coffee Time 3976 (E61 thoughts) was not opened."
+    },
+    {
+      "at": "2026-12-14T20:10:09.111Z",
+      "cards": [
+        "single-boiler-owner-dual-boiler-worth-it-for-your-drinks"
+      ],
+      "why": "Became the card single-boiler-owner-dual-boiler-worth-it-for-your-drinks. I opened 3701 (foggydrake, Silvia owner, Elizabeth vs Bianca, counting) and 3361 (smallblueplanet, Gaggia Classic broke). 3361 is support only, because the machine is dead and the question is which machine to buy, not whether a dual boiler is worth it. A Coffee Time search for 'silvia' found 3384 (asarhan04, sold a Silvia, wants a dual boiler for guests' milk drinks, budget in USD), counted as the second signal. 3227 (MaraX owner) is an HX owner, not a single-boiler owner, so not used. coffeegeek.com forum hits were all older than 24 months; coffeeforums.com only had a 2023 first-time buyer. Seattle Coffee Gear's dual-boiler article was opened for the competitor gap. Both counting signals are from Coffee Time."
     }
   ]
 }

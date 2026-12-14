@@ -1,0 +1,44 @@
+{
+  "id": "sage-barista-owner-with-separate-grinder-next-machine-or-keep",
+  "seedId": "2026-12-14-i-already-moved-from-a-barista-pro-or-barista-express-to-a-s",
+  "question": "I already use a separate grinder with my Sage (Breville) Barista Pro, Express or Oracle. Should I sell it and buy an espresso machine without a grinder, which kind, or keep the one I have?",
+  "audience": "Owners of a Sage (Breville in the US) machine with a built-in grinder (Barista Pro, Barista Express, Oracle Jet) who have already bought a separate grinder (for example a DF54 or Fellow Opus 2) and now weigh a grinderless machine. The evidence comes from UK enthusiasts. Most drink milk drinks (flat whites, lattes), and the budget runs from about a Bambino Plus up to around £1,000 or a fast-heating dual boiler.",
+  "market": "GB",
+  "language": "en",
+  "pain": "Their built-in grinder now sits unused, and the shortlist for a grinderless machine runs from a cheap Bambino Plus to a Lelit Victoria or a dual boiler like the Profitec Move or Wendougee Lita, with no clear rule for whether to switch.",
+  "decision": "Keep the current Sage machine as the brewer with the new grinder, swap to a cheap grinderless machine (Bambino Plus), or step up to a PID single boiler or compact dual boiler. The choice depends on what they drink and what actually bugs them (heat-up, milk, temperature, warming shots). This card's reader has already done the grinder step. The sibling card's reader comes from a single boiler, not a Sage machine with a built-in grinder.",
+  "contentType": "buying-decision",
+  "demand": {
+    "kind": "qualitative",
+    "signals": [
+      {
+        "url": "https://coffeetime.freeflarum.com/api/discussions/3995",
+        "date": "2026-11-18",
+        "note": "Counting, UK market (Coffee Time is a UK forum; poster prices in GBP). Sargan's 'Time for a new Machine': they own a Sage Barista Pro but moved to a separate DF54 grinder and are thinking of selling the Barista. They want a machine without a grinder that has a PID, good espresso and decent milk for flat whites and the odd latte. They weigh the Bambino Plus against the Lelit Victoria 3 (now £999), will pay up to £1,000 and ask for opinions. Only one reply was readable: Cuprajake (2026-11-20) calls recommending one machine to newcomers 'madness'."
+      },
+      {
+        "url": "https://coffeetime.freeflarum.com/api/discussions/3974",
+        "date": "2026-11-03",
+        "note": "Counting, UK market (poster visited Bella Barista, a UK shop, on the same UK forum). Dazzer12's 'Looking for advice/opinion blind shots': choosing a new machine after the Sage Oracle Jet, which they say they just sold. In their 2026-11-01 thread 3971 the same poster says they stopped using the Jet's built-in grinder and bought a Fellow Opus 2; that thread isn't counted separately. Their shortlist is fast-heating dual boilers (Wendougee Lita first, Profitec Move). They found having to pull blank shots to heat the group on the Jet annoying, and ask whether owners of these machines need several blank shots too. The opening question is about warm-up on the shortlist, which is part of choosing the machine, not a general technique question."
+      },
+      {
+        "url": "https://coffeetime.freeflarum.com/api/discussions/3506",
+        "date": "2025-09-30",
+        "note": "Support only: different situation, overlaps the published guide upgrade-from-barista-express-worth-it. IIIMETATRONIII's 'Any suggestions welcome': a four-year Sage Barista Express owner, with no separate grinder mentioned, is tired of inconsistent shots (2 cappuccinos and 2 Americanos a day). They ask for an upgrade and list a Bambino + DF54, Lelit Mara X + DF54, Lelit Bianca and Gaggia Classic. A reply from BrendaninBrooklyn (2025-10-21) suggests the inconsistency may just be a learning curve. Also checked: coffeegeek.com and coffeeforums.com searches turned up only old threads or first-time buyers (for example coffeeforums.com thread 23257, 2023, a drip drinker choosing Bambino Plus vs Barista Pro). demandSignals.web has no Reddit post on this question, only a coffeeforums.co.uk snippet with the same wording as Sargan's post, which can't be read from here. Both counting signals therefore come from one site."
+      }
+    ]
+  },
+  "competitorGap": "Whole Latte Love's 'Breville Bambino Plus vs. Gaggia Classic Pro' (opened) is written for first-time buyers. It never mentions the Barista Express or Pro, a separate grinder already on the counter, or keeping the current machine. The Bambino Plus vs Gaggia comparison pages in search are affiliate roundups for the same newcomer. The published guide upgrade-from-barista-express-worth-it covers 'grinder first, then dual boiler or Oracle', but not the reader who has already done the grinder step and now finds the built-in grinder idle. No page we found sets the Sage machine as brewer against a Bambino Plus, a PID single boiler and a compact dual boiler by what the reader drinks and what annoys them.",
+  "valueAdd": "A decision rule for the reader who has already bought the grinder. Keep the Sage machine (its brewer is still fine with a good grinder) unless one named problem bugs them: milk speed, heat-up, temperature stability, or the blank shots that warm-up needs. Then it maps each problem to the cheapest machine class that fixes it (Bambino Plus vs PID single boiler vs compact dual boiler). It also covers what selling the old machine changes in the budget. Keeping the current machine is the default answer.",
+  "commercialPath": [
+    "grinderless entry espresso machine",
+    "PID single boiler or heat-exchanger machine",
+    "compact dual boiler"
+  ],
+  "overlapsWith": [
+    "upgrade-from-barista-express-worth-it",
+    "standalone-grinder-for-barista-express-pro",
+    "working-oracle-or-dual-boiler-upgrade-to-jet-or-new-oracle-worth-it",
+    "single-boiler-owner-dual-boiler-worth-it-for-your-drinks"
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "id": "2026-12-14T20-10-09-108Z-check",
+  "agent": "idea",
+  "source": "check",
+  "at": "2026-12-14T20:10:09.108Z",
+  "itemIds": [
+    "sage-barista-owner-with-separate-grinder-next-machine-or-keep",
+    "single-boiler-owner-dual-boiler-worth-it-for-your-drinks"
+  ],
+  "findings": [
+    {
+      "severity": "minor",
+      "problem": "sage-barista-owner-with-separate-grinder-next-machine-or-keep: all signals come from one site (coffeetime.freeflarum.com)",
+      "evidence": "deterministic check",
+      "suggestion": "Address in the prompt if it recurs."
+    },
+    {
+      "severity": "minor",
+      "problem": "single-boiler-owner-dual-boiler-worth-it-for-your-drinks: all signals come from one site (coffeetime.freeflarum.com)",
+      "evidence": "deterministic check",
+      "suggestion": "Address in the prompt if it recurs."
+    }
+  ],
+  "addressedBy": null
+}
