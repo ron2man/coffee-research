@@ -3,14 +3,15 @@
   "id": "sage-barista-owner-with-separate-grinder-next-machine-or-keep",
   "type": "new-post",
   "niche": "coffee",
-  "status": "idea_approved",
+  "status": "researched",
   "attempts": 0,
   "revisions": 0,
   "createdAt": "2026-12-14T20:10:09.112Z",
-  "updatedAt": "2026-12-14T21:06:51.036Z",
+  "updatedAt": "2026-12-14T22:10:42.430Z",
   "artifacts": {
     "idea": "data/ideas/sage-barista-owner-with-separate-grinder-next-machine-or-keep.json",
-    "idea-judge": "data/idea-scores/sage-barista-owner-with-separate-grinder-next-machine-or-keep.json"
+    "idea-judge": "data/idea-scores/sage-barista-owner-with-separate-grinder-next-machine-or-keep.json",
+    "research": "data/research/sage-barista-owner-with-separate-grinder-next-machine-or-keep.json"
   },
   "history": [
     {
@@ -26,6 +27,13 @@
       "to": "idea_approved",
       "by": "idea-judge",
       "reason": "Advanced: in focus (the built-in-to-separate-grinder journey, Barista Pro and Oracle Jet owners), with a verified UK question that matches exactly and no page for the owner who already bought the grinder. This guide owns the Sage owner whose built-in grinder now sits idle; the sibling single-boiler card is a different reader. Demand is from one site, and 3974 asks about warm-up, not about the grinder."
+    },
+    {
+      "at": "2026-12-14T22:10:42.430Z",
+      "from": "idea_approved",
+      "to": "researched",
+      "by": "research",
+      "reason": "The decision can be answered from supported claims. Existing cards already cover the Sage brewers: Barista Pro and Oracle Jet heat in seconds (ThermoJet) and the Barista Express uses a Thermocoil, all with PID; none of them brews and steams at once; the Bambino Plus has auto milk and a 54 mm group. Two new small cards add the step-up classes with measured warm-up: the Lelit Victoria (single boiler, Coffee Blog timed about 7 min 40 s from cold, plus brew/steam switching times) and the Profitec Move (compact dual boiler; a measured warm-up of 17 to 21 minutes, and Profitec says its first shot reaches about 88 °C and nears 92 °C by the third extraction after blank shots). So a boiler machine does not remove the warm-up and blank-shot routine that bothered the Oracle Jet owner. Keeping the Sage machine as the brewer is the default answer. One limit: the Bambino Plus card (more than 60 claims, about 1,080 lines) and the Barista Pro card (about 50 claims) are too large to rewrite within the output limit. The Bambino Plus ThermoJet / 3-second / PID claim (catalog US manual p. 9; Sage GB product page) is therefore listed in unknowns instead of added. Both cards need splitting."
     }
   ]
 }
