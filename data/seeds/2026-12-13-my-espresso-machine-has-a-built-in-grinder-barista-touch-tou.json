@@ -4,8 +4,8 @@
   "note": "Direction from Ron (2026-12-13): owners of machines with a built-in grinder who want a better grinder. The published guide grinder-for-barista-express-and-pro covers the Barista Express and Pro only; this seed is about the other built-in-grinder machines, and must keep the same 'check first, keep yours' path. The operator found no readable owner question in one search pass on 2026-12-13 (only retailer and review pages, which are not demand). Try YouTube comments, Best Buy questions for the Touch Impress, CoffeeGeek and Singletrack. An Oracle card needs a US or UK signal. Same evidence bar as any card.",
   "by": "root",
   "at": "2026-12-13T09:18:02.474Z",
-  "status": "open",
-  "considered": 2,
+  "status": "no-demand",
+  "considered": 3,
   "itemIds": [],
   "attempts": [
     {
@@ -17,6 +17,11 @@
       "at": "2026-12-13T19:09:08.736Z",
       "cards": [],
       "why": "No card. I found no recent, readable US or UK owner of a Barista Touch, Touch Impress, Express Impress or Oracle asking whether the built-in grinder limits their shots and whether a separate grinder is worth adding. Searches: Touch Impress built-in grinder holding back shots; Touch Impress dose and grinder forum 2025-2026; Express Impress can't grind fine enough; iFixit Answers Barista Touch Impress (no Impress-specific thread); CoffeeGeek Barista Touch grinder upgrade (results were Home-Barista, which I can't fetch); and Barista Touch or Touch Impress 'separate grinder' on coffeeforums.com, CoffeeGeek and Mumsnet (only review blogs and Slickdeals). In demandSignals, the Home-Barista thread 'Breville Oracle Jet with external grinder? Possible?' has no date and can't be opened, so it isn't counted. Trustpilot Sage pages 1-2 (opened) show recent GB faults but no grinder-upgrade questions. One GB Oracle Jet review (2026-11-11) reports 22-24 g doses instead of 18 g, which falls under the rejected Oracle dose card. The Coffee Forums UK Touch Impress threads surfaced only as search snippets (about 2.5-3 years old), and that site can't be read from here anyway. Next run: try YouTube comments on Barista Touch Impress and Express Impress review videos, and Best Buy questions for the Touch Impress."
+    },
+    {
+      "at": "2026-12-14T02:08:18.255Z",
+      "cards": [],
+      "why": "No card: no readable US or UK owner question found. Searches covered whether a separate grinder is worth it for the Barista Touch Impress, whether its grinder holds shots back (with Niche or DF64 named), and iFixit Answers for the Barista Touch Impress grinder. The results were reviews, comparison sites, Breville cleaning pages and a Best Buy Canada blog. None was an owner asking whether the built-in grinder limits their shots. Coffee Forums UK has a 'barista touch impress thoughts after a couple of weeks' thread, which I didn't open (the site is unreadable from here). iFixit has no Touch Impress grinder thread. demandSignals had no matching Reddit or web posts. Its YouTube comments are either about the Smart Grinder Pro (2024-12-13, a standalone grinder, which overlaps the rejected smart-grinder-pro-keep-or-upgrade) or about the Oracle Touch with no location, so none can serve as a US or UK signal. I made no Oracle card because there is no US or UK signal for it. Next run: Best Buy questions for the Barista Touch Impress (one try), and Singletrack threads about the Barista Touch."
     }
   ]
 }

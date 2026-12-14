@@ -94,7 +94,7 @@
       "suggestion": "No prompt change needed. The tuner can close this check finding."
     }
   ],
-  "addressedBy": null,
+  "addressedBy": "idea-2026-12-12T01-06-31-446Z",
   "summary": "Notes are careful and honest. They say who is posting, mark replies and repair reports as support only, list blocked sites, and the three sources I opened say what the cards claim. But the batch breaks two hard rules again and again. The Oracle cards rely on counting signals from Australian sites only, and the seed cards count the same BBB complaint pages, and in one case the same complaint, on several cards. The most important fix is the market rule: every card needs at least one counting signal from a US or UK owner, and Australian sites can never be that signal.",
   "keep": [
     "Notes say who is posting and what they ask, attribute each reply by name, and label support-only signals with the reason (repair report, failed machine, different situation, reply).",

@@ -1,7 +1,7 @@
 {
   "id": "idea-2026-12-12T01-06-31-446Z",
   "agent": "idea",
-  "status": "open",
+  "status": "applied",
   "at": "2026-12-12T01:06:31.446Z",
   "summary": "Tightens four idea-agent rules: name the counting signal from one of our markets, mark cards backed only by complaint or review sites as unmeasured, use each listing page and each person's post on only one card, and don't repeat searches that already failed. The coffee guidance now says BBB/Trustpilot can't carry a card alone and that no Oracle card goes out without a US or UK signal.",
   "changes": [
@@ -29,5 +29,7 @@
       "why": "The agent handled this correctly. The 2024-07-21 singletrackworld note starts with 'Older:' and marks the signal as support only, as the prompt requires, and the critic confirmed it. No prompt change is needed, so the check can be closed. If it keeps firing on correctly labelled older support signals, the check itself needs a code change."
     }
   ],
-  "niche": "coffee"
+  "niche": "coffee",
+  "appliedAt": "2026-12-14T02:05:28.428Z",
+  "appliedBy": "scheduler (no veto in 48h)"
 }
