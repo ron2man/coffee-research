@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "soft-water-dual-boiler-hx-descale-or-not",
+  "type": "new-post",
+  "niche": "coffee",
+  "status": "idea",
+  "attempts": 0,
+  "revisions": 0,
+  "createdAt": "2026-12-14T12:09:19.820Z",
+  "updatedAt": "2026-12-14T12:09:19.820Z",
+  "artifacts": {
+    "idea": "data/ideas/soft-water-dual-boiler-hx-descale-or-not.json"
+  },
+  "history": [
+    {
+      "at": "2026-12-14T12:09:19.820Z",
+      "from": null,
+      "to": "idea",
+      "by": "idea",
+      "reason": "generated"
+    }
+  ]
+}

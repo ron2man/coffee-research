@@ -5,6 +5,13 @@
   "by": "root",
   "at": "2026-12-14T11:30:19.306Z",
   "status": "open",
-  "considered": 0,
-  "itemIds": []
+  "considered": 1,
+  "itemIds": [],
+  "attempts": [
+    {
+      "at": "2026-12-14T12:09:19.818Z",
+      "cards": [],
+      "why": "No card. Opened Coffee Time 3701: foggydrake had already decided on a dual boiler and asks Elizabeth vs Bianca, not whether a dual boiler is worth it for what they drink, so it's support only. Opened 3361: smallblueplanet's Gaggia Classic had died and they are choosing a replacement (a buyer, not keeping a working single boiler). A delta76 reply says a single boiler is enough without milk drinks, which is a recommendation, support only. Didn't find a second owner of a working single boiler asking the 'is it worth it' question this run. Coffee Time 3976 (E61 thoughts) was not opened."
+    }
+  ]
 }

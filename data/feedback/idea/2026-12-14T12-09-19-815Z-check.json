@@ -1,0 +1,25 @@
+{
+  "id": "2026-12-14T12-09-19-815Z-check",
+  "agent": "idea",
+  "source": "check",
+  "at": "2026-12-14T12:09:19.815Z",
+  "itemIds": [
+    "soft-water-dual-boiler-hx-descale-or-not",
+    "grinder-shot-times-swing-check-before-upgrading"
+  ],
+  "findings": [
+    {
+      "severity": "minor",
+      "problem": "soft-water-dual-boiler-hx-descale-or-not: all signals come from one site (coffeetime.freeflarum.com)",
+      "evidence": "deterministic check",
+      "suggestion": "Address in the prompt if it recurs."
+    },
+    {
+      "severity": "minor",
+      "problem": "grinder-shot-times-swing-check-before-upgrading: all signals come from one site (coffeetime.freeflarum.com)",
+      "evidence": "deterministic check",
+      "suggestion": "Address in the prompt if it recurs."
+    }
+  ],
+  "addressedBy": null
+}

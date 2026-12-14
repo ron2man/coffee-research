@@ -1,0 +1,51 @@
+{
+  "id": "grinder-shot-times-swing-check-before-upgrading",
+  "seedId": "2026-12-14-my-single-dose-grinder-like-a-eureka-mignon-gives-inconsiste",
+  "question": "My shots run very differently from one to the next at the same grinder setting. Is my grinder the problem, and is it time to upgrade to something like a Niche Zero?",
+  "audience": "UK owners of prosumer espresso setups with a separate grinder (Eureka Mignon, Eureka Atom, Mazzer Philos, Niche Zero) who weigh their dose but see shot times swing from shot to shot or day to day. Applies equally to US owners.",
+  "market": "GB",
+  "language": "en",
+  "pain": "Back-to-back shots at the same setting swing by 10 to 25 seconds or more even after cleaning and alignment, so they can't repeat a good shot and start blaming the grinder.",
+  "decision": "What to check (calibration and zero point, retention and purging, bean freshness, dose and prep, machine) before blaming the grinder, and when an upgrade really is the answer.",
+  "contentType": "troubleshooter-tool",
+  "demand": {
+    "kind": "qualitative",
+    "signals": [
+      {
+        "url": "https://coffeetime.freeflarum.com/api/discussions/3710",
+        "date": "2026-04-04",
+        "note": "Counting. UK forum (Coffee Time: GBP prices, Bella Barista). Clodius single-doses on a Eureka Specialità Silenzio and finds cup-to-cup variation frustrating even after cleaning, burr alignment and levelling. They make two lattes a day, are considering a Niche Zero (the Mazzer Philos is too expensive), and ask ex-Eureka owners whether the switch was worth it."
+      },
+      {
+        "url": "https://coffeetime.freeflarum.com/api/discussions/4009",
+        "date": "2026-12-01",
+        "note": "Counting (the opening post). UK forum. Dazzer12 (Mazzer Philos, Profitec Move 2, 18 g dose) moved from setting 35 to 34 and got a 42 s shot, then a 15 s shot back at 35, and asks what could cause such a swing. Their own reply on 2026-12-07 says shots got more consistent after recalibrating the grinder to the manufacturer's instructions (support for a check-before-buying path)."
+      },
+      {
+        "url": "https://coffeetime.freeflarum.com/api/discussions/3529",
+        "date": "2025-10-27",
+        "note": "Counting. UK forum. thetravdog can't repeat shots: 19 g with dosing tubes, one shot ran slow to 31 g and an identical one overshot to 45 g. They ask whether grinder misalignment could be the cause and whether they can rule out the machine."
+      },
+      {
+        "url": "https://coffeetime.freeflarum.com/api/discussions/3744",
+        "date": "2026-05-09",
+        "note": "Counting. UK forum. dfk41 (Eureka Atom 75 with a hopper) sees shot times drift: about 32 s for an 18 g dose, then a shot half an hour later took about 14 s longer. They suspect the cheap blend and ask for thoughts."
+      },
+      {
+        "url": "https://coffeetime.freeflarum.com/api/discussions/3204",
+        "date": "2025-02-27",
+        "note": "Counting. UK forum. mkelly789 (Lelit Bianca V3 with a Niche Zero) says the second of two back-to-back shots runs much faster with the same prep and a warmed-up machine, and asks for ideas. A later reply from Rob1 asks whether they purge the Niche at the start of the day (a suggestion). All counting signals are from Coffee Time. Web searches for the same question on CoffeeGeek forums and coffeeforums.com found nothing usable, and Home-Barista threads appeared only as snippets (403 from here)."
+      }
+    ]
+  },
+  "competitorGap": "The Clive Coffee guide 'Fix Inconsistent Espresso Shot Times' returned 403 (snippet only). The snippets say inconsistent shot times trace back to the grinder and recommend a low-retention grinder as the lasting fix, which is a retailer pointing toward an upgrade. Home-Barista threads (snippets only) are anecdotes on both sides, some saying the Niche Zero fixed it and others finding the Niche as inconsistent. None of the readable pages gives a diagnosis order that rules out calibration, purging and retention, beans running down and prep before buying, even though one poster in our evidence fixed it by recalibrating.",
+  "valueAdd": "A step-by-step diagnosis: rule out calibration and zero point, first-shot retention and purging, hopper level and bean age, dose and prep, and machine flow, with a test the reader can run for each. Then a clear rule for when the grinder really is the limit and what kind of upgrade fixes that. Keep-yours path: most swings in the evidence have causes a grinder swap wouldn't fix, and recalibrating fixed one case.",
+  "commercialPath": [
+    "grinder upgrade (single-dose, low-retention) only when the checks point to it",
+    "dose-finishing or puck-prep tool"
+  ],
+  "overlapsWith": [
+    "smart-grinder-pro-keep-or-upgrade",
+    "df64-worn-burrs-cant-reach-espresso"
+  ]
+}

@@ -4,7 +4,18 @@
   "note": "Operator, 2026-12-14, Ron's direction to cover premium gear. Leads opened today: Coffee Time 3610 'Descaling' (JesmondJester, 2026-01-03, UK forum: ECM Mechanika Max (heat exchanger) owner for two years, only ever used zero-mineral water with a little baking soda, no change in performance, asks whether to run descaler anyway). Coffee Time 3454 'Lelit Elizabeth - descaling just the brew boiler' (Clodius, 2025-08-20, UK forum: descaled the steam boiler while fixing a leak, asks for a good method for the brew boiler and proposes one with citric acid). Also on Coffee Time: 3482 'Water' (2025-09-10) and 3579 (ACS Vesuvius, how often to descale, 2025-12-02), not opened. Manufacturer manuals (ECM, Lelit) are the evidence for the method; the card must keep the manufacturer's procedure and warranty terms over forum methods. Keep-yours path: if the water is soft and filtered, test it rather than descale. Coffee Time (coffeetime.freeflarum.com) is a UK enthusiast forum (prices in GBP, Bella Barista as the shop) that loads from here; the thread pages hide dates, so open https://coffeetime.freeflarum.com/api/discussions/<id> to read the opening post with its createdAt date, and /api/discussions?filter[q]=<words>&sort=-createdAt to find threads. Only the opening post and a few replies come back in full, so count only what you can read. Same evidence bar as any card.",
   "by": "root",
   "at": "2026-12-14T11:30:23.921Z",
-  "status": "open",
-  "considered": 0,
-  "itemIds": []
+  "status": "used",
+  "considered": 1,
+  "itemIds": [
+    "soft-water-dual-boiler-hx-descale-or-not"
+  ],
+  "attempts": [
+    {
+      "at": "2026-12-14T12:09:19.817Z",
+      "cards": [
+        "soft-water-dual-boiler-hx-descale-or-not"
+      ],
+      "why": "Became card soft-water-dual-boiler-hx-descale-or-not. Opened Coffee Time 3610, 3579, 3454 (three counting UK owners) and 3482 and 3999 (support), and searched the Coffee Time API for 'descale'. Web searches for the same question on coffeeforums.com and CoffeeGeek found only retailer pages (Seattle Coffee Gear opened; Clive Coffee and Whole Latte Love seen as snippets) and Home-Barista snippets (403, not read). The card is single-site."
+    }
+  ]
 }

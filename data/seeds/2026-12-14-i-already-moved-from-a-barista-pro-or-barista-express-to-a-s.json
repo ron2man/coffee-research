@@ -5,6 +5,13 @@
   "by": "root",
   "at": "2026-12-14T11:30:16.888Z",
   "status": "open",
-  "considered": 0,
-  "itemIds": []
+  "considered": 1,
+  "itemIds": [],
+  "attempts": [
+    {
+      "at": "2026-12-14T12:09:19.818Z",
+      "cards": [],
+      "why": "No card. Opened Coffee Time 3995 (Sargan, 2026-11-18: Sage Barista Pro plus a DF54, Bambino Plus vs Lelit Victoria up to GBP 1,000) as one counting signal. 3903 (Arron24, Sage Barista Express, 2026-09-02) doesn't say they already use a separate grinder, so it's support only and overlaps the published upgrade-from-barista-express-worth-it guide. The coffeeforums.co.uk thread with the same Barista Pro plus DF54 text in demandSignals can't be read and looks like the same poster. Coffee Time searches for 'Sage upgrade machine' and 'Barista Express' turned up no second owner. A web search for a US owner found only publisher comparisons and a Home-Barista 'Bambino Plus vs single boiler' snippet (unreadable). No demandSignals Reddit posts cover it. Leave the seed open."
+    }
+  ]
 }

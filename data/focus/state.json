@@ -2,11 +2,6 @@
   "schemaVersion": 1,
   "active": [
     {
-      "productId": "breville-smart-grinder-pro",
-      "since": "2026-11-28T17:05:14.718Z",
-      "reason": "starting list in niche.json"
-    },
-    {
       "productId": "breville-oracle-jet",
       "since": "2026-12-03T07:05:43.071Z",
       "reason": "score 82.01: 27 problem searches, 123 troubleshooting rows, 5 documents, same brand as the cluster"
@@ -15,6 +10,11 @@
       "productId": "breville-oracle-dual-boiler",
       "since": "2026-12-04T07:05:43.962Z",
       "reason": "score 56.7: 18 problem searches, 151 troubleshooting rows, 7 documents, same brand as the cluster"
+    },
+    {
+      "productId": "breville-oracle",
+      "since": "2026-12-14T12:05:28.820Z",
+      "reason": "score 128.64: 41 problem searches, 155 troubleshooting rows, 6 documents, same brand as the cluster"
     }
   ],
   "covered": [
@@ -41,10 +41,16 @@
       "at": "2026-12-04T07:05:43.962Z",
       "guides": 4,
       "reason": "idea queue empty; most covered active product (4 guides)"
+    },
+    {
+      "productId": "breville-smart-grinder-pro",
+      "at": "2026-12-14T12:05:28.820Z",
+      "guides": 2,
+      "reason": "idea queue empty for 10 reviews in a row; most covered active product (2 guides)"
     }
   ],
   "excluded": [],
-  "lastReviewAt": "2026-12-13T12:05:22.974Z",
+  "lastReviewAt": "2026-12-14T12:05:28.820Z",
   "history": [
     {
       "at": "2026-11-28T17:05:14.718Z",
@@ -369,6 +375,116 @@
       "scores": [],
       "probe": null,
       "note": "no change"
+    },
+    {
+      "at": "2026-12-14T12:05:28.820Z",
+      "trigger": "idea queue empty",
+      "added": [
+        "breville-oracle"
+      ],
+      "removed": [
+        {
+          "productId": "breville-smart-grinder-pro",
+          "guides": 2,
+          "reason": "idea queue empty for 10 reviews in a row; most covered active product (2 guides)"
+        }
+      ],
+      "scores": [
+        {
+          "productId": "breville-oracle",
+          "category": "machines",
+          "brand": "breville",
+          "troubleshooting": 155,
+          "documents": 6,
+          "material": 2.51,
+          "adjacent": true,
+          "demand": 41,
+          "examples": [
+            "why is my breville oracle leaking water",
+            "why is my breville oracle not reaching temperature",
+            "why is my breville oracle jet not tamping",
+            "why is my breville oracle not heating",
+            "why is my breville oracle overheating"
+          ],
+          "score": 128.64
+        },
+        {
+          "productId": "breville-oracle-touch",
+          "category": "machines",
+          "brand": "breville",
+          "troubleshooting": 150,
+          "documents": 6,
+          "material": 2.5,
+          "adjacent": true,
+          "demand": 32,
+          "examples": [
+            "why was the breville oracle touch discontinued",
+            "is the breville oracle touch worth it",
+            "is the breville oracle touch a dual boiler",
+            "breville oracle touch repair",
+            "breville oracle touch troubleshooting"
+          ],
+          "score": 100
+        },
+        {
+          "productId": "breville-barista-touch",
+          "category": "machines",
+          "brand": "breville",
+          "troubleshooting": 106,
+          "documents": 9,
+          "material": 2.46,
+          "adjacent": true,
+          "demand": 29,
+          "examples": [
+            "why is my breville barista touch not brewing",
+            "why is my breville barista touch leaking water",
+            "breville barista touch tamper size",
+            "breville barista touch not working",
+            "breville barista touch won't turn on"
+          ],
+          "score": 89.18
+        },
+        {
+          "productId": "baratza-vario-plus",
+          "category": "grinders",
+          "brand": "baratza",
+          "troubleshooting": 9,
+          "documents": 8,
+          "material": 1.85,
+          "adjacent": false,
+          "demand": 6,
+          "examples": [
+            "baratza vario problems",
+            "baratza vario troubleshooting",
+            "baratza repair program",
+            "baratza customer support",
+            "how to clean baratza"
+          ],
+          "score": 11.1
+        },
+        {
+          "productId": "df64-gen-2",
+          "category": "grinders",
+          "brand": "turin",
+          "troubleshooting": 13,
+          "documents": 3,
+          "material": 1.83,
+          "adjacent": false,
+          "demand": 5,
+          "examples": [
+            "is df64 gen 2 worth it",
+            "has nissan fixed their transmission problems",
+            "possible transmission problems",
+            "problems after replacing transmission",
+            "df64 gen 2 button not working"
+          ],
+          "score": 9.15
+        }
+      ],
+      "probe": {
+        "asked": 48,
+        "failed": 0
+      }
     }
   ]
 }

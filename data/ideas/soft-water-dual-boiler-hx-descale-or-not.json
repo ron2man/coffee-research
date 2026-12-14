@@ -1,0 +1,52 @@
+{
+  "id": "soft-water-dual-boiler-hx-descale-or-not",
+  "seedId": "2026-12-14-do-i-need-to-descale-my-dual-boiler-or-heat-exchanger-espres",
+  "question": "I only run soft or filtered water through my dual boiler or heat exchanger espresso machine. Do I still need to descale it, how often, and how do I do it without damaging it?",
+  "audience": "UK owners of prosumer heat exchanger and dual boiler machines (ECM Mechanika Max, Lelit Elizabeth, ACS Vesuvius) who already use soft, filtered or remineralised water. The question applies the same way to US owners.",
+  "market": "GB",
+  "language": "en",
+  "pain": "They don't know whether to descale a machine that shows no scale problems, worry about harming it or running the pump dry, and are improvising methods such as citric acid in the boiler.",
+  "decision": "Whether to descale at all with their water, how to check for scale first, and whether to follow the manufacturer's procedure, use a forum method or book a service.",
+  "contentType": "maintenance-guide",
+  "demand": {
+    "kind": "qualitative",
+    "signals": [
+      {
+        "url": "https://coffeetime.freeflarum.com/api/discussions/3610",
+        "date": "2026-01-03",
+        "note": "Counting. UK forum (Coffee Time: GBP prices, Bella Barista). JesmondJester has owned an ECM Mechanika Max (heat exchanger) for about two years and has only used zero-TDS water with a little baking soda. They have seen no change in performance or sound, but after talking to another owner they ask whether they should descale anyway. Their own follow-up says they check TDS about monthly and plan to start emptying the steam boiler."
+      },
+      {
+        "url": "https://coffeetime.freeflarum.com/api/discussions/3579",
+        "date": "2025-12-02",
+        "note": "Counting. UK forum, and the poster says they live in Chester. Ratty2000 owns an ACS Vesuvius V10 (dual boiler) and says their water is good. They ask how often to descale, call the routine a hassle, and worry about running the pump dry. A reply from Tal suggests doing it once a year rather than every six months (a suggestion, not a rule)."
+      },
+      {
+        "url": "https://coffeetime.freeflarum.com/api/discussions/3454",
+        "date": "2025-08-20",
+        "note": "Counting. UK forum. Clodius owns a Lelit Elizabeth (dual boiler). They cold-descaled the steam boiler with citric acid and a syringe while fixing a leak, and now ask for a good method to descale just the brew boiler. They propose eco mode, a soak, then rinses. Only the opening post and one later post could be read."
+      },
+      {
+        "url": "https://coffeetime.freeflarum.com/api/discussions/3999",
+        "date": "2026-12-07",
+        "note": "Support only: a reply in a thread about choosing a Profitec. Dazzer12 notes that a video still said descaling would be needed and asks whether minimal scale would affect the machine's performance."
+      },
+      {
+        "url": "https://coffeetime.freeflarum.com/api/discussions/3482",
+        "date": "2025-09-10",
+        "note": "Support only: a water-blending question for a Strietman lever machine, not a descaling question. RickO88 relays Strietman's reply advising against ion-exchange softened water and recommending RO or remineralised distilled water. Checked CoffeeGeek and coffeeforums.com through web searches for the same question and found nothing usable. Home-Barista threads appeared only as snippets (403 from here)."
+      }
+    ]
+  },
+  "competitorGap": "Seattle Coffee Gear's 'How to Descale Your Espresso Machine' (opened) says heat exchanger and dual boiler machines such as Rocket and some Lelit models aren't designed for home descaling and need a service. It doesn't tell an owner already on soft or zero-TDS water how to check whether there is any scale, or what to do when the manual does give a home procedure (as the Lelit owner's thread implies). Snippets only, not opened: Home-Barista posts saying 'best not to descale ever' and others saying 'descale less often', Clive Coffee saying soft water means rarely if ever, and Breville's Dual Boiler descale guide. These give contradictory advice with no decision rule. New demand compared with the rejected uk-hard-water card: four Coffee Time signals (3610, 3579, 3454, 3999) from owners who already have soft water on prosumer machines, a different reader from the hard-water tap-water owner.",
+  "valueAdd": "A decision rule by water and machine type: measure hardness and TDS first, look for scale (on an E61, under the mushroom), then descale only if needed. When it is needed, follow the manufacturer's method and warranty terms over improvised forum methods, and know when to book a service instead. Keep-yours path: with soft, tested water, many owners need no descale at all, only a periodic check.",
+  "commercialPath": [
+    "water hardness test strips or TDS meter",
+    "manufacturer-approved descaler",
+    "water filter or remineralisation product"
+  ],
+  "overlapsWith": [
+    "uk-hard-water-espresso-machine-water-and-descale",
+    "barista-express-pro-clean-descale-routine"
+  ]
+}
