@@ -1,0 +1,28 @@
+{
+  "scores": {
+    "demandEvidence": {
+      "score": 3,
+      "reason": "Coffee Time only, one site, all recent: /discussions/3610 (2026-01-03, Mechanika Max on zero-TDS water with baking soda, no symptoms, asks whether to descale; exact match, market unknown, and the UK claim is unproven in the text). Related, not counted: /discussions/3579 (2025-12-02, Chester, UK), which asks how often to descale a V10, but the OP calls the descale totally necessary and says only that the water is good, not soft; /discussions/3454 (2025-08-20), a Lelit Elizabeth brew-boiler method question that doesn't mention soft water. 3999 and 3482 were not opened."
+    },
+    "competitorGap": {
+      "score": 3,
+      "reason": "I opened Whole Latte Love's 'Scale in Dual-Boiler Machines', which says a plumbed machine with a BWT filter may never need descaling but gives no check for scale. From the search snippet, Clive Coffee's 'Why Your Espresso Machine Needs Soft, Filtered Water From the Start' says soft water means rarely if ever, and Seattle Coffee Gear says to book a service, so most of the answer is already out there."
+    },
+    "valueAddWithoutExperience": {
+      "score": 3,
+      "reason": "A rule (test hardness, inspect under the shower screen, follow the manual or book a service) is useful, but most of it restates the existing retailer guidance."
+    },
+    "evidenceFeasibility": {
+      "score": 3,
+      "reason": "The main claim, whether ECM, Lelit and ACS allow home descaling and how, rests on manufacturer manuals I did not open, and Whole Latte Love covers only the filter half, so the score is capped at 3."
+    },
+    "commercialFit": {
+      "score": 3,
+      "reason": "Test strips, descaler and filters make an honest but small decision, and the keep-what-you-have answer (do nothing, just check) dominates."
+    },
+    "overlap": {
+      "score": 3,
+      "reason": "It partly re-proposes uk-hard-water-espresso-machine-water-and-descale (status not in input) and touches the published barista-express-pro-clean-descale-routine, though for a different reader on prosumer machines."
+    }
+  }
+}

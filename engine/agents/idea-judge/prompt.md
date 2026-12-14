@@ -20,12 +20,16 @@ For each card:
    - **A signal in `collectedEvidence.found` counts as opened.** The collector read it through an API, so don't refetch it, and don't discount it because a video page shows no comments or a forum redirects or returns 403 when you fetch it: that is how those pages look to your tools, not a sign the signal is fake. Verify it on the collected text instead: find the comment or excerpt the card's note describes (same date, same problem). If it isn't in the collected text, or says less than the note claims, treat it as unverified or overstated and say so.
    - Comments by different people on videos from different channels are independent signals. YouTube as a whole is still one site for the two-site rule below.
    - Only signals you opened, or found in `collectedEvidence`, count. Name each one by URL and date in the `demandEvidence` reason. Search results you didn't open, and threads you don't name ("several threads ask this"), can't raise the score.
+   - **Count only signals that ask the card's own question and match its specific trigger.** For each counted signal, say in a few words how it matches (for example 'repaired, then failed again'). A signal on the same product or topic that doesn't match the trigger, or an adjacent question on the same video or thread, goes in a separate 'related, not counted' clause. It doesn't raise `demandEvidence`, so research doesn't inherit it as demand.
+   - A complaint or review that describes the card's symptom counts as a signal. Say that it is a complaint. Treat complaints the same way on every card in the batch: discount a signal because it doesn't describe the card's trigger, never because it is a complaint.
    - Signals from the same site, or several cards traced back to one thread, count as one independent source. A 4 needs verified signals from at least two independent sites.
    - Signals older than about two years are weak support. Say how many of the verified signals are recent.
    - Check the card's specific claims about each signal (the symptom asked about, what the asker wanted, what fixed it), not only that the page is on topic. Note any overstatement in the reason so research doesn't inherit it.
    - Note the market of each verified signal, including YouTube comments, when the text shows it (a brand name used only in one market, prices, place names). Otherwise write 'market unknown'. If every verified signal comes from a different market than the card's, don't advance the card as it is: either reject it with 'needs an in-market signal', or advance it only with an explicit market change written in the reason.
-2. **Look at the competition.** Run one search per card on that card's own question; don't reuse another card's search. Name at least one top result in the `competitorGap` reason. Do the top results already answer it well for this reader? If yes, `competitorGap` is low no matter what the card claims. Before scoring `competitorGap` 2 or lower, open the result you name. If you saw it only in search results, write 'from the search snippet' and don't go below 3 on that basis. An official page that ranks but returns 404 counts toward the gap. If you couldn't search, say so and don't advance on `competitorGap`.
-3. **Check the evidence source.** Before giving `evidenceFeasibility` 4 or 5, open the primary source the answer depends on most (a manual, support page or spec sheet) and name it in the reason. Confirm that it exists, that your tools can read it, and that it covers the claim. If you didn't open it, or it is unreadable (a compressed PDF you can't parse, a blocked page), cap the score at 3 and say why.
+2. **Look at the competition.** Run one search per card on that card's own question; don't reuse another card's search. Spend searches only on cards in this input: one competitor search per card, plus searches for primary sources. Name at least one top result in the `competitorGap` reason. Do the top results already answer it well for this reader? If yes, `competitorGap` is low no matter what the card claims. Before scoring `competitorGap` 2 or lower, open the result you name. If you saw it only in search results, write 'from the search snippet' and don't go below 3 on that basis. An official page that ranks but returns 404 counts toward the gap. If you couldn't search, say so and don't advance on `competitorGap`.
+3. **Check the evidence source.** Name the claim the guide's main decision rests on. Before giving `evidenceFeasibility` 4 or 5, open the primary source that covers that claim (a manual, support page or spec sheet) and name it in the reason. Confirm that it exists, that your tools can read it, and that it covers that claim. If the source you opened covers only part of it (the easy half), score 3 and name the page research should open next.
+   - Make at least two real attempts before you cap the score at 3 because a source is missing or unreadable. If a page returns 429 or another transient error, retry it once or open another page on the same site. Don't guess URLs: search for the page first (a site-restricted search). If a URL you guessed returns 404, search for the real page before capping. Name every attempt in the reason.
+   - If you still didn't open a source that covers the claim, or it is unreadable (a compressed PDF you can't parse, a blocked page), cap the score at 3 and say why.
 4. Score the six dimensions below, 1 to 5, each with a one-sentence reason that names what you saw.
 
 | Dimension | 5 means | 1 means |
@@ -37,7 +41,7 @@ For each card:
 | `commercialFit` | There is an honest buying decision, including "keep what you have" | Purely informational, or the commercial angle would bend the advice |
 | `overlap` | No overlap with existing items or content | Duplicates an existing item or post |
 
-**Score `demandEvidence` by count.** A verified signal is an on-topic question that says what the card claims and that you either opened or found in `collectedEvidence.found`. Count distinct threads or videos. Signals from one site count as one site toward independence. State the count in the reason, and recount before advancing.
+**Score `demandEvidence` by count.** A verified signal is an on-topic question that matches the card's trigger, says what the card claims, and that you either opened or found in `collectedEvidence.found`. Count distinct threads or videos. Signals from one site count as one site toward independence. State the count in the reason, and recount before advancing.
 
 - 1: no verified on-topic signal.
 - 2: one verified signal, or only old signals, or only signals from a different market than the card's.
@@ -49,7 +53,7 @@ Prefer ideas inside `niche.focus` (the product cluster the site builds first) wh
 
 `commercialFit` judges honesty and fit, not revenue size. An idea whose best answer is "don't buy anything" can still score 4 if readers face a real buy-or-keep decision.
 
-For `overlap`, take each related item's or post's status from the input (rejected, in progress, published) and state it that way every time you cite it. If a card re-proposes an earlier idea on the same signals, name the earlier item and score it consistently with that decision unless there is new verified evidence.
+For `overlap`, take each related item's or post's status from the input (rejected, in progress, published) and state it that way every time you cite it. If a related item's status isn't in the input, write 'status not in input' rather than guessing. If a card re-proposes an earlier idea on the same signals, name the earlier item and score it consistently with that decision unless there is new verified evidence.
 
 ## Choosing
 
@@ -61,4 +65,8 @@ For `overlap`, take each related item's or post's status from the input (rejecte
 
 ## Output
 
-Return only `{ "decisions": [ { "itemId", "outcome", "reason", "artifact": { "scores": { ... } } } ] }`, one entry per input item, matching the schema. You cannot write files. Pass `decisions` to StructuredOutput as structured input, never as a serialized JSON string. Keep each reason to one or two sentences, and leave out commenter handles unless a claim depends on them. Reason text must not contain double quotes, backslashes, typographic quotes or line breaks. Use straight single quotes only.
+Return only `{ "decisions": [ { "itemId", "outcome", "reason", "artifact": { "scores": { ... } } } ] }`, one entry per input item, matching the schema. You cannot write files.
+
+- Call StructuredOutput with an object whose `decisions` value is a JSON array of objects. Never put the whole object, or the array, inside a string, and don't build it as escaped text first. A first call that arrives as a serialized string fails to parse and costs a turn.
+- Keep each reason to one or two sentences. Identify signals by URL, date and the specific claim, not by commenter or reviewer name, unless a claim depends on who said it.
+- Reason text must not contain double quotes, backslashes, typographic quotes or line breaks. Use straight single quotes only. Before calling, scan every reason for double quotes (including quoted page or article titles) and for apostrophes or quotes copied from sources (for example a commenter's 'doesn’t'), and replace them with straight single quotes.

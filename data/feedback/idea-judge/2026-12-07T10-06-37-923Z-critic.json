@@ -50,7 +50,7 @@
       "suggestion": "Identify review signals by relative date and the specific claim, not by reviewer name."
     }
   ],
-  "addressedBy": null,
+  "addressedBy": "idea-judge-2026-12-12T12-06-11-781Z",
   "summary": "A solid, careful batch. Both advances clear the bar with scores that match the rules, and the one reject follows the in-market rule. The two sources I checked (the OzBargain thread and the ProductReview reviews) say what the judge claimed. The main fix: evidenceFeasibility was capped at 3 on every card because the judge gave up after one failed fetch (a 429 it never retried, a guessed 404 URL, a primary source it never opened). Research then inherits an unverified evidence base. Secondary: StructuredOutput failed to parse on its first call in 3 of the last 4 runs.",
   "keep": [
     "Accurate signal descriptions: the OzBargain node/908891 details (round vs pentagon base, part BES008WHT0NUC1 vs NAN1, the Oracle Touch misfit on 2025-06-18, Dual Boiler owners saying the filter worked) all match the page. So do the ProductReview $1,229 and $900 quotes.",

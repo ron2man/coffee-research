@@ -88,7 +88,7 @@
       "suggestion": "Run searches only for the cards in this input: one competitor search per card, plus searches for a primary source."
     }
   ],
-  "addressedBy": null,
+  "addressedBy": "idea-judge-2026-12-12T12-06-11-781Z",
   "summary": "A careful, accurate batch. All three sources I checked say what the judge claimed: OzBargain node 965440, Breville's US warranty page and the coffeeblog Oracle review. The in-market and snippet rules were applied consistently, and the three advances are defensible. The most important fix is still output reliability: StructuredOutput failed to parse on its first call in 3 of the last 5 runs, and the open finding about it hasn't been addressed. Second: evidenceFeasibility gets a 4 when the opened source covers only part of what the guide depends on.",
   "keep": [
     "Signal descriptions are accurate. I checked ozbargain.com.au/node/965440: on 28/06/2026 a commenter asks 'Is it worth to upgrade it from dual boiler?' and a reply calls it 'a side grade ... hard to justify the cost'. That is exactly as reported.",

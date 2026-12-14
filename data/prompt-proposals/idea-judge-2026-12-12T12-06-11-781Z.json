@@ -1,7 +1,7 @@
 {
   "id": "idea-judge-2026-12-12T12-06-11-781Z",
   "agent": "idea-judge",
-  "status": "open",
+  "status": "applied",
   "at": "2026-12-12T12:06:11.781Z",
   "summary": "Tighten the idea judge in five places that both critic runs flagged: retry a failed fetch and make two real attempts before capping evidenceFeasibility; give a 4 only when an opened source covers the claim the guide's main decision rests on; count only signals that match the card's trigger and list near-misses as 'related, not counted'; treat complaints the same on every card; and call StructuredOutput with a real array. The coffee notes gain the readable Breville support pages, the pesado585 rate limit and the Oracle Jet manual fallbacks.",
   "changes": [
@@ -25,5 +25,7 @@
     "2026-12-12T02-06-39-236Z-critic"
   ],
   "notAddressed": [],
-  "niche": "coffee"
+  "niche": "coffee",
+  "appliedAt": "2026-12-14T13:05:30.652Z",
+  "appliedBy": "scheduler (no veto in 48h)"
 }

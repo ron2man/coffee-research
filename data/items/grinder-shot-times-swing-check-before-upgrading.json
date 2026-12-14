@@ -3,13 +3,14 @@
   "id": "grinder-shot-times-swing-check-before-upgrading",
   "type": "new-post",
   "niche": "coffee",
-  "status": "idea",
+  "status": "idea_approved",
   "attempts": 0,
   "revisions": 0,
   "createdAt": "2026-12-14T12:09:19.821Z",
-  "updatedAt": "2026-12-14T12:09:19.821Z",
+  "updatedAt": "2026-12-14T13:07:20.339Z",
   "artifacts": {
-    "idea": "data/ideas/grinder-shot-times-swing-check-before-upgrading.json"
+    "idea": "data/ideas/grinder-shot-times-swing-check-before-upgrading.json",
+    "idea-judge": "data/idea-scores/grinder-shot-times-swing-check-before-upgrading.json"
   },
   "history": [
     {
@@ -18,6 +19,13 @@
       "to": "idea",
       "by": "idea",
       "reason": "generated"
+    },
+    {
+      "at": "2026-12-14T13:07:20.339Z",
+      "from": "idea",
+      "to": "idea_approved",
+      "by": "idea-judge",
+      "reason": "Cleared the bar at 21/30 on three verified recent UK Coffee Time threads and a diagnose-before-buying angle that retailer guides pointing to an upgrade don't own. It is outside the Breville focus and all demand is on one site, so research must add a second venue and find a readable calibration source."
     }
   ]
 }

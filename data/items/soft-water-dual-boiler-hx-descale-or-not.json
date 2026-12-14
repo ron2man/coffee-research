@@ -3,13 +3,14 @@
   "id": "soft-water-dual-boiler-hx-descale-or-not",
   "type": "new-post",
   "niche": "coffee",
-  "status": "idea",
+  "status": "rejected",
   "attempts": 0,
   "revisions": 0,
   "createdAt": "2026-12-14T12:09:19.820Z",
-  "updatedAt": "2026-12-14T12:09:19.820Z",
+  "updatedAt": "2026-12-14T13:07:20.340Z",
   "artifacts": {
-    "idea": "data/ideas/soft-water-dual-boiler-hx-descale-or-not.json"
+    "idea": "data/ideas/soft-water-dual-boiler-hx-descale-or-not.json",
+    "idea-judge": "data/idea-scores/soft-water-dual-boiler-hx-descale-or-not.json"
   },
   "history": [
     {
@@ -18,6 +19,13 @@
       "to": "idea",
       "by": "idea",
       "reason": "generated"
+    },
+    {
+      "at": "2026-12-14T13:07:20.340Z",
+      "from": "idea",
+      "to": "rejected",
+      "by": "idea-judge",
+      "reason": "Scored 18/30, below the bar: only one verified signal asks the soft-water question (3610), the others are about descale frequency or method, all on one site, and Clive Coffee and Whole Latte Love already say soft or filtered water means rarely if ever. It could be re-scored with an in-market signal from a second venue and a readable ECM or Lelit manual."
     }
   ]
 }

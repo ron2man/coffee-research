@@ -1,0 +1,28 @@
+{
+  "scores": {
+    "demandEvidence": {
+      "score": 3,
+      "reason": "Three signals verified, all on Coffee Time, which counts as one site, and all recent: /discussions/4009 (2026-12-01, Philos at 34 then 35 gave 42 s then 15 s, and the OP's 2026-12-07 post says recalibrating to the manufacturer's instructions helped, matching the trigger); /discussions/3710 (2026-04-04, Eureka Silenzio still inconsistent after cleaning and alignment, weighing a Niche Zero, matching); /discussions/3529 (2025-10-27, 19 g shots ran 31 g then 45 g, asks about misalignment versus the machine, matching). 3744 and 3204 were not opened and are unverified; market is UK where shown (Bella beans in 4009), otherwise market unknown."
+    },
+    "competitorGap": {
+      "score": 3,
+      "reason": "The top result, Clive Coffee's 'Fix Inconsistent Espresso Shot Times', returned 403. From the search snippet it says to purge and weigh first and then upgrade, putting retention first, so part of the check order exists, but calibration, beans and the machine are missing, and the Home-Barista 'Niche Zero inconsistent?' threads are titles only."
+    },
+    "valueAddWithoutExperience": {
+      "score": 4,
+      "reason": "An ordered diagnosis (calibration and zero point, purge and retention, beans, prep, machine flow), with a test the reader runs at home for each and a rule for when the grinder is the limit, can beat the anecdotes without hands-on testing, and 4009 shows recalibration solving one case."
+    },
+    "evidenceFeasibility": {
+      "score": 3,
+      "reason": "The main claim is that miscalibration and retention cause swings at a fixed setting. Attempt 1: the Mazzer Philos manual at lamarzoccousa.com is a compressed, unreadable PDF. Attempt 2: a site:manualslib.mx search found no .mx copy, only manualslib.com, which returns 403. Research should open the nichecoffee.co.uk calibration article and the Visions Espresso Philos calibration resources next."
+    },
+    "commercialFit": {
+      "score": 4,
+      "reason": "There is an honest buy-or-keep decision (a Niche Zero or other low-retention grinder versus recalibrating and purging), and the evidence leans toward keeping the current grinder."
+    },
+    "overlap": {
+      "score": 4,
+      "reason": "The related cards smart-grinder-pro-keep-or-upgrade and df64-worn-burrs-cant-reach-espresso (status not in input for both) cover different triggers, and the published smart-grinder-pro-too-coarse-at-finest-setting is about a grinder that is too coarse, not shot-to-shot swings."
+    }
+  }
+}
