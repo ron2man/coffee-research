@@ -3,17 +3,18 @@
   "id": "grinder-shot-times-swing-check-before-upgrading",
   "type": "new-post",
   "niche": "coffee",
-  "status": "briefed",
+  "status": "drafted",
   "attempts": 0,
   "revisions": 0,
   "createdAt": "2026-12-14T12:09:19.821Z",
-  "updatedAt": "2026-12-14T16:06:45.166Z",
+  "updatedAt": "2026-12-14T17:07:34.276Z",
   "artifacts": {
     "idea": "data/ideas/grinder-shot-times-swing-check-before-upgrading.json",
     "idea-judge": "data/idea-scores/grinder-shot-times-swing-check-before-upgrading.json",
     "research": "data/research/grinder-shot-times-swing-check-before-upgrading.json",
     "angle": "data/briefs/grinder-shot-times-swing-check-before-upgrading.json",
-    "toolsmith": "data/tools/grinder-shot-times-swing-check-before-upgrading.json"
+    "toolsmith": "data/tools/grinder-shot-times-swing-check-before-upgrading.json",
+    "writer": "content/drafts/grinder-shot-times-swing-check-before-upgrading.json"
   },
   "history": [
     {
@@ -43,6 +44,13 @@
       "to": "briefed",
       "by": "angle",
       "reason": "There is a distinct contribution. None of the three opened competitors mentions zero-point calibration, hopper level or a rule for when an upgrade is justified, and our evidence includes manufacturer zeroing and calibration procedures plus one owner whose swing improved after recalibrating. Searches run: the reader's question as written, a Reddit-style forum query, a CoffeeSnobs site: query and a second Reddit-style query. No Reddit or CoffeeSnobs page came back; the results were mostly Home-Barista (403, not used) and Clive Coffee. Clive Coffee's 'Why your espresso shots are never the same' returned 403 and was replaced. Three pages were opened this run: Espresso Outlet, the Complete Home Barista FAQ and Coffee Time thread 4009 (the forum page). All owner evidence is still from one UK forum. There is no measured threshold for 'the grinder is the limit', so the upgrade branch is written as an editorial decision rule, and the split-batch test is editorial judgement, not a sourced procedure."
+    },
+    {
+      "at": "2026-12-14T17:07:34.276Z",
+      "from": "briefed",
+      "to": "drafted",
+      "by": "writer",
+      "reason": "Cards opened this run: knowledge/grinders/mazzer-philos.md, knowledge/grinders/niche-zero.md, knowledge/grinders/eureka-mignon-specialita.md, knowledge/grinders/eureka-atom-75.md, knowledge/accessories/wacaco-exagram.md. Every claim in `claims` comes from these cards and has status supported. The post is diagnosis-first and built around the grinder-shot-swing-troubleshooter tool. Readers are sorted by when the swing happens. Each grinder gets its own calibration line: home procedures for the Philos and the Niche, and a dealer or service check for the Mignon. The split-batch test and the upgrade rule are labelled as my own suggestion and my decision rule, with no measured threshold. Owner outcomes are reported in full: the Philos fix was partial, the Niche thread shows no confirmed fix, and the Mignon thread does not show whether switching helped. offerIds: only wacaco-exagram, because the first step (weigh dose and yield) uses a 0.1 g scale. I did not offer niche-zero, though the brief lists it as an alternative. The post never recommends buying it, many readers already own one, and the evidence says not to buy on its retention claim. Gaps: (1) The Eureka Atom 75 card has no manual, so the body says only that I didn't read its manual and tells the reader to check theirs or ask the dealer. Please research the Atom 75 manual and add variants. (2) The Mazzer Philos and Mignon Specialità cards have no market variants, so tokens resolve to the card names. (3) The Philos 60-degree inner-gear step is mentioned and the reader is pointed to the manual for the detail. I did not reprint the screw procedure. (4) If the site later wants offers for the upgrade branch, it needs a 'choosing a grinder with home calibration' guide. No such slug exists. No inline links are used, and every source is in the final section."
     }
   ]
 }

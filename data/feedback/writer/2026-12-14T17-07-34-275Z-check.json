@@ -1,0 +1,18 @@
+{
+  "id": "2026-12-14T17-07-34-275Z-check",
+  "agent": "writer",
+  "source": "check",
+  "at": "2026-12-14T17:07:34.275Z",
+  "itemIds": [
+    "grinder-shot-times-swing-check-before-upgrading"
+  ],
+  "findings": [
+    {
+      "severity": "minor",
+      "problem": "grinder-shot-times-swing-check-before-upgrading: product eureka-mignon-specialita is never named with {{product:eureka-mignon-specialita}}, so its name won't adapt per market",
+      "evidence": "deterministic check",
+      "suggestion": "Address in the prompt if it recurs."
+    }
+  ],
+  "addressedBy": null
+}
