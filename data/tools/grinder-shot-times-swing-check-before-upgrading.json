@@ -1,0 +1,302 @@
+{
+  "tools": [
+    {
+      "id": "grinder-shot-swing-troubleshooter",
+      "title": "Shot times swinging? Check these before buying a new grinder",
+      "questions": [
+        {
+          "key": "grinder",
+          "text": "Which grinder do you have?",
+          "options": [
+            [
+              "philos",
+              "Mazzer Philos"
+            ],
+            [
+              "niche",
+              "Niche Zero"
+            ],
+            [
+              "mignon",
+              "Eureka Mignon (Specialità or another Mignon)"
+            ],
+            [
+              "other",
+              "Another grinder, such as a Eureka Atom 75"
+            ]
+          ]
+        },
+        {
+          "key": "weigh",
+          "text": "Do you weigh dose and yield on every shot?",
+          "options": [
+            [
+              "both",
+              "Yes, both, every shot"
+            ],
+            [
+              "dose",
+              "Only the dose"
+            ],
+            [
+              "no",
+              "Not every time, or neither"
+            ]
+          ]
+        },
+        {
+          "key": "when",
+          "text": "When do the shot times swing most?",
+          "options": [
+            [
+              "change",
+              "Right after a grind change, a deep clean or burr work"
+            ],
+            [
+              "second",
+              "The second back-to-back shot runs differently from the first"
+            ],
+            [
+              "hopper",
+              "As the hopper runs down",
+              {
+                "grinder": [
+                  "philos",
+                  "mignon",
+                  "other"
+                ]
+              }
+            ],
+            [
+              "other",
+              "None of these, or it keeps happening after cleaning and alignment"
+            ]
+          ]
+        },
+        {
+          "key": "calib",
+          "text": "Since the swing started, has the grinder been calibrated or checked?",
+          "options": [
+            [
+              "notyet",
+              "Not yet"
+            ],
+            [
+              "home",
+              "Yes, I zeroed it myself from the manual",
+              {
+                "grinder": [
+                  "philos",
+                  "niche",
+                  "other"
+                ]
+              }
+            ],
+            [
+              "service",
+              "Yes, a dealer or service checked it and found nothing"
+            ]
+          ]
+        },
+        {
+          "key": "split",
+          "text": "Split one stirred batch into two doses and pull both. What happened?",
+          "options": [
+            [
+              "notrun",
+              "I haven't run this test yet"
+            ],
+            [
+              "differ",
+              "The two shots still differ a lot"
+            ],
+            [
+              "match",
+              "They match, but separately ground doses don't"
+            ],
+            [
+              "fixed",
+              "No need: an earlier check already fixed the swing"
+            ]
+          ]
+        }
+      ],
+      "results": {
+        "keep-yours": {
+          "title": "Keep your grinder: the free check fixed it",
+          "text": "If calibrating, purging, a full hopper or weighing every shot stopped the swing, your grinder isn't the problem and a new one wouldn't have fixed it. Keep weighing dose and yield, and re-check calibration after any deep clean or burr work."
+        },
+        "weigh-first": {
+          "title": "Weigh dose and yield on every shot first",
+          "text": "Without both numbers you can't tell a grinder swing from an input swing. Mazzer's own grinder manual says dose weight and filter cleaning affect how fast a shot runs, not just the grind. Weigh both for a few days with a clean basket, then run this check again."
+        },
+        "cal-philos": {
+          "title": "Re-zero your Philos from Mazzer's manual",
+          "text": "With it switched off, follow the manual's adjustment-disk zeroing: burrs almost touching, zero on the index, then move coarser before grinding. Clean the mating surfaces when you refit the burr carrier. If the dial seems to move, raise the adjustment gasket's strength and re-zero. One owner's 42 s / 15 s swing got more consistent after recalibrating."
+        },
+        "cal-niche": {
+          "title": "Recalibrate your Niche to its zero point first",
+          "text": "Niche says a misaligned zero point makes it grind coarser than the dial shows, and its manual blames wrong calibration when grind and setting don't match. Recalibrate from Niche's own steps, as they advise after a deep clean, every 3 to 6 months or when settings feel slipped. Then run this check again."
+        },
+        "mignon-service": {
+          "title": "Have a dealer or service check your Mignon",
+          "text": "The Mignon handbook has no home calibration procedure and sends faults to specialist personnel, so a zero-point check is a dealer or service job. Meanwhile keep it clean: Eureka says a neglected grinder loses dose and grind precision. Get it checked before you price a new grinder."
+        },
+        "cal-other": {
+          "title": "Check your grinder's calibration in its manual",
+          "text": "Some manufacturers print a home zeroing procedure and some send you to service. If your manual has one, recalibrate; if not, ask your dealer to check it. Niche, for one, says a misaligned zero makes its grinder grind coarser than the dial shows. Then run this check again."
+        },
+        "purge": {
+          "title": "Purge before the first shot, then compare",
+          "text": "When the second back-to-back shot runs differently, try grinding and discarding a few grams before the first one. One owner suggested 2 or 3 g at the start of the day for exactly this; it's an unconfirmed fix, so treat it as a free test. If the two shots still differ, run the split-batch test."
+        },
+        "hopper": {
+          "title": "Keep the hopper topped up, or single-dose",
+          "text": "One owner found shot times change as the hopper empties, and now keeps it topped up. Try a few days with a full hopper, or weigh single doses instead. If the swing stays, run the split-batch test and come back with the result."
+        },
+        "split-test": {
+          "title": "Run the split-batch test",
+          "text": "Our suggested test, not a manufacturer procedure: grind one batch big enough for two doses, stir it, weigh out two identical doses and pull both with identical prep. Then answer the last question again with what happened."
+        },
+        "prep-machine": {
+          "title": "Look at prep and the machine, not the grinder",
+          "text": "If two doses from the same stirred batch still pull very differently, the grinder's output isn't the main variable, and a new grinder wouldn't fix it. Look at puck prep, a clean basket and the machine's warm-up and flow. Keep your grinder."
+        },
+        "service-first": {
+          "title": "Ask your dealer or service before buying",
+          "text": "The split-batch test points at the grinder's output. Before buying, have the dealer or service check it: they may find a fault a repair fixes. If they find nothing, run this check again."
+        },
+        "consider-upgrade": {
+          "title": "A different grinder is now a fair choice",
+          "text": "Our decision rule, with no measured threshold behind it: you weigh, it's calibrated or serviced, and the split test points at the grinder. Choose on calibration access and single-dose workflow, not a retention claim: Niche calls the {{product:niche-zero}} 'virtually zero retention', yet one owner still reports the back-to-back swing."
+        }
+      },
+      "rules": [
+        {
+          "when": {
+            "split": "fixed"
+          },
+          "result": "keep-yours"
+        },
+        {
+          "when": {
+            "weigh": "dose"
+          },
+          "result": "weigh-first"
+        },
+        {
+          "when": {
+            "weigh": "no"
+          },
+          "result": "weigh-first"
+        },
+        {
+          "when": {
+            "when": "change",
+            "calib": "notyet",
+            "grinder": "philos"
+          },
+          "result": "cal-philos"
+        },
+        {
+          "when": {
+            "when": "change",
+            "calib": "notyet",
+            "grinder": "niche"
+          },
+          "result": "cal-niche"
+        },
+        {
+          "when": {
+            "when": "change",
+            "calib": "notyet",
+            "grinder": "mignon"
+          },
+          "result": "mignon-service"
+        },
+        {
+          "when": {
+            "when": "change",
+            "calib": "notyet",
+            "grinder": "other"
+          },
+          "result": "cal-other"
+        },
+        {
+          "when": {
+            "when": "second",
+            "split": "notrun"
+          },
+          "result": "purge"
+        },
+        {
+          "when": {
+            "when": "hopper",
+            "split": "notrun"
+          },
+          "result": "hopper"
+        },
+        {
+          "when": {
+            "split": "notrun"
+          },
+          "result": "split-test"
+        },
+        {
+          "when": {
+            "split": "differ"
+          },
+          "result": "prep-machine"
+        },
+        {
+          "when": {
+            "split": "match",
+            "calib": "notyet",
+            "grinder": "philos"
+          },
+          "result": "cal-philos"
+        },
+        {
+          "when": {
+            "split": "match",
+            "calib": "notyet",
+            "grinder": "niche"
+          },
+          "result": "cal-niche"
+        },
+        {
+          "when": {
+            "split": "match",
+            "calib": "notyet",
+            "grinder": "mignon"
+          },
+          "result": "mignon-service"
+        },
+        {
+          "when": {
+            "split": "match",
+            "calib": "notyet",
+            "grinder": "other"
+          },
+          "result": "cal-other"
+        },
+        {
+          "when": {
+            "split": "match",
+            "calib": "home"
+          },
+          "result": "service-first"
+        },
+        {
+          "when": {
+            "split": "match",
+            "calib": "service"
+          },
+          "result": "consider-upgrade"
+        }
+      ],
+      "default": "split-test"
+    }
+  ],
+  "skipped": []
+}
