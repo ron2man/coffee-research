@@ -1,0 +1,28 @@
+{
+  "scores": {
+    "demandEvidence": {
+      "score": 3,
+      "reason": "Two verified signals on one site. https://coffeetime.freeflarum.com/api/discussions/3701 (2026-03-18, UK): a four-year Silvia owner asks Elizabeth or Bianca; this matches. /3384 (2025-06-19, market unknown, USD budget): a former Silvia owner wants a dual boiler to make milk drinks quickly for guests and asks about Elizabeth vs Bianca vs Silvia Pro X; this matches. Related, not counted: /3361 (2025-06-04), a dead Gaggia Classic owner choosing any new machine."
+    },
+    "competitorGap": {
+      "score": 3,
+      "reason": "I opened completehomebarista.com 'Dual Boiler Espresso Machine Upgrade'. It already gives the rule (2+ milk drinks per session, or guests, means upgrade; mostly espresso means overkill) but does not mention the Elizabeth or compare compact with larger dual boilers. Seattle Coffee Gear 'Are Dual Boiler Espresso Machines Worth It?' also ranks."
+    },
+    "valueAddWithoutExperience": {
+      "score": 3,
+      "reason": "A rule based on drinks and guests can beat the current pages only on the compact vs larger choice (boiler sizes, flow paddle, plumbing in), because the basic milk-drink rule already ranks."
+    },
+    "evidenceFeasibility": {
+      "score": 3,
+      "reason": "The compact vs larger rule rests on boiler sizes and back-to-back steam recovery. I opened no Lelit or Rancilio spec page, so the score is capped at 3. The Lelit Elizabeth and Bianca product pages should be opened next."
+    },
+    "commercialFit": {
+      "score": 4,
+      "reason": "This is a real buy-or-keep decision, with a keep path (a PID for the single boiler or a grinder upgrade first) and clear tiers to buy."
+    },
+    "overlap": {
+      "score": 4,
+      "reason": "No published guide covers single-boiler owners. The sibling card sage-barista-owner-with-separate-grinder-next-machine-or-keep (idea, this batch) serves a different reader, and soft-water-dual-boiler-hx-descale-or-not has no status in the input."
+    }
+  }
+}

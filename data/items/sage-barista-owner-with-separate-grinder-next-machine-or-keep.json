@@ -3,13 +3,14 @@
   "id": "sage-barista-owner-with-separate-grinder-next-machine-or-keep",
   "type": "new-post",
   "niche": "coffee",
-  "status": "idea",
+  "status": "idea_approved",
   "attempts": 0,
   "revisions": 0,
   "createdAt": "2026-12-14T20:10:09.112Z",
-  "updatedAt": "2026-12-14T20:10:09.112Z",
+  "updatedAt": "2026-12-14T21:06:51.036Z",
   "artifacts": {
-    "idea": "data/ideas/sage-barista-owner-with-separate-grinder-next-machine-or-keep.json"
+    "idea": "data/ideas/sage-barista-owner-with-separate-grinder-next-machine-or-keep.json",
+    "idea-judge": "data/idea-scores/sage-barista-owner-with-separate-grinder-next-machine-or-keep.json"
   },
   "history": [
     {
@@ -18,6 +19,13 @@
       "to": "idea",
       "by": "idea",
       "reason": "generated"
+    },
+    {
+      "at": "2026-12-14T21:06:51.036Z",
+      "from": "idea",
+      "to": "idea_approved",
+      "by": "idea-judge",
+      "reason": "Advanced: in focus (the built-in-to-separate-grinder journey, Barista Pro and Oracle Jet owners), with a verified UK question that matches exactly and no page for the owner who already bought the grinder. This guide owns the Sage owner whose built-in grinder now sits idle; the sibling single-boiler card is a different reader. Demand is from one site, and 3974 asks about warm-up, not about the grinder."
     }
   ]
 }

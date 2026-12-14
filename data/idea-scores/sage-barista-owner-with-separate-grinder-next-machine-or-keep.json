@@ -1,0 +1,28 @@
+{
+  "scores": {
+    "demandEvidence": {
+      "score": 3,
+      "reason": "Two recent verified signals, both on one UK site, coffeetime.freeflarum.com. First, https://coffeetime.freeflarum.com/api/discussions/3995 (2026-11-18, UK, GBP): a Barista Pro owner who moved to a DF54 plans to sell the machine and weighs the Bambino Plus against the Victoria 3 at up to 1,000 GBP; this matches exactly. Second, /3974 (2026-11-03, UK): an Oracle Jet owner choosing a fast-heating dual boiler, annoyed by blank warm-up shots; it matches partly, because this thread does not mention the grinder (the card relies on thread 3971 for that, which I did not open). Related, not counted: /3506 (2025-09-30), an Express owner with no separate grinder."
+    },
+    "competitorGap": {
+      "score": 4,
+      "reason": "The top result, baristalife.co 'Breville Bambino Plus vs Barista Pro: the $350 question' (from the search snippet), and similar comparison pages are written for newcomers choosing between the two. None covers an owner who already has a grinder and is deciding whether to keep the Sage as the brewer or move up to a PID single boiler or a dual boiler."
+    },
+    "valueAddWithoutExperience": {
+      "score": 4,
+      "reason": "A rule that maps each annoyance (milk speed, heat-up, temperature, blank shots) to the cheapest machine class, with keeping the machine as the default, can be built from specs and owner reports without testing."
+    },
+    "evidenceFeasibility": {
+      "score": 3,
+      "reason": "The main decision rests on how heat-up, steam and temperature control compare across the Barista Pro, Bambino Plus, Lelit Victoria and the compact dual boilers. I opened no manufacturer spec page this session, so the score is capped at 3. Research should open the Breville or Sage Bambino Plus support or spec page and the Lelit Victoria product page next."
+    },
+    "commercialFit": {
+      "score": 4,
+      "reason": "This is an honest keep-or-buy decision with a real keep path (the Sage machine plus the new grinder) and clear machine classes to buy."
+    },
+    "overlap": {
+      "score": 3,
+      "reason": "It is close to two published guides, upgrade-from-barista-express-worth-it and working-oracle-or-dual-boiler-upgrade-worth-it, but those readers have not yet done the grinder step. The other related ids on the card have no status in the input. The sibling card single-boiler-owner-dual-boiler-worth-it-for-your-drinks (idea, this batch) serves a different reader."
+    }
+  }
+}

@@ -3,13 +3,14 @@
   "id": "single-boiler-owner-dual-boiler-worth-it-for-your-drinks",
   "type": "new-post",
   "niche": "coffee",
-  "status": "idea",
+  "status": "rejected",
   "attempts": 0,
   "revisions": 0,
   "createdAt": "2026-12-14T20:10:09.113Z",
-  "updatedAt": "2026-12-14T20:10:09.113Z",
+  "updatedAt": "2026-12-14T21:06:51.037Z",
   "artifacts": {
-    "idea": "data/ideas/single-boiler-owner-dual-boiler-worth-it-for-your-drinks.json"
+    "idea": "data/ideas/single-boiler-owner-dual-boiler-worth-it-for-your-drinks.json",
+    "idea-judge": "data/idea-scores/single-boiler-owner-dual-boiler-worth-it-for-your-drinks.json"
   },
   "history": [
     {
@@ -18,6 +19,13 @@
       "to": "idea",
       "by": "idea",
       "reason": "generated"
+    },
+    {
+      "at": "2026-12-14T21:06:51.037Z",
+      "from": "idea",
+      "to": "rejected",
+      "by": "idea-judge",
+      "reason": "Met the minimum only at 20/30, but it is outside the focus cluster and journeys (Silvia and Gaggia Classic owners), its demand rests on one forum, and completehomebarista.com already gives the core milk-drinks rule. Re-score with a recent single-boiler owner asking on a second site, such as CoffeeGeek, coffeeforums.com or YouTube comments."
     }
   ]
 }
