@@ -6,15 +6,22 @@
   "id": "niche-zero",
   "name": "Niche Zero",
   "category": "grinders",
-  "updatedAt": "2026-11-21",
-  "variants": [],
+  "updatedAt": "2026-12-14",
+  "variants": [
+    {"id": "niche-zero-gb", "markets": ["GB"], "name": "Niche Zero", "brand": "Niche"},
+    {"id": "niche-zero-us", "markets": ["US"], "name": "Niche Zero", "brand": "Niche"}
+  ],
   "sources": [
     {
       "id": "manufacturer-reference",
       "url": "https://www.nichecoffee.co.uk/products/niche-zero",
       "type": "manufacturer",
       "accessedAt": "2026-11-21"
-    }
+    },
+    {"id": "niche-calibration", "url": "https://www.nichecoffee.co.uk/blogs/exploring-coffee/how-to-calibrate-your-grinder-for-optimum-performance", "type": "manufacturer", "accessedAt": "2026-11-27"},
+    {"id": "niche-manual", "url": "https://cdn.shopify.com/s/files/1/0081/2076/2450/files/Niche_Zero_IFU.pdf?v=1617928737", "type": "manufacturer", "accessedAt": "2026-11-27"},
+    {"id": "niche-shipping", "url": "https://www.nichecoffee.co.uk/policies/shipping-policy", "type": "manufacturer", "accessedAt": "2026-11-28"},
+    {"id": "coffeetime-3204", "url": "https://coffeetime.freeflarum.com/api/discussions/3204", "type": "owner-report", "accessedAt": "2026-12-14"}
   ],
   "claims": [
     {
@@ -52,6 +59,62 @@
           "locator": "Tech specs — Materials — Burrs"
         }
       ]
+    },
+    {
+      "id": "sold-gb-us",
+      "statement": "Niche Coffee lists the Niche Zero for shipping to the United Kingdom and the USA.",
+      "status": "supported",
+      "verifiedAt": "2026-12-14",
+      "evidence": [{"sourceId": "niche-shipping", "locator": "Niche Coffee Shipping Rates > Niche Zero > United Kingdom and Northern Ireland; USA"}]
+    },
+    {
+      "id": "calibration-zero-point",
+      "statement": "Niche Coffee defines the zero point as the position where the burrs touch. It says a misaligned zero point 'results in coarser grinds than the setting would indicate'.",
+      "status": "supported",
+      "verifiedAt": "2026-12-14",
+      "evidence": [{"sourceId": "niche-calibration", "locator": "'What calibration does (and why it matters)'"}]
+    },
+    {
+      "id": "calibration-when",
+      "statement": "Niche Coffee recommends recalibrating after any disassembly or deep clean, every 3 to 6 months as regular maintenance (more often if you grind a lot), and whenever you feel the settings have slipped.",
+      "status": "supported",
+      "verifiedAt": "2026-12-14",
+      "evidence": [{"sourceId": "niche-calibration", "locator": "'When to calibrate'"}]
+    },
+    {
+      "id": "calibration-steps",
+      "statement": "Niche's calibration steps: start with a freshly brushed-out grinder and screw the bean funnel on hand tight. Rotate only the bottom bezel ring until the indicator lines up with the calibrate mark beyond the coarse end, then rotate the funnel anti-clockwise to the grind setting you want. Niche warns not to grind with the indicator left at the calibrate mark.",
+      "status": "supported",
+      "verifiedAt": "2026-12-14",
+      "evidence": [{"sourceId": "niche-calibration", "locator": "'Step-by-step - calibrating the Niche Zero' and the WARNING that follows"}]
+    },
+    {
+      "id": "manual-grind-mismatch",
+      "statement": "The Niche Zero manual's troubleshooting table gives 'calibration may be incorrect' as the cause when the grind size does not match the selected setting. The fix is to check calibration and follow the recalibration instructions.",
+      "status": "supported",
+      "verifiedAt": "2026-12-14",
+      "evidence": [{"sourceId": "niche-manual", "locator": "p. 7, troubleshooting table"}]
+    },
+    {
+      "id": "retention-manufacturer",
+      "statement": "Niche Coffee describes the Niche Zero as having 'virtually zero retention'. This is the manufacturer's description, not a measurement on the card.",
+      "status": "supported",
+      "verifiedAt": "2026-12-14",
+      "evidence": [{"sourceId": "niche-calibration", "locator": "'When to calibrate', bullet 'After a deep clean'"}]
+    },
+    {
+      "id": "post-clean-discard",
+      "statement": "After a clean, Niche Coffee says to run about 18 g of coffee through the grinder and throw those grounds away.",
+      "status": "supported",
+      "verifiedAt": "2026-12-14",
+      "evidence": [{"sourceId": "niche-calibration", "locator": "'Caring for your Niche Zero', last bullet"}]
+    },
+    {
+      "id": "owner-second-shot-faster",
+      "statement": "One owner (Lelit Bianca V3 in low-flow mode, Niche Zero) reported that the second of two back-to-back shots runs much faster than the first. They flush and wait a few minutes between shots, warm the machine fully, believe their prep is identical and have swapped the order of the shots. In a later reply, another owner asked whether they purge the Niche before use and said they purge '2 or 3g' at the start of the day. No fix from the original poster was visible.",
+      "status": "supported",
+      "verifiedAt": "2026-12-14",
+      "evidence": [{"sourceId": "coffeetime-3204", "locator": "Opening post (mkelly789, 2025-02-27) and reply 22 (Rob1, 2026-10-27)"}]
     }
   ]
 }

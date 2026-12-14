@@ -3,14 +3,15 @@
   "id": "grinder-shot-times-swing-check-before-upgrading",
   "type": "new-post",
   "niche": "coffee",
-  "status": "idea_approved",
+  "status": "researched",
   "attempts": 0,
   "revisions": 0,
   "createdAt": "2026-12-14T12:09:19.821Z",
-  "updatedAt": "2026-12-14T13:07:20.339Z",
+  "updatedAt": "2026-12-14T14:09:12.889Z",
   "artifacts": {
     "idea": "data/ideas/grinder-shot-times-swing-check-before-upgrading.json",
-    "idea-judge": "data/idea-scores/grinder-shot-times-swing-check-before-upgrading.json"
+    "idea-judge": "data/idea-scores/grinder-shot-times-swing-check-before-upgrading.json",
+    "research": "data/research/grinder-shot-times-swing-check-before-upgrading.json"
   },
   "history": [
     {
@@ -26,6 +27,13 @@
       "to": "idea_approved",
       "by": "idea-judge",
       "reason": "Cleared the bar at 21/30 on three verified recent UK Coffee Time threads and a diagnose-before-buying angle that retailer guides pointing to an upgrade don't own. It is outside the Breville focus and all demand is on one site, so research must add a second venue and find a readable calibration source."
+    },
+    {
+      "at": "2026-12-14T14:09:12.889Z",
+      "from": "idea_approved",
+      "to": "researched",
+      "by": "research",
+      "reason": "The check-before-upgrading path is now supported by evidence. The manufacturers' documents cover four of the checks. The Mazzer Philos manual gives a full adjustment-disk zeroing procedure, a dial-tension gasket against drift, and a line that dose weight and filter cleaning affect flow. Niche's calibration page and manual say a misaligned zero point grinds coarser than the dial shows, and they say when to recalibrate. Eureka's handbook says a neglected grinder loses dose and grind precision, and it gives no user calibration procedure. Owner reports cover the symptoms: the Philos owner's recalibration helped, the Niche owner's second back-to-back shot ran faster (a reply suggested purging), the Eureka owner still saw variation after cleaning and alignment, and the Atom owner's shot times changed as the hopper emptied. All owner evidence still comes from Coffee Time; no second venue turned up readable threads. No professional measurement sets a threshold for 'the grinder really is the limit', so the writer should present the upgrade rule as a decision rule, not a measured finding. There are two new cards: mazzer-philos (catalog gap) and a one-claim eureka-atom-75 card."
     }
   ]
 }
