@@ -71,7 +71,7 @@
       "suggestion": "Re-read counts and enumerations against the cited source before returning. When one read source conflicts with another, mark the claim `disputed` and say in the note which side was read."
     }
   ],
-  "addressedBy": null,
+  "addressedBy": "research-2026-12-11T23-06-13-833Z",
   "summary": "This is a strong batch. Claims are tied to manual pages in both markets, gaps go to `unknowns` instead of being smoothed over, AU-only owner evidence is labelled, and each output keeps a no-purchase path (manual steaming, grind before reprogramming, stay on the basket you have). I spot-checked three sources and found no misdescription. The CoffeeGeek Bambino Plus first look, the Breville US naked portafilter page and completehomebarista all say what the outputs claim. The main fix is the size of the output: complete-file rewrites of 34–54-claim cards made one run fail three times on oversized StructuredOutput JSON. Source-type and unread-page rules also slip in a few places.",
   "keep": [
     "Manual claims read section by section in both the US and GB booklets, with page locators and notes on wording differences between markets and editions (3 s vs 5 s purge, 10–15 vs 15–20 kg tamp, filter-soak row only in UK booklets).",

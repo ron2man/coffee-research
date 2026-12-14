@@ -1,0 +1,278 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-13",
+  "ticks": 24,
+  "agents": {
+    "idea": {
+      "runs": 4,
+      "failed": 0,
+      "minutes": 12.2,
+      "costUsd": 4.73
+    },
+    "idea-judge": {
+      "runs": 1,
+      "failed": 0,
+      "minutes": 0.7,
+      "costUsd": 0.3
+    },
+    "research": {
+      "runs": 1,
+      "failed": 0,
+      "minutes": 3.8,
+      "costUsd": 1.66
+    },
+    "angle": {
+      "runs": 1,
+      "failed": 0,
+      "minutes": 3.5,
+      "costUsd": 0.57
+    },
+    "toolsmith": {
+      "runs": 1,
+      "failed": 0,
+      "minutes": 1,
+      "costUsd": 0.35
+    },
+    "writer": {
+      "runs": 2,
+      "failed": 0,
+      "minutes": 2.4,
+      "costUsd": 1.59
+    },
+    "post-judge": {
+      "runs": 2,
+      "failed": 0,
+      "minutes": 2.2,
+      "costUsd": 0.93
+    },
+    "illustrator": {
+      "runs": 1,
+      "failed": 0,
+      "minutes": 0.4,
+      "costUsd": 0.25
+    },
+    "tuner": {
+      "runs": 1,
+      "failed": 0,
+      "minutes": 0.9,
+      "costUsd": 0.31
+    },
+    "critic": {
+      "runs": 2,
+      "failed": 0,
+      "minutes": 2.2,
+      "costUsd": 0.67
+    }
+  },
+  "failures": [],
+  "runnerUnavailable": 0,
+  "transitions": [
+    {
+      "itemId": null,
+      "from": "0a032089fa48b1943cd216fdd7901215d6522021",
+      "to": "6b62daabeab11cb0de1caa20d68f2f2af6d81cf6",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": null,
+      "from": "6b62daabeab11cb0de1caa20d68f2f2af6d81cf6",
+      "to": "aab945a56301a742ca8182ac8c950b2a727e974f",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": null,
+      "from": "aab945a56301a742ca8182ac8c950b2a727e974f",
+      "to": "67ca2e2bc662ae9b9b5dc6e2d81c53ab41a26ee6",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": null,
+      "from": "67ca2e2bc662ae9b9b5dc6e2d81c53ab41a26ee6",
+      "to": "4153b595b8d97a93b58e77ea9a170869d8d542d4",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": null,
+      "from": "4153b595b8d97a93b58e77ea9a170869d8d542d4",
+      "to": "c10f08a67f302917a95c537698f53b3805ae57d8",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": null,
+      "from": "c10f08a67f302917a95c537698f53b3805ae57d8",
+      "to": "99fc502a7e46e5cb1bea083e116249cbd091b8d4",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": null,
+      "from": "99fc502a7e46e5cb1bea083e116249cbd091b8d4",
+      "to": "0effd596c83c3bedaac12e36d7db7170dbe23080",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": null,
+      "from": "0effd596c83c3bedaac12e36d7db7170dbe23080",
+      "to": "d18b6c4ea697c3eb0fb73952a2c2df28f8527ac3",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": null,
+      "from": "d18b6c4ea697c3eb0fb73952a2c2df28f8527ac3",
+      "to": "ca6a9bbe78bd96bafd3cdf15842692deea83bcc9",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": "pod-to-espresso-without-grinder-pre-ground",
+      "from": null,
+      "to": "idea",
+      "by": "idea"
+    },
+    {
+      "itemId": null,
+      "from": "ca6a9bbe78bd96bafd3cdf15842692deea83bcc9",
+      "to": "7e9121c8f66410d4e224cfebe44c0d046eee430a",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": "pod-to-espresso-without-grinder-pre-ground",
+      "from": "idea",
+      "to": "idea_approved",
+      "by": "idea-judge"
+    },
+    {
+      "itemId": null,
+      "from": "7e9121c8f66410d4e224cfebe44c0d046eee430a",
+      "to": "8e4a3586b702529b41a63eb87246cfe7b246b771",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": "pod-to-espresso-without-grinder-pre-ground",
+      "from": "idea_approved",
+      "to": "researched",
+      "by": "research"
+    },
+    {
+      "itemId": null,
+      "from": "8e4a3586b702529b41a63eb87246cfe7b246b771",
+      "to": "82509117538adc8c2c6ee2780cdff8698e300d68",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": "smart-grinder-pro-dosing-funnel-fit",
+      "from": null,
+      "to": "published",
+      "by": "publish-sync"
+    },
+    {
+      "itemId": "pod-to-espresso-without-grinder-pre-ground",
+      "from": "researched",
+      "to": "briefed",
+      "by": "angle"
+    },
+    {
+      "itemId": null,
+      "from": "82509117538adc8c2c6ee2780cdff8698e300d68",
+      "to": "7d4f20f72b3dd71f69d0ca82a840b62cae9535e6",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": null,
+      "from": "7d4f20f72b3dd71f69d0ca82a840b62cae9535e6",
+      "to": "8f2acab8234b7f93977bbaeeacbf6d48c2d2e2fd",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": null,
+      "from": "8f2acab8234b7f93977bbaeeacbf6d48c2d2e2fd",
+      "to": "06d3ad97df8696d2b2fd018ee24418a36d5190af",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": "pod-to-espresso-without-grinder-pre-ground",
+      "from": "briefed",
+      "to": "drafted",
+      "by": "writer"
+    },
+    {
+      "itemId": null,
+      "from": "06d3ad97df8696d2b2fd018ee24418a36d5190af",
+      "to": "21ed4d5b96111517fb1284d674d2d014879b976a",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": "pod-to-espresso-without-grinder-pre-ground",
+      "from": "drafted",
+      "to": "briefed",
+      "by": "post-judge"
+    },
+    {
+      "itemId": null,
+      "from": "21ed4d5b96111517fb1284d674d2d014879b976a",
+      "to": "ab2160cc9163104b02e0be52e079db33589849c6",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": "pod-to-espresso-without-grinder-pre-ground",
+      "from": "briefed",
+      "to": "drafted",
+      "by": "writer"
+    },
+    {
+      "itemId": null,
+      "from": "ab2160cc9163104b02e0be52e079db33589849c6",
+      "to": "2242ba346657dbd90bbc7ef1a2aed3f2003e891f",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": "pod-to-espresso-without-grinder-pre-ground",
+      "from": "drafted",
+      "to": "passed",
+      "by": "post-judge"
+    },
+    {
+      "itemId": null,
+      "from": "2242ba346657dbd90bbc7ef1a2aed3f2003e891f",
+      "to": "84eb37cba6ef7153b41f42d71538f317b45350d7",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": null,
+      "from": "84eb37cba6ef7153b41f42d71538f317b45350d7",
+      "to": "45e285b1ff6953d3eecf6157e0f8ab9d03ac2c4e",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": null,
+      "from": "45e285b1ff6953d3eecf6157e0f8ab9d03ac2c4e",
+      "to": "fa8f4c45d3157543389ae2a6d1c01b373cbd0460",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": null,
+      "from": "fa8f4c45d3157543389ae2a6d1c01b373cbd0460",
+      "to": "aafe40bfb271cf0146d2156f44342a5d3d0160e3",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": null,
+      "from": "aafe40bfb271cf0146d2156f44342a5d3d0160e3",
+      "to": "02dce099608bbbdaf1a48059d005cbf4f6718c15",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": null,
+      "from": "02dce099608bbbdaf1a48059d005cbf4f6718c15",
+      "to": "7e443419932b680586da5c0c4e8b7bee332ff887",
+      "by": "catalog-sync"
+    }
+  ],
+  "focus": [
+    {
+      "status": "completed",
+      "trigger": "idea queue empty",
+      "added": [],
+      "removed": [],
+      "error": null
+    }
+  ]
+}

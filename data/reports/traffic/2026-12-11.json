@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-11",
+  "ga4": {
+    "pages": [
+      {
+        "path": "/",
+        "views": 2,
+        "users": 2,
+        "engagedSessions": 2,
+        "engagementSeconds": 0
+      },
+      {
+        "path": "/en-us/",
+        "views": 2,
+        "users": 2,
+        "engagedSessions": 2,
+        "engagementSeconds": 1
+      }
+    ],
+    "channels": [
+      {
+        "channel": "Direct",
+        "sessions": 2,
+        "users": 2
+      }
+    ],
+    "events": {
+      "page_view": 4,
+      "first_visit": 2,
+      "session_start": 2,
+      "user_engagement": 1
+    }
+  },
+  "searchConsole": {
+    "rows": [
+      {
+        "page": "https://yourcoffeesetup.com/en-us/guides/upgrade-from-barista-express-worth-it/",
+        "query": "breville barista express grinder upgrade",
+        "clicks": 0,
+        "impressions": 1,
+        "position": 11
+      }
+    ]
+  }
+}

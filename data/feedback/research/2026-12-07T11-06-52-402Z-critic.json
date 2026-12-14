@@ -73,7 +73,7 @@
       "suggestion": "No change needed. This is the correct pattern: name the measured test in the locator."
     }
   ],
-  "addressedBy": null,
+  "addressedBy": "research-2026-12-11T23-06-13-833Z",
   "summary": "A strong batch. Claims rest on US and GB manual pages with page locators, gaps and partial reads are named honestly, and the three sources I spot-checked say exactly what the outputs claim. Those were Coffee Nerd UK on the Jet screw size, fixmycoffeemachine's 'In most cases, absolutely' with its repair percentages, and Coffee Blog's Jet/Dual Boiler review. The main fix is reliability. One run failed on five unparseable StructuredOutput calls of only 17–39 KB, and both Pesado runs spent fetches hammering a site that kept returning 429, so the agent needs rules for JSON-safe output and for backing off a rate-limited domain.",
   "keep": [
     "Manual claims read in both the US and GB booklets, with page numbers and notes on edition differences (the diffuser-plate row only in US E26, the descale line only in GB 2021).",

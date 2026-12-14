@@ -1,7 +1,7 @@
 {
   "id": "research-2026-12-11T23-06-13-833Z",
   "agent": "research",
-  "status": "open",
+  "status": "applied",
   "at": "2026-12-11T23:06:13.833Z",
   "summary": "Makes the research prompt stricter in the places both critic reviews flagged: output size and JSON escaping, backing off rate-limited domains, padded claimIds, unread pages or aggregators used as competitors, first looks typed as professional tests, the exact `Not read:` locator, and canonical or fetched source URLs. The coffee niche guidance now names the blocked and rate-limited sites, says which owner sources to try first, and explains how to type CoffeeGeek first looks.",
   "changes": [
@@ -25,5 +25,7 @@
     "2026-12-07T11-06-52-402Z-critic"
   ],
   "notAddressed": [],
-  "niche": "coffee"
+  "niche": "coffee",
+  "appliedAt": "2026-12-14T00:05:31.119Z",
+  "appliedBy": "scheduler (no veto in 48h)"
 }
