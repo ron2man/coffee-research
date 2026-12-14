@@ -1,0 +1,120 @@
+{
+  "slug": "grinder-shot-times-swing-check-before-upgrading",
+  "itemId": "grinder-shot-times-swing-check-before-upgrading",
+  "claims": [
+    {
+      "statement": "One UK owner (Profitec Move 2, IMS Competition basket, 18 to 18.4 g dose, 37 g yield) reported expecting about 28 to 30 s. A move from setting 35 to 34 gave a 42 s shot, and going back to 35 gave a 15 s shot. Six days later they wrote that their last few shots had been 'a little more consistent'. They said recalibrating 'may have helped', as their first attempt 'did not align with manufacturer instructions', and that dose finishing seemed necessary for now.",
+      "claimIds": [
+        "mazzer-philos/owner-recalibration-helped"
+      ]
+    },
+    {
+      "statement": "The manual says a very fast percolation means the coffee is ground too coarse and a very slow one means too fine. It adds that 'there are multiple conditions that may affect the proper percolation, such as the weight of the dose and the cleaning of the filters'.",
+      "claimIds": [
+        "mazzer-philos/percolation-conditions"
+      ]
+    },
+    {
+      "statement": "The Exagram reads in 0.1 g steps up to 999.9 g, then 1 g steps up to 2 kg.",
+      "claimIds": [
+        "wacaco-exagram/resolution-0-1g"
+      ]
+    },
+    {
+      "statement": "The Exagram has a built-in timer with auto-start and auto-pause, running up to 29:59, and takes two AAA batteries (not included).",
+      "claimIds": [
+        "wacaco-exagram/built-in-timer"
+      ]
+    },
+    {
+      "statement": "Niche Coffee defines the zero point as the position where the burrs touch. It says a misaligned zero point 'results in coarser grinds than the setting would indicate'.",
+      "claimIds": [
+        "niche-zero/calibration-zero-point"
+      ]
+    },
+    {
+      "statement": "The Niche Zero manual's troubleshooting table gives 'calibration may be incorrect' as the cause when the grind size does not match the selected setting. The fix is to check calibration and follow the recalibration instructions.",
+      "claimIds": [
+        "niche-zero/manual-grind-mismatch"
+      ]
+    },
+    {
+      "statement": "Niche Coffee recommends recalibrating after any disassembly or deep clean, every 3 to 6 months as regular maintenance (more often if you grind a lot), and whenever you feel the settings have slipped.",
+      "claimIds": [
+        "niche-zero/calibration-when"
+      ]
+    },
+    {
+      "statement": "Mazzer's manual gives a user zeroing procedure. With the grinder clean and switched off, remove the calibration block (turn it counter-clockwise) and pull off the adjustment disk. Turn the inner gear until the burrs are almost in contact. Refit the disk with its zero on the adjustment index and refit the calibration block. If the zero cannot be aligned, remove the three inner-gear screws, rotate the gear 60 degrees and refit them. Move the disk to a coarser position before grinding.",
+      "claimIds": [
+        "mazzer-philos/adjustment-disk-zeroing"
+      ]
+    },
+    {
+      "statement": "The manual warns not to put the burrs in contact while the motor is turning, as this damages them and affects grind quality.",
+      "claimIds": [
+        "mazzer-philos/burr-contact-warning"
+      ]
+    },
+    {
+      "statement": "To ensure perfect burr alignment, the manual says to thoroughly clean all mating surfaces when refitting the blade holder assembly.",
+      "claimIds": [
+        "mazzer-philos/alignment-clean-mating-surfaces"
+      ]
+    },
+    {
+      "statement": "The manual says that, to avoid accidental and unwanted movements of the adjustment disk, the owner can set the strength of the adjustment by placing the adjustment gasket at a position from 0 (no strength) to 5 (maximum strength), increasing it gradually. The owner then re-zeroes the disk.",
+      "claimIds": [
+        "mazzer-philos/adjustment-strength-gasket"
+      ]
+    },
+    {
+      "statement": "Niche's calibration steps: start with a freshly brushed-out grinder and screw the bean funnel on hand tight. Rotate only the bottom bezel ring until the indicator lines up with the calibrate mark beyond the coarse end, then rotate the funnel anti-clockwise to the grind setting you want. Niche warns not to grind with the indicator left at the calibrate mark.",
+      "claimIds": [
+        "niche-zero/calibration-steps"
+      ]
+    },
+    {
+      "statement": "After a clean, Niche Coffee says to run about 18 g of coffee through the grinder and throw those grounds away.",
+      "claimIds": [
+        "niche-zero/post-clean-discard"
+      ]
+    },
+    {
+      "statement": "The English section of the Mignon handbook gives no zero-point or burr calibration procedure. It says maintenance must be performed by trained technicians authorised by the producer, and its troubleshooting section reads only 'Contact specialist personnel.'",
+      "claimIds": [
+        "eureka-mignon-specialita/no-user-calibration-procedure"
+      ]
+    },
+    {
+      "statement": "The Mignon handbook says 'a neglected Grinder can have a negative impact on the coffee dispensing and on the precision of the dose and the grind'.",
+      "claimIds": [
+        "eureka-mignon-specialita/cleaning-affects-precision"
+      ]
+    },
+    {
+      "statement": "One owner reported that the second of two back-to-back shots on a Niche Zero runs much faster than the first. They flush and wait a few minutes between shots, warm the machine fully, believe their prep is identical and have swapped the order of the shots. In a later reply, another owner asked whether they purge the Niche before use and said they purge '2 or 3g' at the start of the day. No fix from the original poster was visible.",
+      "claimIds": [
+        "niche-zero/owner-second-shot-faster"
+      ]
+    },
+    {
+      "statement": "Niche Coffee describes the Niche Zero as having 'virtually zero retention'. This is the manufacturer's description, not a measurement on the card.",
+      "claimIds": [
+        "niche-zero/retention-manufacturer"
+      ]
+    },
+    {
+      "statement": "One UK owner (Eureka Atom 75 with a 350 g hopper, 18 g in, 34 g out) reported one shot at about 32 s and another, half an hour later with 'nothing changed in the approach', that took about 14 s longer. They suspected their cheap blend. They also wrote: 'I definitely find as the beans empty, the shot times change so I always try to keep it topped up.'",
+      "claimIds": [
+        "eureka-atom-75/owner-hopper-level"
+      ]
+    },
+    {
+      "statement": "One UK owner single-dosing on a Eureka Specialità Silenzio reported that they 'still sometimes get noticeable variation between back-to-back coffees' after a deep clean, aligned burrs, a tilted base and bellows. They were considering a Niche Zero. The thread did not show whether switching fixed it.",
+      "claimIds": [
+        "eureka-mignon-specialita/owner-variation-after-alignment"
+      ]
+    }
+  ]
+}
