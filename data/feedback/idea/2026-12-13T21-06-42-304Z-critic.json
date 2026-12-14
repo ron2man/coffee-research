@@ -69,7 +69,7 @@
       "suggestion": "Use this card as the in-prompt example of a good journey card."
     }
   ],
-  "addressedBy": null,
+  "addressedBy": "idea-2026-12-14T03-06-45-143Z",
   "summary": "Mixed batch. The pod-to-espresso card is the model to copy: two UK owners asking the question themselves, a revisit justified by new signals, an opened competitor page and an honest keep-your-pods path. The human approved it. The steam card is the opposite: both of its counting signals come from complaint sites, and both are outcome reports rather than an owner asking the question, yet it is labelled qualitative. Recent runs also keep repeating failed searches, including Oracle ones, and guessing BBB URLs. The most important fix is to enforce the signal-type rules (no outcome reports, no complaint-site-only cards) before a card can be labelled qualitative.",
   "keep": [
     "Support-only signals are labelled with the reason (a reply on a different decision, recommendations, not the card's question), as on the pod card.",

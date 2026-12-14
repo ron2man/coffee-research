@@ -1,7 +1,7 @@
 {
   "id": "idea-2026-12-14T03-06-45-143Z",
   "agent": "idea",
-  "status": "open",
+  "status": "applied",
   "at": "2026-12-14T03:06:45.143Z",
   "summary": "Adds the focus journeys that are now merged (niche.json focus.journeys) to the idea prompt, with a rule that journey cards need one reader, one decision and a keep-what-you-have option. Also tightens the evidence rules the critic flagged: outcome reports don't count as signals, facts from snippets stay out of question, audience and pain, each card names its market signal in that signal's note, and the agent stops rerunning failed searches and guessing URLs. The niche guidance gets the exact BBB URL and the approved pod-to-espresso card as its example.",
   "changes": [
@@ -25,5 +25,7 @@
     "2026-12-13T21-06-42-304Z-critic"
   ],
   "notAddressed": [],
-  "niche": "coffee"
+  "niche": "coffee",
+  "appliedAt": "2026-12-14T05:34:37.442Z",
+  "appliedBy": "root"
 }
