@@ -3,18 +3,19 @@
   "id": "grinder-shot-times-swing-check-before-upgrading",
   "type": "new-post",
   "niche": "coffee",
-  "status": "drafted",
+  "status": "passed",
   "attempts": 0,
   "revisions": 0,
   "createdAt": "2026-12-14T12:09:19.821Z",
-  "updatedAt": "2026-12-14T17:07:34.276Z",
+  "updatedAt": "2026-12-14T18:06:45.920Z",
   "artifacts": {
     "idea": "data/ideas/grinder-shot-times-swing-check-before-upgrading.json",
     "idea-judge": "data/idea-scores/grinder-shot-times-swing-check-before-upgrading.json",
     "research": "data/research/grinder-shot-times-swing-check-before-upgrading.json",
     "angle": "data/briefs/grinder-shot-times-swing-check-before-upgrading.json",
     "toolsmith": "data/tools/grinder-shot-times-swing-check-before-upgrading.json",
-    "writer": "content/drafts/grinder-shot-times-swing-check-before-upgrading.json"
+    "writer": "content/drafts/grinder-shot-times-swing-check-before-upgrading.json",
+    "post-judge": "data/reviews/grinder-shot-times-swing-check-before-upgrading.json"
   },
   "history": [
     {
@@ -51,6 +52,13 @@
       "to": "drafted",
       "by": "writer",
       "reason": "Cards opened this run: knowledge/grinders/mazzer-philos.md, knowledge/grinders/niche-zero.md, knowledge/grinders/eureka-mignon-specialita.md, knowledge/grinders/eureka-atom-75.md, knowledge/accessories/wacaco-exagram.md. Every claim in `claims` comes from these cards and has status supported. The post is diagnosis-first and built around the grinder-shot-swing-troubleshooter tool. Readers are sorted by when the swing happens. Each grinder gets its own calibration line: home procedures for the Philos and the Niche, and a dealer or service check for the Mignon. The split-batch test and the upgrade rule are labelled as my own suggestion and my decision rule, with no measured threshold. Owner outcomes are reported in full: the Philos fix was partial, the Niche thread shows no confirmed fix, and the Mignon thread does not show whether switching helped. offerIds: only wacaco-exagram, because the first step (weigh dose and yield) uses a 0.1 g scale. I did not offer niche-zero, though the brief lists it as an alternative. The post never recommends buying it, many readers already own one, and the evidence says not to buy on its retention claim. Gaps: (1) The Eureka Atom 75 card has no manual, so the body says only that I didn't read its manual and tells the reader to check theirs or ask the dealer. Please research the Atom 75 manual and add variants. (2) The Mazzer Philos and Mignon Specialità cards have no market variants, so tokens resolve to the card names. (3) The Philos 60-degree inner-gear step is mentioned and the reader is pointed to the manual for the detail. I did not reprint the screw procedure. (4) If the site later wants offers for the upgrade branch, it needs a 'choosing a grinder with home calibration' guide. No such slug exists. No inline links are used, and every source is in the final section."
+    },
+    {
+      "at": "2026-12-14T18:06:45.920Z",
+      "from": "drafted",
+      "to": "passed",
+      "by": "post-judge",
+      "reason": "Query: shot times inconsistent same grind setting; pages opened: 3 (https://espressooutlet.com/blogs/news/reasons-for-espresso-shot-variation-inconsistencies-and-imperfections, https://completehomebarista.com/faqs/troubleshooting/espresso-inconsistent-shot-times/, https://coffeepickster.com/how-to-fix-inconsistent-shot-times-on-a-manual-espresso-machine/); links: 0 inline, 0 guide (budget 2). The primary query's results were almost all home-barista.com threads, which I skipped per the niche rule. Clive Coffee's 'Fix Inconsistent Espresso Shot Times' returned 403 and was dropped. I ran a second query, 'espresso shot time varies same grind setting why'. Its top result, Fellow's help article, also returned 403 and was dropped, so I opened Espresso Outlet, Complete Home Barista and Coffee Pickster. None of the three covers zero-point calibration, hopper level, a split-batch test or when a grinder upgrade is justified. The draft covers all four, with per-grinder calibration lines checked against the cards (Philos and Niche at home, Mignon by dealer or service). The tool grinder-shot-swing-troubleshooter exists. The draft has no guide links. The ending stands alone: keep the grinder if the checks fix it, otherwise go to the dealer or service, then choose a new grinder on home calibration access, not on a retention claim. The units rule passes. The only measurements are grams of coffee (purge, 18 g discard, 0.1 g scale) and a 60-degree gear rotation, and there are no temperatures, volumes or tamp forces. The offer is wacaco-exagram, which matches the advice to buy a 0.1 g scale only if you don't have one. The post sells nothing it argues against. For a human reviewer: the 'When I'd choose differently' branch recommends a different grinder without naming one and has no offer. That is deliberate, because the brief says not to recommend the Niche Zero as a fix, and it is acceptable. Automated checks: nothing blocking. One warning: eureka-mignon-specialita is never named with a {{product:}} token. The card has no market variants, so the name doesn't change between markets, and I've listed it as optional."
     }
   ]
 }

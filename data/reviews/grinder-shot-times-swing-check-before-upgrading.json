@@ -1,0 +1,45 @@
+{
+  "scores": {
+    "readerValueVsCompetitors": {
+      "score": 5,
+      "reason": "All three opened pages stop at generic inputs: weigh, purge, tamp, warm up. The draft adds what this reader, who already weighs and has cleaned, actually lacks: triage by when the swing happens ('Right after a grind change, a deep clean or burr work' / 'The second back-to-back shot' / 'Times drift as the hopper runs down'), who can zero each grinder at home and who can't ('the calibration check is a job for your dealer or a service agent'), a split-batch test that separates grinder output from prep, and an explicit four-condition rule before buying."
+    },
+    "distinctivenessVoice": {
+      "score": 5,
+      "reason": "It opens with a clear opinion: 'don't price a new grinder yet. First recalibrate the one you own'. It speaks in the first person and owns its judgement ('This is my own suggested test', 'This is my decision rule'). The sections don't follow one template, and the recommendation isn't repeated after each one."
+    },
+    "honestyAboutLimits": {
+      "score": 5,
+      "reason": "It says each limit once: 'no measured threshold sits behind it', 'I haven't read its manual' (Atom 75), 'Their thread doesn't show whether switching helped', and that every owner report comes from one forum. The Philos fix is reported as partial ('it didn't fully settle things'). There are no hedging chains."
+    },
+    "evidenceIntegrity": {
+      "score": 5,
+      "reason": "Every factual statement maps to a supported claim: the Philos zeroing, gasket and mating-surface steps, Niche's zero-point definition, its recalibration triggers and steps, the 18 g discard, the Mignon's 'Contact specialist personnel', and the owner cases with their quotes intact. 'Virtually zero retention' is attributed to the manufacturer. No source is applied to the wrong symptom."
+    },
+    "topicFit": {
+      "score": 5,
+      "reason": "It delivers the brief's thesis ('recalibrate... and pin down your inputs before buying') to the brief's reader, separate-grinder owners pricing a Niche Zero. It covers every mustInclude item, including the per-grinder calibration line, the split-batch test, the upgrade rule with the Niche caveat, the dealer step first, and 'When I'd choose differently'. It also respects the leaveOut list: no prices, retention grams, spread bands or humidity."
+    }
+  },
+  "wouldForward": true,
+  "competitorComparison": [
+    {
+      "url": "https://espressooutlet.com/blogs/news/reasons-for-espresso-shot-variation-inconsistencies-and-imperfections",
+      "weGiveThatTheyDont": "Zero-point calibration with per-grinder home or dealer routes (it only checks for collar drift), hopper level, triage by when the swing happens, a split-batch test, and a rule for when a grinder upgrade is justified."
+    },
+    {
+      "url": "https://completehomebarista.com/faqs/troubleshooting/espresso-inconsistent-shot-times/",
+      "weGiveThatTheyDont": "Calibration and zero point (never mentioned), hopper level, a way to tell grinder output from prep (the split-batch test), and an upgrade rule. It stops at 'single-dose, weigh everything', which this reader has already done."
+    },
+    {
+      "url": "https://coffeepickster.com/how-to-fix-inconsistent-shot-times-on-a-manual-espresso-machine/",
+      "weGiveThatTheyDont": "Manufacturer zeroing procedures for the Philos and Niche, the warning that a Mignon calibration check goes through service, hopper-level drift, the split-batch test, and when to stop troubleshooting and change grinders. It covers purging and a paper alignment test but never zero point or upgrade."
+    }
+  ],
+  "blockingActions": [],
+  "optionalImprovements": [
+    "Name the Mignon once with {{product:eureka-mignon-specialita}} instead of only {{short:…}} to clear the lint warning, so the name will adapt if the card later gets market variants.",
+    "In the purge test, 'grind and discard a few grams before the first shot' could borrow the owner's figure ('2 or 3 g') so the reader knows how much to purge.",
+    "Consider a future 'choosing a grinder you can calibrate at home' guide (with offers) so the 'When I'd choose differently' branch has somewhere to send readers who decide to switch."
+  ]
+}
