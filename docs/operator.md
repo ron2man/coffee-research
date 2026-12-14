@@ -20,7 +20,7 @@ The pipeline itself already heals the common cases without the operator: assist 
 Directly on main, through the CLIs (they validate and log every change) with `--commit`:
 
 - Items: `resume` a blocked or parked item when the cause is fixed or was passing; `reopen` a rejected idea when it was rejected for a reason that no longer holds (a fixed bug, evidence the judge couldn't see); `reject` an item that can't succeed (with the reason); `park` an item that needs the project lead.
-- Seeds: `npm run seed -- add "..."` when the idea queue is dry, from a reader question, a judge's suggestion, a Search Console query no guide answers, or the focus products.
+- Seeds: `npm run seed -- add "..."` when the idea queue is dry, from a reader question, a judge's suggestion, a Search Console query no guide answers, or the focus products. When no approved idea is waiting (`idea_approved` is empty and no open seed has a lead), add one or two seeds that day. Each seed carries at least one reader question the operator opened and read itself: posted within the last 24 months by an owner in one of the niche's markets, with its URL, date, poster and what they ask in `--note`. A seed without such a lead usually closes as `no-demand` after three idea runs (2026-12-13: two of three seeds did, at six runs). Spread seeds across brands and price levels, not only the current focus products (direction from the project lead, 2026-12-14).
 - Focus: `npm run focus -- review | allow <id> | undo`.
 - Prompt proposals: `hold` one that would make an agent worse or contradicts the principles, `reject` one that is wrong (with the reason), `apply` one early when it fixes a failure that is happening now.
 - Feedback: `npm run feedback -- add <agent> "..."` to point the tuner at a pattern.
