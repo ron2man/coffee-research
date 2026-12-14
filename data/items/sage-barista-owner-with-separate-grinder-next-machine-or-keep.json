@@ -3,15 +3,16 @@
   "id": "sage-barista-owner-with-separate-grinder-next-machine-or-keep",
   "type": "new-post",
   "niche": "coffee",
-  "status": "researched",
+  "status": "briefed",
   "attempts": 0,
   "revisions": 0,
   "createdAt": "2026-12-14T20:10:09.112Z",
-  "updatedAt": "2026-12-14T22:10:42.430Z",
+  "updatedAt": "2026-12-14T23:07:01.227Z",
   "artifacts": {
     "idea": "data/ideas/sage-barista-owner-with-separate-grinder-next-machine-or-keep.json",
     "idea-judge": "data/idea-scores/sage-barista-owner-with-separate-grinder-next-machine-or-keep.json",
-    "research": "data/research/sage-barista-owner-with-separate-grinder-next-machine-or-keep.json"
+    "research": "data/research/sage-barista-owner-with-separate-grinder-next-machine-or-keep.json",
+    "angle": "data/briefs/sage-barista-owner-with-separate-grinder-next-machine-or-keep.json"
   },
   "history": [
     {
@@ -34,6 +35,13 @@
       "to": "researched",
       "by": "research",
       "reason": "The decision can be answered from supported claims. Existing cards already cover the Sage brewers: Barista Pro and Oracle Jet heat in seconds (ThermoJet) and the Barista Express uses a Thermocoil, all with PID; none of them brews and steams at once; the Bambino Plus has auto milk and a 54 mm group. Two new small cards add the step-up classes with measured warm-up: the Lelit Victoria (single boiler, Coffee Blog timed about 7 min 40 s from cold, plus brew/steam switching times) and the Profitec Move (compact dual boiler; a measured warm-up of 17 to 21 minutes, and Profitec says its first shot reaches about 88 °C and nears 92 °C by the third extraction after blank shots). So a boiler machine does not remove the warm-up and blank-shot routine that bothered the Oracle Jet owner. Keeping the Sage machine as the brewer is the default answer. One limit: the Bambino Plus card (more than 60 claims, about 1,080 lines) and the Barista Pro card (about 50 claims) are too large to rewrite within the output limit. The Bambino Plus ThermoJet / 3-second / PID claim (catalog US manual p. 9; Sage GB product page) is therefore listed in unknowns instead of added. Both cards need splitting."
+    },
+    {
+      "at": "2026-12-14T23:07:01.227Z",
+      "from": "researched",
+      "to": "briefed",
+      "by": "angle",
+      "reason": "The contribution is a decision rule for owners who have already bought a separate grinder. It maps each named annoyance (idle grinder, hands-off milk, waiting between shot and milk, warm-up and blank shots, temperature control, inconsistent shots) to keeping the machine or to the cheapest machine class that fixes it. Every branch rests on supported claims. The key finding is that the boiler step-ups don't remove warm-up or blank shots: the Victoria still can't brew and steam at once, and the Move took 17–21 min to warm up in a merchant's measurement. Two searches were run, one forum-style. Three pages were opened. The Coffee Time thread loaded only partly (original post plus one reply of 15). The forum-style search returned no Reddit, CoffeeGeek or CoffeeSnobs thread, so the UK Coffee Time thread from the idea's demand signals is the forum page. Home-Barista was skipped per niche guidance. Left as unknown: resale value, the Bambino Plus heater and its lack of temperature adjustment, the Wendougee Lita, and the Oracle Jet's double-tap purge."
     }
   ]
 }

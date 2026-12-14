@@ -1,0 +1,104 @@
+{
+  "thesis": "If your Sage machine works and a good grinder now feeds it, keep it as your brewer unless brewing and steaming at the same time would fix what actually bugs you.",
+  "reader": "An owner of a Barista Pro, Barista Express or Oracle Jet (sold as Sage in the UK, Breville in the US) who already uses a separate grinder, mostly makes milk drinks, and is wondering whether to sell the machine and buy one without a grinder.",
+  "readerDecision": "Keep the current machine as the brewer for the new grinder, swap to a cheap grinderless machine with automatic milk (Bambino Plus), or step up to a PID single boiler (Lelit Victoria class) or a compact dual boiler (Profitec Move, Lelit Elizabeth class).",
+  "whatCompetitorsMiss": [
+    "The retailer and roundup pages we opened (Abt's Bambino Plus vs Barista Express, Coffee Chronicler's Breville range guide) are written for first-time buyers. Neither addresses someone who already owns the machine plus a separate grinder, or gives a keep-it path.",
+    "Coffee Chronicler gives the Dual Boiler's warm-up as 'approx 6-10 minutes' but never mentions blank shots or flushing. None of the opened pages says that a boiler machine trades the ThermoJet's seconds-long heat-up for a long warm-up plus blank shots (measured 17–21 min on the Move, and Profitec says the first shot is around 88 °C).",
+    "None of the opened pages says that a PID single boiler like the Victoria still can't brew and steam at the same time, so it doesn't fix the shot-then-milk wait. Abt doesn't discuss brewing and steaming at once at all.",
+    "The UK forum thread where an owner asks exactly this (Barista Pro + DF54, Bambino Plus vs Victoria 3) has no visible keep-or-sell answer, and none of the pages ties the choice to what the owner drinks and what annoys them."
+  ],
+  "ourContribution": "decision-rule",
+  "contributionDetail": "Default: keep the machine. The built-in grinder sitting unused does no harm to the brewer (editorial judgement). The Barista Pro and Oracle Jet heat in seconds with PID, and their shot temperature is adjustable. The Express has a PID Thermocoil. Then the rule matches the reader's one main annoyance to an answer:\n1) 'The built-in grinder is idle / I just want something simpler' → keep. A new machine changes nothing in the cup that the claims support (editorial).\n2) 'I want milk without the work' → Bambino Plus: automatic milk texturing at a chosen temperature and texture, and a 54 mm portafilter, the same size as the Barista Pro's, so 54 mm tampers and dosing cups carry over. Oracle Jet owners: 54 mm accessories from the Jet don't apply (it uses 58 mm). Say that and nothing more.\n3) 'I wait between the shot and the milk, especially for two or more milk drinks back to back' → this is the one problem only a dual boiler clearly fixes: brewing and steaming at once (Lelit Elizabeth spec, Profitec Move dual boiler). The Express can't do both at once (manufacturer). A review says the Oracle Jet can't either. The Victoria still can't, though Coffee Blog's timings show steam ready in about 90 s and about 35 s back to shot temperature, which suits occasional milk drinks. The cost: Kaffeemacher, a merchant, measured the Move still below temperature at 10 min and puts a realistic warm-up at 17 min (21 without the steam boiler). Profitec's own answer: the first shot at about 9 min reaches about 88 °C and nears 92 °C by the third shot, after blank shots. So plan to leave it on a timer (editorial).\n4) 'Warm-up and blank shots annoy me' (the Oracle Jet seller's complaint) → keep. Breville itself tells Barista Pro owners to run a short purge to stabilise temperature, and boiler machines need far longer: about 7 min 40 s for the Victoria from cold on 220 V (Coffee Blog), 17–21 min for the Move, plus blank shots. Switching makes this worse, not better.\n5) 'I want temperature control / a PID' → keep. The Pro and Jet already have PID and adjustable shot temperature. The Express has PID. The Victoria adds an LCC display with temperature readouts and a 58 mm commercial group. Present that as a preference, not a fix (editorial).\n6) 'Shots are still inconsistent with the new grinder' → not a reason to change machine yet. Run the grinder-shot-swing-troubleshooter tool first (one line, no sub-steps).\nThe self-test the reader runs on their own machine: make your usual morning drinks, note where you actually wait (warm-up, purge, the steam heat-up after the shot, or the second drink), and pick the branch that matches the biggest wait. The picker asks: which machine do you own, what do you mostly drink and how many in a row, and what bugs you most (options as above). It returns keep / Bambino Plus / dual boiler with the trade-off.",
+  "mustInclude": [
+    "Recommendation in the first paragraph: keep the machine as the brewer for the new grinder unless brewing and steaming at the same time would fix the reader's main annoyance.",
+    "The self-test on what they own: make your normal drinks and note where the wait is (warm-up, purge, the switch to steam, the second drink). The answer depends on that wait, not on specs.",
+    "The trade-off, stated plainly with its sources: Victoria about 7 min 40 s from cold on 220 V (Coffee Blog; it adds that 110–120 V machines take a couple of minutes longer). Move measured at 17 min, or 21 without the steam boiler, by a merchant (Kaffeemacher), and Profitec's own answer says the first shot reaches about 88 °C and blank shots are needed. A boiler machine doesn't remove the warm-up and blank-shot routine.",
+    "The Victoria still can't brew and steam at once: about 90 s to steam and about 35 s back to shot temperature in Coffee Blog's timings. It suits occasional milk drinks, not back-to-back ones.",
+    "Bambino Plus: automatic milk at a chosen temperature and texture, and a 54 mm portafilter like the Barista Pro's, so 54 mm accessories carry over. Name only the claims; don't compare its heater or temperature control with the Pro's.",
+    "A 'When I'd choose differently' section: two or more milk drinks back to back every morning and happy to leave a machine on a timer → compact dual boiler. Hates milk technique → Bambino Plus.",
+    "A keep-yours ending: if nothing here matches, the smallest sensible spend is nothing. For inconsistent shots, the grinder-shot-swing-troubleshooter tool, not a machine.",
+    "Links (at most 2 inline): {{guide:upgrade-from-barista-express-worth-it|finding your bottleneck before upgrading from a Barista Express}} for Express owners, and {{guide:working-oracle-or-dual-boiler-upgrade-worth-it|whether a working Oracle or Dual Boiler is worth upgrading}} for Oracle owners. Name machines with {{product:<id>}} so the Sage/Breville name resolves per market."
+  ],
+  "leaveOut": [
+    "Prices, budgets in £ or $, and resale value of a used Barista Pro, Express or Oracle Jet (unknown, no source).",
+    "Bambino Plus ThermoJet/3-second/PID heating, and its lack of adjustable brew temperature and shot timer (not on the card yet, unknown).",
+    "Any claim that the Barista Pro can't brew and steam at once (not among the supported claims; state it only for the Express and the Oracle Jet).",
+    "Barista Pro vs Express steaming times (47 s vs 72 s): not on the card.",
+    "Oracle Jet's double-tap auto-purge feature (not on the card).",
+    "The Wendougee Lita, Gaggia Classic Pro, Lelit Mara X and Victoria3-specific figures. No cards or sources, and whether Coffee Blog tested the original Victoria or the Victoria3 is unknown.",
+    "Calling the Victoria 'PID' (Lelit's sheets don't use the word; say LCC with temperature display).",
+    "Any implication that the Barista Pro can be bought new in every market.",
+    "Spec tables, brand history, generic dial-in tips, and any 'we tested' language."
+  ],
+  "assets": [
+    "sage-owner-with-grinder-keep-or-switch-picker",
+    "grinder-shot-swing-troubleshooter"
+  ],
+  "offerTouchpoints": [
+    {
+      "productId": "barista-pro",
+      "role": "dont-buy"
+    },
+    {
+      "productId": "barista-express",
+      "role": "dont-buy"
+    },
+    {
+      "productId": "breville-oracle-jet",
+      "role": "dont-buy"
+    },
+    {
+      "productId": "bambino-plus",
+      "role": "primary"
+    },
+    {
+      "productId": "profitec-move",
+      "role": "alternative"
+    },
+    {
+      "productId": "lelit-elizabeth",
+      "role": "alternative"
+    }
+  ],
+  "claimIds": [
+    "barista-pro/thermojet-3-second-heatup",
+    "barista-pro/shot-temp-adjustable",
+    "barista-pro/purge-group-head-preheat",
+    "barista-pro/portafilter-54mm-gb",
+    "barista-express/heating-thermocoil-pid",
+    "barista-express/steam-heatup-auto-purge",
+    "barista-express/no-simultaneous-brew-steam",
+    "breville-oracle-jet/thermojet-ready-seconds",
+    "breville-oracle-jet/no-simultaneous-brew-steam-review",
+    "bambino-plus/automatic-milk-texturing",
+    "bambino-plus/portafilter-diameter",
+    "lelit-victoria/single-boiler-lcc",
+    "lelit-victoria/heatup-measured",
+    "lelit-victoria/brew-steam-switching",
+    "profitec-move/dual-boiler-config",
+    "profitec-move/heatup-measured",
+    "lelit-elizabeth/dual-boiler"
+  ],
+  "competitorsReviewed": [
+    {
+      "url": "https://coffeetime.freeflarum.com/api/discussions/3995",
+      "summary": "Opened this run (forum; only the original post and the last of 15 posts loaded). A UK owner with a Sage Barista Pro and a DF54 grinder wants to sell the Pro and buy a grinderless machine with a PID and decent milk for flat whites. They weigh the Bambino Plus against the Lelit Victoria 3 with a budget up to £1,000. The visible reply gives no keep-or-sell advice and no rule. It misses: whether to keep the Pro at all, and which annoyance each option actually fixes."
+    },
+    {
+      "url": "https://www.abt.com/blog/breville-bambino-plus-vs-barista-express",
+      "summary": "Opened this run. A retailer blog recommending the Bambino Plus to newcomers with little space and the Barista Express to people upgrading. It notes the Bambino Plus's 3-second ThermoJet against the Express's slower Thermocoil. It misses: the owner who already has an Express plus a separate grinder, the keep path, brewing and steaming at once, and boiler machines entirely."
+    },
+    {
+      "url": "https://coffeechronicler.com/best-breville-espresso-machines/",
+      "summary": "Opened this run. An affiliate buyer's guide to the Breville range. It recommends a Bambino or Bambino Plus with a standalone grinder over the Barista Pro for newcomers, lists 3-second heat-up for the ThermoJet machines and 'approx 6-10 minutes' for the Dual Boiler, and calls the Dual Boiler top tier. It misses: a current owner with a grinder deciding whether to keep the machine, and the blank-shot and long-warm-up trade-off of boiler machines."
+    }
+  ],
+  "titleOptions": [
+    "Built-in grinder now idle? Keep the machine as your brewer",
+    "Barista Pro or Express plus a grinder? Keep the machine first",
+    "Bought a separate grinder? When selling your machine pays off"
+  ],
+  "slug": "built-in-grinder-idle-keep-machine-or-switch",
+  "metaDescription": "Bought a separate grinder for your Barista Pro, Express or Oracle Jet? Find out whether to keep the machine as your brewer, or what to switch to."
+}
