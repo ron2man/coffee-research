@@ -6,14 +6,43 @@
   "id": "ecm-synchronika-ii",
   "name": "ECM Synchronika II",
   "category": "machines",
-  "updatedAt": "2026-11-21",
-  "variants": [],
+  "updatedAt": "2026-12-14",
+  "variants": [
+    {
+      "id": "ecm-synchronika-ii-us",
+      "markets": [
+        "US"
+      ],
+      "name": "ECM Synchronika II",
+      "brand": "ECM"
+    },
+    {
+      "id": "ecm-synchronika-ii-gb",
+      "markets": [
+        "GB"
+      ],
+      "name": "ECM Synchronika II",
+      "brand": "ECM"
+    }
+  ],
   "sources": [
     {
       "id": "manufacturer-product",
       "url": "https://www.ecm.de/en/products/synchronika-ii/",
       "type": "manufacturer",
       "accessedAt": "2026-11-21"
+    },
+    {
+      "id": "clive-us",
+      "url": "https://clivecoffee.com/collections/ecm/products/ecm-synchronika-ii-espresso-machine",
+      "type": "merchant",
+      "accessedAt": "2026-12-14"
+    },
+    {
+      "id": "bella-barista-gb",
+      "url": "https://bellabarista.co.uk/products/2020-ecm-synchronika-dual-boiler-espresso-machine",
+      "type": "merchant",
+      "accessedAt": "2026-12-14"
     }
   ],
   "claims": [
@@ -50,6 +79,32 @@
         {
           "sourceId": "manufacturer-product",
           "locator": "Technical Data — Hardware — Brew group with heating cartridges (Core Heat)"
+        }
+      ]
+    },
+    {
+      "id": "on-sale-us",
+      "variantId": "ecm-synchronika-ii-us",
+      "statement": "Clive Coffee (US) lists the ECM Synchronika II at a regular price of $3,599 with an Add to Cart button; its availability field was blank on 2026-12-14.",
+      "status": "supported",
+      "verifiedAt": "2026-12-14",
+      "evidence": [
+        {
+          "sourceId": "clive-us",
+          "locator": "H1 \"ECM Synchronika II Espresso Machine\", price block"
+        }
+      ]
+    },
+    {
+      "id": "on-sale-gb",
+      "variantId": "ecm-synchronika-ii-gb",
+      "statement": "Bella Barista (UK) lists the ECM Synchronika II new and in stock at £2,679.00 including tax.",
+      "status": "supported",
+      "verifiedAt": "2026-12-14",
+      "evidence": [
+        {
+          "sourceId": "bella-barista-gb",
+          "locator": "H1 \"ECM Synchronika II Espresso Machine\", price block"
         }
       ]
     }

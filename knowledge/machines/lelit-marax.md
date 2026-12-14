@@ -6,14 +6,45 @@
   "id": "lelit-marax",
   "name": "Lelit MaraX",
   "category": "machines",
-  "updatedAt": "2026-11-21",
-  "variants": [],
+  "updatedAt": "2026-12-14",
+  "variants": [
+    {
+      "id": "lelit-marax-us",
+      "markets": [
+        "US"
+      ],
+      "name": "Lelit MaraX",
+      "brand": "Lelit",
+      "sku": "PESMX02"
+    },
+    {
+      "id": "lelit-marax-gb",
+      "markets": [
+        "GB"
+      ],
+      "name": "Lelit MaraX",
+      "brand": "Lelit",
+      "sku": "PESMX02"
+    }
+  ],
   "sources": [
     {
       "id": "manufacturer-product",
       "url": "https://www.lelit.com/product/marax-pl62x/",
       "type": "manufacturer",
       "accessedAt": "2026-11-21"
+    },
+    {
+      "id": "lelit-us",
+      "url": "https://www.lelit.com/en-us/product/marax-pesmx02",
+      "type": "manufacturer",
+      "accessedAt": "2026-12-14"
+    },
+    {
+      "id": "lelit-gb",
+      "url": "https://www.lelit.com/en-gb/product/marax-pesmx02",
+      "type": "manufacturer",
+      "accessedAt": "2026-12-14"
     }
   ],
   "claims": [
@@ -50,6 +81,32 @@
         {
           "sourceId": "manufacturer-product",
           "locator": "technical features — Mode setting button"
+        }
+      ]
+    },
+    {
+      "id": "on-sale-us",
+      "variantId": "lelit-marax-us",
+      "statement": "Lelit's US store lists the MaraX (code PESMX02 in the page's image names) at $1,699.95 with an Add to cart button.",
+      "status": "supported",
+      "verifiedAt": "2026-12-14",
+      "evidence": [
+        {
+          "sourceId": "lelit-us",
+          "locator": "H1 \"MaraX\", price block"
+        }
+      ]
+    },
+    {
+      "id": "on-sale-gb",
+      "variantId": "lelit-marax-gb",
+      "statement": "Lelit's UK store lists the MaraX (code PESMX02 in the page's image names) at £1,299.95 with an Add to cart button.",
+      "status": "supported",
+      "verifiedAt": "2026-12-14",
+      "evidence": [
+        {
+          "sourceId": "lelit-gb",
+          "locator": "H1 \"MaraX\", price block"
         }
       ]
     }

@@ -6,14 +6,45 @@
   "id": "lelit-elizabeth",
   "name": "Lelit Elizabeth PL92T",
   "category": "machines",
-  "updatedAt": "2026-11-21",
-  "variants": [],
+  "updatedAt": "2026-12-14",
+  "variants": [
+    {
+      "id": "lelit-elizabeth-us",
+      "markets": [
+        "US"
+      ],
+      "name": "Lelit Elizabeth",
+      "brand": "Lelit",
+      "sku": "PESEL01"
+    },
+    {
+      "id": "lelit-elizabeth-gb",
+      "markets": [
+        "GB"
+      ],
+      "name": "Lelit Elizabeth",
+      "brand": "Lelit",
+      "sku": "PESEL01"
+    }
+  ],
   "sources": [
     {
       "id": "manufacturer-product",
       "url": "https://www.lelit.com/product/elizabeth-pl92t/",
       "type": "manufacturer",
       "accessedAt": "2026-11-21"
+    },
+    {
+      "id": "lelit-us",
+      "url": "https://www.lelit.com/en-us/product/pesel01",
+      "type": "manufacturer",
+      "accessedAt": "2026-12-14"
+    },
+    {
+      "id": "lelit-gb",
+      "url": "https://www.lelit.com/en-gb/product/pesel01",
+      "type": "manufacturer",
+      "accessedAt": "2026-12-14"
     }
   ],
   "claims": [
@@ -50,6 +81,32 @@
         {
           "sourceId": "manufacturer-product",
           "locator": "DUAL BOILER"
+        }
+      ]
+    },
+    {
+      "id": "on-sale-us",
+      "variantId": "lelit-elizabeth-us",
+      "statement": "Lelit's US store lists the Elizabeth (code PESEL01 in the page address) at $1,799.95 with an Add to cart button.",
+      "status": "supported",
+      "verifiedAt": "2026-12-14",
+      "evidence": [
+        {
+          "sourceId": "lelit-us",
+          "locator": "H1 \"Elizabeth\", price block"
+        }
+      ]
+    },
+    {
+      "id": "on-sale-gb",
+      "variantId": "lelit-elizabeth-gb",
+      "statement": "Lelit's UK store lists the Elizabeth (code PESEL01 in the page address) at £1,079.96, reduced from £1,199.95, with an Add to cart button.",
+      "status": "supported",
+      "verifiedAt": "2026-12-14",
+      "evidence": [
+        {
+          "sourceId": "lelit-gb",
+          "locator": "H1 \"Elizabeth\", price block"
         }
       ]
     }

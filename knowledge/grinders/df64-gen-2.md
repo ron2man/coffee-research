@@ -6,14 +6,44 @@
   "id": "df64-gen-2",
   "name": "DF64 Gen 2",
   "category": "grinders",
-  "updatedAt": "2026-11-21",
-  "variants": [],
+  "updatedAt": "2026-12-14",
+  "variants": [
+    {
+      "id": "df64-gen-2-us",
+      "markets": [
+        "US"
+      ],
+      "name": "Turin DF64 Gen 2",
+      "brand": "Turin",
+      "sku": "TDF64GEN2B-SS-124"
+    },
+    {
+      "id": "df64-gen-2-gb",
+      "markets": [
+        "GB"
+      ],
+      "name": "Solo DF64 Gen 2",
+      "brand": "Solo"
+    }
+  ],
   "sources": [
     {
       "id": "manufacturer-reference",
       "url": "https://www.qikacoffee.com/coffee-grinder-df64-gen2-single-dose-product/",
       "type": "manufacturer",
       "accessedAt": "2026-11-21"
+    },
+    {
+      "id": "espresso-outlet-us",
+      "url": "https://espressooutlet.com/products/turin-df64-gen-2-single-dose-coffee-grinder",
+      "type": "merchant",
+      "accessedAt": "2026-12-14"
+    },
+    {
+      "id": "bella-barista-gb",
+      "url": "https://bellabarista.co.uk/products/the-solo-df64-gen-2-grinder-with-red-speed-burrs",
+      "type": "merchant",
+      "accessedAt": "2026-12-14"
     }
   ],
   "claims": [
@@ -50,6 +80,32 @@
         {
           "sourceId": "manufacturer-reference",
           "locator": "Product specification table — Burr"
+        }
+      ]
+    },
+    {
+      "id": "on-sale-us",
+      "variantId": "df64-gen-2-us",
+      "statement": "Espresso Outlet (US) lists the Turin DF64 Gen 2.7 (Black/Stainless Steel) at $399.00, marked in stock and ready to ship.",
+      "status": "supported",
+      "verifiedAt": "2026-12-14",
+      "evidence": [
+        {
+          "sourceId": "espresso-outlet-us",
+          "locator": "H1 \"Turin DF64 Gen 2.7 Single Dose Coffee Grinder\", price block"
+        }
+      ]
+    },
+    {
+      "id": "on-sale-gb",
+      "variantId": "df64-gen-2-gb",
+      "statement": "Bella Barista (UK) sells the DF64 Gen 2 under its own name, 'The Solo DF64 Gen 2 Grinder with Red Speed Burrs', at £399.00, in stock.",
+      "status": "supported",
+      "verifiedAt": "2026-12-14",
+      "evidence": [
+        {
+          "sourceId": "bella-barista-gb",
+          "locator": "H1 \"The Solo DF64 Gen 2 Grinder with Red Speed Burrs\", price block"
         }
       ]
     }
