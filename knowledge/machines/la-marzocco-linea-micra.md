@@ -6,13 +6,22 @@
   "id": "la-marzocco-linea-micra",
   "name": "La Marzocco Linea Micra",
   "category": "machines",
-  "updatedAt": "2026-11-21",
+  "updatedAt": "2026-12-14",
   "variants": [
     {
       "id": "linea-micra-us",
       "markets": [
         "US"
       ]
+    },
+    {
+      "id": "la-marzocco-linea-micra-gb",
+      "markets": [
+        "GB"
+      ],
+      "name": "La Marzocco Linea Micra",
+      "brand": "La Marzocco",
+      "sku": "LINEA-MICRA"
     }
   ],
   "sources": [
@@ -33,6 +42,12 @@
       "url": "https://home.lamarzoccousa.com/?p=397148",
       "type": "manufacturer",
       "accessedAt": "2026-11-21"
+    },
+    {
+      "id": "lamarzocco-uk-store",
+      "url": "https://lamarzocco.com/uk/en/product/linea-micra-2",
+      "type": "manufacturer",
+      "accessedAt": "2026-12-14"
     }
   ],
   "claims": [
@@ -115,6 +130,19 @@
         {
           "sourceId": "manufacturer-maintenance",
           "locator": "Daily Cleaning: The Little Things Matter — Keep your portafilter and basket clean"
+        }
+      ]
+    },
+    {
+      "id": "on-sale-gb",
+      "variantId": "la-marzocco-linea-micra-gb",
+      "statement": "La Marzocco's UK store lists the Linea Micra (SKU LINEA-MICRA) with an Add to basket button; the price depends on the colour chosen.",
+      "status": "supported",
+      "verifiedAt": "2026-12-14",
+      "evidence": [
+        {
+          "sourceId": "lamarzocco-uk-store",
+          "locator": "H1 \"Linea Micra\", Store > Espresso machines > Home machines"
         }
       ]
     }
