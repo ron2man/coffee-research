@@ -1,0 +1,42 @@
+{
+  "id": "bambino-out-of-warranty-fault-repair-or-replace",
+  "question": "My Sage (Breville) Bambino is a few years old and out of warranty and has developed a fault (no heat, or it won't build pressure through the puck). Is there anywhere worth taking it for repair, or should I just replace it?",
+  "audience": "Owners of a plain Bambino (Sage in the UK, Breville in the US) that is past its warranty and has a fault that cleaning and descaling haven't fixed. Both readable posters are UK owners: one has a 3-year-old machine that runs only cold water after water got inside, the other has one that still runs but can't hold pressure through the puck. The repair-or-replace decision applies in both markets.",
+  "market": "GB",
+  "language": "en",
+  "pain": "The machine was cheap and is out of warranty. Sage and Breville route repairs through authorised servicers, owners don't know who those are or whether parts exist, and a repair may not be worth paying for compared with a new machine.",
+  "decision": "Do a few owner checks first, then choose: an authorised or independent repairer (and the most you should pay), a DIY part swap, or replacing the machine (like for like or something sturdier). This differs from the published Bambino low-flow guide, which diagnoses one symptom. This card is about where to repair and when to stop once the fault is confirmed.",
+  "contentType": "buying-decision",
+  "demand": {
+    "kind": "qualitative",
+    "signals": [
+      {
+        "url": "https://coffeetime.freeflarum.com/api/discussions/3717",
+        "date": "2026-04-12",
+        "note": "UK owner (Coffee Time is a UK forum with GBP prices; poster LMSC, thread 'Sage Bambino'). Their roughly 3-year-old Bambino got water inside by accident and now powers on but only gives cold water. They opened it, dried it and retried with no luck, and suspect the board or the heater. They ask whether parts are available and which authorised repair centre to use. They say paying for a repair seems not worth it and have suggested buying a new machine. Counting signal, US/UK market."
+      },
+      {
+        "url": "https://coffeetime.freeflarum.com/api/discussions/3306",
+        "date": "2025-05-03",
+        "note": "UK owner (poster Coffeestitch, near St Albans, north of London; thread 'Sage Repairs'). Asks where to get their Bambino repaired: it still works somewhat but can no longer hold pressure through the puck. Only reply (dfk41): Sage used to have one authorised UK repairer, Coffee Classics, which they say is easy to deal with. The reply is a suggestion, not a confirmed repair. Counting signal, same site as the other. I also checked the BBB Breville USA complaints page (support only, see next note), iFixit and CoffeeGeek/coffeeforums.com searches for a US Bambino repair-or-replace question, and demandSignals.web (no Bambino repair threads). None turned up a second readable site with a counting post."
+      },
+      {
+        "url": "https://www.bbb.org/us/ca/torrance/profile/commercial-manufacturers/breville-usa-1216-100012605/complaints?page=1",
+        "date": "2026-11-18",
+        "note": "US BBB complaint dated 11/18/2026 about an open-box Breville Bambino: weak water flow and steam cutting out, two replacements also failed, and the complainant says Breville withdrew coverage they had confirmed. Outcome report on a complaint site: support only, not counted."
+      }
+    ]
+  },
+  "competitorGap": "Breville's US warranty page (opened) says only that out-of-warranty owners can buy parts or use a Breville authorised servicer by contacting Breville. It gives no costs, doesn't name model-specific parts, and offers no rule for when a cheap machine isn't worth repairing. The only UK pointer we read was a single forum reply naming one authorised repairer. In search snippets only: a general 'Breville not heating' troubleshooting page and a Home-Barista claim that Breville tends to replace rather than repair. Nothing ties the Bambino's low price to a repair ceiling. The published Bambino low-flow and Bambino Plus steam guides cover diagnosis of one symptom each, not the out-of-warranty route for a plain Bambino.",
+  "valueAdd": "A short decision rule: which checks the owner can safely do first (descale and clean history, a cold-water versus no-pressure split), how to find an authorised or independent repairer in each market without naming local shops in the text, a repair ceiling as a share of a new machine's price, and an honest replace path. That path includes like for like, since the Bambino is cheap, and keeping a working machine running if the fault turns out minor.",
+  "commercialPath": [
+    "replacement entry espresso machine",
+    "sturdier entry machine as alternative"
+  ],
+  "overlapsWith": [
+    "bambino-little-or-no-water-through-coffee",
+    "bambino-plus-ageing-steam-failing-repair-or-replace",
+    "breville-out-of-warranty-repair-quote-or-discount-on-new",
+    "ageing-oracle-touch-repair-quote-or-replace"
+  ]
+}

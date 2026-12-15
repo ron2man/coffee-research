@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "bambino-out-of-warranty-fault-repair-or-replace",
+  "type": "new-post",
+  "niche": "coffee",
+  "status": "idea",
+  "attempts": 0,
+  "revisions": 0,
+  "createdAt": "2026-12-15T04:10:24.020Z",
+  "updatedAt": "2026-12-15T04:10:24.020Z",
+  "artifacts": {
+    "idea": "data/ideas/bambino-out-of-warranty-fault-repair-or-replace.json"
+  },
+  "history": [
+    {
+      "at": "2026-12-15T04:10:24.020Z",
+      "from": null,
+      "to": "idea",
+      "by": "idea",
+      "reason": "generated"
+    }
+  ]
+}
