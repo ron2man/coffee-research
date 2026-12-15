@@ -1,0 +1,109 @@
+{
+  "slug": "built-in-grinder-idle-keep-machine-or-switch",
+  "itemId": "sage-barista-owner-with-separate-grinder-next-machine-or-keep",
+  "claims": [
+    {
+      "statement": "Breville's US page says the Barista Pro uses a 'ThermoJet heating system' with a '3 second heat up time'.",
+      "claimIds": [
+        "barista-pro/thermojet-3-second-heatup"
+      ]
+    },
+    {
+      "statement": "Barista Pro shot temperature can be adjusted from the main menu: select SHOT TEMP and turn the GRIND AMOUNT dial hotter or cooler.",
+      "claimIds": [
+        "barista-pro/shot-temp-adjustable"
+      ]
+    },
+    {
+      "statement": "The Oracle Jet manual says the ThermoJet heating system is 'Ready to go in seconds', that the heated group head can be customised in +/- 1 degree increments, and lists PID temperature control.",
+      "claimIds": [
+        "breville-oracle-jet/thermojet-ready-seconds"
+      ]
+    },
+    {
+      "statement": "Breville's US page says the Barista Express uses a 'Thermocoil heating system' with PID temperature control; it is a single heater, not a boiler.",
+      "claimIds": [
+        "barista-express/heating-thermocoil-pid"
+      ]
+    },
+    {
+      "statement": "Before inserting the portafilter, Breville says to run a short flow of water through the group head by pressing 1 CUP, which 'will stabilize the temperature prior to extraction and preheat the portafilter'.",
+      "claimIds": [
+        "barista-pro/purge-group-head-preheat"
+      ]
+    },
+    {
+      "statement": "Coffee Blog timed the Lelit Victoria from cold at around 7 minutes 40 seconds to heat up on 220V, and expects 110V machines to take a couple of minutes longer.",
+      "claimIds": [
+        "lelit-victoria/heatup-measured"
+      ]
+    },
+    {
+      "statement": "Kaffeemacher measured the Move 'far from temperature' at 10 minutes; at 17 minutes the first extraction was still below 92°C with the steam boiler on, and without the steam boiler it took 21 minutes; it assumes a realistic heat-up of 17 minutes. Profitec's response, quoted in the article, defines heat-up as about 9 minutes, when the first extraction reaches about 88°C and approaches 92°C on the third extraction after blank shots.",
+      "claimIds": [
+        "profitec-move/heatup-measured"
+      ]
+    },
+    {
+      "statement": "Lelit's Victoria technical sheets list an LCC with OLED display showing coffee, steam and hot water temperature and an extraction-time countdown, pre-infusion settings and a LELIT58 commercial group.",
+      "claimIds": [
+        "lelit-victoria/single-boiler-lcc"
+      ]
+    },
+    {
+      "statement": "The Bambino Plus offers automatic milk texturing at a selected temperature and texture.",
+      "claimIds": [
+        "bambino-plus/automatic-milk-texturing"
+      ]
+    },
+    {
+      "statement": "The manufacturer lists a 54 mm portafilter for the Bambino Plus and for the Barista Pro, so a 54 mm tamper and dosing cup carry over.",
+      "claimIds": [
+        "bambino-plus/portafilter-diameter",
+        "barista-pro/portafilter-54mm-gb"
+      ]
+    },
+    {
+      "statement": "The Oracle Jet uses a 58 mm portafilter.",
+      "claimIds": [
+        "breville-oracle-jet/auto-grind-dose-tamp"
+      ]
+    },
+    {
+      "statement": "On the Barista Express, turning the dial to STEAM makes the STEAM/HOT WATER light flash while it heats; the wand is ready when it stops flashing, and after steaming the machine purges water into the drip tray so the thermocoil is at the optimal temperature.",
+      "claimIds": [
+        "barista-express/steam-heatup-auto-purge"
+      ]
+    },
+    {
+      "statement": "The Barista Express cannot brew espresso and steam milk at the same time, per retailer and editorial comparisons.",
+      "claimIds": [
+        "barista-express/no-simultaneous-brew-steam"
+      ]
+    },
+    {
+      "statement": "A review of the Oracle Jet and Oracle Dual Boiler lists the Jet's 'Slower workflow: you can't make espresso and steam milk simultaneously' and says the heating difference 'doesn't affect cup quality'.",
+      "claimIds": [
+        "breville-oracle-jet/no-simultaneous-brew-steam-review"
+      ]
+    },
+    {
+      "statement": "Coffee Blog says on the Victoria 'you don't brew and steam at the same time'; steam was ready in about 90 seconds, 170 ml of milk took about 35-36 seconds, and it took about 35 seconds to get back to shot-ready temperature. The reviewer suits it to the occasional milk drink, not loads of back-to-back milk drinks.",
+      "claimIds": [
+        "lelit-victoria/brew-steam-switching"
+      ]
+    },
+    {
+      "statement": "Lelit specifies separate coffee and steam boilers on the Elizabeth that allow brewing and steaming simultaneously.",
+      "claimIds": [
+        "lelit-elizabeth/dual-boiler"
+      ]
+    },
+    {
+      "statement": "Profitec lists the Move as a dual boiler with a 0.4 l brew boiler and a 0.75 l steam boiler, and a Fast Heat-Up mode, but gives no heat-up time in minutes.",
+      "claimIds": [
+        "profitec-move/dual-boiler-config"
+      ]
+    }
+  ]
+}
