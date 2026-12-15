@@ -1,0 +1,88 @@
+{
+  "id": "2026-12-15T23-06-25-378Z-critic",
+  "agent": "idea",
+  "source": "critic",
+  "at": "2026-12-15T23:06:25.378Z",
+  "itemIds": [
+    "soft-water-dual-boiler-hx-descale-or-not",
+    "grinder-shot-times-swing-check-before-upgrading",
+    "sage-barista-owner-with-separate-grinder-next-machine-or-keep",
+    "single-boiler-owner-dual-boiler-worth-it-for-your-drinks",
+    "bambino-out-of-warranty-fault-repair-or-replace"
+  ],
+  "findings": [
+    {
+      "severity": "major",
+      "itemIds": [],
+      "problem": "Searches that found nothing are rerun almost word for word across runs, and three runs in a row returned nothing. It looks like an open seed (Dedica, pre-ground upgrade) pulls the agent back to the same queries every run.",
+      "evidence": "recentRuns: 'mumsnet Dedica upgrade coffee machine' (06:08), 'mumsnet Dedica replace upgrade coffee machine' (13:09), 'mumsnet Delonghi Dedica coffee machine upgrade better espresso' (20:08). Similarly 'moneysavingexpert forum replace Delonghi Dedica coffee machine' / 'moneysavingexpert Delonghi Dedica replacement which machine' / 'moneysavingexpert Dedica coffee machine upgrade'. 'ifixit Breville Barista Express no pressure pump gauge zero' appears in three runs, and 'Oracle Jet use external grinder bypass built-in grinder' in two. Commit 30eb713 shows 'no new items'.",
+      "suggestion": "Before searching for a seed, look at that seed's earlier searches. If the same site-and-symptom search came up empty before, try a different product, symptom or site, or write in seedNotes that this run tried nothing new for it. Spend the rest of the run on unseeded focus problems."
+    },
+    {
+      "severity": "major",
+      "itemIds": [
+        "single-boiler-owner-dual-boiler-worth-it-for-your-drinks"
+      ],
+      "problem": "The card asks whether a dual boiler is worth it at all, keep-the-single-boiler included. Neither counting poster asks that: both had already decided to upgrade and were choosing between models. The agent itself discounted signal 3361 because keeping wasn't an option, but it didn't apply that test to the two posts it counted.",
+      "evidence": "I opened coffeetime.freeflarum.com/api/discussions/3701. foggydrake 'want[s] to upgrade to a dual-boiler machine' and asks Elizabeth vs Bianca; they are not asking whether a dual boiler is worth it. The card's own note on 3384 says asarhan04 'sold their single-boiler Silvia'.",
+      "suggestion": "Write the question the evidence supports (which dual boiler for a Silvia owner's drinks, compact vs larger), or find posters who are still unsure whether to upgrade at all. A keep-yours path can stay in valueAdd, but `question` and `decision` must match what the counted posters asked."
+    },
+    {
+      "severity": "major",
+      "itemIds": [
+        "sage-barista-owner-with-separate-grinder-next-machine-or-keep"
+      ],
+      "problem": "The second counting signal comes from a poster who had already sold their Oracle Jet, and what they ask is how much blank-shot warm-up dual boilers need. That makes them a different reader from the card's 'sell it or keep it' owner. The note argues ahead of time that this still counts, rather than applying the 'different situation' rule. Without it the card has one counting signal and should be unmeasured.",
+      "evidence": "I opened coffeetime.freeflarum.com/api/discussions/3974. Dazzer12 'just sold my espresso machine' and asks about 'pulling blind shots' and group temperature on machines like the Wendougee Lita. The post says 'Bella' but never says the UK, while the card's note says 'visited Bella Barista, a UK shop'.",
+      "suggestion": "When the poster has already made the card's decision, or asks a narrower technique question, mark the post support only. Don't add a note that argues it into counting. Write the market evidence from what the page says, for example 'mentions Bella (likely Bella Barista)'."
+    },
+    {
+      "severity": "minor",
+      "itemIds": [
+        "soft-water-dual-boiler-hx-descale-or-not",
+        "grinder-shot-times-swing-check-before-upgrading",
+        "sage-barista-owner-with-separate-grinder-next-machine-or-keep",
+        "single-boiler-owner-dual-boiler-worth-it-for-your-drinks",
+        "bambino-out-of-warranty-fault-repair-or-replace"
+      ],
+      "problem": "All five cards get every counting signal from Coffee Time. The open check warnings are correct, and the pattern keeps recurring. The agent does follow the prompt by naming the empty CoffeeGeek and coffeeforums.com searches, so this is a source gap more than a rule break. But the agent rarely uses demandSignals.web Reddit posts, Mumsnet or MoneySavingExpert to get a second site.",
+      "evidence": "Open check findings 2026-12-14T12-09-19 and 2026-12-14T20-10-09 flag four of the cards. The Bambino card's second site is a BBB outcome report (support only).",
+      "suggestion": "Keep the check open. For prosumer topics, accept a single-site Coffee Time card only when it has three or more counting posters. Otherwise search demandSignals.web (Reddit) for the same question before returning."
+    },
+    {
+      "severity": "minor",
+      "itemIds": [
+        "bambino-out-of-warranty-fault-repair-or-replace"
+      ],
+      "problem": "The two counting signals describe different faults with different likely causes: one machine runs cold after water got inside (board or heater), the other can't hold pressure through the puck. The prompt says to group by cause, not by a shared label. Grouping by the repair-or-replace decision is defensible here, but the card doesn't say so.",
+      "evidence": "I opened coffeetime.freeflarum.com/api/discussions/3306: Coffeestitch's machine 'cannot maintain pressure through a puck', which is a different fault from the cold-water signal on thread 3717.",
+      "suggestion": "When a card groups signals by decision rather than by cause (repair or replace, troubleshooter tools), say so in `decision` and explain why the causes don't change the decision."
+    },
+    {
+      "severity": "minor",
+      "itemIds": [],
+      "problem": "The recentRuns log marks two Coffee Time API fetches as failed even though their notes show the content was read. The harness is probably misclassifying these responses, so they are not agent failures.",
+      "evidence": "recentRuns 2026-12-15T20:08: 'failed' entries for /api/discussions/3981 and 3857, whose notes contain the opening post, author and date.",
+      "suggestion": "No prompt change. Flag this for the engine so Coffee Time stays listed as readable."
+    }
+  ],
+  "addressedBy": null,
+  "summary": "The idea cards in this batch are well-written and disciplined. They are problem-first, each has an honest keep-yours path, notes say who posted and what they asked, and support-only signals are labelled. I spot-checked three Coffee Time threads and all three say what the cards claim. The biggest problem is outside the cards: the last three runs (06:08, 13:09, 20:08 on 2026-12-15) all returned nothing and kept repeating the same Dedica, iFixit Barista Express and Oracle Jet searches with small wording changes, which the prompt forbids. Within the cards, two buying-decision cards count posters who had already made the decision the card asks about.",
+  "keep": [
+    "Signal notes give the poster's handle, date, market evidence, what they ask, and replies labelled as suggestions. All three spot-checked threads (3974, 3701, 3306) matched on dates, handles and content.",
+    "Support-only signals are clearly labelled with the reason (different situation, outcome report, older).",
+    "Every card has a real keep-yours path in valueAdd ('Keeping the current machine is the default answer').",
+    "competitorGap names pages that were opened and marks snippet-only claims.",
+    "overlapsWith lists sibling cards and existing coverage, and `decision` explains how sibling readers differ.",
+    "The agent follows the niche guidance on unreachable sites (no reddit, home-barista or coffeeforums.co.uk fetches) and reads Coffee Time through its API."
+  ],
+  "promptChanges": [
+    "A post counts only if the poster still faces the card's decision. If they say they have already bought, sold or decided (for example 'I ordered the Bianca', 'just sold my machine'), it is support only, even if they ask a related question. Don't write a note arguing that it counts.",
+    "`question` and `decision` must be the question the counting posters actually asked. If they all ask 'which X', don't write the card as 'is X worth it at all'. Keep-what-you-have belongs in valueAdd.",
+    "Seeds don't override the no-repeat rule. Before searching for a seed, compare your queries with the seed's earlier searches in the input. If the same site plus product plus symptom came up empty before, change the product, symptom or site, or skip the seed this run and say so in seedNotes.",
+    "When a card groups signals with different causes under one decision (repair or replace, a diagnostic tool), say so in `decision`.",
+    "Market evidence in notes must quote what the page shows (for example 'mentions Bella', 'GBP prices'). Don't upgrade it to a stronger claim the page doesn't make.",
+    "[niche] Coffee Time is the main readable source for prosumer owners. A card whose counting signals all come from Coffee Time needs at least three counting posters, or a second counting signal from demandSignals.web (Reddit), MoneySavingExpert or Mumsnet.",
+    "[niche] Dedica-upgrade searches on Mumsnet, MoneySavingExpert, iFixit and CoffeeGeek came up empty in three runs on 2026-12-15. Don't rerun them. Try Dedica owners in demandSignals.web, or move to other focus products."
+  ]
+}
