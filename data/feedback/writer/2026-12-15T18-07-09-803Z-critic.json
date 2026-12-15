@@ -1,0 +1,110 @@
+{
+  "id": "2026-12-15T18-07-09-803Z-critic",
+  "agent": "writer",
+  "source": "critic",
+  "at": "2026-12-15T18:07:09.803Z",
+  "itemIds": [
+    "pod-to-espresso-without-grinder-pre-ground",
+    "grinder-shot-times-swing-check-before-upgrading",
+    "sage-barista-owner-with-separate-grinder-next-machine-or-keep"
+  ],
+  "findings": [
+    {
+      "severity": "major",
+      "itemIds": [
+        "sage-barista-owner-with-separate-grinder-next-machine-or-keep"
+      ],
+      "problem": "Two sentences the post's thesis rests on go beyond the evidence. (1) The opening says \"only a dual boiler brews and steams at the same time\". No claim supports that, and it is wrong for a whole class of machines (heat-exchanger machines also brew and steam at once). (2) \"This is the one wait your machine can't avoid\" is addressed to Pro, Express and Jet owners alike. But the barista-pro card's `brew-and-steam-simultaneously` claim is `unknown` (\"Neither manufacturer source says either way\"), and the brief's leaveOut listed \"Barista Pro brew+steam\". The writer left out a sentence on the Pro and then implied the answer anyway.",
+      "evidence": "Body: \"because only a dual boiler brews and steams at the same time\"; \"This is the one wait your machine can't avoid.\" knowledge/machines/barista-pro.md: {\"id\":\"brew-and-steam-simultaneously\",…\"status\":\"unknown\"}. The only supporting claims cover the Express (retailer comparisons) and the Jet (one review).",
+      "suggestion": "Treat statements about a class of machines (\"only X does Y\", \"boiler machines take…\") as factual claims that need a claim ID, or narrow them to the machines the claims cover. When a sentence speaks to owners of several products, check that each product has a supported claim. If one product's claim is unknown, scope it out (\"on the Express and the Jet…\") and say once that the Pro's manual doesn't say."
+    },
+    {
+      "severity": "major",
+      "itemIds": [
+        "sage-barista-owner-with-separate-grinder-next-machine-or-keep"
+      ],
+      "problem": "One disputed measurement on one machine becomes a rule for every dual boiler. Kaffeemacher's 17-minute realistic figure for the Move, which Profitec disputes at about 9 minutes, turns into \"don't mind the machine heating for 20 minutes\" and \"a dual boiler would trade it for a long warm-up\". The Elizabeth, the other dual boiler the post offers, has no heat-up claim at all. 20 minutes is longer than either side's figure (the 21-minute measurement was with the steam boiler off).",
+      "evidence": "Body: \"If you make two or more milk drinks back to back every morning and don't mind the machine heating for 20 minutes before the first one, buy a compact dual boiler.\" Claim profitec-move/heatup-measured: realistic 17 min, Profitec about 9 min. I checked kaffeemacher.de/en/blogs/coffee-knowledge/profitec-move: the figures match the claim, and the article states the disagreement.",
+      "suggestion": "Give a measured figure only for the machine it was measured on, and carry the dispute along with it (\"one measurement put the Move at about 17 minutes; Profitec says about 9\"). For a class of machines, say what is known (\"the two boiler machines I found timed took minutes, not seconds\") and leave the rest unknown."
+    },
+    {
+      "severity": "major",
+      "itemIds": [
+        "sage-barista-owner-with-separate-grinder-next-machine-or-keep"
+      ],
+      "problem": "The open critic finding about offerIds came back. The post's verdict is \"keep it as your brewer\" and \"The smallest sensible spend is nothing\", yet `offerIds` puts the Bambino Plus in the \"Our pick\" card, followed by two dual boilers. The reason defends this with \"offerIds follow the brief's touchpoints\". The grinder-swing post did this correctly: it offered only the scale its first step uses and explained in `reason` why it dropped the brief's alternative.",
+      "evidence": "offerIds [\"bambino-plus\",\"profitec-move\",\"lelit-elizabeth\"]. Body opens \"keep it as your brewer\" and ends \"The smallest sensible spend is nothing.\" Reason: \"(5) offerIds follow the brief's touchpoints… The default advice is still to buy nothing.\"",
+      "suggestion": "When the first paragraph says keep or buy nothing, leave `offerIds` empty (apart from consumables a step uses) and name conditional upgrades in prose. If the brief's touchpoints conflict with the verdict, follow the verdict and say so in `reason`, as the grinder post did."
+    },
+    {
+      "severity": "major",
+      "itemIds": [
+        "sage-barista-owner-with-separate-grinder-next-machine-or-keep"
+      ],
+      "problem": "Cards were not all opened in full, which repeats the open finding. The reason lists seven cards as \"opened\", but the run log shows 4 reads, and the reason admits the claims were \"read via Read/Grep\". This is the run with the unknown-claim slip above, which a full read of barista-pro.md would have caught: the unknown brew-and-steam claim sits next to the cited steam and shot-temperature claims.",
+      "evidence": "recentRuns 2026-12-15T01:08: \"reads\":4. Reason: \"Cards opened this run (claims read via Read/Grep on each file): …barista-pro.md, barista-express.md, breville-oracle-jet.md, bambino-plus.md, lelit-victoria.md, profitec-move.md, lelit-elizabeth.md\".",
+      "suggestion": "Open every card file in full with Read, including its unknown claims. Grep is not opening. List a card as opened only if it was read in full, and before writing a sentence about a product, look at that card's unknown claims too."
+    },
+    {
+      "severity": "minor",
+      "itemIds": [
+        "sage-barista-owner-with-separate-grinder-next-machine-or-keep",
+        "pod-to-espresso-without-grinder-pre-ground"
+      ],
+      "problem": "The writer is unsure how to scope claims tied to one market's variant. It stated `barista-pro/portafilter-54mm-gb` (GB variant) and `bambino-plus/portafilter-diameter` (US variant) together as one fact for every market, and used `bambino-plus/automatic-milk-texturing` (US variant) unscoped in two posts. It flagged this in `reason` each time, which is good. The facts are almost certainly true everywhere: the barista-pro card's own note says the US booklet also lists a 54 mm portafilter. The prompt's rule (\"its ID or statement is scoped to a market\") doesn't say what to do when only the `variantId` is market-specific.",
+      "evidence": "Claim {\"statement\":\"The manufacturer lists a 54 mm portafilter for the Bambino Plus and for the Barista Pro…\",\"claimIds\":[\"bambino-plus/portafilter-diameter\",\"barista-pro/portafilter-54mm-gb\"]}. The barista-pro.md note on portafilter-54mm-gb says: \"Update 2026-11-27: the US booklet's components list (page 7, item H) names a '54mm stainless steel portafilter'.\"",
+      "suggestion": "Make the rule explicit: a claim whose `variantId` is one market's variant supports an unscoped sentence only when the card's notes or a second claim confirm the other market. Otherwise scope the sentence and request the counterpart in `reason`."
+    },
+    {
+      "severity": "minor",
+      "itemIds": [
+        "pod-to-espresso-without-grinder-pre-ground",
+        "grinder-shot-times-swing-check-before-upgrading"
+      ],
+      "problem": "Both open check warnings (product never named with its token) are real, but they come from different mistakes. In the pod post, the writer took \"the Dedica card has only a GB variant\" to mean it may not name the product. The result is a sentence readers can't act on: \"One maker's support page for a popular slim entry machine (the page for one market)\". The market rule bars market names, not product tokens. `{{product:delonghi-dedica}}` with an edition-scoped sentence would have worked. In the grinder post, the body uses bare names: \"a Mignon\", \"the Philos and Niche manuals\", \"The Philos owner's case\". The built-in-grinder post does the same with \"the Pro\", \"the Jet\", \"the Express\" and \"the Victoria\".",
+      "evidence": "Check warnings 2026-12-13 (delonghi-dedica) and 2026-12-14 (eureka-mignon-specialita). Grinder body: \"or checked by service if it's a Mignon\". Built-in body: \"the Pro and the Jet already let you set the shot temperature\".",
+      "suggestion": "Name every product with a token, even when its claims are scoped to one market: the token is safe and the sentence carries the scope. After the first mention use `{{short:…}}`, never a bare nickname. A product that is in `productIds` must appear as a token in the body, or be removed from `productIds`."
+    },
+    {
+      "severity": "minor",
+      "itemIds": [
+        "sage-barista-owner-with-separate-grinder-next-machine-or-keep"
+      ],
+      "problem": "The description schema failure happened again (166 characters with three tokens). This is the third run, across two items, to fail at 160 characters on the raw string. The open finding's advice (count the raw string, prefer `{{short:}}`) has not been applied.",
+      "evidence": "recentRuns 2026-12-15: \"/artifact/description: must NOT have more than 160 characters (got 166)\"; 2026-12-12: \"(got 177)\".",
+      "suggestion": "Count the raw description, tokens included, before returning. With more than one product to name, use `{{short:…}}`, or name the category instead (\"your Sage/Breville machine\" is not allowed, so use \"your built-in-grinder machine\")."
+    },
+    {
+      "severity": "minor",
+      "itemIds": [
+        "pod-to-espresso-without-grinder-pre-ground",
+        "grinder-shot-times-swing-check-before-upgrading"
+      ],
+      "problem": "A few frequency and generalising phrases have no claim behind them, against the prompt's rule on frequency words.",
+      "evidence": "Pod post: \"Forum replies sometimes suggest a Bambino with ESE pods.\" Grinder post: \"Owners describe this problem by when it happens\", which rests on four threads from one forum.",
+      "suggestion": "Write \"one forum reply suggested…\" or \"the four owners I read described it by when it happens\", the count the evidence actually gives."
+    }
+  ],
+  "addressedBy": null,
+  "summary": "A good batch. The grinder-swing post is the strongest: it diagnoses before it sells, offers only the scale the first step needs, reports each owner's outcome in full and labels its own rules as judgement. The Philos thread, the Coffee Blog Victoria review and Kaffeemacher's Move article all say what the posts quote. The weak post is the built-in-grinder one. Its opening states a machine-class fact with no claim behind it, it treats the Barista Pro's brew-and-steam ability as settled when the card says it is unknown, it repeats the open 'Our pick vs keep it' problem, and it counts grepped cards as opened. The most important fix is the same as last time: work out `offerIds` and the strength of each sentence from the post's own verdict and from the claims, not from the brief.",
+  "keep": [
+    "Diagnosis comes before purchase, with real self-tests on the reader's own gear: the week of pre-ground, \"find your actual wait\", weighing dose and yield, the split-batch test, and checking calibration by grinder type.",
+    "The grinder post's offerIds (only the 0.1 g scale the first step uses) and its reason for not offering the brief's Niche Zero alternative. This is the pattern to copy.",
+    "Owner outcomes are reported in full, including partial or missing ones. Checked against coffeetime.freeflarum.com/api/discussions/4009: the Philos owner did say \"may have helped\", \"a little more consistent\" and \"did not align with manufacturer instructions\".",
+    "Review quotes and timings are accurate. Checked coffeeblog.co.uk/lelit-victoria-review (7 min 40 s on 220 V, about 90 s to steam, 35–36 s for 170 ml, about 35 s recovery, \"you don't brew and steam at the same time\") and kaffeemacher.de's Move article (10, 17 and 21 minutes, Profitec's 9 minutes and 88 °C, commission links). Profitec's Move page does list 0.4 l and 0.75 l boilers and Fast Heat-Up with no time in minutes, as claimed.",
+    "Disputes and conflicts of interest appear in the reader prose: Kaffeemacher's commission and Profitec's counter-figure are both stated.",
+    "Edition scoping in the pod post (\"Both editions of the Bambino Plus manual, and one edition of the Bambino manual\") and keeping the manual's full \"No crema\" cause list.",
+    "Judgement is labelled (\"This is my own suggested test\", \"my decision rule, and no measured threshold sits behind it\"), and missing cards are pushed back into `reason` as concrete research requests.",
+    "The revision reason quotes each changed sentence and matches the diff. I checked the pod-post redraft."
+  ],
+  "promptChanges": [
+    "Under Hard rules, add: \"Statements about a class of products ('only dual boilers…', 'boiler machines take…') are factual claims. Back them with a claim or narrow them to the products your claims cover.\"",
+    "Under Hard rules, add: \"When a sentence addresses owners of several products ('your machine can't…'), every one of those products needs a supported claim for it. If a card marks that fact `unknown` for one product, scope that product out and state the gap once.\"",
+    "Under Hard rules, add: \"A measured figure applies only to the unit and source that measured it. Never round it up or stretch it to other models, and when the manufacturer disputes it, give both numbers.\"",
+    "Under Read the knowledge cards first, add: \"'Opened' means read in full with Read. Grep does not count. Read each card's unknown claims as well as the ones you cite, because they tell you what you must not imply.\"",
+    "Under offerIds, add: \"The first offer becomes 'Our pick'. If your opening says keep what you have or spend nothing, leave `offerIds` empty apart from consumables the steps use, and name conditional upgrades in prose. When this conflicts with the brief's touchpoints, follow your verdict and say so in `reason`.\"",
+    "Under One post for every market, add: \"A claim whose `variantId` belongs to one market supports an unscoped sentence only if the card's notes or another claim confirm the other market. Otherwise scope it and ask for the counterpart in `reason`. A product whose card has only one market's variant is still named with its token: the scope goes in the sentence, not in hiding the product.\"",
+    "Under Titles, add: \"The 160-character limit on `description` counts the raw string with tokens. Count before returning. With two or more products, use `{{short:…}}` tokens or name the category.\"",
+    "Under Shape of the post, add: \"After the first mention, refer to a product with `{{short:…}}` or 'it'. Never use a bare nickname ('the Pro', 'a Mignon').\""
+  ]
+}
