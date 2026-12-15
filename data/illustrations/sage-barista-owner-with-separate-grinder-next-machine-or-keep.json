@@ -1,0 +1,8 @@
+{
+  "drawing": {
+    "id": "idle-hopper-and-new-grinder",
+    "alt": "Line drawing of an espresso machine with an empty built-in grinder hopper beside a separate grinder; the shot pouring into the cup is in red.",
+    "caption": "The built-in grinder can sit idle while the machine keeps pulling the shots.",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 180\" width=\"240\" height=\"180\" fill=\"none\" stroke=\"#111\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n<path d=\"M36 50l-6-30h52l-6 30\"/>\n<rect x=\"20\" y=\"50\" width=\"120\" height=\"110\" rx=\"6\"/>\n<rect x=\"58\" y=\"72\" width=\"44\" height=\"12\" rx=\"3\"/>\n<path d=\"M64 84h32v6h-32z\"/>\n<path d=\"M96 87h48\" stroke-width=\"9\"/>\n<path d=\"M76 96v26M84 96v26\" stroke=\"#d92b22\"/>\n<path d=\"M62 128h36v8a12 12 0 0 1-12 12h-12a12 12 0 0 1-12-12z\"/>\n<path d=\"M30 150h100\"/>\n<path d=\"M172 18h40l-6 28h-28z\"/>\n<rect x=\"168\" y=\"46\" width=\"48\" height=\"56\" rx=\"6\"/>\n<circle cx=\"192\" cy=\"72\" r=\"10\"/>\n<path d=\"M192 102v8\"/>\n<path d=\"M180 118h24v18a4 4 0 0 1-4 4h-16a4 4 0 0 1-4-4z\"/>\n<path d=\"M164 150h56\"/>\n</svg>"
+  }
+}

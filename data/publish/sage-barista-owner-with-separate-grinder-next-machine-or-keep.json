@@ -1,0 +1,10 @@
+{
+  "itemId": "sage-barista-owner-with-separate-grinder-next-machine-or-keep",
+  "slug": "built-in-grinder-idle-keep-machine-or-switch",
+  "status": "open",
+  "branch": "publish/built-in-grinder-idle-keep-machine-or-switch",
+  "sha": "4c2e0476a056271d2f3186f3ea934551745e509e",
+  "prUrl": "https://github.com/ron2man/coffee-research/pull/79",
+  "requestedBy": "scheduler (passed the judge)",
+  "at": "2026-12-15T03:05:53.188Z"
+}
