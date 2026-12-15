@@ -1,0 +1,312 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-14",
+  "ticks": 24,
+  "agents": {
+    "idea": {
+      "runs": 4,
+      "failed": 0,
+      "minutes": 11.8,
+      "costUsd": 4.68
+    },
+    "tuner": {
+      "runs": 1,
+      "failed": 0,
+      "minutes": 1.3,
+      "costUsd": 0.42
+    },
+    "idea-judge": {
+      "runs": 2,
+      "failed": 0,
+      "minutes": 3.2,
+      "costUsd": 1.08
+    },
+    "research": {
+      "runs": 2,
+      "failed": 0,
+      "minutes": 8.9,
+      "costUsd": 4.56
+    },
+    "angle": {
+      "runs": 2,
+      "failed": 0,
+      "minutes": 3.2,
+      "costUsd": 1.22
+    },
+    "toolsmith": {
+      "runs": 1,
+      "failed": 0,
+      "minutes": 1.3,
+      "costUsd": 0.45
+    },
+    "writer": {
+      "runs": 1,
+      "failed": 0,
+      "minutes": 2.1,
+      "costUsd": 0.68
+    },
+    "post-judge": {
+      "runs": 1,
+      "failed": 0,
+      "minutes": 1.3,
+      "costUsd": 0.52
+    },
+    "illustrator": {
+      "runs": 1,
+      "failed": 0,
+      "minutes": 0.3,
+      "costUsd": 0.22
+    }
+  },
+  "failures": [],
+  "runnerUnavailable": 0,
+  "transitions": [
+    {
+      "itemId": null,
+      "from": "7e443419932b680586da5c0c4e8b7bee332ff887",
+      "to": "cff817df9b2fbf8c5049ef9ac11f92d9fa2447ea",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": null,
+      "from": "cff817df9b2fbf8c5049ef9ac11f92d9fa2447ea",
+      "to": "45e6428da3649213810a4bcf63911a89d135a966",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": null,
+      "from": "45e6428da3649213810a4bcf63911a89d135a966",
+      "to": "d3c53c9a00adb125d7e04bd49bda2c4eaf2bc67a",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": null,
+      "from": "d3c53c9a00adb125d7e04bd49bda2c4eaf2bc67a",
+      "to": "73c2356c0a7c15cb061d3219a338d4c75f267484",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": null,
+      "from": "73c2356c0a7c15cb061d3219a338d4c75f267484",
+      "to": "cd64355c8b6c88d25b4888f35604a8d9eab748d6",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": null,
+      "from": "cd64355c8b6c88d25b4888f35604a8d9eab748d6",
+      "to": "c84b6beff33d56bd5d517f1ea278150b083fd681",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": null,
+      "from": "c84b6beff33d56bd5d517f1ea278150b083fd681",
+      "to": "7b0e88f8835e66cfcd14f035149c844d4e714e31",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": null,
+      "from": "7b0e88f8835e66cfcd14f035149c844d4e714e31",
+      "to": "cc0c1a2f0913c95dc0a97fee8eefb0e3567fd0c3",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": null,
+      "from": "cc0c1a2f0913c95dc0a97fee8eefb0e3567fd0c3",
+      "to": "60ec7ced4e29fad8025ffafb4ce5b41d5f8a6c08",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": null,
+      "from": "60ec7ced4e29fad8025ffafb4ce5b41d5f8a6c08",
+      "to": "9b7898a664da6e09472cfd275ead695c1d233dc7",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": null,
+      "from": "9b7898a664da6e09472cfd275ead695c1d233dc7",
+      "to": "e0a2ad74ce9abfc711b54140e698f24f21a9e19e",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": null,
+      "from": "e0a2ad74ce9abfc711b54140e698f24f21a9e19e",
+      "to": "c8305c440842ebd5d031091f5b9a000f86d6e629",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": null,
+      "from": "c8305c440842ebd5d031091f5b9a000f86d6e629",
+      "to": "9e44a98444032aaec095025932962b7902cfc831",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": "soft-water-dual-boiler-hx-descale-or-not",
+      "from": null,
+      "to": "idea",
+      "by": "idea"
+    },
+    {
+      "itemId": "grinder-shot-times-swing-check-before-upgrading",
+      "from": null,
+      "to": "idea",
+      "by": "idea"
+    },
+    {
+      "itemId": null,
+      "from": "9e44a98444032aaec095025932962b7902cfc831",
+      "to": "ce8cc90c26a5e27bf528f487f0fdf34882a6aeec",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": "grinder-shot-times-swing-check-before-upgrading",
+      "from": "idea",
+      "to": "idea_approved",
+      "by": "idea-judge"
+    },
+    {
+      "itemId": "soft-water-dual-boiler-hx-descale-or-not",
+      "from": "idea",
+      "to": "rejected",
+      "by": "idea-judge"
+    },
+    {
+      "itemId": null,
+      "from": "ce8cc90c26a5e27bf528f487f0fdf34882a6aeec",
+      "to": "c9967a6b22b2f261dc464251cea89044bdffcd80",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": "grinder-shot-times-swing-check-before-upgrading",
+      "from": "idea_approved",
+      "to": "researched",
+      "by": "research"
+    },
+    {
+      "itemId": null,
+      "from": "c9967a6b22b2f261dc464251cea89044bdffcd80",
+      "to": "5cea377263c8847e08209d83154cbcf442a97d15",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": "grinder-shot-times-swing-check-before-upgrading",
+      "from": "researched",
+      "to": "briefed",
+      "by": "angle"
+    },
+    {
+      "itemId": null,
+      "from": "5cea377263c8847e08209d83154cbcf442a97d15",
+      "to": "340add5b7feda6f45cbc5c9282bfa33fdca73bfd",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": null,
+      "from": "340add5b7feda6f45cbc5c9282bfa33fdca73bfd",
+      "to": "bc8769f2d53ff71e8607ef81729b756d66b6f56a",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": "grinder-shot-times-swing-check-before-upgrading",
+      "from": "briefed",
+      "to": "drafted",
+      "by": "writer"
+    },
+    {
+      "itemId": null,
+      "from": "bc8769f2d53ff71e8607ef81729b756d66b6f56a",
+      "to": "808ac79895e693cfeb524f5539b8540ac0740887",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": "grinder-shot-times-swing-check-before-upgrading",
+      "from": "drafted",
+      "to": "passed",
+      "by": "post-judge"
+    },
+    {
+      "itemId": null,
+      "from": "808ac79895e693cfeb524f5539b8540ac0740887",
+      "to": "ced4b5b15d2216705d9fc2b70175e8cdc94e6af7",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": "pod-to-espresso-without-grinder-pre-ground",
+      "from": null,
+      "to": "published",
+      "by": "publish-sync"
+    },
+    {
+      "itemId": null,
+      "from": "ced4b5b15d2216705d9fc2b70175e8cdc94e6af7",
+      "to": "ec18087c25fcc1a7399d28f7b6319af8cdabac5d",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": "sage-barista-owner-with-separate-grinder-next-machine-or-keep",
+      "from": null,
+      "to": "idea",
+      "by": "idea"
+    },
+    {
+      "itemId": "single-boiler-owner-dual-boiler-worth-it-for-your-drinks",
+      "from": null,
+      "to": "idea",
+      "by": "idea"
+    },
+    {
+      "itemId": null,
+      "from": "ec18087c25fcc1a7399d28f7b6319af8cdabac5d",
+      "to": "325e5e98f5f8f8c32b67916dbd9778d8243edfb6",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": "sage-barista-owner-with-separate-grinder-next-machine-or-keep",
+      "from": "idea",
+      "to": "idea_approved",
+      "by": "idea-judge"
+    },
+    {
+      "itemId": "single-boiler-owner-dual-boiler-worth-it-for-your-drinks",
+      "from": "idea",
+      "to": "rejected",
+      "by": "idea-judge"
+    },
+    {
+      "itemId": null,
+      "from": "325e5e98f5f8f8c32b67916dbd9778d8243edfb6",
+      "to": "06ee73b7658f8f7b818aad7feb241a59c2a432d9",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": "sage-barista-owner-with-separate-grinder-next-machine-or-keep",
+      "from": "idea_approved",
+      "to": "researched",
+      "by": "research"
+    },
+    {
+      "itemId": null,
+      "from": "06ee73b7658f8f7b818aad7feb241a59c2a432d9",
+      "to": "e3f7a2f817da6dc915594eedd58a41be6a2b4275",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": "sage-barista-owner-with-separate-grinder-next-machine-or-keep",
+      "from": "researched",
+      "to": "briefed",
+      "by": "angle"
+    }
+  ],
+  "focus": [
+    {
+      "status": "completed",
+      "trigger": "idea queue empty",
+      "added": [
+        "breville-oracle"
+      ],
+      "removed": [
+        "breville-smart-grinder-pro"
+      ],
+      "error": null
+    }
+  ]
+}

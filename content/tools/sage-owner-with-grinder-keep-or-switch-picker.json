@@ -1,0 +1,182 @@
+{
+  "id": "sage-owner-with-grinder-keep-or-switch-picker",
+  "title": "Already have a separate grinder? Keep your machine or switch",
+  "questions": [
+    {
+      "key": "machine",
+      "text": "Which machine do you own?",
+      "options": [
+        [
+          "pro",
+          "Barista Pro"
+        ],
+        [
+          "express",
+          "Barista Express"
+        ],
+        [
+          "jet",
+          "Oracle Jet"
+        ]
+      ]
+    },
+    {
+      "key": "drinks",
+      "text": "What do you mostly make in the morning?",
+      "options": [
+        [
+          "milkrow",
+          "Two or more milk drinks back to back"
+        ],
+        [
+          "milkone",
+          "One milk drink at a time"
+        ],
+        [
+          "espresso",
+          "Mostly espresso or Americanos"
+        ]
+      ]
+    },
+    {
+      "key": "bug",
+      "text": "What bugs you most about your routine now?",
+      "options": [
+        [
+          "idle",
+          "Nothing really, the built-in grinder just sits unused"
+        ],
+        [
+          "milk",
+          "Steaming milk by hand",
+          {
+            "drinks": [
+              "milkrow",
+              "milkone"
+            ]
+          }
+        ],
+        [
+          "wait",
+          "Waiting between the shot and the milk",
+          {
+            "drinks": [
+              "milkrow",
+              "milkone"
+            ]
+          }
+        ],
+        [
+          "warmup",
+          "Warm-up, purges or blank shots"
+        ],
+        [
+          "temp",
+          "I want more temperature control"
+        ],
+        [
+          "shots",
+          "Shots are still inconsistent with the new grinder"
+        ]
+      ]
+    },
+    {
+      "key": "timer",
+      "text": "Would you leave a machine on a timer so it's warm when you get up?",
+      "options": [
+        [
+          "yes",
+          "Yes, that's fine"
+        ],
+        [
+          "no",
+          "No, I want it ready when I switch it on"
+        ]
+      ]
+    }
+  ],
+  "results": {
+    "check-grinder": {
+      "title": "Fix the shots before changing machine",
+      "text": "Inconsistent shots with a new grinder aren't a reason to change machine yet. Run our grinder shot-swing troubleshooter first, and keep your machine while you do."
+    },
+    "keep-warmup": {
+      "title": "Keep it: switching makes warm-up worse",
+      "text": "Even the manufacturer tells Barista Pro owners to run a short purge before each shot. Boiler machines take far longer: about 7 min 40 s from cold for a Lelit Victoria in one review, and 17 to 21 minutes for a Profitec Move in a merchant's measurement, plus blank shots. Keep your machine."
+    },
+    "keep-temp": {
+      "title": "Keep it: you already have temperature control",
+      "text": "The Barista Pro and Oracle Jet have PID and adjustable shot temperature; the Barista Express has PID too. A Lelit Victoria adds a temperature display and a 58 mm commercial group, but that's a preference, not a fix. Keep your machine unless you simply want that."
+    },
+    "bambino-plus": {
+      "title": "Swap to the Bambino Plus for hands-off milk",
+      "text": "{{product:bambino-plus}} textures milk automatically at the temperature and texture you choose. Its 54 mm portafilter is the same size as the Barista Pro's, so a 54 mm tamper and dosing cup carry over; the Oracle Jet's 58 mm ones won't. If milk technique doesn't bother you, keep your machine.",
+      "productId": "bambino-plus"
+    },
+    "dual-boiler": {
+      "title": "Step up to a compact dual boiler",
+      "text": "Brewing and steaming at once is the one wait only a dual boiler clearly fixes, like {{product:profitec-move}} or {{product:lelit-elizabeth}}. The cost is warm-up: a merchant measured the Move at 17 to 21 minutes, and Profitec says the first shot reaches about 88 °C. Put it on a timer and expect blank shots.",
+      "productId": "profitec-move"
+    },
+    "keep-no-timer": {
+      "title": "Keep it: a dual boiler's warm-up would replace your wait",
+      "text": "Only a dual boiler brews and steams at once, but a merchant measured the Profitec Move at 17 to 21 minutes to warm up, and Profitec says blank shots are needed. Without a timer, you'd swap a short wait between shot and milk for a long one before the first shot. Keep your machine."
+    },
+    "keep-occasional": {
+      "title": "Keep it: a single boiler won't remove this wait",
+      "text": "A Lelit Victoria still can't brew and steam at once: in one review steam was ready in about 90 s and it took about 35 s to get back to shot temperature. That suits one milk drink at a time but doesn't remove the wait you have now. Keep your machine: shot first, then milk."
+    },
+    "keep": {
+      "title": "Keep your machine as the brewer",
+      "text": "A built-in grinder sitting unused does no harm to the brewer; that's our judgement. With a good separate grinder feeding it, a new machine changes nothing in the cup that our sources support. The smallest sensible spend here is nothing."
+    }
+  },
+  "rules": [
+    {
+      "when": {
+        "bug": "shots"
+      },
+      "result": "check-grinder"
+    },
+    {
+      "when": {
+        "bug": "warmup"
+      },
+      "result": "keep-warmup"
+    },
+    {
+      "when": {
+        "bug": "temp"
+      },
+      "result": "keep-temp"
+    },
+    {
+      "when": {
+        "bug": "milk"
+      },
+      "result": "bambino-plus"
+    },
+    {
+      "when": {
+        "bug": "wait",
+        "drinks": "milkrow",
+        "timer": "yes"
+      },
+      "result": "dual-boiler"
+    },
+    {
+      "when": {
+        "bug": "wait",
+        "drinks": "milkrow"
+      },
+      "result": "keep-no-timer"
+    },
+    {
+      "when": {
+        "bug": "wait"
+      },
+      "result": "keep-occasional"
+    }
+  ],
+  "default": "keep"
+}

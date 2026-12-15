@@ -7,12 +7,13 @@
   "attempts": 0,
   "revisions": 0,
   "createdAt": "2026-12-14T20:10:09.112Z",
-  "updatedAt": "2026-12-14T23:07:01.227Z",
+  "updatedAt": "2026-12-15T00:06:26.144Z",
   "artifacts": {
     "idea": "data/ideas/sage-barista-owner-with-separate-grinder-next-machine-or-keep.json",
     "idea-judge": "data/idea-scores/sage-barista-owner-with-separate-grinder-next-machine-or-keep.json",
     "research": "data/research/sage-barista-owner-with-separate-grinder-next-machine-or-keep.json",
-    "angle": "data/briefs/sage-barista-owner-with-separate-grinder-next-machine-or-keep.json"
+    "angle": "data/briefs/sage-barista-owner-with-separate-grinder-next-machine-or-keep.json",
+    "toolsmith": "data/tools/sage-barista-owner-with-separate-grinder-next-machine-or-keep.json"
   },
   "history": [
     {
