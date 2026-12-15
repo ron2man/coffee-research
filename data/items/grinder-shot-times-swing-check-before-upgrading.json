@@ -3,11 +3,11 @@
   "id": "grinder-shot-times-swing-check-before-upgrading",
   "type": "new-post",
   "niche": "coffee",
-  "status": "passed",
+  "status": "published",
   "attempts": 0,
   "revisions": 0,
   "createdAt": "2026-12-14T12:09:19.821Z",
-  "updatedAt": "2026-12-14T19:05:50.707Z",
+  "updatedAt": "2026-12-15T20:05:30.083Z",
   "artifacts": {
     "idea": "data/ideas/grinder-shot-times-swing-check-before-upgrading.json",
     "idea-judge": "data/idea-scores/grinder-shot-times-swing-check-before-upgrading.json",
@@ -60,6 +60,13 @@
       "to": "passed",
       "by": "post-judge",
       "reason": "Query: shot times inconsistent same grind setting; pages opened: 3 (https://espressooutlet.com/blogs/news/reasons-for-espresso-shot-variation-inconsistencies-and-imperfections, https://completehomebarista.com/faqs/troubleshooting/espresso-inconsistent-shot-times/, https://coffeepickster.com/how-to-fix-inconsistent-shot-times-on-a-manual-espresso-machine/); links: 0 inline, 0 guide (budget 2). The primary query's results were almost all home-barista.com threads, which I skipped per the niche rule. Clive Coffee's 'Fix Inconsistent Espresso Shot Times' returned 403 and was dropped. I ran a second query, 'espresso shot time varies same grind setting why'. Its top result, Fellow's help article, also returned 403 and was dropped, so I opened Espresso Outlet, Complete Home Barista and Coffee Pickster. None of the three covers zero-point calibration, hopper level, a split-batch test or when a grinder upgrade is justified. The draft covers all four, with per-grinder calibration lines checked against the cards (Philos and Niche at home, Mignon by dealer or service). The tool grinder-shot-swing-troubleshooter exists. The draft has no guide links. The ending stands alone: keep the grinder if the checks fix it, otherwise go to the dealer or service, then choose a new grinder on home calibration access, not on a retention claim. The units rule passes. The only measurements are grams of coffee (purge, 18 g discard, 0.1 g scale) and a 60-degree gear rotation, and there are no temperatures, volumes or tamp forces. The offer is wacaco-exagram, which matches the advice to buy a 0.1 g scale only if you don't have one. The post sells nothing it argues against. For a human reviewer: the 'When I'd choose differently' branch recommends a different grinder without naming one and has no offer. That is deliberate, because the brief says not to recommend the Niche Zero as a fix, and it is acceptable. Automated checks: nothing blocking. One warning: eureka-mignon-specialita is never named with a {{product:}} token. The card has no market variants, so the name doesn't change between markets, and I've listed it as optional."
+    },
+    {
+      "at": "2026-12-15T20:05:30.083Z",
+      "from": "passed",
+      "to": "published",
+      "by": "scheduler",
+      "reason": "content/published/grinder-shot-times-swing-check-before-upgrading.md is on main"
     }
   ]
 }
