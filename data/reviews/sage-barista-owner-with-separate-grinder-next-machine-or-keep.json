@@ -1,0 +1,46 @@
+{
+  "scores": {
+    "readerValueVsCompetitors": {
+      "score": 4,
+      "reason": "It settles the owner-with-a-grinder decision, which no opened page addresses. Complete Home Barista covers keeping the Express and adding a grinder, plus the dual boiler's simultaneous operation, but never warm-up or blank shots. Di Pacci and Coffee Blog are buying guides for a new purchase. The self-test ('notice where you stand around doing nothing') and the branch 'Warm-up, purges or blank shots. Keep it, because switching makes this worse' are a real contribution. Held at 4 because the 'For reference' paragraph is a spec dump with clunky scoping ('One edition of the manufacturer's product page gives the Pro…'), and readers will skim or trip over it."
+    },
+    "distinctivenessVoice": {
+      "score": 4,
+      "reason": "Clear opinion and a human voice: 'There's one problem I'd sell it to fix', 'The idle built-in grinder is only clutter.' Held at 4 because the opening says the shot-then-milk wait is the one thing worth selling for, while the 'Steaming milk by hand' branch then recommends switching to the Bambino Plus. The intro doesn't flag that exception."
+    },
+    "honestyAboutLimits": {
+      "score": 5,
+      "reason": "States 'I did not test any of these machines' once, attributes every timing (Coffee Blog, Kaffeemacher), discloses 'Kaffeemacher earns commission on the Move', gives Profitec's competing figure, and says plainly that it's unknown whether Coffee Blog's Victoria was the original or the Victoria3. No hedging chains."
+    },
+    "evidenceIntegrity": {
+      "score": 5,
+      "reason": "Every factual statement maps to a supported claim: the Move heat-up figures and Profitec's reply (profitec-move/heatup-measured, including the commission note on the card), the Victoria switching times, the Elizabeth's simultaneous brew/steam, the shared 54 mm portafilter and the Jet's 58 mm. The Move isn't credited with simultaneous brewing that its own card doesn't state. No sources are misapplied."
+    },
+    "topicFit": {
+      "score": 5,
+      "reason": "Matches the brief: keep is the default, each annoyance maps to the cheapest class that fixes it, the trade-off is stated with sources, there's a 'When I'd choose differently' section, and the keep-yours ending points to the shot-swing troubleshooter for inconsistent shots. Leave-outs are respected (no prices, no Victoria PID, no Pro brew/steam claim)."
+    }
+  },
+  "wouldForward": true,
+  "competitorComparison": [
+    {
+      "url": "https://completehomebarista.com/progression/upgrade-from-breville-barista-express/",
+      "weGiveThatTheyDont": "A path for the owner who has already bought the grinder, and the cost of a dual boiler: measured warm-up of 17–21 min plus blank shots. It also covers Barista Pro and Oracle Jet owners, not only the Express."
+    },
+    {
+      "url": "https://dipacci.com.au/blogs/news/what-is-the-difference-between-lelit-and-breville-barista-pro",
+      "weGiveThatTheyDont": "A keep-or-sell decision for current owners, sourced warm-up times (Coffee Blog's ~7 min 40 s for the Victoria against Di Pacci's unsourced 3–5 min), blank shots, and how the Victoria's ~90 s steam / ~35 s recovery affects back-to-back milk drinks."
+    },
+    {
+      "url": "https://coffeeblog.co.uk/sage-barista-pro-worth-it/",
+      "weGiveThatTheyDont": "Coffee Blog's page is a pre-purchase review. We give owners a self-test for where they actually wait, a rule mapping each wait to keep / Bambino Plus / dual boiler, and the note that 54 mm tools carry over to the Bambino Plus but not from the Jet."
+    }
+  ],
+  "blockingActions": [],
+  "optionalImprovements": [
+    "Fix the opening so it doesn't contradict the milk branch: after \"There's one problem I'd sell it to fix\", add a short clause such as \"(or, if you dread steaming, a cheap swap to auto milk)\" so the Bambino Plus branch doesn't surprise the reader.",
+    "Trim the 'For reference, here's what you already own' paragraph to one or two sentences and drop the repeated \"One edition of the manufacturer's product page\" scoping from the prose (keep the scoping in claims.json). Readers don't need the SHOT TEMP / GRIND AMOUNT menu path to make this decision.",
+    "\"don't mind the machine heating for 20 minutes\" rounds up from Kaffeemacher's 17–21 min. Consider \"17 to 21 minutes\" to match the cited figure exactly.",
+    "The primary query 'sell barista pro after buying separate grinder' returns only home-barista.com marketplace listings. Consider a primary query closer to what readers search, such as 'upgrade from barista pro with separate grinder', and check the SEO title 'Built-in grinder idle? Keep your machine or switch' against it."
+  ]
+}

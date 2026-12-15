@@ -3,18 +3,19 @@
   "id": "sage-barista-owner-with-separate-grinder-next-machine-or-keep",
   "type": "new-post",
   "niche": "coffee",
-  "status": "drafted",
+  "status": "passed",
   "attempts": 0,
   "revisions": 0,
   "createdAt": "2026-12-14T20:10:09.112Z",
-  "updatedAt": "2026-12-15T01:08:31.718Z",
+  "updatedAt": "2026-12-15T02:06:49.626Z",
   "artifacts": {
     "idea": "data/ideas/sage-barista-owner-with-separate-grinder-next-machine-or-keep.json",
     "idea-judge": "data/idea-scores/sage-barista-owner-with-separate-grinder-next-machine-or-keep.json",
     "research": "data/research/sage-barista-owner-with-separate-grinder-next-machine-or-keep.json",
     "angle": "data/briefs/sage-barista-owner-with-separate-grinder-next-machine-or-keep.json",
     "toolsmith": "data/tools/sage-barista-owner-with-separate-grinder-next-machine-or-keep.json",
-    "writer": "content/drafts/sage-barista-owner-with-separate-grinder-next-machine-or-keep.json"
+    "writer": "content/drafts/sage-barista-owner-with-separate-grinder-next-machine-or-keep.json",
+    "post-judge": "data/reviews/sage-barista-owner-with-separate-grinder-next-machine-or-keep.json"
   },
   "history": [
     {
@@ -51,6 +52,13 @@
       "to": "drafted",
       "by": "writer",
       "reason": "Cards opened this run (claims read via Read/Grep on each file): knowledge/machines/barista-pro.md, knowledge/machines/barista-express.md, knowledge/machines/breville-oracle-jet.md, knowledge/machines/bambino-plus.md, knowledge/machines/lelit-victoria.md, knowledge/machines/profitec-move.md, knowledge/machines/lelit-elizabeth.md. All cited claims are `supported`. I wrote the brief's decision rule as one branch per wait, put the picker right after the self-test, and listed the grinder-shot-swing tool for inconsistent shots. Choices and flags:\n(1) Scoping: barista-pro/thermojet-3-second-heatup and barista-express/heating-thermocoil-pid say \"Breville's US page\", so the body scopes them to \"one edition of the manufacturer's product page\". barista-pro/shot-temp-adjustable and purge-group-head-preheat are tied to the bes878-us variant, but their statements don't name a market, so the body says \"the manual\". Please add GB-manual evidence. bambino-plus/portafilter-diameter and automatic-milk-texturing are tied to the US SKU, and barista-pro/portafilter-54mm-gb is tied to the GB SKU. The body states the shared 54 mm size plainly, so please add the counterpart-market evidence to both cards (the GB Bambino Plus 54 mm and auto milk, the US Barista Pro 54 mm).\n(2) The body doesn't say the Barista Pro has PID: no supported claim contains PID for the Pro (the research mentions the US booklet). Please add it when the barista-pro card is split.\n(3) Profitec's Move claim doesn't say it brews and steams at once, so the body attributes that fact only to the Elizabeth (lelit-elizabeth/dual-boiler) and calls the Move simply a dual boiler. Please add a Move claim if Profitec states simultaneous brewing and steaming.\n(4) I didn't name the Express comparison sources in the body (one is a single-market retailer). The body says \"retailer and editorial comparisons\", and the sources are listed at the end.\n(5) offerIds follow the brief's touchpoints: bambino-plus (primary), then profitec-move and lelit-elizabeth. The default advice is still to buy nothing.\n(6) I didn't say whether the Move has a built-in on-timer (not on the card). The body says \"a timer or a habit\".\n(7) The Oracle Jet's 58 mm portafilter comes from breville-oracle-jet/auto-grind-dose-tamp.\n(8) Left out per the brief: prices, resale value, Bambino Plus heater and temperature control, Barista Pro brew+steam, the Jet's double-tap purge, the Wendougee Lita, and calling the Victoria PID.\n(9) The first submission failed the schema (description 166 characters); I shortened the description to \"…? Keep it unless one wait bugs you.\""
+    },
+    {
+      "at": "2026-12-15T02:06:49.626Z",
+      "from": "drafted",
+      "to": "passed",
+      "by": "post-judge",
+      "reason": "Query: sell barista pro after buying separate grinder; pages opened: 3 (https://completehomebarista.com/progression/upgrade-from-breville-barista-express/, https://dipacci.com.au/blogs/news/what-is-the-difference-between-lelit-and-breville-barista-pro, https://coffeeblog.co.uk/sage-barista-pro-worth-it/); links: 2 inline, 2 guide (budget 2). The primary query returned only home-barista.com pages (marketplace listings and threads). That site 403s per niche guidance and is off-topic anyway, so I ran a second search, \"Barista Pro with separate grinder upgrade machine Bambino Plus or Lelit Victoria reddit\". From it, baristalife.co (Bambino Plus vs Barista Pro) returned 404 and was dropped. The draft answers the brief's thesis and opens with the call: \"keep it as your brewer… There's one problem I'd sell it to fix\". It sorts each kind of wait to one answer, and every branch rests on supported claims. It also gives the boiler warm-up trade-off with its source and the merchant's conflict of interest. None of the three competitor pages does this. Di Pacci even says 3–5 min for the Victoria with no source. Both linked guides are published, both tools exist, the ending stands alone (\"The smallest sensible spend is nothing\"), and the prose has no market-specific brands. The offers (Bambino Plus, Move, Elizabeth) match the branches that recommend them. No blocking issues are left. The optional items below are polish."
     }
   ]
 }
