@@ -79,7 +79,7 @@
       "suggestion": "Keep \"only\" and \"never\" for what a claim states outright. Use one voice (I or we) across the whole post, not only in the sources section."
     }
   ],
-  "addressedBy": null,
+  "addressedBy": "writer-2026-12-13T20-06-22-673Z",
   "summary": "A strong batch. The writer puts free fixes first, scopes facts to the right manual edition, labels its own judgement, keeps the manual's full cause lists and procedures, and writes revision notes that match the actual diffs. Every review quote I checked on Coffeeblog and Tom's Coffee Corner is accurate. The most important fix: the first `offerIds` entry becomes an \"Our pick\" card. Two posts whose verdict is \"keep yours\" or \"try the free fixes first\" still put a purchase there, in one case a new flagship machine.",
   "keep": [
     "Free fixes in the manual's order come before any purchase, and each post has a real test to run on the reader's own machine (the one-week log, the paused dose, one single with Guidance off, the dated steps 2–5).",

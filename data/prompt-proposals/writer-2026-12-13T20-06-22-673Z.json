@@ -1,7 +1,7 @@
 {
   "id": "writer-2026-12-13T20-06-22-673Z",
   "agent": "writer",
-  "status": "open",
+  "status": "applied",
   "at": "2026-12-13T20:06:22.673Z",
   "summary": "Sharpens the shared writer prompt where the critic batch and the checks point: a \"keep yours\" or \"buy nothing\" verdict now leaves `offerIds` empty apart from what the free fix uses, revisions must re-open every card in full, and each half of a mixed manufacturer/reviewer claim keeps its own source. Smaller rules cover the raw description length, rewording \"hands-on review\" inside claims, law names counting as market names, one voice across the post, and naming every product ID once with `{{product:…}}`.",
   "changes": [
@@ -19,5 +19,7 @@
     "2026-12-13T16-06-17-700Z-check"
   ],
   "notAddressed": [],
-  "niche": "coffee"
+  "niche": "coffee",
+  "appliedAt": "2026-12-15T21:05:28.735Z",
+  "appliedBy": "scheduler (no veto in 48h)"
 }
