@@ -12,9 +12,9 @@
       "reason": "score 56.7: 18 problem searches, 151 troubleshooting rows, 7 documents, same brand as the cluster"
     },
     {
-      "productId": "breville-oracle",
-      "since": "2026-12-14T12:05:28.820Z",
-      "reason": "score 128.64: 41 problem searches, 155 troubleshooting rows, 6 documents, same brand as the cluster"
+      "productId": "breville-oracle-touch",
+      "since": "2026-12-15T13:05:24.557Z",
+      "reason": "score 100: 32 problem searches, 150 troubleshooting rows, 6 documents, same brand as the cluster"
     }
   ],
   "covered": [
@@ -47,10 +47,16 @@
       "at": "2026-12-14T12:05:28.820Z",
       "guides": 2,
       "reason": "idea queue empty for 10 reviews in a row; most covered active product (2 guides)"
+    },
+    {
+      "productId": "breville-oracle",
+      "at": "2026-12-15T13:05:24.557Z",
+      "guides": 3,
+      "reason": "idea queue empty; most covered active product (3 guides)"
     }
   ],
   "excluded": [],
-  "lastReviewAt": "2026-12-14T12:05:28.820Z",
+  "lastReviewAt": "2026-12-15T13:05:24.557Z",
   "history": [
     {
       "at": "2026-11-28T17:05:14.718Z",
@@ -479,6 +485,112 @@
             "df64 gen 2 button not working"
           ],
           "score": 9.15
+        }
+      ],
+      "probe": {
+        "asked": 48,
+        "failed": 0
+      }
+    },
+    {
+      "at": "2026-12-15T13:05:24.557Z",
+      "trigger": "idea queue empty",
+      "added": [
+        "breville-oracle-touch"
+      ],
+      "removed": [
+        {
+          "productId": "breville-oracle",
+          "guides": 3,
+          "reason": "idea queue empty; most covered active product (3 guides)"
+        }
+      ],
+      "scores": [
+        {
+          "productId": "breville-oracle-touch",
+          "category": "machines",
+          "brand": "breville",
+          "troubleshooting": 150,
+          "documents": 6,
+          "material": 2.5,
+          "adjacent": true,
+          "demand": 32,
+          "examples": [
+            "why was the breville oracle touch discontinued",
+            "is the breville oracle touch worth it",
+            "is the breville oracle touch a dual boiler",
+            "breville oracle touch repair",
+            "breville oracle touch troubleshooting"
+          ],
+          "score": 100
+        },
+        {
+          "productId": "breville-barista-touch",
+          "category": "machines",
+          "brand": "breville",
+          "troubleshooting": 106,
+          "documents": 9,
+          "material": 2.46,
+          "adjacent": true,
+          "demand": 29,
+          "examples": [
+            "why is my breville barista touch not brewing",
+            "why is my breville barista touch leaking water",
+            "breville barista touch tamper size",
+            "breville barista touch not working",
+            "breville barista touch won't turn on"
+          ],
+          "score": 89.18
+        },
+        {
+          "productId": "baratza-vario-plus",
+          "category": "grinders",
+          "brand": "baratza",
+          "troubleshooting": 9,
+          "documents": 8,
+          "material": 1.85,
+          "adjacent": false,
+          "demand": 6,
+          "examples": [
+            "baratza vario problems",
+            "baratza vario troubleshooting",
+            "baratza repair program",
+            "baratza customer support",
+            "how to clean baratza"
+          ],
+          "score": 11.1
+        },
+        {
+          "productId": "df64-gen-2",
+          "category": "grinders",
+          "brand": "turin",
+          "troubleshooting": 13,
+          "documents": 3,
+          "material": 1.83,
+          "adjacent": false,
+          "demand": 5,
+          "examples": [
+            "is df64 gen 2 worth it",
+            "has nissan fixed their transmission problems",
+            "possible transmission problems",
+            "problems after replacing transmission",
+            "df64 gen 2 button not working"
+          ],
+          "score": 9.15
+        },
+        {
+          "productId": "baratza-sette-270wi",
+          "category": "grinders",
+          "brand": "baratza",
+          "troubleshooting": 5,
+          "documents": 6,
+          "material": 1.69,
+          "adjacent": false,
+          "demand": 1,
+          "examples": [
+            "baratza sette 270wi troubleshooting"
+          ],
+          "score": 1.69
         }
       ],
       "probe": {
