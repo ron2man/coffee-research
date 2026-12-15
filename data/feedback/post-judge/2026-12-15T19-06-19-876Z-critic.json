@@ -1,0 +1,88 @@
+{
+  "id": "2026-12-15T19-06-19-876Z-critic",
+  "agent": "post-judge",
+  "source": "critic",
+  "at": "2026-12-15T19:06:19.876Z",
+  "itemIds": [
+    "pod-to-espresso-without-grinder-pre-ground",
+    "grinder-shot-times-swing-check-before-upgrading",
+    "sage-barista-owner-with-separate-grinder-next-machine-or-keep"
+  ],
+  "findings": [
+    {
+      "severity": "major",
+      "itemIds": [
+        "sage-barista-owner-with-separate-grinder-next-machine-or-keep",
+        "pod-to-espresso-without-grinder-pre-ground"
+      ],
+      "problem": "The judge handles internal contradictions differently from post to post. In the pod post, an early line that disagreed with the ending was blocking. In the Barista post, the judge found that the opening disagrees with a branch, lowered a score for it, and then passed the post with the fix marked optional. A reader told at the start that there is 'one problem I'd sell it to fix' is then told to sell for a second reason.",
+      "evidence": "Pod, first review, blocking: \"Reconcile the milk advice... so a milk-only capsule owner isn't sent both ways.\" Barista, distinctivenessVoice: \"the opening says the shot-then-milk wait is the one thing worth selling for, while the 'Steaming milk by hand' branch then recommends switching to the Bambino Plus. The intro doesn't flag that exception.\" The matching fix is only in optionalImprovements, and the outcome is pass.",
+      "suggestion": "When the opening recommendation and a later branch or ending send the same reader two different ways, make that a blockingAction. Apply this the same way in every post."
+    },
+    {
+      "severity": "major",
+      "itemIds": [
+        "pod-to-espresso-without-grinder-pre-ground"
+      ],
+      "problem": "The judge kept a page it had called off-topic as one of its three competitors. It had opened an on-topic page in the same run and didn't use it. It then scored readerValueVsCompetitors 5 against that set. Step 2 says to open the next result that answers the reader's question when a top result covers a different problem.",
+      "evidence": "First review: \"The SCG page is off-topic: it's about machine-and-grinder combos.\" The pass review still lists SCG first and says \"I also opened faucetfam.com/best-espresso-machine-without-grinder... I didn't use it as one of the three.\" That page answers the query directly. The score went from 4 to 5 on the same competitor set.",
+      "suggestion": "Swap an off-topic page out for any opened page that answers the reader's question. If only two on-topic pages were opened, cap readerValueVsCompetitors at 4."
+    },
+    {
+      "severity": "minor",
+      "itemIds": [
+        "sage-barista-owner-with-separate-grinder-next-machine-or-keep"
+      ],
+      "problem": "The judge counted links as '2 inline, 2 guide (budget 2)' and passed. That means guide links are being treated as outside the budget, which step 9 doesn't say ('count the inline links and guide links'). The earlier critic flagged the same ambiguity and it is still open.",
+      "evidence": "Reason first line: \"links: 2 inline, 2 guide (budget 2)\". Outcome: pass.",
+      "suggestion": "Say in the prompt or niche guidance whether {{guide:}} links count toward the 2-link budget. As things stand, a post at 4 total links passes with no stated rule behind it."
+    },
+    {
+      "severity": "minor",
+      "itemIds": [
+        "pod-to-espresso-without-grinder-pre-ground"
+      ],
+      "problem": "The typical reader (a Dedica owner) can't tell that their own machine is the one documented for ESE pods. The judge saw this and called the wording machine-written, but marked the fix optional. The gap comes from the card, not the writer, so the honest outcomes are a reworded line or a human hold. A quiet pass is neither.",
+      "evidence": "topicFit: \"Because the card has no US variant, the post can't tell them in plain words that their own machine is the one documented for ESE pods.\" The fix is optional: \"Once research adds a US variant to the Dedica card...\"",
+      "suggestion": "If missing card data stops the post from telling its typical reader something the brief needs them to know, say in reason that the post needs a hold or a research follow-up. Don't leave that only in optionalImprovements."
+    },
+    {
+      "severity": "minor",
+      "itemIds": [
+        "pod-to-espresso-without-grinder-pre-ground"
+      ],
+      "problem": "The first review suggested 'a more specific title', which is the same signal as calling the title vague. The re-review dropped the point and didn't say whether the title had changed. The earlier critic's finding about vague titles marked optional is still only half applied.",
+      "evidence": "First review, optional: \"Consider a more specific title, e.g. 'Leaving pods without buying a grinder? Try pre-ground for a week first', so the promise names the test.\" The pass review says nothing about the title.",
+      "suggestion": "If you suggest a more specific title, the title rewrite is a blockingAction. On re-review, say whether the title now makes a single clear promise."
+    },
+    {
+      "severity": "minor",
+      "itemIds": [
+        "grinder-shot-times-swing-check-before-upgrading",
+        "sage-barista-owner-with-separate-grinder-next-machine-or-keep",
+        "pod-to-espresso-without-grinder-pre-ground"
+      ],
+      "problem": "I spot-checked three competitor pages and all match what the judge said. Completehomebarista doesn't mention zero point, hopper level or upgrading. Di Pacci gives the Victoria '3–5 minutes' with no source and is a buying guide. pwice explains pressurised baskets but has no ESE and no freshness window. The open finding about weak or duplicate competitor sets has partly improved: there were second searches in two of the three items, and no regional duplicates.",
+      "evidence": "WebFetch of dipacci.com.au/.../what-is-the-difference-between-lelit-and-breville-barista-pro: \"No source is given.\" completehomebarista.com/faqs/troubleshooting/espresso-inconsistent-shot-times: it covers retention and purging only.",
+      "suggestion": "No change needed for the accuracy of competitor descriptions. The tuner can close the 'required first line' finding from the earlier critic, since all four outputs now follow it."
+    }
+  ],
+  "addressedBy": null,
+  "summary": "This is a strong batch, and better than the last one. All four reasons open with the required Query/pages/links line. A second search runs when home-barista.com fills the results. The revise call on the pod post found a real contradiction and gave one exact fix, and all three competitor pages I spot-checked say what the judge claimed. The main thing to fix is consistency. The judge blocked a self-contradiction (the opening versus a branch) in one post and left the same kind of contradiction as optional in another post that it passed. It also keeps an off-topic page as one of its three competitors when it has an on-topic one in hand.",
+  "keep": [
+    "The fixed first line of reason, with dropped pages named and the reason for each (403, 404, 429, truncated, off-topic).",
+    "Running a second search when the primary query returns only home-barista.com or marketplace listings, and proposing a better primary query as an optional item.",
+    "A revise with one exact blockingAction that quotes both conflicting sentences and says how to scope the fix.",
+    "Re-reviews judged from scratch, confirming the earlier blocker is fixed with quotes from the current draft.",
+    "Checking that each guide and tool exists, that offerIds match the advice, and that a purchase recommended without a card or offer is named in reason.",
+    "Per-post unit checks that say which measurements appear and why they pass (grams for dose, a gear angle).",
+    "Competitor rows that are specific and accurate, including when a competitor states a figure with no source."
+  ],
+  "promptChanges": [
+    "Under 'A complete ending' or step 3: \"If the opening recommendation and a later branch or ending send the same reader different ways, that is a blockingAction, even if each part is right on its own.\"",
+    "Under step 2: \"If a top result is off-topic and you have opened another page that answers the reader's question, use that page in competitorComparison instead. Count an off-topic page only when no on-topic page loaded, and then cap readerValueVsCompetitors at 4.\"",
+    "Under step 9: state explicitly whether {{guide:}} links count toward the style guide's 2-link budget or have their own cap, for example \"guide links: at most 3, separate from the 2 inline links\".",
+    "Under Title: \"Suggesting a 'more specific' or 'clearer' title counts as calling it vague: make the rewrite a blockingAction. On re-review, state whether the title now makes a single clear promise.\"",
+    "Under Outcome: \"If missing card or research data stops the post from telling its typical reader something the brief requires, say in reason that the post needs a human hold or a research follow-up. Don't record it only as optional.\""
+  ]
+}
