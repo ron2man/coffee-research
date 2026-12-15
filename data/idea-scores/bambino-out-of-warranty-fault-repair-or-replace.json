@@ -1,0 +1,28 @@
+{
+  "scores": {
+    "demandEvidence": {
+      "score": 3,
+      "reason": "I opened both counted signals, on one site (coffeetime.freeflarum.com, UK, GBP context), and both are recent and in market. https://coffeetime.freeflarum.com/api/discussions/3717 (2026-04-12) matches: a 3-year-old Bambino that runs cold after water got inside; the owner asks about parts and authorised repair and thinks repair isn't worth it. https://coffeetime.freeflarum.com/api/discussions/3306 (2025-05-03) partly matches: a Bambino that can't hold pressure, with the owner asking for a repairer near St Albans; the post never says it is out of warranty, so the card overstates that. Related, not counted: the singletrackworld.com thread of 2024-07-21, a UK out-of-warranty repair-or-replace question about a Barista Pro, not a Bambino, and the BBB complaint of 2026-11-18 (US, a replacement dispute, not this trigger)."
+    },
+    "competitorGap": {
+      "score": 3,
+      "reason": "My search turned up no Bambino-specific repair-or-replace guide. Top results were the generic thedroidguy 'Breville won't heat' page (from the search snippet) and the singletrackworld thread I opened, which already names UK repairers and quotes of £200 before parts and £300 but concerns a Barista Pro. Breville's US warranty page, which I opened, gives no costs, so a gap exists but it is moderate."
+    },
+    "valueAddWithoutExperience": {
+      "score": 3,
+      "reason": "A rule of the form 'repair if the quote is under X% of a new machine' plus a cold-water versus no-pressure split is doable without testing. The hard parts, though, are local repairer availability and Bambino-specific part prices, which we can't name or verify, so the rule risks staying generic."
+    },
+    "evidenceFeasibility": {
+      "score": 3,
+      "reason": "The guide's main decision rests on an out-of-warranty repair cost compared with a new machine. I opened breville.com/en-us/support/warranty: it confirms parts and authorised servicers after warranty but gives no costs or Bambino parts list. My attempt on the Sage UK support page redirected to a mybreville.force.com page that returned 404, and a site search of sageappliances.com found no out-of-warranty repair page. Costs therefore rest on owner reports such as the singletrackworld quotes; research should next open the Sage UK guarantee page and the authorised repairer's site."
+    },
+    "commercialFit": {
+      "score": 4,
+      "reason": "There is a real repair, keep or replace decision on a cheap machine, with an honest repair path and a replacement path that includes like for like."
+    },
+    "overlap": {
+      "score": 3,
+      "reason": "The card overlaps several published guides. bambino-little-or-no-water-through-coffee (published) already diagnoses the no-pressure symptom from signal 3306. bambino-plus-auto-steam-failing-fix-or-replace and ageing-oracle-touch-repair-or-replace (both published) cover the same repair-or-replace frame for other machines. breville-out-of-warranty-repair-quote-or-discount-on-new (status not in input) looks like the same out-of-warranty question in general form."
+    }
+  }
+}

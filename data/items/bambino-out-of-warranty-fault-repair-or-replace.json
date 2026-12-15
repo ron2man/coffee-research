@@ -3,13 +3,14 @@
   "id": "bambino-out-of-warranty-fault-repair-or-replace",
   "type": "new-post",
   "niche": "coffee",
-  "status": "idea",
+  "status": "rejected",
   "attempts": 0,
   "revisions": 0,
   "createdAt": "2026-12-15T04:10:24.020Z",
-  "updatedAt": "2026-12-15T04:10:24.020Z",
+  "updatedAt": "2026-12-15T05:06:41.372Z",
   "artifacts": {
-    "idea": "data/ideas/bambino-out-of-warranty-fault-repair-or-replace.json"
+    "idea": "data/ideas/bambino-out-of-warranty-fault-repair-or-replace.json",
+    "idea-judge": "data/idea-scores/bambino-out-of-warranty-fault-repair-or-replace.json"
   },
   "history": [
     {
@@ -18,6 +19,13 @@
       "to": "idea",
       "by": "idea",
       "reason": "generated"
+    },
+    {
+      "at": "2026-12-15T05:06:41.372Z",
+      "from": "idea",
+      "to": "rejected",
+      "by": "idea-judge",
+      "reason": "The total is 19 of 30, below the bar of 20. Demand is two posts on one UK forum, and the Bambino is already marked covered in the focus. Evidence for a repair-cost ceiling would come from owner anecdotes only, and the card closely overlaps the published Bambino low-flow, Bambino Plus steam and Oracle repair-or-replace guides plus a general out-of-warranty repair item (status not in input). Re-score it if a second site has an owner asking repair-or-replace for an out-of-warranty plain Bambino, for example on coffeeforums.com, CoffeeGeek, mumsnet, YouTube comments or a collected Reddit excerpt."
     }
   ]
 }
