@@ -1,0 +1,104 @@
+{
+  "id": "2026-12-15T16-06-33-807Z-critic",
+  "agent": "angle",
+  "source": "critic",
+  "at": "2026-12-15T16:06:33.807Z",
+  "itemIds": [
+    "pod-to-espresso-without-grinder-pre-ground",
+    "grinder-shot-times-swing-check-before-upgrading",
+    "sage-barista-owner-with-separate-grinder-next-machine-or-keep"
+  ],
+  "findings": [
+    {
+      "severity": "major",
+      "itemIds": [
+        "pod-to-espresso-without-grinder-pre-ground"
+      ],
+      "problem": "The thesis is two claims joined by 'so', about 45 words long, and partly a procedure. It breaks the step 2 rule and the Before-returning check. This is the fourth review in a row to flag thesis length. The other two theses (about 33 and 27 words) follow the rule, so the rule works when the check is run.",
+      "evidence": "'If you won't buy a grinder, an espresso machine is only worth it if you'll run it on its dual-wall (pressurised) basket with pre-ground coffee you finish within a week, so test that routine on what you already own before buying anything.'",
+      "suggestion": "Keep one claim, for example 'Without a grinder, an espresso machine only pays off on its dual-wall basket and pre-ground coffee you finish within a week.' Move 'test it on what you own first' to mustInclude, where it already is. Make the thesis check a hard word count with a stop on 'so', 'then' and 'and if'."
+    },
+    {
+      "severity": "major",
+      "itemIds": [
+        "grind-thesis-inconsistency-placeholder",
+        "sage-barista-owner-with-separate-grinder-next-machine-or-keep"
+      ],
+      "problem": "The brief contradicts itself. leaveOut bans calling the Victoria 'PID', but readerDecision and whatCompetitorsMiss both call it a PID single boiler. A writer who copies readerDecision would publish exactly what the brief marked as unsupported.",
+      "evidence": "leaveOut: \"Calling the Victoria 'PID' (Lelit's sheets don't use the word; say LCC with temperature display).\" readerDecision: '...step up to a PID single boiler (Lelit Victoria class)'. whatCompetitorsMiss: '...a PID single boiler like the Victoria still can't brew and steam at the same time'.",
+      "suggestion": "Add to the Before-returning list: every term or figure in leaveOut must be absent from all other fields, including reader, readerDecision and whatCompetitorsMiss, not just the thesis."
+    },
+    {
+      "severity": "minor",
+      "itemIds": [
+        "pod-to-espresso-without-grinder-pre-ground"
+      ],
+      "problem": "None of the three competitor summaries starts with 'Opened this run' or 'From research artifact'. The other two briefs in the batch do this correctly. The run log (5 fetches, 2 failed, 3 succeeded) shows the pages really were opened, so this is a labelling slip, not invented evidence.",
+      "evidence": "Summaries begin 'CHOICE (Australia) argues...', 'Stark Insider brewed...', 'UK forum thread (14–15 Aug 2026)...'. The CHOICE content matches the page: no ESE, no pressurised baskets, 'A properly prepared shot with pre-ground beans will still be delicious'.",
+      "suggestion": "Make the label check mechanical: before returning, confirm each summary's first three words."
+    },
+    {
+      "severity": "minor",
+      "itemIds": [
+        "pod-to-espresso-without-grinder-pre-ground"
+      ],
+      "problem": "The brief is still too heavy to stay focused. It has 12 mustInclude entries, several restating contributionDetail, and one is a standard style rule. The other two briefs got down to 8, so the step 5 rule mostly works.",
+      "evidence": "mustInclude has 12 entries, including 'A When I'd choose differently section...' (a style rule), 'Recommendation in the first paragraph...' (a style rule), and separate entries for the dual-wall wording, the 'within a week' wording and 'Explain in one line that it's the dual-wall basket', which overlap with Branch B.",
+      "suggestion": "Merge the basket and freshness entries into one and drop the standard style-guide items. Aim for 6–8."
+    },
+    {
+      "severity": "minor",
+      "itemIds": [
+        "grinder-shot-times-swing-check-before-upgrading"
+      ],
+      "problem": "The offer touchpoints don't match the reader. The reader list includes Niche Zero and Atom 75 owners, but only the Mignon Specialità and Philos are dont-buy, and the Niche Zero is the 'alternative' purchase. For a Niche owner, that puts the product they already own as the thing to buy, which step 7 forbids. It also sits awkwardly next to the thesis and the caveat that a Niche is no guaranteed fix.",
+      "evidence": "reader: 'Owners of a separate prosumer grinder (Eureka Mignon Specialità or Atom 75, Mazzer Philos, Niche Zero)...'. offerTouchpoints: dont-buy eureka-mignon-specialita and mazzer-philos, alternative niche-zero.",
+      "suggestion": "Make every owned product the reader list names a dont-buy touchpoint when it has a card. Only list an upgrade as alternative if it is something none of the named readers own. Otherwise drop it and let 'When I'd choose differently' stay generic."
+    },
+    {
+      "severity": "minor",
+      "itemIds": [
+        "sage-barista-owner-with-separate-grinder-next-machine-or-keep"
+      ],
+      "problem": "The thesis uses the market brand 'Sage', even though the brief elsewhere says Sage/Breville must resolve per market. Titles and metaDescription are brand-free, which is the fix from the last review working. The thesis, though, often becomes the writer's first line.",
+      "evidence": "thesis: 'If your Sage machine works and a good grinder now feeds it, keep it as your brewer...'",
+      "suggestion": "Apply the brand-free rule to the thesis too: write 'your Barista Pro, Express or Oracle Jet' or 'your machine'."
+    },
+    {
+      "severity": "minor",
+      "itemIds": [
+        "grinder-shot-times-swing-check-before-upgrading",
+        "sage-barista-owner-with-separate-grinder-next-machine-or-keep"
+      ],
+      "problem": "The forum view rests on a single small forum, loaded through its API with partial threads. Reddit, CoffeeGeek and CoffeeSnobs searches returned no usable thread. The agent is reporting this honestly, but every owner signal now comes from one UK forum.",
+      "evidence": "Both briefs' forum competitors are coffeetime.freeflarum.com/api/discussions/... One reason says 'only the original post and the last of 15 posts loaded', and the grinder reason says 'All owner evidence is still from one UK forum'. Searches used 'reddit r/espresso ...' wording, which doesn't restrict results to the site.",
+      "suggestion": "For the forum-style search, use a real site: operator (site:reddit.com/r/espresso, site:coffeegeek.com, site:coffeeforums.co.uk) instead of the word 'reddit' in the query. If a thread loads only partly, say which posts were read, as both briefs already do."
+    },
+    {
+      "severity": "minor",
+      "itemIds": [],
+      "problem": "Several openFeedback findings from 2026-12-12 are now resolved and can be closed. Titles and metaDescriptions use no market brand in all three briefs. No fetch was wasted on Home-Barista or on retried 429 hosts (0–2 failed fetches per run, each replaced). Two of three briefs keep mustInclude at 8. Guide anchor texts match the guides (Express bottleneck guide, Oracle/Dual Boiler upgrade guide). No per-market phone numbers were planned.",
+      "evidence": "recentRuns: failedFetches 0, 1 and 2 (clivecoffee 403, wineberserkers ECONNRESET), each replaced. Titles: 'Barista Pro or Express plus a grinder? Keep the machine first', 'Thinking of a {{product:niche-zero}} for shot swings? Calibrate first'.",
+      "suggestion": "Close the brand-in-title, wasted-fetch, anchor-text and phone-number findings. Keep the thesis-length and mustInclude-size findings open until the pod brief's pattern doesn't recur."
+    }
+  ],
+  "addressedBy": null,
+  "summary": "A good batch. All three briefs argue something a reader can act on, keep a real keep-yours path, mark editorial judgement branch by branch, and the three competitor pages I spot-checked (CHOICE, Coffee Chronicler, Espresso Outlet) say what the briefs claim. Titles are now brand-free and two of three briefs are trimmed to 8 mustInclude entries. The main fix: the pod-to-espresso brief went back to every old fault: a 45-word two-part thesis, 12 mustInclude entries and unlabelled competitor summaries. The third brief also contradicts itself on calling the Victoria 'PID'. The self-check before returning needs to actually run.",
+  "keep": [
+    "Competitor summaries are accurate: CHOICE (no ESE, no pressurised baskets, 'pre-ground... will still be delicious'), Coffee Chronicler ('Approx 6-10 minutes', no blank shots, Bambino plus a standalone grinder over the Barista Pro) and Espresso Outlet (collar drift and purging, ageing only as a table row, no calibration or hopper) all check out.",
+    "whatCompetitorsMiss entries are worded precisely against what pages partly cover ('Only Stark Insider mentions pressurised baskets, and only in passing'; 'Coffee ageing appears only in passing').",
+    "Editorial judgement is labelled per branch (split-batch test, upgrade rule, bean-to-cup branch), and unknowns go into leaveOut rather than the post.",
+    "Keep-yours is the default in all three briefs, with a free self-test on the owner's machine (week on pre-ground, note where the wait is, split-batch test).",
+    "Reuse of existing tools and guides in one line (grinder-shot-swing-troubleshooter reused in the Sage brief; the bambino pressurized-basket guide linked rather than repeated).",
+    "Brand-free titles and metaDescriptions using {{product:}} or bare model names.",
+    "Failed fetches replaced by the next result, with the swaps named in reason."
+  ],
+  "promptChanges": [
+    "In Before returning: 'Count the thesis words. Over 30, or containing \"so\", \"then\", \"and if\" or a semicolon, means rewrite it before returning. This applies to every brief.'",
+    "In Before returning: 'Nothing listed in leaveOut (terms, figures, labels such as a disputed spec word) may appear in any other field, including reader, readerDecision and whatCompetitorsMiss.'",
+    "In step 7: 'Every product the reader field says they may own, and that has a card, is a dont-buy touchpoint. Never make a product the named reader may already own the primary or alternative.'",
+    "In step 10: extend the brand rule to the thesis: 'The thesis, titles and metaDescription name products only by {{product:<id>}} or a brand-free model name.'",
+    "In step 1: 'For the forum-style search, use a site: operator for a forum (not just the word \"reddit\" in the query).'",
+    "[niche] Forum-style searches: use site:reddit.com/r/espresso, site:coffeegeek.com, site:coffeeforums.co.uk or site:coffeesnobs.com.au. coffeetime.freeflarum.com threads often load only partly, so say which posts were read and look for a second forum source."
+  ]
+}
