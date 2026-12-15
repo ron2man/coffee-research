@@ -3,17 +3,18 @@
   "id": "sage-barista-owner-with-separate-grinder-next-machine-or-keep",
   "type": "new-post",
   "niche": "coffee",
-  "status": "briefed",
+  "status": "drafted",
   "attempts": 0,
   "revisions": 0,
   "createdAt": "2026-12-14T20:10:09.112Z",
-  "updatedAt": "2026-12-15T00:06:26.144Z",
+  "updatedAt": "2026-12-15T01:08:31.718Z",
   "artifacts": {
     "idea": "data/ideas/sage-barista-owner-with-separate-grinder-next-machine-or-keep.json",
     "idea-judge": "data/idea-scores/sage-barista-owner-with-separate-grinder-next-machine-or-keep.json",
     "research": "data/research/sage-barista-owner-with-separate-grinder-next-machine-or-keep.json",
     "angle": "data/briefs/sage-barista-owner-with-separate-grinder-next-machine-or-keep.json",
-    "toolsmith": "data/tools/sage-barista-owner-with-separate-grinder-next-machine-or-keep.json"
+    "toolsmith": "data/tools/sage-barista-owner-with-separate-grinder-next-machine-or-keep.json",
+    "writer": "content/drafts/sage-barista-owner-with-separate-grinder-next-machine-or-keep.json"
   },
   "history": [
     {
@@ -43,6 +44,13 @@
       "to": "briefed",
       "by": "angle",
       "reason": "The contribution is a decision rule for owners who have already bought a separate grinder. It maps each named annoyance (idle grinder, hands-off milk, waiting between shot and milk, warm-up and blank shots, temperature control, inconsistent shots) to keeping the machine or to the cheapest machine class that fixes it. Every branch rests on supported claims. The key finding is that the boiler step-ups don't remove warm-up or blank shots: the Victoria still can't brew and steam at once, and the Move took 17–21 min to warm up in a merchant's measurement. Two searches were run, one forum-style. Three pages were opened. The Coffee Time thread loaded only partly (original post plus one reply of 15). The forum-style search returned no Reddit, CoffeeGeek or CoffeeSnobs thread, so the UK Coffee Time thread from the idea's demand signals is the forum page. Home-Barista was skipped per niche guidance. Left as unknown: resale value, the Bambino Plus heater and its lack of temperature adjustment, the Wendougee Lita, and the Oracle Jet's double-tap purge."
+    },
+    {
+      "at": "2026-12-15T01:08:31.718Z",
+      "from": "briefed",
+      "to": "drafted",
+      "by": "writer",
+      "reason": "Cards opened this run (claims read via Read/Grep on each file): knowledge/machines/barista-pro.md, knowledge/machines/barista-express.md, knowledge/machines/breville-oracle-jet.md, knowledge/machines/bambino-plus.md, knowledge/machines/lelit-victoria.md, knowledge/machines/profitec-move.md, knowledge/machines/lelit-elizabeth.md. All cited claims are `supported`. I wrote the brief's decision rule as one branch per wait, put the picker right after the self-test, and listed the grinder-shot-swing tool for inconsistent shots. Choices and flags:\n(1) Scoping: barista-pro/thermojet-3-second-heatup and barista-express/heating-thermocoil-pid say \"Breville's US page\", so the body scopes them to \"one edition of the manufacturer's product page\". barista-pro/shot-temp-adjustable and purge-group-head-preheat are tied to the bes878-us variant, but their statements don't name a market, so the body says \"the manual\". Please add GB-manual evidence. bambino-plus/portafilter-diameter and automatic-milk-texturing are tied to the US SKU, and barista-pro/portafilter-54mm-gb is tied to the GB SKU. The body states the shared 54 mm size plainly, so please add the counterpart-market evidence to both cards (the GB Bambino Plus 54 mm and auto milk, the US Barista Pro 54 mm).\n(2) The body doesn't say the Barista Pro has PID: no supported claim contains PID for the Pro (the research mentions the US booklet). Please add it when the barista-pro card is split.\n(3) Profitec's Move claim doesn't say it brews and steams at once, so the body attributes that fact only to the Elizabeth (lelit-elizabeth/dual-boiler) and calls the Move simply a dual boiler. Please add a Move claim if Profitec states simultaneous brewing and steaming.\n(4) I didn't name the Express comparison sources in the body (one is a single-market retailer). The body says \"retailer and editorial comparisons\", and the sources are listed at the end.\n(5) offerIds follow the brief's touchpoints: bambino-plus (primary), then profitec-move and lelit-elizabeth. The default advice is still to buy nothing.\n(6) I didn't say whether the Move has a built-in on-timer (not on the card). The body says \"a timer or a habit\".\n(7) The Oracle Jet's 58 mm portafilter comes from breville-oracle-jet/auto-grind-dose-tamp.\n(8) Left out per the brief: prices, resale value, Bambino Plus heater and temperature control, Barista Pro brew+steam, the Jet's double-tap purge, the Wendougee Lita, and calling the Victoria PID.\n(9) The first submission failed the schema (description 166 characters); I shortened the description to \"…? Keep it unless one wait bugs you.\""
     }
   ]
 }
