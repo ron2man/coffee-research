@@ -58,7 +58,7 @@
       "bambino-plus",
       "breville-smart-grinder-pro"
     ],
-    "why": "The best-selling home espresso machines with a built-in grinder: a large owner base with recurring problems and real upgrade decisions. The site built this cluster first. Next (2026-11-28): the Bambino and Bambino Plus, the other best-selling entry machines, and the Smart Grinder Pro, the grinder their owners most often add. Keep adding machines and grinders one at a time. From 2026-12-13 (Ron) the focus also holds journeys: readers moving to espresso from pods, buying a first grinder for a machine without one, or outgrowing a built-in grinder. Their upgrade questions count as in focus like owners' problems do, and every upgrade guide keeps a keep-what-you-have path.",
+    "why": "The best-selling home espresso machines with a built-in grinder: a large owner base with recurring problems and real upgrade decisions. The site built this cluster first. Next (2026-11-28): the Bambino and Bambino Plus, the other best-selling entry machines, and the Smart Grinder Pro, the grinder their owners most often add. Keep adding machines and grinders one at a time. From 2026-12-13 (Ron) the focus also holds journeys: readers moving to espresso from pods, buying a first grinder for a machine without one, or outgrowing a built-in grinder. Their upgrade questions count as in focus like owners' problems do, and every upgrade guide keeps a keep-what-you-have path. From 2026-12-14 (Ron) the focus also covers readers moving up to prosumer machines and better grinders, beyond Breville.",
     "angles": [
       "fixing a problem (sour, bitter, fast, slow, no pressure, grinder)",
       "maintenance and cleaning",
@@ -85,6 +85,18 @@
         "reader": "An owner of a machine with a built-in grinder who wonders whether the grinder is what limits their shots.",
         "decision": "Check the built-in grinder first, add a separate grinder (which one), or replace the machine.",
         "queries": ["{product:breville-barista-touch} grinder upgrade", "{product:barista-express} separate grinder", "built in grinder vs separate grinder"]
+      },
+      {
+        "id": "move-up-to-prosumer",
+        "reader": "An owner of an entry espresso machine (for example a Barista Express or Pro, a Bambino, a Gaggia Classic or a Rancilio Silvia) who is thinking about a prosumer machine: a single boiler with PID, a heat exchanger or a dual boiler.",
+        "decision": "Keep the machine and fix the real bottleneck (often the grinder or the milk workflow), a single boiler with PID, a heat exchanger, or a dual boiler, chosen by what and how much they drink.",
+        "queries": ["upgrade from gaggia classic", "upgrade from rancilio silvia", "upgrade from {product:barista-express} to dual boiler", "heat exchanger vs dual boiler", "is a dual boiler worth it", "lelit elizabeth vs bianca"]
+      },
+      {
+        "id": "grinder-step-up",
+        "reader": "An owner of a first espresso-capable grinder (for example a Smart Grinder Pro, an Encore ESP, a DF54 or a Eureka Mignon) who wonders whether a better grinder would improve their shots.",
+        "decision": "Check and fix the current grinder first (beans, calibration, alignment, workflow), or step up, and to which kind of grinder, or keep it.",
+        "queries": ["upgrade from {product:breville-smart-grinder-pro}", "upgrade from {product:baratza-encore-esp}", "is the niche zero worth it", "df64 vs eureka mignon", "inconsistent espresso shots grinder"]
       }
     ],
     "rotation": {
