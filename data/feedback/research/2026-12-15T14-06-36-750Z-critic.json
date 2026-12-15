@@ -1,0 +1,98 @@
+{
+  "id": "2026-12-15T14-06-36-750Z-critic",
+  "agent": "research",
+  "source": "critic",
+  "at": "2026-12-15T14:06:36.750Z",
+  "itemIds": [
+    "pod-to-espresso-without-grinder-pre-ground",
+    "grinder-shot-times-swing-check-before-upgrading",
+    "sage-barista-owner-with-separate-grinder-next-machine-or-keep"
+  ],
+  "findings": [
+    {
+      "severity": "major",
+      "itemIds": [
+        "sage-barista-owner-with-separate-grinder-next-machine-or-keep"
+      ],
+      "problem": "The output-size rule stopped the agent from carding the claim the decision rests on, yet the item still moved to `done`. The reason itself calls the Bambino Plus ThermoJet / 3-second / PID fact 'the key fact that swapping a Barista Pro for a Bambino Plus keeps the same heater class'. Its brew-temperature and shot-timer gap and the Pro-vs-Express steaming time were also left out for the same reason. The writer now has to answer the swap question without a supported claim for its central comparison. The writer may then fill the gap from unknowns or skip the point.",
+      "evidence": "unknowns[0]: 'Bambino Plus heating claim not added ... The bambino-plus card (~1,080 lines) is too large to rewrite within the output limit.' The same applies to unknowns[1] and unknowns[2]. Outcome: researched/done.",
+      "suggestion": "When a claim the decision depends on can't be carded because of card size, don't return `done`. Return `needs_human` and ask for the card to be split, or add the claim to a new small sub-card if the engine allows that. In both cases name the blocked claims in `reason`. Separately, route this to a human: the bambino-plus (60+ claims), barista-pro (~50) and sage-bambino (37) cards need splitting, or the engine needs append-only claim changes."
+    },
+    {
+      "severity": "major",
+      "itemIds": [
+        "sage-barista-owner-with-separate-grinder-next-machine-or-keep"
+      ],
+      "problem": "Claims get today's verifiedAt even though their sources weren't opened this run. The Lelit Victoria model-numbers claim and its PL91T-120 / PL91T-2G82 SKUs come from the catalog's record of pages retrieved 2026-11-29. The claim's own note says 'not re-opened this run', but verifiedAt is 2026-12-14. The SKU rule asks for a SKU printed on the market's manufacturer page and cited from it. Here the SKUs are cited only from a catalog record.",
+      "evidence": "lelit-victoria claim model-numbers: verifiedAt '2026-12-14', note 'Taken from the catalog's record of these pages (retrieved 2026-11-29); not re-opened this run.' Sources lelit-us-page/lelit-gb-page have accessedAt '2026-11-29'.",
+      "suggestion": "Set verifiedAt to the date the evidence was actually read. For catalog-derived claims, that is the catalog's retrieval date. Before recording a SKU, open the market's manufacturer page this run, or cite the catalog's product.json source explicitly and say so."
+    },
+    {
+      "severity": "minor",
+      "itemIds": [
+        "pod-to-espresso-without-grinder-pre-ground"
+      ],
+      "problem": "A full rewrite of a 37-claim card to add three claims. The size warning went into unknowns, not `reason`, which repeats the open 12-12 finding. The rewrite also carried over bad locators verbatim: 'HTTP 403' and 'Search snippet only' on preinfusion-steam-unknown, where the rule requires 'Not read: <reason>'.",
+      "evidence": "sage-bambino.md claim preinfusion-steam-unknown, evidence locators 'HTTP 403' and 'Search snippet only'. unknowns: 'The sage-bambino card now holds about 37 claims ... A human should decide whether to split it.' The reason doesn't mention it.",
+      "suggestion": "Name card-split needs in `reason`. When rewriting a card, allow normalising non-conforming locators to 'Not read: <reason>' (format only, not claim wording)."
+    },
+    {
+      "severity": "minor",
+      "itemIds": [
+        "grinder-shot-times-swing-check-before-upgrading"
+      ],
+      "problem": "Owner sources are recorded under API endpoints (coffeetime.freeflarum.com/api/discussions/<id>), not the public thread URLs. The API also returned only the first and last posts of each thread, so replies that could show whether the owners fixed the problem went unread. All owner evidence comes from this one venue.",
+      "evidence": "Sources coffeetime-4009, -3204, -3710 and -3744 use '/api/discussions/<id>'. unknowns: 'The Coffee Time API returned only the first and last posts of each thread.'",
+      "suggestion": "Record the public thread URL (e.g. /d/<id>-<slug>) as the source and, if the API was the only way in, give the API URL in the locator or note. When replies matter to the claim, fetch the thread's paginated public pages."
+    },
+    {
+      "severity": "minor",
+      "itemIds": [
+        "grinder-shot-times-swing-check-before-upgrading"
+      ],
+      "problem": "New and changed product cards have no market variants: mazzer-philos, eureka-atom-75 and eureka-mignon-specialita all have `variants: []`. The writer then can't name these grinders with {{product:<id>}} in any market. The agent flagged this, but the post is about owners of exactly these grinders.",
+      "evidence": "mazzer-philos.md and eureka-atom-75.md have \"variants\": []. unknowns: 'Philos variants and names for the GB and US markets were not checked'.",
+      "suggestion": "For any product the post will name, check the GB and US manufacturer or distributor pages for variants in the same run, using one fetch per market. If the budget is spent, say in `reason` that the product can't be named yet."
+    },
+    {
+      "severity": "minor",
+      "itemIds": [
+        "sage-barista-owner-with-separate-grinder-next-machine-or-keep"
+      ],
+      "problem": "Kaffeemacher's SCACE measurement is typed `merchant`. That follows the rule and is flagged for a human, but the rules have no path for a measured test published by a shop, so the strongest heat-up evidence in the batch ranks below a reviewer's stopwatch. I checked the page: Kaffeemacher runs a shop, roastery and cafés, and the measurements (10, 17 and 21 min, SCACE, WBC protocol) and Profitec's ~9 min / 88 °C / third-shot-92 °C response are reported correctly.",
+      "evidence": "WebFetch kaffeemacher.de/en/blogs/coffee-knowledge/profitec-move confirms the figures and the publisher. Card note: 'Typed merchant because Kaffeemacher is a coffee shop and roaster'.",
+      "suggestion": "Human decision needed: either allow `professional-test` for merchant-published pages that describe an instrumented test (locator names the test, note records the commercial interest), or keep `merchant` and let the writer say 'a retailer measured'."
+    },
+    {
+      "severity": "minor",
+      "itemIds": [
+        "sage-barista-owner-with-separate-grinder-next-machine-or-keep",
+        "pod-to-espresso-without-grinder-pre-ground"
+      ],
+      "problem": "Same-author handling (open 12-12 finding) is partly fixed. The Victoria timings (coffeeblog.co.uk/lelit-victoria-review) and competitor coffeeblog.co.uk/sage-barista-pro-worth-it are both by Kev, the founder of Cworks. Kev's pages aren't double-counted here. But the note doesn't say the measured test and the competitor are the same voice, and the pod item's 'promotes the author's own grind-to-order coffee company' is the only place where Kev's commercial tie is recorded.",
+      "evidence": "WebFetch coffeeblog.co.uk/lelit-victoria-review/: author 'Kev (Coffee Kev) ... Founder & Director of Coffee at Cworks.co.uk'. The page also has no model code, which the agent correctly flagged.",
+      "suggestion": "Record the author on test sources in the claim note, and give that author's commercial ties once, so the writer can weigh them."
+    }
+  ],
+  "addressedBy": null,
+  "summary": "A strong batch. All three runs returned within budget, gaps sit in explicit unknown claims with 'don't say X' notes, and the decisions lean toward keeping what the reader has. All three of my spot-checks matched the outputs closely: Kaffeemacher's Profitec Move figures, Coffee Blog's Lelit Victoria timings and the Complete Home Barista competitor summary. The most important fix is that oversized cards now block needed evidence. The Sage item moved to `done` even though the key Bambino Plus heater claim couldn't be added because the card was too big. That claim decides between a Barista Pro and a Bambino Plus.",
+  "keep": [
+    "Picking the keep-what-you-have default from evidence: warm-up and blank-shot measurements show a boiler machine doesn't remove the Oracle Jet owner's complaint.",
+    "Competitor critiques checked against the full page. The Complete Home Barista guide summary (5-shot spread bands, hygrometer, drift, wobble; no calibration, purge, hopper or bean age) is exact.",
+    "Labelling an editorial threshold as 'unsourced editorial rule, not a test' and telling the writer to present the upgrade rule as a decision rule.",
+    "Owner reports quoted with setup, dose, poster and date, plus what the thread did not show ('No fix from the original poster was visible').",
+    "Searching manuals for a term and recording absence as an unknown claim with method ('Full text searched for pod and E.S.E.: no matches'), with 'Don't tell readers the Bambino takes ESE pods'.",
+    "Failed PDFs recorded with 'Not read: PDF exceeded the fetch size limit' and kept as unknown, not inferred from snippets.",
+    "Learned entries credited by source type (manufacturer; owner; merchant-published measurement; review opinion, not a measured test).",
+    "No repeated fetches to blocked domains, and fetch counts stayed at about 8 per run."
+  ],
+  "promptChanges": [
+    "In Outcome: \"If a claim the decision depends on can't be added because a card is over the size limit, return `needs_human` naming the card to split and the claims waiting for it. Don't return `done` with the key fact left in unknowns.\"",
+    "In Card changes: \"Set `verifiedAt` to the date the evidence was actually read. A claim taken from the catalog uses the catalog's retrieval date, not today.\"",
+    "In Card changes: \"When rewriting a card, you may correct a locator to the required 'Not read: <reason>' form. This is the only edit allowed to an unchanged claim.\"",
+    "In Research rules: \"Record forum and review sources under their public page URL, not an API endpoint. If you read the page through an API, say so in the locator.\"",
+    "In Card changes → Variants: \"For every product the post will name, check GB and US manufacturer or distributor pages for variants in the same run. If you can't, say in `reason` that the product can't be named yet.\"",
+    "[niche] Add: \"Coffee Blog (coffeeblog.co.uk) and coffeekev.com are by Kev, founder of Cworks. Note this on any claim citing his timings, and don't use his pages as both a test source and a competitor for the same comparison without saying so.\"",
+    "[niche] Add: \"Coffee Time (coffeetime.freeflarum.com) loads and is the most reliable UK owner venue. Cite /d/<id> thread URLs and fetch the later pages of a thread when the replies matter.\""
+  ]
+}
