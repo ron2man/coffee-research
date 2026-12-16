@@ -1,0 +1,74 @@
+{
+  "thesis": "If your new Elizabeth shows no probe alarm, treat bitter shots as a grind and beans problem before suspecting the temperature sensor or starting a warranty claim.",
+  "reader": "A new owner of the Lelit Elizabeth (PL92T), often moving up from an entry machine such as a Bambino Plus. A few days in, their shots taste bitter or burnt at the factory settings or at forum 'advanced settings', and they suspect the machine brews hotter than the display shows.",
+  "readerDecision": "Keep dialling in (grind, dose, beans, then brew temperature), or treat it as a temperature-sensor fault and contact Lelit support under the guarantee.",
+  "whatCompetitorsMiss": [
+    "The general bitter-espresso guides (Complete Home Barista, and Cliff & Pebble in search results) link bitterness only to long or over-extracted shots. The Elizabeth-specific retailer page treats fast-and-bitter only indirectly, through channelling. None says what Lelit's own manual does: a shot that runs too fast points to a coarse grind, too little coffee, a light tamp, or old or unsuitable coffee. That is the 14-second case.",
+    "None of the opened pages mentions the Elizabeth's own sign of a real probe fault: alarm 01 or 02 on the display, which stops the machine. The Elizabeth retailer page talks about the displayed temperatures but never about alarms.",
+    "Only the generic guide lists stale beans as a cause of bitterness. None uses the beans to explain shots that turn bitter after a few good days with nothing changed, which is the second owner's case.",
+    "None says when the problem stops being a dialling-in job and becomes a guarantee question, or who to contact. The Elizabeth retailer page links only a generic warranty page. The owner forum thread points to the grind but gives no order of checks and no ending."
+  ],
+  "ourContribution": "diagnosis",
+  "contributionDetail": "A troubleshooter with four questions, asked in this order.\n\nQ1. Does the display show alarm 01 or 02, with the machine refusing to work? If yes, it's a probe fault per the manual (lelit-elizabeth/manual-probe-alarms). Stop and contact support. GB: Lelit Customer Support directly, not the retailer. Lelit repairs or replaces, and doesn't refund. A Dead on Arrival claim must be made within 30 days of delivery. Statutory rights against the seller still apply (lelit-elizabeth/guarantee-gb-claim-route). US: LELIT Consumer Support with proof of purchase, within the 12-month warranty (lelit-elizabeth/warranty-us-claim-route). If no alarm, go on.\n\nQ2. Time one shot and watch the gauge. Is it well under the manual's 25-second target, or is the needle below the green zone while coffee is flowing? If yes, it's the fast-shot case. Follow the manual's list in its order: grind finer, check the dose, tamp firmly, replace old or unsuitable coffee (lelit-elizabeth/manual-fast-shot-causes, manual-ideal-extraction, manual-gauge-green-zone). Editorial judgement: a fast shot that tastes bitter or burnt is not evidence of a hot boiler, and in the matching owner thread the replies pointed to the grind and the beans (lelit-elizabeth/owner-fast-bitter-thread). Change one thing at a time.\n\nQ3. Is the shot time normal and the needle green, but the shots turned bitter after good days, or the beans are a dark roast, a Robusta blend or old? This is the beans case. Editorial judgement: test with a fresh bag of a medium roast before touching anything else. In the matching thread, replies asked about roast, bean age and storage, and nobody diagnosed a sensor fault (lelit-elizabeth/owner-bitter-after-good-days). Then lower the brew temperature in small steps within the manual's 88/92 °C brewing range (lelit-elizabeth/manual-ideal-extraction, manual-coffee-temp-range).\n\nQ4. Still bitter with fresh medium beans, a normal shot time, a green gauge and a lower temperature? If you changed the advanced settings, put the factory values back. Editorial judgement: changed values are one more variable, and owners report different brew-boiler behaviour under different settings (lelit-elizabeth/owner-brew-boiler-swing-factory). If it's still bitter, contact Lelit support through the same routes as Q1 and list what you tried. Editorial judgement: the manual has no entry for a probe that reads wrong without raising an alarm, so this is support's call, not something an owner can diagnose at home.\n\nEnding: most readers stop at Q2 or Q3. Nothing to buy except a fresh bag of beans.",
+  "mustInclude": [
+    "Recommendation in the first paragraph: no alarm 01 or 02 on the display means start with the grind and beans, not the sensor. Present it as our judgement from the manual and the owner threads, not as a measured fact.",
+    "The test the reader can run today on what they already own: pull one shot, time it and watch the gauge, then compare with the manual's 25-second target and green zone. Explain that the 25 s and 7 g figures are the manual's for a single, and that the shot-time question is 'well under', not an exact number.",
+    "The manual's fast-shot list, quoted in its own order (grind too coarse, too little coffee, not pressed enough, old or unsuitable coffee). Say plainly that a fast shot that tastes bitter doesn't prove the machine runs hot.",
+    "Alarms 01 and 02 as the only manufacturer-documented sign of a probe fault. Be honest that the manual says nothing about a probe that reads wrong without an alarm.",
+    "The guarantee route for each market in one short passage. GB: claims go to Lelit Customer Support, not the retailer. Repair or replace, no refund. Dead on Arrival within 30 days of delivery. Statutory rights against the seller kept. US: LELIT Consumer Support with proof of purchase, 12-month warranty.",
+    "A 'When I'd choose differently' section: an alarm on the display, or bitterness that survives fresh medium beans, a normal shot time, a green gauge, a lower temperature and the factory settings. In those cases contact support instead of dialling in further.",
+    "A keep-yours ending: the machine is very likely fine. The only purchase worth making is a fresh bag of a medium roast as a test. Name no product for it.",
+    "Optional, one link, only if shot times vary from shot to shot at the same setting: {{guide:grinder-shot-times-swing-check-before-upgrading|checks for shot times that swing at the same grind setting}}."
+  ],
+  "leaveOut": [
+    "Any figure for the temperature offset (EC): its default and meaning on current firmware are unknown. Forum values (10, 8, 12) are hearsay.",
+    "Any 'correct' gauge reading during a backflush, and any OPV setting. Lelit publishes neither. Don't answer the 11-bar question, and don't treat the 15-bar pump rating as an OPV value.",
+    "Menu paths for the TR01 actual-temperature display, or for a firmware reset: not verified.",
+    "The values from Dave Corbey's or any other forum 'advanced settings'. Name them only as 'advanced settings you may have copied'.",
+    "Thermometer or lab methods for measuring brew temperature, and any claim that we measured or tested anything.",
+    "Brew boiler swing figures (80/97 °C) as fact about every machine: one owner's report, mention at most in passing.",
+    "Prices, retailers, spec tables, machine history, generic tips about water, cleaning or WDT.",
+    "The variant SKUs (PESEL01): dropped in research as unconfirmed."
+  ],
+  "assets": [
+    "elizabeth-bitter-shot-troubleshooter"
+  ],
+  "offerTouchpoints": [
+    {
+      "productId": "lelit-elizabeth",
+      "role": "dont-buy"
+    }
+  ],
+  "claimIds": [
+    "lelit-elizabeth/manual-fast-shot-causes",
+    "lelit-elizabeth/manual-ideal-extraction",
+    "lelit-elizabeth/manual-gauge-green-zone",
+    "lelit-elizabeth/manual-coffee-temp-range",
+    "lelit-elizabeth/manual-probe-alarms",
+    "lelit-elizabeth/owner-fast-bitter-thread",
+    "lelit-elizabeth/owner-bitter-after-good-days",
+    "lelit-elizabeth/owner-brew-boiler-swing-factory",
+    "lelit-elizabeth/guarantee-gb-claim-route",
+    "lelit-elizabeth/warranty-us-claim-route"
+  ],
+  "competitorsReviewed": [
+    {
+      "url": "https://coffeetime.freeflarum.com/api/discussions/3760",
+      "summary": "Opened this run (forum thread, via the discussion API, because the HTML page failed to load). A new Elizabeth owner coming from a Bambino Plus gets bitter, burnt shots at 18 g in, 36 g out, 93 °C and 14 s with a dry puck, and suspects the boiler runs near 110 °C. Only the opening post and Tal's post 14 returned text. Tal implies the grind needs sorting out. The owner never reports back. What it misses for this reader: no order of checks, no mention of the probe alarms, and no point at which to contact Lelit."
+    },
+    {
+      "url": "https://somethingsbrewing.in/blogs/brewing-tips/bitter-or-sour-shots-dialing-in-perfect-espresso-with-the-lelit-elizabeth-dual-boiler",
+      "summary": "Opened this run. A retailer's Elizabeth dial-in guide. It says bitterness is over-extraction (water too hot, grind too fine, shot too long). Its advice: lower the temperature in 1-2 °C steps, grind coarser, change one thing at a time. A gauge needle below the green band means the shot runs too freely. What it misses: it treats fast-and-bitter only indirectly, through channelling. It doesn't link stale beans to bitterness, never mentions alarms or sensor faults, and has no guarantee route, only a generic warranty link."
+    },
+    {
+      "url": "https://completehomebarista.com/faqs/brewing-methods/espresso-technique/why-does-espresso-taste-bitter/",
+      "summary": "Opened this run. A generic list of six bitter-espresso causes in order: grind too fine, shot too long, temperature above about 96 °C, stale or burnt beans, channelling, dirty machine. What it misses for this reader: it links bitterness only to long shots, so it would push a 14-second bitter shot the wrong way. It doesn't say how to tell a real temperature fault from a dialling-in problem, and says nothing about a warranty."
+    }
+  ],
+  "titleOptions": [
+    "{{product:lelit-elizabeth}} shots bitter? Check grind before the sensor",
+    "Bitter shots on a new {{product:lelit-elizabeth}}? Test it before warranty"
+  ],
+  "slug": "lelit-elizabeth-bitter-shots-grind-or-sensor",
+  "metaDescription": "Bitter shots on a new {{product:lelit-elizabeth}}? A short troubleshooter separates grind and beans from a real sensor fault, and says when to call Lelit."
+}

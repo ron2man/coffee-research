@@ -3,15 +3,16 @@
   "id": "lelit-elizabeth-new-owner-bitter-shots-temperature-or-dial-in",
   "type": "new-post",
   "niche": "coffee",
-  "status": "researched",
+  "status": "briefed",
   "attempts": 0,
   "revisions": 0,
   "createdAt": "2026-12-16T03:09:01.547Z",
-  "updatedAt": "2026-12-16T05:10:22.394Z",
+  "updatedAt": "2026-12-16T06:07:48.057Z",
   "artifacts": {
     "idea": "data/ideas/lelit-elizabeth-new-owner-bitter-shots-temperature-or-dial-in.json",
     "idea-judge": "data/idea-scores/lelit-elizabeth-new-owner-bitter-shots-temperature-or-dial-in.json",
-    "research": "data/research/lelit-elizabeth-new-owner-bitter-shots-temperature-or-dial-in.json"
+    "research": "data/research/lelit-elizabeth-new-owner-bitter-shots-temperature-or-dial-in.json",
+    "angle": "data/briefs/lelit-elizabeth-new-owner-bitter-shots-temperature-or-dial-in.json"
   },
   "history": [
     {
@@ -34,6 +35,13 @@
       "to": "researched",
       "by": "research",
       "reason": "The decision can be answered from supported claims. Lelit's own manual lists the causes of a fast shot as a grind that's too coarse, too little coffee, too light a tamp, and old or unsuitable coffee (p. 26). It gives 25 s for a 30 ml shot and a green-zone gauge as the target. A failed coffee-boiler probe shows alarm 01 or 02 and stops the machine (p. 27). In both owner threads, the replies pointed to the grind and the beans, not to the machine. Neither owner reported a fault. The warranty routes are clear for GB (claims go to Lelit, not the retailer, and statutory rights against the seller are kept) and for US. Two things stay open, and the writer must not state figures for them: the current firmware's offset (EC) default, and the correct gauge reading during a backflush. The only manual I could open is an older edition with no offset menu, and the manual-hosting sites that might carry the current one returned 403 or blocked the fetch. I dropped both variant SKUs: Lelit's GB page doesn't print PESEL01 as text, and I didn't re-check the US page this run. This is not a needs_human case. A thermometer check of brew temperature would help, but the guide can route readers to the alarm and warranty path without one."
+    },
+    {
+      "at": "2026-12-16T06:07:48.057Z",
+      "from": "researched",
+      "to": "briefed",
+      "by": "angle",
+      "reason": "There is a distinct contribution. On the Elizabeth, a real coffee-probe fault shows up as display alarm 01 or 02 and stops the machine. Lelit's manual also lists 'old or unsuitable coffee' as a cause of a fast shot, next to the grind. Together these give an order of checks that none of the opened pages gives. I ran two searches: the reader's question, and a forum-style query aimed at r/espresso. The forum-style query returned no Reddit threads, only Coffee Time and Home-Barista; Home-Barista was skipped per the niche guidance. I fetched six pages successfully and three are listed below. The Coffee Time HTML pages failed to load, so I used the discussion API. Caveat: this run the API returned text only for the opening posts of threads 3757, 3760 and 3489, plus Tal's post 14 in 3760, which points to the grind. The other replies cited in the owner-report claims (jhf, dfk41, dndrich, Clodius, delta76) came back empty, so this run couldn't re-confirm them. Those claims stay as the research recorded them. The writer should describe the replies only in general terms ('the replies pointed to the grind and the beans'), not quote them by name. Only a dont-buy touchpoint, because the planned ending buys nothing beyond a fresh bag of beans, which has no card."
     }
   ]
 }
