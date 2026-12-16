@@ -3,17 +3,18 @@
   "id": "first-machine-bambino-plus-grinder-or-barista-express-impress",
   "type": "new-post",
   "niche": "coffee",
-  "status": "briefed",
+  "status": "drafted",
   "attempts": 0,
   "revisions": 0,
   "createdAt": "2026-12-16T13:09:30.796Z",
-  "updatedAt": "2026-12-16T17:06:15.724Z",
+  "updatedAt": "2026-12-16T18:07:23.953Z",
   "artifacts": {
     "idea": "data/ideas/first-machine-bambino-plus-grinder-or-barista-express-impress.json",
     "idea-judge": "data/idea-scores/first-machine-bambino-plus-grinder-or-barista-express-impress.json",
     "research": "data/research/first-machine-bambino-plus-grinder-or-barista-express-impress.json",
     "angle": "data/briefs/first-machine-bambino-plus-grinder-or-barista-express-impress.json",
-    "toolsmith": "data/tools/first-machine-bambino-plus-grinder-or-barista-express-impress.json"
+    "toolsmith": "data/tools/first-machine-bambino-plus-grinder-or-barista-express-impress.json",
+    "writer": "content/drafts/first-machine-bambino-plus-grinder-or-barista-express-impress.json"
   },
   "history": [
     {
@@ -43,6 +44,13 @@
       "to": "briefed",
       "by": "angle",
       "reason": "This post can make a distinct contribution backed by evidence: a decision rule for first-time buyers that asks how many milk drinks they make, how wide their counter is, whether they want the machine to dose and tamp for them, and what happens if a built-in grinder stops. Every branch comes from supported claims on the Impress, Bambino Plus, Barista Pro and DF54 cards. I ran two searches: the reader's question, and a forum-style search on Reddit and CoffeeSnobs. Neither returned a reachable r/espresso or CoffeeSnobs thread. I opened three pages this run: Ideal Home, Sur La Table and the UK Coffee Time thread through its API, which is the forum view. Ideal Home covers counter space and upgrading the grinder later. Sur La Table touches on the Bambino Plus's auto milk. Neither covers the Barista Pro against a separate-grinder setup, what you can do if a built-in grinder stops, the number of milk drinks as the deciding question, or a 'not yet' path. I left the following out of claimIds: the GB guarantee claims, because they are the same on both sides; barista-express/no-simultaneous-brew-steam, because it covers the classic Express only and doesn't transfer to the Impress; and prices."
+    },
+    {
+      "at": "2026-12-16T18:07:23.953Z",
+      "from": "briefed",
+      "to": "drafted",
+      "by": "writer",
+      "reason": "Cards opened in full with Read this run: knowledge/machines/breville-barista-express-impress.md, knowledge/machines/bambino-plus.md, knowledge/machines/barista-pro.md, knowledge/grinders/turin-df54.md. (I also globbed knowledge/machines/barista-express.md but did not open it, and none of its claims are used: the brief leaves the classic Express out.)\n\nDepartures from the brief, and why:\n- Impress counter width: I don't say the Impress is \"wider on either reading\". The only claim that compares the sizes is breville-barista-express-impress/dimensions-disputed, and its status is `disputed`, so I can't cite it. The body says the published dimensions disagree, gives no figure and tells the reader to measure. Research: a supported Impress width (a spec sheet or a human measurement) would let the post make the comparison.\n- Barista Pro manual wand: no claim says the Pro has no automatic milk texturing. I used barista-pro/steam-procedure (US-variant scoped, so the sentence is scoped as \"one edition of its manual\") and said that I found no automatic texturing in the Pro sources I read. Please add a supported claim to the Pro card that it has a manual wand only.\n- Pro 3-second heat-up: barista-pro/thermojet-3-second-heatup is US-variant scoped, so the sentence says \"the manufacturer's product page for one market\". barista-pro/grind-dial-1-finest-30-coarsest (also US-scoped) is not used. The 30 settings come from builtin-grinder-baratza-burrs, which covers both markets. Please confirm the Sage UK Pro page carries the same 3-second wording.\n- \"No assisted tamp on the Pro\": no claim supports it, so I left it out. The body only says the dose-and-tamp help is the reason to choose the Impress.\n- The Bambino Plus's 19.4 cm width is scoped to \"the manufacturer's listing for one market\" (bambino-plus-footprint-gb).\n- Keep-yours path: I wrote it in prose. I did not embed sage-owner-with-grinder-keep-or-switch-picker, because that tool is about integrated-machine owners and the setup picker already has a keep-yours result.\n- New closing section: the smallest purchase is the Bambino Plus alone, run on pre-ground in its dual-wall baskets, with the grinder bought later. It cites bambino-plus/us-dose-tamp-basket-use and bambino-plus/gb-basket-use together, so the sentence covers both editions.\n- I left out the line that grinding into the DF54's dosing cup works either way. It exists only in a card note, and the dosing-cup workflow claim is scoped to the US variant.\n\nofferIds: bambino-plus and turin-df54, matching the default verdict for a reader who is ready to buy. The Impress and the Pro are conditional and are named in prose only. The title is 70 characters with the longest name filled in (the Breville name). The raw description is about 143 characters. No prices, warranty lengths, the 18-settings figure, reliability claims or brew-and-steam claims appear. Only two guide links and no inline URLs before the sources section."
     }
   ]
 }
