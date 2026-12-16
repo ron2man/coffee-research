@@ -3,14 +3,15 @@
   "id": "first-machine-bambino-plus-grinder-or-barista-express-impress",
   "type": "new-post",
   "niche": "coffee",
-  "status": "idea_approved",
+  "status": "researched",
   "attempts": 0,
   "revisions": 0,
   "createdAt": "2026-12-16T13:09:30.796Z",
-  "updatedAt": "2026-12-16T14:06:26.093Z",
+  "updatedAt": "2026-12-16T15:10:03.605Z",
   "artifacts": {
     "idea": "data/ideas/first-machine-bambino-plus-grinder-or-barista-express-impress.json",
-    "idea-judge": "data/idea-scores/first-machine-bambino-plus-grinder-or-barista-express-impress.json"
+    "idea-judge": "data/idea-scores/first-machine-bambino-plus-grinder-or-barista-express-impress.json",
+    "research": "data/research/first-machine-bambino-plus-grinder-or-barista-express-impress.json"
   },
   "history": [
     {
@@ -26,6 +27,13 @@
       "to": "idea_approved",
       "by": "idea-judge",
       "reason": "Advance: in-focus first-setup buyer (Bambino Plus plus separate grinder vs Express, Impress or Pro) with a recent UK forum ask plus YouTube comments, and top answers (Seattle Coffee Gear, Ideal Home) only say a separate grinder is better without a rule by drinks, space or budget. Research owns the first-buyer reader only. It must not repeat the published Barista Express upgrade or built-in-grinder-idle guides, and it should note that the strongest recent YouTube signal comes from an existing Bambino Plus owner, not a first buyer."
+    },
+    {
+      "at": "2026-12-16T15:10:03.605Z",
+      "from": "idea_approved",
+      "to": "researched",
+      "by": "research",
+      "reason": "The decision can be answered from supported claims. A new Barista Express Impress card, based on the catalog's US F26 and UK E22 booklets plus the manufacturer pages read today, covers the 25-step grinder, the Impress auto-dose and tamp, the dual-wall baskets for pre-ground (the fallback if the grinder fails), heating and milk compared with the Bambino Plus, the guarantee and list prices. Existing claims on the Barista Pro, Bambino Plus, DF54 and Barista Express cards cover the other options. The Bambino Plus card (62 claims) and the Barista Express card (about 45) were left unchanged because of output size; both need splitting. Points that rest on them, such as the Bambino Plus's 3-second heat-up in the GB market, went on the new card as comparator claims."
     }
   ]
 }
