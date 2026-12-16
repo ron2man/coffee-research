@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "first-machine-bambino-plus-grinder-or-barista-express-impress",
+  "type": "new-post",
+  "niche": "coffee",
+  "status": "idea",
+  "attempts": 0,
+  "revisions": 0,
+  "createdAt": "2026-12-16T13:09:30.796Z",
+  "updatedAt": "2026-12-16T13:09:30.796Z",
+  "artifacts": {
+    "idea": "data/ideas/first-machine-bambino-plus-grinder-or-barista-express-impress.json"
+  },
+  "history": [
+    {
+      "at": "2026-12-16T13:09:30.796Z",
+      "from": null,
+      "to": "idea",
+      "by": "idea",
+      "reason": "generated"
+    }
+  ]
+}
