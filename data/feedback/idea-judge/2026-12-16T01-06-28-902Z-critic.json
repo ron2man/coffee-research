@@ -1,0 +1,95 @@
+{
+  "id": "2026-12-16T01-06-28-902Z-critic",
+  "agent": "idea-judge",
+  "source": "critic",
+  "at": "2026-12-16T01:06:28.902Z",
+  "itemIds": [
+    "grinder-shot-times-swing-check-before-upgrading",
+    "soft-water-dual-boiler-hx-descale-or-not",
+    "sage-barista-owner-with-separate-grinder-next-machine-or-keep",
+    "single-boiler-owner-dual-boiler-worth-it-for-your-drinks",
+    "bambino-out-of-warranty-fault-repair-or-replace"
+  ],
+  "findings": [
+    {
+      "severity": "major",
+      "itemIds": [
+        "grinder-shot-times-swing-check-before-upgrading",
+        "sage-barista-owner-with-separate-grinder-next-machine-or-keep",
+        "single-boiler-owner-dual-boiler-worth-it-for-your-drinks"
+      ],
+      "problem": "The judge still passes decisions to StructuredOutput as a serialized string. The 2026-12-14T13 run failed twice before it succeeded. This is the fourth critic report, and the Output rules already in the prompt (never stringify, don't build escaped text) have not stopped it. More prompt text is unlikely to help.",
+      "evidence": "recentRuns 2026-12-14T13:07 shows two failures and 2026-12-14T21:06 one, each 'StructuredOutput was called with input that could not be parsed as JSON ... {\"decisions\":' with __unparsedToolInput.raw containing \\\"decisions\\\". 2026-12-13T09:06 failed the same way. Only the 2026-12-15 run, which had one card, avoided it.",
+      "suggestion": "Make an engine-side fix: when the runner gets __unparsedToolInput.raw, or a string decisions value, try JSON.parse and validate the result before failing. In the prompt, keep one short output checklist at the very end. Don't add more warnings."
+    },
+    {
+      "severity": "major",
+      "itemIds": [
+        "sage-barista-owner-with-separate-grinder-next-machine-or-keep",
+        "single-boiler-owner-dual-boiler-worth-it-for-your-drinks",
+        "soft-water-dual-boiler-hx-descale-or-not"
+      ],
+      "problem": "The judge capped evidenceFeasibility at 3 on three cards without trying to open any source, although step 3 asks for two real attempts first. One of these cards was advanced, so research inherits a feasibility question nobody examined. Breville/Sage support pages and Lelit product pages are readable, per the niche notes. This repeats the open 2026-12-13 finding.",
+      "evidence": "Sage advance: 'I opened no manufacturer spec page this session, so the score is capped at 3'. Single boiler: 'I opened no Lelit or Rancilio spec page'. Soft water: 'rests on manufacturer manuals I did not open'. The 2026-12-14T21 run had 2 searches, 5 fetches and 0 failed fetches, all spent on signals and competitors. In contrast, the grinder card (two named attempts at the Philos manual) and the Bambino card (Breville warranty page, Sage redirect, site search) did this properly.",
+      "suggestion": "A cap at 3 should require two named attempts. 'I did not open' is not a valid reason to cap. For a card you advance, the attempts are mandatory."
+    },
+    {
+      "severity": "minor",
+      "itemIds": [
+        "sage-barista-owner-with-separate-grinder-next-machine-or-keep",
+        "bambino-out-of-warranty-fault-repair-or-replace"
+      ],
+      "problem": "Signals that only partly match the trigger are still being counted, against the rule that a signal that doesn't match the trigger goes under 'related, not counted'. The scores happen to stand, because one recent in-market signal still earns a 3. But the stated count overstates the demand that research inherits.",
+      "evidence": "Sage card: '/3974 ... matches partly, because this thread does not mention the grinder', counted as the second of 'Two recent verified signals'. Bambino card: 3306 'partly matches ... the post never says it is out of warranty', counted. I fetched 3306: it is a Bambino pressure fault with a request for a St Albans repairer, and it never mentions warranty, so the judge described it accurately but should not have counted it.",
+      "suggestion": "A signal either matches the trigger or goes into 'related, not counted'. There is no partial count. Recount after moving partial matches out, and state the final count."
+    },
+    {
+      "severity": "minor",
+      "itemIds": [
+        "single-boiler-owner-dual-boiler-worth-it-for-your-drinks",
+        "bambino-out-of-warranty-fault-repair-or-replace"
+      ],
+      "problem": "Focus still appears as a reason to reject. The single-boiler card met the rule bar at 20/30 in a run that advanced only one card, so the 3-cap did not apply, and the reject reason leads with 'outside the focus cluster'. The Bambino card was below the bar at 19, yet its reason also cites 'already marked covered in the focus'. The prompt makes focus a preference only when evidence is comparable.",
+      "evidence": "Single boiler: 'Met the minimum only at 20/30, but it is outside the focus cluster and journeys ... its demand rests on one forum'. The advanced Sage card also rests on one forum. Bambino: 'the Bambino is already marked covered in the focus'.",
+      "suggestion": "When a card clears the bar and is not advanced, write 'cleared the bar; not advanced because X', where X is a score-backed reason such as competitorGap or valueAdd. Don't use single-forum demand against one card when it was accepted for another card in the same run."
+    },
+    {
+      "severity": "minor",
+      "itemIds": [
+        "sage-barista-owner-with-separate-grinder-next-machine-or-keep"
+      ],
+      "problem": "The advanced card's competitorGap of 4 rests only on a search snippet. The only competitor named is baristalife.co, 'from the search snippet'. The snippet rule protects scores below 3, but for a card being advanced, a high gap score with no competitor page opened is the same unverified-gap problem the earlier critic raised.",
+      "evidence": "competitorGap: 'The top result, baristalife.co ... (from the search snippet), and similar comparison pages are written for newcomers'.",
+      "suggestion": "Before you advance a card with competitorGap 4 or 5, open the top competitor you name. If it can't be opened, cap the gap at 3."
+    },
+    {
+      "severity": "minor",
+      "itemIds": [
+        "sage-barista-owner-with-separate-grinder-next-machine-or-keep",
+        "grinder-shot-times-swing-check-before-upgrading",
+        "bambino-out-of-warranty-fault-repair-or-replace"
+      ],
+      "problem": "Spot-check passed, and the open human note on journeys is addressed. 3995 matches exactly: Barista Pro to DF54, sell, Bambino Plus vs Victoria3, £1,000 cap, 2026-11-18. 4009 matches: settings 34/35 gave 42 s/15 s, the 2026-12-07 recalibration note is there, and the beans are Bella Embankment. 3306 is described accurately, including the warranty overstatement. The Sage advance applies the built-in-to-separate-grinder journey as in focus.",
+      "evidence": "Fetched coffeetime.freeflarum.com/api/discussions/3995, /4009 and /3306. Sage advance reason: 'in focus (the built-in-to-separate-grinder journey, Barista Pro and Oracle Jet owners)'.",
+      "suggestion": "Tuner: close the 2026-12-13 human note on journeys (the judge now applies it) and the earlier focus-is-product-only finding as far as it concerns journeys. Keep this level of precision in signal descriptions."
+    }
+  ],
+  "addressedBy": null,
+  "summary": "The decisions in this batch are sound, and the sources hold up. I spot-checked Coffee Time 3995, 4009 and 3306, and each says what the judge claimed, including the overstatements it flagged. The judge now applies the journeys focus correctly. The most important fix is still output reliability. StructuredOutput failed on its first call in all three runs that wrote decisions, twice in one of them. That makes four critic reports, so the fix should move into the engine. The second fix is that three of five cards were capped on evidenceFeasibility without a single attempt at the primary source.",
+  "keep": [
+    "Precise, verifiable signal descriptions with URL, date, symptom and market (all three spot-checks matched), plus overstatements flagged for research ('the post never says it is out of warranty', 'the UK claim is unproven in the text').",
+    "The 'related, not counted' clauses for adjacent questions (soft water 3579 and 3454, Sage 3506, single boiler 3361).",
+    "Properly documented attempts before capping on the grinder and Bambino cards: a guessed manual, then a site:manualslib.mx search, then the next page research should open.",
+    "Sibling cards are separated by reader in both reasons (Sage owner with idle built-in grinder vs single-boiler owner), as the Choosing rules ask.",
+    "Re-score conditions name venues that actually work (coffeeforums.com, CoffeeGeek, mumsnet, YouTube comments, collected Reddit excerpts) instead of sites that return 403.",
+    "Journeys are now treated as in focus."
+  ],
+  "promptChanges": [
+    "Engine, not prompt: when StructuredOutput input arrives as __unparsedToolInput.raw or with decisions as a string, JSON.parse it and validate before counting the call as failed. Then trim the prompt's Output section to one 3-line checklist at the very end.",
+    "In step 3: 'I did not open a source' is never a valid reason to cap evidenceFeasibility. A cap at 3 requires two named attempts (a search for the page, then a fetch). For any card you advance, make those attempts before scoring.",
+    "In step 1: A signal either matches the card's trigger and is counted, or goes into 'related, not counted'. Don't count partial matches. State the final count after moving them.",
+    "In step 2: Before advancing a card with competitorGap 4 or 5, open the competitor result you name. A gap judged from snippets only scores at most 3.",
+    "In Choosing: If a card meets the bar and the 3-cap is not reached, advance it, or write 'cleared the bar; not advanced because' plus a reason tied to a specific score. Focus is not such a reason, and neither is single-site demand if you accepted single-site demand for another card in the same run.",
+    "[niche] Breville/Sage product spec and support HTML pages (for example the Bambino Plus page) and Lelit product pages are readable. Try them before capping evidenceFeasibility on machine-comparison cards."
+  ]
+}
