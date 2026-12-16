@@ -3,11 +3,11 @@
   "id": "first-machine-bambino-plus-grinder-or-barista-express-impress",
   "type": "new-post",
   "niche": "coffee",
-  "status": "briefed",
+  "status": "drafted",
   "attempts": 0,
   "revisions": 1,
   "createdAt": "2026-12-16T13:09:30.796Z",
-  "updatedAt": "2026-12-16T19:06:34.729Z",
+  "updatedAt": "2026-12-16T20:06:46.171Z",
   "artifacts": {
     "idea": "data/ideas/first-machine-bambino-plus-grinder-or-barista-express-impress.json",
     "idea-judge": "data/idea-scores/first-machine-bambino-plus-grinder-or-barista-express-impress.json",
@@ -59,6 +59,13 @@
       "to": "briefed",
       "by": "post-judge",
       "reason": "Query: bambino plus and grinder or barista express impress for first espresso machine; pages opened: 3 (https://www.abt.com/blog/breville-bambino-plus-vs-barista-express, https://idealhome.co.uk/kitchen/sage-bambino-vs-sage-barista-express-impress-coffee-machines, https://www.gearpatrol.com/?p=57417); links: 0 inline, 2 guide (budget 2). The Gear Patrol result is a Breville lineup round-up rather than a head-to-head, but it is the third-ranked result and it does speak to the reader's choice (it favours the Express), so I kept it. The draft is strong. It puts the default in the first paragraph, makes milk drinks the deciding question, makes an honest case for the Impress with its catch, admits it doesn't know whether the assisted tamp works with an external grinder, gives a built-in-grinder fallback, and ends on a smallest-purchase path (\"buy the {{short:bambino-plus}} first… from a bag of pre-ground\"). No opened competitor covers the Barista Pro against a two-box setup, a grinder-failure fallback, or a not-yet path. Both guide links point to published guides, and the embedded tool exists (content/tools/first-espresso-setup-picker.json). Offers (bambino-plus, turin-df54) match the default verdict. One blocking issue remains. The measuring step, which the reader acts on, gives the width only in metric: \"gives the {{short:bambino-plus}} as 19.4 cm wide\". That fails US readers and the niche's units rule, so the post can't pass until it is fixed."
+    },
+    {
+      "at": "2026-12-16T20:06:46.171Z",
+      "from": "briefed",
+      "to": "drafted",
+      "by": "writer",
+      "reason": "Revision. I opened these cards in full with Read in this run: knowledge/machines/breville-barista-express-impress.md, knowledge/machines/bambino-plus.md, knowledge/machines/barista-pro.md and knowledge/grinders/turin-df54.md. Every claim in `claims` comes from one of these four cards and is `supported`. I compared the new body with the previous draft (content/drafts/first-machine-bambino-plus-grinder-or-barista-express-impress.json), and these are the only changes:\n\n1. Blocking fix (US units): \"The manufacturer's listing for one market gives the {{short:bambino-plus}} as 19.4 cm wide, with no grinder in the box.\" now reads \"The manufacturer's listing for one market gives the {{short:bambino-plus}} as 19.4 cm (about 7.6 in) wide, with no grinder in the box.\" (19.4 ÷ 2.54 = 7.64.)\n2. Optional title fix: the title changed from \"Your first espresso: {{product:bambino-plus}} and grinder, or all-in-one?\" to \"First espresso setup: {{product:bambino-plus}} and grinder or all-in-one?\". With \"Breville Bambino Plus\" filled in it is 70 characters. I dropped the comma to stay within the limit.\n3. Optional \"when to buy the grinder\" line, which is editorial only and has no claim behind it: \"Once you know you're still making espresso most days, that's the point to buy the grinder rather than keep waiting.\"\n4. Tighter attribution on the Bambino Plus milk and heat-up. \"Its manual lists automatic hands-free milk texturing…\" became \"The manufacturer lists automatic hands-free milk texturing…\", and \"The manual says it reaches extraction temperature in 3 seconds.\" became \"The manufacturer says it's ready in 3 seconds.\" The reason: bambino-plus/automatic-milk-texturing is scoped to the US variant, and on the GB side the 3 seconds and the auto milk come from the Sage UK product page, not the manual (heat-and-milk-vs-bambino-plus).\n5. Softened an extrapolation. \"so it makes drinkable espresso from a bag of pre-ground while you save up\" became \"so it is set up to brew from a bag of pre-ground while you save up\". The basket claims say only what the dual-wall baskets are for.\n6. Attribution. \"Accept the wide grind steps and the manual wand.\" became \"Accept what the reviewer calls wide grind steps, and the manual wand.\"\n7. One voice: the sources section changed from \"We read… **We did not test these machines or the grinder.**\" to \"I read… **I did not test these machines or the grinder.**\", so it matches the body's \"I\".\n\nUnchanged: claims list, productIds, offerIds (bambino-plus, turin-df54, the default verdict's purchase), tools (first-espresso-setup-picker), slug, seoTitle and description. The description's raw string is about 141 characters.\n\nOpen requests carried over for research:\n- A supported Impress width (a spec sheet or a human measurement). breville-barista-express-impress/dimensions-disputed is `disputed`, so the body gives no figure.\n- A supported claim on the Barista Pro card that it has a manual wand only.\n- Confirmation that the Sage UK Pro page carries the 3-second wording. thermojet-3-second-heatup is scoped to the US variant, and the body keeps it scoped.\n\nThe DF54 dimensions remain unchecked."
     }
   ]
 }
