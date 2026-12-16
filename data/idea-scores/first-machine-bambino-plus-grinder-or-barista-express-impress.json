@@ -1,0 +1,28 @@
+{
+  "scores": {
+    "demandEvidence": {
+      "score": 4,
+      "reason": "I counted 2 recent signals on 2 sites. https://coffeetime.freeflarum.com/api/discussions/3614 (2026-01-05, which I opened) is a UK first buyer weighing a Sage Bambino Plus with a DF54 against an Express Impress or Pro, a direct match. YouTube 8PdlSD9zMXM (collected) has a 2025-11-26 comment from a Bambino Plus owner with a separate grinder who is debating an Impress or Express, a partial match and market unknown. Older YouTube comments on the same trigger are weak support: 2023-11-15 (AeroPress user torn between a Bambino Plus with a grinder and the Express), 2024-09-25 (euro prices) and 2024-01-01. Related, not counted: the Mumsnet thread (2025-11-25, a Dedica vs Sage first buy with no integrated-vs-separate question) and coffeetime 3506 (an Express owner)."
+    },
+    "competitorGap": {
+      "score": 3,
+      "reason": "Opened: Seattle Coffee Gear's 'Which Breville Espresso Machine Is Right for You' (2026-06-09) calls the missing grinder a positive for a first machine. Ideal Home (2024-08-27) pairs the Bambino with a K6, Encore ESP, Krups or Vario against the Impress. Neither covers the Barista Pro, DF54-class grinders, built-in grinder failure, or a rule by milk drinks and counter space. The core advice is already there, but it is generic."
+    },
+    "valueAddWithoutExperience": {
+      "score": 4,
+      "reason": "A decision rule built from total price, milk drinks per day, counter space, upgrade path and what happens when the built-in grinder fails can beat the feature-list comparisons without hands-on testing."
+    },
+    "evidenceFeasibility": {
+      "score": 3,
+      "reason": "The main decision rests on how much the built-in grinder limits the shots and constrains later upgrades. I opened Sage's BES876 product page (sageappliances.com/ie), which confirms a conical burr grinder with 25 settings, Thermocoil with PID at 93C and manual steam wands. That covers only the specs half. Research should next open the Bambino Plus product page, a DF54 spec page and owner reports on the built-in grinder's range."
+    },
+    "commercialFit": {
+      "score": 5,
+      "reason": "This is a real first-purchase choice between two setups at similar prices, with an honest 'not yet' path to pre-ground or keeping the current brewer."
+    },
+    "overlap": {
+      "score": 3,
+      "reason": "Adjacent to the published pod-to-espresso-without-grinder-pre-ground, upgrade-from-barista-express-worth-it and built-in-grinder-idle-keep-machine-or-switch guides, the no-grinder-espresso-picker tool, and the archived best-grinder-for-bambino draft. sage-barista-owner-with-separate-grinder-next-machine-or-keep: status not in input. The first-buyer integrated-vs-separate choice isn't covered by any of them."
+    }
+  }
+}

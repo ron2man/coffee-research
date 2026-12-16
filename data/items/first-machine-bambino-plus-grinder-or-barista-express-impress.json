@@ -3,13 +3,14 @@
   "id": "first-machine-bambino-plus-grinder-or-barista-express-impress",
   "type": "new-post",
   "niche": "coffee",
-  "status": "idea",
+  "status": "idea_approved",
   "attempts": 0,
   "revisions": 0,
   "createdAt": "2026-12-16T13:09:30.796Z",
-  "updatedAt": "2026-12-16T13:09:30.796Z",
+  "updatedAt": "2026-12-16T14:06:26.093Z",
   "artifacts": {
-    "idea": "data/ideas/first-machine-bambino-plus-grinder-or-barista-express-impress.json"
+    "idea": "data/ideas/first-machine-bambino-plus-grinder-or-barista-express-impress.json",
+    "idea-judge": "data/idea-scores/first-machine-bambino-plus-grinder-or-barista-express-impress.json"
   },
   "history": [
     {
@@ -18,6 +19,13 @@
       "to": "idea",
       "by": "idea",
       "reason": "generated"
+    },
+    {
+      "at": "2026-12-16T14:06:26.093Z",
+      "from": "idea",
+      "to": "idea_approved",
+      "by": "idea-judge",
+      "reason": "Advance: in-focus first-setup buyer (Bambino Plus plus separate grinder vs Express, Impress or Pro) with a recent UK forum ask plus YouTube comments, and top answers (Seattle Coffee Gear, Ideal Home) only say a separate grinder is better without a rule by drinks, space or budget. Research owns the first-buyer reader only. It must not repeat the published Barista Express upgrade or built-in-grinder-idle guides, and it should note that the strongest recent YouTube signal comes from an existing Bambino Plus owner, not a first buyer."
     }
   ]
 }
