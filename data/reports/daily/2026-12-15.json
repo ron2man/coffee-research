@@ -1,0 +1,246 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-15",
+  "ticks": 24,
+  "agents": {
+    "toolsmith": {
+      "runs": 1,
+      "failed": 0,
+      "minutes": 0.8,
+      "costUsd": 0.38
+    },
+    "writer": {
+      "runs": 1,
+      "failed": 0,
+      "minutes": 3,
+      "costUsd": 1.1
+    },
+    "post-judge": {
+      "runs": 1,
+      "failed": 0,
+      "minutes": 1.3,
+      "costUsd": 0.53
+    },
+    "illustrator": {
+      "runs": 1,
+      "failed": 0,
+      "minutes": 0.3,
+      "costUsd": 0.22
+    },
+    "idea": {
+      "runs": 4,
+      "failed": 0,
+      "minutes": 12.8,
+      "costUsd": 5.37
+    },
+    "idea-judge": {
+      "runs": 1,
+      "failed": 0,
+      "minutes": 1.2,
+      "costUsd": 0.39
+    },
+    "tuner": {
+      "runs": 5,
+      "failed": 0,
+      "minutes": 5.1,
+      "costUsd": 1.71
+    },
+    "critic": {
+      "runs": 5,
+      "failed": 0,
+      "minutes": 5.7,
+      "costUsd": 2.62
+    }
+  },
+  "failures": [],
+  "runnerUnavailable": 0,
+  "transitions": [
+    {
+      "itemId": null,
+      "from": "e3f7a2f817da6dc915594eedd58a41be6a2b4275",
+      "to": "99b0373e89cba400541b51c73d5ea418b838bc43",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": null,
+      "from": "99b0373e89cba400541b51c73d5ea418b838bc43",
+      "to": "d4cfbc92b579610a5426f59070cac1c0ff565583",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": "sage-barista-owner-with-separate-grinder-next-machine-or-keep",
+      "from": "briefed",
+      "to": "drafted",
+      "by": "writer"
+    },
+    {
+      "itemId": null,
+      "from": "d4cfbc92b579610a5426f59070cac1c0ff565583",
+      "to": "5640cd45dfe8f04f67a5d97519e9501d7f6dedd6",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": "sage-barista-owner-with-separate-grinder-next-machine-or-keep",
+      "from": "drafted",
+      "to": "passed",
+      "by": "post-judge"
+    },
+    {
+      "itemId": null,
+      "from": "5640cd45dfe8f04f67a5d97519e9501d7f6dedd6",
+      "to": "cd2f5daaeda8b47b4c14298a94e100387d4901a0",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": null,
+      "from": "cd2f5daaeda8b47b4c14298a94e100387d4901a0",
+      "to": "1d20b143e501bf300b05c5bcdb938f0e6c41048f",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": "bambino-out-of-warranty-fault-repair-or-replace",
+      "from": null,
+      "to": "idea",
+      "by": "idea"
+    },
+    {
+      "itemId": null,
+      "from": "1d20b143e501bf300b05c5bcdb938f0e6c41048f",
+      "to": "3c8a76e161ec6beb4a9d0a665f5ff2a4aa887277",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": "bambino-out-of-warranty-fault-repair-or-replace",
+      "from": "idea",
+      "to": "rejected",
+      "by": "idea-judge"
+    },
+    {
+      "itemId": null,
+      "from": "3c8a76e161ec6beb4a9d0a665f5ff2a4aa887277",
+      "to": "f8f29d876fda401ac232d8128030074545574e8c",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": null,
+      "from": "f8f29d876fda401ac232d8128030074545574e8c",
+      "to": "f69dff6c720165b2b7ed50078c20efffef15b2ab",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": null,
+      "from": "f69dff6c720165b2b7ed50078c20efffef15b2ab",
+      "to": "78253e24ea8b0f51006000b69e8d1f76d64ed17a",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": null,
+      "from": "78253e24ea8b0f51006000b69e8d1f76d64ed17a",
+      "to": "1da7df44a4234f8e5c39b2af34eb2af4a9bf4978",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": null,
+      "from": "1da7df44a4234f8e5c39b2af34eb2af4a9bf4978",
+      "to": "f5c74ba2403db23cf1686e9530d7798262b4b1f4",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": null,
+      "from": "f5c74ba2403db23cf1686e9530d7798262b4b1f4",
+      "to": "536427781bd63284470444f95285ba23eae9e157",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": null,
+      "from": "536427781bd63284470444f95285ba23eae9e157",
+      "to": "f95e9aab5a85af4f01f5c020edfcb7e3b30c35bc",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": null,
+      "from": "f95e9aab5a85af4f01f5c020edfcb7e3b30c35bc",
+      "to": "f59d0686d7ae16bf5a2818abe6314c0e69784711",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": null,
+      "from": "f59d0686d7ae16bf5a2818abe6314c0e69784711",
+      "to": "cf3fc12f5f3cf9eb5c6ddf8c6d605f7a8f15a185",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": null,
+      "from": "cf3fc12f5f3cf9eb5c6ddf8c6d605f7a8f15a185",
+      "to": "32d15375e025890b923805baa2308695220f9855",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": null,
+      "from": "32d15375e025890b923805baa2308695220f9855",
+      "to": "a33b7a0873030642e8b62b3fa72686d090d66a77",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": null,
+      "from": "a33b7a0873030642e8b62b3fa72686d090d66a77",
+      "to": "33936ded6db1326e45e0429f628a4a31463b9582",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": null,
+      "from": "33936ded6db1326e45e0429f628a4a31463b9582",
+      "to": "c0ac053713cd86ddb985c940f72d86202f95e030",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": null,
+      "from": "c0ac053713cd86ddb985c940f72d86202f95e030",
+      "to": "f14289cf42912c01aaad5b59b563ebc0c6963636",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": null,
+      "from": "f14289cf42912c01aaad5b59b563ebc0c6963636",
+      "to": "39b66efa9500d280afc8057335e3f084091af329",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": "grinder-shot-times-swing-check-before-upgrading",
+      "from": null,
+      "to": "published",
+      "by": "publish-sync"
+    },
+    {
+      "itemId": null,
+      "from": "39b66efa9500d280afc8057335e3f084091af329",
+      "to": "4d4d94e9d55c3a42b419c7f01766a4cbe9d7b45c",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": null,
+      "from": "4d4d94e9d55c3a42b419c7f01766a4cbe9d7b45c",
+      "to": "1aa4ebc67fbf04a41b1e17c0e3c9f0f8a6fa1a86",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": null,
+      "from": "1aa4ebc67fbf04a41b1e17c0e3c9f0f8a6fa1a86",
+      "to": "eb38e35d94400b750505eeb69e0268fb7206e32f",
+      "by": "catalog-sync"
+    }
+  ],
+  "focus": [
+    {
+      "status": "completed",
+      "trigger": "idea queue empty",
+      "added": [
+        "breville-oracle-touch"
+      ],
+      "removed": [
+        "breville-oracle"
+      ],
+      "error": null
+    }
+  ]
+}
