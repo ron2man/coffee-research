@@ -1,46 +1,45 @@
 {
   "scores": {
     "readerValueVsCompetitors": {
-      "score": 4,
-      "reason": "It settles the decision better than every opened page: a default ('I'd buy the {{product:bambino-plus}} and a separate grinder'), the one exception ('you want the machine to dose and tamp for you'), the milk test, a Pro branch, a grinder-failure fallback and 'The smallest way to start'. It is capped at 4 because the counter-width step gives '19.4 cm' with no inches for US readers, which is blocking."
+      "score": 5,
+      "reason": "All three opened pages compare features. Abt never mentions the Pro, the Impress tamp or grinder failure. Ideal Home covers the 10 kg tamp and counter space but skips the Pro, milk as the deciding factor and what happens if the grinder fails. Seattle Coffee Gear doesn't compare the setups head to head. The draft gives a clear rule: \"If you drink lattes most days and would rather not learn the wand, choose the Bambino Plus\". It also gives the one case for the Impress, a fallback for a stopped grinder, and a cheapest way to start."
     },
     "distinctivenessVoice": {
       "score": 5,
-      "reason": "One clear opinion in a human voice: 'I agree. With two boxes you can replace either half on its own, and that's my judgement rather than anything a manufacturer says.' Sections differ in shape, and the post doesn't repeat its recommendation after every section."
+      "reason": "It takes a clear first-person position: \"I'd buy the {{product:bambino-plus}} and a separate grinder\". It even pushes back on its own alternative: \"I'd still rather have a separate grinder, so pick the Pro only if a single box really matters to you.\" The sections vary in shape, so it doesn't read like a template."
     },
     "honestyAboutLimits": {
       "score": 5,
-      "reason": "It states each unknown once and plainly: 'One thing I couldn't find out: whether the assisted tamp and dose gauge work with coffee from a separate grinder', 'I found no data on how often built-in grinders fail, so I won't claim they fail more', and the reviewer's 30 seconds is labelled 'the reviewer's estimate, not a timed test'. The sources section says 'We did not test'."
+      "reason": "It states each unknown once, plainly. On the Impress tamp with an outside grinder: \"One thing I couldn't find out\". On failure rates: \"I found no data on how often built-in grinders fail, so I won't claim they fail more\". It calls the reviewer's heat-up figure \"the reviewer's estimate, not a timed test\", gives no Impress width because the sources disagree, and says \"I did not test these machines or the grinder.\""
     },
     "evidenceIntegrity": {
       "score": 5,
-      "reason": "Each statement maps to a claim. Scoped claims are worded as scoped ('the manufacturer's product page for one market gives it a ThermoJet heater with a 3-second heat-up'), the disputed Impress dimensions are withheld, and the DF54 cradle point is flagged as 'one person's report, not a spec'. I found no source applied to the wrong problem."
+      "reason": "Every factual statement maps to a supported claim. Claims tied to one market are labelled as such (\"the manufacturer's product page for one market\" for the Pro's 3-second heat-up). Judgement is marked as judgement (\"that's my judgement rather than anything a manufacturer says\"). The single DF54 owner comment is framed as \"one person's report, not a spec\"."
     },
     "topicFit": {
       "score": 5,
-      "reason": "It delivers the brief's thesis ('Bambino Plus with a separate grinder beats a built-in-grinder machine, unless you specifically want the Impress to dose and tamp') for a first-time buyer, and it includes the not-yet path, the Pro's 'When I'd choose differently' case and a keep-yours path for existing owners."
+      "reason": "It answers the brief's thesis directly: the Bambino Plus and a separate grinder by default, and the Impress only for dose-and-tamp help. It covers every mustInclude: the home check, milk, the Impress case and its catch, the grinder fallback, not-yet and keep-yours paths, and the Pro in \"When I'd choose differently\". It leaves out prices, warranty terms and any Impress width figure."
     }
   },
   "wouldForward": true,
   "competitorComparison": [
     {
       "url": "https://www.abt.com/blog/breville-bambino-plus-vs-barista-express",
-      "weGiveThatTheyDont": "Abt compares only the Bambino Plus with the classic Express and names no grinder. We cover the Impress and the Pro, name a DF54-class grinder, make milk drinks the deciding question, give a fallback if the built-in grinder stops, and offer a not-yet path."
+      "weGiveThatTheyDont": "A decision rule based on how many milk drinks you make, the Barista Pro as an option, the Impress's assisted tamp and its catch (wide grind steps), a fallback if the built-in grinder stops, and a not-yet or pre-ground path. Abt names no separate grinder and says only 'the best machine is the one that makes your favourite drinks'."
     },
     {
       "url": "https://idealhome.co.uk/kitchen/sage-bambino-vs-sage-barista-express-impress-coffee-machines",
-      "weGiveThatTheyDont": "Ideal Home never commits to a single pick and leaves out the Barista Pro, the Bambino Plus's auto milk as a deciding factor, and what happens if a built-in grinder fails. We add those and flag that the Impress's tamp help may not carry over to a separate grinder."
+      "weGiveThatTheyDont": "The Bambino Plus's auto milk as the deciding question, the Barista Pro, a fallback if the built-in grinder fails, and the unknown over whether the Impress tamp works with an outside grinder. We also give a buy-the-machine-first path on pre-ground in the dual-wall baskets, where Ideal Home only warns against supermarket pre-ground."
     },
     {
-      "url": "https://www.gearpatrol.com/?p=57417",
-      "weGiveThatTheyDont": "Gear Patrol is a lineup round-up that favours the Express. It never pairs a Bambino with a separate grinder, doesn't mention the Impress and has no grinder-failure or not-yet path. We give a decision rule for the two-box setup against the all-in-ones."
+      "url": "https://seattlecoffeegear.com/blogs/scg-blog/which-breville-espresso-machine-is-right-for-you-updated",
+      "weGiveThatTheyDont": "A direct comparison of the two-box setup with the Impress and the Pro for a first-time buyer, a counter-space check, a fallback if the grinder fails, a not-yet path, and a named single-dose grinder. Seattle Coffee Gear sets the Bambino Plus and the Express side by side as separate starting points and never says how to choose between them."
     }
   ],
-  "blockingActions": [
-    "Add US units to the counter-width step: change '19.4 cm wide' to '19.4 cm (about 7.6 in) wide'. US readers act on this measurement, and the niche units rule requires both systems."
-  ],
+  "blockingActions": [],
   "optionalImprovements": [
-    "Retitle so it reads as a setup decision rather than a first drink. 'Your first espresso: {{product:bambino-plus}} and grinder, or all-in-one?' could become 'First espresso setup: {{product:bambino-plus}} and grinder, or all-in-one?' Check the 70-character limit with the longest market name filled in.",
-    "In 'The smallest way to start', add one line saying when to stop waiting and buy the grinder (for example, once shots taste flat on fresh pre-ground), so the reader knows when the second purchase is due."
+    "Trim the upper-burr procedure in \"The honest case for the Impress\" (\"empty the hopper, run the grinder empty, take out the burr, move it one number, refit it and check the extraction\") to one clause. A first-time buyer only needs to know the range can be extended.",
+    "In the keep-yours line \"An Impress would add assisted dosing and tamping\", add that this help applies only when grinding with the Impress's own grinder. That ties it to the earlier unknown and stops a two-box owner from expecting to keep their grinder and gain the tamp.",
+    "When research supplies a supported Impress width, swap \"For the Impress I won't give you a number\" for a both-units figure, so the counter check becomes a direct comparison."
   ]
 }
