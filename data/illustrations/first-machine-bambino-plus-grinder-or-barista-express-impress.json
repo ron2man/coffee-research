@@ -1,0 +1,8 @@
+{
+  "drawing": {
+    "id": "two-boxes-or-one",
+    "alt": "Line drawing of a small espresso machine beside a separate grinder, next to a wider all-in-one machine with a hopper on top. A measuring line under the two-box pair is in red.",
+    "caption": "Two boxes or one: measure the counter width you can give up before you choose.",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 180\" width=\"240\" height=\"180\" fill=\"none\" stroke=\"#111\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n<path d=\"M10 152h220\"/>\n<rect x=\"14\" y=\"66\" width=\"52\" height=\"84\" rx=\"6\"/>\n<path d=\"M26 92h28\"/>\n<path d=\"M32 120h16v10a6 6 0 0 1-6 6h-4a6 6 0 0 1-6-6z\"/>\n<rect x=\"76\" y=\"96\" width=\"30\" height=\"54\" rx=\"4\"/>\n<path d=\"M74 62h34l-7 34h-20z\"/>\n<path d=\"M91 116v8\"/>\n<rect x=\"128\" y=\"74\" width=\"98\" height=\"76\" rx=\"6\"/>\n<path d=\"M134 38h34l-6 36h-22z\"/>\n<circle cx=\"151\" cy=\"106\" r=\"9\"/>\n<path d=\"M184 98h30\"/>\n<path d=\"M191 120h16v10a6 6 0 0 1-6 6h-4a6 6 0 0 1-6-6z\"/>\n<path d=\"M14 166h92M14 160v12M106 160v12\" stroke=\"#d92b22\"/>\n</svg>"
+  }
+}
