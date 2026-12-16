@@ -3,14 +3,15 @@
   "id": "lelit-elizabeth-new-owner-bitter-shots-temperature-or-dial-in",
   "type": "new-post",
   "niche": "coffee",
-  "status": "idea_approved",
+  "status": "researched",
   "attempts": 0,
   "revisions": 0,
   "createdAt": "2026-12-16T03:09:01.547Z",
-  "updatedAt": "2026-12-16T04:06:48.083Z",
+  "updatedAt": "2026-12-16T05:10:22.394Z",
   "artifacts": {
     "idea": "data/ideas/lelit-elizabeth-new-owner-bitter-shots-temperature-or-dial-in.json",
-    "idea-judge": "data/idea-scores/lelit-elizabeth-new-owner-bitter-shots-temperature-or-dial-in.json"
+    "idea-judge": "data/idea-scores/lelit-elizabeth-new-owner-bitter-shots-temperature-or-dial-in.json",
+    "research": "data/research/lelit-elizabeth-new-owner-bitter-shots-temperature-or-dial-in.json"
   },
   "history": [
     {
@@ -26,6 +27,13 @@
       "to": "idea_approved",
       "by": "idea-judge",
       "reason": "Clears the bar at 22/30, though only just: the demand is two recent owner questions on one small forum, and the guide fits the move-up-to-prosumer journey without a buying decision. Research should not repeat the card's claim that a reply in thread 3760 pointed to the grind (that page didn't load), and should open the manualslib.mx copy of the PL92T user manual (factory settings, offset) before writing the offset and OPV checks."
+    },
+    {
+      "at": "2026-12-16T05:10:22.394Z",
+      "from": "idea_approved",
+      "to": "researched",
+      "by": "research",
+      "reason": "The decision can be answered from supported claims. Lelit's own manual lists the causes of a fast shot as a grind that's too coarse, too little coffee, too light a tamp, and old or unsuitable coffee (p. 26). It gives 25 s for a 30 ml shot and a green-zone gauge as the target. A failed coffee-boiler probe shows alarm 01 or 02 and stops the machine (p. 27). In both owner threads, the replies pointed to the grind and the beans, not to the machine. Neither owner reported a fault. The warranty routes are clear for GB (claims go to Lelit, not the retailer, and statutory rights against the seller are kept) and for US. Two things stay open, and the writer must not state figures for them: the current firmware's offset (EC) default, and the correct gauge reading during a backflush. The only manual I could open is an older edition with no offset menu, and the manual-hosting sites that might carry the current one returned 403 or blocked the fetch. I dropped both variant SKUs: Lelit's GB page doesn't print PESEL01 as text, and I didn't re-check the US page this run. This is not a needs_human case. A thermometer check of brew temperature would help, but the guide can route readers to the alarm and warranty path without one."
     }
   ]
 }
