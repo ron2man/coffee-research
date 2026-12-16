@@ -3,11 +3,11 @@
   "id": "sage-barista-owner-with-separate-grinder-next-machine-or-keep",
   "type": "new-post",
   "niche": "coffee",
-  "status": "passed",
+  "status": "published",
   "attempts": 0,
   "revisions": 0,
   "createdAt": "2026-12-14T20:10:09.112Z",
-  "updatedAt": "2026-12-15T03:05:46.643Z",
+  "updatedAt": "2026-12-16T04:05:29.577Z",
   "artifacts": {
     "idea": "data/ideas/sage-barista-owner-with-separate-grinder-next-machine-or-keep.json",
     "idea-judge": "data/idea-scores/sage-barista-owner-with-separate-grinder-next-machine-or-keep.json",
@@ -60,6 +60,13 @@
       "to": "passed",
       "by": "post-judge",
       "reason": "Query: sell barista pro after buying separate grinder; pages opened: 3 (https://completehomebarista.com/progression/upgrade-from-breville-barista-express/, https://dipacci.com.au/blogs/news/what-is-the-difference-between-lelit-and-breville-barista-pro, https://coffeeblog.co.uk/sage-barista-pro-worth-it/); links: 2 inline, 2 guide (budget 2). The primary query returned only home-barista.com pages (marketplace listings and threads). That site 403s per niche guidance and is off-topic anyway, so I ran a second search, \"Barista Pro with separate grinder upgrade machine Bambino Plus or Lelit Victoria reddit\". From it, baristalife.co (Bambino Plus vs Barista Pro) returned 404 and was dropped. The draft answers the brief's thesis and opens with the call: \"keep it as your brewer… There's one problem I'd sell it to fix\". It sorts each kind of wait to one answer, and every branch rests on supported claims. It also gives the boiler warm-up trade-off with its source and the merchant's conflict of interest. None of the three competitor pages does this. Di Pacci even says 3–5 min for the Victoria with no source. Both linked guides are published, both tools exist, the ending stands alone (\"The smallest sensible spend is nothing\"), and the prose has no market-specific brands. The offers (Bambino Plus, Move, Elizabeth) match the branches that recommend them. No blocking issues are left. The optional items below are polish."
+    },
+    {
+      "at": "2026-12-16T04:05:29.577Z",
+      "from": "passed",
+      "to": "published",
+      "by": "scheduler",
+      "reason": "content/published/built-in-grinder-idle-keep-machine-or-switch.md is on main"
     }
   ]
 }

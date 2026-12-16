@@ -3,13 +3,14 @@
   "id": "lelit-elizabeth-new-owner-bitter-shots-temperature-or-dial-in",
   "type": "new-post",
   "niche": "coffee",
-  "status": "idea",
+  "status": "idea_approved",
   "attempts": 0,
   "revisions": 0,
   "createdAt": "2026-12-16T03:09:01.547Z",
-  "updatedAt": "2026-12-16T03:09:01.547Z",
+  "updatedAt": "2026-12-16T04:06:48.083Z",
   "artifacts": {
-    "idea": "data/ideas/lelit-elizabeth-new-owner-bitter-shots-temperature-or-dial-in.json"
+    "idea": "data/ideas/lelit-elizabeth-new-owner-bitter-shots-temperature-or-dial-in.json",
+    "idea-judge": "data/idea-scores/lelit-elizabeth-new-owner-bitter-shots-temperature-or-dial-in.json"
   },
   "history": [
     {
@@ -18,6 +19,13 @@
       "to": "idea",
       "by": "idea",
       "reason": "generated"
+    },
+    {
+      "at": "2026-12-16T04:06:48.083Z",
+      "from": "idea",
+      "to": "idea_approved",
+      "by": "idea-judge",
+      "reason": "Clears the bar at 22/30, though only just: the demand is two recent owner questions on one small forum, and the guide fits the move-up-to-prosumer journey without a buying decision. Research should not repeat the card's claim that a reply in thread 3760 pointed to the grind (that page didn't load), and should open the manualslib.mx copy of the PL92T user manual (factory settings, offset) before writing the offset and OPV checks."
     }
   ]
 }

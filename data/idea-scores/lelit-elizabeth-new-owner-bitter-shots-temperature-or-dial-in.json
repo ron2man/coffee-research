@@ -1,0 +1,28 @@
+{
+  "scores": {
+    "demandEvidence": {
+      "score": 3,
+      "reason": "I counted 2 verified signals, both recent and both on one site (Coffee Time). https://coffeetime.freeflarum.com/api/discussions/3757 (2026-05-17): a new Elizabeth owner coming from a Bambino Plus gets bitter, burnt shots at 93C (18g in, 36g out, 14s, dry puck, DF54) after the advanced settings and a 20-minute warm-up, and asks if the machine runs hot. That matches the trigger. The thread has no replies, and the reply the card cites is in 3760, which failed to load, so that claim is unverified. https://coffeetime.freeflarum.com/api/discussions/3489 (2025-09-15): a new PL92T owner had good shots for 3 days, then bitter shots at 85-93C and 20-30s with no channelling, and asks if a sensor is faulty. That also matches the trigger. The same poster's 11 bar backflush question is related, not counted. Discussion 1771 (2023, temperature spike) is related, not counted. The fetched posts showed no UK markers, so market unknown (the card says the forum is UK)."
+    },
+    "competitorGap": {
+      "score": 4,
+      "reason": "My search 'Lelit Elizabeth bitter espresso new owner temperature too hot' returned only generic pages, for example Clive Coffee's 'Stop Your Espresso Machine Overheating and Burnt Shots' and 'Why Does My Espresso Taste Bitter' (from the search snippet), plus the unanswered Coffee Time threads. None of them gives an Elizabeth-specific order of checks or a point to go to warranty."
+    },
+    "valueAddWithoutExperience": {
+      "score": 4,
+      "reason": "A diagnosis order can be built from the manual and owner reports without testing: a fast bitter shot means grind or dose first, bitterness after good days means beans or workflow, then the offset, OPV and temperature checks, then warranty."
+    },
+    "evidenceFeasibility": {
+      "score": 3,
+      "reason": "The main decision rests on separating a dial-in problem from a temperature or sensor fault. The manualslib.mx troubleshooting page I opened (manual 508585, page 26) covers only the easy half: fast flow without crema means grind too coarse or not enough coffee. It has no entry for coffee too hot or bitter and doesn't mention the offset or the OPV. I couldn't read the other sources I tried: lelit.com's EN-Elizabeth.pdf (compressed PDF), manualmachine.com (403), manualshive.com (bot block), and Clive Coffee's manual page (no offset or OPV content). Research should open the manualslib.mx copy of the PL92T user manual (manualslib.com 3316004) for the factory settings and offset."
+    },
+    "commercialFit": {
+      "score": 3,
+      "reason": "The honest outcome is to keep the machine and dial it in, or claim under warranty. There's no product to buy, but the keep-or-return decision is real, and readers moving up to prosumer machines are now in focus."
+    },
+    "overlap": {
+      "score": 5,
+      "reason": "The input has no Lelit or Elizabeth post or item. The closest existing guides are Breville-specific dial-in guides (published, for example barista-express-pro-sour-bitter-what-to-change-first), and they cover a different machine and reader."
+    }
+  }
+}
