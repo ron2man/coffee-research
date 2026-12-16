@@ -11,7 +11,14 @@
 
 - Use tokens for every product, including ones mentioned in passing or as a comparison, such as the Barista Express Impress or the Smart Grinder Pro: `{{product:<product-id>}}`. If a product you want to mention has no card yet, describe it generically ("the manufacturer's standalone grinder") or leave it out, and note the missing card in `reason`.
 - After the first mention, write `{{short:<product-id>}}` ("Bambino Plus", "Oracle Jet", the same in every market) or "it", not the full Breville/Sage name again. Keep the full `{{product:…}}` in the title, the description and the first sentence that names it.
+- Bare nicknames are product mentions too. "The Pro", "the Jet", "the Express", "the Victoria", "a Mignon", "the Philos" or "Niche" must be written `{{short:<product-id>}}` (after a first `{{product:<product-id>}}`).
+- A card with only one market's variant (for example `delonghi-dedica`, GB only) is still named with its token. Scope the sentence to the edition ("the manufacturer's support page for one edition of {{product:delonghi-dedica}}…"), never "a popular slim entry machine".
 - Sibling models need their own card token. Never write "{{product:barista-express}} Impress". Without an Impress card, say "the manufacturer's assisted-tamp model" or leave it out, and state none of its features without a claim.
+
+## Machine-class statements
+
+- Boiler-type generalisations need a claim like any other fact. "Only a dual boiler brews and steams at the same time" is wrong: heat-exchanger machines do too. Name the machines your claims cover instead.
+- Heat-up and recovery times come from single reviews or measurements of one machine, and manufacturers often dispute them. Give each figure for its own machine, with the other side's number when there is one, never as a rule for every dual boiler or every thermocoil machine.
 
 ## What the steps need
 

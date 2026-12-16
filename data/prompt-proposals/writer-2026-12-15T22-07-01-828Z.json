@@ -1,7 +1,7 @@
 {
   "id": "writer-2026-12-15T22-07-01-828Z",
   "agent": "writer",
-  "status": "open",
+  "status": "applied",
   "at": "2026-12-15T22:07:01.828Z",
   "summary": "Tighten the writer's evidence rules: class-wide and multi-product sentences need a claim for every product covered (scope out `unknown` ones), measured figures stay with the unit that was measured and keep any dispute, 'opened' means read in full, and the first offer must match the verdict. Also: name products only with tokens (even when only one market's variant exists), scope variant-only claims, and count the raw description. Niche guidance gets the coffee examples (bare nicknames, the Dedica, heat-exchanger vs dual-boiler).",
   "changes": [
@@ -25,5 +25,7 @@
     "2026-12-15T18-07-09-803Z-critic"
   ],
   "notAddressed": [],
-  "niche": "coffee"
+  "niche": "coffee",
+  "appliedAt": "2026-12-16T07:33:23.424Z",
+  "appliedBy": "root"
 }

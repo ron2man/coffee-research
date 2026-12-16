@@ -85,7 +85,7 @@
       "suggestion": "Write \"one forum reply suggested…\" or \"the four owners I read described it by when it happens\", the count the evidence actually gives."
     }
   ],
-  "addressedBy": null,
+  "addressedBy": "writer-2026-12-15T22-07-01-828Z",
   "summary": "A good batch. The grinder-swing post is the strongest: it diagnoses before it sells, offers only the scale the first step needs, reports each owner's outcome in full and labels its own rules as judgement. The Philos thread, the Coffee Blog Victoria review and Kaffeemacher's Move article all say what the posts quote. The weak post is the built-in-grinder one. Its opening states a machine-class fact with no claim behind it, it treats the Barista Pro's brew-and-steam ability as settled when the card says it is unknown, it repeats the open 'Our pick vs keep it' problem, and it counts grepped cards as opened. The most important fix is the same as last time: work out `offerIds` and the strength of each sentence from the post's own verdict and from the claims, not from the brief.",
   "keep": [
     "Diagnosis comes before purchase, with real self-tests on the reader's own gear: the week of pre-ground, \"find your actual wait\", weighing dose and yield, the split-batch test, and checking calibration by grinder type.",
