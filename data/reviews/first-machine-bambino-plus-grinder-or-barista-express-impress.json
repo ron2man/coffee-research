@@ -1,0 +1,46 @@
+{
+  "scores": {
+    "readerValueVsCompetitors": {
+      "score": 4,
+      "reason": "It settles the decision better than every opened page: a default ('I'd buy the {{product:bambino-plus}} and a separate grinder'), the one exception ('you want the machine to dose and tamp for you'), the milk test, a Pro branch, a grinder-failure fallback and 'The smallest way to start'. It is capped at 4 because the counter-width step gives '19.4 cm' with no inches for US readers, which is blocking."
+    },
+    "distinctivenessVoice": {
+      "score": 5,
+      "reason": "One clear opinion in a human voice: 'I agree. With two boxes you can replace either half on its own, and that's my judgement rather than anything a manufacturer says.' Sections differ in shape, and the post doesn't repeat its recommendation after every section."
+    },
+    "honestyAboutLimits": {
+      "score": 5,
+      "reason": "It states each unknown once and plainly: 'One thing I couldn't find out: whether the assisted tamp and dose gauge work with coffee from a separate grinder', 'I found no data on how often built-in grinders fail, so I won't claim they fail more', and the reviewer's 30 seconds is labelled 'the reviewer's estimate, not a timed test'. The sources section says 'We did not test'."
+    },
+    "evidenceIntegrity": {
+      "score": 5,
+      "reason": "Each statement maps to a claim. Scoped claims are worded as scoped ('the manufacturer's product page for one market gives it a ThermoJet heater with a 3-second heat-up'), the disputed Impress dimensions are withheld, and the DF54 cradle point is flagged as 'one person's report, not a spec'. I found no source applied to the wrong problem."
+    },
+    "topicFit": {
+      "score": 5,
+      "reason": "It delivers the brief's thesis ('Bambino Plus with a separate grinder beats a built-in-grinder machine, unless you specifically want the Impress to dose and tamp') for a first-time buyer, and it includes the not-yet path, the Pro's 'When I'd choose differently' case and a keep-yours path for existing owners."
+    }
+  },
+  "wouldForward": true,
+  "competitorComparison": [
+    {
+      "url": "https://www.abt.com/blog/breville-bambino-plus-vs-barista-express",
+      "weGiveThatTheyDont": "Abt compares only the Bambino Plus with the classic Express and names no grinder. We cover the Impress and the Pro, name a DF54-class grinder, make milk drinks the deciding question, give a fallback if the built-in grinder stops, and offer a not-yet path."
+    },
+    {
+      "url": "https://idealhome.co.uk/kitchen/sage-bambino-vs-sage-barista-express-impress-coffee-machines",
+      "weGiveThatTheyDont": "Ideal Home never commits to a single pick and leaves out the Barista Pro, the Bambino Plus's auto milk as a deciding factor, and what happens if a built-in grinder fails. We add those and flag that the Impress's tamp help may not carry over to a separate grinder."
+    },
+    {
+      "url": "https://www.gearpatrol.com/?p=57417",
+      "weGiveThatTheyDont": "Gear Patrol is a lineup round-up that favours the Express. It never pairs a Bambino with a separate grinder, doesn't mention the Impress and has no grinder-failure or not-yet path. We give a decision rule for the two-box setup against the all-in-ones."
+    }
+  ],
+  "blockingActions": [
+    "Add US units to the counter-width step: change '19.4 cm wide' to '19.4 cm (about 7.6 in) wide'. US readers act on this measurement, and the niche units rule requires both systems."
+  ],
+  "optionalImprovements": [
+    "Retitle so it reads as a setup decision rather than a first drink. 'Your first espresso: {{product:bambino-plus}} and grinder, or all-in-one?' could become 'First espresso setup: {{product:bambino-plus}} and grinder, or all-in-one?' Check the 70-character limit with the longest market name filled in.",
+    "In 'The smallest way to start', add one line saying when to stop waiting and buy the grinder (for example, once shots taste flat on fresh pre-ground), so the reader knows when the second purchase is due."
+  ]
+}
