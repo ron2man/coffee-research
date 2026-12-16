@@ -1,0 +1,177 @@
+{
+  "tools": [
+    {
+      "id": "first-espresso-setup-picker",
+      "title": "Bambino Plus and a grinder, or an all-in-one?",
+      "questions": [
+        {
+          "key": "stage",
+          "text": "Where are you right now?",
+          "options": [
+            [
+              "pods",
+              "On pods, and not sure I'll keep making espresso"
+            ],
+            [
+              "ready",
+              "Ready to buy my first espresso setup"
+            ],
+            [
+              "own",
+              "I already have a Bambino Plus and a separate grinder"
+            ]
+          ]
+        },
+        {
+          "key": "milk",
+          "text": "What do you mostly drink?",
+          "options": [
+            [
+              "auto",
+              "Milk drinks, and I'd rather not learn to steam"
+            ],
+            [
+              "manual",
+              "Milk drinks, and I'm happy to learn the steam wand"
+            ],
+            [
+              "straight",
+              "Mostly espresso or long blacks, little milk"
+            ]
+          ]
+        },
+        {
+          "key": "counter",
+          "text": "How much counter width can you give up?",
+          "options": [
+            [
+              "narrow",
+              "Only a narrow space, about 20 cm"
+            ],
+            [
+              "roomy",
+              "Room for a wider machine or two boxes side by side"
+            ],
+            [
+              "unsure",
+              "I haven't measured yet"
+            ]
+          ]
+        },
+        {
+          "key": "tamp",
+          "text": "Do you want the machine to dose and tamp for you?",
+          "options": [
+            [
+              "yes",
+              "Yes, I'd like help getting the puck right"
+            ],
+            [
+              "no",
+              "No, I'm fine doing it myself"
+            ]
+          ]
+        },
+        {
+          "key": "box",
+          "text": "Would you rather have one box on the counter than two?",
+          "options": [
+            [
+              "one",
+              "Yes, one box"
+            ],
+            [
+              "either",
+              "Two boxes are fine"
+            ]
+          ]
+        }
+      ],
+      "results": {
+        "not-yet": {
+          "title": "Not yet: try pre-ground for a week first",
+          "text": "If you're still on pods and not sure you'll keep making espresso, spend a week on pre-ground coffee before buying either setup. Our guide on trying pre-ground before buying a grinder shows how. If you still want espresso after that week, run this picker again."
+        },
+        "keep-yours": {
+          "title": "Keep your Bambino Plus and grinder",
+          "text": "Our judgement: an Express Impress would add only assisted dosing and tamping over what you already have, and you'd swap automatic milk texturing for a manual wand. Keep your setup and spend on fresh beans instead."
+        },
+        "bp-milk": {
+          "title": "Bambino Plus and a grinder: it steams the milk for you",
+          "text": "{{product:bambino-plus}} has automatic hands-free milk texturing with 3 temperatures and 3 textures, and the manufacturer says it is ready in 3 seconds. The Impress and the Pro have manual steam wands only. Pair it with a separate grinder such as {{product:turin-df54}}, and leave counter room for the second box.",
+          "productId": "bambino-plus"
+        },
+        "measure": {
+          "title": "Measure your counter before you choose",
+          "text": "One manufacturer listing gives the Bambino Plus as 19.4 cm wide, and a separate grinder needs its own space beside it. The Impress is wider, though its published dimensions disagree, so we give no single figure. Measure the width you can give up, then run this picker again."
+        },
+        "bp-narrow": {
+          "title": "Bambino Plus: the narrowest way in",
+          "text": "One manufacturer listing gives {{product:bambino-plus}} as 19.4 cm wide, and the Impress is wider on every published reading. Add a single-dose grinder such as {{product:turin-df54}} beside it, but measure for that second box first: we haven't checked the grinder's size.",
+          "productId": "bambino-plus"
+        },
+        "impress": {
+          "title": "Express Impress: the one case for a built-in grinder",
+          "text": "You want help with the puck, and {{product:breville-barista-express-impress}} gives it: it tamps at a fixed 10 kg with a 7-degree twist and sets the next dose from the last gauge reading. The catch: a reviewer finds its grind steps wide next to dedicated grinders, though moving the upper burr extends the range. Steaming is manual.",
+          "productId": "breville-barista-express-impress"
+        },
+        "pro": {
+          "title": "Barista Pro: one box, fast heat-up, steam by hand",
+          "text": "If you want one box and are happy steaming by hand, {{product:barista-pro}} heats up in 3 seconds and has a 30-setting grinder with Baratza burrs, per the manufacturer. It has no assisted tamp. Our judgement: a separate grinder is easier to upgrade later, so choose the Pro only if one box really matters.",
+          "productId": "barista-pro"
+        },
+        "bp-grinder": {
+          "title": "Bambino Plus and a separate grinder",
+          "text": "Start with {{product:bambino-plus}} and a separate grinder such as {{product:turin-df54}}, a single-dose grinder with 54 mm flat burrs and stepless adjustment. You can upgrade or replace either half on its own later, and the machine steams milk automatically if you ever want a latte.",
+          "productId": "bambino-plus"
+        }
+      },
+      "rules": [
+        {
+          "when": {
+            "stage": "pods"
+          },
+          "result": "not-yet"
+        },
+        {
+          "when": {
+            "stage": "own"
+          },
+          "result": "keep-yours"
+        },
+        {
+          "when": {
+            "milk": "auto"
+          },
+          "result": "bp-milk"
+        },
+        {
+          "when": {
+            "counter": "unsure"
+          },
+          "result": "measure"
+        },
+        {
+          "when": {
+            "counter": "narrow"
+          },
+          "result": "bp-narrow"
+        },
+        {
+          "when": {
+            "tamp": "yes"
+          },
+          "result": "impress"
+        },
+        {
+          "when": {
+            "box": "one"
+          },
+          "result": "pro"
+        }
+      ],
+      "default": "bp-grinder"
+    }
+  ],
+  "skipped": []
+}

@@ -7,12 +7,13 @@
   "attempts": 0,
   "revisions": 0,
   "createdAt": "2026-12-16T13:09:30.796Z",
-  "updatedAt": "2026-12-16T16:07:48.873Z",
+  "updatedAt": "2026-12-16T17:06:15.724Z",
   "artifacts": {
     "idea": "data/ideas/first-machine-bambino-plus-grinder-or-barista-express-impress.json",
     "idea-judge": "data/idea-scores/first-machine-bambino-plus-grinder-or-barista-express-impress.json",
     "research": "data/research/first-machine-bambino-plus-grinder-or-barista-express-impress.json",
-    "angle": "data/briefs/first-machine-bambino-plus-grinder-or-barista-express-impress.json"
+    "angle": "data/briefs/first-machine-bambino-plus-grinder-or-barista-express-impress.json",
+    "toolsmith": "data/tools/first-machine-bambino-plus-grinder-or-barista-express-impress.json"
   },
   "history": [
     {
