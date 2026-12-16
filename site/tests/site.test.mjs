@@ -224,6 +224,19 @@ test('asset URLs carry a content hash, and assets have one year-long Cache-Contr
   assert.match(headers, /\/assets\/\*\n  Cache-Control: public, max-age=31536000, immutable/);
 });
 
+test('favicons: stable root URLs in every page head, 48px multiples, files built', () => {
+  const { read, has } = build('production');
+  for (const page of ['index.html', 'en-us/index.html', `en-gb/guides/${readdirSync(join(repoRoot, 'content/published')).find((f) => f.endsWith('.md')).slice(0, -3)}/index.html`]) {
+    const html = read(page);
+    assert.match(html, /<link rel="icon" href="\/favicon\.ico" sizes="48x48">/, `${page}: favicon.ico`);
+    assert.match(html, /<link rel="icon" href="\/favicon-96x96\.png" type="image\/png" sizes="96x96">/, `${page}: 96px PNG`);
+  }
+  assert.ok(has('favicon.ico') && has('favicon-96x96.png'), 'favicon files are built');
+  const png = readFileSync(join(repoRoot, 'site/public/favicon-96x96.png'));
+  assert.equal(png.readUInt32BE(16), 96, 'PNG width');
+  assert.equal(png.readUInt32BE(20), 96, 'PNG height');
+});
+
 test('page polish: prices line only with a pick, no category tag on its own page, one category means no tiles', () => {
   const prod = build('production');
   const guide = readdirSync(join(repoRoot, 'content/published')).find((f) => f.endsWith('.md')).slice(0, -3);

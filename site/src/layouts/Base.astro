@@ -78,6 +78,8 @@ const siteLd = !market || isHome ? t.siteStructuredData({ site: siteInfo, siteUr
 <meta name="theme-color" content="#ffffff">
 <link rel="preload" href="/assets/fonts/schibsted-grotesk.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href={t.assetUrl('/assets/site.css')}>
+<link rel="icon" href="/favicon.ico" sizes="48x48">{/* Stable root URLs for search engines' favicon crawlers, which don't like a URL that changes with each build. */}
+<link rel="icon" href="/favicon-96x96.png" type="image/png" sizes="96x96">
 <link rel="icon" href={t.assetUrl('/assets/icon.svg')} type="image/svg+xml">
 <link rel="apple-touch-icon" href={t.LOGO.src}>
 <link rel="manifest" href="/manifest.webmanifest">
