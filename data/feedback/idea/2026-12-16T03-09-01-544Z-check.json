@@ -1,0 +1,24 @@
+{
+  "id": "2026-12-16T03-09-01-544Z-check",
+  "agent": "idea",
+  "source": "check",
+  "at": "2026-12-16T03:09:01.544Z",
+  "itemIds": [
+    "lelit-elizabeth-new-owner-bitter-shots-temperature-or-dial-in"
+  ],
+  "findings": [
+    {
+      "severity": "minor",
+      "problem": "lelit-elizabeth-new-owner-bitter-shots-temperature-or-dial-in: all signals come from one site (coffeetime.freeflarum.com)",
+      "evidence": "deterministic check",
+      "suggestion": "Address in the prompt if it recurs."
+    },
+    {
+      "severity": "minor",
+      "problem": "lelit-elizabeth-new-owner-bitter-shots-temperature-or-dial-in: signal from 2023-06-02 is older than 24 months (https://coffeetime.freeflarum.com/api/discussions/1771)",
+      "evidence": "deterministic check",
+      "suggestion": "Address in the prompt if it recurs."
+    }
+  ],
+  "addressedBy": null
+}

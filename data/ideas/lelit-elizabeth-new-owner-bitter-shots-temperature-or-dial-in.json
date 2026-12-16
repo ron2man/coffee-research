@@ -1,0 +1,34 @@
+{
+  "id": "lelit-elizabeth-new-owner-bitter-shots-temperature-or-dial-in",
+  "question": "My new Lelit Elizabeth makes bitter, burnt-tasting espresso even after I copied the recommended advanced settings. Is the machine running hotter than it shows (a faulty sensor), or is it my grind and beans?",
+  "audience": "New Lelit Elizabeth (PL92T) owners in the UK, often stepping up from an entry machine such as a Sage Bambino Plus (Breville Bambino Plus in the US), who are a few days into owning it and get bitter shots at the factory settings or Dave Corbey's advanced settings.",
+  "market": "GB",
+  "language": "en",
+  "pain": "Shots taste bitter or burnt at a set brew temperature of 85-95°C. In one case it started after a few good days, in the other the shot ran in 14 seconds with a dry puck. Both owners suspect the machine is really brewing much hotter than the display says.",
+  "decision": "Keep dialling in (grind, beans, shot time, brew temperature in steps) and check the temperature offset and OPV pressure first, or treat it as a sensor or temperature fault and go back to the retailer under warranty.",
+  "contentType": "troubleshooter-tool",
+  "demand": {
+    "kind": "qualitative",
+    "signals": [
+      {
+        "url": "https://coffeetime.freeflarum.com/api/discussions/3757",
+        "date": "2026-05-17",
+        "note": "UK forum (Coffee Time, GBP prices, Bella Barista as the usual shop), so a GB market signal. dontrok1 moved from a Bambino Plus to a Lelit Elizabeth four days earlier. Shots are bitter and burnt at 18g in, 36g out, set to 93°C with a DF54, running 14 seconds in total with a very dry puck, even after Dave Corbey's advanced settings and a 20-minute warm-up. They ask whether they're missing something or whether the machine runs far hotter than it shows. The same poster re-posted the question as discussion 3760 (2026-05-19); in that thread a reply from Tal hints that the grind needs sorting out. One person, so one signal."
+      },
+      {
+        "url": "https://coffeetime.freeflarum.com/api/discussions/3489",
+        "date": "2025-09-15",
+        "note": "Same UK forum (Coffee Time), a different person. ADMIR089 recently bought a Lelit Elizabeth PL92T. Shots were good for two or three days at the factory settings (94-95°C), then turned very bitter with nothing changed. DaveC's advanced settings, 20-30 second shots and 85-93°C didn't help, and there's no visible channelling on a bottomless portafilter. They ask whether a faulty sensor could be reading the temperature wrong. In a later post they ask whether 11 bar on the gauge during a backflush is right. Both signals come from Coffee Time: a search for CoffeeGeek forum threads on this problem and the demandSignals web results turned up nothing usable, and home-barista.com wasn't fetched (blocked)."
+      },
+      {
+        "url": "https://coffeetime.freeflarum.com/api/discussions/1771",
+        "date": "2023-06-02",
+        "note": "Older: support only. Coffee Time, erkal, a new Elizabeth owner, sees the brew temperature set to 94°C spike to 100-102°C right after flushing the screen and asks whether that's normal. It's a related temperature worry, but more than 24 months old, so it doesn't count."
+      }
+    ]
+  },
+  "competitorGap": "I didn't open any competing page in full, so this is from search snippets only. Lelit's tips, as reported by a search summary, tie a bitter, burnt taste to a fast shot and say to grind finer, which fits the 14-second case but not the 20-30 second one. A retailer blog (somethingsbrewing.in) blames bitterness on temperature that's too high or a grind that's too fine and is marketing content. A Coffee Time thread on the factory advanced settings (snippet only) says the Elizabeth's default 10°C offset is correct. None of them gives an owner an order to check things in: rule out the grind and shot time, then the beans and stale coffee, then the OPV pressure, then the offset and an actual temperature check, and say when that points to a warranty fault rather than dialling in.",
+  "valueAdd": "A diagnosis order that separates the two cases the owners describe. First, a fast shot that tastes bitter usually means the grind is still too coarse, not that the machine is too hot. Second, a shot that turns bitter after good days points to the beans, the pressure or the workflow before a sensor. Then a way to check the brew temperature and OPV pressure without lab gear, and a clear point at which it's worth contacting the retailer under warranty. Usually the answer is to keep the machine and change settings or technique, and nothing needs buying.",
+  "commercialPath": [],
+  "overlapsWith": []
+}

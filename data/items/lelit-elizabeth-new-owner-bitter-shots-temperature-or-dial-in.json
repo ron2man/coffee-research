@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "lelit-elizabeth-new-owner-bitter-shots-temperature-or-dial-in",
+  "type": "new-post",
+  "niche": "coffee",
+  "status": "idea",
+  "attempts": 0,
+  "revisions": 0,
+  "createdAt": "2026-12-16T03:09:01.547Z",
+  "updatedAt": "2026-12-16T03:09:01.547Z",
+  "artifacts": {
+    "idea": "data/ideas/lelit-elizabeth-new-owner-bitter-shots-temperature-or-dial-in.json"
+  },
+  "history": [
+    {
+      "at": "2026-12-16T03:09:01.547Z",
+      "from": null,
+      "to": "idea",
+      "by": "idea",
+      "reason": "generated"
+    }
+  ]
+}
