@@ -3,15 +3,16 @@
   "id": "first-machine-bambino-plus-grinder-or-barista-express-impress",
   "type": "new-post",
   "niche": "coffee",
-  "status": "researched",
+  "status": "briefed",
   "attempts": 0,
   "revisions": 0,
   "createdAt": "2026-12-16T13:09:30.796Z",
-  "updatedAt": "2026-12-16T15:10:03.605Z",
+  "updatedAt": "2026-12-16T16:07:48.873Z",
   "artifacts": {
     "idea": "data/ideas/first-machine-bambino-plus-grinder-or-barista-express-impress.json",
     "idea-judge": "data/idea-scores/first-machine-bambino-plus-grinder-or-barista-express-impress.json",
-    "research": "data/research/first-machine-bambino-plus-grinder-or-barista-express-impress.json"
+    "research": "data/research/first-machine-bambino-plus-grinder-or-barista-express-impress.json",
+    "angle": "data/briefs/first-machine-bambino-plus-grinder-or-barista-express-impress.json"
   },
   "history": [
     {
@@ -34,6 +35,13 @@
       "to": "researched",
       "by": "research",
       "reason": "The decision can be answered from supported claims. A new Barista Express Impress card, based on the catalog's US F26 and UK E22 booklets plus the manufacturer pages read today, covers the 25-step grinder, the Impress auto-dose and tamp, the dual-wall baskets for pre-ground (the fallback if the grinder fails), heating and milk compared with the Bambino Plus, the guarantee and list prices. Existing claims on the Barista Pro, Bambino Plus, DF54 and Barista Express cards cover the other options. The Bambino Plus card (62 claims) and the Barista Express card (about 45) were left unchanged because of output size; both need splitting. Points that rest on them, such as the Bambino Plus's 3-second heat-up in the GB market, went on the new card as comparator claims."
+    },
+    {
+      "at": "2026-12-16T16:07:48.873Z",
+      "from": "researched",
+      "to": "briefed",
+      "by": "angle",
+      "reason": "This post can make a distinct contribution backed by evidence: a decision rule for first-time buyers that asks how many milk drinks they make, how wide their counter is, whether they want the machine to dose and tamp for them, and what happens if a built-in grinder stops. Every branch comes from supported claims on the Impress, Bambino Plus, Barista Pro and DF54 cards. I ran two searches: the reader's question, and a forum-style search on Reddit and CoffeeSnobs. Neither returned a reachable r/espresso or CoffeeSnobs thread. I opened three pages this run: Ideal Home, Sur La Table and the UK Coffee Time thread through its API, which is the forum view. Ideal Home covers counter space and upgrading the grinder later. Sur La Table touches on the Bambino Plus's auto milk. Neither covers the Barista Pro against a separate-grinder setup, what you can do if a built-in grinder stops, the number of milk drinks as the deciding question, or a 'not yet' path. I left the following out of claimIds: the GB guarantee claims, because they are the same on both sides; barista-express/no-simultaneous-brew-steam, because it covers the classic Express only and doesn't transfer to the Impress; and prices."
     }
   ]
 }

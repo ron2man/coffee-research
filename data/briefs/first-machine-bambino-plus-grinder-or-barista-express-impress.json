@@ -1,0 +1,97 @@
+{
+  "thesis": "For most first espresso setups, a Bambino Plus with a separate grinder beats a built-in-grinder machine, unless you specifically want the Impress to dose and tamp for you.",
+  "reader": "A first-time espresso buyer in the UK or US, often moving from pods, weighing a Bambino Plus plus a separate entry grinder (DF54-class) against a Barista Express Impress or Barista Pro at a similar total. This includes some owners who already have a Bambino Plus and a separate grinder and wonder whether an all-in-one would be easier.",
+  "readerDecision": "Bambino Plus plus a separate grinder, a Barista Express Impress, a Barista Pro, or not yet (stay on pods or pre-ground for now).",
+  "whatCompetitorsMiss": [
+    "None of the three pages makes the number of milk drinks the deciding question. Sur La Table says only that the Bambino Plus's auto milk helps beginners make lattes, and Ideal Home only that the Bambino lacks auto frothing. Neither says the Impress and the Pro have manual wands only.",
+    "None says what happens if a built-in grinder stops. The Impress ships with dual-wall baskets meant for pre-ground coffee, so it can keep brewing without its own grinder.",
+    "Ideal Home leaves out the Barista Pro and Sur La Table mentions it only in its FAQ. None weighs the Pro (3-second heat-up, 30-setting grinder, manual wand, no assisted tamp) against the Bambino Plus with a separate grinder.",
+    "No page offers a 'not yet' path (pods or pre-ground first). Ideal Home's closest advice is to start with a cheaper grinder and upgrade later.",
+    "The forum reply boils the choice down to 'don't get an integrated grinder, you may want to upgrade it'. Of the pages opened, only Ideal Home gives the case for the all-in-one (assisted dosing and tamping), and none quotes a reviewer saying the Impress's grind steps are wide next to dedicated espresso grinders.",
+    "Neither publisher page pairs the Bambino Plus with the DF54-class single-dose grinder that forum buyers actually name. Ideal Home tests a budget Krups and a Vario."
+  ],
+  "ourContribution": "decision-rule",
+  "contributionDetail": "A rule with three questions and one default, built into the picker 'first-espresso-setup-picker'.\n\nStep 0, not yet. If the reader still drinks pods and isn't sure they'll keep making espresso, they should spend a week on pre-ground before buying either setup. Give this one line plus {{guide:pod-to-espresso-without-grinder-pre-ground|trying pre-ground for a week before buying a grinder}}. The existing tool no-grinder-espresso-picker covers the wider machine, bean-to-cup or keep-yours choice, so don't repeat its branches.\n\nQ1: How many milk drinks a day, and do you want to learn to steam? If mostly milk drinks and you'd rather not learn the wand, choose the Bambino Plus. Its booklet and Sage UK page list automatic hands-free milk texturing with 3 temperatures and 3 textures, and it is ready in 3 seconds (bambino-plus/automatic-milk-texturing, breville-barista-express-impress/heat-and-milk-vs-bambino-plus). Both booklets list a manual wand only for the Impress, and a reviewer estimates its heat-up at about 30 seconds (reviewer-steps-wide-heatup; present this as the reviewer's estimate, not a measurement). The Barista Pro also has a manual wand.\n\nQ2: Do you want the machine to dose and tamp for you? If yes, this is the one case where the Impress wins. Its puck system tamps at a fixed 10 kg with a 7-degree twist and adjusts the next dose from the last gauge reading (impress-puck-auto-dose-tamp). Add the honest catch: a reviewer calls the external grind steps wide next to dedicated espresso grinders (reviewer-steps-wide-heatup). The 25 settings can be extended by moving the upper burr (grinder-25-settings-start-16, upper-burr-adjustable). Editorial judgement: the assisted tamp is the only feature the all-in-ones have that a Bambino Plus plus grinder can't match.\n\nQ3: Counter width. On Sage UK's listing the Bambino Plus is 19.4 cm wide (bambino-plus-footprint-gb). The Impress is wider on either of its disputed readings (dimensions-disputed). Don't give a single Impress figure. A separate grinder adds its own footprint, and the DF54's dimensions weren't checked, so tell the reader to measure the space and leave room for a second box.\n\nDefault: if none of Q1 to Q3 points to an all-in-one, choose the Bambino Plus and a separate grinder. You can upgrade or replace either half on its own; that point is forum advice (forum-first-buyer-advice) plus editorial judgement. The DF54 is a single-dose grinder with 54 mm flat burrs and stepless adjustment (turin-df54/burrs-54mm-flat-stepless). One owner says its 58 mm cradle holds a 54 mm portafilter, and grinding into the dosing cup works either way (cradle-58mm-owner-comment).\n\nWhat if a built-in grinder stops: the Impress ships with dual-wall baskets meant for pre-ground coffee (baskets-dual-wall-preground). That's the fallback, plus one line linking {{guide:builtin-grinder-stopped-clear-it-or-call-support|what to do when a built-in grinder jams or stops}}. Failure rates are unknown, so don't claim integrated grinders fail more often.\n\nWhen I'd choose differently: the Barista Pro suits a reader who wants one box, a 3-second heat-up and a 30-setting grinder with Baratza burrs, and who is happy steaming by hand (barista-pro/thermojet-3-second-heatup, barista-pro/builtin-grinder-baratza-burrs, barista-pro/grind-dial-1-finest-30-coarsest). Calling this the Pro's only niche is editorial judgement.\n\nKeep yours: a reader who already owns a Bambino Plus and a separate grinder gains only assisted dosing and tamping from an Impress, so they should keep their setup. Point them to the existing tool sage-owner-with-grinder-keep-or-switch-picker in one line.",
+  "mustInclude": [
+    "The recommendation in the first paragraph: the Bambino Plus and a separate grinder by default, and the Impress only if the reader wants the machine to dose and tamp for them.",
+    "A test the reader can run with what they own today, before buying: count the milk drinks they make in a typical week and measure the counter width they can give up. On Sage UK's listing the Bambino Plus is 19.4 cm wide plus a grinder's footprint, and the Impress is wider on either reading of its disputed dimensions. Give no single Impress figure.",
+    "Milk: the Bambino Plus has automatic hands-free milk texturing and is ready in 3 seconds. The Impress and the Pro have manual wands only. Present the reviewer's 'about 30 seconds' Impress heat-up as the reviewer's estimate.",
+    "The honest case for the Impress: assisted dosing and tamping (fixed 10 kg tamp with a 7-degree twist, dose gauge). The catch: a reviewer finds its grind steps wide next to dedicated grinders, and the upper burr can extend the range.",
+    "The built-in grinder fallback: the Impress ships with dual-wall baskets meant for pre-ground coffee. Link {{guide:builtin-grinder-stopped-clear-it-or-call-support|what to do when a built-in grinder jams or stops}}.",
+    "A 'not yet' path: a reader still on pods should try pre-ground for a week first, via {{guide:pod-to-espresso-without-grinder-pre-ground|trying pre-ground for a week before buying a grinder}}. A Bambino Plus owner who already has a grinder should keep their setup.",
+    "A 'When I'd choose differently' section for the Barista Pro (one box, 3-second heat-up, 30-setting grinder with Baratza burrs, manual wand).",
+    "One post for both markets: name machines with {{product:}} / {{model:}}. Say the GB footprint figure comes from Sage UK's listing, and don't state a US warranty length."
+  ],
+  "leaveOut": [
+    "All prices and price comparisons, in any currency. They are market-specific and change, and the card says they are for internal comparison only.",
+    "A single dimension figure for the Impress, because its dimensions are disputed. Also leave out the DF54's dimensions, which were not checked.",
+    "Warranty and guarantee lengths. The US length is unknown, and the GB term is 2 years for both, so it doesn't decide anything.",
+    "Any claim that integrated grinders fail more often, or that a grinder fault stops the whole machine. No reliability data exists.",
+    "The '18 grind settings' figure from Coffeeblog. Use the manufacturer's 25.",
+    "Claims that the classic Barista Express can't brew and steam at the same time, applied to the Impress. Don't add any other Impress brewing-and-steaming claim either.",
+    "Claims about filter coffee from the DF54 or from the built-in grinders, because they aren't on the cards.",
+    "Spec tables, history of the Breville/Sage lines, generic dial-in tips, and repeating the published guides on upgrading from a Barista Express or on a built-in grinder left idle.",
+    "Majesty Coffee's claim that the Barista Pro is no longer sold (wrong as of 16 Dec 2026)."
+  ],
+  "assets": [
+    "first-espresso-setup-picker"
+  ],
+  "offerTouchpoints": [
+    {
+      "role": "dont-buy"
+    },
+    {
+      "productId": "bambino-plus",
+      "role": "primary"
+    },
+    {
+      "productId": "turin-df54",
+      "role": "primary"
+    },
+    {
+      "productId": "breville-barista-express-impress",
+      "role": "alternative"
+    },
+    {
+      "productId": "barista-pro",
+      "role": "alternative"
+    }
+  ],
+  "claimIds": [
+    "bambino-plus/automatic-milk-texturing",
+    "breville-barista-express-impress/heat-and-milk-vs-bambino-plus",
+    "breville-barista-express-impress/impress-puck-auto-dose-tamp",
+    "breville-barista-express-impress/grinder-25-settings-start-16",
+    "breville-barista-express-impress/upper-burr-adjustable",
+    "breville-barista-express-impress/reviewer-steps-wide-heatup",
+    "breville-barista-express-impress/baskets-dual-wall-preground",
+    "breville-barista-express-impress/bambino-plus-footprint-gb",
+    "breville-barista-express-impress/forum-first-buyer-advice",
+    "barista-pro/thermojet-3-second-heatup",
+    "barista-pro/builtin-grinder-baratza-burrs",
+    "barista-pro/grind-dial-1-finest-30-coarsest",
+    "turin-df54/burrs-54mm-flat-stepless",
+    "turin-df54/cradle-58mm-owner-comment"
+  ],
+  "competitorsReviewed": [
+    {
+      "url": "https://idealhome.co.uk/kitchen/sage-bambino-vs-sage-barista-express-impress-coffee-machines",
+      "summary": "Opened this run. Ideal Home weighs the Bambino against the Express Impress. It picks the Impress for beginners who want automatic dosing and tamping and can afford it, and the Bambino with a good grinder for anyone who wants to upgrade one half later. It also covers counter space. What it misses for this reader: the Barista Pro, the DF54, the Bambino Plus's auto milk as a deciding factor, what happens if a built-in grinder stops, and any 'not yet' path."
+    },
+    {
+      "url": "https://learn.surlatable.com/which-breville-espresso-machine-is-right-for-you/",
+      "summary": "Opened this run. Sur La Table's lineup guide calls the Bambino Plus the most approachable option because of its auto milk texturing. It says the Impress is worth paying for if puck consistency is a problem, and mentions the Pro only in its FAQ. What it misses: the cost of the separate grinder, upgrading the grinder later, a built-in grinder failing, and a 'not yet' option. It lists footprints but doesn't treat counter space as a decision factor."
+    },
+    {
+      "url": "https://coffeetime.freeflarum.com/api/discussions/3614",
+      "summary": "Opened this run (forum, through the thread's API). A UK first-time buyer is choosing between a Bambino Plus with a DF54, an Express Impress and a Barista Pro. The one visible reply says not to get an integrated grinder because the grinder matters and they may want to upgrade it. What it misses: any case where the all-in-one is right (assisted tamp), milk drinks, counter space, or a fallback if a grinder fails. Only 2 of the 6 posts are visible."
+    }
+  ],
+  "titleOptions": [
+    "First espresso machine: Bambino Plus and grinder, or all-in-one?",
+    "Bambino Plus and a grinder or Express Impress? Pick by how you drink",
+    "Separate grinder or built-in for a first espresso setup?"
+  ],
+  "slug": "first-espresso-setup-bambino-plus-grinder-or-all-in-one",
+  "metaDescription": "Bambino Plus with a separate grinder, or an Express Impress or Pro? A short rule by milk drinks, counter space and dosing help, plus a not-yet path."
+}
