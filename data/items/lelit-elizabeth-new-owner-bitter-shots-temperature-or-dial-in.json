@@ -3,11 +3,11 @@
   "id": "lelit-elizabeth-new-owner-bitter-shots-temperature-or-dial-in",
   "type": "new-post",
   "niche": "coffee",
-  "status": "briefed",
+  "status": "drafted",
   "attempts": 0,
   "revisions": 1,
   "createdAt": "2026-12-16T03:09:01.547Z",
-  "updatedAt": "2026-12-16T09:06:39.106Z",
+  "updatedAt": "2026-12-16T10:06:28.019Z",
   "artifacts": {
     "idea": "data/ideas/lelit-elizabeth-new-owner-bitter-shots-temperature-or-dial-in.json",
     "idea-judge": "data/idea-scores/lelit-elizabeth-new-owner-bitter-shots-temperature-or-dial-in.json",
@@ -59,6 +59,13 @@
       "to": "briefed",
       "by": "post-judge",
       "reason": "Query: lelit elizabeth bitter espresso faulty temperature sensor; pages opened: 3 (https://support.clivecoffee.com/en/lelit-elizabeth-testing-the-coffee-boiler-high-limit-switch, https://somethingsbrewing.in/blogs/brewing-tips/bitter-or-sour-shots-dialing-in-perfect-espresso-with-the-lelit-elizabeth-dual-boiler, https://completehomebarista.com/faqs/brewing-methods/espresso-technique/why-does-espresso-taste-bitter/); links: 0 inline, 1 guide (budget 2). The top results were mostly home-barista.com threads about Bianca and PL62T boilers, which I skipped per the niche rule. The Clive Coffee page is the top Elizabeth result that loaded, but it covers a coffee boiler that won't heat (the high-limit switch), not bitter shots. I dropped https://coffeetime.freeflarum.com/d/1052/3 because only its title loaded (\"Lelit Elizabeth strange noises\", also off-topic). In its place I opened the Elizabeth dial-in page and the general bitter-espresso FAQ, which answer the reader's question. The draft is strong and beats all three: it is the only one that says a fast shot can taste bitter, ties a real probe fault to alarms 01/02, and gives a support route. It follows the voice, honesty and market-neutrality rules, and its ending stands alone: a fresh bag of beans, then support with a list of what you tried. offerIds is empty, which fits the keep-yours verdict; the beans have no card and the post names no product for them. One niche blocking rule fails. Steps the reader acts on give temperatures and a volume in metric only (\"88 to 92 °C\", \"from 80 to 110 °C\", \"about 30 ml in 25 seconds\"). Add the US units and this should pass."
+    },
+    {
+      "at": "2026-12-16T10:06:28.019Z",
+      "from": "briefed",
+      "to": "drafted",
+      "by": "writer",
+      "reason": "Revision after post-judge. Cards opened in full with Read in this run: knowledge/machines/lelit-elizabeth.md (behind every claim cited) and knowledge/machines/bambino-plus.md (opened because the body names {{product:bambino-plus}}; no bambino-plus claim is cited, since the mention comes from the Elizabeth owner-thread claim). I re-read the Elizabeth card's unknown claims (offset-default, backflush-gauge-pressure) and the body still states neither: no offset figure, no backflush or OPV value.\n\nBlocking actions fixed. Sentences changed, compared with the previous draft:\n1. \"about 30 ml in 25 seconds\" → \"about 30 ml (1 fl oz) in 25 seconds\".\n2. \"The manual gives 88 to 92 °C as the brewing temperature.\" → \"The manual gives 88 to 92 °C (190 to 198 °F) as the brewing temperature.\"\n3. \"settable from 80 to 110 °C\" → \"settable from 80 to 110 °C (176 to 230 °F)\".\nOptional improvements taken:\n4. \"Your double basket holds more coffee, so don't chase an exact number.\" → \"Those figures are for a single; if you pull a double, don't chase an exact number.\" (the manual-ideal-extraction card note says the figures are per single).\n5. \"they suspected the machine was running near 110 °C\" → \"near 110 °C (230 °F)\".\n6. Added bambino-plus to productIds.\nOne further change of my own: \"A shot that runs fast is under-extracted, so the bitterness feels like proof the boiler is too hot.\" → \"When a fast shot tastes bitter, it feels like proof the boiler is too hot.\" No claim I cite says a fast shot is under-extracted (only the merchant claim, which I don't cite, says so for shots under 25 s), so I removed that cause statement.\nNothing else in the body changed. claims, tools and offerIds are the same as before. offerIds stays empty: the verdict is keep the machine and buy only a fresh bag of medium roast, which has no card. The brief's only touchpoint is dont-buy for the machine the reader owns.\n\nResearch requests still open: (1) add the current PL92T user manual with the advanced menu, factory values and how to restore them; (2) re-confirm the reply-level content of thread 3760. The body describes those replies only in general terms. The raw description string is about 140 characters. The phrase 'hands-on review' appears nowhere. Market names appear only in claim statements (the card's wording) and in the sources section."
     }
   ]
 }
