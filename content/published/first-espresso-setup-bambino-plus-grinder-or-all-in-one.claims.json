@@ -1,0 +1,97 @@
+{
+  "slug": "first-espresso-setup-bambino-plus-grinder-or-all-in-one",
+  "itemId": "first-machine-bambino-plus-grinder-or-barista-express-impress",
+  "claims": [
+    {
+      "statement": "The Impress heats with a Thermocoil and PID control and has a manual 360-degree steam wand; neither booklet lists automatic milk texturing. Breville's Bambino Plus booklet says its ThermoJet 'achieves ideal extraction temperature in 3 seconds' and lists automatic hands-free milk texturing. Sage UK's Bambino Plus page says it is 'ready to start in 3 seconds' and has a hands-free wand with 3 milk temperatures and 3 textures, and that manual texturing is also possible.",
+      "claimIds": [
+        "breville-barista-express-impress/heat-and-milk-vs-bambino-plus"
+      ]
+    },
+    {
+      "statement": "The machine offers automatic milk texturing at a selected temperature and texture.",
+      "claimIds": [
+        "bambino-plus/automatic-milk-texturing"
+      ]
+    },
+    {
+      "statement": "Coffeeblog's Impress review says the external grind steps are 'quite wide compared with dedicated espresso grinders', so 'you won't always be able to absolutely nail every coffee'. It says to leave the internal burr adjustment alone unless you need the extra range. It puts heat-up at roughly 30 seconds and calls the manual wand 'not the fastest steaming machine in the Sage range'.",
+      "claimIds": [
+        "breville-barista-express-impress/reviewer-steps-wide-heatup"
+      ]
+    },
+    {
+      "statement": "The Barista Pro booklet recommends momentarily purging the steam wand, then turning the STEAM dial; the LCD displays STEAM when it is activated.",
+      "claimIds": [
+        "barista-pro/steam-procedure"
+      ]
+    },
+    {
+      "statement": "Sage UK lists the Bambino Plus at 19.4 x 36.2 x 30.4 cm (WxDxH), with no grinder among its accessories.",
+      "claimIds": [
+        "breville-barista-express-impress/bambino-plus-footprint-gb"
+      ]
+    },
+    {
+      "statement": "The Impress puck system grinds into the portafilter held in a cradle, then a lever tamps the coffee with a fixed 10 kg (22 lb) force finished with a 7-degree twist. A dose-level gauge shows under-dose, ideal or over-dose, and the machine adjusts the next auto-dose time from that reading. For an under-dose the owner presses Dose for 'A Bit More'; for an over-dose they trim with the Razor tool. Finer grind can under-dose and coarser can over-dose.",
+      "claimIds": [
+        "breville-barista-express-impress/impress-puck-auto-dose-tamp"
+      ]
+    },
+    {
+      "statement": "The Barista Express Impress has an integrated conical burr grinder with 25 settings on the GRIND SIZE dial. The smaller the number, the finer the grind. Breville and Sage recommend starting at setting 16 and adjusting as required.",
+      "claimIds": [
+        "breville-barista-express-impress/grinder-25-settings-start-16"
+      ]
+    },
+    {
+      "statement": "Both booklets say the Impress can extend the grind range with an adjustable upper burr, moved one number coarser or finer per adjustment: empty the hopper, run the grinder empty, remove the upper burr and its wire handle, move the burr one number, refit, then check the extraction. Breville and Sage recommend making only one adjustment at a time.",
+      "claimIds": [
+        "breville-barista-express-impress/upper-burr-adjustable"
+      ]
+    },
+    {
+      "statement": "The Impress comes with single-wall and dual-wall filter baskets. Both booklets say dual-wall baskets 'should be used when using pre-ground coffee and older beans that are past the 30-day roast date'.",
+      "claimIds": [
+        "breville-barista-express-impress/baskets-dual-wall-preground"
+      ]
+    },
+    {
+      "statement": "On the Coffee Time forum, a first-time buyer named the Bambino Plus with a DF54, the Express Impress and the Barista Pro. The one visible reply said: 'don't get an integrated grinder machine. The grinder is so important, and who knows, one day you might want to upgrade it.'",
+      "claimIds": [
+        "breville-barista-express-impress/forum-first-buyer-advice"
+      ]
+    },
+    {
+      "statement": "The DF54 is a single-dose grinder with 54 mm stainless steel flat burrs and stepless grind adjustment.",
+      "claimIds": [
+        "turin-df54/burrs-54mm-flat-stepless"
+      ]
+    },
+    {
+      "statement": "A reader commenting on Coffeeblog's DF54 review says the dosing cradle is designed for 58 mm portafilters, and that a 54 mm portafilter can be pushed in and held.",
+      "claimIds": [
+        "turin-df54/cradle-58mm-owner-comment"
+      ]
+    },
+    {
+      "statement": "Breville and Sage describe the Barista Pro's integrated conical burr grinder as having 'Baratza European Precision Burrs with 30 grind settings'.",
+      "claimIds": [
+        "barista-pro/builtin-grinder-baratza-burrs"
+      ]
+    },
+    {
+      "statement": "Breville's US page says the Barista Pro uses a 'ThermoJet heating system' with a '3 second heat up time'.",
+      "claimIds": [
+        "barista-pro/thermojet-3-second-heatup"
+      ]
+    },
+    {
+      "statement": "Both the US and UK Bambino Plus booklets say single-wall baskets are for fresh whole beans and dual-wall baskets are for pre-ground coffee and beans past 30 days from roast.",
+      "claimIds": [
+        "bambino-plus/us-dose-tamp-basket-use",
+        "bambino-plus/gb-basket-use"
+      ]
+    }
+  ]
+}
