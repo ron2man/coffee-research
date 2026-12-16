@@ -1,0 +1,165 @@
+{
+  "id": "elizabeth-bitter-shot-troubleshooter",
+  "title": "Bitter shots on your new Elizabeth: grind, beans or sensor?",
+  "questions": [
+    {
+      "key": "alarm",
+      "text": "Does the display show alarm 01 or 02, with the machine refusing to work?",
+      "options": [
+        [
+          "yes",
+          "Yes, alarm 01 or 02 and it won't work"
+        ],
+        [
+          "no",
+          "No alarm, it brews normally"
+        ]
+      ]
+    },
+    {
+      "key": "time",
+      "text": "Pull one shot and time it. How long does it run?",
+      "options": [
+        [
+          "fast",
+          "Well under 25 seconds"
+        ],
+        [
+          "normal",
+          "Around 25 seconds or longer"
+        ]
+      ]
+    },
+    {
+      "key": "gauge",
+      "text": "Where is the gauge needle while coffee is flowing?",
+      "options": [
+        [
+          "below",
+          "Below the green zone"
+        ],
+        [
+          "green",
+          "In the green zone"
+        ]
+      ]
+    },
+    {
+      "key": "beans",
+      "text": "Which best describes your beans?",
+      "options": [
+        [
+          "dark",
+          "A dark roast or a blend with Robusta"
+        ],
+        [
+          "old",
+          "Roasted over a month ago, open a while, or I'm not sure"
+        ],
+        [
+          "fresh",
+          "A fresh bag of a medium roast"
+        ]
+      ]
+    },
+    {
+      "key": "temp",
+      "text": "Have you lowered the brew temperature in small steps?",
+      "options": [
+        [
+          "notyet",
+          "Not yet"
+        ],
+        [
+          "done",
+          "Yes, and it's still bitter"
+        ]
+      ]
+    },
+    {
+      "key": "settings",
+      "text": "Are you using advanced settings you copied from somewhere?",
+      "options": [
+        [
+          "copied",
+          "Yes, I changed the advanced settings"
+        ],
+        [
+          "factory",
+          "No, they're the factory values"
+        ]
+      ]
+    }
+  ],
+  "results": {
+    "probe-fault": {
+      "title": "Alarm 01 or 02: stop and contact Lelit support",
+      "text": "Lelit's manual lists alarms 01 and 02 as coffee-boiler temperature probe faults. Both stop the machine, and the manual says to contact the service centre. Contact Lelit's support with your proof of purchase; your guarantee terms say whether claims go to Lelit directly or through the seller."
+    },
+    "fast-shot": {
+      "title": "Fast shot: grind finer before blaming the heat",
+      "text": "Lelit's manual blames a fast shot on, in this order: grind too coarse, too little coffee, a light tamp, old or unsuitable coffee. Work through them one change at a time, toward the manual's 25 seconds. A fast shot that tastes bitter doesn't show the machine runs hot; keep your machine."
+    },
+    "beans-test": {
+      "title": "Test a fresh bag of medium roast first",
+      "text": "Our judgement: dark roasts, Robusta blends and old beans can turn shots bitter even when nothing else has changed. Before touching any setting, pull shots from a fresh bag of a medium roast. If they taste right, your machine is fine; keep it as it is."
+    },
+    "lower-temp": {
+      "title": "Lower the brew temperature in small steps",
+      "text": "Your shot time, gauge and beans look right. Lower the set temperature a degree or two at a time, one change per shot, staying within the manual's 88-92 °C brewing range. If the shots improve, keep your machine and these settings."
+    },
+    "factory-settings": {
+      "title": "Put the factory advanced settings back",
+      "text": "Copied advanced settings are one more variable, and owners report the brew boiler behaving differently under different settings. Restore the factory values as your manual describes, then repeat the shot-time and temperature checks. If the shots come right, keep your machine."
+    },
+    "contact-support": {
+      "title": "Still bitter after every check: ask Lelit support",
+      "text": "The manual has no entry for a probe that reads wrong without an alarm, so this is support's call, not a home diagnosis. Contact Lelit's support with proof of purchase and list what you tried: shot time, gauge, fresh beans, lower temperature, factory settings. Your guarantee terms say who handles the claim."
+    }
+  },
+  "rules": [
+    {
+      "when": {
+        "alarm": "yes"
+      },
+      "result": "probe-fault"
+    },
+    {
+      "when": {
+        "time": "fast"
+      },
+      "result": "fast-shot"
+    },
+    {
+      "when": {
+        "gauge": "below"
+      },
+      "result": "fast-shot"
+    },
+    {
+      "when": {
+        "beans": "dark"
+      },
+      "result": "beans-test"
+    },
+    {
+      "when": {
+        "beans": "old"
+      },
+      "result": "beans-test"
+    },
+    {
+      "when": {
+        "temp": "notyet"
+      },
+      "result": "lower-temp"
+    },
+    {
+      "when": {
+        "settings": "copied"
+      },
+      "result": "factory-settings"
+    }
+  ],
+  "default": "contact-support"
+}
