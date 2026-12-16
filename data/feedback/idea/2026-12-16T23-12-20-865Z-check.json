@@ -1,0 +1,18 @@
+{
+  "id": "2026-12-16T23-12-20-865Z-check",
+  "agent": "idea",
+  "source": "check",
+  "at": "2026-12-16T23:12:20.865Z",
+  "itemIds": [
+    "sage-owner-moving-up-fast-heat-up-for-unpredictable-mornings"
+  ],
+  "findings": [
+    {
+      "severity": "minor",
+      "problem": "sage-owner-moving-up-fast-heat-up-for-unpredictable-mornings: all signals come from one site (coffeetime.freeflarum.com)",
+      "evidence": "deterministic check",
+      "suggestion": "Address in the prompt if it recurs."
+    }
+  ],
+  "addressedBy": null
+}

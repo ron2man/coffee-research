@@ -1,0 +1,42 @@
+{
+  "id": "sage-owner-moving-up-fast-heat-up-for-unpredictable-mornings",
+  "question": "I'm moving on from my Sage (Breville) Barista Express or Oracle Jet, and I make coffee at unpredictable times, so a smart plug timer won't help. Which kinds of better machine are really ready quickly, given that the advertised heat-up times seem far shorter than real life? Or should I keep the Sage?",
+  "audience": "UK owners of Sage (Breville in the US) machines that heat up quickly (a Barista Express, an Oracle Jet) who are shortlisting a dual boiler or other prosumer machine. They brew at irregular times and now also need proper milk steaming for a partner's lattes. One is on the move-up-to-prosumer journey from a Barista Express, the other from an Oracle Jet.",
+  "market": "GB",
+  "language": "en",
+  "pain": "Their current Sage is ready within minutes. The machines they're considering advertise 5 to 7 minute heat-ups, but one reported owner needed about 30 minutes and several blank shots before the group was stable, and machines with slow heat-ups (they name the Lelit Bianca) are ruled out because their first coffee can come any time between early morning and mid-morning.",
+  "decision": "Choose a machine by how quickly it's really ready to brew and steam (an electrically heated or fast-heat group, a saturated group, a dual boiler or a thermoblock design) rather than by the advertised figure, or keep the current Sage and fix only the part that bothers them, such as slow steaming.",
+  "contentType": "buying-decision",
+  "demand": {
+    "kind": "qualitative",
+    "signals": [
+      {
+        "url": "https://coffeetime.freeflarum.com/api/discussions/3903",
+        "date": "2026-09-02",
+        "note": "UK owner (Coffee Time is a UK forum where prices are in GBP; Arron24, thread 'Upgrade time') of a Sage BE is upgrading because their partner now drinks lattes. They list fast heat-up (sporadic use) as their first need, plus faster steaming (ideally steaming while pulling a shot) and a 40cm-cube size limit. They say a smart plug won't work because their first coffee can be anywhere from 05:45 to 09:30, and they ruled out the Bianca for its long heat-up. Their shortlist is the Wendougee Lita, the Gemilai Ele and the Sage Dual Boiler. Counting signal, UK market."
+      },
+      {
+        "url": "https://coffeetime.freeflarum.com/api/discussions/3974",
+        "date": "2026-11-03",
+        "note": "UK forum (Coffee Time). Oracle Jet owner Dazzer12 ('Looking for advice/opinion blind shots') is choosing a new dual boiler with fast heat-up, with the Wendougee Lita top of the list. They report that one Lita owner said real heat-up took about 30 minutes and roughly three blank shots, against the advertised 5 to 7 minutes. They ask how many blank shots are needed for a stable group and whether a saturated group is good practice. A different person from the 3903 poster. Counting signal."
+      },
+      {
+        "url": "https://coffeetime.freeflarum.com/api/discussions/3964",
+        "date": "2026-10-25",
+        "note": "Support only: same poster as the 3974 signal (Dazzer12, 'Bb visit'), on a shop visit to compare the Lelit Elizabeth 3 and other machines. A reply of theirs on 2026-10-28 asks whether a roughly 30-minute heat-up time is right for a machine and whether its no-cooling-flush feature applies only to the Gen 2. Not counted because it's the same person."
+      }
+    ]
+  },
+  "competitorGap": "I opened Whole Latte Love's 'What does fast heating mean on home espresso machines' (updated 2026-04-22). It lists heat-up times mostly from the retailer's own product listings, only for brands it sells (ECM, Profitec, Bezzera, Rocket, Gaggia), and says nothing about the thermoblock or Thermojet machines these readers already own. It doesn't deal with sporadic, unplanned use beyond suggesting a scheduled on/off or a smart plug, notes that fast-heat runs only at power-on, and never asks whether the reader should keep their current machine. In search snippets only (not opened), Clive Coffee's guides give 20–40 minutes for E61 machines, and none of the results covered thermoblock heat-up. None of these sources explains why owners report about 30 minutes against an advertised 5–7, or what 'ready' means for the group and portafilter versus the boiler. Overlap: the existing upgrade cards (upgrade-from-barista-express-worth-it, working-oracle-or-dual-boiler-upgrade-to-jet-or-new-oracle-worth-it, sage-barista-owner-with-separate-grinder-next-machine-or-keep and the rejected single-boiler-owner-dual-boiler-worth-it-for-your-drinks) decide whether to upgrade and to which class of machine. This card's narrower decision is the reader's real time-to-first-shot and time-to-steam under unpredictable use. Its two counting signals are new 2026 threads that the earlier cards could not have used as far as `existing` shows.",
+  "valueAdd": "A decision rule built on what 'ready' really means: boiler temperature versus group and portafilter temperature, blank shots, and steam pressure. It sorts heat-up designs (thermoblock or Thermojet, saturated group, E61 with or without group heating, dual boiler with a heated group) by time to a stable first shot and by milk readiness, and explains why advertised and owner-reported times differ. It ends with a plain keep-yours path: if the current Sage already meets the 'ready when I walk in' need, keep it and solve only the milk problem (steam workflow or a standalone frother) instead of trading fast heat-up for a machine that needs 20–30 minutes. No testing claimed: figures come from makers' and owners' reports, with sources given.",
+  "commercialPath": [
+    "fast-heat dual boiler or saturated-group espresso machine",
+    "milk frother (keep-the-Sage path)"
+  ],
+  "overlapsWith": [
+    "upgrade-from-barista-express-worth-it",
+    "working-oracle-or-dual-boiler-upgrade-to-jet-or-new-oracle-worth-it",
+    "sage-barista-owner-with-separate-grinder-next-machine-or-keep",
+    "single-boiler-owner-dual-boiler-worth-it-for-your-drinks"
+  ]
+}
