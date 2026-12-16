@@ -1,0 +1,48 @@
+{
+  "scores": {
+    "readerValueVsCompetitors": {
+      "score": 4,
+      "reason": "It settles the reader's question better than every page I opened. 'A fast shot that tastes burnt is still a fast shot' plus the manual's four fast-shot causes corrects the generic FAQ, which would push a 14-second bitter shot coarser. 'What a real probe fault looks like' (alarms 01/02) and the guarantee routes cover what none of the three pages covers. It's capped at 4 because a blocking units fix is still open in the steps the reader acts on."
+    },
+    "distinctivenessVoice": {
+      "score": 4,
+      "reason": "It opens with a clear opinion in the first person: 'I'd treat bitter shots as a grind and beans problem, not a sensor fault, and keep dialling in.' 'If you have that suspicion after every other check, it's a question for … support' and 'That list is what separates a dialling-in problem from a machine fault' read like a person, not a report. The 'Good for a few days…' section runs anecdote, replies, 'never reported how it ended' in a slightly report-like rhythm, but the voice holds."
+    },
+    "honestyAboutLimits": {
+      "score": 5,
+      "reason": "It states the limits once and plainly: 'That's my judgement from the manual and two owner threads, not something I measured', 'I couldn't confirm whether the figure on a current machine's display is the boiler or the brewing temperature', 'The owner never reported back, so I can't tell you which change fixed it'. The sources section says what wasn't tested and leaves out the offset and backflush values. No hedging chains."
+    },
+    "evidenceIntegrity": {
+      "score": 4,
+      "reason": "The manual figures, the alarms, both owner threads and both guarantee routes match their claims. The two-owner anecdotes report real outcomes, including the swing report that cuts against restoring factory settings. One small unsupported framing: 'Your double basket holds more coffee, so don't chase an exact number' assumes a double basket that the claims don't establish (the dontrok1 claim gives 18 g, which suggests one). The bambino-plus token is also missing from productIds (lint warning)."
+    },
+    "topicFit": {
+      "score": 5,
+      "reason": "It answers the brief's thesis directly ('If your new … isn't showing alarm 01 or 02 … treat bitter shots as a grind and beans problem') for the new-owner reader. It covers every mustInclude item in the brief's order and respects the leaveOut list (no offset figure, no OPV or backflush value, no forum settings)."
+    }
+  },
+  "wouldForward": true,
+  "competitorComparison": [
+    {
+      "url": "https://support.clivecoffee.com/en/lelit-elizabeth-testing-the-coffee-boiler-high-limit-switch",
+      "weGiveThatTheyDont": "This is a different problem: a coffee boiler that won't heat, tested with a multimeter on the high-limit switch. It never mentions bitter shots, display alarms, how to tell a dial-in problem from a fault, or warranty. We give the whole diagnosis order for bitter shots and the alarm 01/02 sign of a real probe fault."
+    },
+    {
+      "url": "https://somethingsbrewing.in/blogs/brewing-tips/bitter-or-sour-shots-dialing-in-perfect-espresso-with-the-lelit-elizabeth-dual-boiler",
+      "weGiveThatTheyDont": "For bitterness it tells you to grind coarser and treats fast-and-bitter only through channelling. We give the manual's fast-shot causes (coarse grind, low dose, light tamp, old coffee), the beans test for shots that turn bitter after good days, the probe alarms, and the actual guarantee routes instead of a generic warranty link."
+    },
+    {
+      "url": "https://completehomebarista.com/faqs/brewing-methods/espresso-technique/why-does-espresso-taste-bitter/",
+      "weGiveThatTheyDont": "It is a generic list that ties bitterness to fine grinds and long shots, so it would mislead the 14-second owner. We give the Elizabeth's shot targets, the gauge check, how to tell a sensor fault from a dial-in problem, and when to contact support."
+    }
+  ],
+  "blockingActions": [
+    "Add US units to the temperatures in the step that lowers the set temperature: 'The manual gives 88 to 92 °C as the brewing temperature' → '88 to 92 °C (190 to 198 °F)', and 'settable from 80 to 110 °C' → '80 to 110 °C (176 to 230 °F)'. The niche rule calls a single-unit temperature in a step the reader acts on blocking, and this step even tells readers their display may be in Fahrenheit.",
+    "Add US units to the volume in 'The test you can run now': 'about 30 ml in 25 seconds' → 'about 30 ml (1 fl oz) in 25 seconds'."
+  ],
+  "optionalImprovements": [
+    "Rephrase 'Your double basket holds more coffee, so don't chase an exact number' to avoid assuming the basket, e.g. 'The manual's figures are for a single; if you pull a double, don't chase an exact number.'",
+    "Add bambino-plus to productIds so the {{product:bambino-plus}} mention in the forum anecdote is tracked (lint warning).",
+    "The 'near 110 °C' figure in the owner anecdote is metric only. It's not a step the reader acts on, but adding '(230 °F)' keeps the post consistent for US readers."
+  ]
+}

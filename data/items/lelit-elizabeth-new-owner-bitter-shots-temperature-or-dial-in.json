@@ -3,18 +3,19 @@
   "id": "lelit-elizabeth-new-owner-bitter-shots-temperature-or-dial-in",
   "type": "new-post",
   "niche": "coffee",
-  "status": "drafted",
+  "status": "briefed",
   "attempts": 0,
-  "revisions": 0,
+  "revisions": 1,
   "createdAt": "2026-12-16T03:09:01.547Z",
-  "updatedAt": "2026-12-16T08:06:54.965Z",
+  "updatedAt": "2026-12-16T09:06:39.106Z",
   "artifacts": {
     "idea": "data/ideas/lelit-elizabeth-new-owner-bitter-shots-temperature-or-dial-in.json",
     "idea-judge": "data/idea-scores/lelit-elizabeth-new-owner-bitter-shots-temperature-or-dial-in.json",
     "research": "data/research/lelit-elizabeth-new-owner-bitter-shots-temperature-or-dial-in.json",
     "angle": "data/briefs/lelit-elizabeth-new-owner-bitter-shots-temperature-or-dial-in.json",
     "toolsmith": "data/tools/lelit-elizabeth-new-owner-bitter-shots-temperature-or-dial-in.json",
-    "writer": "content/drafts/lelit-elizabeth-new-owner-bitter-shots-temperature-or-dial-in.json"
+    "writer": "content/drafts/lelit-elizabeth-new-owner-bitter-shots-temperature-or-dial-in.json",
+    "post-judge": "data/reviews/lelit-elizabeth-new-owner-bitter-shots-temperature-or-dial-in.json"
   },
   "history": [
     {
@@ -51,6 +52,13 @@
       "to": "drafted",
       "by": "writer",
       "reason": "Cards opened in full with Read this run: knowledge/machines/lelit-elizabeth.md (the only card behind the brief's claimIds and every claim cited). I read its unknown claims (offset-default, backflush-gauge-pressure) and kept both out of the body: no offset figure, no backflush or OPV value, no 15-bar pump rating. I also left out TR01 menu paths, the forum 'advanced settings' values and their author's name, thermometer methods and the 80/97 °C swing figures. The owner-brew-boiler-swing-factory report appears once, with its actual outcome: that owner found the copied settings better, which cuts against 'restore factory'. So the body frames the factory reset as removing a variable before calling support, not as a fix. The two owner-thread claims carry variantId lelit-elizabeth-gb. I use them only as single-owner anecdotes ('one owner on a coffee forum') with their real outcomes (neither owner reported a resolution), never as advice scoped to one market. The guarantee claims are market-scoped. In the body they sit in one passage scoped by what the reader sees on their own guarantee or warranty page (two years with claims to customer support, or 12 months). No market names appear outside the sources section. The claim statements keep the card's own wording, which includes 'In Great Britain' and 'In the US'. The manual's 88/92 °C is the brewing temperature. The body says once that I couldn't confirm whether the current display shows the boiler or the brewing figure, because the offset is unknown. offerIds is empty: the verdict is to keep the machine and buy nothing but a fresh bag of medium roast, which has no card, and the brief's only touchpoint is dont-buy for the owned machine. Research requests: (1) add the current PL92T user manual with the advanced menu, factory values and how to restore them. The body tells readers to ask support for factory values because the edition I read doesn't cover that menu. (2) Re-confirm the reply-level content of thread 3760, which the angle run couldn't re-fetch. The body describes those replies only in general terms. The tool elizabeth-bitter-shot-troubleshooter exists and is placed once. One optional guide link, grinder-shot-times-swing-check-before-upgrading, is used. No inline external links in the body. Description raw length is about 140 characters. I checked by reading back the drafted text: every product mention is a token, the phrase 'hands-on review' appears nowhere, the manual's fast-shot list is in the manual's order, and there are no effort or time estimates."
+    },
+    {
+      "at": "2026-12-16T09:06:39.106Z",
+      "from": "drafted",
+      "to": "briefed",
+      "by": "post-judge",
+      "reason": "Query: lelit elizabeth bitter espresso faulty temperature sensor; pages opened: 3 (https://support.clivecoffee.com/en/lelit-elizabeth-testing-the-coffee-boiler-high-limit-switch, https://somethingsbrewing.in/blogs/brewing-tips/bitter-or-sour-shots-dialing-in-perfect-espresso-with-the-lelit-elizabeth-dual-boiler, https://completehomebarista.com/faqs/brewing-methods/espresso-technique/why-does-espresso-taste-bitter/); links: 0 inline, 1 guide (budget 2). The top results were mostly home-barista.com threads about Bianca and PL62T boilers, which I skipped per the niche rule. The Clive Coffee page is the top Elizabeth result that loaded, but it covers a coffee boiler that won't heat (the high-limit switch), not bitter shots. I dropped https://coffeetime.freeflarum.com/d/1052/3 because only its title loaded (\"Lelit Elizabeth strange noises\", also off-topic). In its place I opened the Elizabeth dial-in page and the general bitter-espresso FAQ, which answer the reader's question. The draft is strong and beats all three: it is the only one that says a fast shot can taste bitter, ties a real probe fault to alarms 01/02, and gives a support route. It follows the voice, honesty and market-neutrality rules, and its ending stands alone: a fresh bag of beans, then support with a list of what you tried. offerIds is empty, which fits the keep-yours verdict; the beans have no card and the post names no product for them. One niche blocking rule fails. Steps the reader acts on give temperatures and a volume in metric only (\"88 to 92 °C\", \"from 80 to 110 °C\", \"about 30 ml in 25 seconds\"). Add the US units and this should pass."
     }
   ]
 }
