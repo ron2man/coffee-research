@@ -3,17 +3,18 @@
   "id": "lelit-elizabeth-new-owner-bitter-shots-temperature-or-dial-in",
   "type": "new-post",
   "niche": "coffee",
-  "status": "briefed",
+  "status": "drafted",
   "attempts": 0,
   "revisions": 0,
   "createdAt": "2026-12-16T03:09:01.547Z",
-  "updatedAt": "2026-12-16T07:06:03.617Z",
+  "updatedAt": "2026-12-16T08:06:54.965Z",
   "artifacts": {
     "idea": "data/ideas/lelit-elizabeth-new-owner-bitter-shots-temperature-or-dial-in.json",
     "idea-judge": "data/idea-scores/lelit-elizabeth-new-owner-bitter-shots-temperature-or-dial-in.json",
     "research": "data/research/lelit-elizabeth-new-owner-bitter-shots-temperature-or-dial-in.json",
     "angle": "data/briefs/lelit-elizabeth-new-owner-bitter-shots-temperature-or-dial-in.json",
-    "toolsmith": "data/tools/lelit-elizabeth-new-owner-bitter-shots-temperature-or-dial-in.json"
+    "toolsmith": "data/tools/lelit-elizabeth-new-owner-bitter-shots-temperature-or-dial-in.json",
+    "writer": "content/drafts/lelit-elizabeth-new-owner-bitter-shots-temperature-or-dial-in.json"
   },
   "history": [
     {
@@ -43,6 +44,13 @@
       "to": "briefed",
       "by": "angle",
       "reason": "There is a distinct contribution. On the Elizabeth, a real coffee-probe fault shows up as display alarm 01 or 02 and stops the machine. Lelit's manual also lists 'old or unsuitable coffee' as a cause of a fast shot, next to the grind. Together these give an order of checks that none of the opened pages gives. I ran two searches: the reader's question, and a forum-style query aimed at r/espresso. The forum-style query returned no Reddit threads, only Coffee Time and Home-Barista; Home-Barista was skipped per the niche guidance. I fetched six pages successfully and three are listed below. The Coffee Time HTML pages failed to load, so I used the discussion API. Caveat: this run the API returned text only for the opening posts of threads 3757, 3760 and 3489, plus Tal's post 14 in 3760, which points to the grind. The other replies cited in the owner-report claims (jhf, dfk41, dndrich, Clodius, delta76) came back empty, so this run couldn't re-confirm them. Those claims stay as the research recorded them. The writer should describe the replies only in general terms ('the replies pointed to the grind and the beans'), not quote them by name. Only a dont-buy touchpoint, because the planned ending buys nothing beyond a fresh bag of beans, which has no card."
+    },
+    {
+      "at": "2026-12-16T08:06:54.965Z",
+      "from": "briefed",
+      "to": "drafted",
+      "by": "writer",
+      "reason": "Cards opened in full with Read this run: knowledge/machines/lelit-elizabeth.md (the only card behind the brief's claimIds and every claim cited). I read its unknown claims (offset-default, backflush-gauge-pressure) and kept both out of the body: no offset figure, no backflush or OPV value, no 15-bar pump rating. I also left out TR01 menu paths, the forum 'advanced settings' values and their author's name, thermometer methods and the 80/97 °C swing figures. The owner-brew-boiler-swing-factory report appears once, with its actual outcome: that owner found the copied settings better, which cuts against 'restore factory'. So the body frames the factory reset as removing a variable before calling support, not as a fix. The two owner-thread claims carry variantId lelit-elizabeth-gb. I use them only as single-owner anecdotes ('one owner on a coffee forum') with their real outcomes (neither owner reported a resolution), never as advice scoped to one market. The guarantee claims are market-scoped. In the body they sit in one passage scoped by what the reader sees on their own guarantee or warranty page (two years with claims to customer support, or 12 months). No market names appear outside the sources section. The claim statements keep the card's own wording, which includes 'In Great Britain' and 'In the US'. The manual's 88/92 °C is the brewing temperature. The body says once that I couldn't confirm whether the current display shows the boiler or the brewing figure, because the offset is unknown. offerIds is empty: the verdict is to keep the machine and buy nothing but a fresh bag of medium roast, which has no card, and the brief's only touchpoint is dont-buy for the owned machine. Research requests: (1) add the current PL92T user manual with the advanced menu, factory values and how to restore them. The body tells readers to ask support for factory values because the edition I read doesn't cover that menu. (2) Re-confirm the reply-level content of thread 3760, which the angle run couldn't re-fetch. The body describes those replies only in general terms. The tool elizabeth-bitter-shot-troubleshooter exists and is placed once. One optional guide link, grinder-shot-times-swing-check-before-upgrading, is used. No inline external links in the body. Description raw length is about 140 characters. I checked by reading back the drafted text: every product mention is a token, the phrase 'hands-on review' appears nowhere, the manual's fast-shot list is in the manual's order, and there are no effort or time estimates."
     }
   ]
 }

@@ -1,0 +1,18 @@
+{
+  "id": "2026-12-16T08-06-54-964Z-check",
+  "agent": "writer",
+  "source": "check",
+  "at": "2026-12-16T08:06:54.964Z",
+  "itemIds": [
+    "lelit-elizabeth-new-owner-bitter-shots-temperature-or-dial-in"
+  ],
+  "findings": [
+    {
+      "severity": "minor",
+      "problem": "lelit-elizabeth-new-owner-bitter-shots-temperature-or-dial-in: {{product:bambino-plus}} is not in productIds",
+      "evidence": "deterministic check",
+      "suggestion": "Address in the prompt if it recurs."
+    }
+  ],
+  "addressedBy": null
+}
