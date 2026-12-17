@@ -1,0 +1,48 @@
+{
+  "scores": {
+    "readerValueVsCompetitors": {
+      "score": 4,
+      "reason": "The post settles the decision better than every page I opened. Whole Latte Love says steam is only 'not much longer', while the draft quotes ECM's own 6:30 for espresso against 15:00 for steam. Homegrounds gives no figures at all. Neither competitor covers unplanned use or keeping your machine. The draft sets the bar with 'That total is the bar' and keeps the reader's machine by default. It stays at 4 because the °C-only temperatures block a US reader, and because it omits Kaffeemacher's Sage Dual Boiler advice to plan for 'at least 8 minutes'. That figure matters for the candidate the post discusses most."
+    },
+    "distinctivenessVoice": {
+      "score": 4,
+      "reason": "One clear opinion opens the post: 'keep the {{product:barista-express}} or {{product:breville-oracle-jet}} you own, unless...'. The voice is human: 'If you'd still be waiting for a new machine to heat when yours would have finished both drinks, the upgrade makes your mornings slower.' The auto-off section runs long on manual detail, such as the button states, and reads more like a report there."
+    },
+    "honestyAboutLimits": {
+      "score": 4,
+      "reason": "The post states each unknown once and plainly: 'I found no figure for how long that reheat takes', 'I couldn't confirm whether current machines can switch it off', 'I did not test any of these machines'. It also weighs its sources: 'from a shop rather than an independent lab'. However, 'The Kaffeemacher figures are the only real measurements I found' overlooks that the same tester published a Sage Dual Boiler heat-up figure."
+    },
+    "evidenceIntegrity": {
+      "score": 4,
+      "reason": "The statements match the cited claims: the ECM 6:30 and 15:00 figures, the Move and Bianca measurements, the Oracle Dual Boiler's '5 minutes' and about 10 minutes for the group, and both auto-off editions. 'A coffee shop and roaster' comes from the card's source note. One generalisation goes slightly past the evidence: 'Where a maker or reviewer gives a short heat-up time, it's the espresso or boiler figure'. Also, 'the first extraction was still below 92°C at 17 minutes' sits awkwardly next to 'Kaffeemacher assumes a realistic 17 minutes' and could confuse a reader."
+    },
+    "topicFit": {
+      "score": 5,
+      "reason": "It answers the brief's thesis for the brief's reader. The real ready time is the later of the steam figure and the group time. The reader's own timing test is the bar. Auto-off and the reason Auto Start fails for an unplanned morning are covered, as are blank shots, the 'When I'd choose differently' cases and the guide link for readers whose complaint is the shot. Every mustInclude item is present."
+    }
+  },
+  "wouldForward": true,
+  "competitorComparison": [
+    {
+      "url": "https://www.wholelattelove.com/blogs/comparisons/what-does-fast-heating-mean-on-home-espresso-machines",
+      "weGiveThatTheyDont": "Steam and espresso readiness kept separate from the maker's own manual (ECM: 6:30 against 15:00), where Whole Latte Love says steam takes 'not much longer'. Measured tests against the advertised figure (Move about 9 by Profitec's definition, 17 measured). Auto-off and why timers or smart plugs fail for unplanned use. Thermoblock and ThermoJet owners and a keep-your-machine path, which the article never covers."
+    },
+    {
+      "url": "https://kaffeemacher.ch/en/blogs/kaffeewissen/sage-dual-boiler-test",
+      "weGiveThatTheyDont": "A cross-machine decision rule, the auto-off difference between manual editions (20-minute off against power save with a disable option), and a keep-yours test for fast-heating owners. Kaffeemacher gives the Sage Dual Boiler 'at least 8 minutes' plus a flush; the draft lacks that figure."
+    },
+    {
+      "url": "https://www.homegrounds.co/best-dual-boiler-espresso-machine/",
+      "weGiveThatTheyDont": "Any heat-up figures at all. Homegrounds says only that the Dual Boiler heats 'in a fraction of the time', with nothing on steam readiness, auto-off, unplanned use or keeping a Barista Express or Oracle Jet."
+    }
+  ],
+  "blockingActions": [
+    "Add °F next to every temperature in 'Don't trust the ready light for the first shot' and in the Profitec Move bullet: 'about 88°C (190°F)', 'approaches 92°C (198°F)', 'averaged 92.03°C (197.7°F), rising to 93.16°C (199.7°F)', 'still below 92°C (198°F) at 17 minutes'. The niche units rule requires both units in steps the reader acts on, and the US is the primary market."
+  ],
+  "optionalImprovements": [
+    "Ask research to add Kaffeemacher's Sage Dual Boiler test (https://kaffeemacher.ch/en/blogs/kaffeewissen/sage-dual-boiler-test: plan for 'at least 8 minutes' even if the display shows ready earlier, then a flush shot) as a card claim. Then use it in the Dual Boiler section and revise 'The Kaffeemacher figures are the only real measurements I found'.",
+    "Clarify the Move bullet so 'the first extraction was still below 92°C at 17 minutes' doesn't read as contradicting 'Kaffeemacher assumes a realistic 17 minutes'. For example, say the 17 minutes is a realistic minimum, not the point at which the machine is fully at temperature.",
+    "Soften 'Where a maker or reviewer gives a short heat-up time, it's the espresso or boiler figure' to 'usually', because the claims show this for ECM and Profitec only.",
+    "Trim the button-state detail in the auto-off section ('the MANUAL, 1 CUP and 2 CUP buttons light up (STANDBY)...'). The reader needs the ready signal and the auto-off check, not the full menu walkthrough."
+  ]
+}
