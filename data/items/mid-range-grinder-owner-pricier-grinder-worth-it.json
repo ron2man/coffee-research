@@ -3,13 +3,14 @@
   "id": "mid-range-grinder-owner-pricier-grinder-worth-it",
   "type": "new-post",
   "niche": "coffee",
-  "status": "idea",
+  "status": "idea_approved",
   "attempts": 0,
   "revisions": 0,
   "createdAt": "2026-12-17T18:09:33.022Z",
-  "updatedAt": "2026-12-17T18:09:33.022Z",
+  "updatedAt": "2026-12-17T19:06:29.827Z",
   "artifacts": {
-    "idea": "data/ideas/mid-range-grinder-owner-pricier-grinder-worth-it.json"
+    "idea": "data/ideas/mid-range-grinder-owner-pricier-grinder-worth-it.json",
+    "idea-judge": "data/idea-scores/mid-range-grinder-owner-pricier-grinder-worth-it.json"
   },
   "history": [
     {
@@ -18,6 +19,13 @@
       "to": "idea",
       "by": "idea",
       "reason": "generated"
+    },
+    {
+      "at": "2026-12-17T19:06:29.827Z",
+      "from": "idea",
+      "to": "idea_approved",
+      "by": "idea-judge",
+      "reason": "Cleared the bar at 22/30 with two recent UK signals, both from one forum (Coffee Time 3991 on 2026-11-14 and 4000 on 2026-11-23), and a real gap: the completehomebarista diminishing-returns article gives price tiers but never separates taste reasons from workflow reasons. It sits in the grinder-step-up journey; research needs a second venue, and the taste side is supported only by manufacturer promo and owner reports, so it should lean on spec pages for workflow and on blind tests such as the Tom's Guide one for taste."
     }
   ]
 }

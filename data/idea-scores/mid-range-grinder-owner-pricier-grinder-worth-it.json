@@ -1,0 +1,28 @@
+{
+  "scores": {
+    "demandEvidence": {
+      "score": 3,
+      "reason": "Two recent signals, both opened and both UK (GBP prices), from one site. https://coffeetime.freeflarum.com/api/discussions/3991 (2026-11-14) asks whether a £1,000 grinder tastes better than a £500 one and where diminishing returns start: matches. https://coffeetime.freeflarum.com/api/discussions/4000 (2026-11-23) is a DF83 owner who drinks milk drinks and asks if a £2.5k Rev Zero is overkill: matches, though the motive is partly workflow (retention, grind by weight). The card describes both accurately. Thread 3935 (2026-10-01) is related, not counted (a generic machine-vs-grinder question), so this is one independent site."
+    },
+    "competitorGap": {
+      "score": 4,
+      "reason": "Searched 'is an expensive espresso grinder worth it over mid-range grinder diminishing returns taste'. I opened completehomebarista.com/articles/progression/espresso-equipment-diminishing-returns: unsourced performance-percentage tiers, nothing on burr geometry versus workflow, no check-first step, no milk-drink rule. A Tom's Guide blind test and Home-Barista threads also rank (from the search snippet), but none gives this reader a decision rule."
+    },
+    "valueAddWithoutExperience": {
+      "score": 4,
+      "reason": "A rule that sorts upgrade reasons into cup-changing ones (burr geometry, consistency for light roasts or straight espresso) and workflow-only ones (retention, grind by weight, hopper), plus a check-first list and a milk-drinker keep path. It can beat the tier tables without tasting claims."
+    },
+    "evidenceFeasibility": {
+      "score": 3,
+      "reason": "The main decision rests on which differences between a pricier grinder and a mid-range one change the cup and which only change workflow. I opened the SCA Rev Zero entry (new.sca.coffee/entries/rev-zero): it confirms 83mm burrs, Sweep-Out zero retention and the weight module, but its flavour claims are manufacturer promotion. The Eight Ounce and Whole Latte Love product pages both returned 429. The taste half therefore rests on owner reports and blind tests: research should open the Tom's Guide blind test and the DF83 spec page next."
+    },
+    "commercialFit": {
+      "score": 4,
+      "reason": "An honest buy-or-keep decision: keep the mid-range grinder, spend on something else, or step up for a named reason, with keeping it as a full answer."
+    },
+    "overlap": {
+      "score": 4,
+      "reason": "The published grinder-shot-times-swing-check-before-upgrading is about inconsistent shots, not whether a pricier grinder tastes better for the money. smart-grinder-pro-keep-or-upgrade (status not in input) is about an entry grinder, not a mid-range one."
+    }
+  }
+}
