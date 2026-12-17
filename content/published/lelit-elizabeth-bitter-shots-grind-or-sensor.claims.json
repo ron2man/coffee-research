@@ -1,0 +1,66 @@
+{
+  "slug": "lelit-elizabeth-bitter-shots-grind-or-sensor",
+  "itemId": "lelit-elizabeth-new-owner-bitter-shots-temperature-or-dial-in",
+  "claims": [
+    {
+      "statement": "The PL92T manual lists coffee-boiler temperature probe faults as display alarms: 01 (probe in short circuit) and 02 (probe faulty or disconnected). Both disable all machine functions, and the manual says to contact the service center. It has no entry for a probe that reads incorrectly without an alarm.",
+      "claimIds": [
+        "lelit-elizabeth/manual-probe-alarms"
+      ]
+    },
+    {
+      "statement": "The PL92T manual gives as ideal parameters for espresso: 7 ± 0.5 g of ground coffee, 25 seconds to brew 30 ml, 88/92 °C when brewing and 80 °C in the cup, and 8/10 bar pressure during extraction.",
+      "claimIds": [
+        "lelit-elizabeth/manual-ideal-extraction"
+      ]
+    },
+    {
+      "statement": "The PL92T manual says that to prepare a good espresso the coffee pump pressure gauge must be in the green zone while dispensing is in progress.",
+      "claimIds": [
+        "lelit-elizabeth/manual-gauge-green-zone"
+      ]
+    },
+    {
+      "statement": "Lelit's Elizabeth PL92T user manual lists four causes for 'The coffee is dispensed too quickly and without cream': the grind is too coarse, the quantity of coffee is insufficient, the coffee has not been pressed enough, and the coffee is old or unsuitable. The fixes are to grind finer, increase the amount of coffee, press more firmly and replace the coffee.",
+      "claimIds": [
+        "lelit-elizabeth/manual-fast-shot-causes"
+      ]
+    },
+    {
+      "statement": "A UK owner (dontrok1) four days into an Elizabeth after a Bambino Plus reported shots that were burnt and bitter rather than sour: 18 g in, 36 g out, set to 93 °C, 14 s total including 3 s pre-infusion, on a DF54 with stock burrs and a medium-roast blend, with a very dry puck. They suspected the machine ran near 110 °C. Replies from jhf, dfk41, Tal, dndrich and Clodius said to grind (much) finer toward roughly 30-35 s, and Tal and Clodius also questioned the beans (Tal: burnt flavour associated with stale coffee). delta76 said the boiler runs about 10 °C above the group target and suggested trying 90 °C. The owner did not report back.",
+      "claimIds": [
+        "lelit-elizabeth/owner-fast-bitter-thread"
+      ]
+    },
+    {
+      "statement": "A different owner (ADMIR089) of a new Elizabeth PL92T reported very good shots for 2-3 days at factory settings (LCC 94-95 °C, firmware TR1). From day 4-5 the shots turned very bitter with nothing changed, at 20, 25 and 30 s and at 85-93 °C, with no visible channelling on a bottomless portafilter. They used beans from a local roaster, a medium-to-dark 80/20 Arabica-Robusta blend, and asked whether a faulty sensor could be the cause. Replies asked about roast level, bean age (Clodius: 7-30 days from roast, try other medium single origins), storage, and resetting the machine. No reply diagnosed a sensor fault.",
+      "claimIds": [
+        "lelit-elizabeth/owner-bitter-after-good-days"
+      ]
+    },
+    {
+      "statement": "In the PL92T manual edition read, the coffee boiler temperature can be set from 80 °C to 110 °C. The programming menu lists seven parameters (coffee boiler temperature, steam boiler temperature, brewing time, pre-infusion, steam boiler on/off, Celsius/Fahrenheit, dose counter), and none of them is a temperature offset.",
+      "claimIds": [
+        "lelit-elizabeth/manual-coffee-temp-range"
+      ]
+    },
+    {
+      "statement": "In Great Britain Lelit gives a voluntary 2-year manufacturer guarantee from original purchase. Claims go to Lelit Customer Support directly and are not available through retailers. Lelit repairs or replaces at its discretion and gives no refunds. A Dead on Arrival claim must be made within 30 calendar days of delivery. The guarantee doesn't affect the buyer's statutory remedies from the seller.",
+      "claimIds": [
+        "lelit-elizabeth/guarantee-gb-claim-route"
+      ]
+    },
+    {
+      "statement": "In the US, LELIT gives a 12-month limited warranty from purchase. To claim, the owner contacts LELIT Consumer Support with proof of purchase (a retailer receipt showing model, payment and date).",
+      "claimIds": [
+        "lelit-elizabeth/warranty-us-claim-route"
+      ]
+    },
+    {
+      "statement": "One owner (JGW911) who enabled the TR01 setting to show actual boiler temperatures reported the brew boiler dropping to about 80 °C after drawing water and overshooting to about 97 °C before settling at the 90 °C target under factory settings. They said the machine 'seems much better behaved' after applying the advanced settings from the forum admin's videos.",
+      "claimIds": [
+        "lelit-elizabeth/owner-brew-boiler-swing-factory"
+      ]
+    }
+  ]
+}
