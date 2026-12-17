@@ -1,10 +1,12 @@
 {
   "itemId": "lelit-elizabeth-new-owner-bitter-shots-temperature-or-dial-in",
   "slug": "lelit-elizabeth-bitter-shots-grind-or-sensor",
-  "status": "open",
+  "status": "merged",
   "branch": "publish/lelit-elizabeth-bitter-shots-grind-or-sensor",
   "sha": "439bbcb86a7cf7a0d8b8834f0732d83c22269725",
   "prUrl": "https://github.com/ron2man/coffee-research/pull/83",
   "requestedBy": "scheduler (passed the judge)",
-  "at": "2026-12-16T12:05:47.741Z"
+  "at": "2026-12-16T12:05:47.741Z",
+  "mergedAt": "2026-12-17T13:05:28.272Z",
+  "mergedBy": "scheduler (veto window passed)"
 }
