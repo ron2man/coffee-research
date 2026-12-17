@@ -3,16 +3,17 @@
   "id": "mid-range-grinder-owner-pricier-grinder-worth-it",
   "type": "new-post",
   "niche": "coffee",
-  "status": "briefed",
+  "status": "drafted",
   "attempts": 0,
   "revisions": 0,
   "createdAt": "2026-12-17T18:09:33.022Z",
-  "updatedAt": "2026-12-17T20:07:07.739Z",
+  "updatedAt": "2026-12-17T20:08:49.073Z",
   "artifacts": {
     "idea": "data/ideas/mid-range-grinder-owner-pricier-grinder-worth-it.json",
     "idea-judge": "data/idea-scores/mid-range-grinder-owner-pricier-grinder-worth-it.json",
     "research": "data/research/mid-range-grinder-owner-pricier-grinder-worth-it.json",
-    "angle": "data/briefs/mid-range-grinder-owner-pricier-grinder-worth-it.json"
+    "angle": "data/briefs/mid-range-grinder-owner-pricier-grinder-worth-it.json",
+    "writer": "content/drafts/mid-range-grinder-owner-pricier-grinder-worth-it.json"
   },
   "history": [
     {
@@ -42,6 +43,13 @@
       "to": "briefed",
       "by": "angle",
       "reason": "A distinct decision rule exists: sort the reasons for upgrading into taste and workflow, and check the current grinder first. None of the opened pages does this for an owner of a good mid-range grinder weighing one that costs several times more. Searches: (1) the reader's question as written; (2) site:reddit.com/r/espresso (no Reddit results came back; Home-Barista results not fetched per niche guidance); (3) site:coffeeforums.co.uk (site not honoured; it surfaced a singletrackworld forum thread). Fetches: the Tom's Guide /uk/ blind-test article loaded navigation only, so it isn't listed and I didn't fetch that host again. Coffee Time thread 1054 (API) loaded only posts 1 and 33, both by the original poster about a Virtuoso+, so it isn't listed. Three pages opened fully and are reviewed. The thesis leans on Niche's flat-vs-conical account (manufacturer) and one reviewer's tasting impression (owner-report tier). No claim says a pricier grinder tastes better or worse. Touchpoints: there is no primary or alternative. The only high-end flat-burr card (mazzer-philos) has no market variants, so the ending describes a burr-type change generically and links the shot-swing tool instead of naming a product. The Niche Zero and DF64 Gen 2 have cards and are grinders this reader may own, so they are dont-buy."
+    },
+    {
+      "at": "2026-12-17T20:08:49.073Z",
+      "from": "briefed",
+      "to": "drafted",
+      "by": "writer",
+      "reason": "Cards opened in full with Read this run: knowledge/grinders/niche-zero.md, knowledge/grinders/mazzer-philos.md, knowledge/grinders/df64-gen-2.md. I also read content/published/grinder-shot-times-swing-check-before-upgrading.md to keep its wording and link it rather than repeat its steps. Unknown claims respected: mazzer-philos/blind-test-vs-encore-esp-pro (the Tom's Guide result) and mazzer-philos/burr-spec-and-versions are not stated or implied. Naming: the brief says not to name the Mazzer Philos (it has no market variants), so it is not in productIds and the body calls it \"another grinder whose manual I read (named in the sources)\". The card has no price and its burr type is unknown, so I couldn't honestly call it \"pricier\" or \"flat-burr\" as the brief suggests. The flat-burr upkeep point rests on Niche's own flat-vs-conical claim instead. Research ask: confirm the Philos burr type, price tier and GB/US variants so later posts can name it. offerIds is empty: the verdict is keep and spend nothing, and no step uses a consumable that has a card. The brief's touchpoints are all dont-buy. The conditional purchase (a grinder of the other burr type) is described generically because no card covers a suitable product. Missing: a high-end flat-burr grinder card with market variants, and a guide such as 'conical-to-flat-burr-grinder-switch'. The DF64 Gen 2 card has no zeroing procedure and no retention claim, so the body says once that I haven't read either. Research ask: add those. Tool used: grinder-shot-swing-troubleshooter. No card statement contains the phrase the lint forbids."
     }
   ]
 }
