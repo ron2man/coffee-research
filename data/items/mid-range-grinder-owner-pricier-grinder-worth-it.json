@@ -3,15 +3,16 @@
   "id": "mid-range-grinder-owner-pricier-grinder-worth-it",
   "type": "new-post",
   "niche": "coffee",
-  "status": "researched",
+  "status": "briefed",
   "attempts": 0,
   "revisions": 0,
   "createdAt": "2026-12-17T18:09:33.022Z",
-  "updatedAt": "2026-12-17T20:04:47.506Z",
+  "updatedAt": "2026-12-17T20:07:07.739Z",
   "artifacts": {
     "idea": "data/ideas/mid-range-grinder-owner-pricier-grinder-worth-it.json",
     "idea-judge": "data/idea-scores/mid-range-grinder-owner-pricier-grinder-worth-it.json",
-    "research": "data/research/mid-range-grinder-owner-pricier-grinder-worth-it.json"
+    "research": "data/research/mid-range-grinder-owner-pricier-grinder-worth-it.json",
+    "angle": "data/briefs/mid-range-grinder-owner-pricier-grinder-worth-it.json"
   },
   "history": [
     {
@@ -34,6 +35,13 @@
       "to": "researched",
       "by": "research",
       "reason": "The decision can be answered from supported claims as a decision rule. Pick a grinder by burr profile (flat for flavour separation, conical for body), by workflow (retention, dosing) and by whether the current grinder is calibrated, not by price. Keeping the current grinder is a full answer. The rule rests on Niche Coffee's own flat-vs-conical page (a maker of both burr types), one reviewer's side-by-side tasting (Coffee Kev, tied to Cworks), and the Niche and Mazzer calibration and alignment claims already on the cards. The writer must not claim blind tests show pricier grinders taste better or worse. The one blind test found (Tom's Guide, Mazzer Philos vs Encore ESP Pro) could not be read and stays unknown. Naming limits: the Mazzer Philos has no market variants because Mazzer's product page returned HTTP 500, so it can't be named as a product yet, only described generically. The DF83 and Ceado Rev Zero from the demand signals have no cards and aren't in the catalog. Cards changed: niche-zero (2 new claims, now 13) and mazzer-philos (1 unknown claim). Neither needs splitting."
+    },
+    {
+      "at": "2026-12-17T20:07:07.739Z",
+      "from": "researched",
+      "to": "briefed",
+      "by": "angle",
+      "reason": "A distinct decision rule exists: sort the reasons for upgrading into taste and workflow, and check the current grinder first. None of the opened pages does this for an owner of a good mid-range grinder weighing one that costs several times more. Searches: (1) the reader's question as written; (2) site:reddit.com/r/espresso (no Reddit results came back; Home-Barista results not fetched per niche guidance); (3) site:coffeeforums.co.uk (site not honoured; it surfaced a singletrackworld forum thread). Fetches: the Tom's Guide /uk/ blind-test article loaded navigation only, so it isn't listed and I didn't fetch that host again. Coffee Time thread 1054 (API) loaded only posts 1 and 33, both by the original poster about a Virtuoso+, so it isn't listed. Three pages opened fully and are reviewed. The thesis leans on Niche's flat-vs-conical account (manufacturer) and one reviewer's tasting impression (owner-report tier). No claim says a pricier grinder tastes better or worse. Touchpoints: there is no primary or alternative. The only high-end flat-burr card (mazzer-philos) has no market variants, so the ending describes a burr-type change generically and links the shot-swing tool instead of naming a product. The Niche Zero and DF64 Gen 2 have cards and are grinders this reader may own, so they are dont-buy."
     }
   ]
 }

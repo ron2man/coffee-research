@@ -1,0 +1,76 @@
+{
+  "thesis": "Keep your mid-range espresso grinder unless you can name a specific thing it can't do, such as a different burr profile or a workflow change.",
+  "reader": "A home espresso owner (any market) with a good mid-range single-dose or hopper grinder (for example a {{product:niche-zero}} or {{product:df64-gen-2}}) on a capable machine. They mostly drink espresso or milk drinks and are tempted by grinders costing two to five times as much.",
+  "readerDecision": "Keep the current grinder (after checking calibration and alignment), change burr type for a different flavour profile, or step up for a specific workflow reason. Spending nothing is a full answer.",
+  "whatCompetitorsMiss": [
+    "The coffeeblog guide stops at the mid-range and says beans matter more than the grinder. The Espresso Aficionados page says upgrading past the mid-range won't noticeably improve taste for medium roasts, and that flat and conical burrs 'just taste different'. Neither turns this into a rule that sorts the reader's reason for upgrading into 'changes the profile', 'changes the workflow' or 'no concrete reason, keep it'.",
+    "None of the three pages tells an owner to recalibrate or re-zero their current grinder before deciding. The Espresso Aficionados page mentions alignment and calibration loss only as grinder traits and mods, and the coffeeblog guide notes only that re-zeroing a Niche is hard to get exactly back.",
+    "No page points out that a pricier flat-burr grinder brings its own upkeep: alignment depends on clean mating surfaces when the burrs are refitted, and the manufacturer calls flat burrs less forgiving to dial in. One owner who moved up still had big shot-time swings until they recalibrated.",
+    "The forum thread is anecdote both ways ('the coffee is far better' against 'emperor's new clothes') with no way for the reader to tell which camp their own setup puts them in."
+  ],
+  "ourContribution": "decision-rule",
+  "contributionDetail": "Rule: name your reason, then match it to what a grinder can change.\n\n0. Check yours first (one short section). Re-zero or recalibrate your current grinder. Niche says a misaligned zero point gives coarser grinds than the setting shows, and it recommends recalibrating every 3 to 6 months and after any deep clean (niche-zero/calibration-zero-point, niche-zero/calibration-when). If your grinder is flat-burr and you have had the burrs out, cleaning the mating surfaces before refitting is what keeps them aligned (mazzer-philos/alignment-clean-mating-surfaces; that is a pricier grinder's manual, and applying the same care to flat-burr grinders in general is editorial judgement). If shots swing at the same setting, send the reader to {{guide:grinder-shot-times-swing-check-before-upgrading|checking shot-time swings before upgrading a grinder}} and the grinder-shot-swing-troubleshooter tool in one line. Don't repeat its steps.\n\n1. Reason 'I just want better-tasting shots' with no profile in mind: keep yours. Niche, which makes both burr types, says neither is definitively better (niche-zero/burr-type-profile-manufacturer). One reviewer couldn't taste a clarity or body difference between a conical Niche Zero and a flat-burr DF64 (niche-zero/reviewer-no-clarity-body-difference-vs-df64). Present this as a manufacturer account plus one reviewer impression, not proof. Concluding that price alone isn't a reason is editorial judgement.\n\n2. Reason 'I want a different profile': more flavour separation (flat, per Niche) or more traditional body with blended flavours (conical, per Niche). This is a change of burr type, not of price tier. The cost: flat burrs are 'typically less forgiving' to dial in and need accurate alignment (niche-zero/burr-type-profile-manufacturer). If you already have the burr type that gives the profile you want, this branch says keep.\n\n3. Reason 'workflow' (less retention, single dosing, less purging): first check whether your grinder's maker already claims it (for example, Niche describes the Niche Zero as 'virtually zero retention', a manufacturer description, not a measurement: niche-zero/retention-manufacturer). If yours already does what you want, keep it. If it genuinely can't, a workflow step-up is a legitimate reason, but buy it for that and don't expect the cup to change (editorial judgement).\n\n4. Expectation check for anyone still buying: a pricier grinder doesn't end dialling-in. One owner who moved up to a pricier flat-burr grinder saw a one-step setting change swing shots from 42 s to 15 s, and only reported somewhat more consistent shots after recalibrating (mazzer-philos/owner-recalibration-helped).\n\nEnding: if the checks pass and none of branches 2 or 3 applies, keep the grinder and spend nothing. If branch 2 applies, the smallest sensible change is a grinder of the other burr type, described generically with no product named.",
+  "mustInclude": [
+    "Recommendation up front: keep your mid-range grinder unless you can name a profile or workflow reason it can't meet. 'No concrete reason' means keep it and spend nothing.",
+    "A test the reader runs on what they own: re-zero or recalibrate the current grinder, then pull a few shots on the same beans at the same dose before deciding. Point to {{guide:grinder-shot-times-swing-check-before-upgrading|checking shot-time swings before upgrading a grinder}} for inconsistency.",
+    "Label the flat-vs-conical description as Niche's own characterisation (a maker of both burr types), and the Niche Zero vs DF64 tasting as one reviewer's impression with a commercial tie (he runs a coffee company). Neither is a measurement.",
+    "Say plainly that we found no evidence we could read that a pricier grinder makes espresso taste better or worse, and that this post doesn't claim either.",
+    "The pricier grinder still needs work: flat burrs are less forgiving to dial in and depend on alignment after cleaning, and one owner's shots still swung until they recalibrated.",
+    "For milk-drink-only readers who are happy with their consistency, say that keeping the grinder is the full answer (editorial judgement, labelled as such).",
+    "The advice is the same in every market. Name grinders only with {{product:niche-zero}} and {{product:df64-gen-2}}, and describe any pricier grinder by type (flat-burr, single-dose or hopper) rather than by name."
+  ],
+  "leaveOut": [
+    "Any prices, price tiers, currency amounts or 'performance percentage' figures, including the 'sweet spot' tiers from other sites.",
+    "The Tom's Guide result and any other test result we couldn't read (the Kaffeemacher final ranking, Clive Coffee's triangle test, Home-Barista threads): unknown.",
+    "Mazzer Philos, DF83, Ceado Rev Zero, Weber, Lagom and other models with no card or market variants: don't name them.",
+    "Particle-distribution terms (unimodal or bimodal) presented as measured fact, and any burr size or spec claims for pricier grinders.",
+    "Spec tables, grinder history, generic tips about bean freshness and water, and rankings of pricier grinders.",
+    "Claims of hands-on tasting or comparison by us."
+  ],
+  "assets": [
+    "grinder-shot-swing-troubleshooter"
+  ],
+  "offerTouchpoints": [
+    {
+      "productId": "niche-zero",
+      "role": "dont-buy"
+    },
+    {
+      "productId": "df64-gen-2",
+      "role": "dont-buy"
+    },
+    {
+      "role": "dont-buy"
+    }
+  ],
+  "claimIds": [
+    "niche-zero/burr-type-profile-manufacturer",
+    "niche-zero/reviewer-no-clarity-body-difference-vs-df64",
+    "niche-zero/calibration-zero-point",
+    "niche-zero/calibration-when",
+    "niche-zero/retention-manufacturer",
+    "mazzer-philos/alignment-clean-mating-surfaces",
+    "mazzer-philos/owner-recalibration-helped"
+  ],
+  "competitorsReviewed": [
+    {
+      "url": "https://coffeeblog.co.uk/worth-buying-expensive-coffee-grinder/",
+      "summary": "Opened this run (first 100,000 of about 102,500 characters read). Coffee Kev, founder of a coffee company, with affiliate codes, lists UK grinders up to a mid-range grind-by-weight hopper model. He says diminishing returns creep in at the low mid-range, that beans matter more than any grinder, and that the flat-vs-conical split is 'more true in theory than in practice'. He couldn't taste a clarity or body difference between Niche Zero and DF64 but preferred the Zero's workflow. What it misses for this reader: it stops below the tier they're weighing, gives no keep-or-step-up rule for someone who already owns a good grinder, and offers no calibration check (only a remark that re-zeroing a Niche is hard to get exactly back)."
+    },
+    {
+      "url": "https://singletrackworld.com/forum/topic/grinder-dilemma-niche-zero-or-df64/page/2",
+      "summary": "Opened this run (forum thread, page 2 only; page 1 not read). UK posters split: the topic starter reports clearer light roasts after moving to a DF64 Gen 2 and near-zero retention; another says a Niche beats a rebuilt older commercial grinder; others say they taste no difference or call it 'the emperor's new clothes'. The consensus is 'rapidly diminishing returns'. What it misses for this reader: it's all anecdote with no way to tell taste reasons from workflow reasons, and there is no advice to check calibration or alignment on the grinder they already own."
+    },
+    {
+      "url": "https://superjulian.github.io/website/recommendations/midrange-grinders.html",
+      "summary": "Opened this run. An Espresso Aficionados community guide (2021, no named author) says upgrading past the mid-range won't noticeably improve taste for medium and medium-dark roasts, that flat and conical burrs 'just taste different', and that alignment makes some flat-burr grinders go from 'okay' to 'exceptional'. It praises or faults grinders on single-dosing workflow. What it misses for this reader: it defers light roasts and high-end grinders to another page, leaves the decision 'up to your personal values', and never tells the reader to check their own grinder before spending. It's also dated, with models current in 2021."
+    }
+  ],
+  "titleOptions": [
+    "Good espresso grinder already? Name your reason before paying more",
+    "Is a pricier espresso grinder worth it? Check yours first",
+    "Mid-range espresso grinder: when stepping up actually changes things"
+  ],
+  "slug": "mid-range-grinder-pricier-upgrade-worth-it",
+  "metaDescription": "Own a good mid-range espresso grinder? A simple rule for when a pricier one is worth it, and the checks to run on yours before spending anything."
+}
