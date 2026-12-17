@@ -66,7 +66,7 @@
       "suggestion": "Tuner: close that finding and drop the 'Spend searches only on cards in this input' prompt change, since the judge already does this."
     }
   ],
-  "addressedBy": null,
+  "addressedBy": "idea-judge-2026-12-15T10-06-22-246Z",
   "summary": "The decisions in this batch are sound and accurate. The steam card was rejected correctly because no signal matched its trigger. The funnel card's claims checked out against Best Buy and Breville. The pod card's advance is defensible on two UK signals. The biggest fix is still output reliability: StructuredOutput failed to parse on the first call again on 2026-12-11 and 2026-12-13, after two critic findings. Second, the judge advances cards without trying to open the primary source or the top competitor page.",
   "keep": [
     "Trigger matching on signals: the steam card's demand stayed at 3 because 'neither person asks the clear-or-claim question', and the pod card's reason flags two specific overstatements (no single dial-in ask, 'the Sage itself too much faff') so research doesn't inherit them.",

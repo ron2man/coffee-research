@@ -1,7 +1,7 @@
 {
   "id": "idea-judge-2026-12-15T10-06-22-246Z",
   "agent": "idea-judge",
-  "status": "open",
+  "status": "applied",
   "at": "2026-12-15T10:06:22.246Z",
   "summary": "Count focus journeys as in focus, and use focus only to break ties between cards that already clear the bar. Make the judge try the primary source and open the named competitor page before advancing a card. Score journey topics against generic roundups. End the prompt with an output checklist that shows the call shape, drop the search-budget sentence that came from a misread, and add coffee notes on the Smart Grinder Pro manual and on Seattle Coffee Gear 429s.",
   "changes": [
@@ -25,5 +25,7 @@
     "2026-12-13T22-06-26-871Z-critic"
   ],
   "notAddressed": [],
-  "niche": "coffee"
+  "niche": "coffee",
+  "appliedAt": "2026-12-17T11:05:28.947Z",
+  "appliedBy": "scheduler (no veto in 48h)"
 }
