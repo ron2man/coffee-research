@@ -2,11 +2,6 @@
   "schemaVersion": 1,
   "active": [
     {
-      "productId": "breville-oracle-jet",
-      "since": "2026-12-03T07:05:43.071Z",
-      "reason": "score 82.01: 27 problem searches, 123 troubleshooting rows, 5 documents, same brand as the cluster"
-    },
-    {
       "productId": "breville-oracle-dual-boiler",
       "since": "2026-12-04T07:05:43.962Z",
       "reason": "score 56.7: 18 problem searches, 151 troubleshooting rows, 7 documents, same brand as the cluster"
@@ -15,6 +10,11 @@
       "productId": "breville-oracle-touch",
       "since": "2026-12-15T13:05:24.557Z",
       "reason": "score 100: 32 problem searches, 150 troubleshooting rows, 6 documents, same brand as the cluster"
+    },
+    {
+      "productId": "breville-barista-express-impress",
+      "since": "2026-12-17T14:05:23.898Z",
+      "reason": "score 118.75: 38 problem searches, 140 troubleshooting rows, 7 documents, same brand as the cluster"
     }
   ],
   "covered": [
@@ -53,10 +53,16 @@
       "at": "2026-12-15T13:05:24.557Z",
       "guides": 3,
       "reason": "idea queue empty; most covered active product (3 guides)"
+    },
+    {
+      "productId": "breville-oracle-jet",
+      "at": "2026-12-17T14:05:23.898Z",
+      "guides": 3,
+      "reason": "idea queue empty; most covered active product (3 guides)"
     }
   ],
   "excluded": [],
-  "lastReviewAt": "2026-12-16T13:05:32.331Z",
+  "lastReviewAt": "2026-12-17T14:05:23.898Z",
   "history": [
     {
       "at": "2026-11-28T17:05:14.718Z",
@@ -606,6 +612,110 @@
       "scores": [],
       "probe": null,
       "note": "no change"
+    },
+    {
+      "at": "2026-12-17T14:05:23.898Z",
+      "trigger": "idea queue empty",
+      "added": [
+        "breville-barista-express-impress"
+      ],
+      "removed": [
+        {
+          "productId": "breville-oracle-jet",
+          "guides": 3,
+          "reason": "idea queue empty; most covered active product (3 guides)"
+        }
+      ],
+      "scores": [
+        {
+          "productId": "breville-barista-express-impress",
+          "category": "machines",
+          "brand": "breville",
+          "troubleshooting": 140,
+          "documents": 7,
+          "material": 2.5,
+          "adjacent": true,
+          "demand": 38,
+          "examples": [
+            "descaling my breville barista express impress",
+            "how do you increase pressure on breville barista express",
+            "perfect settings for breville barista express",
+            "breville barista express touch review",
+            "breville barista express settings"
+          ],
+          "score": 118.75
+        },
+        {
+          "productId": "breville-barista-touch",
+          "category": "machines",
+          "brand": "breville",
+          "troubleshooting": 106,
+          "documents": 9,
+          "material": 2.46,
+          "adjacent": true,
+          "demand": 29,
+          "examples": [
+            "why is my breville barista touch not brewing",
+            "why is my breville barista touch leaking water",
+            "breville barista touch tamper size",
+            "breville barista touch not working",
+            "breville barista touch won't turn on"
+          ],
+          "score": 89.18
+        },
+        {
+          "productId": "baratza-vario-plus",
+          "category": "grinders",
+          "brand": "baratza",
+          "troubleshooting": 9,
+          "documents": 8,
+          "material": 1.85,
+          "adjacent": false,
+          "demand": 6,
+          "examples": [
+            "baratza vario problems",
+            "baratza vario troubleshooting",
+            "baratza repair program",
+            "baratza customer support",
+            "how to clean baratza"
+          ],
+          "score": 11.1
+        },
+        {
+          "productId": "df64-gen-2",
+          "category": "grinders",
+          "brand": "turin",
+          "troubleshooting": 13,
+          "documents": 3,
+          "material": 1.83,
+          "adjacent": false,
+          "demand": 3,
+          "examples": [
+            "the solo df64 gen 2 grinder with dlc burrs",
+            "the solo df64 gen 2 grinder with red speed burrs",
+            "the solo df64 gen 2 grinder"
+          ],
+          "score": 5.49
+        },
+        {
+          "productId": "ecm-synchronika-ii",
+          "category": "machines",
+          "brand": "ecm",
+          "troubleshooting": 12,
+          "documents": 2,
+          "material": 1.78,
+          "adjacent": false,
+          "demand": 1,
+          "examples": [
+            "ecm synchronika price"
+          ],
+          "score": 1.78
+        }
+      ],
+      "probe": {
+        "asked": 48,
+        "failed": 0
+      }
     }
   ]
 }

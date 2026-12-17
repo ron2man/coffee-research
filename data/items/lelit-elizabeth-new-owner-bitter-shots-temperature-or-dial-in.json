@@ -3,11 +3,11 @@
   "id": "lelit-elizabeth-new-owner-bitter-shots-temperature-or-dial-in",
   "type": "new-post",
   "niche": "coffee",
-  "status": "passed",
+  "status": "published",
   "attempts": 0,
   "revisions": 1,
   "createdAt": "2026-12-16T03:09:01.547Z",
-  "updatedAt": "2026-12-16T12:05:47.091Z",
+  "updatedAt": "2026-12-17T14:05:29.184Z",
   "artifacts": {
     "idea": "data/ideas/lelit-elizabeth-new-owner-bitter-shots-temperature-or-dial-in.json",
     "idea-judge": "data/idea-scores/lelit-elizabeth-new-owner-bitter-shots-temperature-or-dial-in.json",
@@ -74,6 +74,13 @@
       "to": "passed",
       "by": "post-judge",
       "reason": "Query: lelit elizabeth bitter espresso faulty temperature sensor; pages opened: 3 (https://support.clivecoffee.com/en/lelit-elizabeth-testing-the-coffee-boiler-high-limit-switch, https://somethingsbrewing.in/blogs/brewing-tips/bitter-or-sour-shots-dialing-in-perfect-espresso-with-the-lelit-elizabeth-dual-boiler, https://completehomebarista.com/faqs/brewing-methods/espresso-technique/why-does-espresso-taste-bitter/); links: 0 inline, 1 guide (budget 2). Most top results were home-barista.com threads about the Bianca and PL62T, skipped under the niche rule. The Clive Coffee Lucca A53 probe page covers a different machine, so I skipped it. The Clive Coffee Elizabeth page loaded, but it covers a coffee boiler that won't heat, not bitter shots. The coffeetime /d/1052 result is a thread about strange noises, so I didn't use it. To get pages that answer the reader's question, I also opened the Elizabeth dial-in page and the general bitter-espresso FAQ. The revision fixed last run's blocking units: \"about 30 ml (1 fl oz)\", \"88 to 92 °C (190 to 198 °F)\" and \"80 to 110 °C (176 to 230 °F)\". No step the reader acts on still gives a single-unit temperature, weight or volume. The dose in grams is the allowed exception, and bar is a pressure, which the units rule doesn't cover. The post beats all three pages. It is the only one that explains a fast shot that tastes bitter, names alarm 01/02 as the sign of a real probe fault, and gives a support route. It stays market-neutral: the guarantee passage is scoped by what the reader sees on their own guarantee page, and Lelit is the same brand in both markets. The ending stands alone: a fresh bag of medium roast, then the factory values, then support with a list of what you tried. offerIds is empty, which fits the keep-yours verdict. The beans have no card, and the post names no product for them. The automated checks have no blocking items."
+    },
+    {
+      "at": "2026-12-17T14:05:29.184Z",
+      "from": "passed",
+      "to": "published",
+      "by": "scheduler",
+      "reason": "content/published/lelit-elizabeth-bitter-shots-grind-or-sensor.md is on main"
     }
   ]
 }
