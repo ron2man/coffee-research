@@ -1,0 +1,92 @@
+{
+  "thesis": "If you make coffee at unplanned times, judge a boiler machine by its real time to steam and a warm group, not its advertised figure, and keep your fast-heating machine unless steaming speed matters more.",
+  "reader": "An owner of a fast-heating machine ({{product:barista-express}} or {{product:breville-oracle-jet}}) who makes their first coffee at unpredictable times, so a timer or smart plug won't help. A partner now drinks lattes, and the owner is shortlisting a dual boiler or other prosumer machine.",
+  "readerDecision": "Buy a boiler machine whose real ready time (steam and a warm group) fits how long they will wait, or keep the fast-heating machine they own and accept brewing and steaming one after the other.",
+  "whatCompetitorsMiss": [
+    "None of the opened pages separates espresso-ready from steam-ready using a maker's own figures. Whole Latte Love says a dual boiler's steam boiler takes only 'a bit longer' than advertised, but ECM's own Synchronika II manual gives about 6:30 for espresso and about 15:00 for steam.",
+    "None of the opened pages cites a measured test against the maker's figure. Whole Latte Love and Cliff & Pebble quote listing figures or ranges, while Kaffeemacher's Scace tests put the Profitec Move at a realistic 17 minutes (Profitec's own definition is about 9) and the Lelit Bianca V3 at 17 minutes.",
+    "All three opened pages offer a smart plug, a timer or the machine's own scheduler as the fix, which doesn't help someone whose first coffee comes any time across a whole morning. Cliff & Pebble's only fallback is a blank shot, and it says that doesn't replace waiting.",
+    "The OzBargain thread mentions in passing that one owner's Dual Boiler switches off after 20 minutes and that newer ones can disable it. No page ties this to the market: the UK and EU manuals say 20 minutes with no option to disable it, while the US manual has a 1-hour power save, a 4-hour auto-off and an option to disable it. For a UK owner, 'just leave it on' fails.",
+    "No opened page tells an owner of a fast-heating machine to keep it. The OzBargain commenters say boiler machines suit frequent steaming and leave it there. Cliff & Pebble's keep-your-machine advice applies only to E61 owners, who are told to buy a smart plug."
+  ],
+  "ourContribution": "decision-rule",
+  "contributionDetail": "DECISION RULE: a boiler machine passes only if its real ready time is shorter than the wait the reader will accept on an unplanned morning.\n\nStep 1, the reader's own test on the machine they own: on a normal morning, time from switch-on to (a) first shot pulled and (b) the partner's milk steamed, done one after the other. Note how many mornings need two or more milk drinks. The total is the bar. Their machine can't brew and steam at the same time (barista-express/no-simultaneous-brew-steam, breville-oracle-jet/no-simultaneous-brew-steam-review). That sequence is the only real cost of keeping it, and it heats fast: the Oracle Jet manual says 'ready to go in seconds' (breville-oracle-jet/thermojet-ready-seconds), and the Barista Express uses a Thermocoil with PID, not a boiler (barista-express/heating-thermocoil-pid).\n\nStep 2, the real ready time for each candidate is the later of the maker's steam figure and a measured or realistic group time, never the advertised espresso figure. Documented cases:\n- ECM Synchronika II: about 6:30 for espresso and about 15:00 for steam, plus portafilter warm-up advice (ecm-synchronika-ii/heatup-manual).\n- Profitec Move: Profitec defines about 9 minutes, Kaffeemacher assumed a realistic 17, the first shot is about 88°C and nears 92°C only on the third shot after blank shots (profitec-move/heatup-measured).\n- Lelit Bianca V3: measured 17 minutes to target temperature with a warm portafilter (lelit-bianca/heatup-measured-v3).\n- Oracle Dual Boiler: one reviewer says 'ready after 5 minutes', but the group and portafilter take about 10 minutes to warm evenly (breville-oracle-dual-boiler/review-warmup-and-value).\n- A machine with no maker's steam figure and no measured test: treat its heat-up time as unknown, not as the advertised number. This is editorial judgement.\n\nStep 3, the {{product:sage-dual-boiler}} caveat. The manuals give no heat-up minutes, and 'ready' means the power light stops flashing (sage-dual-boiler/ready-signal). It can brew and steam at the same time (sage-dual-boiler/simultaneous-brewing-and-steaming). The UK and EU manuals say it turns off after 20 idle minutes, and the UK menu lists no way to disable that (sage-dual-boiler/auto-off-gb-eu). The US version enters power save after 1 hour, turns off after 4 hours and lets you disable auto-off (sage-dual-boiler/power-save-us). Auto Start runs at a fixed time, and the US manual suggests 15 minutes ahead (sage-dual-boiler/auto-start-lead-time). That suits a fixed routine, not an unplanned one. So for an unplanned morning the UK/EU machine starts from cold each time. The US machine can wait in power save, though this research has no figure for how quickly it heats back up from power save.\n\nStep 4, the verdict:\n(a) Every candidate's real ready time is longer than the reader's wait → keep the machine they own and brew, then steam (dont-buy).\n(b) They will wait about 15 minutes, and milk drinks back to back are a daily pain → a dual boiler that can brew and steam at once is worth it: the {{product:sage-dual-boiler}}, with the market caveat, or the {{product:ecm-synchronika-ii}}, which has the clearest maker steam figure.\n(c) They need a hot first shot within minutes and also simultaneous steaming → no machine in this research documents both. Say so plainly and keep the current machine. This is editorial judgement from the claims above.\n\nFor whether the grinder, not the machine, is the bottleneck, give one line and link the existing Barista Express upgrade guide instead of repeating it.",
+  "mustInclude": [
+    "The first paragraph gives the verdict: an advertised heat-up time is usually the espresso figure, steam and a warm group take longer, and an owner of a fast-heating machine who makes coffee at unplanned times should keep it unless brewing and steaming at the same time is worth that wait.",
+    "The reader's own test on the machine they own: time switch-on to first shot and to steamed milk, done one after the other, on a normal morning, and count the mornings with two or more milk drinks. That total is the bar a new machine must beat.",
+    "The 'real ready time' rule (the later of the maker's steam figure and the measured group time) with the documented cases: ECM Synchronika II at about 6:30 for espresso and about 15:00 for steam, the Profitec Move at about 9 by Profitec's definition and a realistic 17 when measured, the Lelit Bianca V3 measured at 17 minutes, and the Oracle Dual Boiler at about 5 minutes to ready but about 10 for the group and portafilter. Attribute each figure to its source type (manual, measured test, one reviewer), with no 'we tested'.",
+    "Blank shots: the Profitec Move's first shot is about 88°C and nears 92°C only by the third shot, after blank shots. ECM advises leaving the portafilter in the group or warming a cold one with a flush. Plan for this rather than trusting the ready light.",
+    "The market difference, stated plainly: the UK/EU Dual Boiler switches off after 20 idle minutes with no disable option in the UK manual, while the US version has a 1-hour power save, a 4-hour auto-off and an option to disable auto-off. Auto Start runs only at a fixed clock time.",
+    "Why smart plugs and timers, the usual advice, don't solve an unplanned morning, in one or two sentences.",
+    "A 'When I'd choose differently' section: if the reader will accept about a 15-minute wait and makes milk drinks back to back daily, a dual boiler that brews and steams at once ({{product:sage-dual-boiler}} with its auto-off caveat, or {{product:ecm-synchronika-ii}}) is the sensible purchase.",
+    "Link {{guide:upgrade-from-barista-express-worth-it|finding your Barista Express bottleneck before upgrading}} for readers whose real complaint is the shot, not the wait."
+  ],
+  "leaveOut": [
+    "Prices, retailers and price comparisons in any market.",
+    "Wendougee Lita and Gemilai Ele: no manufacturer or measured heat-up data. Don't name them or repeat their advertised 5–10 minutes or the forum owner's report of about 30 minutes.",
+    "Any minutes figure for the Sage/Breville Dual Boiler's heat-up or group stabilisation (3–15 minutes from forums, the 15 minutes attributed to Breville on Home-Barista, CHOICE figures). None is documented. Use only the ready signal and the US Auto Start advice.",
+    "Any claim that UK firmware can disable auto-off. This is unconfirmed.",
+    "Lelit Elizabeth heat-up figures: not on a card yet.",
+    "Lelit Victoria and single boilers generally: they don't meet the reader's milk need.",
+    "Standalone milk frothers and any specific frother product: not researched and no card.",
+    "Retailer figures from Whole Latte Love or Cliff & Pebble listings, spec tables of heat-up times, the history of the E61 and generic tips on leaving machines on.",
+    "US 115 V heat-up times for the ECM Synchronika II: only the 230 V manual was checked. Don't extrapolate."
+  ],
+  "assets": [
+    "unplanned-coffee-heat-up-picker"
+  ],
+  "offerTouchpoints": [
+    {
+      "productId": "barista-express",
+      "role": "dont-buy"
+    },
+    {
+      "productId": "breville-oracle-jet",
+      "role": "dont-buy"
+    },
+    {
+      "productId": "sage-dual-boiler",
+      "role": "primary"
+    },
+    {
+      "productId": "ecm-synchronika-ii",
+      "role": "alternative"
+    }
+  ],
+  "claimIds": [
+    "breville-oracle-jet/thermojet-ready-seconds",
+    "breville-oracle-jet/no-simultaneous-brew-steam-review",
+    "barista-express/heating-thermocoil-pid",
+    "barista-express/no-simultaneous-brew-steam",
+    "sage-dual-boiler/ready-signal",
+    "sage-dual-boiler/auto-off-gb-eu",
+    "sage-dual-boiler/power-save-us",
+    "sage-dual-boiler/auto-start-lead-time",
+    "sage-dual-boiler/simultaneous-brewing-and-steaming",
+    "ecm-synchronika-ii/heatup-manual",
+    "profitec-move/heatup-measured",
+    "lelit-bianca/heatup-measured-v3",
+    "breville-oracle-dual-boiler/review-warmup-and-value"
+  ],
+  "competitorsReviewed": [
+    {
+      "url": "https://ozbargain.com.au/node/690232",
+      "summary": "Opened this run. A forum thread in which a Barista Touch owner asks how long the Breville Dual Boiler takes from power-on to first shot. Commenters give 3–10 minutes, say steam lags the brew boiler and say the group and portafilter need about 15–20 minutes. One mentions a 20-minute auto-off on their unit and says newer units can disable it. Opinions on blank shots differ. What it misses for this reader: no maker or measured figures, no link between auto-off and the market variant or unplanned use, and no answer on whether to keep the fast-heating machine they already own."
+    },
+    {
+      "url": "https://www.wholelattelove.com/blogs/comparisons/what-does-fast-heating-mean-on-home-espresso-machines",
+      "summary": "Opened this run. A retailer article listing heat-up times from its own listings (Synchronika II 6 or 6.5 min, Move 8 or 9, E61 25–30). It correctly says brewing needs a hot boiler, group and portafilter, but claims the steam boiler takes only 'a bit longer' than advertised. What it misses: no thermoblock, Breville or Sage machines, no auto-off, scheduling or a smart plug as the only fix for waiting, and no advice to keep a machine you own."
+    },
+    {
+      "url": "https://cliffandpebble.com/blogs/our-blog/espresso-machines-fast-warm-up-time",
+      "summary": "Opened this run. A retailer buying guide ranking machines by warm-up range: Bambino Plus under 1 min, Barista Express Impress 1–3, Oracle Jet 3–5, Lelit Victoria 5–10, E61 machines 15–30. It explains that an E61 boiler is ready long before the group and suggests a blank shot in a hurry. What it misses: no separate steam figures, no measured tests, a smart plug as the fix for E61 owners (useless for unplanned use) and no advice for owners of fast-heating machines weighing a move to a boiler."
+    }
+  ],
+  "titleOptions": [
+    "Coffee at random times? How fast boiler machines are really ready",
+    "Moving up from a fast-heating machine? Check time to steam first",
+    "Dual boiler for unplanned coffee? Judge it by real time to steam"
+  ],
+  "slug": "fast-heat-up-machine-unplanned-coffee-real-ready-time",
+  "metaDescription": "Advertised heat-up times rarely mean ready to steam. Compare real ready times for unplanned coffee, and see when to keep the fast machine you own."
+}

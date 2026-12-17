@@ -3,15 +3,16 @@
   "id": "sage-owner-moving-up-fast-heat-up-for-unpredictable-mornings",
   "type": "new-post",
   "niche": "coffee",
-  "status": "researched",
+  "status": "briefed",
   "attempts": 0,
   "revisions": 0,
   "createdAt": "2026-12-16T23:12:20.869Z",
-  "updatedAt": "2026-12-17T01:10:40.668Z",
+  "updatedAt": "2026-12-17T02:07:47.816Z",
   "artifacts": {
     "idea": "data/ideas/sage-owner-moving-up-fast-heat-up-for-unpredictable-mornings.json",
     "idea-judge": "data/idea-scores/sage-owner-moving-up-fast-heat-up-for-unpredictable-mornings.json",
-    "research": "data/research/sage-owner-moving-up-fast-heat-up-for-unpredictable-mornings.json"
+    "research": "data/research/sage-owner-moving-up-fast-heat-up-for-unpredictable-mornings.json",
+    "angle": "data/briefs/sage-owner-moving-up-fast-heat-up-for-unpredictable-mornings.json"
   },
   "history": [
     {
@@ -34,6 +35,13 @@
       "to": "researched",
       "by": "research",
       "reason": "The decision can be answered from supported claims. Manufacturer manuals and published measurements show the gap between the advertised time and real readiness: ECM gives 6:30 for espresso against 15:00 for steam, Profitec's definition of 9 minutes compares with a measured 17, the Bianca V3 measured 17 minutes, and the Victoria measured 7:40. The Oracle Jet is documented as 'ready in seconds'. The Sage/Breville Dual Boiler manuals give no heat-up time. Its European manuals (2021 GB, 2026 EU/IE) say it switches off after 20 idle minutes, while the US manual allows 1 h power save and 4 h off, and auto-off can be disabled there. That matters for unplanned use. No Wendougee Lita or Gemilai data is on a card, and the Lelit Elizabeth retest wasn't added because its card already holds 33 claims and needs splitting first. Dual Boiler variant SKUs were dropped because neither manufacturer page prints them. Bianca SKUs were dropped because they came only from page addresses."
+    },
+    {
+      "at": "2026-12-17T02:07:47.816Z",
+      "from": "researched",
+      "to": "briefed",
+      "by": "angle",
+      "reason": "I ran three searches: the reader's question as written, a forum-style query limited to CoffeeGeek, CoffeeSnobs and Reddit, and a Reddit query about smart plugs. The forum-style searches returned no Reddit, CoffeeGeek or CoffeeSnobs threads, only Home-Barista pages, which return 403, and retailer blogs. The OzBargain thread on the Breville Dual Boiler's heat-up time is the forum page I opened. I opened three pages: the OzBargain thread, Whole Latte Love's fast-heating article and Cliff & Pebble's fast warm-up buying guide. Clive Coffee's 'which espresso machines heat up quickest' returned 403, so it is not listed.\n\nAll three pages repeat advertised figures or ranges and offer a smart plug or timer as the fix. None gives a maker's separate figure for steam readiness or a measured test of advertised against real readiness. None explains that the UK/EU Dual Boiler switches itself off after 20 minutes. None asks whether an owner of a fast-heating machine should keep it.\n\nOur contribution is a decision rule built on manual-sourced and measured claims. The Lelit Victoria claim is not used because a single boiler doesn't meet the reader's milk need. The Wendougee Lita and Gemilai Ele have no documented figures, so they are left out."
     }
   ]
 }
