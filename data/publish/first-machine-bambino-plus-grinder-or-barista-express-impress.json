@@ -1,10 +1,12 @@
 {
   "itemId": "first-machine-bambino-plus-grinder-or-barista-express-impress",
   "slug": "first-espresso-setup-bambino-plus-grinder-or-all-in-one",
-  "status": "open",
+  "status": "merged",
   "branch": "publish/first-espresso-setup-bambino-plus-grinder-or-all-in-one",
   "sha": "a780ef0d2b524ff4703c8c658e3d0ed6b6b268d3",
   "prUrl": "https://github.com/ron2man/coffee-research/pull/84",
   "requestedBy": "scheduler (passed the judge)",
-  "at": "2026-12-16T22:05:49.196Z"
+  "at": "2026-12-16T22:05:49.196Z",
+  "mergedAt": "2026-12-17T22:11:09.011Z",
+  "mergedBy": "scheduler (veto window passed)"
 }
