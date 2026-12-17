@@ -1,0 +1,97 @@
+{
+  "id": "2026-12-17T20-12-39-778Z-critic",
+  "agent": "post-judge",
+  "source": "critic",
+  "at": "2026-12-17T20:12:39.778Z",
+  "itemIds": [
+    "lelit-elizabeth-new-owner-bitter-shots-temperature-or-dial-in",
+    "first-machine-bambino-plus-grinder-or-barista-express-impress",
+    "sage-owner-moving-up-fast-heat-up-for-unpredictable-mornings",
+    "mid-range-grinder-owner-pricier-grinder-worth-it"
+  ],
+  "findings": [
+    {
+      "severity": "major",
+      "itemIds": [
+        "sage-owner-moving-up-fast-heat-up-for-unpredictable-mornings"
+      ],
+      "problem": "The judge opened Kaffeemacher's Sage Dual Boiler test, saw that it gives a heat-up figure for the machine the reader is most likely to shortlist, and saw that the draft's 'The Kaffeemacher figures are the only real measurements I found' ignores that test. It left the fix optional in both runs and passed. The pass reason never says whether that sentence was reworded. Readers of a post about heat-up times get no figure for the main candidate, even though one exists on a page we opened. An open critic finding from 2026-12-12 asked for exactly this case to be blocking.",
+      "evidence": "I fetched kaffeemacher.ch/en/blogs/kaffeewissen/sage-dual-boiler-test. It says \"Plan for at least 8 minutes of heat-up time, even if the display indicates that the machine is ready earlier\", and the specs table lists \"8 minutes (plus flush shot)\". The first review says the draft \"gives the {{short:sage-dual-boiler}} no figure at all\" and lists the fix as optional. The pass review repeats the same gap as \"one gap worth fixing next time, and it doesn't block\".",
+      "suggestion": "If a page opened in this run contradicts a draft statement (\"only real measurements I found\") or supplies a figure the post's decision depends on, make it a blockingAction: reword the statement and either add the figure or state its absence honestly. If the fix needs a card claim the writer can't use yet, say in reason that the post needs a human hold or a research follow-up, and don't pass it quietly."
+    },
+    {
+      "severity": "major",
+      "itemIds": [
+        "lelit-elizabeth-new-owner-bitter-shots-temperature-or-dial-in"
+      ],
+      "problem": "The judge called the Clive Coffee high-limit-switch page off-topic (\"a coffee boiler that won't heat, not bitter shots\") but kept it as one of its three competitors. On re-review it then raised readerValueVsCompetitors from 4 to 5 against the same set: one off-topic repair page, one generic bitterness FAQ and one dial-in page. This is the same pattern an open finding from 2026-12-15 flagged in the pod post, so the earlier prompt change hasn't taken hold.",
+      "evidence": "Pass reason: \"The Clive Coffee Elizabeth page loaded, but it covers a coffee boiler that won't heat, not bitter shots.\" Its competitorComparison row: \"This page is a repair guide for a coffee boiler that won't heat.\" The score is 5 with \"All three opened pages miss the reader's actual case.\"",
+      "suggestion": "Don't count an off-topic page as a competitor. Open the next on-topic result, or run a second query (for example adding 'reddit' or 'forum'). If fewer than three on-topic pages loaded, readerValueVsCompetitors is at most 4."
+    },
+    {
+      "severity": "major",
+      "itemIds": [
+        "first-machine-bambino-plus-grinder-or-barista-express-impress"
+      ],
+      "problem": "In the first review the judge said the title reads as the wrong promise (a first drink rather than a setup decision) and kept the rewrite optional. The re-review checked the title only for market names and never said whether it now makes one clear promise. Per the title rule and two open critic findings, saying a title needs to be clearer counts as calling it vague, and the rewrite should be blocking.",
+      "evidence": "First review optional: \"Retitle so it reads as a setup decision rather than a first drink. 'Your first espresso: {{product:bambino-plus}} and grinder, or all-in-one?'\". Pass review: \"the title reads cleanly with both 'Breville Bambino Plus' and 'Sage Bambino Plus'\". Nothing says whether the promise changed.",
+      "suggestion": "Any suggestion to retitle so the promise is clearer, more specific or more accurate is a blockingAction. On re-review, state whether the title now makes one problem-first promise, quoting the current title."
+    },
+    {
+      "severity": "minor",
+      "itemIds": [
+        "sage-owner-moving-up-fast-heat-up-for-unpredictable-mornings"
+      ],
+      "problem": "The judge still frames a single market as primary, which an open finding from 2026-12-12 asked it to stop. The units rule needs no such framing: both units are required for every reader.",
+      "evidence": "First review: \"The US is the primary market, so each one needs °F as well\". The blockingAction also says \"and the US is the primary market.\"",
+      "suggestion": "Justify the units fix by the niche rule alone. There is no primary market."
+    },
+    {
+      "severity": "minor",
+      "itemIds": [
+        "sage-owner-moving-up-fast-heat-up-for-unpredictable-mornings",
+        "lelit-elizabeth-new-owner-bitter-shots-temperature-or-dial-in"
+      ],
+      "problem": "Small evidence problems that the judge noticed in a first review disappear from the re-review without a word on whether the writer fixed them. A misattribution was also left optional even though the claim doesn't support it.",
+      "evidence": "Lelit first review flagged \"Your double basket holds more coffee… assumes a double basket that the claims don't establish\". The pass review doesn't mention it. The heat-up pass review notes \"A retailer's comparison and a reviewer both say…\" when \"the claim shows only Seattle Coffee Gear saying it\", and leaves it optional.",
+      "suggestion": "On re-review, say for each earlier optional item whether it was fixed, kept, or no longer applies. A statement attributed to a source that doesn't make it is an unsupported factual statement, not a softening, so it is a blockingAction."
+    },
+    {
+      "severity": "minor",
+      "itemIds": [
+        "mid-range-grinder-owner-pricier-grinder-worth-it"
+      ],
+      "problem": "The judge ran only one search, and the most relevant result failed. The Tom's Guide blind taste test of a $300 grinder against a $1,500 one loaded navigation only. The draft's central claim is \"I found no evidence I could read that a pricier grinder makes espresso taste better, or worse\", and a blind test is exactly the evidence that claim depends on. The judge didn't retry or search for another copy, so it couldn't confirm the draft's 'no evidence' statement against the obvious counterexample.",
+      "evidence": "recentRuns 2026-12-17T20:10: searches 1. The failed tomsguide.com fetch reads \"doesn't include the article body\".",
+      "suggestion": "When a failed or truncated page bears directly on a 'no evidence / nobody has' statement in the draft, run a second search for it (another outlet, or the test's own write-up). If it still can't be read, add an optional note asking research to look at it."
+    },
+    {
+      "severity": "minor",
+      "itemIds": [
+        "first-machine-bambino-plus-grinder-or-barista-express-impress"
+      ],
+      "problem": "recentRuns marks the idealhome.co.uk fetch as failed, but its note contains a page summary, so the page loaded and counting it as opened was correct. This is the same logging quirk the 2026-12-12 critic noted. It isn't a judge error.",
+      "evidence": "recentRuns 2026-12-16T21:06 failed entry for idealhome.co.uk, with the note \"**Summary for a first-time buyer** - **Bambino (£329)…\"",
+      "suggestion": "No change to the judge's prompt is needed. The run-log classifier should be fixed."
+    }
+  ],
+  "addressedBy": null,
+  "summary": "This is a solid batch. Every reason opens with the required Query/pages/links line, the three revise calls each gave one exact units fix, and all three competitor pages I spot-checked say what the judge claimed. The weak spot is the same one the last two critiques raised, and it is still open: the judge passes posts while leaving reader-facing gaps as optional. In the heat-up post, a page the judge opened contradicts the draft and holds the key figure for the machine the reader is most likely to buy. The judge also keeps off-topic pages in its competitor set and still scores 5 against them. The most important fix is to make 'an opened competitor contradicts or fills a gap in the draft' a blocking action, or a stated human hold, never only an optional improvement.",
+  "keep": [
+    "The fixed first line of reason (Query; pages opened with URLs; links X inline, Y guide, budget B), followed by named dropped pages and the reason for each (403, snippet only, off-topic, home-barista skip).",
+    "Revise calls with one or two exact blockingActions that quote the sentence and give the corrected text with both units, then a re-review that confirms each fix by quoting the current draft.",
+    "Accurate competitor rows: Seattle Coffee Gear's grinder page doesn't compare burr types or cover retention, Something's Brewing ties a fast stream to sourness, and Kaffeemacher gives the 8-minute figure. I checked all three and each matches what the judge wrote.",
+    "Checking that guides are published and tools exist, that offerIds fit a keep-yours verdict, and naming in reason a conditional purchase that has no card or offer (the grinder post).",
+    "Judging re-reviews from scratch, with new score reasons and, where needed, a swapped competitor (the Seattle Coffee Gear lineup page replacing the off-topic Bambino vs Bambino Plus page).",
+    "Honest score reasons that quote the draft and keep readerValue at 4 when a known gap remains."
+  ],
+  "promptChanges": [
+    "Under evidenceIntegrity: \"If a page you opened in this run contradicts a statement in the draft, including 'the only…', 'nobody has…' or 'I found no…', or gives a figure the reader's decision depends on that the draft lacks, that is a blockingAction. If the writer can't fix it without a new card claim, say in reason that the post needs a human hold or a research follow-up, and don't pass.\"",
+    "Under step 2: \"A page you called off-topic can't be one of the three competitors. Replace it with an on-topic page, or run a second query in the reader's words. If fewer than three on-topic pages loaded, readerValueVsCompetitors is at most 4.\"",
+    "Under Title: \"Suggesting a retitle so the promise is clearer, more specific or more accurate counts as calling it vague and is a blockingAction. On re-review, quote the current title and say whether it makes one problem-first promise.\"",
+    "Under How to judge: \"On re-review, go through the previous review's optionalImprovements and say for each one whether it was fixed, kept or no longer applies.\"",
+    "Under evidenceIntegrity: \"Attributing a statement to a source that the claim shows doesn't make it is an unsupported factual statement and a blockingAction, not a softening.\"",
+    "Under Market neutrality: \"There is no primary market. Justify a units or naming fix by the rule itself, never by one market.\"",
+    "Under step 2: \"If a page that bears directly on a 'no evidence' or 'nobody has' statement in the draft fails to load, run one more search to find it elsewhere before you score.\""
+  ]
+}
