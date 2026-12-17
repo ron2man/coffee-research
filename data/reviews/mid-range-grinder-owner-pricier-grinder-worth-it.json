@@ -1,0 +1,46 @@
+{
+  "scores": {
+    "readerValueVsCompetitors": {
+      "score": 5,
+      "reason": "Each of the three pages I opened stops short of this reader. Seattle Coffee Gear explains what drives the cost. Mel Magazine says the upgrade is \"entirely up to you\". Whole Latte Love lists tiers. The draft gives a rule the reader can act on: \"Keep your grinder unless you can name one specific thing it can't do for you.\" It sorts the reasons into profile and workflow, and it runs a test on the grinder the reader already owns: \"pull a few shots on the same beans at the same dose, weigh the yield and time each one.\""
+    },
+    "distinctivenessVoice": {
+      "score": 4,
+      "reason": "The post commits to one opinion from the first paragraph and keeps a first-person voice (\"That's my judgement, not a test result\"). The sections vary in shape. One sentence falls flat: \"The gains are only ones I can't show you.\""
+    },
+    "honestyAboutLimits": {
+      "score": 4,
+      "reason": "It says plainly: \"I found no evidence I could read that a pricier grinder makes espresso taste better, or worse\". It labels Coffee Kev's tasting as weak evidence (\"He doesn't say the tasting was blind, and he's one person\") and admits gaps on the DF64 (\"I haven't read a zeroing procedure\"). One slip: the sources section points to a phrase, \"another grinder whose manual I read\", that never appears in the body."
+    },
+    "evidenceIntegrity": {
+      "score": 4,
+      "reason": "Every quoted fact matches its claim ID: calibration, burr profiles, burr sizes, retention and the Philos owner's shot times. One editorial assertion has no support: Niche \"comes from a company with nothing to gain by picking a side\". The card only says Niche sells both burr types."
+    },
+    "topicFit": {
+      "score": 5,
+      "reason": "It delivers the brief's thesis and every mustInclude item. The check comes first, the profile and workflow reasons are separated, the milk-drink keep path is labelled as judgement, the upkeep warning has the 42 s and 15 s swing, and no prices or unnamed models appear."
+    }
+  },
+  "wouldForward": true,
+  "competitorComparison": [
+    {
+      "url": "https://www.seattlecoffeegear.com/blogs/scg-blog/whats-sets-grinders-apart",
+      "weGiveThatTheyDont": "A keep-or-upgrade rule for someone who already owns a good grinder, a recalibration check before spending, and a split between taste reasons (burr type) and workflow reasons. Seattle Coffee Gear only explains what makes grinders cost more and covers neither flat vs conical nor retention."
+    },
+    {
+      "url": "https://melmagazine.com/en-us/story/why-coffee-grinder-so-expensive",
+      "weGiveThatTheyDont": "Mel Magazine asserts that pricier grinders taste noticeably better with no data and leaves the decision \"entirely up to you\". We say plainly that no readable evidence shows a taste gain from price, give a test on the reader's own grinder, and give a decision rule."
+    },
+    {
+      "url": "https://wholelattelove.com/blogs/reviews/which-espresso-grinder-is-right-for-you",
+      "weGiveThatTheyDont": "Whole Latte Love is a retailer's tier list that calls flat burrs simply more precise. We attribute the flat vs conical characterisation, point out that flat burrs are less forgiving and need alignment, and include a keep-what-you-have path with a calibration check."
+    }
+  ],
+  "blockingActions": [],
+  "optionalImprovements": [
+    "In \"How this guide was put together\", the line \"(the grinder I describe above as \\\"another grinder whose manual I read\\\")\" quotes a phrase that isn't in the body. Change it to match the body's wording, for example \"(the grinder whose manual I quote above)\".",
+    "Cut or soften \"but it comes from a company with nothing to gain by picking a side\". The card only supports that Niche sells both burr types. \"and it sells both types\" says the same thing without the inference.",
+    "Rewrite \"The gains are only ones I can't show you.\" It reads awkwardly. Try something like \"Any taste gain from spending more is one I can't point to.\"",
+    "When a high-end flat-burr grinder card with market variants exists, link the conditional purchase (\"a grinder with the other burr type\") to it. Right now the post recommends a conditional purchase that has no card or offer."
+  ]
+}

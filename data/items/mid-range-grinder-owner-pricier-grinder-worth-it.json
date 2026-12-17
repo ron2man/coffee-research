@@ -3,17 +3,18 @@
   "id": "mid-range-grinder-owner-pricier-grinder-worth-it",
   "type": "new-post",
   "niche": "coffee",
-  "status": "drafted",
+  "status": "passed",
   "attempts": 0,
   "revisions": 0,
   "createdAt": "2026-12-17T18:09:33.022Z",
-  "updatedAt": "2026-12-17T20:08:49.073Z",
+  "updatedAt": "2026-12-17T20:10:30.162Z",
   "artifacts": {
     "idea": "data/ideas/mid-range-grinder-owner-pricier-grinder-worth-it.json",
     "idea-judge": "data/idea-scores/mid-range-grinder-owner-pricier-grinder-worth-it.json",
     "research": "data/research/mid-range-grinder-owner-pricier-grinder-worth-it.json",
     "angle": "data/briefs/mid-range-grinder-owner-pricier-grinder-worth-it.json",
-    "writer": "content/drafts/mid-range-grinder-owner-pricier-grinder-worth-it.json"
+    "writer": "content/drafts/mid-range-grinder-owner-pricier-grinder-worth-it.json",
+    "post-judge": "data/reviews/mid-range-grinder-owner-pricier-grinder-worth-it.json"
   },
   "history": [
     {
@@ -50,6 +51,13 @@
       "to": "drafted",
       "by": "writer",
       "reason": "Cards opened in full with Read this run: knowledge/grinders/niche-zero.md, knowledge/grinders/mazzer-philos.md, knowledge/grinders/df64-gen-2.md. I also read content/published/grinder-shot-times-swing-check-before-upgrading.md to keep its wording and link it rather than repeat its steps. Unknown claims respected: mazzer-philos/blind-test-vs-encore-esp-pro (the Tom's Guide result) and mazzer-philos/burr-spec-and-versions are not stated or implied. Naming: the brief says not to name the Mazzer Philos (it has no market variants), so it is not in productIds and the body calls it \"another grinder whose manual I read (named in the sources)\". The card has no price and its burr type is unknown, so I couldn't honestly call it \"pricier\" or \"flat-burr\" as the brief suggests. The flat-burr upkeep point rests on Niche's own flat-vs-conical claim instead. Research ask: confirm the Philos burr type, price tier and GB/US variants so later posts can name it. offerIds is empty: the verdict is keep and spend nothing, and no step uses a consumable that has a card. The brief's touchpoints are all dont-buy. The conditional purchase (a grinder of the other burr type) is described generically because no card covers a suitable product. Missing: a high-end flat-burr grinder card with market variants, and a guide such as 'conical-to-flat-burr-grinder-switch'. The DF64 Gen 2 card has no zeroing procedure and no retention claim, so the body says once that I haven't read either. Research ask: add those. Tool used: grinder-shot-swing-troubleshooter. No card statement contains the phrase the lint forbids."
+    },
+    {
+      "at": "2026-12-17T20:10:30.162Z",
+      "from": "drafted",
+      "to": "passed",
+      "by": "post-judge",
+      "reason": "Query: is a more expensive espresso grinder worth it; pages opened: 3 (https://www.seattlecoffeegear.com/blogs/scg-blog/whats-sets-grinders-apart, https://melmagazine.com/en-us/story/why-coffee-grinder-so-expensive, https://wholelattelove.com/blogs/reviews/which-espresso-grinder-is-right-for-you); links: 0 inline, 1 guide (budget 2). Dropped pages: the Tom's Guide blind-test article loaded navigation only, so I didn't use it. Clive Coffee returned 403. Home-Barista results were skipped per niche guidance. I also opened the Globe and Mail piece from 2015, but it is dated and I didn't use it in the comparison. None of the pages I opened gives someone who already owns a good grinder a rule for deciding. They explain why grinders cost more, list tiers, or say \"up to you\". None tells the reader to check calibration on the grinder they own. The draft does both. Its rule is to name your reason, then sort it into taste profile (a burr-type change), workflow, or no concrete reason (keep it). It also starts with a recalibrate-and-pull-shots test on the reader's own grinder. Checks: the linked guide grinder-shot-times-swing-check-before-upgrading is published and does carry the Niche Zero calibration steps the draft says it has. The tool grinder-shot-swing-troubleshooter exists. All nine claim statements match the card claims. Doses and yields are in grams (allowed), burr sizes are given in mm only, and no step the reader acts on needs a temperature, weight or volume. Products are named only with tokens. The title has no brand in it and reads the same in GB and US. offerIds is empty, which fits a keep-and-spend-nothing verdict. The one conditional purchase is \"a grinder with the other burr type\". It is described generically and has no card or offer, because the only high-end flat-burr card (mazzer-philos) has no market variants. A human reviewer should know that this conditional purchase has no offer behind it. The ending stands alone: keep the grinder and spend nothing, or, if only a profile change fits, buy a grinder of the other burr type and be ready to recalibrate it. Nothing blocking remains. The small issues are listed as optional improvements."
     }
   ]
 }
