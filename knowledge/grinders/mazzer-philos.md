@@ -6,11 +6,13 @@
   "id": "mazzer-philos",
   "name": "Mazzer Philos",
   "category": "grinders",
-  "updatedAt": "2026-12-14",
+  "updatedAt": "2026-12-17",
   "variants": [],
   "sources": [
     {"id": "philos-manual", "url": "https://lamarzoccousa.com/documents/mazzer-philos-operating-manual/", "type": "manufacturer", "accessedAt": "2026-12-14"},
-    {"id": "coffeetime-4009", "url": "https://coffeetime.freeflarum.com/api/discussions/4009", "type": "owner-report", "accessedAt": "2026-12-14"}
+    {"id": "coffeetime-4009", "url": "https://coffeetime.freeflarum.com/api/discussions/4009", "type": "owner-report", "accessedAt": "2026-12-14"},
+    {"id": "tomsguide-blind-test", "url": "https://www.tomsguide.com/home/coffee-makers/im-an-ex-barista-and-this-usd300-coffee-grinder-just-matched-a-usd1-500-grinder-in-a-blind-taste-test-im-genuinely-shocked", "type": "professional-test", "accessedAt": "2026-12-17"},
+    {"id": "mazzer-philos-page", "url": "https://www.mazzer.com/en/products/philos/", "type": "manufacturer", "accessedAt": "2026-12-17"}
   ],
   "claims": [
     {
@@ -61,6 +63,22 @@
       "status": "supported",
       "verifiedAt": "2026-12-14",
       "evidence": [{"sourceId": "coffeetime-4009", "locator": "Post 1 (Dazzer12, 2026-12-01) and post 83 (Dazzer12, 2026-12-07)"}]
+    },
+    {
+      "id": "blind-test-vs-encore-esp-pro",
+      "statement": "Whether a Tom's Guide blind taste test found the Mazzer Philos and the Baratza Encore ESP Pro indistinguishable in espresso drinks is not established.",
+      "status": "unknown",
+      "verifiedAt": "2026-12-17",
+      "evidence": [{"sourceId": "tomsguide-blind-test", "locator": "Not read: article body not returned (US and /uk/ editions fetched; only site navigation loaded)"}],
+      "note": "Search snippets only: reviewer Erin Bashford, a draw, with the Philos winning a flat white round and the Encore ESP Pro an Americano round, on a Breville Bambino. One snippet suggests the US and UK editions report the flat white round differently. Re-fetch before use."
+    },
+    {
+      "id": "burr-spec-and-versions",
+      "statement": "The Philos burr type and size, its hopper and single-dose versions, and its GB and US variants are not confirmed from a manufacturer page.",
+      "status": "unknown",
+      "verifiedAt": "2026-12-17",
+      "evidence": [{"sourceId": "mazzer-philos-page", "locator": "Not read: HTTP 500"}],
+      "note": "Snippets describe 64 mm I200D flat burrs, unverified. The manual on this card doesn't give market variants."
     }
   ]
 }

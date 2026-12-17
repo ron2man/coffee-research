@@ -3,14 +3,15 @@
   "id": "mid-range-grinder-owner-pricier-grinder-worth-it",
   "type": "new-post",
   "niche": "coffee",
-  "status": "idea_approved",
+  "status": "researched",
   "attempts": 0,
   "revisions": 0,
   "createdAt": "2026-12-17T18:09:33.022Z",
-  "updatedAt": "2026-12-17T19:06:29.827Z",
+  "updatedAt": "2026-12-17T20:04:47.506Z",
   "artifacts": {
     "idea": "data/ideas/mid-range-grinder-owner-pricier-grinder-worth-it.json",
-    "idea-judge": "data/idea-scores/mid-range-grinder-owner-pricier-grinder-worth-it.json"
+    "idea-judge": "data/idea-scores/mid-range-grinder-owner-pricier-grinder-worth-it.json",
+    "research": "data/research/mid-range-grinder-owner-pricier-grinder-worth-it.json"
   },
   "history": [
     {
@@ -26,6 +27,13 @@
       "to": "idea_approved",
       "by": "idea-judge",
       "reason": "Cleared the bar at 22/30 with two recent UK signals, both from one forum (Coffee Time 3991 on 2026-11-14 and 4000 on 2026-11-23), and a real gap: the completehomebarista diminishing-returns article gives price tiers but never separates taste reasons from workflow reasons. It sits in the grinder-step-up journey; research needs a second venue, and the taste side is supported only by manufacturer promo and owner reports, so it should lean on spec pages for workflow and on blind tests such as the Tom's Guide one for taste."
+    },
+    {
+      "at": "2026-12-17T20:04:47.506Z",
+      "from": "idea_approved",
+      "to": "researched",
+      "by": "research",
+      "reason": "The decision can be answered from supported claims as a decision rule. Pick a grinder by burr profile (flat for flavour separation, conical for body), by workflow (retention, dosing) and by whether the current grinder is calibrated, not by price. Keeping the current grinder is a full answer. The rule rests on Niche Coffee's own flat-vs-conical page (a maker of both burr types), one reviewer's side-by-side tasting (Coffee Kev, tied to Cworks), and the Niche and Mazzer calibration and alignment claims already on the cards. The writer must not claim blind tests show pricier grinders taste better or worse. The one blind test found (Tom's Guide, Mazzer Philos vs Encore ESP Pro) could not be read and stays unknown. Naming limits: the Mazzer Philos has no market variants because Mazzer's product page returned HTTP 500, so it can't be named as a product yet, only described generically. The DF83 and Ceado Rev Zero from the demand signals have no cards and aren't in the catalog. Cards changed: niche-zero (2 new claims, now 13) and mazzer-philos (1 unknown claim). Neither needs splitting."
     }
   ]
 }
