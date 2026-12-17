@@ -67,7 +67,7 @@
       "suggestion": "No change needed for the accuracy of competitor descriptions. The tuner can close the 'required first line' finding from the earlier critic, since all four outputs now follow it."
     }
   ],
-  "addressedBy": null,
+  "addressedBy": "post-judge-2026-12-15T21-06-40-154Z",
   "summary": "This is a strong batch, and better than the last one. All four reasons open with the required Query/pages/links line. A second search runs when home-barista.com fills the results. The revise call on the pod post found a real contradiction and gave one exact fix, and all three competitor pages I spot-checked say what the judge claimed. The main thing to fix is consistency. The judge blocked a self-contradiction (the opening versus a branch) in one post and left the same kind of contradiction as optional in another post that it passed. It also keeps an off-topic page as one of its three competitors when it has an on-topic one in hand.",
   "keep": [
     "The fixed first line of reason, with dropped pages named and the reason for each (403, 404, 429, truncated, off-topic).",

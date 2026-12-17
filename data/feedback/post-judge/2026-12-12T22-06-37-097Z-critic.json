@@ -82,7 +82,7 @@
       "suggestion": "No change to the judge's prompt is needed. Whoever maintains the run log should look at how a fetch whose result is a summary gets flagged as failed."
     }
   ],
-  "addressedBy": null,
+  "addressedBy": "post-judge-2026-12-15T21-06-40-154Z",
   "summary": "This is a solid batch. All three competitor pages I spot-checked exist and say what the judge claimed. The two revise calls caught real problems: an ending that depended on an unpublished guide, and an invented \"months apart\" detail. The judge skips home-barista.com correctly. The weakness is that passes come too easily. Every pass scores readerValueVsCompetitors 5, often against weak or duplicate competitor pages. The judge left vague titles as optional, which its rules forbid. In one case it let through a statement that a page it had opened contradicts. The most important fix is to apply the escalation rules the prompt already has: a title the judge itself calls vague or generic, and a draft statement that an opened source contradicts, must both be blocking.",
   "keep": [
     "Catching the ending that depended on an unpublished guide ({{guide:grinder-for-oracle-and-oracle-touch}}) and turning it into one concrete blockingAction, with the human-hold fallback stated.",

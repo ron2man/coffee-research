@@ -1,7 +1,7 @@
 {
   "id": "post-judge-2026-12-15T21-06-40-154Z",
   "agent": "post-judge",
-  "status": "open",
+  "status": "applied",
   "at": "2026-12-15T21:06:40.154Z",
   "summary": "Tightens the post judge so the escalation rules are applied the same way in every post. A title it calls vague or asks to make 'more specific', a draft statement contradicted by a page it opened, and an opening that disagrees with a later branch all become blocking. Competitor sets need real, on-topic pages before a 5. The niche guidance now says guide links are outside the 2-inline-link budget, with their own cap of 3. That cap is a new policy choice, so please check it.",
   "changes": [
@@ -25,5 +25,7 @@
     "2026-12-15T19-06-19-876Z-critic"
   ],
   "notAddressed": [],
-  "niche": "coffee"
+  "niche": "coffee",
+  "appliedAt": "2026-12-17T21:12:05.030Z",
+  "appliedBy": "scheduler (no veto in 48h)"
 }
