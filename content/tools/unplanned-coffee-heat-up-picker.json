@@ -1,0 +1,153 @@
+{
+  "id": "unplanned-coffee-heat-up-picker",
+  "title": "Coffee at random times: keep your fast machine or buy a dual boiler?",
+  "questions": [
+    {
+      "key": "pain",
+      "text": "What bothers you most about the machine you own now?",
+      "options": [
+        [
+          "sequence",
+          "Brewing, then steaming milk, takes too long"
+        ],
+        [
+          "shot",
+          "The shot itself: sour, bitter or inconsistent"
+        ],
+        [
+          "nothing",
+          "Nothing much, I just fancy an upgrade"
+        ]
+      ]
+    },
+    {
+      "key": "milk",
+      "text": "On most mornings, how many milk drinks do you make?",
+      "options": [
+        [
+          "none",
+          "None, I drink espresso or black coffee"
+        ],
+        [
+          "one",
+          "One"
+        ],
+        [
+          "two",
+          "Two or more, back to back"
+        ]
+      ]
+    },
+    {
+      "key": "wait",
+      "text": "On an unplanned morning, how long will you wait from switch-on to coffee?",
+      "options": [
+        [
+          "short",
+          "A few minutes at most"
+        ],
+        [
+          "mid",
+          "About 15 minutes"
+        ],
+        [
+          "long",
+          "20 minutes or more is fine"
+        ]
+      ]
+    },
+    {
+      "key": "timed",
+      "text": "Have you timed your machine from switch-on to shot and steamed milk?",
+      "options": [
+        [
+          "yes",
+          "Yes, I know my total"
+        ],
+        [
+          "no",
+          "Not yet"
+        ]
+      ]
+    }
+  ],
+  "results": {
+    "check-shot": {
+      "title": "Fix the shot first: heat-up isn't your problem",
+      "text": "A faster-heating or bigger machine won't fix sour, bitter or uneven shots. On a machine like yours, the grinder, beans and dose are the usual suspects, so check those first, as the guide explains. Come back to this picker if the wait is still what bothers you."
+    },
+    "keep": {
+      "title": "Keep your machine and brew, then steam",
+      "text": "Your machine heats fast because it has no boiler to warm. Boiler machines take about 10 to 17 minutes to steam or reach a warm group, by maker figures and measured tests. Brewing then steaming is the only real cost of keeping yours. If that sequence doesn't bother you, keep it and spend nothing."
+    },
+    "keep-no-fit": {
+      "title": "Keep yours: no machine here is fast and steams at once",
+      "text": "You want a hot first shot within minutes and milk steamed while it pulls. No machine in our research documents both: maker figures and measured tests put boiler machines at about 10 to 17 minutes to steam or a warm group. Keep yours, brew then steam, and revisit if you can accept a longer wait."
+    },
+    "time-it": {
+      "title": "Time your own mornings before you shop",
+      "text": "On a normal morning, time your machine from switch-on to the first shot, then to the milk steamed, one after the other. Count the mornings with two or more milk drinks. That total is the bar: a new machine only helps if its real ready time, steam and a warm group included, beats it."
+    },
+    "ecm": {
+      "title": "Consider a dual boiler with a documented steam time",
+      "text": "With about 15 minutes to spare and milk drinks back to back, a dual boiler that brews and steams at once earns its wait. {{product:ecm-synchronika-ii}} has the clearest maker figure: about 6:30 for espresso and about 15:00 for steam, per its manual. Keep the portafilter in the group or flush a cold one first.",
+      "productId": "ecm-synchronika-ii"
+    },
+    "sage": {
+      "title": "Consider a dual boiler that brews and steams at once",
+      "text": "With 20 minutes or more to spare and milk drinks back to back, {{product:sage-dual-boiler}} fits: its manuals say it brews and steams at the same time. They give no heat-up minutes; it's ready when the power light stops flashing. Some versions switch off after 20 idle minutes with no disable option, so check your manual.",
+      "productId": "sage-dual-boiler"
+    }
+  },
+  "rules": [
+    {
+      "when": {
+        "pain": "shot"
+      },
+      "result": "check-shot"
+    },
+    {
+      "when": {
+        "pain": "nothing"
+      },
+      "result": "keep"
+    },
+    {
+      "when": {
+        "milk": "none"
+      },
+      "result": "keep"
+    },
+    {
+      "when": {
+        "milk": "one"
+      },
+      "result": "keep"
+    },
+    {
+      "when": {
+        "wait": "short"
+      },
+      "result": "keep-no-fit"
+    },
+    {
+      "when": {
+        "timed": "no"
+      },
+      "result": "time-it"
+    },
+    {
+      "when": {
+        "wait": "mid"
+      },
+      "result": "ecm"
+    },
+    {
+      "when": {
+        "wait": "long"
+      },
+      "result": "sage"
+    }
+  ],
+  "default": "keep"
+}
