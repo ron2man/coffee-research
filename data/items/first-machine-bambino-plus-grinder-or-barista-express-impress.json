@@ -3,11 +3,11 @@
   "id": "first-machine-bambino-plus-grinder-or-barista-express-impress",
   "type": "new-post",
   "niche": "coffee",
-  "status": "passed",
+  "status": "published",
   "attempts": 0,
   "revisions": 1,
   "createdAt": "2026-12-16T13:09:30.796Z",
-  "updatedAt": "2026-12-16T22:05:47.555Z",
+  "updatedAt": "2026-12-17T22:16:44.640Z",
   "artifacts": {
     "idea": "data/ideas/first-machine-bambino-plus-grinder-or-barista-express-impress.json",
     "idea-judge": "data/idea-scores/first-machine-bambino-plus-grinder-or-barista-express-impress.json",
@@ -74,6 +74,13 @@
       "to": "passed",
       "by": "post-judge",
       "reason": "Query: bambino plus and grinder or barista express impress for first espresso machine; pages opened: 3 (https://www.abt.com/blog/breville-bambino-plus-vs-barista-express, https://idealhome.co.uk/kitchen/sage-bambino-vs-sage-barista-express-impress-coffee-machines, https://seattlecoffeegear.com/blogs/scg-blog/which-breville-espresso-machine-is-right-for-you-updated); links: 0 inline, 2 guide (budget 2). I skipped the second-ranked result (Homes & Gardens, Bambino vs Bambino Plus) because it compares the two Bambinos and doesn't answer the separate-grinder versus all-in-one question. In its place I opened Seattle Coffee Gear's lineup guide, which does.\n\nThe revision fixed the only blocking issue from last time. The width step now reads \"19.4 cm (about 7.6 in) wide\". The tamp force is \"10 kg (22 lb)\". No other temperature, weight, volume or force appears in a step the reader acts on.\n\nThe recommendation comes in the first paragraph, with one exception (dose-and-tamp help) and a not-yet path. Milk drinks are the deciding question. The post makes an honest case for the Impress and admits one unknown: \"whether the assisted tamp and dose gauge work with coffee from a separate grinder\". It also covers a built-in grinder that stops, a Barista Pro section, a keep-yours path, and a smallest-purchase ending (Bambino Plus first, on pre-ground in its dual-wall baskets) that doesn't depend on any unpublished guide. Both guide links point to published guides, and the embedded tool exists.\n\nNo opened competitor covers the Pro against a two-box setup, a fallback if the built-in grinder fails, milk drinks as the deciding factor, or a not-yet path. The offers (bambino-plus, turin-df54) match the default verdict.\n\nMarket check: the title reads cleanly with both \"Breville Bambino Plus\" and \"Sage Bambino Plus\". The 70-character limit is checked automatically, and automatedChecks.blocking is empty. Brand names appear only in the sources list, where they're incidental."
+    },
+    {
+      "at": "2026-12-17T22:16:44.640Z",
+      "from": "passed",
+      "to": "published",
+      "by": "scheduler",
+      "reason": "content/published/first-espresso-setup-bambino-plus-grinder-or-all-in-one.md is on main"
     }
   ]
 }
