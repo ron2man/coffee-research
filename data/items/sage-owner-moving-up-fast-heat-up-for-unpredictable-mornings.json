@@ -7,7 +7,7 @@
   "attempts": 0,
   "revisions": 1,
   "createdAt": "2026-12-16T23:12:20.869Z",
-  "updatedAt": "2026-12-17T08:06:36.490Z",
+  "updatedAt": "2026-12-17T09:05:46.237Z",
   "artifacts": {
     "idea": "data/ideas/sage-owner-moving-up-fast-heat-up-for-unpredictable-mornings.json",
     "idea-judge": "data/idea-scores/sage-owner-moving-up-fast-heat-up-for-unpredictable-mornings.json",
@@ -15,7 +15,8 @@
     "angle": "data/briefs/sage-owner-moving-up-fast-heat-up-for-unpredictable-mornings.json",
     "toolsmith": "data/tools/sage-owner-moving-up-fast-heat-up-for-unpredictable-mornings.json",
     "writer": "content/drafts/sage-owner-moving-up-fast-heat-up-for-unpredictable-mornings.json",
-    "post-judge": "data/reviews/sage-owner-moving-up-fast-heat-up-for-unpredictable-mornings.json"
+    "post-judge": "data/reviews/sage-owner-moving-up-fast-heat-up-for-unpredictable-mornings.json",
+    "illustrator": "data/illustrations/sage-owner-moving-up-fast-heat-up-for-unpredictable-mornings.json"
   },
   "history": [
     {
