@@ -3,17 +3,18 @@
   "id": "sage-owner-moving-up-fast-heat-up-for-unpredictable-mornings",
   "type": "new-post",
   "niche": "coffee",
-  "status": "briefed",
+  "status": "drafted",
   "attempts": 0,
   "revisions": 0,
   "createdAt": "2026-12-16T23:12:20.869Z",
-  "updatedAt": "2026-12-17T04:06:17.433Z",
+  "updatedAt": "2026-12-17T05:08:16.790Z",
   "artifacts": {
     "idea": "data/ideas/sage-owner-moving-up-fast-heat-up-for-unpredictable-mornings.json",
     "idea-judge": "data/idea-scores/sage-owner-moving-up-fast-heat-up-for-unpredictable-mornings.json",
     "research": "data/research/sage-owner-moving-up-fast-heat-up-for-unpredictable-mornings.json",
     "angle": "data/briefs/sage-owner-moving-up-fast-heat-up-for-unpredictable-mornings.json",
-    "toolsmith": "data/tools/sage-owner-moving-up-fast-heat-up-for-unpredictable-mornings.json"
+    "toolsmith": "data/tools/sage-owner-moving-up-fast-heat-up-for-unpredictable-mornings.json",
+    "writer": "content/drafts/sage-owner-moving-up-fast-heat-up-for-unpredictable-mornings.json"
   },
   "history": [
     {
@@ -43,6 +44,13 @@
       "to": "briefed",
       "by": "angle",
       "reason": "I ran three searches: the reader's question as written, a forum-style query limited to CoffeeGeek, CoffeeSnobs and Reddit, and a Reddit query about smart plugs. The forum-style searches returned no Reddit, CoffeeGeek or CoffeeSnobs threads, only Home-Barista pages, which return 403, and retailer blogs. The OzBargain thread on the Breville Dual Boiler's heat-up time is the forum page I opened. I opened three pages: the OzBargain thread, Whole Latte Love's fast-heating article and Cliff & Pebble's fast warm-up buying guide. Clive Coffee's 'which espresso machines heat up quickest' returned 403, so it is not listed.\n\nAll three pages repeat advertised figures or ranges and offer a smart plug or timer as the fix. None gives a maker's separate figure for steam readiness or a measured test of advertised against real readiness. None explains that the UK/EU Dual Boiler switches itself off after 20 minutes. None asks whether an owner of a fast-heating machine should keep it.\n\nOur contribution is a decision rule built on manual-sourced and measured claims. The Lelit Victoria claim is not used because a single boiler doesn't meet the reader's milk need. The Wendougee Lita and Gemilai Ele have no documented figures, so they are left out."
+    },
+    {
+      "at": "2026-12-17T05:08:16.790Z",
+      "from": "briefed",
+      "to": "drafted",
+      "by": "writer",
+      "reason": "Cards opened in full with Read in this run: knowledge/machines/sage-dual-boiler.md, knowledge/machines/ecm-synchronika-ii.md, knowledge/machines/profitec-move.md, knowledge/machines/lelit-bianca.md, knowledge/machines/breville-oracle-dual-boiler.md, knowledge/machines/breville-oracle-jet.md, knowledge/machines/barista-express.md. Every cited claim is `supported`. I did not use unknown claims such as breville-oracle-jet/simultaneous-brew-steam, and I did not use the disputed breville-oracle-dual-boiler/auto-off-range.\n\nofferIds is empty. The opening says to keep the machine the reader owns unless brewing and steaming at the same time is worth about a 15-minute wait. That makes the dual boilers conditional upgrades, so they are named in the prose. The brief's primary/alternative touchpoints (sage-dual-boiler, ecm-synchronika-ii) were not offered because of this. None of the steps uses a consumable that has a card.\n\nScoping:\n- barista-express/heating-thermocoil-pid is US-only (the card says the UK page wasn't checked). The body scopes it to \"the manufacturer's product page for one edition\".\n- The Dual Boiler auto-off and power-save claims are described by what the reader's manual says (AUTO OFF after 20 minutes vs POWER SAVE / 'Disable AUTO OFF (A OF)'), never by market.\n- Sage Dual Boiler simultaneous brewing is backed by both the GB and US claims.\n- The ECM figures are scoped to \"the edition of the manual I read\". The 230 V detail is only in the sources section.\n\nThe cards used the phrase \"hands-on review\". In breville-oracle-jet/no-simultaneous-brew-steam-review and breville-oracle-dual-boiler/review-warmup-and-value, I replaced it with \"a published review that used the machine(s)\". The second statement also began with \"The same\", which I reworded to \"A published review that used the machine\". I kept only the warm-up half of that second statement. Research should fix the card wording.\n\nLeft out per leaveOut: the Wendougee Lita and Gemilai Ele, any Dual Boiler minute figures, the Elizabeth, the Victoria, frothers and prices. I said that whether newer 20-minute units can disable auto-off is unconfirmed, and pointed readers to support.\n\nFollow-up research requests:\n- How long the Dual Boiler takes to reheat from POWER SAVE.\n- A measured time-to-stable-group for the Dual Boiler.\n- A 115 V ECM manual edition.\n- Whether the UK Barista Express page uses the same Thermocoil/PID wording, so the scoping can be dropped."
     }
   ]
 }
