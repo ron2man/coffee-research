@@ -3,13 +3,14 @@
   "id": "sage-owner-moving-up-fast-heat-up-for-unpredictable-mornings",
   "type": "new-post",
   "niche": "coffee",
-  "status": "idea",
+  "status": "idea_approved",
   "attempts": 0,
   "revisions": 0,
   "createdAt": "2026-12-16T23:12:20.869Z",
-  "updatedAt": "2026-12-16T23:12:20.869Z",
+  "updatedAt": "2026-12-17T00:06:56.777Z",
   "artifacts": {
-    "idea": "data/ideas/sage-owner-moving-up-fast-heat-up-for-unpredictable-mornings.json"
+    "idea": "data/ideas/sage-owner-moving-up-fast-heat-up-for-unpredictable-mornings.json",
+    "idea-judge": "data/idea-scores/sage-owner-moving-up-fast-heat-up-for-unpredictable-mornings.json"
   },
   "history": [
     {
@@ -18,6 +19,13 @@
       "to": "idea",
       "by": "idea",
       "reason": "generated"
+    },
+    {
+      "at": "2026-12-17T00:06:56.777Z",
+      "from": "idea",
+      "to": "idea_approved",
+      "by": "idea-judge",
+      "reason": "Cleared the bar at exactly 20/30 and sits in focus (the move-up-to-prosumer journey from the Barista Express and Oracle Jet). It owns one reader need: real time-to-first-shot and steam under unplanned use, with a keep-the-Sage path. Demand is thin, two people on one forum, and research must not repeat the card's claim of GBP prices, because neither opening post shows any."
     }
   ]
 }

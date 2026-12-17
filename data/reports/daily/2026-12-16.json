@@ -1,0 +1,332 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-16",
+  "ticks": 24,
+  "agents": {
+    "tuner": {
+      "runs": 1,
+      "failed": 0,
+      "minutes": 1.4,
+      "costUsd": 0.44
+    },
+    "critic": {
+      "runs": 1,
+      "failed": 0,
+      "minutes": 1,
+      "costUsd": 0.35
+    },
+    "idea": {
+      "runs": 3,
+      "failed": 0,
+      "minutes": 13.8,
+      "costUsd": 4
+    },
+    "idea-judge": {
+      "runs": 2,
+      "failed": 0,
+      "minutes": 2.2,
+      "costUsd": 0.79
+    },
+    "research": {
+      "runs": 2,
+      "failed": 0,
+      "minutes": 9.5,
+      "costUsd": 4
+    },
+    "angle": {
+      "runs": 2,
+      "failed": 0,
+      "minutes": 4.5,
+      "costUsd": 1.33
+    },
+    "toolsmith": {
+      "runs": 2,
+      "failed": 0,
+      "minutes": 1.4,
+      "costUsd": 0.66
+    },
+    "writer": {
+      "runs": 4,
+      "failed": 0,
+      "minutes": 5.4,
+      "costUsd": 3.36
+    },
+    "post-judge": {
+      "runs": 4,
+      "failed": 0,
+      "minutes": 4.2,
+      "costUsd": 1.88
+    },
+    "illustrator": {
+      "runs": 2,
+      "failed": 0,
+      "minutes": 0.6,
+      "costUsd": 0.44
+    }
+  },
+  "failures": [],
+  "runnerUnavailable": 0,
+  "transitions": [
+    {
+      "itemId": null,
+      "from": "eb38e35d94400b750505eeb69e0268fb7206e32f",
+      "to": "d0843aa2d9995a49d24a1444b8ff9db05bf9be56",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": null,
+      "from": "d0843aa2d9995a49d24a1444b8ff9db05bf9be56",
+      "to": "98d3f2b0a87fdb2b3a076813d386d21991ade6c4",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": null,
+      "from": "98d3f2b0a87fdb2b3a076813d386d21991ade6c4",
+      "to": "b998f6f707b1b47d81fd2442abfb910d88378b29",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": null,
+      "from": "b998f6f707b1b47d81fd2442abfb910d88378b29",
+      "to": "34d4feb3b9f5828bc5c6f1bd7250422f7ac05fc2",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": "lelit-elizabeth-new-owner-bitter-shots-temperature-or-dial-in",
+      "from": null,
+      "to": "idea",
+      "by": "idea"
+    },
+    {
+      "itemId": null,
+      "from": "34d4feb3b9f5828bc5c6f1bd7250422f7ac05fc2",
+      "to": "8c213343d7b980bee87ec65232c15ec4116abc03",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": "sage-barista-owner-with-separate-grinder-next-machine-or-keep",
+      "from": null,
+      "to": "published",
+      "by": "publish-sync"
+    },
+    {
+      "itemId": "lelit-elizabeth-new-owner-bitter-shots-temperature-or-dial-in",
+      "from": "idea",
+      "to": "idea_approved",
+      "by": "idea-judge"
+    },
+    {
+      "itemId": null,
+      "from": "8c213343d7b980bee87ec65232c15ec4116abc03",
+      "to": "da53e4be3d3381f734f8a63d2562e1b483bf2d7b",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": "lelit-elizabeth-new-owner-bitter-shots-temperature-or-dial-in",
+      "from": "idea_approved",
+      "to": "researched",
+      "by": "research"
+    },
+    {
+      "itemId": null,
+      "from": "da53e4be3d3381f734f8a63d2562e1b483bf2d7b",
+      "to": "db70f19be010bad8eefe0c270a971f715c2c823f",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": "lelit-elizabeth-new-owner-bitter-shots-temperature-or-dial-in",
+      "from": "researched",
+      "to": "briefed",
+      "by": "angle"
+    },
+    {
+      "itemId": null,
+      "from": "db70f19be010bad8eefe0c270a971f715c2c823f",
+      "to": "f17b0cc5a361aba968587e05e5974c3da712fcca",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": null,
+      "from": "f17b0cc5a361aba968587e05e5974c3da712fcca",
+      "to": "2f48587c5bd7717812ac499f27ff7f3e259de526",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": "lelit-elizabeth-new-owner-bitter-shots-temperature-or-dial-in",
+      "from": "briefed",
+      "to": "drafted",
+      "by": "writer"
+    },
+    {
+      "itemId": null,
+      "from": "2f48587c5bd7717812ac499f27ff7f3e259de526",
+      "to": "0c55a7778d5d6b475298b3a9be4156b6ae83cab3",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": "lelit-elizabeth-new-owner-bitter-shots-temperature-or-dial-in",
+      "from": "drafted",
+      "to": "briefed",
+      "by": "post-judge"
+    },
+    {
+      "itemId": null,
+      "from": "0c55a7778d5d6b475298b3a9be4156b6ae83cab3",
+      "to": "f5fa2429c82ecfe3a6ec938d4d5c0261b88074c5",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": "lelit-elizabeth-new-owner-bitter-shots-temperature-or-dial-in",
+      "from": "briefed",
+      "to": "drafted",
+      "by": "writer"
+    },
+    {
+      "itemId": null,
+      "from": "f5fa2429c82ecfe3a6ec938d4d5c0261b88074c5",
+      "to": "d68f0d4a8ce802b16dfd75eb4fb5c0e8b0e0140e",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": "lelit-elizabeth-new-owner-bitter-shots-temperature-or-dial-in",
+      "from": "drafted",
+      "to": "passed",
+      "by": "post-judge"
+    },
+    {
+      "itemId": null,
+      "from": "d68f0d4a8ce802b16dfd75eb4fb5c0e8b0e0140e",
+      "to": "9f6cd83e1dc856604db77380ce6305f99d2fb0a7",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": null,
+      "from": "9f6cd83e1dc856604db77380ce6305f99d2fb0a7",
+      "to": "ac378acc1e1eb000ef2630e5fc9ce287f54ce1d9",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": "first-machine-bambino-plus-grinder-or-barista-express-impress",
+      "from": null,
+      "to": "idea",
+      "by": "idea"
+    },
+    {
+      "itemId": null,
+      "from": "ac378acc1e1eb000ef2630e5fc9ce287f54ce1d9",
+      "to": "bdd864b6966a72880f1571e45ada70b38435000f",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": "first-machine-bambino-plus-grinder-or-barista-express-impress",
+      "from": "idea",
+      "to": "idea_approved",
+      "by": "idea-judge"
+    },
+    {
+      "itemId": null,
+      "from": "bdd864b6966a72880f1571e45ada70b38435000f",
+      "to": "e329fb5182ae95a7eb2acd400b3a0532638d4b62",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": "first-machine-bambino-plus-grinder-or-barista-express-impress",
+      "from": "idea_approved",
+      "to": "researched",
+      "by": "research"
+    },
+    {
+      "itemId": null,
+      "from": "e329fb5182ae95a7eb2acd400b3a0532638d4b62",
+      "to": "3fd3e57494428cf764408d19d50433afc89504a6",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": "first-machine-bambino-plus-grinder-or-barista-express-impress",
+      "from": "researched",
+      "to": "briefed",
+      "by": "angle"
+    },
+    {
+      "itemId": null,
+      "from": "3fd3e57494428cf764408d19d50433afc89504a6",
+      "to": "e202dfde5a4f343e2c340d88a7128eaa7fd90a99",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": null,
+      "from": "e202dfde5a4f343e2c340d88a7128eaa7fd90a99",
+      "to": "b9b7c3e7bf90575d1640b6d0923283c6d41ec931",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": "first-machine-bambino-plus-grinder-or-barista-express-impress",
+      "from": "briefed",
+      "to": "drafted",
+      "by": "writer"
+    },
+    {
+      "itemId": null,
+      "from": "b9b7c3e7bf90575d1640b6d0923283c6d41ec931",
+      "to": "87994422ec0b76fe743dfddb4d531f88f377c971",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": "first-machine-bambino-plus-grinder-or-barista-express-impress",
+      "from": "drafted",
+      "to": "briefed",
+      "by": "post-judge"
+    },
+    {
+      "itemId": null,
+      "from": "87994422ec0b76fe743dfddb4d531f88f377c971",
+      "to": "c854ab3b8ab3e7d9ff43055c363b6b2904a77678",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": "first-machine-bambino-plus-grinder-or-barista-express-impress",
+      "from": "briefed",
+      "to": "drafted",
+      "by": "writer"
+    },
+    {
+      "itemId": null,
+      "from": "c854ab3b8ab3e7d9ff43055c363b6b2904a77678",
+      "to": "88a39ab52089926fe2d670a30bc4a2ce904ae463",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": "first-machine-bambino-plus-grinder-or-barista-express-impress",
+      "from": "drafted",
+      "to": "passed",
+      "by": "post-judge"
+    },
+    {
+      "itemId": null,
+      "from": "88a39ab52089926fe2d670a30bc4a2ce904ae463",
+      "to": "fc954c057a58b3011e9d19204fca3b4359b49a5b",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": null,
+      "from": "fc954c057a58b3011e9d19204fca3b4359b49a5b",
+      "to": "7f0bd0894aac45007a66a0bdfe268c5e94d223bf",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": "sage-owner-moving-up-fast-heat-up-for-unpredictable-mornings",
+      "from": null,
+      "to": "idea",
+      "by": "idea"
+    }
+  ],
+  "focus": [
+    {
+      "status": "completed",
+      "trigger": "idea queue empty",
+      "added": [],
+      "removed": [],
+      "error": null
+    }
+  ]
+}

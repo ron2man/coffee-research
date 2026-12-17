@@ -1,0 +1,28 @@
+{
+  "scores": {
+    "demandEvidence": {
+      "score": 3,
+      "reason": "Two recent verified signals, both on one site (Coffee Time, freeflarum). The first is https://coffeetime.freeflarum.com/api/discussions/3903 (2026-09-02, a Sage BE owner who needs fast heat-up for sporadic use, first coffee anywhere from 05:45 to 09:30, smart plug ruled out, Bianca ruled out for heat-up, lattes for a partner). The second is https://coffeetime.freeflarum.com/api/discussions/3974 (2026-11-03, a different person, an Oracle Jet owner who reports a secondhand Lita figure of about 30 minutes and 3 blank shots against an advertised 5 to 7 minutes and asks what group stability to expect). Both are UK by the Sage brand name and British spelling, but neither shows the GBP prices the card claims. Related, not counted: 3964 (the same poster as 3974) and https://ozbargain.com.au/node/690232 (2022-03-23, AU, a general heat-up question that is old and has no sporadic-use trigger)."
+    },
+    "competitorGap": {
+      "score": 3,
+      "reason": "I opened two pages. https://completehomebarista.com/faqs/equipment/warm-up-time-guide/ gives category times (HX 15-25 minutes, dual boiler 15-30, E61 20-30) and a smart plug tip, but nothing on Thermojet or saturated groups, steam readiness or sporadic use. Kaffeemacher's Profitec Move review measures real first-shot temperature, but only for single machines. Whole Latte Love (opened by the card) and Clive Coffee's 'which espresso machines heat up the quickest from a cold start' (403, from the search snippet) also rank. The pieces exist, but no page answers the Sage owner's unplanned-use, keep-or-move question."
+    },
+    "valueAddWithoutExperience": {
+      "score": 4,
+      "reason": "A decision rule that sorts heat-up designs by time to a stable first shot and to steam, using published measured tests, and that defines ready (boiler, group, portafilter), can beat the scattered category estimates without our own testing."
+    },
+    "evidenceFeasibility": {
+      "score": 3,
+      "reason": "The main claim is that real time to a stable first shot differs from the advertised figure, by design. I opened kaffeemacher.ch's Profitec Move test: Profitec claims 10 minutes, and SCACE measurements fell short of 92 C even at 17 minutes, so measured data for the prosumer half is readable. I searched for an official Breville page with a Dual Boiler or Thermojet heat-up time (site:breville.com support) and found only compressed manual PDFs and third-party pages. Research should open kaffeemacher.ch/en/blogs/kaffeewissen/sage-dual-boiler-test and try a manualslib.mx copy of the Dual Boiler and Oracle Jet manuals."
+    },
+    "commercialFit": {
+      "score": 4,
+      "reason": "An honest buy-or-keep decision: a fast-heat dual boiler or saturated-group machine against keeping the fast-heating Sage and fixing only the milk workflow."
+    },
+    "overlap": {
+      "score": 3,
+      "reason": "It is adjacent to upgrade-from-barista-express-worth-it (published) and working-oracle-or-dual-boiler-upgrade-worth-it (published), which decide whether to upgrade and choose a machine class. sage-barista-owner-with-separate-grinder-next-machine-or-keep and single-boiler-owner-dual-boiler-worth-it-for-your-drinks have no status in the input. This card's narrower heat-up angle is distinct, but its keep path, fixing the milk workflow, partly overlaps the published Barista Express upgrade guide."
+    }
+  }
+}
