@@ -1,0 +1,18 @@
+{
+  "id": "2026-12-17T18-09-33-018Z-check",
+  "agent": "idea",
+  "source": "check",
+  "at": "2026-12-17T18:09:33.018Z",
+  "itemIds": [
+    "mid-range-grinder-owner-pricier-grinder-worth-it"
+  ],
+  "findings": [
+    {
+      "severity": "minor",
+      "problem": "mid-range-grinder-owner-pricier-grinder-worth-it: all signals come from one site (coffeetime.freeflarum.com)",
+      "evidence": "deterministic check",
+      "suggestion": "Address in the prompt if it recurs."
+    }
+  ],
+  "addressedBy": null
+}

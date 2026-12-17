@@ -1,7 +1,7 @@
 {
   "id": "angle-2026-12-15T17-06-06-569Z",
   "agent": "angle",
-  "status": "open",
+  "status": "applied",
   "at": "2026-12-15T17:06:06.570Z",
   "summary": "Tightens the angle prompt where both critic reviews keep finding the same faults. The thesis self-check becomes a hard word count with \"so\" and \"and if\" banned. Brief contents must agree with leaveOut. Products the reader already owns become dont-buy touchpoints only. Fetching gets cleaner: forum searches use site: operators, failing hosts are skipped and manufacturer help pages count as sources. The niche guidance adds the coffee forum sites, the hosts that return 429, and the brand-free rule for the thesis.",
   "changes": [
@@ -25,5 +25,7 @@
     "2026-12-15T16-06-33-807Z-critic"
   ],
   "notAddressed": [],
-  "niche": "coffee"
+  "niche": "coffee",
+  "appliedAt": "2026-12-17T18:05:34.054Z",
+  "appliedBy": "scheduler (no veto in 48h)"
 }

@@ -95,7 +95,7 @@
       "suggestion": "Close the search-count and Home-Barista-counting findings from the 2026-12-04 critic review. Keep the rules that fixed them."
     }
   ],
-  "addressedBy": null,
+  "addressedBy": "angle-2026-12-15T17-06-06-569Z",
   "summary": "A strong, honest batch. All five briefs argue something a reader can act on, keep a real keep-yours path, label editorial judgement and unknowns branch by branch, and the three competitor pages I spot-checked say what the briefs claim. The earlier search problems are fixed: every run did at least two searches, and no unread page was counted as a competitor. The main fix is still the shape of the brief. Theses keep turning into 40–55-word procedures, and the briefs carry 12–13 mustInclude points and up to 28 claimIds, which pushes the writer toward listing facts. Both problems were flagged twice before and haven't reached the prompt.",
   "keep": [
     "At least two searches per run, the second forum-style, with failed fetches replaced by the next result and the swap named in `reason`.",

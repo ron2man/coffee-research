@@ -5,6 +5,13 @@
   "by": "root",
   "at": "2026-12-17T17:30:55.366Z",
   "status": "open",
-  "considered": 0,
-  "itemIds": []
+  "considered": 1,
+  "itemIds": [],
+  "attempts": [
+    {
+      "at": "2026-12-17T18:09:33.020Z",
+      "cards": [],
+      "why": "No card. I read Coffee Time 4030 (JRW666, 2026-12-15, Lelit Victoria 3, 300+ ppm UK water, Volvic, can't fit under-sink RO). The only readable reply is Dazzer12's countertop-RO (Waterdrop) outcome, which is support only. A Coffee Time search for 'water' found 4028 (Dazzer12, 'Water...Not a question', not a question) and nothing else from an owner choosing between bottled water and countertop RO. A search limited to Mumsnet and MoneySavingExpert turned up only kettle, jug-filter and general bottled-vs-tap threads, with no espresso machine owner weighing countertop RO. demandSignals.web had no Reddit posts on it. That leaves one signal, so I made no card. The seed stays open."
+    }
+  ]
 }

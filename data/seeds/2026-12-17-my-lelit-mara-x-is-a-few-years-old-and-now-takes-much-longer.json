@@ -5,6 +5,13 @@
   "by": "root",
   "at": "2026-12-17T17:30:52.248Z",
   "status": "open",
-  "considered": 0,
-  "itemIds": []
+  "considered": 1,
+  "itemIds": [],
+  "attempts": [
+    {
+      "at": "2026-12-17T18:09:33.021Z",
+      "cards": [],
+      "why": "No card. I read Coffee Time 3667 (ST30B, 2026-02-16: a 2020 Mara X with slow start-up, worsening wet steam and drip-tray overflow with the pump running, later fixed with a Lelit part from Espresso Underground) and 3734 (PC202, 2026-04-28: a V1 with 40+ minute heat-up and under 1 bar, no market stated, later fixed by the top temperature probe). They share the slow heat-up but point to different causes: the water level and fill circuit versus the temperature probe. Under the same-cause rule that is one counting signal per group, so the card would be unmeasured, and this run has a qualitative card. Home-Barista threads t103694 and t104970 appeared in search but can't be read. A search limited to CoffeeGeek, coffeeforums.com and iFixit found no Mara X owner with this problem. To make a card, the next run needs a second owner whose symptoms point to the same part (for example another level-probe or overfill case)."
+    }
+  ]
 }
