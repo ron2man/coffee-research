@@ -1,0 +1,60 @@
+{
+  "slug": "mid-range-grinder-pricier-upgrade-worth-it",
+  "itemId": "mid-range-grinder-owner-pricier-grinder-worth-it",
+  "claims": [
+    {
+      "statement": "Niche Coffee defines the zero point as the position where the burrs touch. It says a misaligned zero point 'results in coarser grinds than the setting would indicate'.",
+      "claimIds": [
+        "niche-zero/calibration-zero-point"
+      ]
+    },
+    {
+      "statement": "Niche Coffee recommends recalibrating after any disassembly or deep clean, every 3 to 6 months as regular maintenance (more often if you grind a lot), and whenever you feel the settings have slipped.",
+      "claimIds": [
+        "niche-zero/calibration-when"
+      ]
+    },
+    {
+      "statement": "To ensure perfect burr alignment, the manual says to thoroughly clean all mating surfaces when refitting the blade holder assembly.",
+      "claimIds": [
+        "mazzer-philos/alignment-clean-mating-surfaces"
+      ]
+    },
+    {
+      "statement": "Niche Coffee, which sells both a conical (Niche Zero) and a flat-burr (Niche Duo) grinder, says 'neither conical nor flat burrs are definitively better'. It says flat burrs 'produce greater flavour separation', while conical burrs 'produce a more traditional body with blended flavours'. For espresso, it says flat burrs 'are typically less forgiving than conical burrs and require more accuracy when dialling in', and that flat-burr grounds are exceptionally consistent 'when the burrs are accurately aligned and truly parallel'.",
+      "claimIds": [
+        "niche-zero/burr-type-profile-manufacturer"
+      ]
+    },
+    {
+      "statement": "One reviewer, Coffee Kev, wrote: 'When I taste-tested the Niche Zero against the DF64, for example, I wasn't able to detect any difference in clarity or body.'",
+      "claimIds": [
+        "niche-zero/reviewer-no-clarity-body-difference-vs-df64"
+      ]
+    },
+    {
+      "statement": "Niche Coffee specifies 63 mm conical burrs.",
+      "claimIds": [
+        "niche-zero/burr-size"
+      ]
+    },
+    {
+      "statement": "QIKA specifies 64 mm flat burrs for its DF64 Gen 2.",
+      "claimIds": [
+        "df64-gen-2/burr-size"
+      ]
+    },
+    {
+      "statement": "Niche Coffee describes the Niche Zero as having 'virtually zero retention'. This is the manufacturer's description, not a measurement.",
+      "claimIds": [
+        "niche-zero/retention-manufacturer"
+      ]
+    },
+    {
+      "statement": "One owner (18 to 18.4 g dose, 37 g yield) expected about 28 to 30 s. A move from setting 35 to 34 gave a 42 s shot, and going back to 35 gave a 15 s shot. Six days later they wrote that their last few shots had been 'a little more consistent'. They said recalibrating 'may have helped', as their first attempt 'did not align with manufacturer instructions', and that dose finishing seemed necessary for now.",
+      "claimIds": [
+        "mazzer-philos/owner-recalibration-helped"
+      ]
+    }
+  ]
+}
