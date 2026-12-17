@@ -80,7 +80,7 @@
       "suggestion": "No change to agent behaviour. Route this to a human: add a source type such as `official` for statute, regulators and consumer bodies."
     }
   ],
-  "addressedBy": null,
+  "addressedBy": "research-2026-12-15T15-06-21-793Z",
   "summary": "A solid batch: manual claims are read in both the US and GB books with page locators, gaps go to explicit unknown claims with 'don't say X' notes, and all five runs returned. None of the earlier JSON parse failures came back. Three of my four spot-checks match the outputs exactly (Tom's Coffee Corner Jet review, Coffee Kev's range review, Breville's grinder-blockage article). The fourth found a misattribution: Coffee Blog's 4:32 two-milk-drink timing is for the Oracle Jet, but the agent carded it on the Oracle Dual Boiler. That matters because workflow speed is the whole point of the upgrade comparison. The main fix is to check which product a figure belongs to when one review covers several models, and to stop scattering brand-wide policy claims across product cards.",
   "keep": [
     "Reading the same section in the US and GB manuals and noting edition differences, e.g. the 'Assumed Basket' table only in UK/EU H26/F26, the UK Touch F23 pointing to ordinary rather than advanced burr cleaning, and the container-lid note only in the US Smart Grinder Pro manual.",

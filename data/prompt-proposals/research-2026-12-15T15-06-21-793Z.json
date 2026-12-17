@@ -1,7 +1,7 @@
 {
   "id": "research-2026-12-15T15-06-21-793Z",
   "agent": "research",
-  "status": "open",
+  "status": "applied",
   "at": "2026-12-15T15:06:21.793Z",
   "summary": "Adds research rules the critic asked for more than once: scope each figure to the model it describes when a source covers several models; count one author's pages as one source; keep brand-wide policy claims off product cards; return needs_human when a key claim can't go on an oversized card; date verifiedAt by when the evidence was actually read; narrow claimIds and competitors. The coffee guidance gets the Coffee Kev, BES985 and Coffee Time specifics.",
   "changes": [
@@ -25,5 +25,7 @@
     "2026-12-15T14-06-36-750Z-critic"
   ],
   "notAddressed": [],
-  "niche": "coffee"
+  "niche": "coffee",
+  "appliedAt": "2026-12-17T16:05:31.201Z",
+  "appliedBy": "scheduler (no veto in 48h)"
 }
