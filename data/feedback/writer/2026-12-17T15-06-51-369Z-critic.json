@@ -1,0 +1,87 @@
+{
+  "id": "2026-12-17T15-06-51-369Z-critic",
+  "agent": "writer",
+  "source": "critic",
+  "at": "2026-12-17T15:06:51.369Z",
+  "itemIds": [
+    "lelit-elizabeth-new-owner-bitter-shots-temperature-or-dial-in",
+    "first-machine-bambino-plus-grinder-or-barista-express-impress",
+    "sage-owner-moving-up-fast-heat-up-for-unpredictable-mornings"
+  ],
+  "findings": [
+    {
+      "severity": "major",
+      "itemIds": [
+        "first-machine-bambino-plus-grinder-or-barista-express-impress",
+        "sage-owner-moving-up-fast-heat-up-for-unpredictable-mornings"
+      ],
+      "problem": "Bare nicknames are used in place of {{short:…}} tokens, in both the first draft and the revision. The niche guidance names 'The Pro' as a forbidden form, and before-you-return check (3) should catch these. In other markets these names won't follow the card's variant names, and the deterministic check doesn't flag them, so they reach the judge.",
+      "evidence": "First-machine body: 'The Impress heats with a Thermocoil…', 'For the Impress I won't give you a number', 'That's the Impress's reader', 'pick the Pro only if…', 'any Pro source I read', 'I haven't checked the DF54's size'. Heat-up body: 'Kaffeemacher's figures for the Move and the Bianca are measurements'.",
+      "suggestion": "Before returning, search the body for each productId's short name and common nickname (the last word or two of the product name) outside a token, and replace every hit with {{short:<id>}}. Ask engineering to add a lint that flags a card's short name appearing outside a token."
+    },
+    {
+      "severity": "major",
+      "itemIds": [
+        "sage-owner-moving-up-fast-heat-up-for-unpredictable-mornings"
+      ],
+      "problem": "The verdict turns one machine's manual figure into a rule for the whole class. The opening tells a Barista Express or Oracle Jet owner that a boiler machine means 'waiting about a quarter of an hour every time you switch on'. That 15 minutes is the ECM manual's steam figure. The post's own list gives about 10 minutes for the Oracle Dual Boiler (one reviewer) and no figure at all for the Sage Dual Boiler. The niche guidance says heat-up times must never become 'a rule for every dual boiler'. The revision also added an unsupported frequency word.",
+      "evidence": "Opening: 'unless pulling the shot and steaming the milk at the same time is worth waiting about a quarter of an hour every time you switch on.' Revision: 'In the manuals and tests I read, a short heat-up figure is usually the espresso or boiler number'. Later: 'You'll accept about 15 minutes…'.",
+      "suggestion": "Put the range the evidence gives in the verdict, with the source of each figure (for example 'from about 10 minutes by one reviewer's account to 15–17 in the manual and in a measured test'), or name the machine the figure belongs to. Cut 'usually' or tie it to the machines you list."
+    },
+    {
+      "severity": "minor",
+      "itemIds": [
+        "first-machine-bambino-plus-grinder-or-barista-express-impress"
+      ],
+      "problem": "An effort/time estimate with no supporting claim, which the prompt forbids.",
+      "evidence": "'With those two answers, the picker takes under a minute:'",
+      "suggestion": "Introduce a tool without a duration ('With those two answers, use the picker:')."
+    },
+    {
+      "severity": "minor",
+      "itemIds": [
+        "first-machine-bambino-plus-grinder-or-barista-express-impress"
+      ],
+      "problem": "Some negative or comparative product facts have no claim behind them. A sentence that a source is silent on something, or that a product lacks a feature, is still a factual statement.",
+      "evidence": "'nothing in the two-box setup does that for you' (no claim that the Bambino Plus or DF54 lacks dosing or tamping help); 'The manuals only describe grinding in the cradle.' The reason itself admits there is no claim for 'No assisted tamp on the Pro', yet the equivalent Bambino sentence stayed in.",
+      "suggestion": "Treat 'X doesn't have Y' and 'the manual only describes Z' like any other claim: cite a supported claim, or frame it as 'I found no … in the sources I read' and ask for the claim in `reason`."
+    },
+    {
+      "severity": "minor",
+      "itemIds": [
+        "sage-owner-moving-up-fast-heat-up-for-unpredictable-mornings"
+      ],
+      "problem": "The decision branches don't line up with the figures. 'You don't mind 20 minutes or more' leads to machines put at 17 minutes, while the Move took 21 minutes without the steam boiler and was still under temperature at 17 with it on. Several manufacturer brands also appear as bare words in the body instead of {{brand:…}}.",
+      "evidence": "'**You don't mind 20 minutes or more.** Then the {{short:lelit-bianca}}… and the {{short:profitec-move}} come into range at the 17 minutes Kaffeemacher measured or assumed.' Also 'Profitec defines its heat-up', 'according to Lelit'.",
+      "suggestion": "Make each branch threshold match the figures it points to. Use {{brand:<id>}} when the manufacturer's name matters, or say 'the manufacturer'."
+    },
+    {
+      "severity": "minor",
+      "itemIds": [
+        "lelit-elizabeth-new-owner-bitter-shots-temperature-or-dial-in"
+      ],
+      "problem": "The open check warning '{{product:bambino-plus}} is not in productIds' was a one-off slip that the revision fixed: bambino-plus was added to productIds and its card was opened. It's resolved and can be closed; no prompt change is needed for it.",
+      "evidence": "Revision productIds: [\"lelit-elizabeth\",\"bambino-plus\"]. Reason: 'knowledge/machines/bambino-plus.md (opened because the body names {{product:bambino-plus}}…)'.",
+      "suggestion": "Close feedback 2026-12-16T08-06-54-964Z-check."
+    }
+  ],
+  "addressedBy": null,
+  "summary": "A strong batch. All three posts open on a clear verdict and include a real keep-what-you-have test. They report owner stories with their actual outcomes, keep market-scoped claims scoped, and set offerIds from the verdict rather than the brief's touchpoints. The reasons match the artifacts, and my spot-checks (the Kaffeemacher Move test, the Coffeeblog Impress review, the Lelit Elizabeth card) match the claims. The main fix: bare product nicknames ('the Impress', 'the Pro', 'the DF54', 'the Move and the Bianca') still slip into the body, even though the niche guide forbids them and the pre-return check is supposed to catch them.",
+  "keep": [
+    "Owner stories keep their real outcome, including outcomes that cut against the thesis ('in their case the copied settings made it *better*, not worse'; 'The owner never reported back').",
+    "offerIds follow the post's verdict: left empty for keep or buy-nothing posts, with the reason explaining the conflict with the brief's touchpoints.",
+    "Market-scoped claims stay in scoped sentences ('the manufacturer's listing for one market', 'If your guarantee page gives two years…'), and regional document names appear only in the sources section.",
+    "The manual's cause list is kept complete and in order (four fast-shot causes, then four fixes).",
+    "The reason lists every card opened in full, quotes each sentence changed in a revision, records 'hands-on review' replacements, and makes specific research requests.",
+    "Reviewer estimates are attributed and weighted ('That's the reviewer's estimate, not a timed test'). This matches the Coffeeblog page, which has no test methodology.",
+    "Unknown and disputed claims (offset-default, dimensions-disputed) stay out of claims and appear in the prose once, as a gap."
+  ],
+  "promptChanges": [
+    "Add to 'Before you return' check (3): \"Search the body for each product's short name and nickname (e.g. the last word of its name) outside a token. Every hit must become {{short:<id>}}. 'The Impress', 'the Pro', 'the Move' are product mentions.\"",
+    "Add to Hard rules: \"A time, temperature or capacity figure in the first paragraph or a decision branch must name the machine and source it comes from, or give the range across the machines you cover. Never present one machine's figure as what 'a boiler machine' or 'the upgrade' costs.\"",
+    "Add to Hard rules: \"A statement that a product lacks a feature, or that a source describes only one thing ('nothing in X does that', 'the manuals only describe…'), is a factual claim. Cite a supported claim, or write 'I found no … in the sources I read'.\"",
+    "Add under 'End on the decision': \"Each 'When I'd choose differently' branch threshold (minutes, budget, drinks) must match the figures the branch points to.\"",
+    "Add under Interactive tools: \"Don't say how long a tool or step takes ('under a minute').\"",
+    "[niche] In the coffee writer guidance's nickname list, add \"the Impress\", \"the Move\", \"the Bianca\", \"the DF54\" and \"the Dual Boiler\" as examples that must be {{short:<id>}}."
+  ]
+}
