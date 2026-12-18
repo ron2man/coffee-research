@@ -3,11 +3,11 @@
   "id": "mid-range-grinder-owner-pricier-grinder-worth-it",
   "type": "new-post",
   "niche": "coffee",
-  "status": "passed",
+  "status": "published",
   "attempts": 0,
   "revisions": 0,
   "createdAt": "2026-12-17T18:09:33.022Z",
-  "updatedAt": "2026-12-17T20:11:08.951Z",
+  "updatedAt": "2026-12-18T22:05:28.600Z",
   "artifacts": {
     "idea": "data/ideas/mid-range-grinder-owner-pricier-grinder-worth-it.json",
     "idea-judge": "data/idea-scores/mid-range-grinder-owner-pricier-grinder-worth-it.json",
@@ -59,6 +59,13 @@
       "to": "passed",
       "by": "post-judge",
       "reason": "Query: is a more expensive espresso grinder worth it; pages opened: 3 (https://www.seattlecoffeegear.com/blogs/scg-blog/whats-sets-grinders-apart, https://melmagazine.com/en-us/story/why-coffee-grinder-so-expensive, https://wholelattelove.com/blogs/reviews/which-espresso-grinder-is-right-for-you); links: 0 inline, 1 guide (budget 2). Dropped pages: the Tom's Guide blind-test article loaded navigation only, so I didn't use it. Clive Coffee returned 403. Home-Barista results were skipped per niche guidance. I also opened the Globe and Mail piece from 2015, but it is dated and I didn't use it in the comparison. None of the pages I opened gives someone who already owns a good grinder a rule for deciding. They explain why grinders cost more, list tiers, or say \"up to you\". None tells the reader to check calibration on the grinder they own. The draft does both. Its rule is to name your reason, then sort it into taste profile (a burr-type change), workflow, or no concrete reason (keep it). It also starts with a recalibrate-and-pull-shots test on the reader's own grinder. Checks: the linked guide grinder-shot-times-swing-check-before-upgrading is published and does carry the Niche Zero calibration steps the draft says it has. The tool grinder-shot-swing-troubleshooter exists. All nine claim statements match the card claims. Doses and yields are in grams (allowed), burr sizes are given in mm only, and no step the reader acts on needs a temperature, weight or volume. Products are named only with tokens. The title has no brand in it and reads the same in GB and US. offerIds is empty, which fits a keep-and-spend-nothing verdict. The one conditional purchase is \"a grinder with the other burr type\". It is described generically and has no card or offer, because the only high-end flat-burr card (mazzer-philos) has no market variants. A human reviewer should know that this conditional purchase has no offer behind it. The ending stands alone: keep the grinder and spend nothing, or, if only a profile change fits, buy a grinder of the other burr type and be ready to recalibrate it. Nothing blocking remains. The small issues are listed as optional improvements."
+    },
+    {
+      "at": "2026-12-18T22:05:28.600Z",
+      "from": "passed",
+      "to": "published",
+      "by": "scheduler",
+      "reason": "content/published/mid-range-grinder-pricier-upgrade-worth-it.md is on main"
     }
   ]
 }

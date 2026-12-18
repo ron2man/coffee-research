@@ -3,14 +3,15 @@
   "id": "ageing-mara-x-slow-heat-up-which-part-first",
   "type": "new-post",
   "niche": "coffee",
-  "status": "idea_approved",
+  "status": "researched",
   "attempts": 0,
   "revisions": 0,
   "createdAt": "2026-12-18T20:09:28.865Z",
-  "updatedAt": "2026-12-18T21:06:35.074Z",
+  "updatedAt": "2026-12-18T22:09:40.360Z",
   "artifacts": {
     "idea": "data/ideas/ageing-mara-x-slow-heat-up-which-part-first.json",
-    "idea-judge": "data/idea-scores/ageing-mara-x-slow-heat-up-which-part-first.json"
+    "idea-judge": "data/idea-scores/ageing-mara-x-slow-heat-up-which-part-first.json",
+    "research": "data/research/ageing-mara-x-slow-heat-up-which-part-first.json"
   },
   "history": [
     {
@@ -26,6 +27,13 @@
       "to": "idea_approved",
       "by": "idea-judge",
       "reason": "Just clears the bar at 20/30: two recent Coffee Time threads (3734, 3667) are real ageing-Mara-X start-up faults, but both come from one site, the market is only weakly UK, and no ranking page gives a diagnostic order (Clive Coffee has tests for single parts only). Research must source the symptom-to-part mapping, because the only primary page opened is Clive's heating-element test, and the guide should stop at safe owner checks before any electrical work."
+    },
+    {
+      "at": "2026-12-18T22:09:40.360Z",
+      "from": "idea_approved",
+      "to": "researched",
+      "by": "research",
+      "reason": "The diagnostic order can be built from supported claims. Lelit's extended guide (PL62X) documents the normal warm-up, the pressure profile, Xmode heater behaviour, steam boost, standby, three sensor and filling fault light patterns, and the no-heat and no-steam checklists. Two Coffee Time owner reports show different root causes (top temperature probe; water-level probe, where a non-Lelit probe failed). Clive Coffee's repair guides cover cleaning the temperature sensors and fill probe and testing the element. The MaraX can be named in both markets: Lelit's US and GB pages were opened this run. I dropped the unconfirmed 'PESMX02' SKU from both variants because neither page prints a SKU, only image file names. The guide should stop at the owner checks. The element resistance values come from a US retailer and aren't confirmed for 230 V GB machines."
     }
   ]
 }
