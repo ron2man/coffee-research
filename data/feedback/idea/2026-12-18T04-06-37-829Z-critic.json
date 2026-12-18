@@ -1,0 +1,84 @@
+{
+  "id": "2026-12-18T04-06-37-829Z-critic",
+  "agent": "idea",
+  "source": "critic",
+  "at": "2026-12-18T04:06:37.829Z",
+  "itemIds": [
+    "lelit-elizabeth-new-owner-bitter-shots-temperature-or-dial-in",
+    "first-machine-bambino-plus-grinder-or-barista-express-impress",
+    "sage-owner-moving-up-fast-heat-up-for-unpredictable-mornings",
+    "mid-range-grinder-owner-pricier-grinder-worth-it"
+  ],
+  "findings": [
+    {
+      "severity": "major",
+      "itemIds": [
+        "lelit-elizabeth-new-owner-bitter-shots-temperature-or-dial-in",
+        "sage-owner-moving-up-fast-heat-up-for-unpredictable-mornings",
+        "mid-range-grinder-owner-pricier-grinder-worth-it"
+      ],
+      "problem": "Three cards were labelled `qualitative` with exactly two counting signals, both from Coffee Time. The niche guidance says a card whose counting signals all come from Coffee Time needs at least three counting posters, or a second counting signal from the Reddit posts in demandSignals.web, MoneySavingExpert or Mumsnet. The agent wrote down that it checked other sites and found nothing, then labelled the card qualitative anyway. The automated 'all signals from one site' warnings on these items are correct and should stay open, not be closed as harmless.",
+      "evidence": "Lelit card: counting signals are discussions 3757 and 3489 only (1771 is marked Older). Heat-up card: 3903 and 3974 counting, 3964 same poster. Grinder card: 3991 and 4000 counting, 3935 support only, with the note 'every counting signal comes from Coffee Time'.",
+      "suggestion": "Treat the Coffee Time three-poster rule as a gate in the pre-return checklist. With two Coffee Time posters and nothing else, find a third poster or a qualifying second site, or drop the card. Mark it unmeasured only if no other card in the run reaches the bar."
+    },
+    {
+      "severity": "major",
+      "itemIds": [
+        "first-machine-bambino-plus-grinder-or-barista-express-impress"
+      ],
+      "problem": "The second counting signal is a YouTube comment with no location, from someone in a different situation: an existing Bambino Plus owner with a separate grinder, not a first-time buyer. The rules say a poster in a different situation from `audience` is support only. Instead of applying that, the agent widened `audience` ('It also covers owners who already have the Bambino Plus and a separate grinder...') so the comment would fit. That leaves one real counting signal (Coffee Time 3614), and the card was still published.",
+      "evidence": "YouTube note: 'This counts as the second signal, but the poster owns the separate setup rather than buying a first one.' Audience: 'It also covers owners who already have the Bambino Plus...'. The Mumsnet and Coffee Time 3506 signals are marked support only.",
+      "suggestion": "Never widen `audience` or `question` after the fact so that an off-situation signal can count. If the note has to explain why a signal 'still counts' despite a mismatch, it is support only."
+    },
+    {
+      "severity": "major",
+      "itemIds": [],
+      "problem": "The agent reruns searches that came up empty, across runs and with only light rewording, which breaks the no-repeat rule. The latest run (2026-12-18T01:10) returned no cards after 11 searches and 34 fetches.",
+      "evidence": "recentRuns: 'Barista Express Impress red light flashing…' appears in the 17T17, 17T18 and 18T01 runs. 'Mara X slow heat up…' / 'Mara X takes long to heat up…' appear in 17T18 and 18T01. 'countertop reverse osmosis…' and 'bottled water … hard water … alternative' appear in 17T18 and 18T01. 'Gaggia Classic Pro steam wand weak milk…' appears in 16T23 and 17T10. None produced a card.",
+      "suggestion": "Before searching, list the earlier runs' queries for the same product and symptom and skip any that match. Add the repeated dead ends to the niche guidance's empty-search list."
+    },
+    {
+      "severity": "minor",
+      "itemIds": [
+        "lelit-elizabeth-new-owner-bitter-shots-temperature-or-dial-in"
+      ],
+      "problem": "The competitorGap is built entirely from search snippets ('I didn't open any competing page in full'). The instructions ask the agent to open one or two top competing or official pages. The card also groups two different likely causes: a 14-second gusher, which is a grind problem, and bitterness after good days with normal shot times. The `decision` field doesn't say why the cause doesn't change the decision.",
+      "evidence": "competitorGap: 'I didn't open any competing page in full, so this is from search snippets only.' Signal 3757 describes a 14 s shot, while 3489 describes 20-30 s shots with no channelling.",
+      "suggestion": "Open at least one competing or official page, for example Lelit's own troubleshooting page or a retailer guide, before writing competitorGap. For diagnostic cards that group causes, say in `decision` why the decision is the same whatever the cause."
+    },
+    {
+      "severity": "minor",
+      "itemIds": [
+        "sage-owner-moving-up-fast-heat-up-for-unpredictable-mornings",
+        "mid-range-grinder-owner-pricier-grinder-worth-it"
+      ],
+      "problem": "One Coffee Time member (Dazzer12) opened a counting thread on two cards from consecutive runs (3974 and 3991), and that member's third thread (3964) is support on one of them. This is allowed because they are different posts, but demand from one prolific enthusiast is thin evidence that readers broadly ask these questions.",
+      "evidence": "Heat-up card counts 3974 (Dazzer12) with 3964 (Dazzer12) as support. Grinder card counts 3991 (Dazzer12).",
+      "suggestion": "When a member's post already counts on an existing card, prefer other posters. If their post is needed, mention the other card in the note so the judge can weigh it."
+    },
+    {
+      "severity": "minor",
+      "itemIds": [],
+      "problem": "Several Coffee Time API fetches show up as 'failed' in recentRuns even though the note shows the content came back. This looks like a runner classification problem, not an agent one, but it may push the agent to refetch pages it already has (3991 and 3857 were each fetched twice).",
+      "evidence": "recentRuns failed entries for /api/discussions/3991, 3857 and 4006 all have notes starting with the title, created date and opening post.",
+      "suggestion": "Engine-side: classify a fetch with content as ok. Agent-side: don't refetch a thread whose opening post you already have."
+    }
+  ],
+  "addressedBy": null,
+  "summary": "The cards are specific, each has a real reader and an honest keep-yours path, and the four Coffee Time posts I opened say what the cards claim. The main problem is that every card leans on Coffee Time and none meets the niche rule for that site (three counting posters, or a second counting signal from the Reddit posts in demandSignals, MSE or Mumsnet). One card filled the gap by widening its audience to fit a YouTube comment with no location. The single most important fix is a hard check before returning: when a card's counting signals all come from one forum, it either meets that forum's bar or is dropped or marked unmeasured. Searches are also repeated across runs, which wastes research.",
+  "keep": [
+    "Accurate, dated paraphrases of Coffee Time opening posts read through the /api/discussions endpoint. Spot-checks of 3614, 3489, 3903 and 3974 matched the notes, including the '30 min heat up' and three blank shots that a Lita owner reported.",
+    "Honest labelling of what was read: 'snippet only', competitor pages named as opened or not, sites that failed to load.",
+    "Same-person deduplication (3964 marked support because it is the same poster as 3974) and correct 'Older:' prefixes.",
+    "Narrow, single-decision cards with a concrete keep-yours path and modest or empty commercialPath, for example commercialPath [] on the Lelit card and the 'solve only the milk problem' path on the heat-up card.",
+    "Overlap lists that name the existing cards and explain how the new reader differs."
+  ],
+  "promptChanges": [
+    "Add to 'Before you return': 'If every counting signal on a card comes from one site, apply that site's minimum from the niche guidance (for example three counting posters). If the card doesn't meet it, drop the card or mark it unmeasured. Writing that other sites came up empty does not lift the minimum.'",
+    "Add to the evidence rules: 'Never change `audience`, `question` or `decision` so that a signal from a poster in a different situation can count. Such a signal is support only, and a note arguing that it still counts is a sign it doesn't.'",
+    "Strengthen the no-repeat rule: 'At the start of a run, list every query from earlier runs (in the input) about the product and symptom you plan to search. Don't run a query that shares the product and symptom with an earlier empty one. Change the product, the symptom or the journey instead. A run that only repeats earlier queries should switch to unseeded focus products or journeys.'",
+    "Add to the field guide for competitorGap: 'Open at least one competing or official page. A competitorGap built only from snippets is weak. If nothing loaded, name what you tried.'",
+    "[niche] Add to the empty-search list: 'Barista Express Impress red light flashing / not grinding', 'Lelit Mara X slow heat up / weak steam', 'countertop reverse osmosis for espresso', 'bottled water for a coffee machine in hard water', and 'Gaggia Classic Pro steam wand weak, upgrade or new machine'. Don't rerun these or reworded versions.",
+    "[niche] Coffee Time: 'A YouTube comment with no location does not count as the second signal that lifts a two-poster Coffee Time card. Only the Reddit posts in demandSignals.web, MoneySavingExpert or Mumsnet do. When one member's threads already count on an existing card, look for other posters first.'"
+  ]
+}
