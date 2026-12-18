@@ -1,0 +1,103 @@
+{
+  "slug": "fast-heat-up-machine-unplanned-coffee-real-ready-time",
+  "itemId": "sage-owner-moving-up-fast-heat-up-for-unpredictable-mornings",
+  "claims": [
+    {
+      "statement": "The Oracle Jet manual says the ThermoJet heating system is 'Ready to go in seconds', and that the ThermoJet heated group head 'can be customised in +/- 1 degree' increments. It lists PID temperature control.",
+      "claimIds": [
+        "breville-oracle-jet/thermojet-ready-seconds"
+      ]
+    },
+    {
+      "statement": "Breville's US page says the Barista Express uses a 'Thermocoil heating system' that 'delivers 200°F with PID temperature control'. It is a single heater, not a boiler.",
+      "claimIds": [
+        "barista-express/heating-thermocoil-pid"
+      ]
+    },
+    {
+      "statement": "The Barista Express cannot brew espresso and steam milk at the same time. Seattle Coffee Gear's comparison says it 'doesn't brew and steam at the same time like the Dual Boiler does', and Coffee Chronicler credits the Dual Boiler with brewing and steaming simultaneously.",
+      "claimIds": [
+        "barista-express/no-simultaneous-brew-steam"
+      ]
+    },
+    {
+      "statement": "A published review that used the Oracle Jet and Oracle Dual Boiler lists the Jet's 'Slower workflow: you can't make espresso and steam milk simultaneously' and 'Faster ready time: seconds, not minutes, as it has on-demand thermojet heaters, not boilers'.",
+      "claimIds": [
+        "breville-oracle-jet/no-simultaneous-brew-steam-review"
+      ]
+    },
+    {
+      "statement": "ECM's manual says 'The heat-up time for an espresso is around 6:30 minutes and the heat-up time for steaming is around 15:00 minutes', and that the machine is heated once the preset temperature appears on the PID display. It advises leaving the portafilter clamped in the group so it stays warm, or warming a cold portafilter with a flush.",
+      "claimIds": [
+        "ecm-synchronika-ii/heatup-manual"
+      ]
+    },
+    {
+      "statement": "Kaffeemacher measured the Move with a SCACE test portafilter: at 10 minutes it was 'far from temperature', at 17 minutes the first extraction was still below 92°C with the steam boiler on, and without the steam boiler it took 21 minutes. It assumes a realistic heat-up of 17 minutes. Profitec defines heat-up as about 9 minutes, at which point the first extraction reaches about 88°C and approaches 92°C on the third extraction after blank shots.",
+      "claimIds": [
+        "profitec-move/heatup-measured"
+      ]
+    },
+    {
+      "statement": "Kaffeemacher measured the Bianca V3 at '17 minutes to target temperature and warm portafilter'. It says Lelit deliberately heats the brew boiler above target to warm the portafilter faster. The first shot averaged 92.03 °C, rising to 93.16 °C over five shots, and it recommends a flush shot after longer downtime.",
+      "claimIds": [
+        "lelit-bianca/heatup-measured-v3"
+      ]
+    },
+    {
+      "statement": "LELIT specifies separate boilers that allow brewing and steaming simultaneously.",
+      "claimIds": [
+        "lelit-bianca/simultaneous-brewing-and-steaming"
+      ]
+    },
+    {
+      "statement": "A published review that used the machine says 'the machine is ready after just 5 minutes, which is excellent for a dual boiler', and that the portafilter and group take about 10 minutes to warm evenly.",
+      "claimIds": [
+        "breville-oracle-dual-boiler/review-warmup-and-value"
+      ]
+    },
+    {
+      "statement": "The Oracle Dual Boiler's stainless steel dual boilers allow espresso extraction while steaming milk simultaneously.",
+      "claimIds": [
+        "breville-oracle-dual-boiler/dual-boilers-simultaneous"
+      ]
+    },
+    {
+      "statement": "Sage and Breville specify that the Dual Boiler heating system delivers simultaneous extraction and steam.",
+      "claimIds": [
+        "sage-dual-boiler/simultaneous-brewing-and-steaming",
+        "sage-dual-boiler/simultaneous-us"
+      ]
+    },
+    {
+      "statement": "Neither the UK nor the US manual gives a heat-up time in minutes. At start-up the POWER button flashes and the LCD shows the espresso boiler temperature. When the machine reaches operating temperature the light stops flashing and the MANUAL, 1 CUP and 2 CUP buttons light (STANDBY). The UK manual says 1 CUP, 2 CUP and the cleaning cycle can't be selected during START UP. The US manual says 1 CUP, 2 CUP, the cleaning cycle and the steam wand can't be used until STANDBY.",
+      "claimIds": [
+        "sage-dual-boiler/ready-signal"
+      ]
+    },
+    {
+      "statement": "The UK manual says 'The machine will turn off completely if not used for a continuous 20 minutes period'. Its Advanced Menu lists no way to disable auto-off. The 2026 EU/Ireland English manual also says the machine 'automatically switches to AUTO OFF mode after 20 minutes'.",
+      "claimIds": [
+        "sage-dual-boiler/auto-off-gb-eu"
+      ]
+    },
+    {
+      "statement": "The US manual says the machine enters POWER SAVE after 1 hour idle and turns off completely if unused for a continuous 4 hours. Pressing any button (except POWER), or using the steam lever or hot water dial, during POWER SAVE makes it heat up to operating temperature. Its Advanced Menu has 'Disable AUTO OFF (A OF)'.",
+      "claimIds": [
+        "sage-dual-boiler/power-save-us"
+      ]
+    },
+    {
+      "statement": "Both manuals describe an Auto Start function that turns the machine on at a set clock time (default off). The US manual says 'you will not have to wait for it to pre-heat' and recommends 'programming the machine to start 15 minutes before you plan to use it'. The UK manual gives no lead time.",
+      "claimIds": [
+        "sage-dual-boiler/auto-start-lead-time"
+      ]
+    },
+    {
+      "statement": "The Dual Boiler has no built-in grinder in either market, so a Barista Express or Pro owner moving to it also needs a standalone grinder.",
+      "claimIds": [
+        "sage-dual-boiler/no-built-in-grinder"
+      ]
+    }
+  ]
+}
