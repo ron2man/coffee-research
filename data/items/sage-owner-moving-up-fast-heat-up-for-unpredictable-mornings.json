@@ -3,11 +3,11 @@
   "id": "sage-owner-moving-up-fast-heat-up-for-unpredictable-mornings",
   "type": "new-post",
   "niche": "coffee",
-  "status": "passed",
+  "status": "published",
   "attempts": 0,
   "revisions": 1,
   "createdAt": "2026-12-16T23:12:20.869Z",
-  "updatedAt": "2026-12-17T09:05:46.237Z",
+  "updatedAt": "2026-12-18T10:05:30.323Z",
   "artifacts": {
     "idea": "data/ideas/sage-owner-moving-up-fast-heat-up-for-unpredictable-mornings.json",
     "idea-judge": "data/idea-scores/sage-owner-moving-up-fast-heat-up-for-unpredictable-mornings.json",
@@ -74,6 +74,13 @@
       "to": "passed",
       "by": "post-judge",
       "reason": "Query: fast heat up dual boiler for unplanned coffee; pages opened: 3 (https://www.wholelattelove.com/blogs/comparisons/what-does-fast-heating-mean-on-home-espresso-machines, https://kaffeemacher.ch/en/blogs/kaffeewissen/sage-dual-boiler-test, https://www.homegrounds.co/breville-dual-boiler-review/); links: 0 inline, 1 guide (budget 2). Dropped: three Clive Coffee pages ('Why Espresso Machines Heat Up Slowly', 'How to Choose a Dual Boiler', 'which espresso machines heat up the quickest'), which returned 403 in the previous run and weren't retried, and the Profitec Pro 300 and Synchronika shop listings, which don't answer the question. The source list in the collapsed sources section isn't counted as inline links.\n\nThe revision fixed the earlier blocking issue: every temperature in a step the reader acts on now gives °F as well (for example '88°C (190°F)' and '92.03°C (197.7°F)'). automatedChecks.blocking is empty. The draft is market-neutral. The reader is told to 'Download the manual for the machine sold where you live', and auto-off is described by what the manual says, not by market. Products appear as tokens, and support is {{brand:sage-dual-boiler}}; templates.mjs supports that token. The title has no product names, so it reads the same in every market. The guide link points to a published post, and the tool content/tools/unplanned-coffee-heat-up-picker.json exists.\n\nofferIds is empty. That matches the keep-yours verdict, and the dual boilers are conditional and named only in prose. The ending stands alone: either keep the machine and spend nothing, or check the manual for a time to steam and for the auto-off behaviour before buying.\n\nThe pages I opened don't do what this post does. None of them separates the time to steam from the time to brew using a maker's figure, ties the Dual Boiler's 20-minute auto-off to unplanned use, or tells an owner of a fast machine to keep it.\n\nThere is one gap worth fixing next time, and it doesn't block. Kaffeemacher's own Sage Dual Boiler test says to plan for 'at least 8 minutes' plus a flush, but the post gives the {{short:sage-dual-boiler}} no figure because the claim isn't on a card yet."
+    },
+    {
+      "at": "2026-12-18T10:05:30.323Z",
+      "from": "passed",
+      "to": "published",
+      "by": "scheduler",
+      "reason": "content/published/fast-heat-up-machine-unplanned-coffee-real-ready-time.md is on main"
     }
   ]
 }
