@@ -4,7 +4,7 @@
   "note": "Operator, prepared 2026-12-16 for the Thursday sprint at Ron's direction, added 2026-12-17 evening. Lead opened 2026-12-16 through the Coffee Time API: JRW666, discussion 4030 'Water woes.' (https://coffeetime.freeflarum.com/api/discussions/4030), 2026-12-15: owns a Lelit Victoria 3, lives in 'the UK's hardest water area' (300+ ppm), uses Volvic, names Tesco Eden Valley; can't fit under-sink RO; worries countertop RO filters won't last and will be expensive. Support (outcome, not counting): Dazzer12 replied 2026-12-15 that they bought a Waterdrop M1 countertop RO and remineralise its output. Differs from the rejected uk-hard-water-espresso-machine-water-and-descale (one Singletrack thread) and soft-water-dual-boiler-hx-descale-or-not: this reader already avoids tap water and chooses between bottled and countertop RO. The judge rejected both water cards for single-site demand, so find a second owner on Mumsnet, MoneySavingExpert or in the Reddit posts in demandSignals.web (countertop RO, Waterdrop, bottled water for an espresso machine) before returning a card. Knowledge card: lelit-victoria.",
   "by": "root",
   "at": "2026-12-17T17:30:55.366Z",
-  "status": "open",
+  "status": "closed",
   "considered": 2,
   "itemIds": [],
   "attempts": [
@@ -18,5 +18,6 @@
       "cards": [],
       "why": "No card this run. Two counting posters found, both on Coffee Time. (1) JRW666, discussion 4030 'Water woes.' (2026-12-15), read through the API: owns a Lelit Victoria 3, lives in a 300+ ppm area, uses Volvic, can't fit under-sink RO, and asks whether a countertop RO unit is worth it given filter costs. Dazzer12's reply (bought a Waterdrop M1 and remineralises) is an outcome report, so support only. (2) erkal, discussion 3731 'Budget RO system' (2026-04-25), read: links a compact 4-stage RODI unit from finerfilters.co.uk, wants it for coffee only, and asks whether it would be a good idea and cheaper than buying 'Zero' filters. A Coffee Time-only card needs three counting posters or a second site, and I found neither. Also opened, not counting: CT 4028 (a video recommendation, not a question), CT 3482 (2025-09, a Strietman owner blending softened water, a different decision), CT 3497 (an Osmio Zero owner in France with a repair question), CT 3901 (a sale listing). Off-site: coffeeforums.com 'Reverse Osmosis water' (2025-11) is a drip-machine owner asking about Breville's RO warning, a different question. Two PistonHeads threads (RO Water Filters, 2022; Bottled Water for kettle, no year shown) contain no espresso-machine owner choosing between bottled water and countertop RO. A Mumsnet/MSE search returned only kettle and ironing threads, none opened as a match. demandSignals.web has no Reddit posts on this. Next run: try MSE or Mumsnet with 'Waterdrop' or 'countertop RO' together with 'coffee machine' or 'Sage'."
     }
-  ]
+  ],
+  "closedReason": "Replaced by a seed with more leads (operator 2026-12-18): two counting Coffee Time posters found by the idea agent plus two candidate third posters to check."
 }
