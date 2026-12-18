@@ -1,0 +1,24 @@
+{
+  "id": "2026-12-18T20-09-28-862Z-check",
+  "agent": "idea",
+  "source": "check",
+  "at": "2026-12-18T20:09:28.862Z",
+  "itemIds": [
+    "ageing-mara-x-slow-heat-up-which-part-first"
+  ],
+  "findings": [
+    {
+      "severity": "minor",
+      "problem": "ageing-mara-x-slow-heat-up-which-part-first: all signals come from one site (coffeetime.freeflarum.com)",
+      "evidence": "deterministic check",
+      "suggestion": "Address in the prompt if it recurs."
+    },
+    {
+      "severity": "minor",
+      "problem": "ageing-mara-x-slow-heat-up-which-part-first: signal from 2022-01-30 is older than 24 months (https://coffeetime.freeflarum.com/api/discussions/343)",
+      "evidence": "deterministic check",
+      "suggestion": "Address in the prompt if it recurs."
+    }
+  ],
+  "addressedBy": null
+}

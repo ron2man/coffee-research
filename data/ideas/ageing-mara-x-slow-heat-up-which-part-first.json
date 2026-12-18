@@ -1,0 +1,38 @@
+{
+  "id": "ageing-mara-x-slow-heat-up-which-part-first",
+  "question": "My Lelit Mara X is a few years old and now takes far longer to heat up and steams weakly (or behaves oddly at start-up). How do I work out which part is at fault before I spend money on parts I don't need?",
+  "audience": "Owners of a Lelit Mara X heat-exchanger machine (V1 from about 2020 to 2022) whose start-up has changed after several years of daily use, including UK owners who buy parts from UK espresso shops",
+  "market": "GB",
+  "language": "en",
+  "pain": "The machine takes 40+ minutes to warm up or never runs its normal heat-up to 2.5-3 bar, steam is weak or wet, and owners have already swapped parts (SSR, safety valve, anti-calc valve) without fixing it.",
+  "decision": "Which check or part to try next (mode setting, temperature probe, SSR, water-level probe, valves), when to stop and pay a technician, or keep using it with a workaround. The causes differ (one owner's turned out to be the top temperature probe, another's a Lelit part bought after a shop's suggested part failed), but the decision is the same diagnostic order before buying parts, so the card groups them by decision, not cause.",
+  "contentType": "troubleshooter-tool",
+  "demand": {
+    "kind": "unmeasured",
+    "signals": [
+      {
+        "url": "https://coffeetime.freeflarum.com/api/discussions/3734",
+        "date": "2026-04-28",
+        "note": "PC202 owns a 4-year-old Mara X V1 that takes 40+ minutes to warm up, stays under 1 bar during heat-up and steams at 0.5-1 bar. They have already descaled, replaced the SSR, cleaned the bottom probe and replaced the safety valve, and they ask for help without buying unneeded parts. Counting. Coffee Time is a UK enthusiast forum, but the post itself shows no location. The poster's own follow-up on 2026-11-02 says the cause was the top temperature probe (outcome, support only)."
+      },
+      {
+        "url": "https://coffeetime.freeflarum.com/api/discussions/3667",
+        "date": "2026-02-16",
+        "note": "ST30B owns a 2020 Mara X that has behaved differently for a couple of weeks: changed start-up times, worsening wet steam, and the drip tray filling with the pump running on start-up. They cleaned the water-level probe, replaced the anti-calc valve and ask for suggestions. A different likely cause from 3734, so it counts only because the card is grouped by decision (diagnostic order). Their own reply on 2026-03-23 says a part from 'BB supply' didn't fix it and wasted money, and a Lelit part from Espresso Underground did (outcome, support only). The 'BB' mention points to a UK shop, as the post shows it."
+      },
+      {
+        "url": "https://coffeetime.freeflarum.com/api/discussions/343",
+        "date": "2022-01-30",
+        "note": "Older: a new Mara X owner asks whether something is wrong because steam pressure peaks around 1.25 bar in brew-priority mode. A new machine, so a different situation from an ageing one. Support only. I also saw home-barista.com threads on Mara X slow heat-up and low steam pressure, but only as search results (the site returns 403), so I didn't count them. I didn't check the Reddit posts because demandSignals.web had no Mara X results."
+      }
+    ]
+  },
+  "competitorGap": "I opened Seattle Coffee Gear's Mara X product guide. It gives a 20-25 minute warm-up and 0.8-1.2 bar steam pressure, and it calls the OPV a service task, but it does not cover slow heat-up at all, says nothing about the SSR, probes or element, and doesn't separate V1 from V2. The owner threads I read show people replacing parts one by one (SSR, safety valve, anti-calc valve, a shop-suggested part) before finding the real fault. I saw Home-Barista threads ('Slow heat up - Not SSR', 'boiler pressure too low, long warm-up') only as snippets, so I can't judge them.",
+  "valueAdd": "A diagnostic order built from owner reports and the machine's documented behaviour. First rule out what costs nothing (brew-priority vs steam-priority mode, a flush to wake the heater, a power cycle). Then the probe and electrical checks that separate a temperature-probe fault from an SSR or element fault, and the start-up symptoms that point to the water-level probe or valves instead. Each step says what the reading means and when to stop and book a technician. The default path is to keep the machine and replace one confirmed part. No hands-on testing is claimed.",
+  "commercialPath": [
+    "replacement temperature probe",
+    "solid-state relay",
+    "water-level probe"
+  ],
+  "overlapsWith": []
+}

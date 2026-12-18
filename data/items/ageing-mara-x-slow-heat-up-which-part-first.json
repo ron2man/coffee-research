@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "ageing-mara-x-slow-heat-up-which-part-first",
+  "type": "new-post",
+  "niche": "coffee",
+  "status": "idea",
+  "attempts": 0,
+  "revisions": 0,
+  "createdAt": "2026-12-18T20:09:28.865Z",
+  "updatedAt": "2026-12-18T20:09:28.865Z",
+  "artifacts": {
+    "idea": "data/ideas/ageing-mara-x-slow-heat-up-which-part-first.json"
+  },
+  "history": [
+    {
+      "at": "2026-12-18T20:09:28.865Z",
+      "from": null,
+      "to": "idea",
+      "by": "idea",
+      "reason": "generated"
+    }
+  ]
+}
