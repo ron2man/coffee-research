@@ -1,0 +1,16 @@
+{
+  "id": "2026-12-18T05-40-03-283Z-human",
+  "agent": "writer",
+  "source": "human",
+  "at": "2026-12-18T05:40:03.283Z",
+  "itemIds": [],
+  "findings": [
+    {
+      "severity": "major",
+      "problem": "Sources section links Coffee Time threads to the forum's JSON API (https://coffeetime.freeflarum.com/api/discussions/<id>), so a reader who opens the source sees raw JSON. Seen in 4 published guides (built-in-grinder-idle-keep-machine-or-switch, first-espresso-setup-bambino-plus-grinder-or-all-in-one, grinder-shot-times-swing-check-before-upgrading, lelit-elizabeth-bitter-shots-grind-or-sensor) and in mid-range-grinder-owner-pricier-grinder-worth-it (PR #86, discussion 4009). Reading through the API is right (thread pages show no date); the citation should be the human thread page, https://coffeetime.freeflarum.com/d/<id>.",
+      "evidence": "human note by root",
+      "suggestion": "Sources section links Coffee Time threads to the forum's JSON API (https://coffeetime.freeflarum.com/api/discussions/<id>), so a reader who opens the source sees raw JSON. Seen in 4 published guides (built-in-grinder-idle-keep-machine-or-switch, first-espresso-setup-bambino-plus-grinder-or-all-in-one, grinder-shot-times-swing-check-before-upgrading, lelit-elizabeth-bitter-shots-grind-or-sensor) and in mid-range-grinder-owner-pricier-grinder-worth-it (PR #86, discussion 4009). Reading through the API is right (thread pages show no date); the citation should be the human thread page, https://coffeetime.freeflarum.com/d/<id>."
+    }
+  ],
+  "addressedBy": null
+}
