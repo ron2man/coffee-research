@@ -5,13 +5,18 @@
   "by": "root",
   "at": "2026-12-17T17:31:00.778Z",
   "status": "open",
-  "considered": 1,
+  "considered": 2,
   "itemIds": [],
   "attempts": [
     {
       "at": "2026-12-17T18:09:33.021Z",
       "cards": [],
       "why": "No card. I read Coffee Time 3982 (Dazzer12, 2026-11-07, a would-be buyer worried by a Reddit thread about Elizabeth 3 leaks; Bella staff suggested the Profitec Move 2.0). The Reddit thread he mentions isn't in demandSignals.web, and Reddit can't be read from here. The Elizabeth leak threads I could open are either older or from a different reader: 3591 (Brainbox, 2025-12-18, an owner with a scale-related boiler gasket leak, version not stated), 2756 (fmark, 2024-07-19, Canada, steam valve leaks on two new units: Older and outside our markets) and 1776 (JohnP, 2023-06-03: Older). None is a second buyer weighing V3 leak reports, and none confirms a V3-specific fault. Dazzer12 has since bought a Profitec Move 2 (Coffee Time 3999 and 4009 excerpts), so his question is now settled."
+    },
+    {
+      "at": "2026-12-18T01:10:42.172Z",
+      "cards": [],
+      "why": "No card. Read CT 3982 'Elizabeth 3' (Dazzer12, 2026-11-07): the only buyer-side poster. Their later thread CT 4009 'Consistency' (2026-12-01) shows they now own a Profitec MOVE 2, so they have already decided and the post is support only. CT 3591 'Elizabeth boiler leak, replacing gasket' (Brainbox, 2025-12-18, read) is an owner fixing a boiler-gasket leak, not someone deciding whether leak reports should put them off buying. It also mentions scale despite RO, which could support a future owner-repair card. CT 4006 is a sale listing. The Reddit thread Dazzer12 mentions is not in demandSignals.web, and Reddit can't be fetched. No second would-be buyer found."
     }
   ]
 }

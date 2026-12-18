@@ -5,13 +5,18 @@
   "by": "root",
   "at": "2026-12-17T17:30:52.248Z",
   "status": "open",
-  "considered": 1,
+  "considered": 2,
   "itemIds": [],
   "attempts": [
     {
       "at": "2026-12-17T18:09:33.021Z",
       "cards": [],
       "why": "No card. I read Coffee Time 3667 (ST30B, 2026-02-16: a 2020 Mara X with slow start-up, worsening wet steam and drip-tray overflow with the pump running, later fixed with a Lelit part from Espresso Underground) and 3734 (PC202, 2026-04-28: a V1 with 40+ minute heat-up and under 1 bar, no market stated, later fixed by the top temperature probe). They share the slow heat-up but point to different causes: the water level and fill circuit versus the temperature probe. Under the same-cause rule that is one counting signal per group, so the card would be unmeasured, and this run has a qualitative card. Home-Barista threads t103694 and t104970 appeared in search but can't be read. A search limited to CoffeeGeek, coffeeforums.com and iFixit found no Mara X owner with this problem. To make a card, the next run needs a second owner whose symptoms point to the same part (for example another level-probe or overfill case)."
+    },
+    {
+      "at": "2026-12-18T01:10:42.172Z",
+      "cards": [],
+      "why": "No card this run. Read both leads through the API. ST30B, CT 3667 (2026-02-16): a 2020 Mara X with slow start-up, worsening wet steam and drip-tray overflow. They had cleaned the level probe and replaced the anti-calc valve, and asked for suggestions. Their 2026-03-23 follow-up says a Lelit part from Espresso Underground fixed it. PC202, CT 3734 (2026-04-28): a 4-year-old V1 with a 40+ minute heat-up, under 1 bar and weak steam. They had replaced the SSR and safety valve and descaled, and asked how to diagnose without buying needless parts. Their 2026-11-02 update says it was the top temperature probe. PC202 shows no market. That makes two Coffee Time posters, short of the three required, and no second site. A Coffee Time 'mara x' search turned up only sale listings (3426, 3499) and general threads. A web search for Mara X slow heat-up or weak steam (excluding Reddit, Home-Barista and Coffee Forums UK) found only reviews and manuals, no owner questions on coffeeforums.com, CoffeeGeek or iFixit. demandSignals.web has no Reddit Mara X posts."
     }
   ]
 }

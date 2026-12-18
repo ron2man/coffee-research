@@ -66,7 +66,7 @@
       "suggestion": "No prompt change. Flag this for the engine so Coffee Time stays listed as readable."
     }
   ],
-  "addressedBy": null,
+  "addressedBy": "idea-2026-12-16T00-06-58-096Z",
   "summary": "The idea cards in this batch are well-written and disciplined. They are problem-first, each has an honest keep-yours path, notes say who posted and what they asked, and support-only signals are labelled. I spot-checked three Coffee Time threads and all three say what the cards claim. The biggest problem is outside the cards: the last three runs (06:08, 13:09, 20:08 on 2026-12-15) all returned nothing and kept repeating the same Dedica, iFixit Barista Express and Oracle Jet searches with small wording changes, which the prompt forbids. Within the cards, two buying-decision cards count posters who had already made the decision the card asks about.",
   "keep": [
     "Signal notes give the poster's handle, date, market evidence, what they ask, and replies labelled as suggestions. All three spot-checked threads (3974, 3701, 3306) matched on dates, handles and content.",

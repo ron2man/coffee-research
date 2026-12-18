@@ -1,7 +1,7 @@
 {
   "id": "idea-2026-12-16T00-06-58-096Z",
   "agent": "idea",
-  "status": "open",
+  "status": "applied",
   "at": "2026-12-16T00:06:58.097Z",
   "summary": "Five small rule changes to the shared idea prompt. Posters who have already decided only support a card. `question` and `decision` must match what the counted posters asked. Seeds no longer override the no-repeat search rule. Cards that group different causes under one decision must say so. Market notes must say only what the page shows. Coffee-specific guidance adds a three-poster minimum for cards sourced only from Coffee Time and lists the Dedica, Barista Express and Oracle Jet searches that keep coming up empty.",
   "changes": [
@@ -26,5 +26,7 @@
     "2026-12-15T23-06-25-378Z-critic"
   ],
   "notAddressed": [],
-  "niche": "coffee"
+  "niche": "coffee",
+  "appliedAt": "2026-12-18T01:05:29.485Z",
+  "appliedBy": "scheduler (no veto in 48h)"
 }
