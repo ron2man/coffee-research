@@ -62,7 +62,7 @@
     }
   ],
   "excluded": [],
-  "lastReviewAt": "2026-12-17T14:05:23.898Z",
+  "lastReviewAt": "2026-12-18T15:05:22.242Z",
   "history": [
     {
       "at": "2026-11-28T17:05:14.718Z",
@@ -716,6 +716,15 @@
         "asked": 48,
         "failed": 0
       }
+    },
+    {
+      "at": "2026-12-18T15:05:22.242Z",
+      "trigger": "idea queue empty",
+      "added": [],
+      "removed": [],
+      "scores": [],
+      "probe": null,
+      "note": "no change"
     }
   ]
 }
