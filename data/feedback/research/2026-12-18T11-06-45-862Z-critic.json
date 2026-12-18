@@ -1,0 +1,110 @@
+{
+  "id": "2026-12-18T11-06-45-862Z-critic",
+  "agent": "research",
+  "source": "critic",
+  "at": "2026-12-18T11:06:45.862Z",
+  "itemIds": [
+    "lelit-elizabeth-new-owner-bitter-shots-temperature-or-dial-in",
+    "first-machine-bambino-plus-grinder-or-barista-express-impress",
+    "sage-owner-moving-up-fast-heat-up-for-unpredictable-mornings",
+    "mid-range-grinder-owner-pricier-grinder-worth-it",
+    "hard-water-stop-bottled-countertop-ro-or-keep-bottles"
+  ],
+  "findings": [
+    {
+      "severity": "major",
+      "itemIds": [
+        "first-machine-bambino-plus-grinder-or-barista-express-impress",
+        "sage-owner-moving-up-fast-heat-up-for-unpredictable-mornings"
+      ],
+      "problem": "Twice, a card was too large to rewrite and the agent returned done instead of needs_human. In the Impress run it put Bambino Plus claims (bambino-plus-footprint-gb, the Bambino half of heat-and-milk-vs-bambino-plus) on the new Impress card. That is exactly the 'unrelated card holds the claims' workaround the instructions forbid. In the heat-up run it left Kaffeemacher's measured Elizabeth retest (25-30 min, first shot 84.8 °C after 20 min) off the cards. That is the strongest advertised-vs-real number for a machine readers consider, and the agent still marked the decision answerable.",
+      "evidence": "Impress reason: 'The Bambino Plus card (62 claims) and the Barista Express card (about 45) were left unchanged because of output size ... Points that rest on them ... went on the new card as comparator claims.' Heat-up reason: 'the Lelit Elizabeth retest wasn't added because its card already holds 33 claims and needs splitting first.'",
+      "suggestion": "If a claim the decision depends on can't be added because its card is too big, return needs_human. Name the card to split and list the waiting claims. Never store one product's claims on another product's card."
+    },
+    {
+      "severity": "major",
+      "itemIds": [
+        "first-machine-bambino-plus-grinder-or-barista-express-impress"
+      ],
+      "problem": "The note misdescribes a competitor. It says Majesty Coffee claims the Barista Pro 'is no longer sold' and calls that wrong. The page actually says the Pro is no longer sold at Majesty Coffee, which is a statement about that retailer's own stock. The agent shortened the quote and then rebutted the shortened version.",
+      "evidence": "Fetched majestycoffee.com/pages/breville-barista-pro-vs-bambino-plus: 'The Breville Barista Pro is no longer sold at Majesty Coffee.' Agent's note: 'It claims the Barista Pro \"is no longer sold\" ... so that claim is wrong.'",
+      "suggestion": "Before saying a competitor is wrong, quote its full sentence, including who and where. Criticise what the page actually says."
+    },
+    {
+      "severity": "major",
+      "itemIds": [
+        "lelit-elizabeth-new-owner-bitter-shots-temperature-or-dial-in",
+        "first-machine-bambino-plus-grinder-or-barista-express-impress"
+      ],
+      "problem": "Coffee Time sources are recorded under API URLs, even though both the shared prompt and the niche guidance require the public /d/<id>-<slug> URL with the API URL in the locator. The water run did this correctly, so the agent can do it; it just doesn't do it every time.",
+      "evidence": "lelit-elizabeth sources: 'https://coffeetime.freeflarum.com/api/posts?filter[discussion]=3760', '/api/discussions/3757', '/api/posts?filter[discussion]=3489'. Impress card: 'coffeetime-3614' at '/api/discussions/3614'. Compare the water run: 'https://coffeetime.freeflarum.com/d/3173', with the API URL in the locator.",
+      "suggestion": "Before returning, check every source URL. If it contains /api/, replace it with the public thread URL and move the API URL into the locator."
+    },
+    {
+      "severity": "major",
+      "itemIds": [
+        "lelit-elizabeth-new-owner-bitter-shots-temperature-or-dial-in"
+      ],
+      "problem": "Catalog claims are dated as if the documents were read today. The GB guarantee and US warranty claims come from catalog copies retrieved on 2026-11-28, but verifiedAt and the source accessedAt both say 2026-12-16. The prompt says catalog claims use the catalog's retrieval date.",
+      "evidence": "guarantee-gb-claim-route locator: '(catalog copy retrieved 2026-11-28 ...)' with verifiedAt '2026-12-16'. The same applies to warranty-us-claim-route.",
+      "suggestion": "For a claim taken from the catalog, set verifiedAt to the document's retrieval date as recorded in the catalog. Don't use today unless the live page was fetched in this run."
+    },
+    {
+      "severity": "minor",
+      "itemIds": [
+        "first-machine-bambino-plus-grinder-or-barista-express-impress"
+      ],
+      "problem": "The claim citing Coffee Kev's ~30-second heat-up timing doesn't record his Cworks tie, which the niche guidance requires on any claim that cites his timings. The grinder run did record it.",
+      "evidence": "reviewer-steps-wide-heatup note: 'A reviewer's statements; the page describes no timed test ...' (no mention of Cworks).",
+      "suggestion": "Whenever a claim cites coffeeblog.co.uk or coffeekev.com, write 'Kev, founder of Cworks' in the claim note."
+    },
+    {
+      "severity": "minor",
+      "itemIds": [
+        "first-machine-bambino-plus-grinder-or-barista-express-impress"
+      ],
+      "problem": "The writer is handed a DF54 combination without a market check, and the claimIds include claims meant to stay internal. No US or GB maker or distributor page was checked for the DF54, and the reason doesn't say it can't be named yet. The claimIds also include list-prices-2026-12-16, whose own note says 'not for post text'.",
+      "evidence": "claimIds include 'breville-barista-express-impress/list-prices-2026-12-16' and the turin-df54 claims. The unknowns say DF54 prices weren't checked but don't mention variants.",
+      "suggestion": "For every product the post will name, either check each market's page or say in reason that it can't be named. Leave internal-only claims (prices) out of claimIds."
+    },
+    {
+      "severity": "minor",
+      "itemIds": [
+        "mid-range-grinder-owner-pricier-grinder-worth-it"
+      ],
+      "problem": "Two small overreaches. A learned entry goes beyond its claim: 'A pricier flat-burr grinder carries the same upkeep' rests only on Mazzer's instruction to clean mating surfaces. And an unread Tom's Guide page is typed professional-test on the strength of a snippet. Separately, the Kaffeemacher 24-grinder blind test was read but not carded. It is the best evidence on the actual question, and the decision rests on a manufacturer's own characterisation instead.",
+      "evidence": "learned[3]; mazzer-philos source 'tomsguide-blind-test' type 'professional-test' with the locator 'Not read'. Unknowns: 'Kaffeemacher Great Grinder Test 2023 ... was read ... Not carded'.",
+      "suggestion": "Type unread sources at the lowest tier until they're opened. When a read test is the best evidence on the question, card what was read (as merchant, with the parts only shown in images listed as unknown). If it has no home, return needs_human and ask for a shared card."
+    },
+    {
+      "severity": "minor",
+      "itemIds": [
+        "hard-water-stop-bottled-countertop-ro-or-keep-bottles"
+      ],
+      "problem": "The water run broke the back-off rule. waterdropfilter.co.uk was fetched twice after a 429, and the run made 18 fetches against a budget of about 15. Standard Methods was cited from a university-hosted copy and typed 'merchant'. The gap was noted, but it shows the schema needs a reference type.",
+      "evidence": "recentRuns: two waterdropfilter.co.uk fetches, both 429. Source 'standard-methods-2340' at fenix.ciencias.ulisboa.pt, typed merchant.",
+      "suggestion": "After a 429, stop fetching that domain for the rest of the run. Ask a human (through the operator) whether a 'reference' source type should be added for standards documents."
+    }
+  ],
+  "addressedBy": null,
+  "summary": "A strong batch. Most claims are scoped carefully, and unread sources get correct 'Not read' locators. Disputes are written up as disputes (the Impress dimensions, 25 vs 18 grind settings), and the water run correctly stopped at needs_human to ask for a shared card. Two of my three spot-checks matched the agent's descriptions exactly. The third (Majesty Coffee) showed a competitor being criticised for something it didn't say. Fix this first: when a card is too big to rewrite, the agent works around it and returns done. It parks comparator claims on another product's card or drops a key finding, when the instructions say to return needs_human.",
+  "keep": [
+    "'Not read: <reason>' locators, with the exact URL to re-fetch listed in unknowns.",
+    "Disputed claims that say which side was read in full (Impress dimensions, grind-setting count).",
+    "Owner-report claims that keep each owner's own symptoms and name who replied and what they said.",
+    "Checking the forum hypothesis against the manual (alarm codes 01 and 02; no fast-and-bitter entry) and saying where the manual is silent.",
+    "Returning needs_human for brand-wide or market-wide claims, with a proposed card path and the full list of waiting claims (water run).",
+    "Dropping SKUs that appear only in image paths or page addresses, and saying so.",
+    "Competitor critiques that name the specific gap for this reader (e.g. SCG ties fast shots only to sourness). My spot-check confirmed that one was accurate."
+  ],
+  "promptChanges": [
+    "If a claim the decision needs belongs on a card that is too large to rewrite, return needs_human and name the card to split. Don't move the claim to a different product's card, and don't return done without it.",
+    "Before you say a competitor page is wrong, quote its full sentence, including any qualifier ('at our store', 'in the UK'), and criticise only what that sentence says.",
+    "Before returning, check every source URL: if it contains '/api/', replace it with the public page URL and put the API URL in the locator.",
+    "For claims taken from catalog copies, set verifiedAt and accessedAt to the catalog retrieval date, unless you fetched the live page this run.",
+    "Leave internal-only claims (current prices, notes marked 'not for post text') out of claimIds.",
+    "Until you open a source, give it the lowest type that fits. Never type an unread page as professional-test.",
+    "[niche] Every claim that cites coffeeblog.co.uk or coffeekev.com, including heat-up or shot timings, must say 'Kev, founder of Cworks' in its note.",
+    "[niche] waterdropfilter.com and waterdropfilter.co.uk return 429: don't fetch them more than once a run. For Waterdrop filter life and UK availability, try Amazon UK listings or Water Filter Guru."
+  ]
+}
