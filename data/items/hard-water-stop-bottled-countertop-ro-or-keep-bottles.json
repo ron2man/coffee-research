@@ -3,14 +3,15 @@
   "id": "hard-water-stop-bottled-countertop-ro-or-keep-bottles",
   "type": "new-post",
   "niche": "coffee",
-  "status": "idea_approved",
+  "status": "needs_human",
   "attempts": 0,
   "revisions": 0,
   "createdAt": "2026-12-18T06:09:42.439Z",
-  "updatedAt": "2026-12-18T07:06:36.136Z",
+  "updatedAt": "2026-12-18T08:12:38.001Z",
   "artifacts": {
     "idea": "data/ideas/hard-water-stop-bottled-countertop-ro-or-keep-bottles.json",
-    "idea-judge": "data/idea-scores/hard-water-stop-bottled-countertop-ro-or-keep-bottles.json"
+    "idea-judge": "data/idea-scores/hard-water-stop-bottled-countertop-ro-or-keep-bottles.json",
+    "research": "data/research/hard-water-stop-bottled-countertop-ro-or-keep-bottles.json"
   },
   "history": [
     {
@@ -26,6 +27,15 @@
       "to": "idea_approved",
       "by": "idea-judge",
       "reason": "Advance (21/30): three recent Coffee Time threads ask the stop-bottles question in a UK context, and the opened Seattle Coffee Gear guide says nothing about countertop RO or running costs. Feasibility is unverified because Waterdrop filter-spec pages returned 429 twice, so research must open a filter life and price spec and a bottled-water label first; outside the product focus, but it clears the bar on its own."
+    },
+    {
+      "at": "2026-12-18T08:12:38.001Z",
+      "from": "idea_approved",
+      "to": "needs_human",
+      "by": "research",
+      "reason": "The decision depends on general water claims that apply to every machine and market, so none of them belongs on a product card: plain RO water needs remineralising for a machine, the SCA TDS target, hardness bands, filter jugs don't remove hardness, and how to turn a label's calcium/magnesium/bicarbonate into hardness and alkalinity. No shared water card exists, so please create one (suggested: knowledge/accessories/espresso-water.md, 'Water for espresso machines'). These claims are waiting for it: (1) Seattle Coffee Gear, merchant: SCA target 50-175 ppm TDS; hardness bands (<60 soft, 60-120 moderately hard, 120-180 hard, >180 very hard); bottled water 'a legitimate option for low-volume use'; a pitcher is 'not primarily a softener'; RO 'strips water almost completely' and coffee RO systems 'usually include a remineralization stage'. (2) Whole Latte Love, merchant: distilled/RO water 'one of the worst things you can do', and mineral-deficient water can corrode the boiler. (3) Fresh Water Systems, merchant: 'an RO system with a remineralization cartridge is essential' for coffee; pitchers don't remove hardness. (4) Standard Methods 2340 B, the hardness formula (2.497 Ca + 4.118 Mg); the bicarbonate x 0.82 to alkalinity factor still needs a source. This run added two product cards, Volvic (GB label, price and one owner's scale report) and Waterdrop M6 (one lab/field test). The Waterdrop M6 can't be named in a post yet: waterdropfilter.com and waterdropfilter.co.uk returned 429, so neither market's maker page or SKU is checked, and UK availability of the M6/M6HG is unknown. Volvic is recorded for GB only; US availability wasn't checked."
     }
-  ]
+  ],
+  "resumeStatus": "idea_approved",
+  "blockedReason": "The decision depends on general water claims that apply to every machine and market, so none of them belongs on a product card: plain RO water needs remineralising for a machine, the SCA TDS target, hardness bands, filter jugs don't remove hardness, and how to turn a label's calcium/magnesium/bicarbonate into hardness and alkalinity. No shared water card exists, so please create one (suggested: knowledge/accessories/espresso-water.md, 'Water for espresso machines'). These claims are waiting for it: (1) Seattle Coffee Gear, merchant: SCA target 50-175 ppm TDS; hardness bands (<60 soft, 60-120 moderately hard, 120-180 hard, >180 very hard); bottled water 'a legitimate option for low-volume use'; a pitcher is 'not primarily a softener'; RO 'strips water almost completely' and coffee RO systems 'usually include a remineralization stage'. (2) Whole Latte Love, merchant: distilled/RO water 'one of the worst things you can do', and mineral-deficient water can corrode the boiler. (3) Fresh Water Systems, merchant: 'an RO system with a remineralization cartridge is essential' for coffee; pitchers don't remove hardness. (4) Standard Methods 2340 B, the hardness formula (2.497 Ca + 4.118 Mg); the bicarbonate x 0.82 to alkalinity factor still needs a source. This run added two product cards, Volvic (GB label, price and one owner's scale report) and Waterdrop M6 (one lab/field test). The Waterdrop M6 can't be named in a post yet: waterdropfilter.com and waterdropfilter.co.uk returned 429, so neither market's maker page or SKU is checked, and UK availability of the M6/M6HG is unknown. Volvic is recorded for GB only; US availability wasn't checked."
 }
