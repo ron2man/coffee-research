@@ -1,0 +1,42 @@
+{
+  "id": "hard-water-stop-bottled-countertop-ro-or-keep-bottles",
+  "seedId": "2026-12-18-i-live-in-a-very-hard-water-area-and-buy-bottled-water-for-m",
+  "question": "I live in a very hard water area and buy bottled water for my espresso machine, but I want to stop buying bottles and can't fit an under-sink RO system. Is a countertop RO unit worth it once you count the filters, or is bottled water still the realistic option?",
+  "audience": "Owners of tank-fed espresso machines (in the leads, a Lelit Victoria 3 owner in a UK area over 300 ppm) who currently use bottled water such as Volvic to avoid scale and are looking at countertop RO units or compact RO systems used only for coffee. Hard water and bottled water are just as common in the US, so the question fits both markets.",
+  "market": "GB",
+  "language": "en",
+  "pain": "Bottled water means a steady stream of plastic and cost, under-sink RO won't fit, and the owners can't tell whether a countertop RO unit's filter costs make it worth it, or whether bottled water even stops scale (one poster's machine came back from repair heavily scaled despite using Volvic).",
+  "decision": "Keep buying a suitable bottled water, switch to a countertop or compact RO unit (with remineralisation for the machine), or use a cheaper filter-jug-plus-minerals route, judged by running cost, effort and scale risk.",
+  "contentType": "buying-decision",
+  "demand": {
+    "kind": "qualitative",
+    "signals": [
+      {
+        "url": "https://coffeetime.freeflarum.com/api/discussions/4030",
+        "date": "2026-12-15",
+        "note": "'Water woes.', JRW666, a Lelit Victoria 3 owner who says they are in a very hard water area of the UK (300+ ppm). They use Volvic but want to cut plastic, can't install under-sink RO, and worry that countertop RO filters would wear out fast and cost a lot. They ask whether bottled water like Volvic or Tesco Eden Valley is the only realistic choice. UK market: the poster states it. A reply in the same thread from Dazzer12 says they bought a Waterdrop M1 countertop RO on another member's advice (support only: already decided)."
+      },
+      {
+        "url": "https://coffeetime.freeflarum.com/api/discussions/3731",
+        "date": "2026-04-25",
+        "note": "'Budget RO system', erkal asks whether a compact 4-stage RO system from finerfilters.co.uk (a .co.uk seller) is a good choice for 0 ppm water. They would use it only for coffee and think it may cost less than buying Zero filters. This is the same running-cost question as above. Coffee Time is a UK forum, but the post itself shows no location beyond the .co.uk seller."
+      },
+      {
+        "url": "https://coffeetime.freeflarum.com/api/discussions/3173",
+        "date": "2025-02-04",
+        "note": "'Home water filter recommendations/advice', veganwithabeef: their machine, under a year old, came back from repair heavily scaled even though they used Volvic (TDS 130), which they had thought was low enough. They ask for home water filter advice, companies and installation costs. Nine days later the same poster opened discussion 3187 (2025-02-13) asking for a reliable countertop RO unit without a hot-water feature, saying their Osmio and Waterdrop reviews put them off the hot option. Counted once, as one person. No location is shown. Support only, in the same thread: mandalorian92 (2025-09-20) says they are in London with 268 ppm water, bought a ZeroWater jug for £15 at Robert Dyas, and asks how to mix it with tap or Ashbeck water and add bicarbonate (already chose the jug route). Also checked: a Mumsnet search found only general tap-water chat and softener threads, MoneySavingExpert and Singletrack threads from an earlier run were older than 24 months, and demandSignals.web had no Reddit water threads. So the counting signals all come from Coffee Time, with three posters."
+      }
+    ]
+  },
+  "competitorGap": "Seattle Coffee Gear's 'Hard Water and Your Espresso Machine' (opened) covers bottled water, RO in principle, filter jugs and in-tank cartridges. It says nothing about countertop RO, running costs, plastic waste or what to do when you can't plumb in under-sink, and it warns that plain RO is too soft without saying how countertop units handle that. Owners also report that low-TDS bottled water like Volvic still scaled a machine, which the general guides don't explain. Revisits the rejected uk-hard-water-espresso-machine-water-and-descale (filter jug or bottled, and how often to descale) with a narrower decision (stop buying bottles: countertop RO versus keep bottles versus jug plus minerals). The three counting posters here are JRW666 (4030), erkal (3731) and veganwithabeef (3173). The earlier card's signals aren't shown in the input.",
+  "valueAdd": "A cost-per-litre comparison anyone can do with their own numbers: bottle price, RO filter life and price, jug cartridge plus mineral concentrate. Also a scale-risk rule that reads hardness and alkalinity on a bottle label (not TDS alone, which the Volvic case shows misleads), and a plain checklist for countertop RO (needs remineralising for the machine, counter space, waste water, leak reports). Keeping a well-chosen bottled water is an honest answer for low-volume drinkers, and a jug plus a measured mineral concentrate is the cheapest non-plastic route. Nobody has to buy an RO unit.",
+  "commercialPath": [
+    "countertop RO unit with remineralisation",
+    "filter jug with mineral concentrate",
+    "water hardness test strips"
+  ],
+  "overlapsWith": [
+    "uk-hard-water-espresso-machine-water-and-descale",
+    "soft-water-dual-boiler-hx-descale-or-not"
+  ]
+}

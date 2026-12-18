@@ -4,8 +4,8 @@
   "note": "Operator, prepared 2026-12-16 for the Thursday sprint at Ron's direction, added 2026-12-17 evening. Journey move-up-to-prosumer. Lead opened 2026-12-16 through the Coffee Time API: Dazzer12, discussion 3982 'Elizabeth 3' (https://coffeetime.freeflarum.com/api/discussions/3982), 2026-11-07: likes the Elizabeth 3, worried by a Reddit thread reporting leaks and other problems on it; staff at Bella suggested the Profitec Move 2.0 for build quality; a reviewer video called the Elizabeth 'a bit tinny' next to the Profitec. Only one poster so far: look for the Reddit thread he mentions in demandSignals.web and for Elizabeth owners with leaks (Coffee Time 3591 'Elizabeth boiler leak, replacing gasket', 2025-12-18, is a possible second, unread). Differs from lelit-elizabeth-new-owner-bitter-shots-temperature-or-dial-in (an owner dialling in). Knowledge cards: lelit-elizabeth, profitec-move.",
   "by": "root",
   "at": "2026-12-17T17:31:00.778Z",
-  "status": "open",
-  "considered": 2,
+  "status": "no-demand",
+  "considered": 3,
   "itemIds": [],
   "attempts": [
     {
@@ -17,6 +17,11 @@
       "at": "2026-12-18T01:10:42.172Z",
       "cards": [],
       "why": "No card. Read CT 3982 'Elizabeth 3' (Dazzer12, 2026-11-07): the only buyer-side poster. Their later thread CT 4009 'Consistency' (2026-12-01) shows they now own a Profitec MOVE 2, so they have already decided and the post is support only. CT 3591 'Elizabeth boiler leak, replacing gasket' (Brainbox, 2025-12-18, read) is an owner fixing a boiler-gasket leak, not someone deciding whether leak reports should put them off buying. It also mentions scale despite RO, which could support a future owner-repair card. CT 4006 is a sale listing. The Reddit thread Dazzer12 mentions is not in demandSignals.web, and Reddit can't be fetched. No second would-be buyer found."
+    },
+    {
+      "at": "2026-12-18T06:09:42.436Z",
+      "cards": [],
+      "why": "No card. Read Coffee Time 3982 (Dazzer12, 2026-11-07: worried by Reddit leak reports on the Elizabeth 3, Bella staff suggested the Profitec Move). That is the only counting poster. Discussion 3591 (Brainbox, 2025-12-18) is an existing Elizabeth owner repairing a boiler gasket leak after heavy scale, which is a different reader and decision, so support only. A Coffee Time search for 'Profitec Move' found only Dazzer12's own threads (3964, 3976, 3984). The Reddit thread Dazzer12 mentions isn't in demandSignals.web, and Reddit can't be fetched from here. Leave the seed open."
     }
   ]
 }

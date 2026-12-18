@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "hard-water-stop-bottled-countertop-ro-or-keep-bottles",
+  "type": "new-post",
+  "niche": "coffee",
+  "status": "idea",
+  "attempts": 0,
+  "revisions": 0,
+  "createdAt": "2026-12-18T06:09:42.439Z",
+  "updatedAt": "2026-12-18T06:09:42.439Z",
+  "artifacts": {
+    "idea": "data/ideas/hard-water-stop-bottled-countertop-ro-or-keep-bottles.json"
+  },
+  "history": [
+    {
+      "at": "2026-12-18T06:09:42.439Z",
+      "from": null,
+      "to": "idea",
+      "by": "idea",
+      "reason": "generated"
+    }
+  ]
+}

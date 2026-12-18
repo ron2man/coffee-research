@@ -1,0 +1,18 @@
+{
+  "id": "2026-12-18T06-09-42-435Z-check",
+  "agent": "idea",
+  "source": "check",
+  "at": "2026-12-18T06:09:42.435Z",
+  "itemIds": [
+    "hard-water-stop-bottled-countertop-ro-or-keep-bottles"
+  ],
+  "findings": [
+    {
+      "severity": "minor",
+      "problem": "hard-water-stop-bottled-countertop-ro-or-keep-bottles: all signals come from one site (coffeetime.freeflarum.com)",
+      "evidence": "deterministic check",
+      "suggestion": "Address in the prompt if it recurs."
+    }
+  ],
+  "addressedBy": null
+}
