@@ -1,0 +1,324 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-17",
+  "ticks": 69,
+  "agents": {
+    "idea-judge": {
+      "runs": 2,
+      "failed": 0,
+      "minutes": 2.4,
+      "costUsd": 0.83
+    },
+    "research": {
+      "runs": 2,
+      "failed": 0,
+      "minutes": 9.6,
+      "costUsd": 4.01
+    },
+    "angle": {
+      "runs": 2,
+      "failed": 0,
+      "minutes": 4.3,
+      "costUsd": 1.33
+    },
+    "toolsmith": {
+      "runs": 1,
+      "failed": 0,
+      "minutes": 0.8,
+      "costUsd": 0.36
+    },
+    "writer": {
+      "runs": 3,
+      "failed": 0,
+      "minutes": 5.5,
+      "costUsd": 2.77
+    },
+    "post-judge": {
+      "runs": 3,
+      "failed": 0,
+      "minutes": 4,
+      "costUsd": 1.65
+    },
+    "illustrator": {
+      "runs": 2,
+      "failed": 0,
+      "minutes": 0.6,
+      "costUsd": 0.43
+    },
+    "idea": {
+      "runs": 3,
+      "failed": 0,
+      "minutes": 11.1,
+      "costUsd": 4.28
+    },
+    "critic": {
+      "runs": 2,
+      "failed": 0,
+      "minutes": 2.4,
+      "costUsd": 1.24
+    },
+    "tuner": {
+      "runs": 1,
+      "failed": 0,
+      "minutes": 2.4,
+      "costUsd": 0.61
+    }
+  },
+  "failures": [],
+  "runnerUnavailable": 0,
+  "transitions": [
+    {
+      "itemId": null,
+      "from": "7f0bd0894aac45007a66a0bdfe268c5e94d223bf",
+      "to": "668a6c245a325e7c86e5d598b10c3879c98a53c6",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": "sage-owner-moving-up-fast-heat-up-for-unpredictable-mornings",
+      "from": "idea",
+      "to": "idea_approved",
+      "by": "idea-judge"
+    },
+    {
+      "itemId": null,
+      "from": "668a6c245a325e7c86e5d598b10c3879c98a53c6",
+      "to": "b074819c68fe43d9419bdd493c692a6f6be0dcfa",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": "sage-owner-moving-up-fast-heat-up-for-unpredictable-mornings",
+      "from": "idea_approved",
+      "to": "researched",
+      "by": "research"
+    },
+    {
+      "itemId": null,
+      "from": "b074819c68fe43d9419bdd493c692a6f6be0dcfa",
+      "to": "c05b681b810121fae84a120c657541f1c8c57cf6",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": "sage-owner-moving-up-fast-heat-up-for-unpredictable-mornings",
+      "from": "researched",
+      "to": "briefed",
+      "by": "angle"
+    },
+    {
+      "itemId": null,
+      "from": "c05b681b810121fae84a120c657541f1c8c57cf6",
+      "to": "2bcdb2082e5420c0f3040681fb3a6a18fb0e0a67",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": null,
+      "from": "2bcdb2082e5420c0f3040681fb3a6a18fb0e0a67",
+      "to": "8e1b015c8e89941f44b33c3872d0e58cdb336242",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": null,
+      "from": "8e1b015c8e89941f44b33c3872d0e58cdb336242",
+      "to": "169fe705506180baf7dceb33aeb5823e5862c785",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": "sage-owner-moving-up-fast-heat-up-for-unpredictable-mornings",
+      "from": "briefed",
+      "to": "drafted",
+      "by": "writer"
+    },
+    {
+      "itemId": null,
+      "from": "169fe705506180baf7dceb33aeb5823e5862c785",
+      "to": "6afa7953c3ae79a7cc58b6996e94515bcee243a7",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": "sage-owner-moving-up-fast-heat-up-for-unpredictable-mornings",
+      "from": "drafted",
+      "to": "briefed",
+      "by": "post-judge"
+    },
+    {
+      "itemId": null,
+      "from": "6afa7953c3ae79a7cc58b6996e94515bcee243a7",
+      "to": "c2c2d8d812161314b0ca0deb76ea6aab8fdc9a64",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": "sage-owner-moving-up-fast-heat-up-for-unpredictable-mornings",
+      "from": "briefed",
+      "to": "drafted",
+      "by": "writer"
+    },
+    {
+      "itemId": null,
+      "from": "c2c2d8d812161314b0ca0deb76ea6aab8fdc9a64",
+      "to": "7f27adea6dfc4225d8ce9fc63b06a3fe99b9b833",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": "sage-owner-moving-up-fast-heat-up-for-unpredictable-mornings",
+      "from": "drafted",
+      "to": "passed",
+      "by": "post-judge"
+    },
+    {
+      "itemId": null,
+      "from": "7f27adea6dfc4225d8ce9fc63b06a3fe99b9b833",
+      "to": "35abbcef71e4ab6f326f7c1824ea79748284cf94",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": null,
+      "from": "35abbcef71e4ab6f326f7c1824ea79748284cf94",
+      "to": "a13c6f684220caccb477fb43f24d22a05f45272a",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": null,
+      "from": "a13c6f684220caccb477fb43f24d22a05f45272a",
+      "to": "36cf3299bab73b82ad905c0cb411a385c72ecf53",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": null,
+      "from": "36cf3299bab73b82ad905c0cb411a385c72ecf53",
+      "to": "f93ff6fac51f1d9d94ed2b5a256de8f5bd6d2076",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": null,
+      "from": "f93ff6fac51f1d9d94ed2b5a256de8f5bd6d2076",
+      "to": "4bf3dcd32381a565110a95cfe37fb8f7aeb93931",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": null,
+      "from": "4bf3dcd32381a565110a95cfe37fb8f7aeb93931",
+      "to": "053f64f401358d2458b04ebb5fdfc6f4788eea5a",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": "lelit-elizabeth-new-owner-bitter-shots-temperature-or-dial-in",
+      "from": null,
+      "to": "published",
+      "by": "publish-sync"
+    },
+    {
+      "itemId": null,
+      "from": "053f64f401358d2458b04ebb5fdfc6f4788eea5a",
+      "to": "9e222f44ef99a3689139cb6c17526b92b164d34a",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": null,
+      "from": "9e222f44ef99a3689139cb6c17526b92b164d34a",
+      "to": "ccedb70a6561325cc835040ef14baafa7fbd8bfb",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": null,
+      "from": "ccedb70a6561325cc835040ef14baafa7fbd8bfb",
+      "to": "7949fdb51d4b6987fa4fb9b63c6137685e304ce8",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": null,
+      "from": "7949fdb51d4b6987fa4fb9b63c6137685e304ce8",
+      "to": "36b8bd561d572439428b1152d6b0b5940eced962",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": "mid-range-grinder-owner-pricier-grinder-worth-it",
+      "from": null,
+      "to": "idea",
+      "by": "idea"
+    },
+    {
+      "itemId": null,
+      "from": "36b8bd561d572439428b1152d6b0b5940eced962",
+      "to": "4d2451019648f7c2d53c728ae66dc37f8c983de4",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": "mid-range-grinder-owner-pricier-grinder-worth-it",
+      "from": "idea",
+      "to": "idea_approved",
+      "by": "idea-judge"
+    },
+    {
+      "itemId": null,
+      "from": "4d2451019648f7c2d53c728ae66dc37f8c983de4",
+      "to": "3c34fae72041c113ff3a3f3ba39fcefc5fcd2233",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": "mid-range-grinder-owner-pricier-grinder-worth-it",
+      "from": "idea_approved",
+      "to": "researched",
+      "by": "research"
+    },
+    {
+      "itemId": "mid-range-grinder-owner-pricier-grinder-worth-it",
+      "from": "researched",
+      "to": "briefed",
+      "by": "angle"
+    },
+    {
+      "itemId": "mid-range-grinder-owner-pricier-grinder-worth-it",
+      "from": "briefed",
+      "to": "drafted",
+      "by": "writer"
+    },
+    {
+      "itemId": "mid-range-grinder-owner-pricier-grinder-worth-it",
+      "from": "drafted",
+      "to": "passed",
+      "by": "post-judge"
+    },
+    {
+      "itemId": null,
+      "from": "3c34fae72041c113ff3a3f3ba39fcefc5fcd2233",
+      "to": "e8741bf8b50e1f9ea7a599de1259f72d0b72b705",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": null,
+      "from": "e8741bf8b50e1f9ea7a599de1259f72d0b72b705",
+      "to": "ded356325c893c9ddb121ad5a5f87c8667e29925",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": null,
+      "from": "ded356325c893c9ddb121ad5a5f87c8667e29925",
+      "to": "86033258e7ad376259e4c80f94f29489cc4a88f1",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": "first-machine-bambino-plus-grinder-or-barista-express-impress",
+      "from": null,
+      "to": "published",
+      "by": "publish-sync"
+    },
+    {
+      "itemId": null,
+      "from": "86033258e7ad376259e4c80f94f29489cc4a88f1",
+      "to": "2a427c331169aeeeea36c85415c7c7445825967b",
+      "by": "catalog-sync"
+    }
+  ],
+  "focus": [
+    {
+      "status": "completed",
+      "trigger": "idea queue empty",
+      "added": [
+        "breville-barista-express-impress"
+      ],
+      "removed": [
+        "breville-oracle-jet"
+      ],
+      "error": null
+    }
+  ]
+}
