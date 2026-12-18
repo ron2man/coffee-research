@@ -1,0 +1,28 @@
+{
+  "scores": {
+    "demandEvidence": {
+      "score": 3,
+      "reason": "Opened three threads, all on one site (Coffee Time): discussions/4030 (2026-12-15, UK, 300+ ppm, on Volvic, can't fit under-sink RO, worried about countertop RO filter cost: exact match), 3731 (2026-04-25, compact RO only for coffee as cheaper than Zero filters: running-cost match, market likely UK via a .co.uk seller) and 3173 (2025-02-04, machine scaled despite Volvic, asks for home filter advice: partial match, follow-up 3187 not opened). That is 3 recent signals on 1 site, UK or market unknown; related, not counted: the Waterdrop M1 reply in 4030 and the ZeroWater recipe posts in 3173."
+    },
+    "competitorGap": {
+      "score": 4,
+      "reason": "Opened Seattle Coffee Gear's 'Hard Water and Your Espresso Machine' (the top result): it covers bottled water and RO only in principle, with no countertop units, costs or a no-plumbing option, and the Espresso Parts water chemistry article (also opened) gives no cost comparison or bottled-water selection either."
+    },
+    "valueAddWithoutExperience": {
+      "score": 4,
+      "reason": "A cost-per-litre calculator with the reader's own numbers, plus a label-reading scale-risk rule based on hardness and alkalinity rather than TDS, can beat the generic guides without hands-on testing, and keeping a well-chosen bottled water is a real outcome."
+    },
+    "evidenceFeasibility": {
+      "score": 3,
+      "reason": "The decision rests on countertop RO filter life, price and remineralisation, and on bottled-water hardness. Attempts: waterdropfilter.com K19RF page returned 429 twice, waterdropfilter.ca K19 remineralisation page returned 429, Lowe's listing returned 403; only search snippets show 12 months or about 1100 gallons, so it is capped at 3. Research should open a readable Waterdrop or UK retailer spec page and a Volvic label next."
+    },
+    "commercialFit": {
+      "score": 4,
+      "reason": "An honest choice between keeping bottled water, a countertop RO unit with remineralisation, or a jug plus minerals, with no-purchase paths that the commercial angle doesn't need to bend."
+    },
+    "overlap": {
+      "score": 3,
+      "reason": "No published or archived post covers water; the card names uk-hard-water-espresso-machine-water-and-descale as rejected (status not in input) and soft-water-dual-boiler-hx-descale-or-not (status not in input). This card narrows the decision to countertop RO versus bottles and rests on new signals (4030 is three days old)."
+    }
+  }
+}
