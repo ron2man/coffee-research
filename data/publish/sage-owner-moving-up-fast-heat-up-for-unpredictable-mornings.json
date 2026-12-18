@@ -1,10 +1,12 @@
 {
   "itemId": "sage-owner-moving-up-fast-heat-up-for-unpredictable-mornings",
   "slug": "fast-heat-up-machine-unplanned-coffee-real-ready-time",
-  "status": "open",
+  "status": "merged",
   "branch": "publish/fast-heat-up-machine-unplanned-coffee-real-ready-time",
   "sha": "9deda330c11916346e6d70dd65440b876e34b548",
   "prUrl": "https://github.com/ron2man/coffee-research/pull/85",
   "requestedBy": "scheduler (passed the judge)",
-  "at": "2026-12-17T09:05:48.528Z"
+  "at": "2026-12-17T09:05:48.528Z",
+  "mergedAt": "2026-12-18T09:06:26.185Z",
+  "mergedBy": "scheduler (veto window passed)"
 }

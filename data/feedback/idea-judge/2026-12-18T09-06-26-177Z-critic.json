@@ -1,0 +1,102 @@
+{
+  "id": "2026-12-18T09-06-26-177Z-critic",
+  "agent": "idea-judge",
+  "source": "critic",
+  "at": "2026-12-18T09:06:26.177Z",
+  "itemIds": [
+    "lelit-elizabeth-new-owner-bitter-shots-temperature-or-dial-in",
+    "first-machine-bambino-plus-grinder-or-barista-express-impress",
+    "sage-owner-moving-up-fast-heat-up-for-unpredictable-mornings",
+    "mid-range-grinder-owner-pricier-grinder-worth-it",
+    "hard-water-stop-bottled-countertop-ro-or-keep-bottles"
+  ],
+  "findings": [
+    {
+      "severity": "major",
+      "itemIds": [
+        "lelit-elizabeth-new-owner-bitter-shots-temperature-or-dial-in",
+        "sage-owner-moving-up-fast-heat-up-for-unpredictable-mornings",
+        "mid-range-grinder-owner-pricier-grinder-worth-it",
+        "hard-water-stop-bottled-countertop-ro-or-keep-bottles",
+        "first-machine-bambino-plus-grinder-or-barista-express-impress"
+      ],
+      "problem": "Every card advanced. Four of the five rest only on Coffee Time freeflarum threads (demandEvidence 3), all with evidenceFeasibility capped at 3 and totals of 20 to 22. Most runs judge one card, so the 3-cap never applies, and the minimum bar (demand 3, total 20) works as a pass mark rather than a filter. The judge itself calls several of these thin ('only just', 'Demand is thin, two people on one forum'), but nothing in the rules lets it hold a borderline card. The result is that research and writing effort keeps going to topics from one small UK forum.",
+      "evidence": "Lelit: 'Clears the bar at 22/30, though only just: the demand is two recent owner questions on one small forum'. Sage heat-up: 'Cleared the bar at exactly 20/30 ... Demand is thin, two people on one forum'. Grinder: 'two recent UK signals, both from one forum'. Hard water: '3 recent signals on 1 site'. Each run's output lists one item.",
+      "suggestion": "Add a stricter bar for borderline cards. A card that has demandEvidence 3 from one site and evidenceFeasibility 3 needs a total of at least 22, plus a competitorGap of 4 or more confirmed on an opened page. Otherwise reject it with 'needs a second venue or a readable primary source', so it can be re-scored when the collector brings more evidence. Rejection is cheap here because rejected cards can be re-scored later."
+    },
+    {
+      "severity": "major",
+      "itemIds": [
+        "first-machine-bambino-plus-grinder-or-barista-express-impress"
+      ],
+      "problem": "The only demandEvidence 4 in the batch depends on counting a partial match, which the prompt and the open 2026-12-16 finding rule out. The second site is a YouTube comment from an existing Bambino Plus owner, not a first buyer, so it doesn't match the card's first-buyer trigger. Without it the card has one recent signal and scores 3. The judge also calls 3614 a 'UK first buyer', but the thread shows no location or currency. Under the niche notes the Sage name makes it UK/EU, not UK.",
+      "evidence": "demandEvidence: 'YouTube 8PdlSD9zMXM (collected) has a 2025-11-26 comment from a Bambino Plus owner ... a partial match and market unknown', counted as the second site. The advance reason itself says 'the strongest recent YouTube signal comes from an existing Bambino Plus owner, not a first buyer'. I fetched discussions/3614 (5 January 2026, a first machine, Bambino Plus + DF54 vs Express Impress/Pro): it has no UK markers.",
+      "suggestion": "Move partial matches into 'related, not counted' before scoring, then recount. Label the market only from a marker in the text, and say 'UK/EU (Sage name)' when the brand name is the only clue."
+    },
+    {
+      "severity": "major",
+      "itemIds": [
+        "lelit-elizabeth-new-owner-bitter-shots-temperature-or-dial-in"
+      ],
+      "problem": "An advanced card scored competitorGap 4 from search snippets alone, and the advance reason doesn't say the gap is unverified. The Choosing rules require opening the named competitor before advancing, and the open critic finding asks for a cap at 3 when no competitor page was opened.",
+      "evidence": "competitorGap 4: 'Clive Coffee's ... and Why Does My Espresso Taste Bitter (from the search snippet)'. The run log shows 8 fetches, none of them a competitor page (the failures were manualmachine and manualshive).",
+      "suggestion": "Make it a hard rule: competitorGap above 3 requires an opened competitor page named in the reason. From snippets alone the maximum is 3."
+    },
+    {
+      "severity": "major",
+      "itemIds": [
+        "sage-owner-moving-up-fast-heat-up-for-unpredictable-mornings",
+        "hard-water-stop-bottled-countertop-ro-or-keep-bottles"
+      ],
+      "problem": "StructuredOutput still fails on the first call when it is given a serialized string. It happened in 2 of the 5 runs, as reported in the four earlier critic reports. Adding more prompt text hasn't fixed it.",
+      "evidence": "recentRuns 2026-12-18T07:06 and 2026-12-17T00:06: 'StructuredOutput was called with input that could not be parsed as JSON ... {\"decisions\":' with __unparsedToolInput.raw.",
+      "suggestion": "Fix this in the engine: JSON.parse __unparsedToolInput.raw or a string decisions value, then validate. Don't add more prompt warnings."
+    },
+    {
+      "severity": "minor",
+      "itemIds": [
+        "sage-owner-moving-up-fast-heat-up-for-unpredictable-mornings"
+      ],
+      "problem": "The second counted signal doesn't match the card's specific trigger, which is unpredictable or sporadic use where a smart plug won't work. 3974 asks how long a Lita takes to stabilise compared with the advertised time. That is related, but it isn't the sporadic-mornings question. Counting it overstates the demand research inherits, although with one site the score stays at 3 either way.",
+      "evidence": "demandEvidence counts 3974: 'an Oracle Jet owner who reports a secondhand Lita figure of about 30 minutes ... asks what group stability to expect'. 3903, which I fetched, matches exactly: Sage BE, first coffee anywhere from 05:45 to 09:30, smart plug ruled out, Bianca ruled out, no GBP prices. The judge correctly flagged the card's GBP overstatement.",
+      "suggestion": "For each counted signal, the 'how it matches' note should name the card's trigger. If the note can't name it, the signal goes under related, not counted."
+    },
+    {
+      "severity": "minor",
+      "itemIds": [
+        "hard-water-stop-bottled-countertop-ro-or-keep-bottles"
+      ],
+      "problem": "Overlap statuses contradict themselves, and the card re-proposes a topic that was rejected earlier without checking the new decision against that rejection.",
+      "evidence": "overlap: 'the card names uk-hard-water-espresso-machine-water-and-descale as rejected (status not in input)'.",
+      "suggestion": "Write either the status from the input or 'status not in input', never both. When the card says an earlier item was rejected, write 'rejected per the card, unverified' and say which new evidence (here 4030, 2026-12-15) justifies the different outcome."
+    },
+    {
+      "severity": "minor",
+      "itemIds": [
+        "mid-range-grinder-owner-pricier-grinder-worth-it"
+      ],
+      "problem": "The run log lists successful fetches as failed, which could mislead the tuner or a later critic into thinking a source was unreachable. This is a logging issue, not a judge issue.",
+      "evidence": "recentRuns 2026-12-17T19:06 shows ok:false for coffeetime 3991 and completehomebarista, but the notes contain page content ('Title: Grinder cost ... Posted 14 November 2026').",
+      "suggestion": "Engine: classify a WebFetch as failed only on an HTTP error or a bot-block body, not on WebFetch's summarised answer."
+    }
+  ],
+  "addressedBy": null,
+  "summary": "Signal descriptions are accurate and better documented than before. I spot-checked Coffee Time 4030, 3614 and 3903, and each says what the judge reported. Feasibility caps now list the real attempts made, and focus is used correctly as a tiebreak only. The main problem is that every card in the batch advanced (5 of 5), each at or just above the 20/30 floor. Four of the five rest on demand from a single small forum (Coffee Time), and the one demandEvidence 4 was reached by counting a partial match. With one card per run the 3-cap never applies, so a lenient bar decides everything and research gets a stream of thinly evidenced, single-forum topics.",
+  "keep": [
+    "Accurate signal descriptions with URL, date, symptom and market. Spot-checks of 4030 (UK, 300+ ppm, Volvic, no under-sink RO, worried about filter cost), 3614 and 3903 matched apart from the 3614 'UK' label.",
+    "Flagging the card's overstatements for research: the GBP prices that aren't in 3903/3974, and the unloaded reply in 3760 on the Lelit card.",
+    "Feasibility caps now list every attempt and name the page research should open next (Lelit: manualslib.mx page 26, manualmachine 403, manualshive bot block; hard water: Waterdrop 429 retried, then the .ca page, then Lowe's).",
+    "Focus used only as a tiebreak: 'outside the product focus, but it clears the bar on its own'.",
+    "'Related, not counted' clauses, and advance reasons that say which reader each guide owns and which published guides research must not repeat."
+  ],
+  "promptChanges": [
+    "In Choosing: A card with demandEvidence 3 from a single site and evidenceFeasibility 3 advances only if its total is at least 22 and its competitorGap is 4 or more, confirmed on a competitor page you opened. Otherwise reject it with 'needs a second venue or a readable primary source; re-score when the collector brings more'.",
+    "In Choosing: The 3-cap is a ceiling, not a target. When you judge a single card, apply the bar as strictly as you would in a full batch.",
+    "In step 2: competitorGap above 3 requires a competitor page you opened and named in the reason. A gap judged only from search snippets scores at most 3.",
+    "In step 1: A signal either matches the card's trigger and is counted, or goes into 'related, not counted'. There is no partial count. Recount before scoring, and before you score 4, check that the second site is still there after the recount.",
+    "In step 1: Label a signal's market only from a marker in the text. A brand name used in several markets (Sage = UK/EU) gives the region, not the country.",
+    "In overlap: Never write both a status and 'status not in input'. A status taken from the card is 'per the card, unverified'.",
+    "Engine, not prompt: parse __unparsedToolInput.raw or a string decisions value before counting the StructuredOutput call as failed, and stop logging successful WebFetch summaries as failed fetches.",
+    "[niche] Coffee Time (coffeetime.freeflarum.com) counts as one site however many threads it has. To reach a 4, look for a second venue in collectedEvidence, YouTube comments, coffeeforums.com, CoffeeGeek or mumsnet."
+  ]
+}
