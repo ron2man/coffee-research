@@ -151,13 +151,14 @@ The catalog is a separate private repository (`niche.json` `catalog`, ron2man/co
 
 The scheduler's clone needs read access to the catalog repository with the same SSH key it uses to push this one (`git ls-remote git@github.com:ron2man/coffee-catalog.git` must work without a prompt).
 
-## Demand data (autocomplete, People also ask, community search, YouTube)
+## Demand data (autocomplete, People also ask, community search, YouTube, Reddit)
 
 Before the idea agent runs, the scheduler collects demand data without AI and saves it in `data/demand/` (`niche.json` `demand`):
 
 - **Search autocomplete** per market for the focus products, with suffixes (`querySuffixes`: "problems", "vs" …) and question openings (`queryPrefixes`: "why is my", "how to" …, which make autocomplete complete the problem people type), plus your English seeds. Free, no key.
 - **People also ask** (`demand.peopleAlsoAsk`, Serper or SerpApi, the first in `providers` with a key and budget): the questions Google shows for a focus query, with their short answer snippet, and Google's related searches.
-- **Community threads through web search** (`demand.webSearch.sites`: r/espresso, r/Coffee, Home-Barista, CoffeeGeek, Coffee Forums UK). We keep each search result's title, URL, date and snippet and never open the site itself. Queries rotate daily across product × site pairs, at most `maxQueries` per run. Providers are tried in `webSearch.providers` order (Tavily, then Serper, then Brave): the first one with a key and budget left answers, and one that refuses (no credit, bad key, rate limit) hands the query to the next.
+- **Community threads through web search** (`demand.webSearch.sites`: Home-Barista, CoffeeGeek, Coffee Forums UK; the subreddits left on 2026-12-18 because search providers stopped returning Reddit threads on 2026-12-12). We keep each search result's title, URL, date and snippet and never open the site itself. Queries rotate daily across product × site pairs, at most `maxQueries` per run. Providers are tried in `webSearch.providers` order (Tavily, then Serper, then Brave): the first one with a key and budget left answers, and one that refuses (no credit, bad key, rate limit) hands the query to the next.
+- **Reddit** (`demand.reddit`): the newest posts in each subreddit (`latest`) and a title search per focus product (`perProduct`), from the last `maxAgeDays`, through Arctic Shift (arctic-shift.photon-reddit.com), a free public archive of Reddit fed by Reddit's API. No key, no budget; one request every 2 seconds. Each post keeps its title, permalink, date, author, comment count and the first 300 characters of its text. Title searches time out more often than the newest-posts lists; three failures in a row stop it for that collection (`sources.reddit`). The idea agent reads a whole post at `/api/posts/ids?ids=<id>`. The archive's terms for commercial use are an open question (`docs/learnings.md`, 2026-12-18).
 - **YouTube**: videos for the focus products and the question-like comments under them (YouTube Data API, free quota of 10,000 units a day; one search with its comment pages costs about 103 units, a run of 6 about 620).
 
 Budgets (`demand.searchBudgets`, requests per month per provider, counted from earlier `data/demand/` files, shared by every use):

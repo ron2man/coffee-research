@@ -476,6 +476,41 @@
               "minimum": 1
             }
           }
+        },
+        "reddit": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "subreddits"
+          ],
+          "description": "Reddit posts through Arctic Shift (no key): the newest posts per subreddit and a title search per focus product in each.",
+          "properties": {
+            "subreddits": {
+              "type": "array",
+              "minItems": 1,
+              "items": {
+                "type": "string",
+                "pattern": "^[A-Za-z0-9_]{2,21}$"
+              }
+            },
+            "latest": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 100,
+              "description": "Newest posts per subreddit (0: none)."
+            },
+            "perProduct": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 100,
+              "description": "Posts per focus-product title search in each subreddit."
+            },
+            "maxAgeDays": {
+              "type": "integer",
+              "minimum": 1,
+              "description": "Only posts newer than this."
+            }
+          }
         }
       }
     },

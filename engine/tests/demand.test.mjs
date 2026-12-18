@@ -242,3 +242,33 @@ test('People also ask through SerpApi when only its key is set, counted against 
   const none = await collectDemand(paaOnly, { cards, fetchImpl, env: {}, today: '2026-11-25' });
   assert.match(none.sources.questions.skipped, /SERPER_API_KEY, SERPAPI_API_KEY/);
 });
+
+test('Reddit posts come from Arctic Shift: newest per subreddit, then a title search per focus product', async () => {
+  const calls = [];
+  const withReddit = { ...niche, demand: { ...niche.demand, reddit: { subreddits: ['x', 'y'], latest: 5, perProduct: 3, maxAgeDays: 30 } } };
+  const fetchImpl = async (url, options) => {
+    if (url.includes('arctic-shift')) {
+      calls.push(new URL(url));
+      return { ok: true, json: async () => ({ data: [
+        { id: 'a1', created_utc: 1765497600, author: 'owner1', title: 'Why is my <b>M</b> shot sour?', selftext: 'Grind 8, 18 g in.', num_comments: 4, subreddit: new URL(url).searchParams.get('subreddit') },
+        { id: 'a2', created_utc: 1765497600, author: '[deleted]', title: 'Gone', selftext: '' },
+        { id: 'a3', created_utc: 1765497600, author: 'owner2', title: 'Removed body', selftext: '[removed]' },
+      ] }) };
+    }
+    return fakeFetch()(url, options);
+  };
+  const result = await collectDemand(withReddit, { cards, fetchImpl, env: {}, today: '2026-12-18', redditPauseMs: 0 });
+  assert.equal(result.sources.reddit.ok, 4, 'newest posts and one product search, in each subreddit');
+  assert.deepEqual(calls.map((u) => [u.searchParams.get('subreddit'), u.searchParams.get('title'), u.searchParams.get('limit')]), [['x', null, '5'], ['y', null, '5'], ['x', 'M', '3'], ['y', 'M', '3']], 'newest posts first');
+  assert.equal(calls[0].searchParams.get('after'), '2026-11-18');
+  const [post] = result.reddit[0].posts;
+  assert.deepEqual(post, { title: 'Why is my M shot sour?', url: 'https://www.reddit.com/r/x/comments/a1/', date: '2025-12-12', author: 'owner1', comments: 4, excerpt: 'Grind 8, 18 g in.' });
+  assert.equal(result.reddit[0].posts.length, 1, 'deleted and removed posts are dropped');
+  assert.equal(result.reddit[2].posts.length, 0, 'a post already seen in this collection is not repeated');
+  assert.equal(result.sources.reddit.posts, 2);
+
+  const down = await collectDemand(withReddit, { cards, fetchImpl: async (url) => (url.includes('suggestqueries') ? { ok: true, json: async () => ['q', []] } : { ok: true, json: async () => ({ data: null, error: 'Timeout. Maybe slow down a bit' }) }), env: {}, today: '2026-12-18', redditPauseMs: 0 });
+  assert.equal(down.sources.reddit.failed, 3, 'stops after three failures in a row');
+  assert.match(down.sources.reddit.error, /Timeout/);
+  assert.match((await collectDemand(niche, { cards, fetchImpl: fakeFetch(), env: {}, today: '2026-12-18' })).sources.reddit.skipped, /demand\.reddit/);
+});
