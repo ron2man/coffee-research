@@ -1,10 +1,12 @@
 {
   "itemId": "mid-range-grinder-owner-pricier-grinder-worth-it",
   "slug": "mid-range-grinder-pricier-upgrade-worth-it",
-  "status": "open",
+  "status": "merged",
   "branch": "publish/mid-range-grinder-pricier-upgrade-worth-it",
   "sha": "2ffbf11ec2d22b32fc7bebee8c1b136d4ffd25aa",
   "prUrl": "https://github.com/ron2man/coffee-research/pull/86",
   "requestedBy": "scheduler (passed the judge)",
-  "at": "2026-12-17T20:11:11.324Z"
+  "at": "2026-12-17T20:11:11.324Z",
+  "mergedAt": "2026-12-18T21:06:35.082Z",
+  "mergedBy": "scheduler (veto window passed)"
 }

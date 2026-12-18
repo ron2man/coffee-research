@@ -1,0 +1,28 @@
+{
+  "scores": {
+    "demandEvidence": {
+      "score": 3,
+      "reason": "Two verified signals on one site, both recent: coffeetime.freeflarum.com/api/discussions/3734 (2026-04-28, a 4-year-old V1 takes 40+ min to heat up, never reaches 2.5-3 bar, owner already replaced the SSR and safety valve and wants to stop buying parts; follow-up 2026-11-02 says top temperature probe, matches) and 3667 (2026-02-16, a 2020 machine with changed start-up, wet steam and overflow, anti-calc valve already replaced; fixed 2026-03-23 with a Lelit part from Espresso Underground after a part from BB failed; matches the start-up trigger but is a water-level fault, not slow heat-up). Market unknown: the British spelling and a UK-sounding shop are only weak hints. Related, not counted: thread 343 (2022-01-30, a new machine) and Home-Barista titles seen only in search results."
+    },
+    "competitorGap": {
+      "score": 3,
+      "reason": "My search on 'Lelit Mara X slow heat up low steam pressure troubleshooting' returned Home-Barista threads (titles only, so they can't be judged), Clive Coffee's Mara X help pages and the Whole Latte Love support page. The Whole Latte Love page, which I opened, covers no slow heat-up, probe, SSR or water-level troubleshooting. The Clive heating-element guide I opened tests one part and gives no symptoms and no diagnostic order."
+    },
+    "valueAddWithoutExperience": {
+      "score": 3,
+      "reason": "A symptom-to-part order (mode setting and free checks first, then the probes, SSR and element) can save owners from swapping parts at random, as both threads show, but the deeper checks mean opening an HX machine and testing its electrics, so the guide should hand those steps to a technician."
+    },
+    "evidenceFeasibility": {
+      "score": 3,
+      "reason": "The main decision rests on which symptom points to the temperature probe, the SSR, the element or the water-level probe. I opened Clive Coffee's 'Testing the Heating Element' page (10-20 ohm continuity test), which covers only the element. The Whole Latte Love support page has no fault guide, and the PL62X manual found by search was only a cover page. Research should open next Clive's temperature-sensor and fill-probe pages, the 1st-line Lelit Mara PID tech page and the Whole Latte Love PL62X extended-guide PDF."
+    },
+    "commercialFit": {
+      "score": 3,
+      "reason": "An honest keep-and-repair decision with cheap parts (probe, SSR, water-level probe) or a technician visit. Keeping the machine is the default, and the commercial angle is small but doesn't bend the advice."
+    },
+    "overlap": {
+      "score": 5,
+      "reason": "No existing Mara X item or post. The published fast-heat-up-machine-unplanned-coffee-real-ready-time is about buying for quick heat-up, not diagnosing a faulty HX machine."
+    }
+  }
+}
