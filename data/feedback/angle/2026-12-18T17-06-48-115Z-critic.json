@@ -1,0 +1,105 @@
+{
+  "id": "2026-12-18T17-06-48-115Z-critic",
+  "agent": "angle",
+  "source": "critic",
+  "at": "2026-12-18T17:06:48.115Z",
+  "itemIds": [
+    "lelit-elizabeth-new-owner-bitter-shots-temperature-or-dial-in",
+    "first-machine-bambino-plus-grinder-or-barista-express-impress",
+    "sage-owner-moving-up-fast-heat-up-for-unpredictable-mornings",
+    "mid-range-grinder-owner-pricier-grinder-worth-it"
+  ],
+  "findings": [
+    {
+      "severity": "major",
+      "itemIds": [
+        "first-machine-bambino-plus-grinder-or-barista-express-impress"
+      ],
+      "problem": "The `reader` field says some readers already own a Bambino Plus and a separate grinder, yet `bambino-plus` and `turin-df54` are both `primary` touchpoints. The instructions say every carded product the reader may own is `dont-buy`, never primary or alternative. Without a productId on the dont-buy touchpoint, the keep-yours path isn't tied to any product.",
+      "evidence": "reader: \"This includes some owners who already have a Bambino Plus and a separate grinder\". offerTouchpoints: {\"productId\":\"bambino-plus\",\"role\":\"primary\"}, {\"role\":\"dont-buy\"}.",
+      "suggestion": "Choose one. Either drop the existing owners from `reader` and send them to the sage-owner-with-grinder-keep-or-switch-picker tool, or keep them and make bambino-plus a dont-buy touchpoint. Don't let the reader field and the touchpoints disagree."
+    },
+    {
+      "severity": "major",
+      "itemIds": [
+        "lelit-elizabeth-new-owner-bitter-shots-temperature-or-dial-in",
+        "first-machine-bambino-plus-grinder-or-barista-express-impress",
+        "sage-owner-moving-up-fast-heat-up-for-unpredictable-mornings",
+        "mid-range-grinder-owner-pricier-grinder-worth-it"
+      ],
+      "problem": "Every brief spends its mustInclude entries on standard style rules the writer already follows: recommendation in the first paragraph, a 'When I'd choose differently' section, one post for every market. The instructions forbid this, and the pre-return check names it, but it happened four times out of four. Those entries push out real must-haves.",
+      "evidence": "Elizabeth: \"Recommendation in the first paragraph...\" and \"A 'When I'd choose differently' section...\". First-machine: \"The recommendation in the first paragraph...\" and \"One post for both markets: name machines with {{product:}}\". Heat-up: \"The first paragraph gives the verdict...\". Grinder: \"Recommendation up front...\".",
+      "suggestion": "Write only the content of a section, never the instruction to have it. For example, write 'the case for choosing differently is X', not 'a When I'd choose differently section'. Add a concrete banned-phrases check before returning."
+    },
+    {
+      "severity": "major",
+      "itemIds": [
+        "sage-owner-moving-up-fast-heat-up-for-unpredictable-mornings"
+      ],
+      "problem": "The thesis joins two claims with 'and' (judge machines by real ready time, AND keep your fast machine). The instructions say the thesis is one claim, not two joined together. The check list catches 'so', 'then' and 'and if' but not a bare 'and' between two actions, so it passed.",
+      "evidence": "thesis: \"...judge a boiler machine by its real time to steam and a warm group, not its advertised figure, and keep your fast-heating machine unless steaming speed matters more.\"",
+      "suggestion": "Check whether the thesis has two imperative verbs. If it does, keep the one the decision rule ends in and move the other to contributionDetail. Here the thesis could be 'Keep your fast-heating machine unless you'd wait about 15 minutes for a dual boiler to be truly ready to steam.'"
+    },
+    {
+      "severity": "major",
+      "itemIds": [
+        "lelit-elizabeth-new-owner-bitter-shots-temperature-or-dial-in",
+        "first-machine-bambino-plus-grinder-or-barista-express-impress",
+        "mid-range-grinder-owner-pricier-grinder-worth-it"
+      ],
+      "problem": "The Coffee Time (Flarum) API keeps returning only the first post or two of a thread. The forum competitor then rests on one or two posts, and owner-report claims can't be re-confirmed. The Elizabeth brief keeps owner-thread claims (owner-fast-bitter-thread, owner-bitter-after-good-days) whose replies came back empty this run. Its own `reason` says it couldn't re-confirm them.",
+      "evidence": "Elizabeth reason: \"The other replies cited in the owner-report claims (jhf, dfk41, dndrich, Clodius, delta76) came back empty\". First-machine: \"Only 2 of the 6 posts are visible\". Failed fetch for thread 1054: \"Only two of the discussion's 33 posts are included\".",
+      "suggestion": "For Flarum forums, fetch the posts endpoint (`/api/posts?filter[discussion]=<id>&page[limit]=50`) instead of `/api/discussions/<id>`, which returns only the opening posts. If owner replies still can't be read, either say in claimIds that they rest on the research artifact or use them only as background."
+    },
+    {
+      "severity": "minor",
+      "itemIds": [
+        "lelit-elizabeth-new-owner-bitter-shots-temperature-or-dial-in",
+        "first-machine-bambino-plus-grinder-or-barista-express-impress",
+        "sage-owner-moving-up-fast-heat-up-for-unpredictable-mornings",
+        "mid-range-grinder-owner-pricier-grinder-worth-it"
+      ],
+      "problem": "Searches limited to Reddit return no Reddit threads in every run, with or without a working `site:` operator. One run (Elizabeth) wrote 'reddit r/espresso' as words and had no `site:` operator at all, which breaks an explicit rule. In the grinder run, `site:coffeeforums.co.uk` wasn't honoured either. Agents waste searches and end up with Coffee Time or OzBargain.",
+      "evidence": "recentRuns searches: \"new Lelit Elizabeth shots bitter running hot? reddit r/espresso\" (no site:). Grinder reason: \"site:reddit.com/r/espresso (no Reddit results came back...)\" and \"site:coffeeforums.co.uk (site not honoured...)\". Heat-up reason: \"returned no Reddit, CoffeeGeek or CoffeeSnobs threads\".",
+      "suggestion": "[niche] Tell the agent the search tool rarely returns Reddit, so the forum search should go to forums that do come back (OzBargain, coffeegeek.com, singletrackworld, Coffee Time), with one Reddit fallback at most. Shared rule: if the `site:` search returns nothing from that site, run one more forum search on a different site before giving up."
+    },
+    {
+      "severity": "minor",
+      "itemIds": [
+        "sage-owner-moving-up-fast-heat-up-for-unpredictable-mornings"
+      ],
+      "problem": "Spot-checks show small drifts in the competitor summaries. OzBargain commenters give about 15 minutes for the portafilter (cloo) and 10–15 for the cup, basket and group (admira), not '15–20'. Cliff & Pebble has no 'E61 machines 15–30' range: it lists a Gallatin HX at 15–20 and a LUCCA A53 at 20–25. The gaps still hold.",
+      "evidence": "Checked ozbargain.com.au/node/690232 and cliffandpebble.com/blogs/our-blog/espresso-machines-fast-warm-up-time. Brief: \"say the group and portafilter need about 15–20 minutes\" and \"E61 machines 15–30\".",
+      "suggestion": "When a summary quotes a figure range, copy the numbers the page gives. Don't merge several commenters' or machines' figures into a wider range."
+    },
+    {
+      "severity": "minor",
+      "itemIds": [
+        "mid-range-grinder-owner-pricier-grinder-worth-it"
+      ],
+      "problem": "One of the three 'competitors' is a 2021 community GitHub page and another is page 2 of a cycling-forum thread, because the good results couldn't be fetched. The brief says so honestly, but its gaps are measured against weak pages, not against what ranks for the reader's question.",
+      "evidence": "competitorsReviewed: superjulian.github.io (\"2021, no named author\") and singletrackworld.com/forum/.../page/2 (\"page 1 not read\").",
+      "suggestion": "When the best-ranking pages fail, say in `reason` that the competitor set is weaker than the top results. Phrase the gaps as 'among the pages we could open' so the writer doesn't overstate how unique the post is."
+    }
+  ],
+  "addressedBy": null,
+  "summary": "A strong batch. All four briefs have a real point of view and a keep-what-you-have path, label editorial judgement honestly, and check their gaps against the pages they opened. Spot-checks of Ideal Home, OzBargain and Cliff & Pebble mostly match what the briefs say. The most important fix: the mechanical rules the agent already has keep slipping in every brief. Standard style rules turn up in mustInclude, one thesis joins two claims, one brief makes a product the reader may already own a `primary`, and one run's forum search skipped the `site:` operator.",
+  "keep": [
+    "Theses are honest about the evidence and a reader can act on them. Three of four end in keep-what-you-have unless a named condition holds (Elizabeth, grinder, heat-up).",
+    "Every brief has a dont-buy touchpoint, and briefs that end with no purchase (Elizabeth, grinder) list only dont-buy rather than inventing a product.",
+    "'Editorial judgement' labels on inferred branches, and source tiers stated plainly (manual, measured test, one reviewer, owner report).",
+    "Summaries start with 'Opened this run', failed and partial fetches are reported honestly, and the agent doesn't fetch a 403/429 host again.",
+    "whatCompetitorsMiss entries are reworded precisely when a page covers a point in passing (e.g. the OzBargain auto-off mention, Sur La Table mentioning the Pro only in its FAQ). The Ideal Home spot-check confirmed it doesn't mention the Barista Pro or the DF54.",
+    "Existing guides and tools are linked in one line instead of repeating their steps (shot-swing troubleshooter, the builtin-grinder guide, the pod-to-espresso guide).",
+    "leaveOut lists that name the specific disputed figures and unconfirmed claims (EC offset, Impress dimensions, Dual Boiler minutes)."
+  ],
+  "promptChanges": [
+    "In 'What to do' step 5 and the pre-return check, add: \"Never put these in `mustInclude`: 'recommendation in the first paragraph', 'a When I'd choose differently section', 'a sources section', 'one post for every market / use {{product:}}'. Put the content of the different-choice case in `contributionDetail` instead.\"",
+    "In the thesis check, add: \"If the thesis has two imperative verbs joined by 'and' (e.g. 'judge X … and keep Y'), it is two claims. Keep the one the decision rule ends in.\"",
+    "In the offerTouchpoints check, add: \"Read the `reader` field again. Any carded product it says the reader may own must be `dont-buy`. If you want that product as `primary` for buyers, remove the existing owners from `reader` and send them to an existing tool or guide.\"",
+    "Add to step 1: \"When a competitor summary gives figures, copy the page's own numbers and say whose they are. Don't merge several commenters' or products' figures into one range.\"",
+    "Add to step 1: \"If the `site:` forum search returns nothing from that site, run one more forum search on a different forum before falling back to non-forum pages.\"",
+    "[niche] Coffee Time (coffeetime.freeflarum.com): fetch `https://coffeetime.freeflarum.com/api/posts?filter[discussion]=<id>&page[limit]=50` for the full thread. `/api/discussions/<id>` returns only the opening posts.",
+    "[niche] Reddit rarely comes back from the search tool, even with `site:reddit.com/r/espresso`. Start the forum search with coffeegeek.com, ozbargain.com.au, coffeeforums.co.uk or Coffee Time, and use Reddit as a second try only."
+  ]
+}
