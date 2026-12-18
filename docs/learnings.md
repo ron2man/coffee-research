@@ -292,3 +292,10 @@ The project lead set the goal: one guide a day, built around equipment, with "my
 - Two research runs timed out at 30 minutes on 25–26 Nov and logged no usage, so the reports counted them as free. A run that ends without a result now keeps the tokens its stream showed (`usage.partial`, no price), and an error result keeps the cost it reports. The digest counts such runs as `unpriced`.
 - The daily digest counted one run per event, and a run logs one event per idea created or item decided. Runs are now counted once (by run log). The digests already committed for 29 Nov–10 Dec overstate idea-judge about twice (34 runs, $28.64 shown; 18 runs in the history) and are not rewritten.
 - Open: research still writes whole card files as its output (31–92k output tokens a run), and in 2 of 5 runs the nested JSON didn't parse and the whole artifact was sent again. Returning card diffs that the tick merges would fix both, but changes the research contract and the card-merge guard; it needs its own milestone. Also open: the idea agent is now the largest spender (about 28% from 29 Nov to 10 Dec, 31 runs), and many of its ideas are rejected; and failed fetches (home-barista.com answered 403 to 25 of 26 fetches) cost the idea agent about 15 extra turns a run.
+
+## 2026-12-18: idea interval 6 → 3 hours, 1 hour in a sprint (project lead's call)
+
+- From 2026-12-10 to 12-18, 13 of 33 idea runs made a card (about 40%), and approved ideas were the bottleneck: on many days the pipeline had idle ticks, and on the 12-17 sprint only 6 of its 40 runs were used because no approved idea was waiting after 22:12.
+- The idea agent has the lowest priority of the pipeline agents, so a shorter interval only uses ticks that would otherwise be idle. Demand collection is still once a day (reused unless focus or seeds change), so the search APIs cost the same; each extra run uses subscription usage (about 4 minutes).
+- Uncertain: whether runs 3 hours apart find new cards or repeat the same searches. Watch cards per idea run over the next week; if it falls well below 40%, the interval isn't what limits ideas.
+

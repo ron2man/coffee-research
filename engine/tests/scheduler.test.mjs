@@ -146,6 +146,19 @@ test('the idea agent respects its daily schedule', () => {
   assert.equal(planTick({ agents: ideaOnly, items: [], runs, now: later(25) }).chosen.agent.name, 'idea');
 });
 
+test('the idea agent runs every 3 hours, and every hour during a sprint', () => {
+  const ideaOnly = agents.filter((agent) => agent.name === 'idea');
+  const at = new Date('2026-12-18T10:00:00Z');
+  const runs = [{ timestamp: at.toISOString(), agent: 'idea', status: 'completed' }];
+  const after = (hours) => new Date(at.getTime() + hours * 3600 * 1000);
+  assert.equal(planTick({ agents: ideaOnly, items: [], runs, now: after(2.5) }).chosen, null);
+  assert.equal(planTick({ agents: ideaOnly, items: [], runs, now: after(3.1) }).chosen.agent.name, 'idea');
+  const sprintEarly = planTick({ agents: ideaOnly, items: [], runs, now: after(0.5), loop: { sprint: true } });
+  assert.equal(sprintEarly.chosen, null);
+  assert.match(sprintEarly.skipped[0].reason, /interval 1h, sprint/);
+  assert.equal(planTick({ agents: ideaOnly, items: [], runs, now: after(1.1), loop: { sprint: true } }).chosen.agent.name, 'idea');
+});
+
 test('an unavailable runner does not use up the schedule interval', () => {
   const ideaOnly = agents.filter((agent) => agent.name === 'idea');
   const runs = [{ timestamp: new Date().toISOString(), agent: 'idea', status: 'failed', runnerUnavailable: true }];

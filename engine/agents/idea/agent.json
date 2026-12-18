@@ -13,7 +13,8 @@
     "max": 4
   },
   "schedule": {
-    "minIntervalHours": 6
+    "minIntervalHours": 3,
+    "sprintMinIntervalHours": 1
   },
   "runner": {
     "type": "claude",
