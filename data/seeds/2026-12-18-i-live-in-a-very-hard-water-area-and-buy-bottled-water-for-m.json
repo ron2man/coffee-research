@@ -1,0 +1,10 @@
+{
+  "id": "2026-12-18-i-live-in-a-very-hard-water-area-and-buy-bottled-water-for-m",
+  "text": "I live in a very hard water area and buy bottled water for my espresso machine to avoid scale, but I want to stop buying plastic bottles and can't fit an under-sink filter. Is a countertop reverse osmosis unit worth it, or is bottled water still the sensible option?",
+  "note": "Operator 2026-12-18, replaces seed 2026-12-17-i-live-in-a-very-hard-water-area-and-buy-bottled-water-for-m (two runs, two Coffee Time posters, needed a third or a second site). Counting leads already read by the idea agent through the API: (1) JRW666, discussion 4030 'Water woes.' (2026-12-15): Lelit Victoria 3, UK water over 300 ppm, uses Volvic, can't fit under-sink RO, asks whether a countertop RO unit is worth it given filter costs (opened by the operator 2026-12-16). (2) erkal, discussion 3731 'Budget RO system' (2026-04-25): asks whether a compact RODI unit for coffee only is a good idea and cheaper than buying filters. Candidate third posters, opened by the operator today on the thread pages (no date shown there, so check createdAt through the API before counting): (3) mandalorian92, discussion 3173 'Home water filter recommendations/advice' (page 2: https://coffeetime.freeflarum.com/d/3173-home-water-filter-recommendationsadvice/21): London, 268 ppm, weighing a ZeroWater jug blended with tap or Ashbeck bottled water against remineralising. (4) veganwithabeef, discussion 3187 'RO counter top systems without a hot water dispenser option' (https://coffeetime.freeflarum.com/d/3187-ro-counter-top-systems-without-a-hot-water-dispenser-option): returned an Osmio Zero and asks for a reliable countertop RO that only filters; no machine or country stated, so likely support only. Also: discussion 2692 'Waterdrop K19 reverse osmosis'. Off-site searches (Singletrack 2017, MSE 2019) found only threads older than 24 months. Knowledge card: lelit-victoria.",
+  "by": "root",
+  "at": "2026-12-18T05:40:18.488Z",
+  "status": "open",
+  "considered": 0,
+  "itemIds": []
+}
