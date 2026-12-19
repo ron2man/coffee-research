@@ -1,0 +1,78 @@
+{
+  "thesis": "Match your {{product:lelit-marax}}'s start-up symptom to one suspect part before buying anything, because guessing has cost owners several wasted parts.",
+  "reader": "Someone who has owned a {{product:lelit-marax}} heat-exchanger machine for several years (often an early unit from about 2020–2022), in any market. It now heats slowly, steams weakly or wet, or behaves oddly at start-up, and they are about to order parts.",
+  "readerDecision": "Which check comes next, which single part to suspect, when to stop and book the reseller or a technician, or whether to keep using the machine as it is.",
+  "whatCompetitorsMiss": [
+    "None of the opened pages puts the checks in an order. Clive's element test starts with a teardown, Seattle Coffee Gear's guide has no slow-heat-up section, and the Coffee Time thread moves from scale to a probe to an electronics box without a sequence.",
+    "None compares the reader's warm-up gauge reading with Lelit's documented warm-up pressure range or the manufacturer's maximum warm-up time and ready lights.",
+    "None rules out normal behaviour before blaming parts. Seattle Coffee Gear mentions the mode only as a steaming tip, and no page covers standby, the lever steam boost, or Xmode Coffee switching the element off during brewing.",
+    "Only one forum reply mentions checking the warning lights, in passing. No page explains what each of Lelit's light patterns means or what the manufacturer says to do for each.",
+    "No opened page links a start-up symptom to a suspect part, for example slow heat with low pressure pointing to a temperature sensor, or wet steam and the pump running on pointing to the fill probe.",
+    "None says where the owner should stop: panels off, descaling and part swaps go to the reseller or a technician."
+  ],
+  "ourContribution": "diagnosis",
+  "contributionDetail": "Troubleshooter 'marax-slow-heatup-troubleshooter', four stages. 1) Rule out normal behaviour, free (manufacturer claims). Time one cold start: Lelit says it's ready within 24 minutes whatever the mode or temperature, when the machine-ready and water lights and the lit frame of the switch are steady. After 30 idle minutes the machine goes into standby (switch frame flashing, other lights off), and lifting and lowering the lever wakes it. Weak steam: lift and lower the lever about 30 seconds before steaming for the boost. Mode: switch off and on. A blinking power LED means Xmode Coffee, which turns the element off while brewing. Then run Lelit's own no-heat checklist (power cord, water level, tank position, water light steady, off and on, then reseller if the gauge shows no pressure after 10 minutes). 2) Read the pilot lights. Thermometer and water lights flashing means a temperature sensor (NTC1 with the switch light on, NTC2 with it off) is disconnected or damaged: the service centre, no parts bought. All three flashing means boiler filling took too long: check the tank seating and blockages, restart, then the service centre. 3) Match the symptom to one suspect part. (a) Slow warm-up, no fault lights, and the gauge never reaching Lelit's warm-up range of about 1–3 bar: suspect a temperature sensor, scaled or failing. Evidence: one owner's four-year-old early unit, where a new relay, safety valve and descale did nothing and the fault was the top temperature probe; Clive links unsteady temperature or pressure to dirty sensors. Editorial judgement, from one owner report: a failing sensor may not trigger the fault lights, so steady lights don't clear the sensors. (b) Wet steam, the pump running on at start-up, water in the drip tray or over-pressure: suspect the water-level (fill) probe. Evidence: Clive's fill-probe guide; one owner whose non-genuine replacement probe failed and whose genuine Lelit part fixed it. (c) No heat or no pressure after 10 minutes: Lelit says contact the reseller. Element and relay testing are technician jobs (editorial judgement: no owner-safe test is documented across markets). 4) The stop line. Anything needing panels off, any descaling of an older machine (Lelit says the yearly descale is a technician's job), and any part swap go to the reseller or a technician. Ask them to confirm the suspect part before buying, and buy the genuine Lelit part. If the fault is intermittent and the reader can live with it, the workaround is to keep using the machine and book a service.",
+  "mustInclude": [
+    "A test the reader can run on the machine today: one cold start from fully off, noting the gauge reading at 10 minutes and at 24 minutes, which lights are steady or flashing, and whether the power LED blinked at switch-on. Then compare that with Lelit's documented warm-up and light table.",
+    "Lelit's pilot-light fault patterns written out in plain words (which lights flash, and the switch light on or off), each with what Lelit says to do.",
+    "The two owner cases told briefly as a warning: parts swapped on guesswork (a relay, a safety valve, a descale, a non-genuine probe) didn't fix either machine, and the confirmed faulty part did.",
+    "A safety line: owner checks stop at the outside of the machine. Anything with panels off needs the machine unplugged and cool, and should go to the reseller or a technician, especially while it's under guarantee.",
+    "Scope note: Lelit's figures come from its 2022 extended guide, which doesn't say whether earlier units behave differently. Early-unit owners should treat the warm-up range as a guide, not an exact pass mark.",
+    "Ending: if the free checks don't settle it, the smallest step is a service visit, or one genuine Lelit part the reseller or technician has confirmed. For contact details, tell the reader to contact their reseller or Lelit support (no phone numbers). No existing guide on the site covers this machine, so add no {{guide:}} links."
+  ],
+  "leaveOut": [
+    "Heating-element resistance figures and multimeter steps (the US-only figure isn't confirmed for 230 V machines)",
+    "Relay testing or what a failed relay looks like (no source for this machine)",
+    "Which sensor NTC1 or NTC2 is, mapped to 'top' or 'bottom' probes (unknown)",
+    "Claims that early and later units differ in heat-up logic, probes or controller (unknown)",
+    "Using a mode switch as a test that proves a probe fault (one forum suggestion, unconfirmed)",
+    "Retailer warm-up times and steam pressure ranges that conflict with Lelit's own figures",
+    "Valve adjustment and any teardown, sensor-cleaning or probe-cleaning steps",
+    "Shop names, part prices, part codes and retailer recommendations",
+    "Spec tables, machine history and generic espresso tips"
+  ],
+  "assets": [
+    "marax-slow-heatup-troubleshooter"
+  ],
+  "offerTouchpoints": [
+    {
+      "productId": "lelit-marax",
+      "role": "dont-buy"
+    }
+  ],
+  "claimIds": [
+    "lelit-marax/warmup-time",
+    "lelit-marax/warmup-pressure-profile",
+    "lelit-marax/xmode-heating-behaviour",
+    "lelit-marax/steam-boost",
+    "lelit-marax/standby",
+    "lelit-marax/pilot-light-sensor-faults",
+    "lelit-marax/no-heat-checklist",
+    "lelit-marax/annual-descale-technician",
+    "lelit-marax/owner-slow-heatup-top-probe",
+    "lelit-marax/owner-overfill-level-probe",
+    "lelit-marax/retailer-sensor-cleaning",
+    "lelit-marax/retailer-fill-probe"
+  ],
+  "competitorsReviewed": [
+    {
+      "url": "https://support.clivecoffee.com/en/lelit-mara-x-testing-the-heating-element",
+      "summary": "Opened this run. A US retailer's step-by-step element test: drain, unplug, cool, take off the underside panel, then a multimeter resistance check. It names no symptoms that call for the test and states no voltage. It gives no free checks first, no fault-light reading, no mention of sensors or the relay, and no order of checks. That leaves this reader to start with a teardown that may not be the problem."
+    },
+    {
+      "url": "https://www.seattlecoffeegear.com/pages/product-resources/lelit-mara-x-espresso-machine-product-guide",
+      "summary": "Opened this run. A US retailer's MaraX product guide: its own warm-up and steam pressure figures, a tip to use the steam mode for milk, valve adjustment as a service task, and a yearly technician inspection. It has no slow-heat-up or weak-steam troubleshooting, no fault lights, and nothing on the element, relay, fill probe or version differences."
+    },
+    {
+      "url": "https://coffeetime.freeflarum.com/d/1006-marax-v1-pressure-is-acting-strange",
+      "summary": "Opened this run. The thread page loaded no posts, so all 9 posts (Aug–Sep 2022) were read through the forum's posts API. A one-year-old early unit stays at or under 1 bar during warm-up with no steam boost. Replies suggest scale from hard water. One reply suggests the top temperature probe, checking for flashing warning LEDs first, then opening the machine. The owner's lights were steady, and they waited on the reseller for a new probe and electronics box. No outcome is posted. It has no structured order, no reference to Lelit's documented warm-up behaviour, no light-pattern meanings, and no guidance on overfill or wet-steam symptoms."
+    }
+  ],
+  "titleOptions": [
+    "{{product:lelit-marax}} slow to heat up? Match the symptom before buying parts",
+    "Ageing {{product:lelit-marax}} heating slowly? Read the lights before buying parts",
+    "{{product:lelit-marax}} weak steam or slow start? Which part to suspect first"
+  ],
+  "slug": "ageing-mara-x-slow-heat-up-which-part-first",
+  "metaDescription": "Your MaraX takes ages to heat or steams weakly? Rule out normal behaviour, read the lights and match the symptom to one part before buying."
+}

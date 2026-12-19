@@ -1,0 +1,60 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-16",
+  "ga4": {
+    "pages": [
+      {
+        "path": "/",
+        "views": 2,
+        "users": 2,
+        "engagedSessions": 1,
+        "engagementSeconds": 1
+      },
+      {
+        "path": "/en-us/",
+        "views": 1,
+        "users": 1,
+        "engagedSessions": 1,
+        "engagementSeconds": 0
+      }
+    ],
+    "channels": [
+      {
+        "channel": "Direct",
+        "sessions": 2,
+        "users": 2
+      }
+    ],
+    "events": {
+      "page_view": 3,
+      "first_visit": 2,
+      "session_start": 2,
+      "user_engagement": 1
+    }
+  },
+  "searchConsole": {
+    "rows": [
+      {
+        "page": "https://yourcoffeesetup.com/en-us/guides/barista-express-pro-sour-bitter-what-to-change-first/",
+        "query": "breville barista express inconsistent shots",
+        "clicks": 0,
+        "impressions": 1,
+        "position": 18
+      },
+      {
+        "page": "https://yourcoffeesetup.com/en-us/guides/barista-pro-stops-after-seconds-three-beeps/",
+        "query": "breville barista pro stops after 3 seconds",
+        "clicks": 0,
+        "impressions": 1,
+        "position": 30
+      },
+      {
+        "page": "https://yourcoffeesetup.com/en-us/guides/grinder-for-barista-express-and-pro/",
+        "query": "breville barista pro grinder",
+        "clicks": 0,
+        "impressions": 1,
+        "position": 22
+      }
+    ]
+  }
+}

@@ -1,0 +1,250 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-18",
+  "ticks": 24,
+  "agents": {
+    "idea": {
+      "runs": 4,
+      "failed": 0,
+      "minutes": 16.1,
+      "costUsd": 5.72
+    },
+    "critic": {
+      "runs": 4,
+      "failed": 0,
+      "minutes": 4.6,
+      "costUsd": 2.02
+    },
+    "tuner": {
+      "runs": 2,
+      "failed": 0,
+      "minutes": 2.6,
+      "costUsd": 0.81
+    },
+    "idea-judge": {
+      "runs": 2,
+      "failed": 0,
+      "minutes": 2.2,
+      "costUsd": 0.86
+    },
+    "research": {
+      "runs": 2,
+      "failed": 0,
+      "minutes": 11.2,
+      "costUsd": 3.28
+    },
+    "angle": {
+      "runs": 1,
+      "failed": 1,
+      "minutes": 1.8,
+      "costUsd": 0.6
+    }
+  },
+  "failures": [
+    {
+      "at": "2026-12-18T23:07:20.324Z",
+      "workflow": "agent:angle",
+      "agent": "angle",
+      "itemId": "ageing-mara-x-slow-heat-up-which-part-first",
+      "error": "angle artifact for ageing-mara-x-slow-heat-up-which-part-first failed schema validation: /competitorsReviewed/2/url must match format \"uri\""
+    }
+  ],
+  "runnerUnavailable": 0,
+  "transitions": [
+    {
+      "itemId": null,
+      "from": "2a427c331169aeeeea36c85415c7c7445825967b",
+      "to": "c1adc19da5b6af91d94cd0f8c8cf00b8680dd734",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": null,
+      "from": "c1adc19da5b6af91d94cd0f8c8cf00b8680dd734",
+      "to": "02a061998554ecbd5f23227fb6d959eeb15ffd97",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": null,
+      "from": "02a061998554ecbd5f23227fb6d959eeb15ffd97",
+      "to": "6626889b7ea9d2a7067b2417fa916201122914fa",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": null,
+      "from": "6626889b7ea9d2a7067b2417fa916201122914fa",
+      "to": "7cd7e774e963a9fa5c96208b616ee9e96f5230eb",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": null,
+      "from": "7cd7e774e963a9fa5c96208b616ee9e96f5230eb",
+      "to": "7a59f4648f12a362374e838392eb812d4e7c1636",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": null,
+      "from": "7a59f4648f12a362374e838392eb812d4e7c1636",
+      "to": "107b5a032c2bb3e57e5ceb13c851f8699050a5f9",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": "hard-water-stop-bottled-countertop-ro-or-keep-bottles",
+      "from": null,
+      "to": "idea",
+      "by": "idea"
+    },
+    {
+      "itemId": null,
+      "from": "107b5a032c2bb3e57e5ceb13c851f8699050a5f9",
+      "to": "32f0b701b8cfb68cf7ccf9e557994ccdbcb42451",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": "hard-water-stop-bottled-countertop-ro-or-keep-bottles",
+      "from": "idea",
+      "to": "idea_approved",
+      "by": "idea-judge"
+    },
+    {
+      "itemId": null,
+      "from": "32f0b701b8cfb68cf7ccf9e557994ccdbcb42451",
+      "to": "e924607578442bbbf216d6d18fac838a94520754",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": "hard-water-stop-bottled-countertop-ro-or-keep-bottles",
+      "from": "idea_approved",
+      "to": "needs_human",
+      "by": "research"
+    },
+    {
+      "itemId": null,
+      "from": "e924607578442bbbf216d6d18fac838a94520754",
+      "to": "32a2bddd83fa1ac00ed8e9b7629e3df194759a25",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": null,
+      "from": "32a2bddd83fa1ac00ed8e9b7629e3df194759a25",
+      "to": "83f0c890976ffa71e9e049bef46471c8e8a8cf12",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": "sage-owner-moving-up-fast-heat-up-for-unpredictable-mornings",
+      "from": null,
+      "to": "published",
+      "by": "publish-sync"
+    },
+    {
+      "itemId": null,
+      "from": "83f0c890976ffa71e9e049bef46471c8e8a8cf12",
+      "to": "1d481b73bf0b0fb31bc7575ca3fc772762f25b8f",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": null,
+      "from": "1d481b73bf0b0fb31bc7575ca3fc772762f25b8f",
+      "to": "0a72579ef524f12dcaee2527b006136787c9afc4",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": null,
+      "from": "0a72579ef524f12dcaee2527b006136787c9afc4",
+      "to": "525597812ff54b592fcf14545e4a5553c7578315",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": null,
+      "from": "525597812ff54b592fcf14545e4a5553c7578315",
+      "to": "ee7ff1f37ad9dae1d8aeade6a2a21966e62f52a7",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": null,
+      "from": "ee7ff1f37ad9dae1d8aeade6a2a21966e62f52a7",
+      "to": "e694f6138acfa9b332283e883cfdc4696e068e53",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": null,
+      "from": "e694f6138acfa9b332283e883cfdc4696e068e53",
+      "to": "daa85a68554b8147bbabda91aed46b971dd07b1d",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": null,
+      "from": "daa85a68554b8147bbabda91aed46b971dd07b1d",
+      "to": "1ce6b99a1b0d375bfcdf67bd2d9e1227d3224188",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": null,
+      "from": "1ce6b99a1b0d375bfcdf67bd2d9e1227d3224188",
+      "to": "1141044a575d8f56cf3511fe7783d00fe07a95f1",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": null,
+      "from": "1141044a575d8f56cf3511fe7783d00fe07a95f1",
+      "to": "87ed1ef8387eb5703bcc23ea0e0f6b0d481458d0",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": null,
+      "from": "87ed1ef8387eb5703bcc23ea0e0f6b0d481458d0",
+      "to": "dd7e0b3348c2b5a8065e02d0701b2d2fdb79f370",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": "ageing-mara-x-slow-heat-up-which-part-first",
+      "from": null,
+      "to": "idea",
+      "by": "idea"
+    },
+    {
+      "itemId": null,
+      "from": "dd7e0b3348c2b5a8065e02d0701b2d2fdb79f370",
+      "to": "6ae9daae678fdacf669455b1a712f0b6c3f7cc8a",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": "ageing-mara-x-slow-heat-up-which-part-first",
+      "from": "idea",
+      "to": "idea_approved",
+      "by": "idea-judge"
+    },
+    {
+      "itemId": null,
+      "from": "6ae9daae678fdacf669455b1a712f0b6c3f7cc8a",
+      "to": "7cb30cbc7c37efd390dc4f1db4a88123248cb2d2",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": "mid-range-grinder-owner-pricier-grinder-worth-it",
+      "from": null,
+      "to": "published",
+      "by": "publish-sync"
+    },
+    {
+      "itemId": "ageing-mara-x-slow-heat-up-which-part-first",
+      "from": "idea_approved",
+      "to": "researched",
+      "by": "research"
+    },
+    {
+      "itemId": null,
+      "from": "7cb30cbc7c37efd390dc4f1db4a88123248cb2d2",
+      "to": "55cbbe3a072433752e28a3297a541995a2a4de4a",
+      "by": "catalog-sync"
+    }
+  ],
+  "focus": [
+    {
+      "status": "completed",
+      "trigger": "idea queue empty",
+      "added": [],
+      "removed": [],
+      "error": null
+    }
+  ]
+}
