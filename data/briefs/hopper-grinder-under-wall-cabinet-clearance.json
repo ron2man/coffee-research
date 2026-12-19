@@ -1,0 +1,90 @@
+{
+  "thesis": "Under a 16–17 inch cabinet, buy a hopper grinder only if its listed height plus the room you measure for lifting the lid and pouring fits the gap.",
+  "reader": "A home espresso owner, often in the US, with wall cabinets about 16–17 inches above every counter. They want a hopper-fed electric grinder, often grind-by-weight, for a quicker morning routine. Many are moving up from a hand grinder on a machine like a {{product:lelit-victoria}}, and they can't tell from spec sheets whether a grinder will fit and still be fillable.",
+  "readerDecision": "Buy a hopper grinder that fits and fills in place, buy one they slide forward to fill, switch to a lower hopper grinder or a low single-dose grinder, or keep their current grinder.",
+  "whatCompetitorsMiss": [
+    "None of the three pages opened covers grind-by-weight hopper grinders of the Libra or Life WAM type. Complete Home Barista stops at the Sette 270Wi and Mignon models. Of Zen and Computing lists budget and hand grinders. Whole Latte Love gives no models or heights at all.",
+    "Only Of Zen and Computing mentions leaving room to fill, and only as a flat inch figure with no source. No page gives readers a way to measure the room their own fill routine needs.",
+    "None says how a hopper grinder is actually filled. Eureka's manuals have you lift the lid off the top and pour, with the hopper screwed on at the back. Under a cabinet, that means the lid must clear in place or the grinder has to slide forward every refill.",
+    "Complete Home Barista's Specialità and Niche Zero heights differ from the manufacturers' figures. Of Zen and Computing warns that listed dimensions can leave out the hopper but names no models. Neither works from the manufacturers' own heights or says what those figures don't state.",
+    "Whole Latte Love's quick tip says only that a different hopper may help. It gives no heights and says nothing about refilling."
+  ],
+  "ourContribution": "decision-rule",
+  "contributionDetail": "The fit rule: the gap minus the grinder's listed height must be at least the fill room you measured. 1) Measure the gap from counter to the lowest point under the cabinet (usually the front lip or a light rail), in inches and mm. 2) Pour test: measure your fill room (see mustInclude). 3) Compare with manufacturer heights. Libra with its standard 300 g hopper: 390 mm / 15.4 in, about 1.3–1.6 in spare under 16.75–17 in. Libra in the handbook's bracketed 510 g setup: 430 mm / 16.9 in, which won't fit under 16.75 in and is only just under 17 in, so rule it out. Life WAM: 390 mm / 15.4 in, the same margin as the Libra. Specialità: 350 mm / 13.8 in, about 3 in spare. Niche Zero (single dose, no hopper to fill): 311 mm / 12.2 in. Libra 65 AP: Eureka lists no shorter or alternative hopper for it, and its height figures are not settled, so the reader should get the assembled height with the lid in writing before buying. 4) If the margin is smaller than your fill room: the hopper is screwed on and isn't designed to come off for each refill (manufacturer), so you either slide the grinder forward to fill it or pick a lower option. Editorial judgement: sliding out is fine if you have clear counter in front and the refill comes every few days. If you'd do it daily, choose a lower grinder. 5) Lower options: the Specialità if you want a hopper, the {{product:niche-zero}} if you can accept single dosing (sold in the US and UK), or keep the grinder you have. The picker asks: gap band (under 16 in, 16–16.75 in, 16.75–17 in, over 17 in); pour-test result (fill room under 1 in, 1–2 in, over 2 in); whether you can slide the grinder forward to fill; whether single dosing is acceptable. It returns one answer: Libra/Life WAM in place, Libra/Life WAM slid out to fill, Specialità, Niche Zero, or keep yours.",
+  "mustInclude": [
+    "A pour test the reader can run tonight with what they own. Tape a mark on the backsplash at the candidate's listed height. Hold a lid or a small bowl at the mark, lift it as if opening the hopper, and pour beans from your usual bag into a cup held at that height. The space you used above the mark is your fill room.",
+    "Manufacturer heights in both inches and mm, for UK readers measuring in cm. Say plainly that none of the manufacturer pages states whether its height includes the hopper lid, so readers should ask the seller for the assembled height with the lid on.",
+    "The Libra-class grinders fill from the top and their hoppers are screwed on at the back. Under a cabinet the lid has to lift in place, or the whole grinder slides forward to fill. Check the counter space in front and the cable length.",
+    "Name the Libra, Libra 65 AP, Life WAM and Specialità by plain model name (no product tokens). Add that availability and model names differ by country, so readers should check with a local seller or the manufacturer.",
+    "Keep-yours path: a hand grinder already fits under any cabinet. If the reason for a hopper is speed for another person in the house, try storing beans pre-weighed in dose containers next to the hand grinder before spending on an electric grinder (editorial judgement).",
+    "Ending: the smallest sensible purchase is the lowest grinder that passes the fit rule for your gap and fill room. For gaps where nothing with a hopper leaves room, that is the {{product:niche-zero}} or keeping your current grinder."
+  ],
+  "leaveOut": [
+    "Libra 65 AP height figures (Eureka's own documents disagree). Say only that its height isn't settled and readers should ask for the assembled height with the lid.",
+    "Any fixed headroom rule of thumb for filling. The inch figure on an editorial site has no source.",
+    "Any claim that a short or replacement hopper fits the Libra, Libra 65 AP or Life WAM (unknown).",
+    "Life WAM hopper capacity (Ceado's page contradicts itself) and the height of the non-WAM Ceado Life (unread).",
+    "Whether listed heights include the hopper lid, stated as fact (unknown).",
+    "US or UK availability, sellers or SKUs for the Libra, Libra 65 AP or Life WAM (unconfirmed).",
+    "Prices, budgets and retailer names.",
+    "Grinders without cards (Mazzer Mini, DF64, Compak, Sette), hopper-cutting mods, burr or taste comparisons, spec tables.",
+    "Any implication that we measured or filled these grinders ourselves."
+  ],
+  "assets": [
+    "cabinet-gap-grinder-fit-picker"
+  ],
+  "offerTouchpoints": [
+    {
+      "role": "dont-buy",
+      "productId": "lelit-victoria"
+    },
+    {
+      "role": "dont-buy"
+    },
+    {
+      "role": "primary",
+      "productId": "eureka-mignon-libra"
+    },
+    {
+      "role": "alternative",
+      "productId": "eureka-mignon-specialita"
+    },
+    {
+      "role": "alternative",
+      "productId": "niche-zero"
+    }
+  ],
+  "claimIds": [
+    "eureka-mignon-libra/height-standard-hopper",
+    "eureka-mignon-libra/height-large-hopper",
+    "eureka-mignon-libra/fill-from-top",
+    "eureka-mignon-libra/hopper-screw-fixed",
+    "eureka-mignon-libra-65-all-purpose/no-alternative-hopper-listed",
+    "eureka-mignon-libra-65-all-purpose/fill-from-top",
+    "ceado-life-wam/height",
+    "eureka-mignon-specialita/height",
+    "niche-zero/height",
+    "niche-zero/sold-gb-us"
+  ],
+  "competitorsReviewed": [
+    {
+      "url": "https://wholelattelove.com/blogs/archive/quick-tip-espresso-grinder-height-and-hopper-options",
+      "summary": "Opened this run. Whole Latte Love quick tip by Marc Buckman, updated 2023-08-25. The text says some commercial-grade grinders are too tall for standard cabinets and that a different hopper could gain clearance. The detail is in a video that wasn't readable. For this reader it misses everything: no models, no heights, no way to measure, and nothing on refilling under a cabinet."
+    },
+    {
+      "url": "https://completehomebarista.com/coffee-grinders/best-burr-grinder-small-spaces/",
+      "summary": "Opened this run. A compact-grinder list with heights (Niche Zero 10.6 in, Ode Gen 2 9.5 in, Mignon Silenzio and Specialità 13.4 in, Encore ESP 13.8 in, Sette 270Wi 15.0 in). It warns that many grinders won't slide under cabinets with the hopper attached, says to measure first, and mentions a Baratza short hopper. It misses filling or refilling under a cabinet, sliding the grinder forward, and any grind-by-weight hopper grinder of the Libra or Life WAM type. Its Specialità and Niche heights differ from the manufacturers' 350 mm and 311 mm."
+    },
+    {
+      "url": "https://www.ofzenandcomputing.com/best-coffee-grinders-for-small-kitchens/",
+      "summary": "Opened this run. An editorial roundup of budget and hand grinders (Ollygrin, Wancle, KRUPS, SHARDOR, Porlex and others). It advises subtracting a fixed inch figure from the cabinet height for removing and filling the hopper, and warns that listed dimensions often leave out the hopper. It misses espresso hopper grinders a prosumer owner would consider, gives no source or test for the headroom figure, and doesn't consider filling by sliding the grinder forward."
+    }
+  ],
+  "titleOptions": [
+    "Will a hopper grinder fit under your cabinets? Do the pour test",
+    "Hopper grinder under wall cabinets: fit is height plus pour room",
+    "Grinder under a 16–17 inch cabinet? Check you can still fill it"
+  ],
+  "slug": "hopper-grinder-under-wall-cabinet-clearance",
+  "metaDescription": "Measure your cabinet gap, test how much room filling beans takes, and see which hopper grinders fit and still fill in place before you buy."
+}

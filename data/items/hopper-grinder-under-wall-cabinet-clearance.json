@@ -3,15 +3,16 @@
   "id": "hopper-grinder-under-wall-cabinet-clearance",
   "type": "new-post",
   "niche": "coffee",
-  "status": "researched",
+  "status": "briefed",
   "attempts": 0,
   "revisions": 0,
   "createdAt": "2026-12-19T17:11:20.139Z",
-  "updatedAt": "2026-12-19T19:10:10.720Z",
+  "updatedAt": "2026-12-19T21:07:37.123Z",
   "artifacts": {
     "idea": "data/ideas/hopper-grinder-under-wall-cabinet-clearance.json",
     "idea-judge": "data/idea-scores/hopper-grinder-under-wall-cabinet-clearance.json",
-    "research": "data/research/hopper-grinder-under-wall-cabinet-clearance.json"
+    "research": "data/research/hopper-grinder-under-wall-cabinet-clearance.json",
+    "angle": "data/briefs/hopper-grinder-under-wall-cabinet-clearance.json"
   },
   "history": [
     {
@@ -34,6 +35,13 @@
       "to": "researched",
       "by": "research",
       "reason": "The fit question can be answered from manufacturer heights. The Eureka Mignon Libra is 390 mm (about 15.4 in) with its 300 g hopper and 430 mm (16.9 in) in a bracketed 510 g configuration. The Libra 65 AP is disputed between Eureka's own figures: 390 mm on its page and brochure, 406 mm (16.0 in) in its manual. Ceado's page gives the Life WAM 390 mm. Low options from the catalog: the Mignon Specialità is 350 mm and the Niche Zero 311 mm. Both Eureka manuals say to fill the grinder by lifting the lid off the top, and the hopper is held on by a screw at the back. So under a 16.75-17 in gap the Libras leave roughly 0.8-1.6 in above the lid, and the writer can tell readers to measure their own lid-lift-and-pour room. No source states a figure for that room, so it is recorded as an unknown. Caveat for naming: none of the US product pages could be read. Whole Latte Love, Seattle Coffee Gear and Espresso Outlet returned 429, and 1st-line returned 403. Eureka's catalog shows no US sales of either Libra (the 65 AP's US check is 'unconfirmed'), and Ceado US availability was not checked. So the Libra, Libra 65 AP and Ceado Life WAM have no US (or GB) variants and can't be named with {{product:}} tokens yet. The Niche Zero (US and GB variants on its card) can be named. The Specialità card still has no variants. No card exceeds 25 claims."
+    },
+    {
+      "at": "2026-12-19T21:07:37.123Z",
+      "from": "researched",
+      "to": "briefed",
+      "by": "angle",
+      "reason": "There is a distinct contribution here. The manufacturers' heights (Libra, Life WAM, Specialità, Niche Zero) and Eureka's fill-from-the-top steps, with a hopper screwed on at the back, give us a decision rule: the grinder fits only if the cabinet gap minus its listed height leaves the room the reader needs to fill it. The reader measures that room themselves, so the missing headroom figure doesn't block the post. Searches run: the reader's question as written, plus four forum-style searches with site: operators (reddit.com/r/espresso, reddit.com, coffeegeek.com, coffeeforums.co.uk). None returned a page from the forum named. Every result was Home-Barista, which the niche guidance says not to fetch, or a retailer page. The Reddit demand thread could not be fetched. So no forum thread was reviewed in this run. Clive Coffee returned 403 and Seattle Coffee Gear returned 429; I skipped both hosts after that. Three competitor pages opened successfully (Whole Latte Love's quick tip, Complete Home Barista and Of Zen and Computing). Naming caveat: the Libra, Libra 65 AP, Life WAM and Specialità cards have no market variants, so the writer names them in plain words and can't use product tokens. The Libra 65 AP height dispute and the 2 in headroom rule are left out."
     }
   ]
 }
