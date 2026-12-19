@@ -6,7 +6,7 @@
   "id": "niche-zero",
   "name": "Niche Zero",
   "category": "grinders",
-  "updatedAt": "2026-12-17",
+  "updatedAt": "2026-12-19",
   "variants": [
     {"id": "niche-zero-gb", "markets": ["GB"], "name": "Niche Zero", "brand": "Niche"},
     {"id": "niche-zero-us", "markets": ["US"], "name": "Niche Zero", "brand": "Niche"}
@@ -23,7 +23,8 @@
     {"id": "niche-shipping", "url": "https://www.nichecoffee.co.uk/policies/shipping-policy", "type": "manufacturer", "accessedAt": "2026-11-28"},
     {"id": "coffeetime-3204", "url": "https://coffeetime.freeflarum.com/api/discussions/3204", "type": "owner-report", "accessedAt": "2026-12-14"},
     {"id": "niche-conical-vs-flat", "url": "https://www.nichecoffee.co.uk/blogs/exploring-coffee/conical-vs-flat-burr-grinders-which-are-the-best", "type": "manufacturer", "accessedAt": "2026-12-17"},
-    {"id": "coffeeblog-expensive-grinder", "url": "https://coffeeblog.co.uk/worth-buying-expensive-coffee-grinder/", "type": "owner-report", "accessedAt": "2026-12-17"}
+    {"id": "coffeeblog-expensive-grinder", "url": "https://coffeeblog.co.uk/worth-buying-expensive-coffee-grinder/", "type": "owner-report", "accessedAt": "2026-12-17"},
+    {"id": "niche-zero-page-catalog", "url": "https://www.nichecoffee.co.uk/products/niche-zero", "type": "manufacturer", "accessedAt": "2026-11-28"}
   ],
   "claims": [
     {
@@ -133,6 +134,14 @@
       "verifiedAt": "2026-12-17",
       "evidence": [{"sourceId": "coffeeblog-expensive-grinder", "locator": "Niche Zero section, heading 'What About The Flat Burrs Vs Conical Burrs Argument?'"}],
       "note": "Author is Kev ('Coffee Kev', coffeeblog.co.uk and coffeekev.com), founder of the Cworks.co.uk coffee company. The page carries affiliate links. A single reviewer's tasting impression with no stated blinding or measurement, so it is typed owner-report, the lower tier. The same page is listed as a competitor for this idea."
+    },
+    {
+      "id": "height",
+      "statement": "Niche Coffee lists the Niche Zero's height as 311 mm (about 12.2 in).",
+      "status": "supported",
+      "verifiedAt": "2026-11-28",
+      "evidence": [{"sourceId": "niche-zero-page-catalog", "locator": "Tech specs > Dimensions and weight"}],
+      "note": "From the catalog copy of the product page retrieved 2026-11-28."
     }
   ]
 }

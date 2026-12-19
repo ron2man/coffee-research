@@ -6,7 +6,7 @@
   "id": "eureka-mignon-specialita",
   "name": "Eureka Mignon Specialità",
   "category": "grinders",
-  "updatedAt": "2026-12-14",
+  "updatedAt": "2026-12-19",
   "variants": [],
   "sources": [
     {
@@ -16,7 +16,8 @@
       "accessedAt": "2026-11-21"
     },
     {"id": "mignon-handbook", "url": "https://www.eureka.co.it/public/files/catalogo/20/Mignon%20-%20User%20Manual.pdf", "type": "manufacturer", "accessedAt": "2026-11-26"},
-    {"id": "coffeetime-3710", "url": "https://coffeetime.freeflarum.com/api/discussions/3710", "type": "owner-report", "accessedAt": "2026-12-14"}
+    {"id": "coffeetime-3710", "url": "https://coffeetime.freeflarum.com/api/discussions/3710", "type": "owner-report", "accessedAt": "2026-12-14"},
+    {"id": "specialita-silent-range-page", "url": "https://www.eureka.co.it/en/products/eureka%2B1920/prosumer%2Bgrinders/silent%2Brange/20/", "type": "manufacturer", "accessedAt": "2026-11-26"}
   ],
   "claims": [
     {
@@ -89,6 +90,14 @@
       "status": "supported",
       "verifiedAt": "2026-12-14",
       "evidence": [{"sourceId": "coffeetime-3710", "locator": "Opening post (Clodius, 2026-04-04)"}]
+    },
+    {
+      "id": "height",
+      "statement": "Eureka gives the Mignon Specialità's dimensions as 120 mm wide, 140 mm deep and 350 mm high (about 13.8 in), with its standard bean hopper.",
+      "status": "supported",
+      "verifiedAt": "2026-11-26",
+      "evidence": [{"sourceId": "specialita-silent-range-page", "locator": "Technical specifications — DIMENSIONS"}],
+      "note": "From the catalog copy (retrieved 2026-11-26); the catalog notes the model-specific spec sheet agrees. The page does not say how height is measured."
     }
   ]
 }
