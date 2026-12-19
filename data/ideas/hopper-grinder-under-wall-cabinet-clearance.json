@@ -1,0 +1,36 @@
+{
+  "id": "hopper-grinder-under-wall-cabinet-clearance",
+  "question": "Which hopper espresso grinder will actually fit under my 16-17 inch wall cabinets, and will I still be able to load beans into it?",
+  "audience": "Home espresso owners in the US (cabinet gaps measured in inches, budgets in dollars) who want a hopper-fed electric grinder for a quicker morning routine but whose counters all have wall cabinets about 16-17 inches above them. One is moving up from a hand grinder (KinGrinder K6) on a Lelit Victoria.",
+  "market": "US",
+  "language": "en",
+  "pain": "Most hopper grinders they like are close to or taller than their cabinet clearance, and they can't tell from spec sheets whether the hopper can still be filled once the grinder is under the cabinet.",
+  "decision": "Pick a hopper grinder whose height plus the room to fill it fits the gap (possibly with a short hopper), switch to a low single-dose grinder, or keep their current grinder.",
+  "contentType": "compatibility-check",
+  "demand": {
+    "kind": "qualitative",
+    "signals": [
+      {
+        "url": "https://www.reddit.com/r/espresso/comments/1wk7ewn/grinder_to_fit_under_cabinet_less_than_1000/",
+        "date": "2026-09-19",
+        "note": "US market (budget stated in USD, under $1,000). clydesdale28 owns a Lelit Victoria and a KinGrinder K6 and needs a hopper grinder under 16.75 inches tall to fit under a cabinet, so mornings are faster and their wife can pull her own shots. They prefer grind-by-weight and don't want a single-dose grinder. They are weighing the Eureka Libra 65 AP and the Ceado Life WAM and haven't bought yet."
+      },
+      {
+        "url": "https://www.reddit.com/r/espresso/comments/1w8yqb3/overhead_cabinet_clearance_eureka_libra_no_budget/",
+        "date": "2026-09-12",
+        "note": "NeeNights has 17 inches between countertop and cabinet, with cabinets over every counter so the setup can't move. They ask Eureka Mignon Libra or Libra 65AP owners with under-cabinet setups how well it fits and whether loading beans into the hopper is difficult. Not yet bought. No country stated. Supporting only: npoMARkuhTER (r/espresso, 2026-07-15, https://www.reddit.com/r/espresso/comments/1uxaog4/) has a 15-inch limit, but for a machine, not a grinder, so it is a different decision. Checked elsewhere: a Coffee Time 'cupboard' search showed only unrelated threads (the 'Kitchens' thread has no coffee gear), a web search for CoffeeGeek or coffeeforums.com threads on grinder clearance found none, Home-Barista is unreachable, and demandSignals has no matching web or Reddit posts. Every counting signal is from Reddit."
+      }
+    ]
+  },
+  "competitorGap": "Whole Latte Love's 'Espresso Grinder Height and Hopper Options' quick tip (opened, updated 2023) only says some grinders are too tall for standard cabinets and that a different hopper may help, with no heights and nothing on refilling. Retailer short-hopper listings (Clive Coffee's Eureka short hopper, which claims 5.6 in less height than the tall hopper, seen as a search snippet only) give one number but no fit check against a cabinet. The enthusiast threads on this are on Home-Barista, which we couldn't open (snippets only). No page we found puts body height, hopper height and fill access for current hopper grinders side by side against common cabinet gaps.",
+  "valueAdd": "A compatibility check: measure the gap, subtract the room needed to lift the hopper lid and pour, then compare against each candidate's height with stock and short hoppers. Add the option of sliding the grinder forward to fill it. Keep-what-you-have path: the hand grinder (or a low single-dose grinder) already fits, and for 3-4 shots a day the hopper may not be worth buying a new grinder for.",
+  "commercialPath": [
+    "hopper-fed espresso grinder",
+    "short replacement hopper",
+    "low-profile single-dose grinder"
+  ],
+  "overlapsWith": [
+    "sage-barista-express-impress-under-wall-cupboards-fit",
+    "mid-range-grinder-owner-pricier-grinder-worth-it"
+  ]
+}

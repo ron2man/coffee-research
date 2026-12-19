@@ -1,7 +1,7 @@
 {
   "id": "writer-2026-12-17T16-07-53-224Z",
   "agent": "writer",
-  "status": "open",
+  "status": "applied",
   "at": "2026-12-17T16:07:53.224Z",
   "summary": "Writer: a new pre-return step makes the writer search for bare product nicknames, and three repeated gaps become hard rules: a single machine's figure used as the verdict for a whole class, negative claims (\"X lacks Y\") with no source, and branch thresholds that don't match their figures. The prompt also bans saying how long a tool takes, and the niche guide gets the nicknames that slipped through.",
   "changes": [
@@ -29,5 +29,7 @@
       "why": "One-off slip, already fixed in the revision (bambino-plus was added to productIds and its card was opened), and the critic recommends closing it. The existing rule and check (3) already cover it, so no prompt change is needed."
     }
   ],
-  "niche": "coffee"
+  "niche": "coffee",
+  "appliedAt": "2026-12-19T17:05:30.887Z",
+  "appliedBy": "scheduler (no veto in 48h)"
 }

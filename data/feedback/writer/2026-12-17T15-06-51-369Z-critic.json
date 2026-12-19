@@ -65,7 +65,7 @@
       "suggestion": "Close feedback 2026-12-16T08-06-54-964Z-check."
     }
   ],
-  "addressedBy": null,
+  "addressedBy": "writer-2026-12-17T16-07-53-224Z",
   "summary": "A strong batch. All three posts open on a clear verdict and include a real keep-what-you-have test. They report owner stories with their actual outcomes, keep market-scoped claims scoped, and set offerIds from the verdict rather than the brief's touchpoints. The reasons match the artifacts, and my spot-checks (the Kaffeemacher Move test, the Coffeeblog Impress review, the Lelit Elizabeth card) match the claims. The main fix: bare product nicknames ('the Impress', 'the Pro', 'the DF54', 'the Move and the Bianca') still slip into the body, even though the niche guide forbids them and the pre-return check is supposed to catch them.",
   "keep": [
     "Owner stories keep their real outcome, including outcomes that cut against the thesis ('in their case the copied settings made it *better*, not worse'; 'The owner never reported back').",

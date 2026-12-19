@@ -6,19 +6,20 @@
 - When editions really differ, scope the difference to the panel, light, part or model number (`{{model:<product-id>}}`), never to a country. If a temperature unit (°F or °C) or a setting range appears in only one edition, describe what the reader will see on their own display rather than naming the country.
 - Write "{{brand:<product-id>}} support", never "Breville or Sage support".
 - The same goes for repairs and warranty: write "the manufacturer's authorised service agents" or "a {{brand:<product-id>}} service agent", never "Breville's authorized servicers", even inside a paraphrase of a warranty page.
+- Other makers' names are brand mentions too: "according to Lelit" or "Profitec defines its heat-up" must be `{{brand:<product-id>}}` or "the manufacturer".
 
 ## Product names
 
 - Use tokens for every product, including ones mentioned in passing or as a comparison, such as the Barista Express Impress or the Smart Grinder Pro: `{{product:<product-id>}}`. If a product you want to mention has no card yet, describe it generically ("the manufacturer's standalone grinder") or leave it out, and note the missing card in `reason`.
 - After the first mention, write `{{short:<product-id>}}` ("Bambino Plus", "Oracle Jet", the same in every market) or "it", not the full Breville/Sage name again. Keep the full `{{product:…}}` in the title and the first sentence that names it. The description is what a searcher reads under our title, so the brand appears in it once at most: with two products, write `{{product:<first-id>}}` or `{{short:<first-id>}}` and then `{{short:<second-id>}}` ("Breville Barista Express or Barista Pro…", not "Breville Barista Express or Breville Barista Pro…"), or name the category. Write a panel label in the description the way a reader searches for it ("the clean light", "the descale alert"), not in the display's capitals.
-- Bare nicknames are product mentions too. "The Pro", "the Jet", "the Express", "the Victoria", "a Mignon", "the Philos" or "Niche" must be written `{{short:<product-id>}}` (after a first `{{product:<product-id>}}`).
+- Bare nicknames are product mentions too. "The Pro", "the Jet", "the Express", "the Impress", "the Dual Boiler", "the Victoria", "the Bianca", "the Move", "a Mignon", "the Philos", "the DF54" or "Niche" must be written `{{short:<product-id>}}` (after a first `{{product:<product-id>}}`). These slip in most often in comparisons and in the reasoning sentences after the first mention ("pick the Pro only if…", "For the Impress I won't…"); search for them before returning.
 - A card with only one market's variant (for example `delonghi-dedica`, GB only) is still named with its token. Scope the sentence to the edition ("the manufacturer's support page for one edition of {{product:delonghi-dedica}}…"), never "a popular slim entry machine".
 - Sibling models need their own card token. Never write "{{product:barista-express}} Impress". Without an Impress card, say "the manufacturer's assisted-tamp model" or leave it out, and state none of its features without a claim.
 
 ## Machine-class statements
 
 - Boiler-type generalisations need a claim like any other fact. "Only a dual boiler brews and steams at the same time" is wrong: heat-exchanger machines do too. Name the machines your claims cover instead.
-- Heat-up and recovery times come from single reviews or measurements of one machine, and manufacturers often dispute them. Give each figure for its own machine, with the other side's number when there is one, never as a rule for every dual boiler or every thermocoil machine.
+- Heat-up and recovery times come from single reviews or measurements of one machine, and manufacturers often dispute them. Give each figure for its own machine, with the other side's number when there is one, never as a rule for every dual boiler or every thermocoil machine. In the opening or a decision branch, don't write "a boiler machine means waiting about a quarter of an hour": give the range the sources give ("from about 10 minutes by one reviewer's account to 15–17 in one manual and one measured test") or name the machine. Keep steam-ready and espresso-ready figures apart.
 
 ## What the steps need
 
