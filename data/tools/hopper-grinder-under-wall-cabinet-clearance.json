@@ -1,0 +1,242 @@
+{
+  "tools": [
+    {
+      "id": "cabinet-gap-grinder-fit-picker",
+      "title": "Will a hopper grinder fit and still fill under your cabinet?",
+      "questions": [
+        {
+          "key": "gap",
+          "text": "How high is the gap from the counter to the lowest point under the cabinet?",
+          "options": [
+            [
+              "under15",
+              "Under 15 in (under 381 mm)"
+            ],
+            [
+              "15to16",
+              "15 to 16 in (381–406 mm)"
+            ],
+            [
+              "16to1675",
+              "16 to 16¾ in (406–425 mm)"
+            ],
+            [
+              "1675to17",
+              "16¾ to 17 in (425–432 mm)"
+            ],
+            [
+              "17to18",
+              "17 to 18 in (432–457 mm)"
+            ],
+            [
+              "over18",
+              "Over 18 in (over 457 mm)"
+            ]
+          ]
+        },
+        {
+          "key": "fill",
+          "text": "In your pour test, how much room above the mark did lifting the lid and pouring take?",
+          "options": [
+            [
+              "lt1",
+              "Under 1 in (under 25 mm)"
+            ],
+            [
+              "1to2",
+              "1 to 2 in (25–50 mm)"
+            ],
+            [
+              "gt2",
+              "Over 2 in (over 50 mm)"
+            ]
+          ]
+        },
+        {
+          "key": "slide",
+          "text": "Could you slide the grinder forward each time you fill it?",
+          "options": [
+            [
+              "rarely",
+              "Yes: clear counter in front, and I'd refill every few days"
+            ],
+            [
+              "daily",
+              "Yes, but I'd be refilling it most days"
+            ],
+            [
+              "no",
+              "No: no clear counter in front, or the cable is too short"
+            ]
+          ]
+        },
+        {
+          "key": "single",
+          "text": "Would you be happy weighing and loading each dose by hand (single dosing)?",
+          "options": [
+            [
+              "yes",
+              "Yes, that's fine"
+            ],
+            [
+              "no",
+              "No, I want a hopper"
+            ]
+          ]
+        }
+      ],
+      "results": {
+        "libra-in-place": {
+          "title": "A Libra or Life WAM should fill in place",
+          "text": "Eureka lists the Libra at 390 mm (15.4 in) with its 300 g hopper, and Ceado lists the Life WAM at 390 mm. Your gap leaves more room than you need to fill. Skip the Libra's larger 510 g hopper setup (430 mm). Neither maker says if the height includes the lid, so get the assembled height in writing. Do the same for the Libra 65 AP, whose height isn't settled."
+        },
+        "libra-slide": {
+          "title": "A Libra or Life WAM fits, but you'll slide it out to fill",
+          "text": "Both are listed at 390 mm (15.4 in), which leaves less room above than your pour needs. Eureka's manual has you lift the lid off and pour from the top, and the hopper is screwed on, so you'd slide the grinder forward to refill. With clear counter in front and refills every few days, we think that's fine. Get the height with the lid on in writing."
+        },
+        "specialita": {
+          "title": "Pick a lower hopper grinder: the Mignon Specialità",
+          "text": "Eureka lists the Specialità at 350 mm (13.8 in) with its standard hopper, about 1.6 in lower than a Libra. Check that your gap minus 13.8 in is at least your fill room. If it isn't, plan to slide it forward to fill. Ask the seller for the height with the lid on, and check the model name with a local seller, since names differ by country."
+        },
+        "niche": {
+          "title": "Go single dose: {{product:niche-zero}}",
+          "text": "No hopper grinder leaves you room to fill under your gap. Niche lists the Niche Zero at 311 mm (12.2 in), and single dosing means there's no hopper to refill: you weigh each dose and pour it in. That changes your routine, so make sure you can live with it before buying.",
+          "productId": "niche-zero"
+        },
+        "keep": {
+          "title": "Keep the grinder you have for now",
+          "text": "Under your gap, no hopper grinder leaves room to fill, and you'd rather not single dose. A hand grinder already fits under any cabinet. If you wanted a hopper for speed, or so someone else can pull shots, try keeping pre-weighed doses in small containers next to the grinder first. That's our judgement."
+        }
+      },
+      "rules": [
+        {
+          "when": {
+            "gap": "1675to17",
+            "fill": "lt1"
+          },
+          "result": "libra-in-place"
+        },
+        {
+          "when": {
+            "gap": "17to18",
+            "fill": "lt1"
+          },
+          "result": "libra-in-place"
+        },
+        {
+          "when": {
+            "gap": "over18",
+            "fill": "lt1"
+          },
+          "result": "libra-in-place"
+        },
+        {
+          "when": {
+            "gap": "over18",
+            "fill": "1to2"
+          },
+          "result": "libra-in-place"
+        },
+        {
+          "when": {
+            "gap": "16to1675",
+            "slide": "rarely"
+          },
+          "result": "libra-slide"
+        },
+        {
+          "when": {
+            "gap": "1675to17",
+            "slide": "rarely"
+          },
+          "result": "libra-slide"
+        },
+        {
+          "when": {
+            "gap": "17to18",
+            "slide": "rarely"
+          },
+          "result": "libra-slide"
+        },
+        {
+          "when": {
+            "gap": "over18",
+            "slide": "rarely"
+          },
+          "result": "libra-slide"
+        },
+        {
+          "when": {
+            "gap": "15to16",
+            "fill": "lt1"
+          },
+          "result": "specialita"
+        },
+        {
+          "when": {
+            "gap": "16to1675",
+            "fill": "lt1"
+          },
+          "result": "specialita"
+        },
+        {
+          "when": {
+            "gap": "16to1675",
+            "fill": "1to2"
+          },
+          "result": "specialita"
+        },
+        {
+          "when": {
+            "gap": "1675to17",
+            "fill": "1to2"
+          },
+          "result": "specialita"
+        },
+        {
+          "when": {
+            "gap": "17to18",
+            "fill": "1to2"
+          },
+          "result": "specialita"
+        },
+        {
+          "when": {
+            "gap": "1675to17",
+            "fill": "gt2"
+          },
+          "result": "specialita"
+        },
+        {
+          "when": {
+            "gap": "17to18",
+            "fill": "gt2"
+          },
+          "result": "specialita"
+        },
+        {
+          "when": {
+            "gap": "over18",
+            "fill": "gt2"
+          },
+          "result": "specialita"
+        },
+        {
+          "when": {
+            "gap": "15to16",
+            "slide": "rarely"
+          },
+          "result": "specialita"
+        },
+        {
+          "when": {
+            "single": "yes"
+          },
+          "result": "niche"
+        }
+      ],
+      "default": "keep"
+    }
+  ],
+  "skipped": []
+}
