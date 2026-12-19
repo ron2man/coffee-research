@@ -1,0 +1,28 @@
+{
+  "scores": {
+    "demandEvidence": {
+      "score": 3,
+      "reason": "1 recent in-market signal: https://www.mumsnet.com/talk/_chat/5487226-if-you-have-the-sage-barista-express-impress (2026-02-07, UK) gives 41.5 cm with the bean unit against a 39.8 cm cupboard and asks how annoying angling it out to refill would be, and the replies split between 'annoying fast' and 'not that inconvenient'. Related, not counted: https://www.reddit.com/r/espresso/comments/1ocp07i/ (2025-10-21, not 10-20 as the card says; Sage, so UK/EU) is cut off mid-sentence and only says the dimensions should fit under the cupboard."
+    },
+    "competitorGap": {
+      "score": 3,
+      "reason": "I opened Batch Coffee's 'Sage coffee machine dimensions': it gives the Impress as 41 cm high, says to add 10-15 cm for overhead clearance and 10 cm behind for the rear tank, and lists options for a tight gap. It doesn't handle a gap shorter than the machine, but that is a thin gap."
+    },
+    "valueAddWithoutExperience": {
+      "score": 3,
+      "reason": "A measure-first rule with fill routines (single-dose beans, sliding the machine out) adds a little, but it is mostly arithmetic the Batch Coffee page and the Mumsnet replies already cover."
+    },
+    "evidenceFeasibility": {
+      "score": 3,
+      "reason": "The height is confirmed at 41 cm (Batch Coffee opened; Euronics and Sage EU via search snippets), but the Breville NZ page I opened lists 31 cm, which conflicts, and the Sage EU page I opened shows no specs. Hopper-lid and tank-removal clearance aren't in any page I opened. I didn't try the manualslib.mx copy of the manual, so research would need it."
+    },
+    "commercialFit": {
+      "score": 3,
+      "reason": "There is a real choice between buying the Impress and living with the fill routine, a lower machine plus a separate grinder, a different spot, or keeping the pod machine, but it hinges on one measurement."
+    },
+    "overlap": {
+      "score": 4,
+      "reason": "The first-espresso-setup-bambino-plus-grinder-or-all-in-one post (published) touches the same buyer but not cupboard fit; first-machine-bambino-plus-grinder-or-barista-express-impress has no status in the input; the grinder clearance card (pending in this batch, advanced) is a different reader."
+    }
+  }
+}

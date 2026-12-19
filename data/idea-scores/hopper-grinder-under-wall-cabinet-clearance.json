@@ -1,0 +1,28 @@
+{
+  "scores": {
+    "demandEvidence": {
+      "score": 3,
+      "reason": "2 verified signals on 1 site, both opened through the Arctic Shift archive and both recent: https://www.reddit.com/r/espresso/comments/1wk7ewn/ (2026-09-19, US market because the budget is in USD) needs a hopper grinder under 16.75 in to fit under a cabinet, and https://www.reddit.com/r/espresso/comments/1w8yqb3/ (posted 2026-09-06, not 09-12 as the card says; market unknown) has 17 in of clearance and asks whether filling a Libra's hopper there is hard; related, not counted: the 15-inch post, which is about a machine."
+    },
+    "competitorGap": {
+      "score": 4,
+      "reason": "I opened Whole Latte Love's 'Espresso Grinder Height and Hopper Options' (updated 2023-08-25): it says only that some grinders are too tall and that a different hopper may help, with no heights and nothing on filling; Clive Coffee's compact-grinder guide returned 403 and a Home-Barista 15.5-inch clearance thread was seen by title only, so neither counts as a strong competitor."
+    },
+    "valueAddWithoutExperience": {
+      "score": 3,
+      "reason": "Without testing, a measure-and-subtract check (cabinet gap minus fill room, against published heights with stock and short hoppers, plus sliding the grinder out to fill it) beats the current pages; the actual room each hopper needs for filling rests on owner reports, not specs."
+    },
+    "evidenceFeasibility": {
+      "score": 3,
+      "reason": "The main decision rests on each grinder's height with its hopper fitted. I opened Eureka's official Mignon Libra page (390 mm, 300 g hopper, optional 510 g), but it doesn't say whether 390 mm includes the hopper; the Seattle Coffee Gear Libra page returned 429, and its 17 in figure is from the search snippet only. Research should retry that page and check the Eureka short-hopper fit for the Libra."
+    },
+    "commercialFit": {
+      "score": 4,
+      "reason": "An honest choice between a hopper grinder that fits, a short hopper, a low single-dose grinder, or keeping the K6 for 3-4 shots a day."
+    },
+    "overlap": {
+      "score": 4,
+      "reason": "The Impress under-cupboard card (pending in this batch, rejected here) is a different reader; the mid-range-grinder-pricier-upgrade-worth-it post (published) is about upgrade value, not fit."
+    }
+  }
+}

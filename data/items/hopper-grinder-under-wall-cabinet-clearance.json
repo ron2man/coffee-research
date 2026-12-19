@@ -3,13 +3,14 @@
   "id": "hopper-grinder-under-wall-cabinet-clearance",
   "type": "new-post",
   "niche": "coffee",
-  "status": "idea",
+  "status": "idea_approved",
   "attempts": 0,
   "revisions": 0,
   "createdAt": "2026-12-19T17:11:20.139Z",
-  "updatedAt": "2026-12-19T17:11:20.139Z",
+  "updatedAt": "2026-12-19T18:07:36.769Z",
   "artifacts": {
-    "idea": "data/ideas/hopper-grinder-under-wall-cabinet-clearance.json"
+    "idea": "data/ideas/hopper-grinder-under-wall-cabinet-clearance.json",
+    "idea-judge": "data/idea-scores/hopper-grinder-under-wall-cabinet-clearance.json"
   },
   "history": [
     {
@@ -18,6 +19,13 @@
       "to": "idea",
       "by": "idea",
       "reason": "generated"
+    },
+    {
+      "at": "2026-12-19T18:07:36.769Z",
+      "from": "idea",
+      "to": "idea_approved",
+      "by": "idea-judge",
+      "reason": "Cleared the bar at 21/30: two recent r/espresso posts both ask whether a hopper grinder fits and can be filled under a 16.75-17 inch cabinet, and the one competitor page I opened (Whole Latte Love's 2023 quick tip) gives no heights and says nothing about refilling. Feasibility is only partly verified: Eureka lists the Libra at 390 mm without saying whether that includes the hopper, while Seattle Coffee Gear lists 17 in, so research must settle height with stock and short hoppers; this guide covers the grinder buyer, not the Impress machine buyer."
     }
   ]
 }

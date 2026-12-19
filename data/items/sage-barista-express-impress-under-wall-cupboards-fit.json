@@ -3,13 +3,14 @@
   "id": "sage-barista-express-impress-under-wall-cupboards-fit",
   "type": "new-post",
   "niche": "coffee",
-  "status": "idea",
+  "status": "rejected",
   "attempts": 0,
   "revisions": 0,
   "createdAt": "2026-12-19T17:11:20.138Z",
-  "updatedAt": "2026-12-19T17:11:20.138Z",
+  "updatedAt": "2026-12-19T18:07:36.770Z",
   "artifacts": {
-    "idea": "data/ideas/sage-barista-express-impress-under-wall-cupboards-fit.json"
+    "idea": "data/ideas/sage-barista-express-impress-under-wall-cupboards-fit.json",
+    "idea-judge": "data/idea-scores/sage-barista-express-impress-under-wall-cupboards-fit.json"
   },
   "history": [
     {
@@ -18,6 +19,13 @@
       "to": "idea",
       "by": "idea",
       "reason": "generated"
+    },
+    {
+      "at": "2026-12-19T18:07:36.770Z",
+      "from": "idea",
+      "to": "rejected",
+      "by": "idea-judge",
+      "reason": "Below the bar at 19/30: only the Mumsnet thread clearly asks the card's question (the Reddit post is cut off), Batch Coffee's dimensions page plus the thread's own replies already give the answer (41 cm high, so allow 10-15 cm or slide the machine out), and the hopper-lid and rear-tank clearances are undocumented. To re-score, it needs one more readable in-market question, from another Reddit post or a YouTube comment, about a cupboard gap that is tight or shorter than the machine."
     }
   ]
 }
