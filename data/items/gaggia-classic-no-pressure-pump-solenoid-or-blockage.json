@@ -3,15 +3,16 @@
   "id": "gaggia-classic-no-pressure-pump-solenoid-or-blockage",
   "type": "new-post",
   "niche": "coffee",
-  "status": "researched",
+  "status": "briefed",
   "attempts": 0,
   "revisions": 0,
   "createdAt": "2026-12-19T07:08:30.210Z",
-  "updatedAt": "2026-12-19T10:09:36.566Z",
+  "updatedAt": "2026-12-19T11:07:32.984Z",
   "artifacts": {
     "idea": "data/ideas/gaggia-classic-no-pressure-pump-solenoid-or-blockage.json",
     "idea-judge": "data/idea-scores/gaggia-classic-no-pressure-pump-solenoid-or-blockage.json",
-    "research": "data/research/gaggia-classic-no-pressure-pump-solenoid-or-blockage.json"
+    "research": "data/research/gaggia-classic-no-pressure-pump-solenoid-or-blockage.json",
+    "angle": "data/briefs/gaggia-classic-no-pressure-pump-solenoid-or-blockage.json"
   },
   "history": [
     {
@@ -34,6 +35,13 @@
       "to": "researched",
       "by": "research",
       "reason": "The diagnosis order can be answered from supported claims. Gaggia's own E24 manuals (US and EU) give the air-bubble priming procedure through the steam wand, the 'No brewing' checks (water in tank, basket not clogged, screen clean), the tank-tube check, screen cleaning and blind-filter backflushing. Two retailer sources (Seattle Coffee Gear, Whole Latte Love) back the steps after that: the wand-versus-group split test, solenoid clogs being more common than outright failure, and force-priming a rattling pump. Correction to the idea: the factory OPV is not 9 bar. Gaggia UK lists the E24 at '11-15 Bar OPV', and one blog puts the 2019 Classic Pro at about 12 bar, so 9 bar on a gauge is not a fault in itself. Still open (recorded as unknown claims): no readable manufacturer or test source gives a blind-basket reading that separates a worn pump from an OPV fault, and the US E24 OPV setting is unconfirmed. The writer can still say a reading far below the OPV setting, with the screen and solenoid already cleared, points to the pump or the OPV, but can't give a threshold. Naming: this run confirmed the GB name 'Gaggia Classic E24' on Gaggia Direct. gaggia-na.com returned HTTP 429, so the US name 'Gaggia Classic Pro E24' rests on the catalog's 2026-12-18 record, not on a fetch from this run. Treat the US name as unconfirmed until that page is re-read. Scope: the catalog only holds E24 manuals, so claims taken from the manuals are scoped to the E24. Older Classic and 2019 Classic Pro owners get them as the closest manufacturer guidance, labelled as such. This rewrite also fixes the last failure: every unknown claim now carries an evidence array."
+    },
+    {
+      "at": "2026-12-19T11:07:32.984Z",
+      "from": "researched",
+      "to": "briefed",
+      "by": "angle",
+      "reason": "A distinct contribution exists. The research card supports an order of checks for a Classic that runs but won't pour: Gaggia's own tank, tube and wand-priming steps, the retailer's wand-versus-group split, screen cleaning, backflushing and solenoid cleaning. It also corrects the forum belief that the factory OPV is 9 bar (Gaggia Direct GB lists 11-15 bar). The competitors I opened all stop at 'get professional help' or end unresolved, and none puts a gauge reading in context. I ran three searches: the reader's question, site:reddit.com/r/espresso and site:coffeegeek.com. Neither site: search returned a page from its target forum. The results came from other forums, mainly Singletrack and Coffee Time. I skipped Home-Barista per niche guidance, and the Whole Latte Love wiki is login-gated. I fetched four pages this run: Seattle Coffee Gear, the Singletrack thread (all 7 posts), the Coffee Time thread 2762 (posts 1 and 4 only) and Roasty Coffee. Roasty is left out of competitorsReviewed because of the three-item cap. It gives no gauge, OPV, cost or stop-rule content, and it treats an audible pump as a working pump. Limits: there is no gauge threshold separating a worn pump from an OPV fault, the US OPV setting is unconfirmed, and part and labour prices are unknown. So the post gives no numbers for those and its ending is a repairer or Gaggia support, not a named part. No knowledge cards exist for pumps, gauges or solenoid kits, so the only touchpoint is dont-buy (keep the machine). None of the existing guides covers the Gaggia, so no {{guide:}} links are planned."
     }
   ]
 }

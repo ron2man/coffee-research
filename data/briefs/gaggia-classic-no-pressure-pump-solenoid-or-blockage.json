@@ -1,0 +1,74 @@
+{
+  "thesis": "Don't buy a pump for your Gaggia Classic that runs but won't pour until a wand-versus-group test and a full blockage clear-out have ruled out the free fixes.",
+  "reader": "A fairly handy owner of a Gaggia Classic or Classic Pro (often used or many years old, sometimes the current E24). The pump runs, but the group gives a trickle or nothing, or a blind-basket gauge stays low. They have usually already backflushed, descaled or cleaned the solenoid.",
+  "readerDecision": "Which cause to rule out next (lost prime or air lock, a blockage in the screen, solenoid or group block, or the pump/OPV side), and when to stop fixing it themselves and pay a repairer, while keeping the machine.",
+  "whatCompetitorsMiss": [
+    "None of the pages opened puts a gauge reading in context. Seattle Coffee Gear never mentions a gauge or OPV. The Singletrack owner reads a gauge against a 9 bar OPV setting, but no reply notes that Gaggia Direct GB lists the stock E24 OPV at 11-15 bar.",
+    "Seattle Coffee Gear says priming is needed after the tank runs dry, but nobody links lost prime to running the steam wand on an empty tank, which is how one of the idea's signals began.",
+    "Seattle Coffee Gear ends with 'get professional help', and both forum threads end unresolved. Nobody gives a DIY owner a clear point where the cheap causes are ruled out and the pump/OPV side becomes the likely fault.",
+    "The forum threads mention the screen and the aluminium block behind it only as scattered replies. No page orders the Classic's screen, block, backflush and solenoid checks into one sequence that runs before any parts are bought."
+  ],
+  "ourContribution": "tool",
+  "contributionDetail": "A troubleshooter (gaggia-classic-no-flow-troubleshooter) that walks the owner through the causes in cost order. Step 1, free checks: water in the tank, and the silicone tubes inside the tank, not twisted or blocked (gaggia-classic-e24/tank-tubes-check, no-brewing-checks). Step 2, prime through the wand: open the steam knob, press brew, run about a cup through the wand, close the knob, then brew again (loading-circuit-air-bubble). Editorial judgement: an owner who ran the wand with an empty tank should start here, because Gaggia says an air bubble can stop the self-primer. Step 3, split test: does the wand flow? If the wand gives nothing after priming, the fault is upstream: an air lock or the pump (steam-vs-group-split). A loud rattle with no water at the wand or group may need only a force prime (rattle-force-prime). If the wand flows but the group doesn't, the pump and supply work and the fault is downstream. Step 4, run the group with the portafilter off. Normal flow means the basket or grind is the problem: a basket clogged by coffee ground too fine or tamped too hard (no-brewing-checks). Little or no flow means a blockage or valve issue inside: brush and wash the screen, descale with Gaggia's descaler and never vinegar (screen-and-descale), backflush with a blind filter (water going to the drip tray through the drain pipe is normal, backflush-drain-pipe), then clean the solenoid before replacing it, because a clog is far more common than a failure (solenoid-clog-common). One owner thread also suggests clearing the screen and the aluminium block behind it (owner-singletrack-4bar), framed as owner advice. Step 5, only for owners with a blind-basket gauge, after steps 1-4: a stock GB E24 is listed with an 11-15 bar OPV (gb-opv-11-15-bar), and one blog puts the 2019 Classic Pro at around 12 bar (coffeeblog-2019-opv). So a reading at or a little under 9 bar on a stock machine is not a fault in itself. Editorial judgement: a reading far below the OPV setting, once the wand flows and the screen, block and solenoid are clear, points to the pump or OPV side. No published threshold tells the two apart, and the post says so. The Singletrack 4 bar case is the example where both stay possible. Outcome: stop and pay a repairer, or contact Gaggia support for the service agent in your market, when (a) the wand stays dry after priming and a force prime, or (b) the group stays weak after every step-4 clean. The keep-what-you-have path: in every branch the machine is worth fixing, and a pump or OPV job is a repair, not a reason to replace it.",
+  "mustInclude": [
+    "The test the reader runs on the machine they own: the wand-versus-group split, then the group with the portafilter off. It is the post's main decision point and should come early.",
+    "Scope note: the priming, screen, backflush and descale steps come from Gaggia's E24 manuals (US and EU). Owners of an older Classic or a 2019-2023 Classic Pro should treat them as the closest manufacturer guidance, because layouts and OPV settings may differ.",
+    "Gauge context by variant: Gaggia Direct GB lists the stock E24 OPV at 11-15 bar, one blog says around 12 bar for the 2019 Classic Pro, and the US E24 setting is unconfirmed. So a 9 bar reading is not a fault in itself, and no published reading separates a worn pump from an OPV fault.",
+    "The Singletrack owner case (gauge never above 4 bar after the solenoid was stripped and descaled, thread unresolved) as one owner's report. Use it to show why a low reading alone doesn't prove the pump is worn.",
+    "Safety line before any step that opens the case: unplug the machine and let it cool. Internal steps beyond the solenoid and group block go to a repairer.",
+    "Ending: if the stop rule triggers, keep the machine and pay for a pump/OPV repair. Tell the reader to contact Gaggia support to find the service agent in their market. Name no specific part or product."
+  ],
+  "leaveOut": [
+    "Any gauge figure presented as the line between a worn pump and an OPV fault (none is published)",
+    "A factory OPV figure for the US Classic Pro E24 (unconfirmed)",
+    "Part prices and repair labour costs (not researched)",
+    "The two iFixit questions as cited sources (not re-read)",
+    "Coil multimeter testing and resistance values (one unverified forum reply)",
+    "Boiler strip-down, check valve and gicleur work",
+    "Spec tables, the Classic's history, PID and pressure-mod advice",
+    "Any claim that we tested or measured a machine"
+  ],
+  "assets": [
+    "gaggia-classic-no-flow-troubleshooter"
+  ],
+  "offerTouchpoints": [
+    {
+      "productId": "gaggia-classic-e24",
+      "role": "dont-buy"
+    }
+  ],
+  "claimIds": [
+    "gaggia-classic-e24/loading-circuit-air-bubble",
+    "gaggia-classic-e24/no-brewing-checks",
+    "gaggia-classic-e24/tank-tubes-check",
+    "gaggia-classic-e24/screen-and-descale",
+    "gaggia-classic-e24/backflush-drain-pipe",
+    "gaggia-classic-e24/gb-opv-11-15-bar",
+    "gaggia-classic-e24/coffeeblog-2019-opv",
+    "gaggia-classic-e24/steam-vs-group-split",
+    "gaggia-classic-e24/solenoid-clog-common",
+    "gaggia-classic-e24/rattle-force-prime",
+    "gaggia-classic-e24/owner-singletrack-4bar"
+  ],
+  "competitorsReviewed": [
+    {
+      "url": "https://www.seattlecoffeegear.com/blogs/learning-center/espresso-machine-no-water-flow",
+      "summary": "Opened this run. A generic retailer guide to no flow: check the supply, split test at the wand and the group with the portafilter off, prime, soak and clean the screen, clean the three-way solenoid (names the Classic Pro, says clogs beat failures), then lists internal parts as service jobs and ends with 'get professional help'. It misses gauge readings, the OPV, the steam-dry prime-loss case, the Classic's group block and any point where a DIY owner should stop."
+    },
+    {
+      "url": "https://singletrackworld.com/forum/off-topic/gaggia-classic-experts-assemble",
+      "summary": "Opened this run (all 7 posts read). A UK owner of a roughly 20-year-old Classic: flow slowed then stopped, the blind-basket gauge stays under 4 bar with the OPV set to 9, and backflushing, descaling and stripping the solenoid didn't help. The disconnected pump sputters into a cup. Replies suggest clearing the solenoid with fuse wire, the brew-head screen and the aluminium block. One reply mentions blind-basket water going to the drip tray. No resolution. It misses the stock OPV range, an ordered sequence of checks and any decision on when to pay for a repair."
+    },
+    {
+      "url": "https://coffeetime.freeflarum.com/api/discussions/2762",
+      "summary": "Opened this run (loaded partly: posts 1 and 4 read, posts 2-3 returned only IDs). The owner of a 2003 Classic gets strong water from the wand, none at the group, and water returning to the tank through the OPV. They have descaled and stripped the boiler, OPV and solenoid. The admin replies that the solenoid coil can fail even when the plunger moves, and suggests a multimeter check. No resolution. It misses the screen and group-block checks and gives no order of checks or stop rule."
+    }
+  ],
+  "titleOptions": [
+    "Gaggia Classic runs but won't pour? Check this before buying a pump",
+    "Classic or Classic Pro gives no water at the group? Find the cause",
+    "Low pressure on your Gaggia Classic? Don't buy a pump yet"
+  ],
+  "slug": "gaggia-classic-no-pressure-pump-solenoid-or-blockage",
+  "metaDescription": "Pump running but little or no water from your Gaggia Classic group? A step-by-step check to find a lost prime, blockage or worn pump before buying parts."
+}
