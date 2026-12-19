@@ -1,0 +1,234 @@
+{
+  "tools": [
+    {
+      "id": "gaggia-classic-no-flow-troubleshooter",
+      "title": "Gaggia Classic pump runs but no water? Find the cause",
+      "questions": [
+        {
+          "key": "tank",
+          "text": "Is there water in the tank, with its tubes inside and not twisted or blocked?",
+          "options": [
+            [
+              "yes",
+              "Yes, both checked"
+            ],
+            [
+              "no",
+              "No, or I haven't checked"
+            ]
+          ]
+        },
+        {
+          "key": "primed",
+          "text": "Since the fault started, have you primed it by running about a cup through the steam wand?",
+          "options": [
+            [
+              "notyet",
+              "Not yet"
+            ],
+            [
+              "done",
+              "Yes, I've primed it"
+            ]
+          ]
+        },
+        {
+          "key": "wand",
+          "text": "With the steam knob open and brew pressed, does water come from the wand?",
+          "options": [
+            [
+              "flows",
+              "Yes, water flows from the wand"
+            ],
+            [
+              "dry",
+              "No, the wand stays dry"
+            ],
+            [
+              "dryforced",
+              "No, even after a force prime"
+            ]
+          ]
+        },
+        {
+          "key": "group",
+          "text": "With the portafilter off, how does water come from the group?",
+          "options": [
+            [
+              "normal",
+              "A normal, steady flow"
+            ],
+            [
+              "weak",
+              "A trickle or nothing"
+            ]
+          ]
+        },
+        {
+          "key": "cleaned",
+          "text": "Which cleaning have you done since the flow dropped?",
+          "options": [
+            [
+              "none",
+              "None yet"
+            ],
+            [
+              "screen",
+              "Brushed the screen and descaled"
+            ],
+            [
+              "backflush",
+              "That, plus a backflush with a blind filter"
+            ],
+            [
+              "solenoid",
+              "All that, plus cleaning the solenoid"
+            ],
+            [
+              "block",
+              "All that, plus clearing the block behind the screen"
+            ]
+          ]
+        },
+        {
+          "key": "gauge",
+          "text": "If you have a blind-basket pressure gauge, what does it read?",
+          "options": [
+            [
+              "none",
+              "I don't have a gauge"
+            ],
+            [
+              "ok",
+              "Around 9 bar or more"
+            ],
+            [
+              "low",
+              "Well below 9 bar"
+            ]
+          ]
+        }
+      ],
+      "results": {
+        "fill-tank": {
+          "title": "Fill the tank and check its tubes",
+          "text": "Gaggia's first checks for no brewing are free: water in the tank, and the silicone tubes inside it, not twisted or blocked. Fix those, then brew again. If the flow comes back, nothing else is wrong."
+        },
+        "prime-wand": {
+          "title": "Prime it through the steam wand",
+          "text": "Gaggia says an air bubble can stop the pump's self-primer, which can happen after the tank or wand ran dry. Put a cup under the wand, open the steam knob, press brew and run about a cup through. Close the knob and brew again."
+        },
+        "force-prime": {
+          "title": "Try a force prime before suspecting the pump",
+          "text": "A dry wand after priming means the fault is upstream: an air lock or the pump. A pump that rattles loudly with no water at the wand or group may need only a force prime, typical for a new pump or one left unused. Try it, then run this check again."
+        },
+        "repair-upstream": {
+          "title": "Keep it, and pay a repairer to look at the pump",
+          "text": "If the wand stays dry after priming and a force prime, the cheap causes are ruled out and the pump side is the likely fault. That's a job inside the case. Contact Gaggia support for the service agent in your area. It's a repair, not a reason to replace the machine."
+        },
+        "basket-grind": {
+          "title": "Your pump and valves work: look at the basket and grind",
+          "text": "Normal flow with the portafilter off means the machine is fine. Gaggia blames a basket clogged by coffee ground too fine or tamped too hard. Grind coarser, tamp lighter and rinse the basket. Keep your machine; nothing needs replacing."
+        },
+        "clean-screen": {
+          "title": "Brush the screen and descale",
+          "text": "A weak group with the portafilter off means a blockage or valve issue inside. Start at the screen: brush off old grounds and wash it with hot water. Then descale with Gaggia's descaler, never vinegar. Run this check again afterwards."
+        },
+        "backflush": {
+          "title": "Backflush with a blind filter",
+          "text": "Use a blind filter and a cleaning tablet: run the pump for 5 seconds, stop, and repeat at least 10 times. Water going into the drip tray through the drain pipe is normal, not a fault. If the group is still weak, run this check again."
+        },
+        "solenoid": {
+          "title": "Clean the solenoid valve before replacing it",
+          "text": "Unplug the machine and let it cool before opening the case. The Classic's three-way solenoid clogs far more often than it fails outright, so strip and clean it before buying a new one. If the group is still weak afterwards, run this check again."
+        },
+        "block": {
+          "title": "Clear the block behind the screen",
+          "text": "Owners in one forum thread suggest removing the screen and scraping old coffee out of the aluminium block behind it. That's owner advice, not Gaggia's. Unplug it and let it cool first. If flow is still weak, pick the last cleaning option and run this check again."
+        },
+        "nine-ok": {
+          "title": "About 9 bar isn't a fault: pay for a repair",
+          "text": "Gaggia lists some versions of the E24 with an 11-15 bar OPV, so a reading of about 9 bar is not a fault in itself. With the group still weak after every clean, what's left is inside the case. Keep the machine and ask Gaggia support for a service agent."
+        },
+        "low-gauge": {
+          "title": "Low gauge after every clean: pump or OPV side",
+          "text": "Once the wand flows and the screen, block and solenoid are clear, a reading well below the OPV setting points to the pump or OPV side. No published reading tells the two apart, and one owner stuck at 4 bar never found out which. Keep the machine and ask Gaggia support for a service agent."
+        },
+        "repair": {
+          "title": "Keep it, and pay for a pump or OPV repair",
+          "text": "You've ruled out the tank, prime, screen, backflush, solenoid and block, and the group is still weak. That leaves the pump or OPV side, a job for a repairer. Contact Gaggia support for the service agent in your area. The machine is worth fixing; a pump job isn't a reason to replace it."
+        }
+      },
+      "rules": [
+        {
+          "when": {
+            "tank": "no"
+          },
+          "result": "fill-tank"
+        },
+        {
+          "when": {
+            "primed": "notyet"
+          },
+          "result": "prime-wand"
+        },
+        {
+          "when": {
+            "wand": "dry"
+          },
+          "result": "force-prime"
+        },
+        {
+          "when": {
+            "wand": "dryforced"
+          },
+          "result": "repair-upstream"
+        },
+        {
+          "when": {
+            "group": "normal"
+          },
+          "result": "basket-grind"
+        },
+        {
+          "when": {
+            "cleaned": "none"
+          },
+          "result": "clean-screen"
+        },
+        {
+          "when": {
+            "cleaned": "screen"
+          },
+          "result": "backflush"
+        },
+        {
+          "when": {
+            "cleaned": "backflush"
+          },
+          "result": "solenoid"
+        },
+        {
+          "when": {
+            "cleaned": "solenoid"
+          },
+          "result": "block"
+        },
+        {
+          "when": {
+            "gauge": "ok"
+          },
+          "result": "nine-ok"
+        },
+        {
+          "when": {
+            "gauge": "low"
+          },
+          "result": "low-gauge"
+        }
+      ],
+      "default": "repair"
+    }
+  ],
+  "skipped": []
+}
