@@ -3,14 +3,15 @@
   "id": "gaggia-classic-no-pressure-pump-solenoid-or-blockage",
   "type": "new-post",
   "niche": "coffee",
-  "status": "idea_approved",
-  "attempts": 1,
+  "status": "researched",
+  "attempts": 0,
   "revisions": 0,
   "createdAt": "2026-12-19T07:08:30.210Z",
-  "updatedAt": "2026-12-19T09:10:01.813Z",
+  "updatedAt": "2026-12-19T10:09:36.566Z",
   "artifacts": {
     "idea": "data/ideas/gaggia-classic-no-pressure-pump-solenoid-or-blockage.json",
-    "idea-judge": "data/idea-scores/gaggia-classic-no-pressure-pump-solenoid-or-blockage.json"
+    "idea-judge": "data/idea-scores/gaggia-classic-no-pressure-pump-solenoid-or-blockage.json",
+    "research": "data/research/gaggia-classic-no-pressure-pump-solenoid-or-blockage.json"
   },
   "history": [
     {
@@ -26,7 +27,13 @@
       "to": "idea_approved",
       "by": "idea-judge",
       "reason": "Advance: three recent verified signals from two sites (Singletrack UK 2026-03-06, iFixit 2025-06-25 and 2025-08-03), and the top result I opened (Seattle Coffee Gear no-water-flow blog) is generic with no gauge, OPV or repair-or-pay step. Feasibility is only partly verified because the Whole Latte Love Classic Pro support articles are behind a login, so research must source the 9 bar OPV and worn-pump gauge logic; the card is outside the focus products but cleared the bar on its own."
+    },
+    {
+      "at": "2026-12-19T10:09:36.566Z",
+      "from": "idea_approved",
+      "to": "researched",
+      "by": "research",
+      "reason": "The diagnosis order can be answered from supported claims. Gaggia's own E24 manuals (US and EU) give the air-bubble priming procedure through the steam wand, the 'No brewing' checks (water in tank, basket not clogged, screen clean), the tank-tube check, screen cleaning and blind-filter backflushing. Two retailer sources (Seattle Coffee Gear, Whole Latte Love) back the steps after that: the wand-versus-group split test, solenoid clogs being more common than outright failure, and force-priming a rattling pump. Correction to the idea: the factory OPV is not 9 bar. Gaggia UK lists the E24 at '11-15 Bar OPV', and one blog puts the 2019 Classic Pro at about 12 bar, so 9 bar on a gauge is not a fault in itself. Still open (recorded as unknown claims): no readable manufacturer or test source gives a blind-basket reading that separates a worn pump from an OPV fault, and the US E24 OPV setting is unconfirmed. The writer can still say a reading far below the OPV setting, with the screen and solenoid already cleared, points to the pump or the OPV, but can't give a threshold. Naming: this run confirmed the GB name 'Gaggia Classic E24' on Gaggia Direct. gaggia-na.com returned HTTP 429, so the US name 'Gaggia Classic Pro E24' rests on the catalog's 2026-12-18 record, not on a fetch from this run. Treat the US name as unconfirmed until that page is re-read. Scope: the catalog only holds E24 manuals, so claims taken from the manuals are scoped to the E24. Older Classic and 2019 Classic Pro owners get them as the closest manufacturer guidance, labelled as such. This rewrite also fixes the last failure: every unknown claim now carries an evidence array."
     }
-  ],
-  "lastError": "gaggia-classic-no-pressure-pump-solenoid-or-blockage: invalid card knowledge/machines/gaggia-classic-e24.md: Claim gauge-threshold-unknown has an invalid status or evidence list"
+  ]
 }
