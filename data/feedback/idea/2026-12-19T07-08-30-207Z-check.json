@@ -1,0 +1,18 @@
+{
+  "id": "2026-12-19T07-08-30-207Z-check",
+  "agent": "idea",
+  "source": "check",
+  "at": "2026-12-19T07:08:30.207Z",
+  "itemIds": [
+    "gaggia-classic-no-pressure-pump-solenoid-or-blockage"
+  ],
+  "findings": [
+    {
+      "severity": "minor",
+      "problem": "gaggia-classic-no-pressure-pump-solenoid-or-blockage: signal from 2022-06-11 is older than 24 months (https://coffeetime.freeflarum.com/api/discussions/837)",
+      "evidence": "deterministic check",
+      "suggestion": "Address in the prompt if it recurs."
+    }
+  ],
+  "addressedBy": null
+}

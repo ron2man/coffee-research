@@ -269,7 +269,12 @@ test('security headers and manifest: HSTS, a report-only CSP that allows what th
 
 test('each guide has its own share image per market, with the title for that market', () => {
   const { read, has } = build('production');
-  const guide = readdirSync(join(repoRoot, 'content/published')).find((f) => f.endsWith('.md')).slice(0, -3);
+  // A guide whose title differs between markets (a product sold under another name), so the two
+  // share images must differ. Not simply the first guide: its products may share one name everywhere.
+  const h1 = (locale, slug) => read(`${locale}/guides/${slug}/index.html`).match(/<h1>([^<]+)<\/h1>/)[1];
+  const guide = readdirSync(join(repoRoot, 'content/published')).filter((f) => f.endsWith('.md')).map((f) => f.slice(0, -3))
+    .find((slug) => has(`en-gb/guides/${slug}/index.html`) && has(`en-us/guides/${slug}/index.html`) && h1('en-gb', slug) !== h1('en-us', slug));
+  assert.ok(guide, 'at least one published guide has a different title per market');
   const og = (locale) => read(`${locale}/guides/${guide}/index.html`).match(/<meta property="og:image" content="https:\/\/yourcoffeesetup\.com([^"]+)">/)[1];
   assert.equal(og('en-gb'), `/og/en-gb/${guide}.png`);
   assert.equal(og('en-us'), `/og/en-us/${guide}.png`);

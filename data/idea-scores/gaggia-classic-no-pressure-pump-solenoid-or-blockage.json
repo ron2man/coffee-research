@@ -1,0 +1,28 @@
+{
+  "scores": {
+    "demandEvidence": {
+      "score": 4,
+      "reason": "I verified 3 signals on 2 sites, all from the last 18 months: https://singletrackworld.com/forum/off-topic/gaggia-classic-experts-assemble (2026-03-06, UK; an old Classic reads under 4 bar on a blind basket with the OPV at 9 after the solenoid was stripped, and no fix is confirmed), iFixit 910125 (2025-08-03, market unknown; a Classic Pro gives no group water after the wand ran dry, and syringe priming failed) and iFixit 904982 (2025-06-25, market unknown; near-zero group flow after cleaning the solenoid and screen, asking if the solenoid is faulty). The card describes all three accurately; the Coffee Time thread from 2022-06-11 is too old and not counted."
+    },
+    "competitorGap": {
+      "score": 4,
+      "reason": "The top result, Seattle Coffee Gear's 'Why Is There No Water Flow from My Group Head' (opened), gives a generic order that is not specific to the Classic and has no gauge reading, nothing on the OPV or pump wear, and no repair-or-replace rule. Both iFixit questions are unanswered, and the old Whole Latte Love Gaggia Classic troubleshooting wiki now redirects to a generic support page."
+    },
+    "valueAddWithoutExperience": {
+      "score": 4,
+      "reason": "A two-test diagnosis order (wand flow versus group flow, then a blind-basket gauge reading against the 9 bar OPV) with cheapest-first fixes and a stop-and-pay-a-repairer rule can beat the generic guides without hands-on testing."
+    },
+    "evidenceFeasibility": {
+      "score": 3,
+      "reason": "The decision rests on telling a lost prime, a blocked solenoid or group, the OPV and a worn pump apart. I opened the Whole Latte Love 'Gaggia Classic Pro: Solenoid Valve Troubleshooting' article (it confirms the flow test of about 6 oz in 20 seconds, and that steam working without brew flow points to the solenoid) and its 'Pump Replacement' article (it lists a 9 bar OPV and covers force priming), but the full steps of both are behind a login, and the wiki solenoid PDF redirects. Research should next open a readable Gaggia Classic Pro manual (try manualslib.mx) or a pump flow or pressure spec page."
+    },
+    "commercialFit": {
+      "score": 4,
+      "reason": "Readers face an honest choice: a cheap cleaning or priming fix, solenoid parts, a new vibration pump, paying a repairer, or replacing an old machine. Keeping the machine is the default path."
+    },
+    "overlap": {
+      "score": 4,
+      "reason": "The related post bambino-little-or-no-water-through-coffee (published) covers a different machine and its own no-flow causes, and no other item or post covers Gaggia Classic flow or pressure faults."
+    }
+  }
+}

@@ -75,7 +75,7 @@ The target is one guide a day: about 6 agent runs per guide (research, angle, to
 
 - Install the job every 20 minutes while you're working toward that pace: `npm run schedule -- install --interval-minutes 20`. A tick with nothing due uses nothing.
 - **Daily budget:** a tick doesn't start an agent once 12 agent runs happened in the last 24 hours (each is about 8% of a usage window). Change it with `TICK_MAX_RUNS_PER_DAY` in `~/.config/yourcoffeesetup/env`.
-- The critic and tuner run only when the pipeline has nothing else to do, and only while fewer than 8 agent runs happened in the last 24 hours: they leave the last 4 runs of the budget for items, so an item approved after a quiet stretch doesn't wait for their runs to age out. Change the reserve with `TICK_LOOP_RESERVE`. The idea agent runs when fewer than 4 ideas are waiting, at most every 6 hours (seeds bring it forward). Demand data is collected once a day: later idea runs that day reuse it, so they spend no search API budget, unless the focus products or the open seeds changed since.
+- The critic and tuner run only when the pipeline has nothing else to do, and only while fewer than 8 agent runs happened in the last 24 hours: they leave the last 4 runs of the budget for items, so an item approved after a quiet stretch doesn't wait for their runs to age out. Change the reserve with `TICK_LOOP_RESERVE`. The idea agent runs when fewer than 4 ideas are waiting and nothing else in the pipeline is waiting, at most every 3 hours, and every hour during a sprint (seeds bring it forward; `schedule` in `engine/agents/idea/agent.json`). Demand data is collected once a day: later idea runs that day reuse it, so they spend no search API budget, unless the focus products or the open seeds changed since.
 
 ## The weekly sprint (before the usage reset)
 
@@ -92,6 +92,7 @@ touch .backoffice/sprint.stop                            # stop after the tick i
 - Its ticks may make up to 40 agent runs in 24 hours (`TICK_SPRINT_MAX_RUNS`), whatever the env file says. The hourly ticks keep their own cap, so on Friday the agents mostly rest until the sprint's runs are 24 hours old. Publishing and reports carry on.
 - The 5-hour usage window still applies, and it is shared with anything else you run on the account. When it runs out, the sprint retries every 15 minutes. A run stopped by the limit costs an item no attempt (`engine/runner/claude.mjs` reports it as runner-unavailable). On 2026-12-10 the window ran out at 22:37, after a day of interactive work, so a sprint that starts earlier gets a second window, but it also takes the account's usage on Thursday evening.
 - A sprint missed while the machine is off is skipped, so it never starts after the reset. It stops after 3 failed ticks in a row, and waits 5 minutes when there is nothing to do.
+- The idea agent may run every hour during a sprint (`sprintMinIntervalHours`), so the sprint's spare runs make ideas that the same night can turn into guides.
 - It needs work waiting: approved ideas or fresh seeds. The operator's Thursday run makes sure there is some (docs/operator.md).
 - Log: `.backoffice/sprint.log`, one line per tick.
 - The reset time comes from the account (the limit message says when it resets). If it moves, for example with the clocks in spring, reinstall with new times.
@@ -151,13 +152,14 @@ The catalog is a separate private repository (`niche.json` `catalog`, ron2man/co
 
 The scheduler's clone needs read access to the catalog repository with the same SSH key it uses to push this one (`git ls-remote git@github.com:ron2man/coffee-catalog.git` must work without a prompt).
 
-## Demand data (autocomplete, People also ask, community search, YouTube)
+## Demand data (autocomplete, People also ask, community search, YouTube, Reddit)
 
 Before the idea agent runs, the scheduler collects demand data without AI and saves it in `data/demand/` (`niche.json` `demand`):
 
 - **Search autocomplete** per market for the focus products, with suffixes (`querySuffixes`: "problems", "vs" …) and question openings (`queryPrefixes`: "why is my", "how to" …, which make autocomplete complete the problem people type), plus your English seeds. Free, no key.
 - **People also ask** (`demand.peopleAlsoAsk`, Serper or SerpApi, the first in `providers` with a key and budget): the questions Google shows for a focus query, with their short answer snippet, and Google's related searches.
-- **Community threads through web search** (`demand.webSearch.sites`: r/espresso, r/Coffee, Home-Barista, CoffeeGeek, Coffee Forums UK). We keep each search result's title, URL, date and snippet and never open the site itself. Queries rotate daily across product × site pairs, at most `maxQueries` per run. Providers are tried in `webSearch.providers` order (Tavily, then Serper, then Brave): the first one with a key and budget left answers, and one that refuses (no credit, bad key, rate limit) hands the query to the next.
+- **Community threads through web search** (`demand.webSearch.sites`: Home-Barista, CoffeeGeek, Coffee Forums UK; the subreddits left on 2026-12-18 because search providers stopped returning Reddit threads on 2026-12-12). We keep each search result's title, URL, date and snippet and never open the site itself. Queries rotate daily across product × site pairs, at most `maxQueries` per run. Providers are tried in `webSearch.providers` order (Tavily, then Serper, then Brave): the first one with a key and budget left answers, and one that refuses (no credit, bad key, rate limit) hands the query to the next.
+- **Reddit** (`demand.reddit`): the newest posts in each subreddit (`latest`) and a title search per focus product (`perProduct`), from the last `maxAgeDays`, through Arctic Shift (arctic-shift.photon-reddit.com), a free public archive of Reddit fed by Reddit's API. No key, no budget; one request every 2 seconds. Each post keeps its title, permalink, date, author, comment count and the first 300 characters of its text. Title searches time out more often than the newest-posts lists; three failures in a row stop it for that collection (`sources.reddit`). The idea agent reads a whole post at `/api/posts/ids?ids=<id>`. The archive's terms for commercial use are an open question (`docs/learnings.md`, 2026-12-18).
 - **YouTube**: videos for the focus products and the question-like comments under them (YouTube Data API, free quota of 10,000 units a day; one search with its comment pages costs about 103 units, a run of 6 about 620).
 
 Budgets (`demand.searchBudgets`, requests per month per provider, counted from earlier `data/demand/` files, shared by every use):

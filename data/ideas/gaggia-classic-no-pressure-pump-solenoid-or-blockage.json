@@ -1,0 +1,47 @@
+{
+  "id": "gaggia-classic-no-pressure-pump-solenoid-or-blockage",
+  "seedId": "2026-12-19-my-gaggia-classic-won-t-build-pressure-or-no-water-comes-thr",
+  "question": "My Gaggia Classic (or Classic Pro) pump runs but barely any water comes through the group, or it won't build pressure. Is it the pump, the solenoid or a blockage, and what should I check before I buy parts?",
+  "audience": "Owners of a Gaggia Classic or Classic Pro in the UK and US, often bought used or many years old. They are fairly handy: they have already backflushed, descaled or cleaned the solenoid, and the group still gives little or no flow while the pump runs.",
+  "market": "GB",
+  "language": "en",
+  "pain": "The pump runs, but the group gives only a trickle or nothing, or a blind-basket gauge stays around 4 bar, and cleaning the solenoid or force-priming hasn't fixed it.",
+  "decision": "Which part to check or replace next (prime and airlock, the 3-way solenoid or group screen and block, the OPV, or the pump), and whether to keep fixing it yourself or pay for a repair. The posters' likely causes differ: pump wear, a blocked solenoid or group, or a lost prime after the boiler ran dry. A diagnosis-order tool fits all of them, because each poster needs the same next step: rule causes out in order before buying parts.",
+  "contentType": "troubleshooter-tool",
+  "demand": {
+    "kind": "qualitative",
+    "signals": [
+      {
+        "url": "https://singletrackworld.com/forum/off-topic/gaggia-classic-experts-assemble",
+        "date": "2026-03-06",
+        "note": "JonEdwards owns a Gaggia Classic, bought used nearly 20 years ago. The pour slowed and then stopped, and a blind-basket gauge reads no more than 4 bar with the OPV set to 9. They have backflushed, descaled and stripped the solenoid, and ask whether the pump needs replacing. In later posts they say blowing out the solenoid changed nothing and the disconnected pump only sputters. Replies suggest clearing the solenoid block, the brew-head mesh screen and the aluminium block. UK market: Singletrack is a British site and the post uses DD/MM dates. This is an off-topic board on a general forum: no better UK source was readable, because Coffee Forums UK can't be reached and a Coffee Time search found only a 2022 thread."
+      },
+      {
+        "url": "https://www.ifixit.com/Answers/View/910125/Gaggia+Classic+Pro+not+pulling+water+from+group+head+after+using+steam",
+        "date": "2025-08-03",
+        "note": "Ahmd ran the steam wand of their Gaggia Classic Pro with an empty tank. Since then no water comes from the group, though the steam wand still works. Force-priming with a syringe didn't help, and they ask what else to try. The question has no answers. No location is shown."
+      },
+      {
+        "url": "https://www.ifixit.com/Answers/View/904982/Group+not+dispensing+water",
+        "date": "2025-06-25",
+        "note": "cheng chung yu's Gaggia Classic Pro gives slow to almost no water from the group. They have overhauled the boiler, cleaned the solenoid and shower screen, checked the pump works and checked the pipes for scale. They ask whether a faulty solenoid valve could be the cause. The question has no answers. No location is shown."
+      },
+      {
+        "url": "https://coffeetime.freeflarum.com/api/discussions/837",
+        "date": "2022-06-11",
+        "note": "Older: DLowe92 owns a used 2012 Gaggia Classic. Pressure built slowly, then no water came from the group or wand and the machine was loud. They ask if the pump is finished. A reply from Gav86 suggests a partly blocked solenoid. Support only: too old to count."
+      }
+    ]
+  },
+  "competitorGap": "The guide I opened (doppiodog.com 'Gaggia Classic no water from group head', which homebaristamods.com redirects to) gives a steam-wand split test, priming, solenoid cleaning and a symptom-based pump check. It has no gauge reading to tell a worn pump from an OPV fault, nothing on what parts cost, and no repair-or-pay decision. It also skips the lost-prime case after the wand runs dry. iFixit's Gaggia Classic Q&A list shows a 2017 'no pressure out of group head' question that was never answered, and both 2025 Classic Pro questions above have no answers. The CoffeeGeek pump and pressure threads appeared only as search snippets and date from 2009 to 2015.",
+  "valueAdd": "A step-by-step diagnosis tool built on two quick tests: wand flow versus group flow, then a blind-basket gauge reading. It points to a lost prime, a blocked solenoid, group screen or block, the OPV, or a worn pump, with the cheapest fix first. It also gives a stop rule for when to pay a repairer. The keep-what-you-have path is honest: most of these faults are cleaning or priming jobs on a machine worth keeping, and replacing the machine only makes sense when the pump is worn and the owner won't open the case.",
+  "commercialPath": [
+    "replacement vibration pump",
+    "solenoid valve rebuild parts",
+    "descaler",
+    "blind basket or portafilter pressure gauge"
+  ],
+  "overlapsWith": [
+    "bambino-little-or-no-water-through-coffee"
+  ]
+}
