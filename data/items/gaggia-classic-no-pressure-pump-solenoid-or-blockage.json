@@ -4,10 +4,10 @@
   "type": "new-post",
   "niche": "coffee",
   "status": "idea_approved",
-  "attempts": 0,
+  "attempts": 1,
   "revisions": 0,
   "createdAt": "2026-12-19T07:08:30.210Z",
-  "updatedAt": "2026-12-19T08:06:42.189Z",
+  "updatedAt": "2026-12-19T09:10:01.813Z",
   "artifacts": {
     "idea": "data/ideas/gaggia-classic-no-pressure-pump-solenoid-or-blockage.json",
     "idea-judge": "data/idea-scores/gaggia-classic-no-pressure-pump-solenoid-or-blockage.json"
@@ -27,5 +27,6 @@
       "by": "idea-judge",
       "reason": "Advance: three recent verified signals from two sites (Singletrack UK 2026-03-06, iFixit 2025-06-25 and 2025-08-03), and the top result I opened (Seattle Coffee Gear no-water-flow blog) is generic with no gauge, OPV or repair-or-pay step. Feasibility is only partly verified because the Whole Latte Love Classic Pro support articles are behind a login, so research must source the 9 bar OPV and worn-pump gauge logic; the card is outside the focus products but cleared the bar on its own."
     }
-  ]
+  ],
+  "lastError": "gaggia-classic-no-pressure-pump-solenoid-or-blockage: invalid card knowledge/machines/gaggia-classic-e24.md: Claim gauge-threshold-unknown has an invalid status or evidence list"
 }
