@@ -3,17 +3,18 @@
   "id": "hopper-grinder-under-wall-cabinet-clearance",
   "type": "new-post",
   "niche": "coffee",
-  "status": "briefed",
+  "status": "drafted",
   "attempts": 0,
   "revisions": 0,
   "createdAt": "2026-12-19T17:11:20.139Z",
-  "updatedAt": "2026-12-19T22:06:41.889Z",
+  "updatedAt": "2026-12-19T23:06:45.185Z",
   "artifacts": {
     "idea": "data/ideas/hopper-grinder-under-wall-cabinet-clearance.json",
     "idea-judge": "data/idea-scores/hopper-grinder-under-wall-cabinet-clearance.json",
     "research": "data/research/hopper-grinder-under-wall-cabinet-clearance.json",
     "angle": "data/briefs/hopper-grinder-under-wall-cabinet-clearance.json",
-    "toolsmith": "data/tools/hopper-grinder-under-wall-cabinet-clearance.json"
+    "toolsmith": "data/tools/hopper-grinder-under-wall-cabinet-clearance.json",
+    "writer": "content/drafts/hopper-grinder-under-wall-cabinet-clearance.json"
   },
   "history": [
     {
@@ -43,6 +44,13 @@
       "to": "briefed",
       "by": "angle",
       "reason": "There is a distinct contribution here. The manufacturers' heights (Libra, Life WAM, Specialità, Niche Zero) and Eureka's fill-from-the-top steps, with a hopper screwed on at the back, give us a decision rule: the grinder fits only if the cabinet gap minus its listed height leaves the room the reader needs to fill it. The reader measures that room themselves, so the missing headroom figure doesn't block the post. Searches run: the reader's question as written, plus four forum-style searches with site: operators (reddit.com/r/espresso, reddit.com, coffeegeek.com, coffeeforums.co.uk). None returned a page from the forum named. Every result was Home-Barista, which the niche guidance says not to fetch, or a retailer page. The Reddit demand thread could not be fetched. So no forum thread was reviewed in this run. Clive Coffee returned 403 and Seattle Coffee Gear returned 429; I skipped both hosts after that. Three competitor pages opened successfully (Whole Latte Love's quick tip, Complete Home Barista and Of Zen and Computing). Naming caveat: the Libra, Libra 65 AP, Life WAM and Specialità cards have no market variants, so the writer names them in plain words and can't use product tokens. The Libra 65 AP height dispute and the 2 in headroom rule are left out."
+    },
+    {
+      "at": "2026-12-19T23:06:45.185Z",
+      "from": "briefed",
+      "to": "drafted",
+      "by": "writer",
+      "reason": "Cards opened in full with Read in this run: knowledge/grinders/eureka-mignon-libra.md, knowledge/grinders/eureka-mignon-libra-65-all-purpose.md, knowledge/grinders/ceado-life-wam.md, knowledge/grinders/eureka-mignon-specialita.md, knowledge/grinders/niche-zero.md. I didn't cite any unknown or disputed claims. The 65 AP height figures (disputed), the Life WAM hopper capacity, US availability and whether heights include the lid are all left out, or stated once as the limit of what I read. Naming: the brief said to name the Libra, Libra 65 AP, Life WAM and Specialità by plain model name with no tokens. The writer rules require tokens for every product. engine/state/tokens.mjs resolves a token for a card with no variants to the card's own name, and a published guide (grinder-shot-times-swing-check-before-upgrading) already uses {{short:eureka-mignon-specialita}}. So I used tokens, which render as the plain model names. I also added the brief's caveat that names and availability differ by country, worded without naming a market. I left out niche-zero/sold-gb-us: the only honest way to use it would name the markets (\"UK and USA\"), which the body may not do. The Lelit Victoria (a dont-buy touchpoint) isn't mentioned because the post doesn't need it, so I didn't open its card. offerIds follows the brief's touchpoints in the order eureka-mignon-libra, eureka-mignon-specialita, niche-zero, because the opening tells a reader with a 16¾–17 in gap to buy the Libra if their pour test passes. Note that the Libra card has no market variants, so the offers box will show no listing until research adds them. Please re-fetch the US retailer pages listed in the research unknowns. Margins (about 1.4–1.6 in for 390 mm, about 3 in for 350 mm) are my own arithmetic from the manufacturer heights. Checks done: no inline links; no market names outside the sources section; \"hands-on review\" appears nowhere; the fill procedure keeps all five manual steps; the raw description is about 150 characters; the title is over 60 characters, so I added a seoTitle."
     }
   ]
 }
