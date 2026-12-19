@@ -3,17 +3,18 @@
   "id": "gaggia-classic-no-pressure-pump-solenoid-or-blockage",
   "type": "new-post",
   "niche": "coffee",
-  "status": "briefed",
+  "status": "drafted",
   "attempts": 0,
   "revisions": 0,
   "createdAt": "2026-12-19T07:08:30.210Z",
-  "updatedAt": "2026-12-19T12:06:30.559Z",
+  "updatedAt": "2026-12-19T13:06:46.369Z",
   "artifacts": {
     "idea": "data/ideas/gaggia-classic-no-pressure-pump-solenoid-or-blockage.json",
     "idea-judge": "data/idea-scores/gaggia-classic-no-pressure-pump-solenoid-or-blockage.json",
     "research": "data/research/gaggia-classic-no-pressure-pump-solenoid-or-blockage.json",
     "angle": "data/briefs/gaggia-classic-no-pressure-pump-solenoid-or-blockage.json",
-    "toolsmith": "data/tools/gaggia-classic-no-pressure-pump-solenoid-or-blockage.json"
+    "toolsmith": "data/tools/gaggia-classic-no-pressure-pump-solenoid-or-blockage.json",
+    "writer": "content/drafts/gaggia-classic-no-pressure-pump-solenoid-or-blockage.json"
   },
   "history": [
     {
@@ -43,6 +44,13 @@
       "to": "briefed",
       "by": "angle",
       "reason": "A distinct contribution exists. The research card supports an order of checks for a Classic that runs but won't pour: Gaggia's own tank, tube and wand-priming steps, the retailer's wand-versus-group split, screen cleaning, backflushing and solenoid cleaning. It also corrects the forum belief that the factory OPV is 9 bar (Gaggia Direct GB lists 11-15 bar). The competitors I opened all stop at 'get professional help' or end unresolved, and none puts a gauge reading in context. I ran three searches: the reader's question, site:reddit.com/r/espresso and site:coffeegeek.com. Neither site: search returned a page from its target forum. The results came from other forums, mainly Singletrack and Coffee Time. I skipped Home-Barista per niche guidance, and the Whole Latte Love wiki is login-gated. I fetched four pages this run: Seattle Coffee Gear, the Singletrack thread (all 7 posts), the Coffee Time thread 2762 (posts 1 and 4 only) and Roasty Coffee. Roasty is left out of competitorsReviewed because of the three-item cap. It gives no gauge, OPV, cost or stop-rule content, and it treats an audible pump as a working pump. Limits: there is no gauge threshold separating a worn pump from an OPV fault, the US OPV setting is unconfirmed, and part and labour prices are unknown. So the post gives no numbers for those and its ending is a repairer or Gaggia support, not a named part. No knowledge cards exist for pumps, gauges or solenoid kits, so the only touchpoint is dont-buy (keep the machine). None of the existing guides covers the Gaggia, so no {{guide:}} links are planned."
+    },
+    {
+      "at": "2026-12-19T13:06:46.369Z",
+      "from": "briefed",
+      "to": "drafted",
+      "by": "writer",
+      "reason": "Card files I opened in full with Read in this run: knowledge/machines/gaggia-classic-e24.md. It is the only card the brief and the claims use. I read its unknown claims too. us-opv-setting-unknown and gauge-threshold-unknown appear in the body only as plainly stated gaps, with no claim IDs.\n\nMarket scoping:\n- gb-opv-11-15-bar comes from one market's variant. The body scopes it to \"the manufacturer's own shop listing for one edition\", and the sources section names the GB shop page.\n- The Singletrack owner is called \"one owner on a forum\", without the market, outside the sources section.\n- \"Gaggia support\" is written as {{brand:gaggia-classic-e24}} support.\n\nProducts with no card:\n- The pre-E24 Classic and the 2019–2023 Classic Pro have no cards. I describe them generically: \"older machines from before the E24\", \"the 2019 edition that came before the E24\". Please add cards for these, with manuals, because most of the no-flow signals involve them.\n\nSteps I couldn't complete from the card:\n- The force-prime steps are behind a login on the retailer's site (rattle-force-prime note). The body says the post doesn't cover them and sends readers who don't know the method to a repairer. Please research the force-prime procedure and add it as a claim.\n- The solenoid cleaning procedure is not on the card. The body says clean it before replacing it but gives no method. Please add a claim for it.\n\nOffers:\n- offerIds is empty. The verdict is to keep the machine and buy nothing.\n- The only consumables in the steps are the manufacturer's own descaler and cleaning tablets. The manual says to use its own descaler only, and there are no cards for Gaggia consumables. The breville-machine-descaler and breville-cleaning-tablets cards are for a different brand, and the manual excludes other descalers, so I did not offer them. A Gaggia descaler card and a Gaggia cleaning tablet card would let this post carry offers.\n- There are no cards for pumps, gauges or solenoid kits.\n\nOther notes:\n- pump-nominal-15-bar is used for gauge context. It is supported, though it was not in the brief's claimIds.\n- No {{guide:}} links: no existing guide covers the Gaggia.\n- The tool gaggia-classic-no-flow-troubleshooter exists and is placed in the body.\n- The title is 64 characters with the longest name (Gaggia Classic Pro E24), so it has a seoTitle (56 characters).\n- The raw description string is about 140 characters, under the 160 limit."
     }
   ]
 }
