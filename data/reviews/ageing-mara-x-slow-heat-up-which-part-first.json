@@ -2,45 +2,45 @@
   "scores": {
     "readerValueVsCompetitors": {
       "score": 4,
-      "reason": "The draft gives a check order the opened pages lack: one timed cold start compared with Lelit's '24 minutes' and '1–3 bar', the three light patterns written out, and 'Your checks stop at the outside of the machine'. Thread 1006 ends unresolved and the Seattle Coffee Gear guide has no troubleshooting section. Capped at 4 because the mode step ('If it blinks, the machine is set to Xmode Coffee') may misdirect the early-unit owners the post is aimed at."
+      "reason": "It's the only page that puts the checks in order: a timed cold start, normal behaviour (standby, Xmode Coffee, the lever boost), Lelit's three light patterns written out, then symptom to one part, then a clear stop line. None of the three opened pages does that. It loses a point because the core test asks for readings 'at 10 minutes and again at 24 minutes', but the pass mark is the warm-up peak ('never gets past 1 bar'). A reader could miss the peak and misread a healthy idle pressure."
     },
     "distinctivenessVoice": {
-      "score": 5,
-      "reason": "It opens with a clear stance in a human voice: 'don't order a relay, a valve or a probe yet'. The two owner stories carry the argument ('the parts bought before the right one were wasted money'), and the 'When I'd choose differently' section gives real branches instead of a template."
+      "score": 4,
+      "reason": "It takes one clear position from the first line, 'don't order a relay, a valve or a probe yet', and backs it with the two-owner story ('the parts bought before the right one were wasted money'). It reads like a person giving advice. The middle sections lean on 'the manual says' and get somewhat list-like."
     },
     "honestyAboutLimits": {
-      "score": 4,
-      "reason": "It says once and plainly what it didn't do: 'I did not test this machine, and I have not repaired one', and it explains why element figures are left out. But the early-unit caveat ('I couldn't establish whether early units differ...') is presented as unknown when opened pages show the mode control does differ on early units."
+      "score": 5,
+      "reason": "It says the limits once and plainly: 'I did not test this machine, and I have not repaired one'. The 2022-manual scope caveat now covers the mode control. It also says plainly that the manual 'doesn't say whether a scaled or drifting one sets the lights off' and which sensor is NTC1 or NTC2 is unknown. None of this turns into a chain of hedges."
     },
     "evidenceIntegrity": {
-      "score": 3,
-      "reason": "Most statements match the claims closely (warm-up time, light table, no-heat checklist, both owner cases). But the mode test from the 2022 manual is applied to the brief's early-unit reader, while the Seattle Coffee Gear guide says 'a switch on the side of the machine offers two selectable brew modes' and thread 1006 describes a V1 owner switching between HX and X modes. The source is applied to hardware it may not cover, in a step the reader acts on."
+      "score": 4,
+      "reason": "Every factual sentence I checked matches a claim, including the owner cases, the warm-up figures, the light table, the boost and the descale line. One minor point: the post repeats the retailer's 'coffee-mode sensor in the heat exchanger', while the Seattle Coffee Gear guide I opened puts the second sensor 'at the group head'. That's an attributed retailer statement and it doesn't change any step the reader takes."
     },
     "topicFit": {
-      "score": 4,
-      "reason": "It answers the brief's thesis ('Match the symptom to one part') for an ageing-machine owner about to order parts, with the brief's mustIncludes and stop line. The one gap is the early-unit mode control, which the brief's reader is likely to have."
+      "score": 5,
+      "reason": "It answers the brief's thesis, one suspect part before buying, for an ageing MaraX owner. Every mustInclude is there: the cold-start test, the light patterns, the two owner warnings, the safety line, the scope note, and an ending with no guide links. It respects the leaveOut list (no resistance figures, relay tests or NTC mapping)."
     }
   },
   "wouldForward": true,
   "competitorComparison": [
     {
       "url": "https://coffeetime.freeflarum.com/api/posts?filter%5Bdiscussion%5D=1006",
-      "weGiveThatTheyDont": "The thread (a V1 stuck at or under 1 bar during warm-up) suggests scale, the top probe and checking the LEDs, then opening the machine, with no sequence and no outcome. We give Lelit's warm-up time, pressure and light meanings to compare against, a symptom-to-part match, and a stop line before any panels come off."
+      "weGiveThatTheyDont": "The thread suggests scale, then the top probe, then opening the machine, with no order and no outcome. We give a check order, Lelit's documented warm-up figures to compare against, what each light pattern means, and a stop line before any panel comes off."
     },
     {
       "url": "https://coffeetime.freeflarum.com/api/discussions/343",
-      "weGiveThatTheyDont": "Only the opening and final posts load: a new MaraX with low steam pressure, blamed in the end on a faulty water-level probe. We give a full order of free checks first (standby, lever boost, the no-heat checklist, fault lights) and when to hand over to the reseller. That thread's outcome is evidence we don't use (see optionalImprovements)."
+      "weGiveThatTheyDont": "This is a new machine's low steam pressure, and the thread only offers an unconfirmed water-level-probe hunch. We give the lever steam boost and the Xmode Coffee behaviour to rule out first, the symptoms that actually point to the fill probe, and two owner outcomes."
     },
     {
       "url": "https://www.seattlecoffeegear.com/pages/product-resources/lelit-mara-x-espresso-machine-product-guide",
-      "weGiveThatTheyDont": "It gives a 20–25 minute warm-up and 0.8–1.2 bar steam pressure but has no troubleshooting for slow heat-up or weak steam. We give fault-light meanings, the manufacturer's no-heat checklist, symptom-to-part matching and the owner cases where guesswork failed. It does mention the side mode switch, which we leave out."
+      "weGiveThatTheyDont": "It gives a 20–25 minute warm-up and a 0.8–1.2 bar steam range but has no slow-heat-up, weak-steam or fault-light troubleshooting. We give the full diagnostic path and what to ask the reseller for."
     }
   ],
-  "blockingActions": [
-    "Rewrite the mode check ('Switch on and watch the power button LED. If it blinks, the machine is set to Xmode Coffee' and 'The blinking LED at switch-on tells you which mode you're in, and the manual shows how to switch') so it also covers early units with a mode switch on the side. Attribute that to the retailer guide ('a switch on the side of the machine offers two selectable brew modes') and owner reports, and tell early-unit owners to check that switch's position instead of waiting for a blink. Also reword the caveat 'I couldn't establish whether early units differ in heat-up logic, probes or controller' so it says the mode control does differ on early units and the rest is unknown."
-  ],
+  "blockingActions": [],
   "optionalImprovements": [
-    "Thread 343 (opened) ends with a new MaraX whose low steam pressure was blamed on a faulty water-level probe. Consider one line under 'Slow warm-up, a low gauge and no fault lights: suspect a temperature sensor' noting that weak steam with no overfill symptoms has also been traced to the fill probe, so the reader doesn't rule it out too early.",
-    "Research follow-up: add a card claim mapping the V1 side switch positions (an owner snippet says a shop told owners the manual has position I wrong) so a future revision can name the positions instead of pointing to the switch."
+    "In 'Start with one timed cold start', add 'and the highest reading you see during warm-up' to step 2 ('Note the gauge reading at 10 minutes and again at 24 minutes'). The pass mark 'never gets past 1 bar' is a peak, and a healthy machine can idle lower by 24 minutes.",
+    "Once the card adds the early-unit side mode switch (the research request), name it in step 1 rather than the generic 'If your machine has a separate mode switch'.",
+    "The middle sections ('Rule out normal behaviour', 'Read the pilot lights') repeat 'the manual says' in almost every paragraph. Vary the phrasing or fold some of the attributions together so it reads less like a report.",
+    "Consider noting that sources disagree on where the second sensor sits (Clive: 'in the heat exchanger'; Seattle Coffee Gear: 'at the group head'), or drop the location, since the post leaves sensor identification to the technician anyway."
   ]
 }
