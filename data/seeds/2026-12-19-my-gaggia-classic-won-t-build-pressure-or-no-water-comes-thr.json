@@ -1,0 +1,10 @@
+{
+  "id": "2026-12-19-my-gaggia-classic-won-t-build-pressure-or-no-water-comes-thr",
+  "text": "My Gaggia Classic won't build pressure (or no water comes through the group) even though the pump runs; is it the pump, the solenoid or a blockage, and is it worth fixing myself or paying for a repair?",
+  "note": "Leads opened by the operator 2026-12-19. (1) Singletrack forum (UK site), JonEdwards, 2026-03-06, https://singletrackworld.com/forum/off-topic/gaggia-classic-experts-assemble : blind basket with a gauge reads under 4 bar with the OPV set to 9; asks if the pump needs replacing. Replies point to the solenoid and the brew-head screen; cleaning the solenoid changed nothing. Country not stated, the site is British. (2) iFixit Answers, Ahmd, 2025-08-03, https://www.ifixit.com/Answers/View/910125/Gaggia+Classic+Pro+not+pulling+water+from+group+head+after+using+steam : ran the steam wand with an empty tank, now no water from the group though the wand works; tried priming with a syringe; no answers. Country not shown. (3) iFixit Answers, cheng chung yu, 2025-06-25, https://www.ifixit.com/Answers/View/904982/Group+not+dispensing+water (title only read). No Gaggia Classic knowledge card yet; Reddit (r/gaggiaclassic) should add US owners once the Arctic Shift source (PR #88) is live.",
+  "by": "root",
+  "at": "2026-12-19T05:47:00.497Z",
+  "status": "open",
+  "considered": 0,
+  "itemIds": []
+}
