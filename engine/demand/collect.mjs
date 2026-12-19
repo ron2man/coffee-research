@@ -11,11 +11,15 @@
 //    groups around a query.
 //  - YouTube: videos for the focus products and the questions owners leave in their comments
 //    (YouTube Data API, YOUTUBE_API_KEY).
+//  - Reddit posts through Arctic Shift (arctic-shift.photon-reddit.com, a public archive of Reddit
+//    fed by Reddit's API; free, no key): the newest posts in the niche's subreddits and a title
+//    search per focus product, each with its date, author, title and the start of its text. Web
+//    search providers stopped returning Reddit threads on 2026-12-12 (Reddit admits few crawlers).
 // Every source reports what worked, what failed and what was skipped, so a gap is visible.
 // Keyed sources stay within a monthly budget counted from earlier collections in data/demand/.
 import { readdirSync, readFileSync, existsSync } from 'node:fs';
 import { join } from 'node:path';
-import { productName } from '../state/tokens.mjs';
+import { productName, shortName } from '../state/tokens.mjs';
 
 const UA = 'research-engine/1.0 (site owner research; low volume)';
 const isAscii = (text) => /^[\x20-\x7E]+$/.test(text);
@@ -243,7 +247,34 @@ export async function youtubeQuestions(fetchImpl, { q, key, videos = 3, comments
 }
 
 /** Collect demand data. Never throws: failures are recorded per source. */
-export async function collectDemand(niche, { cards, seeds = [], fetchImpl = fetch, env = process.env, today = new Date().toISOString().slice(0, 10), usage = { web: 0, youtube: 0, providers: {} } } = {}) {
+const ARCTIC_SHIFT = 'https://arctic-shift.photon-reddit.com/api/posts/search';
+const REDDIT_FIELDS = 'id,created_utc,author,title,selftext,num_comments';
+
+/**
+ * Reddit posts from Arctic Shift: `title` searches post titles (all words), without it the newest
+ * posts. Removed and deleted posts are dropped. Each post keeps its permalink, so the agent can
+ * cite it, and the start of its text.
+ */
+export async function redditPosts(fetchImpl, { subreddit, title = null, limit = 25, after }) {
+  const params = new URLSearchParams({ subreddit, sort: 'desc', limit: String(Math.min(100, limit)), fields: REDDIT_FIELDS });
+  if (title) params.set('title', title);
+  if (after) params.set('after', after);
+  const data = await getJson(fetchImpl, `${ARCTIC_SHIFT}?${params}`);
+  if (data?.error) throw new Error(`Arctic Shift: ${clip(data.error, 120)}`); // e.g. {"data":null,"error":"Timeout. Maybe slow down a bit"}
+  const posts = Array.isArray(data) ? data : data?.data ?? [];
+  return posts
+    .filter((p) => p?.id && p.title && !/^\[(removed|deleted)\]$/.test(p.author ?? '') && !/^\[(removed|deleted)\]$/.test(p.selftext ?? ''))
+    .map((p) => ({
+      title: clip(p.title, 200),
+      url: `https://www.reddit.com/r/${subreddit}/comments/${p.id}/`,
+      date: p.created_utc ? new Date(Number(p.created_utc) * 1000).toISOString().slice(0, 10) : null,
+      author: p.author ?? null,
+      comments: p.num_comments ?? null,
+      excerpt: clip(p.selftext, 300),
+    }));
+}
+
+export async function collectDemand(niche, { cards, seeds = [], fetchImpl = fetch, env = process.env, today = new Date().toISOString().slice(0, 10), usage = { web: 0, youtube: 0, providers: {} }, redditPauseMs = 2000 } = {}) {
   const queries = demandQueries(niche, { cards, seeds });
   const first = niche.markets[0].id;
   const englishQueries = [...new Set(queries.filter((x) => x.market === first).map((x) => x.q))];
@@ -253,11 +284,13 @@ export async function collectDemand(niche, { cards, seeds = [], fetchImpl = fetc
     web: [],
     questions: [],
     youtube: [],
+    reddit: [],
     sources: {
       autocomplete: { ok: 0, failed: 0 },
       web: { ok: 0, failed: 0, error: null, skipped: null },
       questions: { provider: null, ok: 0, failed: 0, error: null, skipped: null },
       youtube: { ok: 0, failed: 0, units: 0, error: null, skipped: null },
+      reddit: { ok: 0, failed: 0, posts: 0, error: null, skipped: null },
     },
   };
 
@@ -361,6 +394,37 @@ export async function collectDemand(niche, { cards, seeds = [], fetchImpl = fetc
         ytState.failed += 1;
         ytState.error = error.message;
         if (/HTTP (400|401|403)/.test(error.message)) break; // bad key or quota exceeded: stop
+      }
+    }
+  }
+
+  // Reddit: the newest posts in each subreddit, then a title search per focus product. No key.
+  const rd = niche.demand?.reddit;
+  const rdState = result.sources.reddit;
+  if (!rd?.subreddits?.length) rdState.skipped = 'no demand.reddit.subreddits in niche.json';
+  else {
+    const after = new Date(Date.parse(`${today}T00:00:00Z`) - (rd.maxAgeDays ?? 60) * 86_400_000).toISOString().slice(0, 10);
+    const terms = [...new Set((niche.focus?.products ?? []).map((id) => shortName(cards, niche.markets[0], id)))];
+    // The newest posts first: title searches are slower on the archive and time out more often.
+    const searches = [
+      ...(rd.latest ? rd.subreddits.map((subreddit) => ({ subreddit, title: null, limit: rd.latest })) : []),
+      ...rd.subreddits.flatMap((subreddit) => terms.map((title) => ({ subreddit, title, limit: rd.perProduct ?? 10 }))),
+    ];
+    const seen = new Set();
+    let failedInARow = 0;
+    for (const [i, search] of searches.entries()) {
+      if (i && redditPauseMs) await new Promise((done) => setTimeout(done, redditPauseMs)); // a free archive: one request every 2 seconds
+      try {
+        const posts = (await redditPosts(fetchImpl, { ...search, after })).filter((p) => !seen.has(p.url) && seen.add(p.url));
+        result.reddit.push({ subreddit: search.subreddit, q: search.title, posts });
+        rdState.ok += 1;
+        rdState.posts += posts.length;
+        failedInARow = 0;
+      } catch (error) {
+        rdState.failed += 1;
+        rdState.error = error.message;
+        failedInARow += 1;
+        if (failedInARow >= 3) break; // the archive is down or refusing: stop for this collection
       }
     }
   }

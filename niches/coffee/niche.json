@@ -141,8 +141,6 @@
     "maxQueries": 60,
     "webSearch": {
       "sites": [
-        "reddit.com/r/espresso",
-        "reddit.com/r/Coffee",
         "home-barista.com",
         "coffeegeek.com",
         "coffeeforums.co.uk"
@@ -169,6 +167,12 @@
       "maxSearches": 6,
       "videosPerSearch": 3,
       "commentsPerVideo": 50
+    },
+    "reddit": {
+      "subreddits": ["espresso", "Coffee"],
+      "latest": 30,
+      "perProduct": 10,
+      "maxAgeDays": 60
     }
   },
   "publishing": {
