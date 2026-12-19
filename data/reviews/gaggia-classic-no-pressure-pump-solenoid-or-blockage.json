@@ -1,0 +1,50 @@
+{
+  "scores": {
+    "readerValueVsCompetitors": {
+      "score": 4,
+      "reason": "Beats all three opened pages. Only this draft has 'read it against the right number' gauge context, the four-step block clear-out order, and the stop rule in 'When the free fixes run out' with 'ask the repairer for a written quote that says which part has failed'. Capped at 4 because the gauge advice the reader acts on still contains a false range statement (see evidenceIntegrity)."
+    },
+    "distinctivenessVoice": {
+      "score": 4,
+      "reason": "Commits early in a human voice: 'don't order a pump yet… Even then, I'd keep the machine and pay for a repair rather than replace it.' 'So I won't give you one' is honest and direct. A few stretches read like paraphrase chains ('The manual says… The retailer guide says…'), which flattens the voice a little."
+    },
+    "honestyAboutLimits": {
+      "score": 5,
+      "reason": "States each gap once and plainly: 'This post doesn't cover how to force-prime', 'I couldn't confirm the factory OPV setting for the other edition', and no gauge threshold or prices 'because I found no reliable source for them'. The scope note for older machines comes early. No hedging chains."
+    },
+    "evidenceIntegrity": {
+      "score": 3,
+      "reason": "Most statements match the claims (no-brewing checks, wand prime, split test, solenoid 'clog is far more common', 15 bar nominal pump, Singletrack case). But 'Your gauge reads around 9 bar… That reading is within what the manufacturer lists' is false: the only manufacturer figure is an 11–15 bar OPV, and 9 is below it. 'Either way, a reading at or a little under 9 bar on a stock machine is not a fault in itself' doesn't follow from an 11–15 bar listing either. Both sit in steps that tell the reader to leave the machine alone."
+    },
+    "topicFit": {
+      "score": 5,
+      "reason": "Answers the brief's thesis directly ('don't order a pump yet', wand-versus-group test first, free fixes in order). It covers every mustInclude: the scope note, the safety line, the gauge context by variant, the Singletrack 4 bar case, and the support/service-agent ending. It names no part."
+    }
+  },
+  "wouldForward": true,
+  "competitorComparison": [
+    {
+      "url": "https://www.seattlecoffeegear.com/blogs/learning-center/espresso-machine-no-water-flow",
+      "weGiveThatTheyDont": "Gauge and OPV context for the Classic, the Classic-specific aluminium block behind the screen, and a concrete stop rule with a 'written quote naming pump or OPV' step. SCG says nothing about a gauge or OPV and ends with 'professional diagnosis'."
+    },
+    {
+      "url": "https://www.roastycoffee.com/troubleshooting-gaggia-espresso-machines",
+      "weGiveThatTheyDont": "An ordered clear-out (screen, descale, backflush, solenoid, block) before blaming the pump, gauge interpretation, and the lost-prime-after-running-dry case. Roasty treats a pump you can hear as a working one and jumps to 'clean or replace the boiler' as a last resort."
+    },
+    {
+      "url": "https://coffeetime.freeflarum.com/api/discussions/2762",
+      "weGiveThatTheyDont": "A complete diagnosis order and a point at which to stop and pay a repairer. The thread covers one owner's solenoid suspicion and a multimeter suggestion, then ends with no fix."
+    }
+  ],
+  "blockingActions": [
+    "In 'When I'd choose differently', fix the bullet 'Your gauge reads around 9 bar and the shots pour normally. Nothing is broken. That reading is within what the manufacturer lists': 9 bar is below the only listed figure (11–15 bar OPV). Base the bullet on the shots pouring normally, e.g. 'If shots pour normally, nothing is broken, whatever the gauge says', and drop 'within what the manufacturer lists'.",
+    "In 'If you own a pressure gauge', rewrite 'Either way, a reading at or a little under 9 bar on a stock machine is not a fault in itself.' The sources only show that 9 bar is not the factory OPV figure. Say that instead (the stock setting is listed higher, so don't read the gauge against 9 bar unless you or a previous owner set the OPV to 9), and don't call a below-range reading normal."
+  ],
+  "optionalImprovements": [
+    "Add Roasty's sign: water coming out of the solenoid's drain/decompression pipe instead of the group points to the solenoid valve. This needs a claim before it can go in.",
+    "In the wand-dry branch, add Seattle Coffee Gear's counterpoint next to the force-prime note: a pump that rattles and still won't prime may have failed. Attribute it.",
+    "Clarify 'Run about a cup of water through the wand' as an espresso-cup or mug amount, so no reader takes it as a US measuring cup.",
+    "Add knowledge cards for the pre-E24 Classic and the 2019–2023 Classic Pro, and claims for solenoid cleaning and force-priming, so the post can serve the older-machine owners who make up most of its audience.",
+    "Vary the paraphrase rhythm ('The manual says… The retailer guide says…') in the clear-out section so it reads less like a list of citations."
+  ]
+}

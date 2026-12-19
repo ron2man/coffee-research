@@ -3,18 +3,19 @@
   "id": "gaggia-classic-no-pressure-pump-solenoid-or-blockage",
   "type": "new-post",
   "niche": "coffee",
-  "status": "drafted",
+  "status": "briefed",
   "attempts": 0,
-  "revisions": 0,
+  "revisions": 1,
   "createdAt": "2026-12-19T07:08:30.210Z",
-  "updatedAt": "2026-12-19T13:06:46.369Z",
+  "updatedAt": "2026-12-19T14:06:54.568Z",
   "artifacts": {
     "idea": "data/ideas/gaggia-classic-no-pressure-pump-solenoid-or-blockage.json",
     "idea-judge": "data/idea-scores/gaggia-classic-no-pressure-pump-solenoid-or-blockage.json",
     "research": "data/research/gaggia-classic-no-pressure-pump-solenoid-or-blockage.json",
     "angle": "data/briefs/gaggia-classic-no-pressure-pump-solenoid-or-blockage.json",
     "toolsmith": "data/tools/gaggia-classic-no-pressure-pump-solenoid-or-blockage.json",
-    "writer": "content/drafts/gaggia-classic-no-pressure-pump-solenoid-or-blockage.json"
+    "writer": "content/drafts/gaggia-classic-no-pressure-pump-solenoid-or-blockage.json",
+    "post-judge": "data/reviews/gaggia-classic-no-pressure-pump-solenoid-or-blockage.json"
   },
   "history": [
     {
@@ -51,6 +52,13 @@
       "to": "drafted",
       "by": "writer",
       "reason": "Card files I opened in full with Read in this run: knowledge/machines/gaggia-classic-e24.md. It is the only card the brief and the claims use. I read its unknown claims too. us-opv-setting-unknown and gauge-threshold-unknown appear in the body only as plainly stated gaps, with no claim IDs.\n\nMarket scoping:\n- gb-opv-11-15-bar comes from one market's variant. The body scopes it to \"the manufacturer's own shop listing for one edition\", and the sources section names the GB shop page.\n- The Singletrack owner is called \"one owner on a forum\", without the market, outside the sources section.\n- \"Gaggia support\" is written as {{brand:gaggia-classic-e24}} support.\n\nProducts with no card:\n- The pre-E24 Classic and the 2019–2023 Classic Pro have no cards. I describe them generically: \"older machines from before the E24\", \"the 2019 edition that came before the E24\". Please add cards for these, with manuals, because most of the no-flow signals involve them.\n\nSteps I couldn't complete from the card:\n- The force-prime steps are behind a login on the retailer's site (rattle-force-prime note). The body says the post doesn't cover them and sends readers who don't know the method to a repairer. Please research the force-prime procedure and add it as a claim.\n- The solenoid cleaning procedure is not on the card. The body says clean it before replacing it but gives no method. Please add a claim for it.\n\nOffers:\n- offerIds is empty. The verdict is to keep the machine and buy nothing.\n- The only consumables in the steps are the manufacturer's own descaler and cleaning tablets. The manual says to use its own descaler only, and there are no cards for Gaggia consumables. The breville-machine-descaler and breville-cleaning-tablets cards are for a different brand, and the manual excludes other descalers, so I did not offer them. A Gaggia descaler card and a Gaggia cleaning tablet card would let this post carry offers.\n- There are no cards for pumps, gauges or solenoid kits.\n\nOther notes:\n- pump-nominal-15-bar is used for gauge context. It is supported, though it was not in the brief's claimIds.\n- No {{guide:}} links: no existing guide covers the Gaggia.\n- The tool gaggia-classic-no-flow-troubleshooter exists and is placed in the body.\n- The title is 64 characters with the longest name (Gaggia Classic Pro E24), so it has a seoTitle (56 characters).\n- The raw description string is about 140 characters, under the 160 limit."
+    },
+    {
+      "at": "2026-12-19T14:06:54.568Z",
+      "from": "drafted",
+      "to": "briefed",
+      "by": "post-judge",
+      "reason": "Query: gaggia classic pump running but no water from group head; pages opened: 4 (https://www.seattlecoffeegear.com/blogs/learning-center/espresso-machine-no-water-flow, https://coffeetime.freeflarum.com/api/discussions/2762, https://www.roastycoffee.com/troubleshooting-gaggia-espresso-machines, https://singletrackworld.com/forum/off-topic/gaggia-classic-problem-1); links: 0 inline, 0 guide (budget 2 inline, 3 guide).\nSkipped or dropped: home-barista.com results (niche rule: the site returns 403). wiki.wholelattelove.com redirected to a generic support page, and the Whole Latte Love support articles need a login. The coffeetime /d/2762 HTML page didn't load, so I opened the same thread through its API URL. I opened Singletrack 'gaggia classic problem 1' but left it out of the comparison: it's about a brand-new machine that was swapped under warranty, and three on-topic pages had already loaded.\n\nThis is the strongest page on the query. Seattle Coffee Gear and Roasty give the same split test, then stop at 'professional help' or 'contact Gaggia'. The Coffee Time thread ends without a fix. Only this draft puts a gauge reading in context, orders the Classic's screen, backflush, solenoid and block checks, and gives a stop rule plus a 'get a written quote naming the part' step. The ending stands alone and agrees with the opening: both say keep the machine and pay for a repair. There are no guide dependencies. offerIds is empty, which fits the 'buy nothing' verdict. Units: pressure is in bar, which the niche unit rule doesn't cover. 'About a cup' comes from the manual and names a vessel, not a measured volume. The title makes one clear promise and reads well in both markets ('Gaggia Classic Pro E24 runs but won't pour? Don't buy a pump yet' / 'Gaggia Classic E24 runs…').\n\nOne blocking evidence error: in the gauge advice, the draft calls a 9 bar reading 'within what the manufacturer lists' when the only listed figure is 11–15 bar, and it tells the reader to 'leave the machine alone' on that basis. No card or research gap stops the post. Still missing (optional): cards for the pre-E24 Classic and the 2019 Classic Pro, plus claims for solenoid cleaning and force-priming."
     }
   ]
 }
