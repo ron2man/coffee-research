@@ -3,18 +3,19 @@
   "id": "ageing-mara-x-slow-heat-up-which-part-first",
   "type": "new-post",
   "niche": "coffee",
-  "status": "drafted",
+  "status": "briefed",
   "attempts": 0,
-  "revisions": 0,
+  "revisions": 1,
   "createdAt": "2026-12-18T20:09:28.865Z",
-  "updatedAt": "2026-12-19T02:07:13.239Z",
+  "updatedAt": "2026-12-19T03:07:49.343Z",
   "artifacts": {
     "idea": "data/ideas/ageing-mara-x-slow-heat-up-which-part-first.json",
     "idea-judge": "data/idea-scores/ageing-mara-x-slow-heat-up-which-part-first.json",
     "research": "data/research/ageing-mara-x-slow-heat-up-which-part-first.json",
     "angle": "data/briefs/ageing-mara-x-slow-heat-up-which-part-first.json",
     "toolsmith": "data/tools/ageing-mara-x-slow-heat-up-which-part-first.json",
-    "writer": "content/drafts/ageing-mara-x-slow-heat-up-which-part-first.json"
+    "writer": "content/drafts/ageing-mara-x-slow-heat-up-which-part-first.json",
+    "post-judge": "data/reviews/ageing-mara-x-slow-heat-up-which-part-first.json"
   },
   "history": [
     {
@@ -51,6 +52,13 @@
       "to": "drafted",
       "by": "writer",
       "reason": "Cards opened in full with Read this run: knowledge/machines/lelit-marax.md (the only card the brief's claimIds use). I read its unknown claims too: element-resistance-gb, v1-v2-heating-differences and sensor-naming-map. None of them is stated in the post. The early-unit scope note and the NTC1/NTC2 gap appear only as unknowns, with no claim ID. retailer-element-test is not used, following the brief's leaveOut. No claim on the card contains the phrase \"hands-on review\". Claim wording: in owner-overfill-level-probe I dropped \"UK\" from \"one UK shop\" so the claim statement names no market. That makes it narrower, not broader. Everything else uses the card's own words. Retailer and forum names (Clive Coffee, Coffee Time) appear only in the sources section. The body says \"a retailer's repair guide\" and \"an owners' forum\" because both are tied to one market. offerIds is empty. The verdict is to buy nothing until a part is confirmed, the brief's only touchpoint is lelit-marax as dont-buy, and no card covers a consumable for this machine's steps. Element and relay tests are left to a technician, as the brief asks. Research requests: (1) the card should add which control switches between Xmode Coffee and Xmode Steam. operating-modes cites the 'Mode setting button' only in a locator, so the body says \"the manual shows how to switch\"; (2) a canonical Lelit-hosted URL for the PL62X extended guide; (3) the V1/V2 differences (Coffee Time d/417) so the early-unit caveat can be tightened."
+    },
+    {
+      "at": "2026-12-19T03:07:49.343Z",
+      "from": "drafted",
+      "to": "briefed",
+      "by": "post-judge",
+      "reason": "Query: mara x slow to heat up; pages opened: 3 (https://coffeetime.freeflarum.com/api/posts?filter%5Bdiscussion%5D=1006, https://coffeetime.freeflarum.com/api/discussions/343, https://www.seattlecoffeegear.com/pages/product-resources/lelit-mara-x-espresso-machine-product-guide); links: 0 inline, 0 guide (budget 2 inline, 3 guide).\nI skipped the home-barista.com results (403 per niche guidance). The normal Coffee Time pages for 343/22, 1405/18 and 1006 loaded only an error shell, so I read them through the forum API. 1006 (all 9 posts) and 343 (opening and final posts) loaded. 1405 loaded only 2 of its 24 posts with no troubleshooting, so I dropped it for the Seattle Coffee Gear guide. A second query ('lelit mara x long warm up low pressure reddit') returned no Reddit threads.\n\nThe draft is strong. It's the only page that puts the checks in an order, writes out Lelit's light patterns, and sets a clear stop line. The ending stands alone: buy nothing, book one service visit and ask for the genuine part. Offers are empty, which fits the verdict. The title makes one clear promise and reads cleanly in both markets.\n\nOne blocking problem: the mode check, a step the reader acts on, comes from the 2022 manual and may not apply to the reader's machine. The brief's reader often owns an early unit. The Seattle Coffee Gear guide I opened says 'a switch on the side of the machine offers two selectable brew modes'. In thread 1006 a V1 owner switches between 'HX mode' and 'X mode' and says 'Temp is set to 0 on the rocker switch'. Yet the draft says 'The blinking LED at switch-on tells you which mode you're in, and the manual shows how to switch', and its caveat says 'I couldn't establish whether early units differ in heat-up logic, probes or controller'. Opened pages show that at least the mode control differs on early units, so an early-unit owner may never see the blink and wrongly conclude they're in Xmode Steam. No missing card data blocks the post. A human hold isn't needed."
     }
   ]
 }

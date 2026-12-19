@@ -1,0 +1,46 @@
+{
+  "scores": {
+    "readerValueVsCompetitors": {
+      "score": 4,
+      "reason": "The draft gives a check order the opened pages lack: one timed cold start compared with Lelit's '24 minutes' and '1–3 bar', the three light patterns written out, and 'Your checks stop at the outside of the machine'. Thread 1006 ends unresolved and the Seattle Coffee Gear guide has no troubleshooting section. Capped at 4 because the mode step ('If it blinks, the machine is set to Xmode Coffee') may misdirect the early-unit owners the post is aimed at."
+    },
+    "distinctivenessVoice": {
+      "score": 5,
+      "reason": "It opens with a clear stance in a human voice: 'don't order a relay, a valve or a probe yet'. The two owner stories carry the argument ('the parts bought before the right one were wasted money'), and the 'When I'd choose differently' section gives real branches instead of a template."
+    },
+    "honestyAboutLimits": {
+      "score": 4,
+      "reason": "It says once and plainly what it didn't do: 'I did not test this machine, and I have not repaired one', and it explains why element figures are left out. But the early-unit caveat ('I couldn't establish whether early units differ...') is presented as unknown when opened pages show the mode control does differ on early units."
+    },
+    "evidenceIntegrity": {
+      "score": 3,
+      "reason": "Most statements match the claims closely (warm-up time, light table, no-heat checklist, both owner cases). But the mode test from the 2022 manual is applied to the brief's early-unit reader, while the Seattle Coffee Gear guide says 'a switch on the side of the machine offers two selectable brew modes' and thread 1006 describes a V1 owner switching between HX and X modes. The source is applied to hardware it may not cover, in a step the reader acts on."
+    },
+    "topicFit": {
+      "score": 4,
+      "reason": "It answers the brief's thesis ('Match the symptom to one part') for an ageing-machine owner about to order parts, with the brief's mustIncludes and stop line. The one gap is the early-unit mode control, which the brief's reader is likely to have."
+    }
+  },
+  "wouldForward": true,
+  "competitorComparison": [
+    {
+      "url": "https://coffeetime.freeflarum.com/api/posts?filter%5Bdiscussion%5D=1006",
+      "weGiveThatTheyDont": "The thread (a V1 stuck at or under 1 bar during warm-up) suggests scale, the top probe and checking the LEDs, then opening the machine, with no sequence and no outcome. We give Lelit's warm-up time, pressure and light meanings to compare against, a symptom-to-part match, and a stop line before any panels come off."
+    },
+    {
+      "url": "https://coffeetime.freeflarum.com/api/discussions/343",
+      "weGiveThatTheyDont": "Only the opening and final posts load: a new MaraX with low steam pressure, blamed in the end on a faulty water-level probe. We give a full order of free checks first (standby, lever boost, the no-heat checklist, fault lights) and when to hand over to the reseller. That thread's outcome is evidence we don't use (see optionalImprovements)."
+    },
+    {
+      "url": "https://www.seattlecoffeegear.com/pages/product-resources/lelit-mara-x-espresso-machine-product-guide",
+      "weGiveThatTheyDont": "It gives a 20–25 minute warm-up and 0.8–1.2 bar steam pressure but has no troubleshooting for slow heat-up or weak steam. We give fault-light meanings, the manufacturer's no-heat checklist, symptom-to-part matching and the owner cases where guesswork failed. It does mention the side mode switch, which we leave out."
+    }
+  ],
+  "blockingActions": [
+    "Rewrite the mode check ('Switch on and watch the power button LED. If it blinks, the machine is set to Xmode Coffee' and 'The blinking LED at switch-on tells you which mode you're in, and the manual shows how to switch') so it also covers early units with a mode switch on the side. Attribute that to the retailer guide ('a switch on the side of the machine offers two selectable brew modes') and owner reports, and tell early-unit owners to check that switch's position instead of waiting for a blink. Also reword the caveat 'I couldn't establish whether early units differ in heat-up logic, probes or controller' so it says the mode control does differ on early units and the rest is unknown."
+  ],
+  "optionalImprovements": [
+    "Thread 343 (opened) ends with a new MaraX whose low steam pressure was blamed on a faulty water-level probe. Consider one line under 'Slow warm-up, a low gauge and no fault lights: suspect a temperature sensor' noting that weak steam with no overfill symptoms has also been traced to the fill probe, so the reader doesn't rule it out too early.",
+    "Research follow-up: add a card claim mapping the V1 side switch positions (an owner snippet says a shop told owners the manual has position I wrong) so a future revision can name the positions instead of pointing to the switch."
+  ]
+}
