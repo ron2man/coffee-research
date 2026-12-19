@@ -116,6 +116,11 @@
         "minIntervalHours": {
           "type": "number",
           "exclusiveMinimum": 0
+        },
+        "sprintMinIntervalHours": {
+          "type": "number",
+          "exclusiveMinimum": 0,
+          "description": "Interval during a sprint tick (TICK_SPRINT, ops/sprint.sh), which has spare runs. Defaults to minIntervalHours."
         }
       }
     },

@@ -137,8 +137,10 @@ export function planTick({ agents, items, runs, schedule = null, now = new Date(
         // A run the runner never started (missing CLI, signed out) does not use up the interval.
         const last = lastRunAt(agent, runs, schedule);
         const since = last === null ? Infinity : now.getTime() - last;
-        if (since < agent.schedule.minIntervalHours * hourMs) {
-          skipped.push({ agent: agent.name, reason: `ran ${(since / hourMs).toFixed(1)}h ago (interval ${agent.schedule.minIntervalHours}h)` });
+        // A sprint has spare runs; an agent may ask for a shorter interval during one.
+        const interval = loop.sprint && agent.schedule.sprintMinIntervalHours ? agent.schedule.sprintMinIntervalHours : agent.schedule.minIntervalHours;
+        if (since < interval * hourMs) {
+          skipped.push({ agent: agent.name, reason: `ran ${(since / hourMs).toFixed(1)}h ago (interval ${interval}h${interval !== agent.schedule.minIntervalHours ? ', sprint' : ''})` });
           continue;
         }
       }
@@ -423,7 +425,7 @@ function recordFailure(root, agent, chosenItems, error, meta, maxAttempts, writt
  * Run one tick. `runner` overrides per-agent runners (tests and simulation).
  * Returns a summary; throws only for store/config problems, never for agent failures.
  */
-export async function tick({ root = repoRoot, runner, now = new Date(), nicheId, agents = loadAgents(), dryRun = false, maxAttempts = MAX_ATTEMPTS, lock = true, ignoreSchedule = false, demandCollector, catalogSync, focusReview, dailyDigests, trafficSnapshots, indexSnapshots, proposalApplier, sitemapSubmitter, maxRunsPerDay = Number(process.env.TICK_MAX_RUNS_PER_DAY ?? 12), loopReserve = Number(process.env.TICK_LOOP_RESERVE ?? LOOP_RESERVE) } = {}) {
+export async function tick({ root = repoRoot, runner, now = new Date(), nicheId, agents = loadAgents(), dryRun = false, maxAttempts = MAX_ATTEMPTS, lock = true, ignoreSchedule = false, demandCollector, catalogSync, focusReview, dailyDigests, trafficSnapshots, indexSnapshots, proposalApplier, sitemapSubmitter, maxRunsPerDay = Number(process.env.TICK_MAX_RUNS_PER_DAY ?? 12), loopReserve = Number(process.env.TICK_LOOP_RESERVE ?? LOOP_RESERVE), sprint = Boolean(process.env.TICK_SPRINT) } = {}) {
   if (lock && !dryRun) {
     let release;
     try {
@@ -433,7 +435,7 @@ export async function tick({ root = repoRoot, runner, now = new Date(), nicheId,
       throw error;
     }
     try {
-      return await tick({ root, runner, now, nicheId, agents, dryRun, maxAttempts, lock: false, ignoreSchedule, demandCollector, catalogSync, focusReview, dailyDigests, trafficSnapshots, indexSnapshots, proposalApplier, sitemapSubmitter, maxRunsPerDay, loopReserve });
+      return await tick({ root, runner, now, nicheId, agents, dryRun, maxAttempts, lock: false, ignoreSchedule, demandCollector, catalogSync, focusReview, dailyDigests, trafficSnapshots, indexSnapshots, proposalApplier, sitemapSubmitter, maxRunsPerDay, loopReserve, sprint });
     } finally {
       release();
     }
@@ -548,6 +550,7 @@ export async function tick({ root = repoRoot, runner, now = new Date(), nicheId,
     tune: tuner ? tuneCandidates({ tuner, agents, root }) : [],
     freshSeeds: openSeeds(root).filter((seed) => seed.considered === 0).length,
     assist: Object.fromEntries(agents.filter((agent) => agent.mode === 'assist').map((agent) => [agent.name, assistCandidates({ agent, root, items, niche })])),
+    sprint,
     oldestFreshSeedAt: openSeeds(root).filter((seed) => seed.considered === 0).map((seed) => seed.at).sort()[0] ?? null,
   };
   const plan = planTick({ agents, items, runs: readRuns(root), schedule: readSchedule(root), now, ignoreSchedule, loop });
