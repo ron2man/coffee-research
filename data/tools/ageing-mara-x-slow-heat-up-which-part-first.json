@@ -1,0 +1,242 @@
+{
+  "tools": [
+    {
+      "id": "marax-slow-heatup-troubleshooter",
+      "title": "MaraX slow to heat or steaming weakly? Which part to suspect first",
+      "questions": [
+        {
+          "key": "symptom",
+          "text": "What has changed on your machine?",
+          "options": [
+            [
+              "slow",
+              "Slow warm-up, and the gauge stays low (about 1 bar or less)"
+            ],
+            [
+              "wetsteam",
+              "Wet steam, the pump runs on at start-up, or water in the drip tray"
+            ],
+            [
+              "noheat",
+              "No heat: the gauge shows no pressure after 10 minutes"
+            ],
+            [
+              "weaksteam",
+              "Warm-up seems normal, but the steam is weak"
+            ]
+          ]
+        },
+        {
+          "key": "lights",
+          "text": "Once it's switched on, what do the pilot lights do?",
+          "options": [
+            [
+              "none",
+              "None of the patterns below"
+            ],
+            [
+              "two",
+              "The thermometer and water lights flash"
+            ],
+            [
+              "three",
+              "All three lights flash"
+            ],
+            [
+              "frame",
+              "Only the switch frame flashes, and the other lights are off"
+            ]
+          ]
+        },
+        {
+          "key": "freechecks",
+          "text": "Have you checked the cord, the water level and tank seating, and switched it off and on?",
+          "options": [
+            [
+              "notyet",
+              "Not yet"
+            ],
+            [
+              "done",
+              "Yes, and nothing changed"
+            ]
+          ]
+        },
+        {
+          "key": "timed",
+          "text": "On one cold start from fully off, how did the warm-up go?",
+          "options": [
+            [
+              "ok",
+              "Ready within 24 minutes, and the gauge went over 1 bar"
+            ],
+            [
+              "slow",
+              "Over 24 minutes, or the gauge never went over 1 bar"
+            ],
+            [
+              "untimed",
+              "I haven't timed a cold start yet"
+            ]
+          ]
+        },
+        {
+          "key": "powerled",
+          "text": "When you switch it off and on, does the power LED blink?",
+          "options": [
+            [
+              "yes",
+              "Yes, it blinks"
+            ],
+            [
+              "no",
+              "No, it lights steadily"
+            ],
+            [
+              "unsure",
+              "I'm not sure"
+            ]
+          ]
+        },
+        {
+          "key": "boost",
+          "text": "Before steaming, do you lift and lower the group lever about 30 seconds first?",
+          "options": [
+            [
+              "yes",
+              "Yes"
+            ],
+            [
+              "no",
+              "No"
+            ]
+          ]
+        }
+      ],
+      "results": {
+        "standby": {
+          "title": "That's standby: lift and lower the lever",
+          "text": "Lelit's manual says that after 30 minutes without use the machine goes into standby: the switch frame flashes and the other lights go off. Lift and lower the group lever to wake it. Nothing is broken, so keep your machine as it is."
+        },
+        "sensor-fault": {
+          "title": "A temperature sensor fault: contact the service centre",
+          "text": "The thermometer and water lights flashing is Lelit's sign that a temperature sensor is disconnected or damaged (whether the switch light is on or off tells them which one). Lelit says to contact the service centre. Don't order a sensor yourself; let them confirm which part has failed."
+        },
+        "fill-timeout": {
+          "title": "All three lights flashing: check the tank, then restart",
+          "text": "Lelit's manual says all three lights flashing means the boiler took too long to fill. Check the tank is full and seated properly, look for anything blocking it, then switch off and on. If the lights flash again, contact the service centre rather than buying parts."
+        },
+        "run-checklist": {
+          "title": "Run Lelit's free checks first",
+          "text": "Check the power cord, the water level and that the tank sits properly, that the water light stays steadily on, then switch off and on. These cost nothing and are the manual's own first steps. Then run this check again and say you've done them."
+        },
+        "no-heat-reseller": {
+          "title": "No pressure after 10 minutes: contact your reseller",
+          "text": "Lelit's manual says that if the gauge still shows no pressure 10 minutes after switch-on, contact the reseller. Checking the element or relay means taking panels off, so leave it to them or a technician, and ask them to confirm the failed part before you buy anything."
+        },
+        "steam-boost": {
+          "title": "Use the steam boost before blaming a part",
+          "text": "Lift and lower the group lever about 30 seconds before steaming. Lelit says this turns the element on for a boost above 1.2 bar for 120 seconds. If the steam is fine with the boost, keep your machine as it is."
+        },
+        "xmode": {
+          "title": "Check the mode: Xmode Coffee turns the element off while brewing",
+          "text": "A blinking power LED at switch-on means Xmode Coffee is set. In that mode the element switches off while you brew, so steam straight after a shot can be weaker. The factory setting, Xmode Steam, keeps it on; your manual shows how to switch. If that fixes it, keep your machine."
+        },
+        "time-it": {
+          "title": "Time one cold start before suspecting a part",
+          "text": "From fully off, note the gauge at 10 and at 24 minutes and whether the lights end up steady. Lelit says it should be ready within 24 minutes, with the gauge reaching about 1 to 3 bar during warm-up. Then run this check again with what you saw."
+        },
+        "within-spec": {
+          "title": "Your warm-up matches Lelit's figures: keep it",
+          "text": "Ready within 24 minutes with the gauge going over 1 bar matches Lelit's documented warm-up, whatever mode is set. Those figures come from Lelit's 2022 guide, so on an early unit treat them as a guide. Nothing to buy; keep your machine as it is."
+        },
+        "suspect-sensor": {
+          "title": "Suspect a temperature sensor, and have it confirmed",
+          "text": "Slow warm-up with low pressure and no fault lights points to a temperature sensor, scaled or failing. One owner replaced a relay and a safety valve and descaled before the top temperature probe proved to be the fault. Ask your reseller or a technician to confirm it, then buy the genuine Lelit part."
+        },
+        "suspect-fill-probe": {
+          "title": "Suspect the water-level probe, and have it confirmed",
+          "text": "Wet steam, the pump running on at start-up or water in the drip tray points to the water-level (fill) probe. One owner's non-genuine replacement probe didn't help; a genuine Lelit part did. Reaching it means panels off, so ask your reseller or a technician to confirm it first."
+        },
+        "keep-service": {
+          "title": "Keep using it and book a service",
+          "text": "Your answers don't point to one part, so don't buy any yet. If you can live with it, keep using the machine and book your reseller or a technician. Lelit says the yearly descale is a technician's job anyway, so one visit can cover both."
+        }
+      },
+      "rules": [
+        {
+          "when": {
+            "lights": "frame"
+          },
+          "result": "standby"
+        },
+        {
+          "when": {
+            "lights": "two"
+          },
+          "result": "sensor-fault"
+        },
+        {
+          "when": {
+            "lights": "three"
+          },
+          "result": "fill-timeout"
+        },
+        {
+          "when": {
+            "freechecks": "notyet"
+          },
+          "result": "run-checklist"
+        },
+        {
+          "when": {
+            "symptom": "noheat"
+          },
+          "result": "no-heat-reseller"
+        },
+        {
+          "when": {
+            "symptom": "weaksteam",
+            "boost": "no"
+          },
+          "result": "steam-boost"
+        },
+        {
+          "when": {
+            "symptom": "weaksteam",
+            "powerled": "yes"
+          },
+          "result": "xmode"
+        },
+        {
+          "when": {
+            "symptom": "slow",
+            "timed": "untimed"
+          },
+          "result": "time-it"
+        },
+        {
+          "when": {
+            "symptom": "slow",
+            "timed": "ok"
+          },
+          "result": "within-spec"
+        },
+        {
+          "when": {
+            "symptom": "slow"
+          },
+          "result": "suspect-sensor"
+        },
+        {
+          "when": {
+            "symptom": "wetsteam"
+          },
+          "result": "suspect-fill-probe"
+        }
+      ],
+      "default": "keep-service"
+    }
+  ],
+  "skipped": []
+}
