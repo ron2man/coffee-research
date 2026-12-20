@@ -1,0 +1,18 @@
+{
+  "id": "2026-12-20T13-06-39-674Z-check",
+  "agent": "writer",
+  "source": "check",
+  "at": "2026-12-20T13:06:39.674Z",
+  "itemIds": [
+    "hard-water-stop-bottled-countertop-ro-or-keep-bottles"
+  ],
+  "findings": [
+    {
+      "severity": "major",
+      "problem": "hard-water-stop-bottled-countertop-ro-or-keep-bottles: names the US market (\"US\": \"…replacement cartridge: 1,100 US gallons (about 4,160 litres)…\"); every market reads this text, so describe the difference without the market (e.g. \"one edition of the manual\")",
+      "evidence": "deterministic check (run rejected)",
+      "suggestion": "Fix in the prompt so the agent stops producing this."
+    }
+  ],
+  "addressedBy": null
+}

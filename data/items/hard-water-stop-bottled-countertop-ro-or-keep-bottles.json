@@ -4,10 +4,10 @@
   "type": "new-post",
   "niche": "coffee",
   "status": "briefed",
-  "attempts": 0,
+  "attempts": 1,
   "revisions": 1,
   "createdAt": "2026-12-18T06:09:42.439Z",
-  "updatedAt": "2026-12-20T12:06:56.984Z",
+  "updatedAt": "2026-12-20T13:06:39.675Z",
   "artifacts": {
     "idea": "data/ideas/hard-water-stop-bottled-countertop-ro-or-keep-bottles.json",
     "idea-judge": "data/idea-scores/hard-water-stop-bottled-countertop-ro-or-keep-bottles.json",
@@ -74,5 +74,6 @@
       "by": "post-judge",
       "reason": "Query: hard water espresso machine countertop RO or bottled water; pages opened: 3 (https://www.seattlecoffeegear.com/blogs/learning-center/hard-water-espresso-machine, https://www.espressoparts.com/blogs/news/how-water-chemistry-affects-espresso-machines-hardness-chloride-scale-and-ro-water, https://wholelattelove.com/blog/water-and-your-machine); links: 0 inline, 0 guide (budget 2 inline, 3 guide).\nDropped pages: home-barista.com results (niche rule, 403), clivecoffee.com (403), and breville.com support article ka0QU000002VvldYAC (loaded but showed only \"Article is unavailable\").\nThis is a strong draft. Its distinct contribution holds up against all three pages: the label sum (2.497 Ca + 4.118 Mg, with dry residue shown not to be hardness), a fill-in cost-per-year method, and the 12-month filter cap that makes RO a fixed cost for a light user. No opened page does any of these, or covers countertop RO practicalities. Two things block it.\n(1) Units: a step the reader acts on gives volume in US gallons only: \"it expects 25–40 gallons per filter at 51–200 TDS and 15–25 at 201–300\". A GB reader will also read \"gallons\" as imperial gallons throughout.\n(2) A page opened in this run contradicts the opening line \"A filter jug doesn't get you out of that either.\" Whole Latte Love's water page suggests a magnesium-cartridge pitcher (BWT AQUAlizer) that softens water for machines with small reservoirs, with no remineralising step. The jug section only covers carbon jugs and strip-to-zero ion-exchange jugs.\nThe title \"Stop buying bottled water for your machine? Read the label first\" makes one problem-first promise and reads the same in every market. Tokens for GB-only and US-only cards fall back to the other variant's name (engine/state/tokens.mjs:14), so they render in both markets. The ZeroWater mention carries a check-you-can-buy-cartridges caveat.\nOffers: offerIds is empty, which is right for the keep-your-bottles verdict. But the ending tells readers to buy hardness test strips and a mineral concentrate, and neither has a card or offer. A human reviewing the publish request should know this. It needs research cards, not a hold."
     }
-  ]
+  ],
+  "lastError": "quality checks failed: hard-water-stop-bottled-countertop-ro-or-keep-bottles: names the US market (\"US\": \"…replacement cartridge: 1,100 US gallons (about 4,160 litres)…\"); every market reads this text, so describe the difference without the market (e.g. \"one edition of the manual\")"
 }
