@@ -3,11 +3,11 @@
   "id": "ageing-mara-x-slow-heat-up-which-part-first",
   "type": "new-post",
   "niche": "coffee",
-  "status": "passed",
+  "status": "published",
   "attempts": 0,
   "revisions": 1,
   "createdAt": "2026-12-18T20:09:28.865Z",
-  "updatedAt": "2026-12-19T06:05:53.529Z",
+  "updatedAt": "2026-12-20T07:05:31.269Z",
   "artifacts": {
     "idea": "data/ideas/ageing-mara-x-slow-heat-up-which-part-first.json",
     "idea-judge": "data/idea-scores/ageing-mara-x-slow-heat-up-which-part-first.json",
@@ -74,6 +74,13 @@
       "to": "passed",
       "by": "post-judge",
       "reason": "Query: mara x slow to heat up; pages opened: 3 (https://coffeetime.freeflarum.com/api/posts?filter%5Bdiscussion%5D=1006, https://coffeetime.freeflarum.com/api/discussions/343, https://www.seattlecoffeegear.com/pages/product-resources/lelit-mara-x-espresso-machine-product-guide); links: 0 inline, 0 guide (budget 2 inline, 3 guide).\nI skipped the home-barista.com results because the niche guidance says the site returns 403. The Coffee Time thread pages only load an empty shell, so I read them through the forum API. I opened thread 1405 (idle pressure) as well, but dropped it: only 2 of its 24 posts loaded and it covers idle pressure on a healthy machine, not a slow heat-up. I used the Seattle Coffee Gear guide in its place. The 3D-printer and game results were off-topic.\n\nThe revision fixes last round's blocking issue. Step 1 no longer treats the blinking LED as true for every machine: \"If your machine has a separate mode switch, or your own manual doesn't describe the blink, a steady LED tells you nothing: check that control's position against your manual instead.\" The caveat now covers \"the same mode control\" too. An early-unit owner with the side switch that Seattle Coffee Gear's guide describes is no longer told something wrong. Nothing on the pages I opened contradicts the post. Thread 1006 offers the same suspects (top probe, scale) and the same \"check the LEDs first\" advice, but in no order and with no outcome. That supports the post's main point: these threads give suspects without a check order.\n\nThe title still makes one clear promise and reads cleanly in both markets (\"Lelit MaraX slow to heat up? Match the symptom before buying parts\"). The ending stands alone and points the same way as the opening: buy nothing, book one service visit, have the part confirmed and buy the genuine one. Offers are empty, which fits that verdict, and the post recommends no purchase that lacks a card. The body has no market-specific brands, and pressure is the only unit in a step the reader acts on (the temperature units rule doesn't cover it). Automated checks show nothing blocking. Nothing needs a human hold."
+    },
+    {
+      "at": "2026-12-20T07:05:31.269Z",
+      "from": "passed",
+      "to": "published",
+      "by": "scheduler",
+      "reason": "content/published/ageing-mara-x-slow-heat-up-which-part-first.md is on main"
     }
   ]
 }
