@@ -82,3 +82,19 @@ test('the week report: distinct items per stage, rejections with reasons, runs a
   assert.match(md, /research on b failed: timed out/);
   assert.match(md, /## Readers\n- No traffic snapshots yet/);
 });
+
+test('the week report counts demand collections by the time they ran, not by their date', (t) => {
+  const root = mkdtempSync(join(tmpdir(), 'report-demand-'));
+  t.after(() => rmSync(root, { recursive: true, force: true }));
+  cpSync(join(repoRoot, 'niches'), join(root, 'niches'), { recursive: true });
+  mkdirSync(join(root, 'data', 'demand'), { recursive: true });
+  const collection = (date, reddit) => JSON.stringify({ date, sources: { web: { ok: 1, failed: 0 }, ...(reddit ? { reddit } : {}) } });
+  writeFileSync(join(root, 'data', 'demand', '2026-12-13T05-00-00-000Z.json'), collection('2026-12-13')); // before the window
+  writeFileSync(join(root, 'data', 'demand', '2026-12-15T05-00-00-000Z.json'), collection('2026-12-15'));
+  writeFileSync(join(root, 'data', 'demand', '2026-12-20T04-06-03-791Z.json'), collection('2026-12-20', { ok: 2, failed: 3, error: 'HTTP 422' })); // last morning
+  writeFileSync(join(root, 'data', 'demand', '2026-12-20T07-00-00-000Z.json'), collection('2026-12-20')); // after the window
+  const r = weekReport(root, { to: new Date('2026-12-20T06:34:29.705Z'), days: 7 });
+  assert.equal(r.demand.collections, 2);
+  assert.deepEqual(r.demand.sources.web, { ok: 2, failed: 0, skipped: null, error: null });
+  assert.deepEqual(r.demand.sources.reddit, { ok: 2, failed: 3, skipped: null, error: 'HTTP 422' });
+});
