@@ -1,0 +1,28 @@
+{
+  "scores": {
+    "demandEvidence": {
+      "score": 3,
+      "reason": "3 verified signals, all opened, all on coffeetime.freeflarum.com, so they count as one site. All are recent and in the GB market: discussion 3981 (2026-11-07) is a Niche Zero owner who wants a hopper because they drink the same coffee daily, with a GBP 500 budget. Discussion 4000 (2026-11-23) is a DF83 owner who no longer wants to single dose, wants a low-retention hopper or grind by weight, and asks if a GBP 2.5k Rev Zero is overkill. Discussion 4021 (2026-12-09) asks about grind-by-weight grinders for convenience, but the opening post names no current grinder and doesn't mention leaving single dosing, so the card's Philos link is unverified and the match is partial."
+    },
+    "competitorGap": {
+      "score": 2,
+      "reason": "I opened Kaffeemacher's grind-by-weight article (kaffeemacher.de/en/blogs/coffee-knowledge/grind-by-weight). It compares timed and grind-by-weight dosing, tabulates retention of 1.5 to 7.1 g for seven grinders, recommends a morning purge dose and concludes that grind by weight suits several espressos a day on one bean. I also opened Seattle Coffee Gear's 2025 single-dose vs hopper blog post, which covers stale beans in the hopper and fit by shots per day; only the framing of a single-dose owner switching and the keep-yours path are missing."
+    },
+    "valueAddWithoutExperience": {
+      "score": 3,
+      "reason": "A rule built on shots per day, how often beans change and retention tolerance, plus a pre-weighed-tubes keep-yours path, would add some value, but measured retention and dose data already exist elsewhere, so the margin is modest."
+    },
+    "evidenceFeasibility": {
+      "score": 3,
+      "reason": "The main decision rests on how much hopper and grind-by-weight grinders retain and how accurately they dose. Kaffeemacher's retailer test page (opened) measures both, but my search for the Mahlkoenig E64 WS found no official retention figure; research should open the mahlkoenig.com E64 WS product page and a Eureka spec page next."
+    },
+    "commercialFit": {
+      "score": 4,
+      "reason": "An honest choice between keeping the single-dose grinder and pre-weighing doses, a timed hopper grinder, or a pricier grind-by-weight grinder, with a real no-cost path."
+    },
+    "overlap": {
+      "score": 3,
+      "reason": "It is close to mid-range-grinder-pricier-upgrade-worth-it (published), which asks whether a pricier grinder is worth it, and it touches hopper-grinder-under-wall-cabinet-clearance (status not in input) and mid-range-grinder-owner-pricier-grinder-worth-it (status not in input). Its workflow angle is distinct."
+    }
+  }
+}
