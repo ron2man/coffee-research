@@ -1,0 +1,340 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-19",
+  "ticks": 24,
+  "agents": {
+    "angle": {
+      "runs": 3,
+      "failed": 0,
+      "minutes": 6.2,
+      "costUsd": 1.89
+    },
+    "toolsmith": {
+      "runs": 3,
+      "failed": 0,
+      "minutes": 3.2,
+      "costUsd": 1.19
+    },
+    "writer": {
+      "runs": 5,
+      "failed": 0,
+      "minutes": 6.4,
+      "costUsd": 3.05
+    },
+    "post-judge": {
+      "runs": 4,
+      "failed": 0,
+      "minutes": 6.2,
+      "costUsd": 2.27
+    },
+    "illustrator": {
+      "runs": 1,
+      "failed": 0,
+      "minutes": 0.3,
+      "costUsd": 0.22
+    },
+    "idea": {
+      "runs": 2,
+      "failed": 0,
+      "minutes": 8.3,
+      "costUsd": 2.55
+    },
+    "idea-judge": {
+      "runs": 2,
+      "failed": 0,
+      "minutes": 3.3,
+      "costUsd": 0.99
+    },
+    "research": {
+      "runs": 3,
+      "failed": 1,
+      "minutes": 13.3,
+      "costUsd": 5.47
+    }
+  },
+  "failures": [
+    {
+      "at": "2026-12-19T09:10:01.814Z",
+      "workflow": "agent:research",
+      "agent": "research",
+      "itemId": "gaggia-classic-no-pressure-pump-solenoid-or-blockage",
+      "error": "gaggia-classic-no-pressure-pump-solenoid-or-blockage: invalid card knowledge/machines/gaggia-classic-e24.md: Claim gauge-threshold-unknown has an invalid status or evidence list"
+    }
+  ],
+  "runnerUnavailable": 0,
+  "transitions": [
+    {
+      "itemId": null,
+      "from": "55cbbe3a072433752e28a3297a541995a2a4de4a",
+      "to": "97bde05fc1447619448d6a733878e6aa254a6dac",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": "ageing-mara-x-slow-heat-up-which-part-first",
+      "from": "researched",
+      "to": "briefed",
+      "by": "angle"
+    },
+    {
+      "itemId": null,
+      "from": "97bde05fc1447619448d6a733878e6aa254a6dac",
+      "to": "69ed70fbeaa3c3d1e1a54ee20516d640eafc2efb",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": null,
+      "from": "69ed70fbeaa3c3d1e1a54ee20516d640eafc2efb",
+      "to": "bce5e76bf1e5bb6096504535588c036a16d23bbf",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": "ageing-mara-x-slow-heat-up-which-part-first",
+      "from": "briefed",
+      "to": "drafted",
+      "by": "writer"
+    },
+    {
+      "itemId": null,
+      "from": "bce5e76bf1e5bb6096504535588c036a16d23bbf",
+      "to": "f718066073ce5e89d05991965a1766bc5aa442b9",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": "ageing-mara-x-slow-heat-up-which-part-first",
+      "from": "drafted",
+      "to": "briefed",
+      "by": "post-judge"
+    },
+    {
+      "itemId": null,
+      "from": "f718066073ce5e89d05991965a1766bc5aa442b9",
+      "to": "2a2abdb5a15cc6bbda09863a10c70a88aff455fb",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": "ageing-mara-x-slow-heat-up-which-part-first",
+      "from": "briefed",
+      "to": "drafted",
+      "by": "writer"
+    },
+    {
+      "itemId": null,
+      "from": "2a2abdb5a15cc6bbda09863a10c70a88aff455fb",
+      "to": "ffb8588cfb1877ff1650f4302c8c65b02dd0ab75",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": "ageing-mara-x-slow-heat-up-which-part-first",
+      "from": "drafted",
+      "to": "passed",
+      "by": "post-judge"
+    },
+    {
+      "itemId": null,
+      "from": "ffb8588cfb1877ff1650f4302c8c65b02dd0ab75",
+      "to": "fe3e04b0b4418769971ec5476adebc2fa8764d36",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": null,
+      "from": "fe3e04b0b4418769971ec5476adebc2fa8764d36",
+      "to": "322bc1c4a44f0e53c78bbca1dfddeadfa63cb39d",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": "gaggia-classic-no-pressure-pump-solenoid-or-blockage",
+      "from": null,
+      "to": "idea",
+      "by": "idea"
+    },
+    {
+      "itemId": null,
+      "from": "322bc1c4a44f0e53c78bbca1dfddeadfa63cb39d",
+      "to": "b3a476aad5e48182e31b0970368c34a6aea676b7",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": "gaggia-classic-no-pressure-pump-solenoid-or-blockage",
+      "from": "idea",
+      "to": "idea_approved",
+      "by": "idea-judge"
+    },
+    {
+      "itemId": null,
+      "from": "b3a476aad5e48182e31b0970368c34a6aea676b7",
+      "to": "e1a82a73a42ca76f499ff0a4c83c4aec6f68933d",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": null,
+      "from": "e1a82a73a42ca76f499ff0a4c83c4aec6f68933d",
+      "to": "d888a04b0966c17e01956d0d0b9c574a67656203",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": "gaggia-classic-no-pressure-pump-solenoid-or-blockage",
+      "from": "idea_approved",
+      "to": "researched",
+      "by": "research"
+    },
+    {
+      "itemId": null,
+      "from": "d888a04b0966c17e01956d0d0b9c574a67656203",
+      "to": "fffd3d559c68ef5265e76c79aad88afc01433ceb",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": "gaggia-classic-no-pressure-pump-solenoid-or-blockage",
+      "from": "researched",
+      "to": "briefed",
+      "by": "angle"
+    },
+    {
+      "itemId": null,
+      "from": "fffd3d559c68ef5265e76c79aad88afc01433ceb",
+      "to": "35fb3a7b13fa2ca1394cff166eb30f59dc4e7f61",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": null,
+      "from": "35fb3a7b13fa2ca1394cff166eb30f59dc4e7f61",
+      "to": "55001e12fb40b14190a1ebf2b87b81de4db45234",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": "gaggia-classic-no-pressure-pump-solenoid-or-blockage",
+      "from": "briefed",
+      "to": "drafted",
+      "by": "writer"
+    },
+    {
+      "itemId": null,
+      "from": "55001e12fb40b14190a1ebf2b87b81de4db45234",
+      "to": "463a6e073d9c8b0003379ce14ced8e15a715ddf0",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": "gaggia-classic-no-pressure-pump-solenoid-or-blockage",
+      "from": "drafted",
+      "to": "briefed",
+      "by": "post-judge"
+    },
+    {
+      "itemId": null,
+      "from": "463a6e073d9c8b0003379ce14ced8e15a715ddf0",
+      "to": "36cc6f8d7ebe5773fa65ce9d647c44d2d8276f03",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": "gaggia-classic-no-pressure-pump-solenoid-or-blockage",
+      "from": "briefed",
+      "to": "drafted",
+      "by": "writer"
+    },
+    {
+      "itemId": null,
+      "from": "36cc6f8d7ebe5773fa65ce9d647c44d2d8276f03",
+      "to": "e74a9c29a54c4a05ccd9596608dba1101830b934",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": "gaggia-classic-no-pressure-pump-solenoid-or-blockage",
+      "from": "drafted",
+      "to": "needs_human",
+      "by": "post-judge"
+    },
+    {
+      "itemId": null,
+      "from": "e74a9c29a54c4a05ccd9596608dba1101830b934",
+      "to": "c268bce9ab8492df6f77c2e9af24083f6a1cf511",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": "sage-barista-express-impress-under-wall-cupboards-fit",
+      "from": null,
+      "to": "idea",
+      "by": "idea"
+    },
+    {
+      "itemId": "hopper-grinder-under-wall-cabinet-clearance",
+      "from": null,
+      "to": "idea",
+      "by": "idea"
+    },
+    {
+      "itemId": null,
+      "from": "c268bce9ab8492df6f77c2e9af24083f6a1cf511",
+      "to": "4bab8eeb93ae476970c15ce54fffff7c9ec889aa",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": "hopper-grinder-under-wall-cabinet-clearance",
+      "from": "idea",
+      "to": "idea_approved",
+      "by": "idea-judge"
+    },
+    {
+      "itemId": "sage-barista-express-impress-under-wall-cupboards-fit",
+      "from": "idea",
+      "to": "rejected",
+      "by": "idea-judge"
+    },
+    {
+      "itemId": null,
+      "from": "4bab8eeb93ae476970c15ce54fffff7c9ec889aa",
+      "to": "e7e72ee50d92781ebc50944060b991cd020cc0ee",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": "hopper-grinder-under-wall-cabinet-clearance",
+      "from": "idea_approved",
+      "to": "researched",
+      "by": "research"
+    },
+    {
+      "itemId": null,
+      "from": "e7e72ee50d92781ebc50944060b991cd020cc0ee",
+      "to": "ebb9e1bf6887a4b7b080b6dd372ebc4cc96d9fe5",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": null,
+      "from": "ebb9e1bf6887a4b7b080b6dd372ebc4cc96d9fe5",
+      "to": "79ee4e97ce103c355611b909a0d1516336de1d23",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": "hopper-grinder-under-wall-cabinet-clearance",
+      "from": "researched",
+      "to": "briefed",
+      "by": "angle"
+    },
+    {
+      "itemId": null,
+      "from": "79ee4e97ce103c355611b909a0d1516336de1d23",
+      "to": "4afd15dfde6de0c17fa7121cfa5a97f49dd95ed8",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": null,
+      "from": "4afd15dfde6de0c17fa7121cfa5a97f49dd95ed8",
+      "to": "6b2a94e4754c64ddb40ee57993848b29b5a50e18",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": "hopper-grinder-under-wall-cabinet-clearance",
+      "from": "briefed",
+      "to": "drafted",
+      "by": "writer"
+    }
+  ],
+  "focus": [
+    {
+      "status": "completed",
+      "trigger": "idea queue empty",
+      "added": [],
+      "removed": [],
+      "error": null
+    }
+  ]
+}

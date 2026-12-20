@@ -1,0 +1,80 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-17",
+  "ga4": {
+    "pages": [
+      {
+        "path": "/",
+        "views": 1,
+        "users": 1,
+        "engagedSessions": 1,
+        "engagementSeconds": 0
+      },
+      {
+        "path": "/en-us/",
+        "views": 1,
+        "users": 1,
+        "engagedSessions": 1,
+        "engagementSeconds": 0
+      }
+    ],
+    "channels": [
+      {
+        "channel": "Direct",
+        "sessions": 1,
+        "users": 1
+      }
+    ],
+    "events": {
+      "page_view": 2,
+      "first_visit": 1,
+      "session_start": 1
+    }
+  },
+  "searchConsole": {
+    "rows": [
+      {
+        "page": "https://yourcoffeesetup.com/en-gb/guides/grinder-for-barista-express-and-pro/",
+        "query": "what grinder should i buy to pair with a sage espresso machine",
+        "clicks": 0,
+        "impressions": 1,
+        "position": 9
+      },
+      {
+        "page": "https://yourcoffeesetup.com/en-us/guides/barista-express-pro-clean-descale-routine/",
+        "query": "breville barista express descale cycle",
+        "clicks": 0,
+        "impressions": 1,
+        "position": 62
+      },
+      {
+        "page": "https://yourcoffeesetup.com/en-us/guides/barista-express-pro-clean-descale-routine/",
+        "query": "descaling breville barista pro",
+        "clicks": 0,
+        "impressions": 1,
+        "position": 53
+      },
+      {
+        "page": "https://yourcoffeesetup.com/en-us/guides/builtin-grinder-stopped-clear-it-or-call-support/",
+        "query": "breville barista express grinder not working",
+        "clicks": 0,
+        "impressions": 1,
+        "position": 47
+      },
+      {
+        "page": "https://yourcoffeesetup.com/en-us/guides/builtin-grinder-stopped-clear-it-or-call-support/",
+        "query": "breville espresso machine grinder not working",
+        "clicks": 0,
+        "impressions": 1,
+        "position": 43
+      },
+      {
+        "page": "https://yourcoffeesetup.com/en-us/guides/builtin-grinder-stopped-clear-it-or-call-support/",
+        "query": "grinder blocked",
+        "clicks": 0,
+        "impressions": 1,
+        "position": 49
+      }
+    ]
+  }
+}

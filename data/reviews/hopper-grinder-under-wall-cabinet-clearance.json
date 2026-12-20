@@ -1,0 +1,49 @@
+{
+  "scores": {
+    "readerValueVsCompetitors": {
+      "reason": "The draft gives the Libra and Life WAM at 390 mm (15.4 in), the 430 mm large-hopper configuration ruled out, Eureka's fill-from-the-top steps, and a pour test. Complete Home Barista stops at the Sette and Mignon heights and says nothing about refilling. Of Zen and Computing offers a flat \"2 inches\" with no source and lists budget grinders. Whole Latte Love names no models. Held at 4 because blocking items remain: inch-only margins, and a contradictory ending and branches.",
+      "score": 4
+    },
+    "distinctivenessVoice": {
+      "reason": "There is a clear opinion and a human voice: \"If you'd be dragging it out most mornings, I'd buy a lower grinder instead. A daily chore like that is exactly what you were trying to get away from.\" Held at 4 because the closing rule (\"Buy the lowest grinder that passes\") muddles the one direction the post otherwise argues.",
+      "score": 4
+    },
+    "honestyAboutLimits": {
+      "reason": "The draft states each unknown once, without hedging: \"None of the manufacturer pages I read says whether its height includes the hopper lid\", the 65 AP's \"own height figures don't agree, so I won't give you one\", and \"I did not test, measure or fill any of these grinders.\"",
+      "score": 5
+    },
+    "evidenceIntegrity": {
+      "reason": "Every height and filling step maps to a supported claim, and the margin arithmetic is correct (425–432 mm minus 390 mm is about 1.4–1.6 in). Held at 4 because Complete Home Barista, opened this run, lists the Specialità at 13.4 in and the Niche Zero at 10.6 in. That differs from the draft's 350 mm (13.8 in) and 311 mm (12.2 in), and the draft never mentions the discrepancy, which a reader comparing pages will hit.",
+      "score": 4
+    },
+    "topicFit": {
+      "reason": "Answers the brief's thesis directly (\"The gap minus the grinder's listed height has to be at least your fill room\") and covers the pour test, the slide-forward option, the keep-yours dose containers and a Niche Zero / none ending. Held at 4 because the brief's mm-for-metric-readers requirement covers only the listed heights, not the gaps and margins the reader works with.",
+      "score": 4
+    }
+  },
+  "wouldForward": true,
+  "competitorComparison": [
+    {
+      "url": "https://completehomebarista.com/coffee-grinders/best-burr-grinder-small-spaces/",
+      "weGiveThatTheyDont": "Grind-by-weight hopper grinders (Libra, Life WAM) at manufacturer heights, how a Libra-class hopper is filled and why the screwed-on hopper matters under a cabinet, the slide-forward option, and a pour test to measure fill room. That page lists compact grinders' heights (Sette 270Wi 15.0 in, Specialità 13.4 in, Niche Zero 10.6 in) but says nothing about refilling."
+    },
+    {
+      "url": "https://www.ofzenandcomputing.com/best-coffee-grinders-for-small-kitchens/",
+      "weGiveThatTheyDont": "Espresso hopper grinders a prosumer owner would consider, with heights from the manufacturers. It also gives a way to measure your own fill room in place of the page's unsourced \"allow at least 2 inches\" rule, and covers filling by sliding the grinder forward. That page covers budget drip grinders and hand grinders only."
+    },
+    {
+      "url": "https://wholelattelove.com/blogs/archive/quick-tip-espresso-grinder-height-and-hopper-options",
+      "weGiveThatTheyDont": "Specific models, heights in mm and inches, a fit rule and a refill method. The quick tip (updated 2023-08-25) only says some commercial grinders are too tall for standard cabinets and that a different hopper may help."
+    }
+  ],
+  "blockingActions": [
+    "Add millimetres next to every gap, margin and tape-mark height the reader acts on, not only the listed grinder heights. For example: \"16¾ to 17 inches (425–430 mm)\", \"about 1.4–1.6 in (35–42 mm)\", \"Run the pour test again at its height (13¾ in / 350 mm)\", \"under about 15½ in (395 mm)\", \"under about an inch and a half (38 mm)\", \"about 3 in (75 mm) spare\".",
+    "Make the ending and the branches give one direction. \"Buy the lowest grinder that passes the fit rule for your gap and your fill room\" literally means the Niche Zero every time, yet the next sentence names the Libra for a 16¾–17 in gap. Reword it to something like \"Buy the first grinder in this order (Libra, then Specialità, then Niche Zero) whose height plus your fill room fits your gap.\" Also fix \"Your gap is under about 15½ in, or nothing with a hopper passes your pour test\" so readers whose gap still clears the Specialità's 350 mm plus their fill room go to the Specialità, and only smaller gaps go to the Niche Zero.",
+    "Rewrite the self-contradictory bullet \"You want a hopper but can't give up single dosing either.\" Make it say what you mean, for example: \"Nothing with a hopper passes your pour test and you don't want to single dose: don't buy yet; keep your current grinder and try the dose containers.\""
+  ],
+  "optionalImprovements": [
+    "Add one sentence noting that some retailer and editorial lists give lower heights (for example 13.4 in for the Specialità and 10.6 in for the Niche Zero), and that the post uses the manufacturers' 350 mm and 311 mm, which leave the more cautious margin.",
+    "Offers: eureka-mignon-libra (the primary purchase) and eureka-mignon-specialita have no market variants, so the offers box will be empty for the main recommendation. Research should add variants once the US/GB retailer pages load.",
+    "The primaryQuery \"hopper grinder that fits under 17 inch cabinet\" mostly surfaces commercial Bunn grinders and short-hopper listings. Consider \"espresso grinder under cabinet height\" or \"eureka libra under cabinet\" as the primary query, and check that the seoTitle still matches it."
+  ]
+}

@@ -3,18 +3,19 @@
   "id": "hopper-grinder-under-wall-cabinet-clearance",
   "type": "new-post",
   "niche": "coffee",
-  "status": "drafted",
+  "status": "briefed",
   "attempts": 0,
-  "revisions": 0,
+  "revisions": 1,
   "createdAt": "2026-12-19T17:11:20.139Z",
-  "updatedAt": "2026-12-19T23:06:45.185Z",
+  "updatedAt": "2026-12-20T00:12:49.008Z",
   "artifacts": {
     "idea": "data/ideas/hopper-grinder-under-wall-cabinet-clearance.json",
     "idea-judge": "data/idea-scores/hopper-grinder-under-wall-cabinet-clearance.json",
     "research": "data/research/hopper-grinder-under-wall-cabinet-clearance.json",
     "angle": "data/briefs/hopper-grinder-under-wall-cabinet-clearance.json",
     "toolsmith": "data/tools/hopper-grinder-under-wall-cabinet-clearance.json",
-    "writer": "content/drafts/hopper-grinder-under-wall-cabinet-clearance.json"
+    "writer": "content/drafts/hopper-grinder-under-wall-cabinet-clearance.json",
+    "post-judge": "data/reviews/hopper-grinder-under-wall-cabinet-clearance.json"
   },
   "history": [
     {
@@ -51,6 +52,13 @@
       "to": "drafted",
       "by": "writer",
       "reason": "Cards opened in full with Read in this run: knowledge/grinders/eureka-mignon-libra.md, knowledge/grinders/eureka-mignon-libra-65-all-purpose.md, knowledge/grinders/ceado-life-wam.md, knowledge/grinders/eureka-mignon-specialita.md, knowledge/grinders/niche-zero.md. I didn't cite any unknown or disputed claims. The 65 AP height figures (disputed), the Life WAM hopper capacity, US availability and whether heights include the lid are all left out, or stated once as the limit of what I read. Naming: the brief said to name the Libra, Libra 65 AP, Life WAM and Specialità by plain model name with no tokens. The writer rules require tokens for every product. engine/state/tokens.mjs resolves a token for a card with no variants to the card's own name, and a published guide (grinder-shot-times-swing-check-before-upgrading) already uses {{short:eureka-mignon-specialita}}. So I used tokens, which render as the plain model names. I also added the brief's caveat that names and availability differ by country, worded without naming a market. I left out niche-zero/sold-gb-us: the only honest way to use it would name the markets (\"UK and USA\"), which the body may not do. The Lelit Victoria (a dont-buy touchpoint) isn't mentioned because the post doesn't need it, so I didn't open its card. offerIds follows the brief's touchpoints in the order eureka-mignon-libra, eureka-mignon-specialita, niche-zero, because the opening tells a reader with a 16¾–17 in gap to buy the Libra if their pour test passes. Note that the Libra card has no market variants, so the offers box will show no listing until research adds them. Please re-fetch the US retailer pages listed in the research unknowns. Margins (about 1.4–1.6 in for 390 mm, about 3 in for 350 mm) are my own arithmetic from the manufacturer heights. Checks done: no inline links; no market names outside the sources section; \"hands-on review\" appears nowhere; the fill procedure keeps all five manual steps; the raw description is about 150 characters; the title is over 60 characters, so I added a seoTitle."
+    },
+    {
+      "at": "2026-12-20T00:12:49.008Z",
+      "from": "drafted",
+      "to": "briefed",
+      "by": "post-judge",
+      "reason": "Query: hopper grinder that fits under 17 inch cabinet; pages opened: 3 (https://completehomebarista.com/coffee-grinders/best-burr-grinder-small-spaces/, https://wholelattelove.com/blogs/archive/quick-tip-espresso-grinder-height-and-hopper-options, https://www.ofzenandcomputing.com/best-coffee-grinders-for-small-kitchens/); links: 0 inline, 0 guide (budget 2 inline, 3 guide).\nThe primary query returned mostly retail listings (Webstaurant Bunn, Artizan mini hopper, Seattle Coffee Gear and Clive short hoppers) and Home-Barista threads, which the niche guidance says to skip. I ran a second query: \"espresso grinder fit under kitchen cabinet height fill hopper reddit\". It returned no Reddit threads. The Seattle Coffee Gear short-hopper page and the Artizan page returned 429 and Clive Coffee's compact-grinder blog returned 403, so I dropped all three. Two of the opened pages try to answer the question: Complete Home Barista and Of Zen and Computing. Whole Latte Love's tip only gestures at it.\n\nThe draft beats all three on substance. It is the only one with grind-by-weight hopper grinders (Libra, Life WAM) at manufacturer heights. It is the only one that explains how these grinders are filled: from the top, with the hopper held by a screw at the back. And it gives a pour test in place of a flat headroom figure with no source. The title makes a single clear promise and reads the same in every market.\n\nThree things block a pass:\n1. Gaps, margins and tape-mark heights the reader acts on are in inches only. Examples: \"16¾ to 17 inches\", \"Run the pour test again at its height (13¾ in)\", \"under about 15½ in\", \"under about an inch and a half\". This is one-market units in steps the reader acts on, and the brief asked for mm too, for readers measuring in metric.\n2. The ending and the branches send readers different ways. \"Buy the lowest grinder that passes the fit rule\" taken literally always means the Niche Zero, yet the next sentence names the Libra for 16¾–17 in. The \"Your gap is under about 15½ in\" branch sends readers straight to the Niche Zero, even though the Specialità (350 mm) still fits gaps down to about 14 in.\n3. The bullet \"You want a hopper but can't give up single dosing either\" contradicts itself.\n\nOffers: the primary offer, eureka-mignon-libra, has no market variants on its card, and neither does eureka-mignon-specialita. The post tells readers to buy the Libra, but the offers box will show no listing for it until research adds variants. A human reviewing the publish request should know this. The writer has already asked research to re-fetch the US retailer pages."
     }
   ]
 }
