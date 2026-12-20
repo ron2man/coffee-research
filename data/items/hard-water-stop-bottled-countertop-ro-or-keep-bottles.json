@@ -4,10 +4,10 @@
   "type": "new-post",
   "niche": "coffee",
   "status": "researched",
-  "attempts": 0,
+  "attempts": 1,
   "revisions": 0,
   "createdAt": "2026-12-18T06:09:42.439Z",
-  "updatedAt": "2026-12-20T07:12:26.402Z",
+  "updatedAt": "2026-12-20T08:08:18.619Z",
   "artifacts": {
     "idea": "data/ideas/hard-water-stop-bottled-countertop-ro-or-keep-bottles.json",
     "idea-judge": "data/idea-scores/hard-water-stop-bottled-countertop-ro-or-keep-bottles.json",
@@ -49,5 +49,6 @@
       "by": "research",
       "reason": "The decision can be answered from supported claims. Bottled water: Volvic's label, hardness, GB price and the owner who still got scale are on volvic-natural-mineral-water, and a retailer calls bottled water 'a legitimate option for low-volume use' (espresso-water). Countertop RO: one test shows the M6H adds no minerals and wastes water, and gives a filter-cost estimate (waterdrop-m6). A UK owner thread adds filter and unit prices. Jug plus minerals: ZeroWater's own table gives 8-15 gallons per filter for tap water at 301-400 TDS (new card zerowater-jug). Some products can't be named in every market yet. waterdropfilter.com and the waterdropfilter.co.uk product pages returned 429 again, so no Waterdrop SKU or UK remineralising-model spec is confirmed. Waterdrop's UK home page listed M6SL £269 and M6HG £329; that isn't recorded on a card to keep this output small. ZeroWater's UK store has closed (zerowater.co.uk redirects to a closure notice pointing to Lakeland, which I didn't check), so ZeroWater can be named for the US only and the GB text should describe the jug route generically. The bicarbonate-to-alkalinity factor is still unsourced, so a post should read hardness from calcium and magnesium only."
     }
-  ]
+  ],
+  "lastError": "angle artifact for hard-water-stop-bottled-countertop-ro-or-keep-bottles failed schema validation: /competitorsReviewed/1/url must match format \"uri\""
 }
