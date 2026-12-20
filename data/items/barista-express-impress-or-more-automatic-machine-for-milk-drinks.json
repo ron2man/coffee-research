@@ -3,14 +3,15 @@
   "id": "barista-express-impress-or-more-automatic-machine-for-milk-drinks",
   "type": "new-post",
   "niche": "coffee",
-  "status": "idea_approved",
+  "status": "researched",
   "attempts": 0,
   "revisions": 0,
   "createdAt": "2026-12-20T06:13:32.773Z",
-  "updatedAt": "2026-12-20T16:07:01.979Z",
+  "updatedAt": "2026-12-20T17:10:22.982Z",
   "artifacts": {
     "idea": "data/ideas/barista-express-impress-or-more-automatic-machine-for-milk-drinks.json",
-    "idea-judge": "data/idea-scores/barista-express-impress-or-more-automatic-machine-for-milk-drinks.json"
+    "idea-judge": "data/idea-scores/barista-express-impress-or-more-automatic-machine-for-milk-drinks.json",
+    "research": "data/research/barista-express-impress-or-more-automatic-machine-for-milk-drinks.json"
   },
   "history": [
     {
@@ -26,6 +27,13 @@
       "to": "idea_approved",
       "by": "idea-judge",
       "reason": "Advanced as the only card and inside the focus (Barista Express Impress, pods-to-espresso): four recent US r/espresso asks plus a UK Mumsnet ask, which the card wrongly filed as support only, give 20/30. The guide owns the reader whose household splits on how hands-on to be (Impress vs Ninja, Meraki or a superautomatic), not the Bambino Plus plus grinder vs all-in-one choice covered by the published first-espresso-setup guide. Feasibility is only partly verified: research must open the Ninja and Meraki specs."
+    },
+    {
+      "at": "2026-12-20T17:10:22.982Z",
+      "from": "idea_approved",
+      "to": "researched",
+      "by": "research",
+      "reason": "The decision can be answered from supported claims about who does which step on each machine. On the Impress the owner grinds, works the tamp lever and steams milk by hand. On the Ninja Luxe Café Premier the owner still matches a recommended grind number, presses a tamper and removes a funnel, but the machine doses by weight and froths milk hands-free in about 90 seconds. On the De'Longhi Magnifica Evo superautomatic, one-touch milk drinks run with automatic dosing. The Meraki needs manual tamping and positioning the jug, and a retailer's test found its built-in grinder weak.\n\nSome products can't be named yet. The Meraki card has no market variants because merakitech.com and bellabarista.co.uk returned 429, so the post can't name the Meraki in either market. The De'Longhi Magnifica Evo has only a US variant (the GB page wasn't checked). The Ninja variants and SKUs (ES601 and ES601UK) come from the catalog's copies of the SharkNinja US and GB pages, retrieved 2026-12-18; those pages weren't re-fetched this run because the catalog recorded HTTP 403 for them on 2026-12-19. The Ninja the US Reddit asker named (Luxe Café Pro ES701) isn't in the catalog, so the Ninja card covers the Premier ES601 only.\n\nNo card needs splitting."
     }
   ]
 }
