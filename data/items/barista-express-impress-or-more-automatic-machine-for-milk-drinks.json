@@ -3,18 +3,19 @@
   "id": "barista-express-impress-or-more-automatic-machine-for-milk-drinks",
   "type": "new-post",
   "niche": "coffee",
-  "status": "drafted",
+  "status": "passed",
   "attempts": 0,
   "revisions": 0,
   "createdAt": "2026-12-20T06:13:32.773Z",
-  "updatedAt": "2026-12-20T20:07:44.397Z",
+  "updatedAt": "2026-12-20T22:06:47.187Z",
   "artifacts": {
     "idea": "data/ideas/barista-express-impress-or-more-automatic-machine-for-milk-drinks.json",
     "idea-judge": "data/idea-scores/barista-express-impress-or-more-automatic-machine-for-milk-drinks.json",
     "research": "data/research/barista-express-impress-or-more-automatic-machine-for-milk-drinks.json",
     "angle": "data/briefs/barista-express-impress-or-more-automatic-machine-for-milk-drinks.json",
     "toolsmith": "data/tools/barista-express-impress-or-more-automatic-machine-for-milk-drinks.json",
-    "writer": "content/drafts/barista-express-impress-or-more-automatic-machine-for-milk-drinks.json"
+    "writer": "content/drafts/barista-express-impress-or-more-automatic-machine-for-milk-drinks.json",
+    "post-judge": "data/reviews/barista-express-impress-or-more-automatic-machine-for-milk-drinks.json"
   },
   "history": [
     {
@@ -51,6 +52,13 @@
       "to": "drafted",
       "by": "writer",
       "reason": "Cards I opened in full with Read in this run: knowledge/machines/ninja-luxe-cafe-premier.md, knowledge/machines/breville-barista-express-impress.md, knowledge/machines/delonghi-magnifica-evo.md, knowledge/machines/bambino-plus.md. I cite only supported claims from these four cards. I followed the brief: who makes the milk drinks picks the machine. The post includes the free latte test, the milk-drink-machine-picker tool, a keep-yours path for Bambino Plus owners with the auto-steam guide link, the pod-switcher link and the closing rule about the smallest purchase.\n\nScoping decisions:\n(1) Every Ninja workflow, calibration, frothing and cleaning claim comes from the GB ES601UK guides (variantId es601uk-gb). The body says they come from the quick start guide for one market's edition. Only the weight dosing, 25 settings and hands-free frothing are stated for both editions (weight-dosing-auto-froth). Research request: read the US ES601 owner's guide so the steps can be unscoped.\n(2) Warranty: the brief's mustInclude asks for the market difference, and the house rules keep warranty and market names out of the body. So I wrote it once, scoped by what the reader sees ('if your guarantee page mentions registering within 28 days…'). For faults the post sends readers to {{brand:ninja-luxe-cafe-premier}} support or the shop. If the lint or judge rejects this, cut that sentence.\n(3) The Magnifica Evo is US-only and the leaveOut says not to name it. I use its claim, unnamed, as 'the one bean-to-cup product page I read, for one market's edition of one model'. It is not in productIds because it is never named with a token.\n(4) The Meraki, the Luxe Café Pro ES701 and the Baratza Encore are not named. The Pro is described only as 'a sibling model from the same range' where Kev's reliability remark is about it.\n\nCard tensions I kept visible: the Ninja frothing section says to hand-wash the whisk after each use, while the cleaning section lists the whisk as dishwasher safe. The body says both. Request: research should check which applies.\n\nofferIds: ninja-luxe-cafe-premier (pick) and breville-barista-express-impress (alternative), as in the brief's touchpoints. This matches the opening verdict, which tells a milk maker who won't steam to buy the assisted auto-froth machine and the one who will to buy the Impress. The Bambino Plus is not offered (keep-yours) and no bean-to-cup model is offered (unnamed, US-only card). No accessory offers: no step uses a descaler or tablets from a card.\n\nChecks I did: product names in the body are all tokens, and I searched for bare 'Ninja', 'Breville', 'Sage', 'Impress', 'Premier', 'Bambino' and 'De'Longhi' outside tokens and the sources section. No market name appears outside the sources section. The phrase 'hands-on review' appears nowhere. The Impress puck procedure keeps the purge advice and both dose corrections with their controls (Dose button, Razor). The Ninja steps keep the knock-out and the wand wipe and purge. Raw description is about 135 characters. The title resolves to 66 characters ({{short}} = 'Barista Express Impress'), so I added a seoTitle of about 55. No time figure appears in the opening; the 30-second, 90-second, 6-minute and 90-minute figures are each attributed to the Ninja guide."
+    },
+    {
+      "at": "2026-12-20T22:06:47.187Z",
+      "from": "drafted",
+      "to": "passed",
+      "by": "post-judge",
+      "reason": "Query: barista express impress or more automatic machine for lattes; pages opened: 3 (https://blog.bestbuy.ca/appliances/small-appliances/breville-barista-express-impress-review, https://learn.surlatable.com/all-about-breville-barista-touch-impress/, https://coffeeblog.co.uk/ninja-luxe-cafe-pro-vs-sage-barista-express-impress/); links: 0 inline, 2 guide (budget 2 inline, 3 guide).\nThe primary query's top results were retailer blogs (Best Buy Canada, Sur La Table) plus a Well+Good roundup. I opened the first two because each partly answers the question. I then ran a second query, \"barista express impress vs ninja luxe cafe lattes reddit\", which returned no Reddit threads. From it I opened coffeeblog.co.uk, the most on-topic page found. I dropped the Tom's Guide comparison because it loaded without its article body.\n\nThe title \"{{short:breville-barista-express-impress}} or an auto-froth machine for daily lattes?\" makes one clear promise and reads the same in both markets, because the short name is \"Barista Express Impress\" everywhere.\n\nThe opening and the ending agree. Both say that if the milk maker won't steam, get the assisted auto-froth machine, not a bean-to-cup machine. Units are dual where the reader acts on them (\"10 kg (22 lb)\"). Product names are all tokens. Both guide links point to published guides, and the tool exists.\n\nThe offers fit the advice. The Ninja is the pick and the Impress is the alternative. The Bambino Plus is not offered, which is right because the post tells owners to keep it.\n\nOne purchase has no offer: the post recommends a bean-to-cup machine for the \"won't touch a portafilter\" branch. That model is unnamed because its card is US-only, so a human reviewing the publish request should know that branch has no offer.\n\nResearch follow-up: the Sur La Table page shows readers weighing the Barista Touch Impress, a Breville machine with automatic milk. The post never mentions it, and the barista-touch card has no milk claims, so the writer couldn't cover it. That is noted as optional, not blocking. The automated checks raised nothing blocking."
     }
   ]
 }
