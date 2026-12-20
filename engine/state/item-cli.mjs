@@ -7,7 +7,7 @@
 //   npm run item -- reject <id> --reason "..."   any active item → rejected
 //   npm run item -- park   <id> --reason "..."   active item → needs_human
 //   npm run item -- reopen <id> --reason "..."   rejected → idea (drops later artifacts)
-//   npm run item -- revise <id> --reason "..."   passed draft → writer again; the reason goes to the writer
+//   npm run item -- revise <id> --reason "..."   passed draft, or a draft stopped at the judge's revision limit → writer again; the reason goes to the writer
 //   add --commit to commit and push the item file to main (same rules as a tick)
 import { join, resolve } from 'node:path';
 import { parseArgs } from 'node:util';
@@ -29,9 +29,12 @@ function target(command, item) {
       return 'rejected';
     case 'park':
       return 'needs_human';
-    case 'revise':
-      if (item.status !== 'passed') throw new Error(`${item.id} is ${item.status}; only passed drafts can be sent back for a human revision`);
+    case 'revise': {
+      // A passed draft, or one that stopped before the judge (its revision limit sends it to needs_human).
+      const stoppedDraft = SIDE_STATES.includes(item.status) && item.resumeStatus === 'drafted';
+      if (item.status !== 'passed' && !stoppedDraft) throw new Error(`${item.id} is ${item.status}; only passed drafts or drafts stopped at the judge can be sent back for a human revision`);
       return 'briefed';
+    }
     case 'reopen':
       if (item.status !== 'rejected') throw new Error(`${item.id} is ${item.status}; only rejected items can be reopened`);
       return initialStatus(item.type);

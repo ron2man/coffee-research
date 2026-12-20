@@ -28,7 +28,10 @@ export function allowedTransitions(item) {
   const flow = FLOWS[item.type];
   if (!flow) throw new Error(`Unknown item type: ${item.type}`);
   if (SIDE_STATES.includes(item.status)) {
-    return [item.resumeStatus, 'rejected'].filter(Boolean);
+    // A draft that stopped before the judge (for example at its revision limit) can also go
+    // back to the writer: a human revision, the same move as drafted → briefed.
+    const humanRevision = item.resumeStatus === 'drafted' ? ['briefed'] : [];
+    return [item.resumeStatus, ...humanRevision, 'rejected'].filter(Boolean);
   }
   const next = flow[item.status];
   if (!next) throw new Error(`Unknown status ${item.status} for type ${item.type}`);

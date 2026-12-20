@@ -57,3 +57,18 @@ test('revise sends a passed draft back to the writer with the note', async (t) =
   await tick({ root, agents: loadAgents().filter((a) => a.name === 'writer'), runner: fakeRunner({ writer: (input) => { seen = input; throw new Error('stop'); } }) });
   assert.match(seen.humanNotes[0].note, /buy a grinder, not a new machine/);
 });
+
+test('revise also sends a draft stopped at the judge revision limit back to the writer', (t) => {
+  const root = sandbox(t);
+  let item = newItem({ id: 'x', niche: 'coffee', by });
+  for (const to of ['idea_approved', 'researched', 'briefed', 'drafted']) item = transition(item, to, { by });
+  saveItem(root, transition({ ...item, revisions: 1 }, 'needs_human', { by: 'post-judge', reason: 'revise limit (1) reached' }));
+  const revised = act(root, 'revise', 'x', { reason: 'Drop the tool embed; the prose covers every step', by: 'ron' });
+  assert.equal(revised.status, 'briefed');
+  assert.equal(revised.resumeStatus, undefined);
+  assert.equal(revised.revisions, 1);
+  // Other stopped items still can't be revised.
+  const early = transition(newItem({ id: 'y', niche: 'coffee', by }), 'idea_approved', { by });
+  saveItem(root, transition(early, 'needs_human', { by: 'research', reason: 'needs a shared card' }));
+  assert.throws(() => act(root, 'revise', 'y', { reason: 'r' }), /only passed drafts or drafts stopped/);
+});

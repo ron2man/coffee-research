@@ -33,6 +33,14 @@ test('side states remember where to resume and only allow resume or reject', () 
   assert.equal(item.resumeStatus, undefined);
 });
 
+test('a draft stopped before the judge can also go back to the writer', () => {
+  let item = newItem({ id: 'x', niche: 'coffee', by });
+  for (const to of ['idea_approved', 'researched', 'briefed', 'drafted']) item = transition(item, to, { by });
+  item = transition(item, 'needs_human', { by, reason: 'revise limit (1) reached' });
+  assert.deepEqual(allowedTransitions(item), ['drafted', 'briefed', 'rejected']);
+  assert.equal(transition(item, 'briefed', { by: 'human' }).status, 'briefed');
+});
+
 test('rejected ideas can be re-scored; measured is terminal', () => {
   const rejected = transition(newItem({ id: 'x', niche: 'coffee', by }), 'rejected', { by });
   assert.deepEqual(allowedTransitions(rejected), ['idea']);
