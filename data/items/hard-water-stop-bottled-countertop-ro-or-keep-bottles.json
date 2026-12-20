@@ -3,17 +3,18 @@
   "id": "hard-water-stop-bottled-countertop-ro-or-keep-bottles",
   "type": "new-post",
   "niche": "coffee",
-  "status": "briefed",
+  "status": "drafted",
   "attempts": 0,
   "revisions": 0,
   "createdAt": "2026-12-18T06:09:42.439Z",
-  "updatedAt": "2026-12-20T10:06:27.959Z",
+  "updatedAt": "2026-12-20T11:07:27.466Z",
   "artifacts": {
     "idea": "data/ideas/hard-water-stop-bottled-countertop-ro-or-keep-bottles.json",
     "idea-judge": "data/idea-scores/hard-water-stop-bottled-countertop-ro-or-keep-bottles.json",
     "research": "data/research/hard-water-stop-bottled-countertop-ro-or-keep-bottles.json",
     "angle": "data/briefs/hard-water-stop-bottled-countertop-ro-or-keep-bottles.json",
-    "toolsmith": "data/tools/hard-water-stop-bottled-countertop-ro-or-keep-bottles.json"
+    "toolsmith": "data/tools/hard-water-stop-bottled-countertop-ro-or-keep-bottles.json",
+    "writer": "content/drafts/hard-water-stop-bottled-countertop-ro-or-keep-bottles.json"
   },
   "history": [
     {
@@ -57,6 +58,13 @@
       "to": "briefed",
       "by": "angle",
       "reason": "There is a distinct contribution: a rule for reading a bottle label (hardness from calcium and magnesium, not dry residue), a per-litre cost check that uses the reader's own numbers (the 12-month filter cap means light users pay a fixed yearly filter cost), and the plain fact that no countertop RO unit's water has been shown ready for a machine without adding minerals back. None of the opened pages does this. Searches: the reader's question as written, site:reddit.com/r/espresso (it returned no Reddit pages, only Home-Barista, which I skipped), and site:coffeeforums.co.uk. Fetches: coffeeforums.co.uk redirected to a tollbit paywall host, so I didn't follow it. Coffee Time thread 1579's public page failed to load, and its API returned only two short, off-topic posts, so it isn't listed. Three pages were reviewed: Seattle Coffee Gear, Bob Vila's M6 review, and Coffee Time thread 2811 through its API (only posts 1 and 127 of 127 loaded). Prices are left out because the post runs in every market. Waterdrop and ZeroWater appear only as touchpoints for the 'When I'd choose differently' case, and both card variants are US-only. Fixed from attempt 1: competitor URLs are plain URIs with no bracketed query strings."
+    },
+    {
+      "at": "2026-12-20T11:07:27.466Z",
+      "from": "briefed",
+      "to": "drafted",
+      "by": "writer",
+      "reason": "Cards opened in full with Read in this run: knowledge/accessories/espresso-water.md, knowledge/accessories/volvic-natural-mineral-water.md, knowledge/accessories/waterdrop-m6.md, knowledge/accessories/zerowater-jug.md. Only supported claims are cited. I used none of the unknown claims (bicarbonate-to-alkalinity, label-composition-maker); the bicarbonate gap appears once in the prose as an unknown. Verdict: keep label-checked bottles. offerIds is empty because the label test needs no purchase. Volvic is what the reader already buys (brief: dont-buy). Waterdrop and ZeroWater are conditional routes and stay in prose only, which follows the brief's 'alternative' touchpoints in spirit but not as offers. Missing cards that would let the post carry offers for the steps it recommends: water hardness test strips and a mineral concentrate for RO/jug water (no doses, makers or prices are researched). Market scoping: the Volvic label and hardness claims (GB variant) sit in sentences scoped to 'one supermarket's listing'. The Waterdrop claims (US variant, tested M6H) are scoped to 'the unit one tester ran'. The bare 'M6H' and 'M6HG' are not written: the M6HG is described as 'a version with a mineral stage'. gb-store-closed is written as 'in one of the markets this site covers', with no market name. Tokens for volvic-natural-mineral-water (GB-only variant) and waterdrop-m6 and zerowater-jug (US-only variants) may not resolve in the other market: please check token rendering, or research the other markets' variants. I avoided {{short:}} for these three because the shortened names would read oddly. Claim statements for owner-countertop-ro-uk-thread and owner-zero-tds-route are narrowed subsets of the card wording, with prices, doses and the 'UK' label removed. Unit conversions (oz to L, in to cm, US gallons to L) are my arithmetic. The point that the 12-month limit comes first at espresso volumes is editorial arithmetic, as the brief allows. No inline links in the body. 'Hands-on review' appears nowhere. Raw description is 147 characters."
     }
   ]
 }
