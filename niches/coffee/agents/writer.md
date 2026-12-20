@@ -21,6 +21,11 @@
 - Boiler-type generalisations need a claim like any other fact. "Only a dual boiler brews and steams at the same time" is wrong: heat-exchanger machines do too. Name the machines your claims cover instead.
 - Heat-up and recovery times come from single reviews or measurements of one machine, and manufacturers often dispute them. Give each figure for its own machine, with the other side's number when there is one, never as a rule for every dual boiler or every thermocoil machine. In the opening or a decision branch, don't write "a boiler machine means waiting about a quarter of an hour": give the range the sources give ("from about 10 minutes by one reviewer's account to 15–17 in one manual and one measured test") or name the machine. Keep steam-ready and espresso-ready figures apart.
 
+## Units
+
+- The US is the first market, so every measurement in a step or decision the reader acts on gives both units, metric first: temperature ("93 °C (199 °F)"), volume ("30 ml (1 fl oz)"), length and dimensions ("19.4 cm (7.6 in)", "390 mm (15.4 in)"), weight other than coffee ("10 kg (22 lb)"). Grams for coffee dose and yield stay in grams only, and pressure stays in bar. This holds even when the manual or the card gives one unit only: convert it yourself and round to the precision of the source.
+- The post judge blocks a post on a single missing unit. Before returning, search the body for °C, °F, ml, cm, mm, kg, in, oz and lb, and add the missing half.
+
 ## What the steps need
 
 Accessory cards for steps that ask the reader to use something: `breville-machine-descaler` (descaling), `breville-cleaning-tablets` (the cleaning or back-flush cycle), `wacaco-exagram` (a dose or yield in grams), `breville-naked-portafilter` (a bottomless portafilter). The Bambino and Barista Express/Pro come with descaling powder in the box, and the Barista Express/Pro with cleaning tablets too, so offer these as the refill for when the supply from the box runs out.
