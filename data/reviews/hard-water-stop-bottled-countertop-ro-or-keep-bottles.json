@@ -1,0 +1,47 @@
+{
+  "scores": {
+    "readerValueVsCompetitors": {
+      "score": 4,
+      "reason": "It settles the decision better than all three opened pages. None of them gives the label sum (\"hardness ≈ 2.497 × calcium + 4.118 × magnesium\"), a cost method (\"RO a year = a year of filters + a year of minerals + the unit's price ÷ the years\"), or the point that the 12-month limit makes \"the filter ... a fixed yearly cost whether you pull two shots a day or ten\". Held at 4 because two blocking items remain: a volume in gallons only, and a jug generalisation that Whole Latte Love's magnesium pitcher contradicts."
+    },
+    "distinctivenessVoice": {
+      "score": 5,
+      "reason": "The first paragraph commits: \"keep buying it for now, but check the label tonight\". It carries one opinion all the way through and has a real \"When I'd choose differently\" section. The voice is human (\"Espresso for one household is what I'd call low volume\"), and the sections don't follow a template."
+    },
+    "honestyAboutLimits": {
+      "score": 5,
+      "reason": "It says once what is unknown: the bicarbonate factor (\"I've left it out rather than guess\"), the owner's scaling (\"the cause is unknown\"), the untested mineral stage, the cartridge price. The how-this-was-put-together section says plainly \"I did not test any water, filter, jug or machine\"."
+    },
+    "evidenceIntegrity": {
+      "score": 4,
+      "reason": "Statements match the claims: Volvic label numbers, the M6H calcium drop from 91.4 to 0.484, 78/54 oz, the ZeroWater TDS table, the quotes from the three retailers. One generalisation fails against an opened page: \"A filter jug doesn't get you out of that either\". Whole Latte Love describes a magnesium-cartridge pitcher that softens water for small-reservoir machines with no remineralising."
+    },
+    "topicFit": {
+      "score": 5,
+      "reason": "It answers the brief's thesis for its reader: keep label-checked bottles unless you will remineralise, and no countertop unit's mineral stage is shown to be espresso-ready. Every mustInclude is there: the label test, the bottles path first, the cost method, the RO practicality check, generic jug wording per market, and an ending that points to the machine maker's support."
+    }
+  },
+  "wouldForward": true,
+  "competitorComparison": [
+    {
+      "url": "https://www.seattlecoffeegear.com/blogs/learning-center/hard-water-espresso-machine",
+      "weGiveThatTheyDont": "How to work out hardness from a label's calcium and magnesium (and why dry residue misleads), a cost-per-year method, and countertop RO specifics: no mineral stage on the tested unit, reject water per tank, footprint and lift-out height. Seattle Coffee Gear covers RO only as plumbed or under-sink and gives no costs."
+    },
+    {
+      "url": "https://www.espressoparts.com/blogs/news/how-water-chemistry-affects-espresso-machines-hardness-chloride-scale-and-ro-water",
+      "weGiveThatTheyDont": "A home reader's decision between bottles, countertop RO and a jug, priced with their own numbers. Espresso Parts covers commercial and plumbed RO, blending and chloride, and leaves out bottled water, jugs, running costs and label reading."
+    },
+    {
+      "url": "https://wholelattelove.com/blog/water-and-your-machine",
+      "weGiveThatTheyDont": "Bottled water as a valid answer and how to check a bottle, a countertop RO practicality check, and filter life against tap-water TDS. Whole Latte Love sells BWT cartridges and pitchers and doesn't cover bottled water, countertop RO or total running cost."
+    }
+  ],
+  "blockingActions": [
+    "Give litres alongside every gallon figure a reader acts on, and say they are US gallons. Rewrite \"it expects 25–40 gallons per filter at 51–200 TDS and 15–25 at 201–300\" as \"25–40 US gallons (about 95–150 L) per filter at 51–200 TDS and 15–25 (about 57–95 L) at 201–300\". Mark the other gallon figures (\"1,100 gallons\", \"8–15 gallons\", \"8 gallons\") as US gallons too, because GB readers read gallons as imperial.",
+    "Reword \"A filter jug doesn't get you out of that either.\" so it covers only jugs that strip water to zero, for example: \"An ion-exchange jug that strips water to zero doesn't get you out of that either.\" Then add one attributed sentence to the filter-jug section: Whole Latte Love suggests a magnesium-cartridge softening pitcher for machines with small reservoirs, which this guide's sources haven't checked against a hardness target or for filter life on very hard water."
+  ],
+  "optionalImprovements": [
+    "Research cards for water hardness test strips and a mineral concentrate whose maker gives a dose. The ending tells readers to get both (\"use hardness test strips\", \"find a mineral concentrate whose maker gives a dose\"), but the post can't carry offers for them yet.",
+    "Consider citing Espresso Parts' range (hardness of about 40–100 ppm is useful for espresso, and above about 120 adds scale) as a second source for the \"pick one under 120\" bottle rule. The rule currently rests on a single retailer's bands."
+  ]
+}

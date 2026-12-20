@@ -3,18 +3,19 @@
   "id": "hard-water-stop-bottled-countertop-ro-or-keep-bottles",
   "type": "new-post",
   "niche": "coffee",
-  "status": "drafted",
+  "status": "briefed",
   "attempts": 0,
-  "revisions": 0,
+  "revisions": 1,
   "createdAt": "2026-12-18T06:09:42.439Z",
-  "updatedAt": "2026-12-20T11:07:27.466Z",
+  "updatedAt": "2026-12-20T12:06:56.984Z",
   "artifacts": {
     "idea": "data/ideas/hard-water-stop-bottled-countertop-ro-or-keep-bottles.json",
     "idea-judge": "data/idea-scores/hard-water-stop-bottled-countertop-ro-or-keep-bottles.json",
     "research": "data/research/hard-water-stop-bottled-countertop-ro-or-keep-bottles.json",
     "angle": "data/briefs/hard-water-stop-bottled-countertop-ro-or-keep-bottles.json",
     "toolsmith": "data/tools/hard-water-stop-bottled-countertop-ro-or-keep-bottles.json",
-    "writer": "content/drafts/hard-water-stop-bottled-countertop-ro-or-keep-bottles.json"
+    "writer": "content/drafts/hard-water-stop-bottled-countertop-ro-or-keep-bottles.json",
+    "post-judge": "data/reviews/hard-water-stop-bottled-countertop-ro-or-keep-bottles.json"
   },
   "history": [
     {
@@ -65,6 +66,13 @@
       "to": "drafted",
       "by": "writer",
       "reason": "Cards opened in full with Read in this run: knowledge/accessories/espresso-water.md, knowledge/accessories/volvic-natural-mineral-water.md, knowledge/accessories/waterdrop-m6.md, knowledge/accessories/zerowater-jug.md. Only supported claims are cited. I used none of the unknown claims (bicarbonate-to-alkalinity, label-composition-maker); the bicarbonate gap appears once in the prose as an unknown. Verdict: keep label-checked bottles. offerIds is empty because the label test needs no purchase. Volvic is what the reader already buys (brief: dont-buy). Waterdrop and ZeroWater are conditional routes and stay in prose only, which follows the brief's 'alternative' touchpoints in spirit but not as offers. Missing cards that would let the post carry offers for the steps it recommends: water hardness test strips and a mineral concentrate for RO/jug water (no doses, makers or prices are researched). Market scoping: the Volvic label and hardness claims (GB variant) sit in sentences scoped to 'one supermarket's listing'. The Waterdrop claims (US variant, tested M6H) are scoped to 'the unit one tester ran'. The bare 'M6H' and 'M6HG' are not written: the M6HG is described as 'a version with a mineral stage'. gb-store-closed is written as 'in one of the markets this site covers', with no market name. Tokens for volvic-natural-mineral-water (GB-only variant) and waterdrop-m6 and zerowater-jug (US-only variants) may not resolve in the other market: please check token rendering, or research the other markets' variants. I avoided {{short:}} for these three because the shortened names would read oddly. Claim statements for owner-countertop-ro-uk-thread and owner-zero-tds-route are narrowed subsets of the card wording, with prices, doses and the 'UK' label removed. Unit conversions (oz to L, in to cm, US gallons to L) are my arithmetic. The point that the 12-month limit comes first at espresso volumes is editorial arithmetic, as the brief allows. No inline links in the body. 'Hands-on review' appears nowhere. Raw description is 147 characters."
+    },
+    {
+      "at": "2026-12-20T12:06:56.984Z",
+      "from": "drafted",
+      "to": "briefed",
+      "by": "post-judge",
+      "reason": "Query: hard water espresso machine countertop RO or bottled water; pages opened: 3 (https://www.seattlecoffeegear.com/blogs/learning-center/hard-water-espresso-machine, https://www.espressoparts.com/blogs/news/how-water-chemistry-affects-espresso-machines-hardness-chloride-scale-and-ro-water, https://wholelattelove.com/blog/water-and-your-machine); links: 0 inline, 0 guide (budget 2 inline, 3 guide).\nDropped pages: home-barista.com results (niche rule, 403), clivecoffee.com (403), and breville.com support article ka0QU000002VvldYAC (loaded but showed only \"Article is unavailable\").\nThis is a strong draft. Its distinct contribution holds up against all three pages: the label sum (2.497 Ca + 4.118 Mg, with dry residue shown not to be hardness), a fill-in cost-per-year method, and the 12-month filter cap that makes RO a fixed cost for a light user. No opened page does any of these, or covers countertop RO practicalities. Two things block it.\n(1) Units: a step the reader acts on gives volume in US gallons only: \"it expects 25–40 gallons per filter at 51–200 TDS and 15–25 at 201–300\". A GB reader will also read \"gallons\" as imperial gallons throughout.\n(2) A page opened in this run contradicts the opening line \"A filter jug doesn't get you out of that either.\" Whole Latte Love's water page suggests a magnesium-cartridge pitcher (BWT AQUAlizer) that softens water for machines with small reservoirs, with no remineralising step. The jug section only covers carbon jugs and strip-to-zero ion-exchange jugs.\nThe title \"Stop buying bottled water for your machine? Read the label first\" makes one problem-first promise and reads the same in every market. Tokens for GB-only and US-only cards fall back to the other variant's name (engine/state/tokens.mjs:14), so they render in both markets. The ZeroWater mention carries a check-you-can-buy-cartridges caveat.\nOffers: offerIds is empty, which is right for the keep-your-bottles verdict. But the ending tells readers to buy hardness test strips and a mineral concentrate, and neither has a card or offer. A human reviewing the publish request should know this. It needs research cards, not a hold."
     }
   ]
 }
