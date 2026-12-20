@@ -3,13 +3,14 @@
   "id": "barista-express-impress-or-more-automatic-machine-for-milk-drinks",
   "type": "new-post",
   "niche": "coffee",
-  "status": "idea",
+  "status": "idea_approved",
   "attempts": 0,
   "revisions": 0,
   "createdAt": "2026-12-20T06:13:32.773Z",
-  "updatedAt": "2026-12-20T06:13:32.773Z",
+  "updatedAt": "2026-12-20T16:07:01.979Z",
   "artifacts": {
-    "idea": "data/ideas/barista-express-impress-or-more-automatic-machine-for-milk-drinks.json"
+    "idea": "data/ideas/barista-express-impress-or-more-automatic-machine-for-milk-drinks.json",
+    "idea-judge": "data/idea-scores/barista-express-impress-or-more-automatic-machine-for-milk-drinks.json"
   },
   "history": [
     {
@@ -18,6 +19,13 @@
       "to": "idea",
       "by": "idea",
       "reason": "generated"
+    },
+    {
+      "at": "2026-12-20T16:07:01.979Z",
+      "from": "idea",
+      "to": "idea_approved",
+      "by": "idea-judge",
+      "reason": "Advanced as the only card and inside the focus (Barista Express Impress, pods-to-espresso): four recent US r/espresso asks plus a UK Mumsnet ask, which the card wrongly filed as support only, give 20/30. The guide owns the reader whose household splits on how hands-on to be (Impress vs Ninja, Meraki or a superautomatic), not the Bambino Plus plus grinder vs all-in-one choice covered by the published first-espresso-setup guide. Feasibility is only partly verified: research must open the Ninja and Meraki specs."
     }
   ]
 }
