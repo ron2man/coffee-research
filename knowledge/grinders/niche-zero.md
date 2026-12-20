@@ -21,7 +21,7 @@
     {"id": "niche-calibration", "url": "https://www.nichecoffee.co.uk/blogs/exploring-coffee/how-to-calibrate-your-grinder-for-optimum-performance", "type": "manufacturer", "accessedAt": "2026-11-27"},
     {"id": "niche-manual", "url": "https://cdn.shopify.com/s/files/1/0081/2076/2450/files/Niche_Zero_IFU.pdf?v=1617928737", "type": "manufacturer", "accessedAt": "2026-11-27"},
     {"id": "niche-shipping", "url": "https://www.nichecoffee.co.uk/policies/shipping-policy", "type": "manufacturer", "accessedAt": "2026-11-28"},
-    {"id": "coffeetime-3204", "url": "https://coffeetime.freeflarum.com/api/discussions/3204", "type": "owner-report", "accessedAt": "2026-12-14"},
+    {"id": "coffeetime-3204", "url": "https://coffeetime.freeflarum.com/d/3204", "type": "owner-report", "accessedAt": "2026-12-14"},
     {"id": "niche-conical-vs-flat", "url": "https://www.nichecoffee.co.uk/blogs/exploring-coffee/conical-vs-flat-burr-grinders-which-are-the-best", "type": "manufacturer", "accessedAt": "2026-12-17"},
     {"id": "coffeeblog-expensive-grinder", "url": "https://coffeeblog.co.uk/worth-buying-expensive-coffee-grinder/", "type": "owner-report", "accessedAt": "2026-12-17"},
     {"id": "niche-zero-page-catalog", "url": "https://www.nichecoffee.co.uk/products/niche-zero", "type": "manufacturer", "accessedAt": "2026-11-28"}

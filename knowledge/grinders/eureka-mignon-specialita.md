@@ -16,7 +16,7 @@
       "accessedAt": "2026-11-21"
     },
     {"id": "mignon-handbook", "url": "https://www.eureka.co.it/public/files/catalogo/20/Mignon%20-%20User%20Manual.pdf", "type": "manufacturer", "accessedAt": "2026-11-26"},
-    {"id": "coffeetime-3710", "url": "https://coffeetime.freeflarum.com/api/discussions/3710", "type": "owner-report", "accessedAt": "2026-12-14"},
+    {"id": "coffeetime-3710", "url": "https://coffeetime.freeflarum.com/d/3710", "type": "owner-report", "accessedAt": "2026-12-14"},
     {"id": "specialita-silent-range-page", "url": "https://www.eureka.co.it/en/products/eureka%2B1920/prosumer%2Bgrinders/silent%2Brange/20/", "type": "manufacturer", "accessedAt": "2026-11-26"}
   ],
   "claims": [

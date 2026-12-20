@@ -10,7 +10,7 @@
   "variants": [],
   "sources": [
     {"id": "philos-manual", "url": "https://lamarzoccousa.com/documents/mazzer-philos-operating-manual/", "type": "manufacturer", "accessedAt": "2026-12-14"},
-    {"id": "coffeetime-4009", "url": "https://coffeetime.freeflarum.com/api/discussions/4009", "type": "owner-report", "accessedAt": "2026-12-14"},
+    {"id": "coffeetime-4009", "url": "https://coffeetime.freeflarum.com/d/4009", "type": "owner-report", "accessedAt": "2026-12-14"},
     {"id": "tomsguide-blind-test", "url": "https://www.tomsguide.com/home/coffee-makers/im-an-ex-barista-and-this-usd300-coffee-grinder-just-matched-a-usd1-500-grinder-in-a-blind-taste-test-im-genuinely-shocked", "type": "professional-test", "accessedAt": "2026-12-17"},
     {"id": "mazzer-philos-page", "url": "https://www.mazzer.com/en/products/philos/", "type": "manufacturer", "accessedAt": "2026-12-17"}
   ],
