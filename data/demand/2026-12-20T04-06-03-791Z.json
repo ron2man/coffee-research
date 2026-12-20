@@ -1,0 +1,2670 @@
+{
+  "date": "2026-12-20",
+  "queries": [
+    {
+      "market": "US",
+      "q": "breville oracle dual boiler",
+      "source": "focus:breville-oracle-dual-boiler",
+      "suggestions": [
+        "breville oracle dual boiler espresso machine",
+        "breville oracle dual boiler review",
+        "breville oracle dual boiler vs oracle jet",
+        "breville oracle dual boiler sale",
+        "breville oracle dual boiler espresso machine review",
+        "breville oracle dual boiler bes995",
+        "breville oracle dual boiler black friday",
+        "breville oracle dual boiler vs oracle touch",
+        "breville oracle dual boiler vs meraki"
+      ]
+    },
+    {
+      "market": "US",
+      "q": "breville oracle touch",
+      "source": "focus:breville-oracle-touch",
+      "suggestions": [
+        "breville oracle touch espresso machine",
+        "breville oracle touch vs oracle jet",
+        "breville oracle touch dual boiler",
+        "breville oracle touch bes990",
+        "breville oracle touch water filter",
+        "breville oracle touch review",
+        "breville oracle touch parts",
+        "breville oracle touch portafilter size",
+        "breville oracle touch water filter replacement"
+      ]
+    },
+    {
+      "market": "US",
+      "q": "breville barista express impress",
+      "source": "focus:breville-barista-express-impress",
+      "suggestions": [
+        "breville barista express impress espresso machine",
+        "breville barista express impress review",
+        "breville barista express impress vs barista express",
+        "breville barista express impress blinking red light",
+        "breville barista express impress descale",
+        "breville barista express impress manual",
+        "breville barista express impress cleaning cycle",
+        "breville barista express impress red light solid",
+        "breville barista express impress touch"
+      ]
+    },
+    {
+      "market": "US",
+      "q": "upgrade from nespresso",
+      "source": "journey:pods-to-espresso",
+      "suggestions": [
+        "upgrade from nespresso reddit",
+        "upgrade from nespresso vertuo",
+        "best upgrade from nespresso",
+        "upgrade nespresso machine",
+        "can i upgrade my nespresso machine",
+        "can i change my nespresso subscription",
+        "nespresso next first use"
+      ]
+    },
+    {
+      "market": "US",
+      "q": "grinder for breville bambino",
+      "source": "journey:first-grinder",
+      "suggestions": [
+        "grinder for breville bambino plus",
+        "grinder for breville bambino reddit",
+        "best grinder for breville bambino",
+        "best grinder for breville bambino plus",
+        "coffee grinder for breville bambino",
+        "espresso grinder for breville bambino",
+        "best grinder for breville bambino reddit",
+        "coffee grinder for breville bambino plus",
+        "best grinder for breville bambino plus reddit"
+      ]
+    },
+    {
+      "market": "US",
+      "q": "breville barista touch grinder upgrade",
+      "source": "journey:built-in-to-separate-grinder",
+      "suggestions": [
+        "breville barista touch grind size",
+        "breville barista touch grind settings",
+        "breville barista grinder not working"
+      ]
+    },
+    {
+      "market": "US",
+      "q": "upgrade from gaggia classic",
+      "source": "journey:move-up-to-prosumer",
+      "suggestions": [
+        "upgrade from gaggia classic pro",
+        "upgrade gaggia classic steam wand",
+        "upgrade gaggia classic pro steam wand",
+        "is the gaggia classic worth it",
+        "how long does a gaggia classic last"
+      ]
+    },
+    {
+      "market": "US",
+      "q": "upgrade from breville smart grinder pro",
+      "source": "journey:grinder-step-up",
+      "suggestions": [
+        "breville smart grinder pro review",
+        "breville smart grinder pro",
+        "breville smart grinder pro vs baratza encore esp",
+        "breville smart grinder pro reddit",
+        "breville smart grinder pro manual",
+        "breville smart grinder pro vs baratza encore",
+        "breville smart grinder pro espresso setting",
+        "breville smart grinder pro parts",
+        "breville smart grinder pro sea salt"
+      ]
+    },
+    {
+      "market": "GB",
+      "q": "sage oracle dual boiler",
+      "source": "focus:breville-oracle-dual-boiler",
+      "suggestions": [
+        "sage oracle dual boiler coffee machine",
+        "sage oracle dual boiler review",
+        "sage oracle dual boiler refurbished",
+        "sage oracle dual boiler black friday",
+        "sage oracle dual boiler manual",
+        "sage oracle dual boiler dimensions",
+        "sage oracle dual boiler best price",
+        "sage oracle dual boiler vs jet",
+        "sage oracle dual boiler vs jura z10"
+      ]
+    },
+    {
+      "market": "GB",
+      "q": "sage oracle touch",
+      "source": "focus:breville-oracle-touch",
+      "suggestions": [
+        "sage oracle touch coffee machine",
+        "sage oracle touch review",
+        "sage oracle touch vs oracle jet",
+        "sage oracle touch dual boiler",
+        "sage oracle touch ses990",
+        "sage oracle touch water filter",
+        "sage oracle touch descaling",
+        "sage oracle touch repair",
+        "sage oracle touch manual"
+      ]
+    },
+    {
+      "market": "GB",
+      "q": "sage barista express impress",
+      "source": "focus:breville-barista-express-impress",
+      "suggestions": [
+        "sage barista express impress review",
+        "sage barista express impress manual",
+        "sage barista express impress red light flashing",
+        "sage barista express impress descale",
+        "sage barista express impress coffee machine",
+        "sage barista express impress touch",
+        "sage barista express impress bean to cup coffee machine",
+        "sage barista express impress cleaning cycle",
+        "sage barista express impress vs express"
+      ]
+    },
+    {
+      "market": "GB",
+      "q": "upgrade from nespresso",
+      "source": "journey:pods-to-espresso",
+      "suggestions": [
+        "upgrade from nespresso reddit",
+        "upgrade from nespresso vertuo",
+        "best upgrade from nespresso",
+        "upgrade nespresso machine",
+        "can i upgrade my nespresso machine",
+        "can i change my nespresso subscription",
+        "nespresso next first use"
+      ]
+    },
+    {
+      "market": "GB",
+      "q": "grinder for sage bambino",
+      "source": "journey:first-grinder",
+      "suggestions": [
+        "grinder for sage bambino plus",
+        "grinder for sage bambino reddit",
+        "best grinder for sage bambino plus",
+        "best grinder for sage bambino",
+        "coffee grinder for sage bambino",
+        "best coffee grinder for sage bambino",
+        "best coffee grinder for sage bambino plus",
+        "sage grinder settings for bambino",
+        "sage bambino how to use"
+      ]
+    },
+    {
+      "market": "GB",
+      "q": "sage barista touch grinder upgrade",
+      "source": "journey:built-in-to-separate-grinder",
+      "suggestions": [
+        "breville barista touch grinder upgrade",
+        "sage barista touch grinder issues",
+        "sage barista grinder not working",
+        "sage barista touch grind settings",
+        "sage barista express grinder not working"
+      ]
+    },
+    {
+      "market": "GB",
+      "q": "upgrade from gaggia classic",
+      "source": "journey:move-up-to-prosumer",
+      "suggestions": [
+        "upgrade from gaggia classic pro",
+        "upgrade gaggia classic steam wand",
+        "upgrade gaggia classic pro steam wand",
+        "is the gaggia classic worth it",
+        "how long does a gaggia classic last"
+      ]
+    },
+    {
+      "market": "GB",
+      "q": "upgrade from sage smart grinder pro",
+      "source": "journey:grinder-step-up",
+      "suggestions": [
+        "sage smart grinder pro upgrade",
+        "sage smart grinder pro review",
+        "sage smart grinder pro vs baratza encore esp",
+        "sage smart grinder pro reddit",
+        "sage smart grinder pro manual",
+        "sage smart grinder pro single dose hopper",
+        "sage smart grinder pro vs dose control",
+        "sage smart grinder pro espresso setting",
+        "sage smart grinder pro bcg820",
+        "sage smart grinder pro vs df54"
+      ]
+    },
+    {
+      "market": "US",
+      "q": "breville oracle dual boiler problems",
+      "source": "focus:breville-oracle-dual-boiler",
+      "suggestions": [
+        "breville oracle dual boiler troubleshooting",
+        "breville oracle dual boiler repair",
+        "breville oracle dual boiler steam.wand not working",
+        "breville oracle vs dual boiler"
+      ]
+    },
+    {
+      "market": "US",
+      "q": "breville oracle touch problems",
+      "source": "focus:breville-oracle-touch",
+      "suggestions": [
+        "breville oracle touch repair",
+        "breville oracle touch troubleshooting",
+        "breville oracle touch repair near me",
+        "breville oracle touch repair manual",
+        "breville oracle touch not working",
+        "breville oracle touch troubleshooting manual",
+        "breville oracle touch tamping problems",
+        "breville oracle touch grinder problems",
+        "breville oracle touch common problems"
+      ]
+    },
+    {
+      "market": "US",
+      "q": "breville barista express impress problems",
+      "source": "focus:breville-barista-express-impress",
+      "suggestions": [
+        "breville barista express impress troubleshooting pdf",
+        "breville barista express impress troubleshooting",
+        "breville barista express impress troubleshooting low pressure",
+        "breville barista express impress not working",
+        "breville barista express impress repair",
+        "breville barista express impress troubleshooting guide",
+        "the barista express impress troubleshooting",
+        "breville barista express impress grinder not working",
+        "breville barista express impress steamer not working"
+      ]
+    },
+    {
+      "market": "US",
+      "q": "nespresso to espresso machine",
+      "source": "journey:pods-to-espresso",
+      "suggestions": [
+        "nespresso espresso machine with milk frother",
+        "nespresso espresso machine with frother",
+        "nespresso espresso machine pods",
+        "nespresso espresso machine reviews",
+        "nespresso espresso machine mini",
+        "nespresso espresso machine delonghi",
+        "nespresso espresso machine original",
+        "nespresso espresso machine breville",
+        "nespresso espresso machine reddit"
+      ]
+    },
+    {
+      "market": "US",
+      "q": "do i need a grinder for breville bambino",
+      "source": "journey:first-grinder",
+      "suggestions": [
+        "do i need a grinder with breville bambino plus",
+        "breville bambino plus grind size",
+        "breville bambino tamper size",
+        "best grind for breville bambino",
+        "does the breville bambino grind coffee beans",
+        "is the breville bambino worth it"
+      ]
+    },
+    {
+      "market": "US",
+      "q": "breville barista express separate grinder",
+      "source": "journey:built-in-to-separate-grinder",
+      "suggestions": [
+        "breville barista express vs separate grinder",
+        "breville barista express vs bambino and separate grinder",
+        "breville barista express grind amount",
+        "breville barista express how to remove grinder",
+        "breville barista express grinder problems",
+        "breville barista express grind size"
+      ]
+    },
+    {
+      "market": "US",
+      "q": "upgrade from rancilio silvia",
+      "source": "journey:move-up-to-prosumer",
+      "suggestions": [
+        "rancilio silvia alternatives",
+        "is rancilio silvia worth it",
+        "how long does a rancilio silvia last",
+        "rancilio silvia v6 e review"
+      ]
+    },
+    {
+      "market": "US",
+      "q": "upgrade from baratza encore esp",
+      "source": "journey:grinder-step-up",
+      "suggestions": [
+        "upgrade from baratza encore esp reddit",
+        "upgrade baratza encore for espresso",
+        "is the baratza encore good for espresso"
+      ]
+    },
+    {
+      "market": "GB",
+      "q": "sage oracle dual boiler problems",
+      "source": "focus:breville-oracle-dual-boiler",
+      "suggestions": [
+        "sage oracle dual boiler troubleshooting",
+        "sage oracle vs dual boiler",
+        "sage dual boiler alternative",
+        "sage dual boiler dimensions"
+      ]
+    },
+    {
+      "market": "GB",
+      "q": "sage oracle touch problems",
+      "source": "focus:breville-oracle-touch",
+      "suggestions": [
+        "sage oracle touch troubleshooting",
+        "sage oracle touch grinder problem",
+        "sage oracle touch tamper not working",
+        "sage oracle touch screen not working",
+        "sage oracle touch grinder not working",
+        "sage oracle touch display not working",
+        "sage oracle touch tamper problem",
+        "sage oracle touch review"
+      ]
+    },
+    {
+      "market": "GB",
+      "q": "sage barista express impress problems",
+      "source": "focus:breville-barista-express-impress",
+      "suggestions": [
+        "breville barista express impress problems",
+        "sage barista express impress troubleshooting",
+        "breville barista express impress troubleshooting pdf",
+        "breville barista express impress troubleshooting",
+        "breville barista express impress troubleshooting low pressure",
+        "breville barista express impress not working",
+        "breville barista express impress troubleshooting guide",
+        "sage barista express impress grinder not working",
+        "sage barista express impress steamer not working"
+      ]
+    },
+    {
+      "market": "GB",
+      "q": "nespresso to espresso machine",
+      "source": "journey:pods-to-espresso",
+      "suggestions": [
+        "nespresso espresso machine with milk frother",
+        "nespresso espresso machine with frother",
+        "nespresso espresso machine pods",
+        "nespresso espresso machine reviews",
+        "nespresso espresso machine mini",
+        "nespresso espresso machine delonghi",
+        "nespresso espresso machine original",
+        "nespresso espresso machine breville",
+        "nespresso espresso machine reddit"
+      ]
+    },
+    {
+      "market": "GB",
+      "q": "do i need a grinder for sage bambino",
+      "source": "journey:first-grinder",
+      "suggestions": []
+    },
+    {
+      "market": "GB",
+      "q": "sage barista express separate grinder",
+      "source": "journey:built-in-to-separate-grinder",
+      "suggestions": [
+        "breville barista express separate grinder",
+        "breville barista express vs separate grinder",
+        "sage barista express remove grinder",
+        "sage barista express grinder not working",
+        "sage barista express not grinding",
+        "sage barista express how to clean grinder",
+        "sage barista express grind amount"
+      ]
+    },
+    {
+      "market": "GB",
+      "q": "upgrade from rancilio silvia",
+      "source": "journey:move-up-to-prosumer",
+      "suggestions": [
+        "rancilio silvia alternatives",
+        "is rancilio silvia worth it",
+        "how long does a rancilio silvia last",
+        "rancilio silvia v6 e review"
+      ]
+    },
+    {
+      "market": "GB",
+      "q": "upgrade from baratza encore esp",
+      "source": "journey:grinder-step-up",
+      "suggestions": [
+        "upgrade from baratza encore esp reddit",
+        "upgrade baratza encore for espresso",
+        "is the baratza encore good for espresso"
+      ]
+    },
+    {
+      "market": "US",
+      "q": "breville oracle dual boiler grinder",
+      "source": "focus:breville-oracle-dual-boiler",
+      "suggestions": [
+        "breville oracle dual boiler not grinding",
+        "breville oracle vs dual boiler",
+        "breville oracle touch vs dual boiler"
+      ]
+    },
+    {
+      "market": "US",
+      "q": "breville oracle touch grinder",
+      "source": "focus:breville-oracle-touch",
+      "suggestions": [
+        "breville oracle touch grinder not working",
+        "breville oracle touch grinder making loud noise",
+        "breville oracle touch grinder issues",
+        "breville oracle touch grinder cleaning",
+        "breville oracle touch grinder replacement",
+        "breville oracle touch grinder overheating",
+        "breville oracle touch grinder adjustment",
+        "breville oracle touch grinder parts",
+        "breville oracle touch grinder jammed"
+      ]
+    },
+    {
+      "market": "US",
+      "q": "breville barista express impress grinder",
+      "source": "focus:breville-barista-express-impress",
+      "suggestions": [
+        "breville barista express impress grinder cleaning",
+        "breville barista express impress grinder not working",
+        "breville barista express impress grinder stuck",
+        "breville barista express impress grinder review",
+        "breville barista express impress grinder settings",
+        "breville barista express impress grinder adjustment",
+        "breville barista express impress grinder button flashing",
+        "breville barista express impress grinder noise",
+        "breville barista express impress grinder replacement"
+      ]
+    },
+    {
+      "market": "US",
+      "q": "switching from nespresso to",
+      "source": "journey:pods-to-espresso",
+      "suggestions": [
+        "switching from keurig to nespresso",
+        "can i change my nespresso subscription",
+        "how to switch on nespresso",
+        "how to change nespresso subscription"
+      ]
+    },
+    {
+      "market": "US",
+      "q": "first espresso grinder",
+      "source": "journey:first-grinder",
+      "suggestions": [
+        "first espresso grinder reddit",
+        "best first espresso grinder",
+        "best first espresso grinder reddit",
+        "good first espresso grinder",
+        "clean coffee grinder before first use",
+        "difference between coffee grinder and espresso grinder",
+        "coffee grinder first use",
+        "what type of grinder is best for espresso"
+      ]
+    },
+    {
+      "market": "US",
+      "q": "built in grinder vs separate grinder",
+      "source": "journey:built-in-to-separate-grinder",
+      "suggestions": []
+    },
+    {
+      "market": "US",
+      "q": "upgrade from breville barista express to dual boiler",
+      "source": "journey:move-up-to-prosumer",
+      "suggestions": []
+    },
+    {
+      "market": "US",
+      "q": "is the niche zero worth it",
+      "source": "journey:grinder-step-up",
+      "suggestions": [
+        "is the niche zero still worth it",
+        "is niche zero worth it reddit",
+        "is niche zero still worth it in 2026",
+        "is niche zero still worth it in 2025",
+        "niche zero review"
+      ]
+    },
+    {
+      "market": "GB",
+      "q": "sage oracle dual boiler grinder",
+      "source": "focus:breville-oracle-dual-boiler",
+      "suggestions": [
+        "sage oracle vs dual boiler",
+        "sage dual boiler alternative",
+        "sage dual boiler dimensions"
+      ]
+    },
+    {
+      "market": "GB",
+      "q": "sage oracle touch grinder",
+      "source": "focus:breville-oracle-touch",
+      "suggestions": [
+        "sage oracle touch grinder problem",
+        "sage oracle touch grinder replacement",
+        "sage oracle touch grinder not working",
+        "sage oracle touch grinder jammed",
+        "sage oracle touch grinding too much coffee",
+        "sage oracle touch clean grinder",
+        "sage oracle touch remove grinder",
+        "sage oracle touch not grinding",
+        "sage oracle touch instructions"
+      ]
+    },
+    {
+      "market": "GB",
+      "q": "sage barista express impress grinder",
+      "source": "focus:breville-barista-express-impress",
+      "suggestions": [
+        "sage barista express impress grinder not working",
+        "sage barista express impress grinder settings",
+        "sage barista express impress grinder stuck",
+        "sage barista express impress grinder cleaning",
+        "sage barista express impress grinder review",
+        "breville barista express impress grinder not working",
+        "breville barista express impress grinder",
+        "breville barista express impress grinder stuck",
+        "breville barista express impress grinder cleaning"
+      ]
+    },
+    {
+      "market": "GB",
+      "q": "switching from nespresso to",
+      "source": "journey:pods-to-espresso",
+      "suggestions": [
+        "switching from keurig to nespresso",
+        "can i change my nespresso subscription",
+        "how to switch on nespresso",
+        "how to change nespresso subscription"
+      ]
+    },
+    {
+      "market": "GB",
+      "q": "first espresso grinder",
+      "source": "journey:first-grinder",
+      "suggestions": [
+        "first espresso grinder reddit",
+        "best first espresso grinder",
+        "best first espresso grinder reddit",
+        "good first espresso grinder",
+        "clean coffee grinder before first use",
+        "difference between coffee grinder and espresso grinder",
+        "coffee grinder first use",
+        "what type of grinder is best for espresso"
+      ]
+    },
+    {
+      "market": "GB",
+      "q": "built in grinder vs separate grinder",
+      "source": "journey:built-in-to-separate-grinder",
+      "suggestions": []
+    },
+    {
+      "market": "GB",
+      "q": "upgrade from sage barista express to dual boiler",
+      "source": "journey:move-up-to-prosumer",
+      "suggestions": []
+    },
+    {
+      "market": "GB",
+      "q": "is the niche zero worth it",
+      "source": "journey:grinder-step-up",
+      "suggestions": [
+        "is the niche zero still worth it",
+        "is niche zero worth it reddit",
+        "is niche zero still worth it in 2026",
+        "is niche zero still worth it in 2025",
+        "niche zero review"
+      ]
+    },
+    {
+      "market": "US",
+      "q": "breville oracle dual boiler tips",
+      "source": "focus:breville-oracle-dual-boiler",
+      "suggestions": [
+        "breville oracle dual boiler instructions",
+        "breville oracle dual boiler cleaning instructions",
+        "how often to descale breville dual boiler",
+        "how to descale breville dual boiler",
+        "breville oracle descale instructions"
+      ]
+    },
+    {
+      "market": "US",
+      "q": "breville oracle touch tips",
+      "source": "focus:breville-oracle-touch",
+      "suggestions": [
+        "breville oracle touch instructions",
+        "breville oracle touch tips and tricks",
+        "breville oracle touch descale instructions",
+        "breville oracle touch cleaning instructions",
+        "breville oracle touch storage instructions",
+        "breville oracle touch best price"
+      ]
+    },
+    {
+      "market": "US",
+      "q": "breville barista express impress tips",
+      "source": "focus:breville-barista-express-impress",
+      "suggestions": [
+        "breville barista express impress tips and tricks",
+        "breville barista express impress instructions",
+        "breville barista express impress guide",
+        "breville barista express impress help",
+        "the barista express impress instructions",
+        "breville barista express impress descale instructions",
+        "breville barista express impress cleaning instructions",
+        "breville barista express impress espresso machine instructions",
+        "breville barista express impress user guide"
+      ]
+    },
+    {
+      "market": "US",
+      "q": "nespresso vs bean to cup",
+      "source": "journey:pods-to-espresso",
+      "suggestions": [
+        "nespresso vs bean to cup cost",
+        "nespresso vs bean to cup machine",
+        "nespresso vs bean to cup reddit",
+        "nespresso vertuo vs bean to cup",
+        "nespresso pods vs bean to cup",
+        "nespresso bean to cup coffee machine",
+        "bean to cup coffee machine vs nespresso",
+        "are bean to cup machines better than nespresso",
+        "is bean to cup cheaper than nespresso"
+      ]
+    },
+    {
+      "market": "US",
+      "q": "pre ground coffee for espresso machine",
+      "source": "journey:first-grinder",
+      "suggestions": [
+        "pre ground coffee for espresso machine reddit",
+        "best pre ground coffee for espresso machine",
+        "pre ground coffee beans for espresso machine",
+        "best pre ground coffee for espresso machine reddit",
+        "best pre ground coffee for espresso machine uk",
+        "good pre ground coffee for espresso machine",
+        "pre ground coffee too fine for espresso machine",
+        "can you buy pre ground coffee for espresso machine",
+        "can you use pre ground coffee for espresso machine"
+      ]
+    },
+    {
+      "market": "US",
+      "q": "heat exchanger vs dual boiler",
+      "source": "journey:move-up-to-prosumer",
+      "suggestions": [
+        "heat exchanger vs dual boiler espresso machine",
+        "heat exchanger vs dual boiler coffee machine",
+        "heat exchanger vs dual boiler reddit",
+        "heat exchanger vs dual boiler espresso",
+        "heat exchanger vs dual boiler for home use",
+        "heat exchanger or dual boiler",
+        "heat exchanger vs double boiler espresso machine",
+        "heat exchanger or dual boiler espresso machine",
+        "heat exchanger vs dual boiler vs thermoblock"
+      ]
+    },
+    {
+      "market": "US",
+      "q": "df64 vs eureka mignon",
+      "source": "journey:grinder-step-up",
+      "suggestions": [
+        "df64 vs eureka mignon zero",
+        "df64 vs eureka mignon zero 55s",
+        "df64 vs eureka mignon zero 65",
+        "df64 vs eureka mignon specialita",
+        "df64 vs eureka mignon silenzio",
+        "df64 vs eureka mignon oro",
+        "df64 vs eureka mignon reddit",
+        "df64 vs eureka mignon single dose",
+        "df64 vs eureka mignon manuale"
+      ]
+    },
+    {
+      "market": "GB",
+      "q": "sage oracle dual boiler tips",
+      "source": "focus:breville-oracle-dual-boiler",
+      "suggestions": [
+        "sage oracle vs dual boiler",
+        "sage dual boiler alternative"
+      ]
+    },
+    {
+      "market": "GB",
+      "q": "sage oracle touch tips",
+      "source": "focus:breville-oracle-touch",
+      "suggestions": [
+        "sage oracle touch instructions"
+      ]
+    },
+    {
+      "market": "GB",
+      "q": "sage barista express impress tips",
+      "source": "focus:breville-barista-express-impress",
+      "suggestions": [
+        "sage barista express impress tips and tricks",
+        "breville barista express impress tips and tricks",
+        "breville barista express impress tips",
+        "sage barista express impress guide",
+        "sage barista express impress help",
+        "breville barista express impress guide",
+        "breville barista express impress help",
+        "sage barista express impress user guide",
+        "sage barista express impress steam wand tip"
+      ]
+    },
+    {
+      "market": "GB",
+      "q": "nespresso vs bean to cup",
+      "source": "journey:pods-to-espresso",
+      "suggestions": [
+        "nespresso vs bean to cup cost",
+        "nespresso vs bean to cup machine",
+        "nespresso vs bean to cup reddit",
+        "nespresso vertuo vs bean to cup",
+        "nespresso pods vs bean to cup",
+        "nespresso bean to cup coffee machine",
+        "bean to cup coffee machine vs nespresso",
+        "are bean to cup machines better than nespresso",
+        "is bean to cup cheaper than nespresso"
+      ]
+    },
+    {
+      "market": "GB",
+      "q": "pre ground coffee for espresso machine",
+      "source": "journey:first-grinder",
+      "suggestions": [
+        "pre ground coffee for espresso machine reddit",
+        "best pre ground coffee for espresso machine",
+        "pre ground coffee beans for espresso machine",
+        "best pre ground coffee for espresso machine reddit",
+        "best pre ground coffee for espresso machine uk",
+        "good pre ground coffee for espresso machine",
+        "pre ground coffee too fine for espresso machine",
+        "can you buy pre ground coffee for espresso machine",
+        "can you use pre ground coffee for espresso machine"
+      ]
+    }
+  ],
+  "web": [
+    {
+      "site": "coffeegeek.com",
+      "q": "breville barista express impress tips",
+      "provider": "tavily",
+      "results": [
+        {
+          "title": "Black Friday 2026 Deals for Canadians - CoffeeGeek",
+          "url": "https://coffeegeek.com/blog/deals/black-friday-coffee-and-espresso-deals-2026-for-canadians",
+          "date": null,
+          "age": null,
+          "excerpt": "# New Deals for Black Friday, Nov 27 only ## Breville Dual Boiler There's a reason the Breville Dual Boiler is our official test machine for coffees and grinders: dual PID boilers, a heated 58mm grouphead, and programmable pre-infusion. The standards setter. Dropped another $50, "
+        },
+        {
+          "title": "Black Friday Coffee and Espresso Deals for 2026 - CoffeeGeek",
+          "url": "https://coffeegeek.com/blog/deals/black-friday-coffee-and-espresso-deals-for-2026",
+          "date": null,
+          "age": null,
+          "excerpt": "# New Deals for Black Friday, Nov 27 only ## Mavo Lumicurve Scale Brand new in the fall of 2026, the Mavo Lumicurve features a solid CNC aluminum chassis and a display that rotates 90 degrees to fit any setup. With 5 brewing modes and onboard brewcurve graphing, it's a versatile "
+        },
+        {
+          "title": "Best Budget Coffee Grinders for 2026 - CoffeeGeek",
+          "url": "https://coffeegeek.com/guides/feature-guides/best-budget-coffee-grinders-for-2025#comment-1902",
+          "date": null,
+          "age": null,
+          "excerpt": "# Kingrinder K2 Read More ## Breville Smart Grinder Pro Around since 2014 and still earning its place. Unmatched features at this price: 60 grind settings, dual portafilter forks, and programmable timers. Burrs are aging, but the value still holds. Read More Kingrinder P2 Handle "
+        },
+        {
+          "title": "How to Make Vietnamese Iced Coffee - CoffeeGeek",
+          "url": "https://coffeegeek.com?p=63540",
+          "date": null,
+          "age": null,
+          "excerpt": "# Guides ◦ How Tos Coffee Health Benefits in 2024 ### Up to Date Health Benefits of Coffee There's been new scientific studies regarding coffee's health benefits. Learn how this complex drink improves brain function and staves off ... MHW-3Bomber F74 Navigator Grinder #### MHW-3B"
+        },
+        {
+          "title": "Page not found - CoffeeGeek",
+          "url": "https://www.coffeegeek.com/autotests",
+          "date": null,
+          "age": null,
+          "excerpt": "# Best Coffee and Espresso Gifts Under $250 * ReviewsClose Reviews Open Reviews First Looks Snapshot Reviews Full Reviews First Look Articles Image 3: MHW-3Bomber F74 Navigator Grinder#### MHW-3Bomber F74 Navigator Grinder November 4, 2025 Image 4: The Jura Z10 Bean to Cup Machin"
+        },
+        {
+          "title": "The Mavo Lumicurve: A $100 Coffee Scale With Brew Curves - CoffeeGeek",
+          "url": "https://coffeegeek.com/blog/new-products/meet-the-mavo-lumicurve-a-100-dollar-coffee-scale-with-brew-curves",
+          "date": null,
+          "age": null,
+          "excerpt": "# Visual Feedback and Orientation It’s an industry-unique feature. Place it long, back to front, and it fits just fine in a Cafelat Robot. Set it on an espresso drip tray, and you can orient the display left to avoid your steam wand. It’s also a welcome boon for left-handed brewe"
+        },
+        {
+          "title": "Technology Archives - CoffeeGeek",
+          "url": "https://coffeegeek.com/blog/technology",
+          "date": null,
+          "age": null,
+          "excerpt": "The world's most read coffee and espresso resource The xBloom Studio automates pour over from whole bean to cup, grinder, scale, kettle, and oscillating, vibrating pouring arm included. Here’s the overview. There's an espresso machine in Breville's lineup that few know about or f"
+        },
+        {
+          "title": "Best Espresso Gifts Under $50 for 2026 - CoffeeGeek",
+          "url": "https://coffeegeek.com/blog/deals/best-espresso-holiday-gifts-under-50-for-2026",
+          "date": null,
+          "age": null,
+          "excerpt": "Spirographic WDT tools have had a funny journey. What started as clever 3D-printed contraptions from indie Etsy makers eventually became ultra luxury gear from boutique brands (Weber) costing hundreds of dollars. Now Aieve brings that same geared motion down to $48, putting semi-"
+        },
+        {
+          "title": "The Flair 49 Pro: Lever Espresso Gets a New Mid-Range Contender - CoffeeGeek",
+          "url": "https://coffeegeek.com/blog/new-products/the-flair-49-pro-lever-espresso-gets-a-new-mid-range-contender",
+          "date": null,
+          "age": null,
+          "excerpt": "# Workflow: Patience, Then Silence To reach a suitable brewing temperature, especially for lighter roasts, you fill the brew chamber with boiling water, let it sit for about 45 seconds, then purge it into a catch cup. I recommend doing this twice to get the stainless steel suffic"
+        },
+        {
+          "title": "How to Host a Coffee Tasting Party - CoffeeGeek",
+          "url": "https://coffeegeek.com/guides/howtos/how-to-host-a-home-coffee-cupping-tasting-party",
+          "date": null,
+          "age": null,
+          "excerpt": "# The Golden Ratio ## Step 3: Step 3: The Wait Patience is key. Let the coffee steep for 4 minutes. During this time, a “crust” of coffee grounds will form on the surface, trapping the aromatic gases. coffee steeping. ### Step 4: Step 4: Breaking the Crust When the timer hits 4 m"
+        }
+      ]
+    },
+    {
+      "site": "coffeeforums.co.uk",
+      "q": "breville barista express impress tips",
+      "provider": "tavily",
+      "results": [
+        {
+          "title": "HELP: London hard water and how to prevent it from...",
+          "url": "https://www.coffeeforums.co.uk/threads/help-london-hard-water-and-how-to-prevent-it-from-ruining-machine.41052",
+          "date": null,
+          "age": null,
+          "excerpt": "Sage makes hard water filters, which I read are ion exchange resin based, so if I let the water sit in the tank with this filter over night (I'll stir it before brewing to get the water more airated) and change the filter every 4-6 weeks (instead of 8 weeks as recommended by manu"
+        },
+        {
+          "title": "PERC Coffee Guatemala, by way of Savannah | Coffee Forums",
+          "url": "https://www.coffeeforums.co.uk/threads/perc-coffee-guatemala-by-way-of-savannah.76063",
+          "date": null,
+          "age": null,
+          "excerpt": "It's something below boiling, as some recent probes confirmed. Probably on the hotter side than I thought I was doing. 80 clicks on the KINGrinder K6 hand grinder. I've been using this setting a lot and on the advice of Lance Hedrick, it's not that profitable to fiddle and faff w"
+        },
+        {
+          "title": "Rhinowares or Motta Milk Jug?",
+          "url": "https://www.coffeeforums.co.uk/threads/rhinowares-or-motta-milk-jug.27555",
+          "date": null,
+          "age": null,
+          "excerpt": "# Rhinowares or Motta Milk Jug? #2·Feb 6, 2016 Any jug with pointed spout will produce art but you tend to find the quality improves with the spout design ( try making anything other than a blob with a pyrex measuring jug) Down to personal preference nd what you are preapred to /"
+        },
+        {
+          "title": "☕ LSOL: The Lighter Side of Life – Now Back on CoffeeForums! | Coffee Forums",
+          "url": "https://www.coffeeforums.co.uk/threads/%E2%98%95-lsol-the-lighter-side-of-life-%E2%80%93-now-back-on-coffeeforums.75572/latest",
+          "date": null,
+          "age": null,
+          "excerpt": "By buying in bulk, we negotiate exclusive access with top-tier roasters. Here is what you can expect: * Diversity: A different roaster every month—ranging from industry icons to \"under-the-radar\" newcomers. All top of their game. * Pure Quality: Single-origin light roasted beans "
+        },
+        {
+          "title": "LSOL February 2026 Colours Coffee | Coffee Forums",
+          "url": "https://www.coffeeforums.co.uk/threads/lsol-february-2026-colours-coffee.75591",
+          "date": null,
+          "age": null,
+          "excerpt": "# LSOL February 2026 Colours Coffee #22 · I'm still getting through the the previous months LSOL from Horsham, but I've had another try with Colours Coffee in the Sage Brewer this morning. I tend to use 38g into 580ml of water, I've ground a notch coarser today and I'm getting dr"
+        },
+        {
+          "title": "Do IMS or VST baskets make a difference in the cup on a...",
+          "url": "https://www.coffeeforums.co.uk/threads/do-ims-or-vst-baskets-make-a-difference-in-the-cup-on-a-classic-and-is-one-better.46224",
+          "date": null,
+          "age": null,
+          "excerpt": "# Do IMS or VST baskets make a difference in the cup on a Classic? And is one better? / Coffee Forums * Home * Forums * Coffee Machines * Gaggia Forum HelicalRays H Hi All, I was after some advice if I may. I'm running a Gaggia Classic (Rancilio wand and OPV mod) and Mazzer Super"
+        },
+        {
+          "title": "best v60 that avoids microplastics? | Coffee Forums",
+          "url": "https://www.coffeeforums.co.uk/threads/best-v60-that-avoids-microplastics.75446/latest",
+          "date": null,
+          "age": null,
+          "excerpt": "mikeespresso M torn between glass and ceramic - have read differing data on heat retention. any people recommend # best v60 that avoids microplastics? Jump to Latest 19 views 1 reply 2 participants last post by MWJB M mikeespresso Discussion starter 4 posts · Joined 2026 * Add to"
+        },
+        {
+          "title": "Steam knob replacement | Coffee Forums",
+          "url": "https://www.coffeeforums.co.uk/threads/steam-knob-replacement.75598",
+          "date": null,
+          "age": null,
+          "excerpt": "RichC My steam knob broke recently, so a replacement was in order. I decided I'd make one myself. I chose stainless steel to match the aesthetic of the machine and it's turned out nicely I think. The fitting is a 3d printed insert using the original spring. It's significantly mor"
+        },
+        {
+          "title": "Decent and cheap espresso blends/single origin in 2026 UK | Coffee Forums",
+          "url": "https://www.coffeeforums.co.uk/threads/decent-and-cheap-espresso-blends-single-origin-in-2026-uk.75800",
+          "date": null,
+          "age": null,
+          "excerpt": "Coffee Forums banner Coffee Forums # Decent and cheap espresso blends/single origin in 2026 UK Like Like Like Like Like Like Like Like Like Helpful Like Like Like Like Like Like Like Like Like Helpful Like Like Like Like Like Like Like Like Like Like Like Like Helpful Like Like ["
+        },
+        {
+          "title": "Coffee Forums",
+          "url": "https://coffeeforums.co.uk/forums",
+          "date": null,
+          "age": null,
+          "excerpt": "# Recommended Communities"
+        }
+      ]
+    },
+    {
+      "site": "home-barista.com",
+      "q": "nespresso vs bean to cup",
+      "provider": "tavily",
+      "results": [
+        {
+          "title": "What Fancy Grinders Make Cheap Coffee Taste Better?",
+          "url": "https://www.home-barista.com/advice/what-fancy-grinders-make-cheap-coffee-taste-better-t104555.html",
+          "date": null,
+          "age": null,
+          "excerpt": "# What Fancy Grinders Make Cheap Coffee Taste Better? Sometimes they buy their high-end coffee and sometimes they go to the supermarket and try to get decent but cheaper beans. Is there a high-end grinder that makes the cheaper stuff taste better instead of highlighting its flaws"
+        },
+        {
+          "title": "1ZPresso J-Max - conclusion after 3 years usage",
+          "url": "https://www.home-barista.com/grinders/1zpresso-j-max-conclusion-after-3-years-usage-t104718.html",
+          "date": null,
+          "age": null,
+          "excerpt": "# 1ZPresso J-Max - conclusion after 3 years usage Opening a fresh pack of beans would allow for a coarser grind initially. Then as the days go by, the beans get dryer (even stored in a semi-vacuum container), and would require a progressively finer grind, ending up with high torq"
+        },
+        {
+          "title": "Espresso grinder recommendations - Buying Advice",
+          "url": "https://www.home-barista.com/advice/espresso-grinder-recommendations-t104709.html",
+          "date": null,
+          "age": null,
+          "excerpt": "# Espresso grinder recommendations Im coming down to believe that maybe my grinder cant grind fine enough to reach the desired pull time. I have it crancked as fine as it can go that i can hear the machine rubbing against itself even with no beans in it. Currently im pulling abou"
+        },
+        {
+          "title": "Espresso extraction time - Tips and Techniques",
+          "url": "https://www.home-barista.com/tips/espresso-extraction-time-t92653.html",
+          "date": null,
+          "age": null,
+          "excerpt": "# Espresso extraction time 2\\. Brew ratio is intended to provide a basis for comparing extractions. But what happens to the extraction when you change dose, while maintaining the same brew ratio? E.g. with a brew ratio of 1:2, a 14g dose yields 28g in the cup, and a 20g dose yiel"
+        },
+        {
+          "title": "Do beans have a 'sweet spot'? Coffee too fresh vs. stale",
+          "url": "https://www.home-barista.com/tips/do-beans-have-sweet-spot-coffee-too-fresh-vs-stale-t104249.html",
+          "date": null,
+          "age": null,
+          "excerpt": "# Do beans have a 'sweet spot'? Coffee too fresh vs. stale Good prep needs a good grinder. A good grinder for me is quality burr stepless well aligned that holds it's setting and grinds consistently well. Finish it all with a quality machine that has controllable and consistent e"
+        },
+        {
+          "title": "Optimizing Espresso Shots to Make Flat Burr Flavor Enhancements Pop",
+          "url": "https://www.home-barista.com/tips/optimizing-espresso-shots-to-make-flat-burr-flavor-enhancements-pop-t104688.html",
+          "date": null,
+          "age": null,
+          "excerpt": "# Optimizing Espresso Shots to Make Flat Burr Flavor Enhancements Pop I generally like medium to syrupy extraction, and target 3:1 ratio (22.5g in / 67g out) in 25-40 seconds via an E61 machine / R Pavlis water only. I am meticulous with my puck prep, using consistent bean weight"
+        },
+        {
+          "title": "Espresso dialing help - Tips and Techniques",
+          "url": "https://home-barista.com/tips/espresso-dialing-help-t102242.html",
+          "date": null,
+          "age": null,
+          "excerpt": "# Espresso dialing help In the beginning it always tasted sour so I saw somewhere dark roast beans should be 1:1.5 ratio in about 20 sec, tried that, shot tastes a little less sour but still not chocolaty or sweet at all, tried playing with time +- 5 sec didn't really help and I "
+        },
+        {
+          "title": "The Meticulous Home Espresso Machine (Kickstarter) - Page 56",
+          "url": "https://www.home-barista.com/espresso-machines/meticulous-home-espresso-machine-kickstarter-t84456-550.html",
+          "date": null,
+          "age": null,
+          "excerpt": "# The Meticulous Home Espresso Machine (Kickstarter) - Page 56 That's not to say it can't make good espresso - it absolutely can. It's just that not every type of bean performs as well as it does on my double boiler, especially when you factor in the unique water path. Why that i"
+        },
+        {
+          "title": "Espresso machine with both automatic and manual modes",
+          "url": "https://www.home-barista.com/advice/espresso-machine-with-both-automatic-and-manual-modes-t104937.html",
+          "date": null,
+          "age": null,
+          "excerpt": "# Espresso machine with both automatic and manual modes I think the automatic side has improved quite a bit in recent years. If different people in the house want different drinks, having a machine that can handle espresso and milk drinks at the push of a button is pretty conveni"
+        },
+        {
+          "title": "Huge consistency problems with Eureka Zero 65 AP - which grinders are actually consistent?",
+          "url": "https://www.home-barista.com/grinders/huge-consistency-problems-with-eureka-zero-65-ap-which-grinders-are-actually-consistent-t104653.html",
+          "date": null,
+          "age": null,
+          "excerpt": "# Huge consistency problems with Eureka Zero 65 AP - which grinders are actually consistent? With the same beans, same grind setting and similar pressure, I've been getting shots anywhere from 20-30 s. What caught my attention is that this isn't random scatter. Shot times progres"
+        }
+      ]
+    },
+    {
+      "site": "coffeegeek.com",
+      "q": "nespresso vs bean to cup",
+      "provider": "tavily",
+      "results": [
+        {
+          "title": "The xBloom Studio: Competition-Level Pour Over on Autopilot - CoffeeGeek",
+          "url": "https://coffeegeek.com/blog/new-products/xbloom-studio-competition-level-pour-over-on-autopilot",
+          "date": null,
+          "age": null,
+          "excerpt": "I almost titled this post “The Super Auto of the Pour Over World,” but that felt like a bit of a dig, and the xBloom Studio doesn’t deserve being based like that. Don’t get me wrong: super automatics are impressive machines. They’ll make you a perfectly decent, drinkable espresso"
+        },
+        {
+          "title": "Opinions Archives - CoffeeGeek",
+          "url": "https://coffeegeek.com/opinions",
+          "date": null,
+          "age": null,
+          "excerpt": "The turbo shot espresso: understanding its origin, how to create it, and what sets it apart from traditional espresso. JURA is the innovation leader in automatic coffee machines for the home and workplace, offering a true bean-to-cup experience that is freshly ground, not capsule"
+        },
+        {
+          "title": "Technology Archives - CoffeeGeek",
+          "url": "https://coffeegeek.com/blog/technology",
+          "date": null,
+          "age": null,
+          "excerpt": "The world's most read coffee and espresso resource The xBloom Studio automates pour over from whole bean to cup, grinder, scale, kettle, and oscillating, vibrating pouring arm included. Here’s the overview. There's an espresso machine in Breville's lineup that few know about or f"
+        },
+        {
+          "title": "Up to Date Health Benefits of Coffee - CoffeeGeek",
+          "url": "https://coffeegeek.com?p=57986",
+          "date": null,
+          "age": null,
+          "excerpt": "# CoffeeGeek Blog Flair 49 Pro Lever Machine ### The Flair 49 Pro: Lever Espresso Gets a New Mid-Range Contender Flair's new 49 Pro is a passive lever espresso machine built around the 49mm puck trend. Here's our first look ... MHW-3Bomber F74 Navigator Grinder #### MHW-3Bomber F"
+        },
+        {
+          "title": "What \"Direct Trade\" Means for the Farmer Who Grew Your Coffee - CoffeeGeek",
+          "url": "https://coffeegeek.com?p=63201",
+          "date": null,
+          "age": null,
+          "excerpt": "# CoffeeGeek Blog Coffee Health Benefits in 2024 ### Up to Date Health Benefits of Coffee There's been new scientific studies regarding coffee's health benefits. Learn how this complex drink improves brain function and staves off ... MHW-3Bomber F74 Navigator Grinder #### MHW-3Bo"
+        },
+        {
+          "title": "Page not found - CoffeeGeek",
+          "url": "https://www.coffeegeek.com/autotests",
+          "date": null,
+          "age": null,
+          "excerpt": "# Best Coffee and Espresso Gifts Under $250 * ReviewsClose Reviews Open Reviews First Looks Snapshot Reviews Full Reviews First Look Articles Image 3: MHW-3Bomber F74 Navigator Grinder#### MHW-3Bomber F74 Navigator Grinder November 4, 2025 Image 4: The Jura Z10 Bean to Cup Machin"
+        },
+        {
+          "title": "How to Make Vietnamese Iced Coffee - CoffeeGeek",
+          "url": "https://coffeegeek.com?p=63540",
+          "date": null,
+          "age": null,
+          "excerpt": "# Guides ◦ How Tos Coffee Health Benefits in 2024 ### Up to Date Health Benefits of Coffee There's been new scientific studies regarding coffee's health benefits. Learn how this complex drink improves brain function and staves off ... MHW-3Bomber F74 Navigator Grinder #### MHW-3B"
+        },
+        {
+          "title": "Best Espresso Gifts Under $50 for 2026 - CoffeeGeek",
+          "url": "https://coffeegeek.com/blog/new-products/best-espresso-holiday-gifts-under-50-for-2026",
+          "date": null,
+          "age": null,
+          "excerpt": "# CoffeeGeek Blog First Looks Snapshot Reviews Full Reviews First Look Articles The Option-O Lagom Casa, in black, seen from the front-side. #### Option-O Lagom Casa Grinder June 16, 2026 MHW-3Bomber F74 Navigator Grinder #### MHW-3Bomber F74 Navigator Grinder November 4, 2025 Th"
+        },
+        {
+          "title": "The Hollow Harvest: Why Your Morning Cup Tastes... Different - CoffeeGeek",
+          "url": "https://coffeegeek.com/blog/farming/the-hollow-harvest-why-your-morning-cup-tastes-different",
+          "date": null,
+          "age": null,
+          "excerpt": "# The “Raisin” Effect Visually, they looked okay. But chemically? They were empty. The USDA Foreign Agricultural Service reported in their 2025 semi-annual update (PDF link) that the beans were significantly “lighter in weight.” They were low-density. Low density means air pocket"
+        },
+        {
+          "title": "The Cafe Stage Archives - CoffeeGeek",
+          "url": "https://coffeegeek.com/opinions/cafe-stage",
+          "date": null,
+          "age": null,
+          "excerpt": "The world's most read coffee and espresso resource A look at the environmental impact of Nespresso and Keurig. Learn how single-serve coffee pods are harming the environment and draining our wallets. Chris Davies of SlashGear talks about his journey with espresso and how the expl"
+        }
+      ]
+    },
+    {
+      "site": "coffeeforums.co.uk",
+      "q": "nespresso vs bean to cup",
+      "provider": "tavily",
+      "results": [
+        {
+          "title": "Delonghi Forum | Coffee Forums",
+          "url": "https://www.coffeeforums.co.uk/forums/delonghi-forum.77",
+          "date": null,
+          "age": null,
+          "excerpt": "# Question Newbie Q on pressurised baskets 8 107 by wileywidgets P [...] # Water Leak on new Delonghi Start ### Resolved What are the preprogrammed volumes of hot cappuccino and hot caffè latte in DēLonghi PrimaDonna Aromatic (ECAM630.75.TM)? * MLC 3 89 by MLC R ### water and cof"
+        },
+        {
+          "title": "☕ LSOL: The Lighter Side of Life – Now Back on CoffeeForums! | Coffee Forums",
+          "url": "https://www.coffeeforums.co.uk/threads/%E2%98%95-lsol-the-lighter-side-of-life-%E2%80%93-now-back-on-coffeeforums.75572/latest",
+          "date": null,
+          "age": null,
+          "excerpt": "* Exclusive Access: Exclusive special roasts not available on roasters public websites or early access to new beans. * The Best Prices: Wholesale-level pricing passed directly to you - you won't find better value [...] * Diversity: A different roaster every month—ranging from ind"
+        },
+        {
+          "title": "Do IMS or VST baskets make a difference in the cup on a...",
+          "url": "https://www.coffeeforums.co.uk/threads/do-ims-or-vst-baskets-make-a-difference-in-the-cup-on-a-classic-and-is-one-better.46224",
+          "date": null,
+          "age": null,
+          "excerpt": "# Do IMS or VST baskets make a difference in the cup on a Classic? And is one better? / Coffee Forums * Home * Forums * Coffee Machines * Gaggia Forum HelicalRays H Hi All, I was after some advice if I may. I'm running a Gaggia Classic (Rancilio wand and OPV mod) and Mazzer Super"
+        },
+        {
+          "title": "PERC Coffee Guatemala, by way of Savannah | Coffee Forums",
+          "url": "https://www.coffeeforums.co.uk/threads/perc-coffee-guatemala-by-way-of-savannah.76063",
+          "date": null,
+          "age": null,
+          "excerpt": "For the last 1/3 of my brews, I'll be taking beans from a vacuumed beer bottle that has a gauged wine stopper in it. Those shenanigans are written up in the Coffee Accessories forum. My theory is the stoppers can only be successful when the empty volume in the bottle is small. He"
+        },
+        {
+          "title": "LSOL February 2026 Colours Coffee | Coffee Forums",
+          "url": "https://www.coffeeforums.co.uk/threads/lsol-february-2026-colours-coffee.75591",
+          "date": null,
+          "age": null,
+          "excerpt": "# LSOL February 2026 Colours Coffee #23 · Strong hazelnut flavour from these beans in my Chemex brew this morning. 30g to 500ml, water at 95 degrees. Total brew time a little over 4 minutes. There's certainly some rich fruitiness on the tip of the tongue and a very clean finish. "
+        },
+        {
+          "title": "Rhinowares or Motta Milk Jug?",
+          "url": "https://www.coffeeforums.co.uk/threads/rhinowares-or-motta-milk-jug.27555",
+          "date": null,
+          "age": null,
+          "excerpt": "# Rhinowares or Motta Milk Jug? _Roasters:_ _BB Dalian Amazon 1kg -Kaffelogic Nano 7 - Power contolled GeneCafe 101- far too many greens - Tonino Espresso:_ _Londinium L2 - Gaggia G105 - Silvia v3 Mr.Shades PID'-d - MyPressi Twist Grinders:_ _Flats:Compak R120 - NS Mythos plus \\_"
+        },
+        {
+          "title": "Decent and cheap espresso blends/single origin in 2026 UK | Coffee Forums",
+          "url": "https://www.coffeeforums.co.uk/threads/decent-and-cheap-espresso-blends-single-origin-in-2026-uk.75800",
+          "date": null,
+          "age": null,
+          "excerpt": "Coffee Forums banner Coffee Forums # Decent and cheap espresso blends/single origin in 2026 UK Like Like Like Like Like Like Like Like Like Helpful Like Like Like Like Like Like Like Like Like Helpful Like Like Like Like Like Like Like Like Like Like Like Like Helpful Like Like ["
+        },
+        {
+          "title": "HELP: London hard water and how to prevent it from...",
+          "url": "https://www.coffeeforums.co.uk/threads/help-london-hard-water-and-how-to-prevent-it-from-ruining-machine.41052",
+          "date": null,
+          "age": null,
+          "excerpt": "Peacock P Hi there! I'm relatively new to the espresso world. I've inherited a barista express (yes I've read its not the best but its perfect for me) and would love to keep it working as long as possible. It's been around a year, and afraid that the London hard water was affecti"
+        },
+        {
+          "title": "best v60 that avoids microplastics? | Coffee Forums",
+          "url": "https://www.coffeeforums.co.uk/threads/best-v60-that-avoids-microplastics.75446/latest",
+          "date": null,
+          "age": null,
+          "excerpt": "# best v60 that avoids microplastics? #1 · torn between glass and ceramic - have read differing data on heat retention. any people recommend Oldest first Newest first Most reactions MWJB 10,839 posts · Joined 2012 * Add to quote [...] #2 · Don't worry about heat retention, if pre"
+        },
+        {
+          "title": "Steam knob replacement | Coffee Forums",
+          "url": "https://www.coffeeforums.co.uk/threads/steam-knob-replacement.75598",
+          "date": null,
+          "age": null,
+          "excerpt": "# Steam knob replacement Coffee Forums posts : 907K members : 44K Since : 2008 A forum community dedicated to coffee enthusiasts. Come join the discussion about collections, retailers, beans, grinders, brewers, technical maintenance, models, styles, teas, reviews, accessories, cl"
+        }
+      ]
+    },
+    {
+      "site": "home-barista.com",
+      "q": "pre ground coffee for espresso machine",
+      "provider": "tavily",
+      "results": [
+        {
+          "title": "Help...need advice on espresso/coffee setup",
+          "url": "https://www.home-barista.com/espresso-machines/help-need-advice-on-espresso-coffee-setup-t105538.html",
+          "date": null,
+          "age": null,
+          "excerpt": "# Help...need advice on espresso/coffee setup If you want to improve your coffee definitely get a proper grinder and freshly roasted beans. And good water. For example Baratza Encore ESP or Fellow Opus 2... Where do you get your coffee beans? Or perhaps you're able to get them al"
+        },
+        {
+          "title": "The Meticulous Home Espresso Machine (Kickstarter) - Page 57",
+          "url": "https://home-barista.com/espresso-machines/meticulous-home-espresso-machine-kickstarter-t84456-560.html",
+          "date": null,
+          "age": null,
+          "excerpt": "# The Meticulous Home Espresso Machine (Kickstarter) - Page 57 The other BIG plus is that it's silent. One doesn't necessarily realize how noisy a \"normal\" machine is until using the Cremina. I have it on a timer and so it kicks on at 4 AM. So when I pad down at 4:30 or 5 it's re"
+        },
+        {
+          "title": "PIDing a Bezzera Strega - Lever Espresso Machines",
+          "url": "https://www.home-barista.com/levers/piding-bezzera-strega-t104676.html",
+          "date": null,
+          "age": null,
+          "excerpt": "# PIDing a Bezzera Strega I unboxed a 12+ year old, new but never unboxed Bezzera Strega this week. I bought it after being inspired by the Bezzera Strega -second look review videos by another-jim. I have been faithfully using a Alex Duetto with flow profiling until I set up the "
+        },
+        {
+          "title": "Gran Crema bottomless portafilter - The coffee is flowing too quickly",
+          "url": "https://home-barista.com/tips/gran-crema-bottomless-portafilter-coffee-is-flowing-too-quickly-t102419.html",
+          "date": null,
+          "age": null,
+          "excerpt": "# Gran Crema bottomless portafilter - The coffee is flowing too quickly. #2: Post by yakster » Grind finer. Make sure you're using fresh coffee, when coffee ages it can require a finer grind and when it's stale even the finest of grinds cannot restrict the flow properly and the t"
+        },
+        {
+          "title": "Espresso machine with both automatic and manual modes",
+          "url": "https://www.home-barista.com/advice/espresso-machine-with-both-automatic-and-manual-modes-t104937.html",
+          "date": null,
+          "age": null,
+          "excerpt": "# Espresso machine with both automatic and manual modes I grind in a Mazzer Philips, tamp, and hold the brew button for custom preinfusion (until I see coffee coming from all holes in the filter basket), and let it run until I get my desired output. I bought a BooKoo scale which "
+        },
+        {
+          "title": "Femobook A2 for espresso - Grinders",
+          "url": "https://www.home-barista.com/grinders/femobook-a2-for-espresso-t105345.html",
+          "date": null,
+          "age": null,
+          "excerpt": "# Femobook A2 for espresso This morning I ground 20 grams of George Howell Alchemy (medium -dark blend) at 5 clicks from 0 using the A2. It took less than a minute to grind. I routinely use an Ikape 58mm Convex portafilter basket (18gm size) Loaded the Bezzera Strega 90C PID grou"
+        },
+        {
+          "title": "Paper filters for Drew Barrymore BEAUTIFUL",
+          "url": "https://www.home-barista.com/tips/paper-filters-for-drew-barrymore-beautiful-t102965.html",
+          "date": null,
+          "age": null,
+          "excerpt": "# Paper filters for Drew Barrymore BEAUTIFUL Top User avatar andreapaiola : Posts: 2104 : Joined: 2 years ago * Post reply * Quote #7: Post by andreapaiola » Regarding \"inconvenience\"... If it is a possibility, you can try pre-ground coffee moka style, a kettle and an Aeropress f"
+        },
+        {
+          "title": "Cosori Juni automated pourover - Page 5",
+          "url": "https://www.home-barista.com/brewing/cosori-juni-automated-pourover-t103968-40.html",
+          "date": null,
+          "age": null,
+          "excerpt": "# Cosori Juni automated pourover - Page 5 I just completed my first brew and have to say I'm impressed by it, especially since I was able to side-by-side compare it with the Fellow Aiden. The coffee was the same 15g of Prodigal Ethiopia Nensebo G1 freshly ground on my Lagom 01 wi"
+        },
+        {
+          "title": "Custom Built Espresso Machine",
+          "url": "https://www.home-barista.com/espresso-machines/custom-built-espresso-machine-t105101.html",
+          "date": null,
+          "age": null,
+          "excerpt": "# Custom Built Espresso Machine I watched on like an excited kid on Christmas morning as the temperature rose steadily, heating the water. I filled my Normcore bottomless portafilter with freshly ground coffee from the grinder aboard my now redundant, and soon to be banished from"
+        },
+        {
+          "title": "Real shot temperature - Espresso Machines",
+          "url": "https://www.home-barista.com/espresso-machines/real-shot-temperature-t105230.html",
+          "date": null,
+          "age": null,
+          "excerpt": "# Real shot temperature Now describe that brew circuit as a refrigeration unit with the pump and boiler/exchanger as the compressor and condenser, and the coffee-prep as the expansion jet. So no. The steaming liquid in the \"open to atmosphere cup\" will be significantly lower than"
+        }
+      ]
+    },
+    {
+      "site": "coffeegeek.com",
+      "q": "pre ground coffee for espresso machine",
+      "provider": "tavily",
+      "results": [
+        {
+          "title": "The Flair 49 Pro: Lever Espresso Gets a New Mid-Range Contender - CoffeeGeek",
+          "url": "https://coffeegeek.com/blog/new-products/the-flair-49-pro-lever-espresso-gets-a-new-mid-range-contender",
+          "date": null,
+          "age": null,
+          "excerpt": "# Build Quality and What’s in the Box The package includes the machine base and lever, a 49mm portafilter with wood accents, a bottomless basket, a pressurized basket for pre-ground coffee, a metal tamper, a metal dispersion screen, a plastic dosing funnel, and a plastic drip tra"
+        },
+        {
+          "title": "Best Coffee + Espresso Gifts Under $100 for 2026 - CoffeeGeek",
+          "url": "https://coffeegeek.com/blog/new-products/best-coffee-espresso-gift-suggestions-under-100-for-2026",
+          "date": null,
+          "age": null,
+          "excerpt": "This is a thoughtful gift for a student or anyone assembling their first proper coffee and espresso setup. It delivers grind quality remarkably close to high-end manual grinders while staying within a sensible budget. NB: Make sure to use the coupon code to keep it under $100 (re"
+        },
+        {
+          "title": "How to Make Vietnamese Iced Coffee - CoffeeGeek",
+          "url": "https://coffeegeek.com/guides/howtos/how-to-make-vietnamese-iced-coffee",
+          "date": null,
+          "age": null,
+          "excerpt": "# How to Make Vietnamese Iced Coffee All you need for Vietnamese Iced Coffee - a phin (which is made up of the brew chamber, a press down or screw down spreader, and a lid/drip tray), ground coffee, condensed milk, glass and ice. Time Needed: 6 minutes Total Cost: $ 25 [...] ## S"
+        },
+        {
+          "title": "Best Espresso Gifts Under $50 for 2026 - CoffeeGeek",
+          "url": "https://coffeegeek.com/blog/deals/best-espresso-holiday-gifts-under-50-for-2026",
+          "date": null,
+          "age": null,
+          "excerpt": "And this one is absolutely perfect for on the go espresso-based coffee (I use mine every day packing in a large americano, and it stays hot for hours). It also does a great job of keeping 200ml of water above 200F if you a) preheat the carafe, and b) pour in freshly boiling water"
+        },
+        {
+          "title": "Hario Mugen Switch Brewer Hack - CoffeeGeek",
+          "url": "https://coffeegeek.com?p=53322",
+          "date": null,
+          "age": null,
+          "excerpt": "# Hario Mugen / Switch Brewer Hack ## Step 5: Measure Your Coffee Our recipe is a 1:20 ratio, so 15g of coffee for 300ml of water being used. Measure it out, then pop it into your quality grinder. If you’re using a hand grinder, like the 1Zpresso X-Ultra, set it to 1+5 on the dia"
+        },
+        {
+          "title": "How to Host a Coffee Tasting Party - CoffeeGeek",
+          "url": "https://coffeegeek.com/guides/howtos/how-to-host-a-home-coffee-cupping-tasting-party",
+          "date": null,
+          "age": null,
+          "excerpt": "# The Golden Ratio Total Cost: $ 100 ### Necessary Supplies ### Necessary Tools ### Coffee Cupping Party Steps ### Step 1: Step 1: The Grind and Fragrance Weigh out your 10 grams (0.35 oz) for each bowl. Aim for a coarse setting, gritty like sea salt. It should not be powder. If "
+        },
+        {
+          "title": "Best Budget Coffee Grinders for 2026 - CoffeeGeek",
+          "url": "https://coffeegeek.com/guides/feature-guides/best-budget-coffee-grinders-for-2026",
+          "date": null,
+          "age": null,
+          "excerpt": "# All AboutBudget Coffee Grinders The biggest quality leap in coffee doesn’t happen when you upgrade from a $200 grinder to a $400 one. It happens when you move from pre-ground or a blade grinder to an"
+        },
+        {
+          "title": "Best Budget Coffee Grinders for 2026 - CoffeeGeek",
+          "url": "https://coffeegeek.com/guides/feature-guides/best-budget-coffee-grinders-for-2024",
+          "date": null,
+          "age": null,
+          "excerpt": "# All AboutBudget Coffee Grinders The biggest quality leap in coffee doesn’t happen when you upgrade from a $200 grinder to a $400 one. It happens when you move from pre-ground or a blade grinder to anything on this list"
+        },
+        {
+          "title": "Hario Mugen Switch Brewer Hack - CoffeeGeek",
+          "url": "https://coffeegeek.com/guides/howtos/hario-mugen-switch-brewer-hack-how-to",
+          "date": null,
+          "age": null,
+          "excerpt": "# IntroductionHario Mugen / Switch Hack Hedrick was chasing something else. He starts with a pretty heavy dose (25g / 350ml), does two full immersion brews, 175ml each section, 4 minutes for each brew, for a total brew time of around 10 minutes. He also claims the grind is around"
+        },
+        {
+          "title": "Mavo's Phantox Pro Wants to Shake Up the Mid-Range Manual Grinder Market - CoffeeGeek",
+          "url": "https://coffeegeek.com/blog/new-products/mavos-phantox-pro-wants-to-shake-up-the-mid-range-manual-grinder-market",
+          "date": null,
+          "age": null,
+          "excerpt": "# The Burrs: What They Do Well, and What They Cannot Do Espresso extraction relies on a specific volume of fine particles to fill the gaps between larger grounds, building the puck resistance needed to generate nine bars of brew pressure."
+        }
+      ]
+    },
+    {
+      "site": "coffeeforums.co.uk",
+      "q": "pre ground coffee for espresso machine",
+      "provider": "tavily",
+      "results": [
+        {
+          "title": "☕ LSOL: The Lighter Side of Life – Now Back on CoffeeForums! | Coffee Forums",
+          "url": "https://www.coffeeforums.co.uk/threads/%E2%98%95-lsol-the-lighter-side-of-life-%E2%80%93-now-back-on-coffeeforums.75572/latest",
+          "date": null,
+          "age": null,
+          "excerpt": "By buying in bulk, we negotiate exclusive access with top-tier roasters. Here is what you can expect: * Diversity: A different roaster every month—ranging from industry icons to \"under-the-radar\" newcomers. All top of their game. * Pure Quality: Single-origin light roasted beans "
+        },
+        {
+          "title": "PERC Coffee Guatemala, by way of Savannah | Coffee Forums",
+          "url": "https://www.coffeeforums.co.uk/threads/perc-coffee-guatemala-by-way-of-savannah.76063",
+          "date": null,
+          "age": null,
+          "excerpt": "Thus I'll use my usual 5/16 cup of beans, which goes into a 1 2/3 cup hand thrown tall slightly conical mug. Kalita #2 sized ceramic funnel with oversized #4 Melitta filter papers. Hario Buono gooseneck stovetop kettle for pouring. I do my temperature control by boiling the refri"
+        },
+        {
+          "title": "Delonghi Forum | Coffee Forums",
+          "url": "https://www.coffeeforums.co.uk/forums/delonghi-forum.77",
+          "date": null,
+          "age": null,
+          "excerpt": "# Help required Delonghi magnífica S grinder left hand screw * Pjpcardoso by FreddyK ### ECAM 250.33 TB selecting \"large\" results in coffee delivered in spurts. * mozartman by mozartman ### Delonghi Magnifica S is flowing poorly after cleaning * jctyler 2 57 by Rincewind A ### De"
+        },
+        {
+          "title": "HELP: London hard water and how to prevent it from...",
+          "url": "https://www.coffeeforums.co.uk/threads/help-london-hard-water-and-how-to-prevent-it-from-ruining-machine.41052",
+          "date": null,
+          "age": null,
+          "excerpt": "Sage makes hard water filters, which I read are ion exchange resin based, so if I let the water sit in the tank with this filter over night (I'll stir it before brewing to get the water more airated) and change the filter every 4-6 weeks (instead of 8 weeks as recommended by manu"
+        },
+        {
+          "title": "LSOL February 2026 Colours Coffee | Coffee Forums",
+          "url": "https://www.coffeeforums.co.uk/threads/lsol-february-2026-colours-coffee.75591",
+          "date": null,
+          "age": null,
+          "excerpt": "# LSOL February 2026 Colours Coffee #22 · I'm still getting through the the previous months LSOL from Horsham, but I've had another try with Colours Coffee in the Sage Brewer this morning. I tend to use 38g into 580ml of water, I've ground a notch coarser today and I'm getting dr"
+        },
+        {
+          "title": "Do IMS or VST baskets make a difference in the cup on a...",
+          "url": "https://www.coffeeforums.co.uk/threads/do-ims-or-vst-baskets-make-a-difference-in-the-cup-on-a-classic-and-is-one-better.46224",
+          "date": null,
+          "age": null,
+          "excerpt": "# Do IMS or VST baskets make a difference in the cup on a Classic? And is one better? / Coffee Forums * Home * Forums * Coffee Machines * Gaggia Forum HelicalRays H Hi All, I was after some advice if I may. I'm running a Gaggia Classic (Rancilio wand and OPV mod) and Mazzer Super"
+        },
+        {
+          "title": "best v60 that avoids microplastics? | Coffee Forums",
+          "url": "https://www.coffeeforums.co.uk/threads/best-v60-that-avoids-microplastics.75446/latest",
+          "date": null,
+          "age": null,
+          "excerpt": "mikeespresso M torn between glass and ceramic - have read differing data on heat retention. any people recommend # best v60 that avoids microplastics? Jump to Latest 19 views 1 reply 2 participants last post by MWJB M mikeespresso Discussion starter 4 posts · Joined 2026 * Add to"
+        },
+        {
+          "title": "Rhinowares or Motta Milk Jug?",
+          "url": "https://www.coffeeforums.co.uk/threads/rhinowares-or-motta-milk-jug.27555",
+          "date": null,
+          "age": null,
+          "excerpt": "# Rhinowares or Motta Milk Jug? _Roasters:_ _BB Dalian Amazon 1kg -Kaffelogic Nano 7 - Power contolled GeneCafe 101- far too many greens - Tonino Espresso:_ _Londinium L2 - Gaggia G105 - Silvia v3 Mr.Shades PID'-d - MyPressi Twist Grinders:_ _Flats:Compak R120 - NS Mythos plus \\_"
+        },
+        {
+          "title": "Decent and cheap espresso blends/single origin in 2026 UK | Coffee Forums",
+          "url": "https://www.coffeeforums.co.uk/threads/decent-and-cheap-espresso-blends-single-origin-in-2026-uk.75800",
+          "date": null,
+          "age": null,
+          "excerpt": "Coffee Forums banner Coffee Forums # Decent and cheap espresso blends/single origin in 2026 UK Like Like Like Like Like Like Like Like Like Helpful Like Like Like Like Like Like Like Like Like Helpful Like Like Like Like Like Like Like Like Like Like Like Like Helpful Like Like ["
+        },
+        {
+          "title": "WEGA Atlas/Pegaso EVD 2 Group",
+          "url": "https://www.coffeeforums.co.uk/threads/wega-atlas-pegaso-evd-2-group.21564",
+          "date": null,
+          "age": null,
+          "excerpt": "Backstory? Friend bought a restaurant (of which the previous owner bought the machine new) and this came along with it. Machine is roughly 3.5 years of age (as told). Everything in tip-top condition and working perfectly. Comes with all portafilters, pitchers, etc. Location is in"
+        }
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "q": "breville oracle dual boiler tips",
+      "questions": [
+        {
+          "question": "What is the best grind setting for the Breville Oracle?",
+          "answerSnippet": "",
+          "url": null
+        },
+        {
+          "question": "Is the Breville Oracle dual boiler good?",
+          "answerSnippet": "",
+          "url": null
+        },
+        {
+          "question": "Is the Breville Oracle discontinued?",
+          "answerSnippet": "",
+          "url": null
+        },
+        {
+          "question": "How long will a Breville Dual Boiler last?",
+          "answerSnippet": "",
+          "url": null
+        }
+      ],
+      "related": [
+        "Breville oracle dual boiler tips reddit",
+        "Breville oracle dual boiler tips and tricks",
+        "Breville oracle dual boiler tips review",
+        "Breville oracle dual boiler tips pdf",
+        "Breville oracle dual boiler tips how to use",
+        "Breville Oracle Dual Boiler BES995",
+        "Breville Dual Boiler",
+        "Breville Dual Boiler discontinued"
+      ]
+    },
+    {
+      "q": "breville oracle touch tips",
+      "questions": [
+        {
+          "question": "What is the best grind setting for the Breville Oracle?",
+          "answerSnippet": "",
+          "url": null
+        },
+        {
+          "question": "Has the Oracle Touch been discontinued?",
+          "answerSnippet": "",
+          "url": null
+        },
+        {
+          "question": "What are some tips and tricks for using the Breville Barista Touch?",
+          "answerSnippet": "",
+          "url": null
+        },
+        {
+          "question": "What is the 10 second rule for espresso?",
+          "answerSnippet": "",
+          "url": null
+        }
+      ],
+      "related": [
+        "Breville oracle touch tips reddit",
+        "Breville oracle touch tips how to use",
+        "Breville oracle touch tips pdf",
+        "Breville oracle touch tips and tricks reddit",
+        "Oracle touch grinding too much coffee",
+        "Breville oracle jet single dose",
+        "Breville Oracle Jet bottomless portafilter",
+        "Oracle Jet manual tamp"
+      ]
+    },
+    {
+      "q": "breville barista express impress tips",
+      "questions": [
+        {
+          "question": "What are some tips for using a Breville Barista Express espresso machine?",
+          "answerSnippet": "",
+          "url": null
+        },
+        {
+          "question": "What are some tips and tricks for using the Breville Barista Touch?",
+          "answerSnippet": "",
+          "url": null
+        },
+        {
+          "question": "Which is better, Breville Express or Impress?",
+          "answerSnippet": "",
+          "url": null
+        },
+        {
+          "question": "What is the 10 second rule for espresso?",
+          "answerSnippet": "",
+          "url": null
+        }
+      ],
+      "related": [
+        "Breville barista express impress tips reddit",
+        "Breville barista express impress tips and tricks",
+        "Breville barista express impress tips pdf",
+        "Breville barista express impress tips youtube",
+        "Breville barista express impress tips for beginners",
+        "Breville Barista Express Impress manual PDF",
+        "Breville Barista Express Impress grind size",
+        "Breville Barista Express Impress Reddit"
+      ]
+    },
+    {
+      "q": "nespresso vs bean to cup",
+      "questions": [
+        {
+          "question": "Why is Nespresso on the boycott list?",
+          "answerSnippet": "",
+          "url": null
+        },
+        {
+          "question": "Is bean to cup cheaper than pods?",
+          "answerSnippet": "",
+          "url": null
+        },
+        {
+          "question": "Do you actually save money with Nespresso?",
+          "answerSnippet": "",
+          "url": null
+        },
+        {
+          "question": "How many espresso beans are equivalent to a cup of coffee?",
+          "answerSnippet": "",
+          "url": null
+        }
+      ],
+      "related": [
+        "Nespresso vs bean to cup reddit",
+        "Nespresso vs bean to cup for latte",
+        "Nespresso vs bean to cup vertuo",
+        "Nespresso vs superautomatic",
+        "Bean to Cup coffee shop",
+        "Bean to cup coffee machine commercial",
+        "Nespresso bean to cup machine",
+        "Coffee pods vs beans cost"
+      ]
+    }
+  ],
+  "youtube": [
+    {
+      "q": "breville barista touch grinder upgrade",
+      "videos": [
+        {
+          "title": "Breville Barista Titanium Burr Replacement and Upgrade Guide for Pro Level Coffee",
+          "url": "https://www.youtube.com/watch?v=YWNvfNpS5IA",
+          "date": "2025-06-22",
+          "channel": "SingleDoseBrew",
+          "questions": [
+            {
+              "text": "Ordered this set a month ago. $218. Still haven't seen it (\"express shipping\" ??) No replies from email inquiries. Its from a Chinese company, so buyer beware",
+              "likes": 10,
+              "replies": 0,
+              "date": "2025-12-01"
+            },
+            {
+              "text": "How does the burr geometry differ to the OG burrs? Does it change the flavor profile?",
+              "likes": 2,
+              "replies": 0,
+              "date": "2025-06-25"
+            },
+            {
+              "text": "is it just the extact same burr design, the only different is the Titanium coating?",
+              "likes": 1,
+              "replies": 0,
+              "date": "2026-09-07"
+            },
+            {
+              "text": "Hey, what's up? Did you notice any difference, besides having the new thread? Any improvement?",
+              "likes": 0,
+              "replies": 0,
+              "date": "2025-08-24"
+            },
+            {
+              "text": "Is there an upgrade for the grind control drip machine?",
+              "likes": 0,
+              "replies": 0,
+              "date": "2025-07-25"
+            },
+            {
+              "text": "Any tips on how to remove the lower burr, it’s driving me nuts I removed everything but it’s stuck",
+              "likes": 0,
+              "replies": 0,
+              "date": "2026-10-29"
+            },
+            {
+              "text": "I was looking thought the details and see that they are supposed to be fear for light roast. Are they also good for medium and dark roast?",
+              "likes": 0,
+              "replies": 0,
+              "date": "2025-06-30"
+            }
+          ],
+          "error": null
+        },
+        {
+          "title": "5 Upgrades for the Breville Barista Express 🙌",
+          "url": "https://www.youtube.com/watch?v=Dd1R_BCsC7o",
+          "date": "2025-07-23",
+          "channel": "Alternative Brewing",
+          "questions": [
+            {
+              "text": "WDT or shaker better use of limited funds?",
+              "likes": 4,
+              "replies": 0,
+              "date": "2025-07-23"
+            },
+            {
+              "text": "What I just found out about Breville today is that they do not have anywhere you can take it to. You have to ship it to them, then they will contact you on how much it will cost and then they will ship it back to you. A process that is totally unacceptable for a product that cost",
+              "likes": 2,
+              "replies": 0,
+              "date": "2025-11-19"
+            },
+            {
+              "text": "Which spring did you choose for the Normcore tamper?",
+              "likes": 1,
+              "replies": 0,
+              "date": "2026-01-02"
+            },
+            {
+              "text": "What about the Breville 54 high diffusion expresso shower screen for the Barista Express? Is it really worth getting? Is it only suitable for the double basket and not single basket?",
+              "likes": 1,
+              "replies": 0,
+              "date": "2025-11-13"
+            },
+            {
+              "text": "Got any good baskets I can use?",
+              "likes": 1,
+              "replies": 0,
+              "date": "2025-08-21"
+            },
+            {
+              "text": "Wait it looks like you also upgraded to a bottomless portafilter. Or will that 20g basket fit in the one that comes with the unit?",
+              "likes": 0,
+              "replies": 0,
+              "date": "2026-02-10"
+            },
+            {
+              "text": "The stock basket is 16-19 grams with 18 already being the recommendation... ?",
+              "likes": 0,
+              "replies": 0,
+              "date": "2026-06-01"
+            },
+            {
+              "text": "Why my tamper 53mm wont fit in?????",
+              "likes": 0,
+              "replies": 0,
+              "date": "2025-12-28"
+            },
+            {
+              "text": "Wouldn’t a scale and wdt come first? A scale to be precise, wdt for better puck prep as the grinder really do give out super clumpy grinds. Tamper is nice but not essential, puck screen gives minimal differences in my experience",
+              "likes": 0,
+              "replies": 0,
+              "date": "2026-05-24"
+            },
+            {
+              "text": "Seriously? No. Obviously and by FAR the #1 thing you need to do is buy a grinder that doesn't suck. 😊",
+              "likes": 0,
+              "replies": 0,
+              "date": "2026-10-08"
+            }
+          ],
+          "error": null
+        },
+        {
+          "title": "Cheap Breville/Sage Upgrades That Anyone Can Do",
+          "url": "https://www.youtube.com/watch?v=Xc6Y2AlS79g",
+          "date": "2023-10-30",
+          "channel": "Does Coffee",
+          "questions": [
+            {
+              "text": "my right ear really enjoyed this",
+              "likes": 10,
+              "replies": 0,
+              "date": "2026-10-07"
+            },
+            {
+              "text": "Just checking. I have a Barista Pro and replaced both the upper shower screen and the portafilter basket with the 54mm IMS versions. There is no upper plastic dispersion screen on the Barista Pro though, right?",
+              "likes": 4,
+              "replies": 0,
+              "date": "2024-11-04"
+            },
+            {
+              "text": "Will your 54mm recommended shower screen fit the Breville/Sage Barista Touch Impress? They never include the model number in the comparability lists. Cheers",
+              "likes": 3,
+              "replies": 0,
+              "date": "2026-04-20"
+            },
+            {
+              "text": "Does this work on 54mm machines? I cant seem to get the plastic diffuser out of my machine?",
+              "likes": 2,
+              "replies": 0,
+              "date": "2026-09-19"
+            },
+            {
+              "text": "Does anyone know if the upper shower screen can be replaced on to 54mm Sage/Breville units?",
+              "likes": 2,
+              "replies": 0,
+              "date": "2025-02-08"
+            },
+            {
+              "text": "There are companies that package the screen, upper stainless steel screen and gasket as a package at a good price. Mitch, do you mind if i post a limk for one with free international shipping? (Ive no affiliation with them)",
+              "likes": 2,
+              "replies": 0,
+              "date": "2023-11-05"
+            },
+            {
+              "text": "Can these upgrades be made on the breville Bambino plus? If so is there a link?",
+              "likes": 1,
+              "replies": 0,
+              "date": "2026-07-16"
+            },
+            {
+              "text": "Do these filters work for the Breville Touch as well? Thank you.",
+              "likes": 1,
+              "replies": 0,
+              "date": "2024-06-19"
+            },
+            {
+              "text": "I have a first generation barista express. Recently changed the group head gasket. What is your recommendation on the upper and lower shower screens?",
+              "likes": 1,
+              "replies": 0,
+              "date": "2025-01-04"
+            },
+            {
+              "text": "Hey Mitch, great video!!! Quick question, are the 58mm Shower and Dispersion Screen you linked compatible with the new Oracle Jet? Thanks",
+              "likes": 1,
+              "replies": 0,
+              "date": "2024-11-04"
+            }
+          ],
+          "error": null
+        }
+      ]
+    },
+    {
+      "q": "upgrade from gaggia classic",
+      "videos": [
+        {
+          "title": "The Ridiculously Expensive Gaggia Classic Upgrade - PEEK!",
+          "url": "https://www.youtube.com/watch?v=cbIT0c7ZwX4",
+          "date": "2026-07-24",
+          "channel": "Dule Rabbit",
+          "questions": [
+            {
+              "text": "Yo what is your steam wand?",
+              "likes": 0,
+              "replies": 0,
+              "date": "2026-09-06"
+            }
+          ],
+          "error": null
+        },
+        {
+          "title": "The BEST $25 Upgrade for the Gaggia Classic Pro ☕️🔧",
+          "url": "https://www.youtube.com/watch?v=f17faMIJCJ4",
+          "date": "2026-04-12",
+          "channel": "The Island Tech",
+          "questions": [],
+          "error": null
+        },
+        {
+          "title": "The ONLY 5 Upgrades you NEED! Gaggia Classic Pro (2026 Setup)",
+          "url": "https://www.youtube.com/watch?v=E6JpgEXLJuA",
+          "date": "2026-05-05",
+          "channel": "3Dtec Studio",
+          "questions": [
+            {
+              "text": "Should I make the Video of the LED Integration to the Gaggi Mate Pro PCB? Let me know in the comments :)",
+              "likes": 13,
+              "replies": 0,
+              "date": "2026-05-05"
+            },
+            {
+              "text": "Are you happy with the portafilter from Shades of Coffee?",
+              "likes": 0,
+              "replies": 0,
+              "date": "2026-09-24"
+            },
+            {
+              "text": "Do you want to print a step so the gap of the water tabk isnt visible? Or does that not bother you?",
+              "likes": 0,
+              "replies": 0,
+              "date": "2026-05-06"
+            },
+            {
+              "text": "2026???? What is this???? No seriously thank you from a newbie that bought one. :)🎉",
+              "likes": 0,
+              "replies": 0,
+              "date": "2026-05-06"
+            }
+          ],
+          "error": null
+        }
+      ]
+    },
+    {
+      "q": "upgrade from breville smart grinder pro",
+      "videos": [
+        {
+          "title": "Why we upgraded to the Breville Smart Grinder Pro from our Breville Barista Express!",
+          "url": "https://www.youtube.com/watch?v=Z7c6a7teWRM",
+          "date": "2024-02-14",
+          "channel": "NXT Tested",
+          "questions": [
+            {
+              "text": "Do you think that smart grinder would grind finer than the built-in one? I got barista pro, and I'm struggling with medium roasted coffee. Shots are fast in spite of adjusting the grind size down to 1, even internally. Do you think that smart grinder pro would help me out?",
+              "likes": 0,
+              "replies": 0,
+              "date": "2024-04-20"
+            },
+            {
+              "text": "No wdt??",
+              "likes": 0,
+              "replies": 0,
+              "date": "2025-04-17"
+            },
+            {
+              "text": "so why?",
+              "likes": 0,
+              "replies": 0,
+              "date": "2025-10-21"
+            }
+          ],
+          "error": null
+        },
+        {
+          "title": "The Breville Smart Grinder Pro Killer!",
+          "url": "https://www.youtube.com/watch?v=JjbEy8x9_Y8",
+          "date": "2026-06-14",
+          "channel": "Coffee Coach RYDE",
+          "questions": [
+            {
+              "text": "Will this come with an Australian electric plug?",
+              "likes": 1,
+              "replies": 0,
+              "date": "2026-06-18"
+            },
+            {
+              "text": "Hi mate, great video, how would this compare to the Baratza Encore ESP that I have now? Would I notice much of a difference?",
+              "likes": 1,
+              "replies": 0,
+              "date": "2026-06-18"
+            },
+            {
+              "text": "Do you think I could consider this, since I am a person who enjoys one cup of extremely good coffee from my French press? I've been looking for a good quality grinder. Thanks❤",
+              "likes": 1,
+              "replies": 0,
+              "date": "2026-09-07"
+            },
+            {
+              "text": "is there a V4 coming soon?? i already abused my v2 for 6 years",
+              "likes": 0,
+              "replies": 0,
+              "date": "2026-06-17"
+            },
+            {
+              "text": "This one or the baratza encore esp pro?",
+              "likes": 0,
+              "replies": 0,
+              "date": "2026-07-21"
+            },
+            {
+              "text": "Great content Ryde, thanks. How does this compare to the DF-54? As it gets a lot of love in the budget grinder reviews.",
+              "likes": 0,
+              "replies": 0,
+              "date": "2026-07-02"
+            },
+            {
+              "text": "Thank you, Coach, for the human made video❤❤❤. I currently own a Breville Dose Pro and I am looking to step up. I prefer a hopper based grinde, but I could live with a SD grinder. I only drink old-school, Italian style espresso. I am not preparing to be the World Barista Champion",
+              "likes": 0,
+              "replies": 0,
+              "date": "2026-06-14"
+            },
+            {
+              "text": "Feels like an upsized direct lift of IP from the Lagom mini...?!?",
+              "likes": 0,
+              "replies": 0,
+              "date": "2026-06-18"
+            }
+          ],
+          "error": null
+        },
+        {
+          "title": "Breville (Sage) Smart Grinder Pro (Everything You Need to Know)",
+          "url": "https://www.youtube.com/watch?v=gXykS2todPs",
+          "date": "2024-05-02",
+          "channel": "Artisti Coffee Roasters.",
+          "questions": [
+            {
+              "text": "Can you put a link to the manual you mention please. I cannot find it on your site.",
+              "likes": 3,
+              "replies": 0,
+              "date": "2024-10-02"
+            },
+            {
+              "text": "Is this grinder comparable to the one in Barista Touch or Barista Express Pro?",
+              "likes": 3,
+              "replies": 0,
+              "date": "2024-05-02"
+            },
+            {
+              "text": "I bought a La Cimbali coffee machine for my coffee shop. What do you think about this brand?",
+              "likes": 2,
+              "replies": 0,
+              "date": "2024-05-14"
+            },
+            {
+              "text": "What have been helpful if we saw the values for the grind size, and how much to reduce or increase the size while dialing in the coffee.",
+              "likes": 1,
+              "replies": 0,
+              "date": "2026-11-24"
+            },
+            {
+              "text": "19g? I thought the standard wanted dose was 18g.",
+              "likes": 1,
+              "replies": 0,
+              "date": "2025-03-23"
+            },
+            {
+              "text": "I read there's a shim washer kit that allows the Breville Smart Grinder BCG800XL to grind finer (it's the model that came out before the \"Pro\"). Do you have a video showing how to install it?",
+              "likes": 1,
+              "replies": 0,
+              "date": "2026-10-24"
+            },
+            {
+              "text": "Breville portafilter 18gr. How do I know the yield time if we tweak your recipe? Does your coffee guide have this info?",
+              "likes": 1,
+              "replies": 0,
+              "date": "2024-05-03"
+            },
+            {
+              "text": "I have this grinder, but feel like i can get more out of my beans but grinder is the limiting factor. You think its time for an upgrade? Looking at df64",
+              "likes": 1,
+              "replies": 0,
+              "date": "2024-12-13"
+            },
+            {
+              "text": "14:52 WAIT. your telling me this SMART grinder PRO cant automatically account for that when you change the grind setting????",
+              "likes": 1,
+              "replies": 0,
+              "date": "2025-02-23"
+            },
+            {
+              "text": "I just bought this. Is there a dosing funnel compatible with this thing?",
+              "likes": 0,
+              "replies": 0,
+              "date": "2026-12-11"
+            }
+          ],
+          "error": null
+        }
+      ]
+    },
+    {
+      "q": "breville oracle dual boiler problems",
+      "videos": [
+        {
+          "title": "Breville Leaking Inside? How to Find &amp; Fix O-Ring Leaks (Dual Boiler + Oracle)",
+          "url": "https://www.youtube.com/watch?v=JeHBmjdWqhk",
+          "date": "2024-02-23",
+          "channel": "BrevTech",
+          "questions": [
+            {
+              "text": "My BDB was just over 2 years old (purchased Oct 22). So about 4 months out of warranty when a leak from an O ring killed the Triac board. Had it fixed by a Breville approved repairer here in Sydney Aus. They replaced the O rings and Triac board but didn’t charge anything, so big ",
+              "likes": 8,
+              "replies": 0,
+              "date": "2025-04-25"
+            },
+            {
+              "text": "Do you have the newer model that doesn't suffer from these problems? Let us know below if you've still had leaks in the newer compression fittings.",
+              "likes": 4,
+              "replies": 0,
+              "date": "2024-02-25"
+            },
+            {
+              "text": "Question; I have a hard time putting the probes back with new o-rings; the probes don't go in deep enough. Could this be due to scale at the probes openings? I am sure I have the correct sizes ;-).",
+              "likes": 2,
+              "replies": 0,
+              "date": "2024-10-21"
+            },
+            {
+              "text": "I've got water leaking out from under the drip tray in the left hand side of the machine. Any suggestions?",
+              "likes": 1,
+              "replies": 0,
+              "date": "2025-09-20"
+            },
+            {
+              "text": "Just stumbled on your very informative channel. My dual boiler is about 4 years old and apart from the regular clean, and one descale I havent been game to do anything more involved. Lately I'm finding myself having to coarse up the grind so the pump wouldnt stop right after prei",
+              "likes": 1,
+              "replies": 0,
+              "date": "2024-04-21"
+            },
+            {
+              "text": "You think you can do a future video on Descaling and things that can happen and how to fix them? There are tons of people like myself having issues after descaling where a boiler doesn't fill up. Is there a way to clean the boilers without having the solution pass through small p",
+              "likes": 1,
+              "replies": 0,
+              "date": "2024-08-11"
+            },
+            {
+              "text": "Hello, can you confirm that breville has changed the recommendations for the small o rings? Instead of 007 size they now ship 3.4x1.9mm o rings (Part no SP0102912-6). Do you recommend those as well?",
+              "likes": 0,
+              "replies": 0,
+              "date": "2026-11-03"
+            },
+            {
+              "text": "This is great, thank you. Any chance you can do video, step by step going through each seal replacement as would be done with a seal service?",
+              "likes": 0,
+              "replies": 0,
+              "date": "2025-11-01"
+            },
+            {
+              "text": "At 4:13 - is it a phillip screwdriver, right? I'm having trouble getting those screws out. Had the back off but need the lid off to replace the O rings. Any suggestions? Cheers",
+              "likes": 0,
+              "replies": 0,
+              "date": "2026-10-11"
+            },
+            {
+              "text": "I have a 2023 model, what is the typical preventive maintenance on these machines if the o-rings are no longer the main issue? Thanks for your videos",
+              "likes": 0,
+              "replies": 0,
+              "date": "2026-01-04"
+            }
+          ],
+          "error": null
+        },
+        {
+          "title": "Breville Oracle Dual Boiler: What I Didn’t Notice Until Day 60",
+          "url": "https://www.youtube.com/watch?v=P8w3e7CuZp4",
+          "date": "2025-12-31",
+          "channel": "Cafelista_Coffee",
+          "questions": [
+            {
+              "text": "great video. A couple of questions 1. Coming from a fully automatic bean to cup machine, and for my wife who likes really pressing a single button, how would you say that this machine will fare with her? 2. How easy is it to make several coffees, for e.g. during birthday parties ",
+              "likes": 1,
+              "replies": 0,
+              "date": "2026-07-29"
+            },
+            {
+              "text": "Can't download the guide. There aren't any button to click for download on the page...",
+              "likes": 1,
+              "replies": 0,
+              "date": "2026-06-29"
+            },
+            {
+              "text": "The price is not an issue but how long the whole unit last is my concern maybe 5 or 7 years ? Having a little old fashion more manual machine like for example Lelit Elizabeth seems to last up to 15 years",
+              "likes": 1,
+              "replies": 0,
+              "date": "2026-05-18"
+            },
+            {
+              "text": "Should I get the Rivelia? I want to be able to switch between decaf and caffeinated beans and like milky coffees and iced drinks. Thoughts?",
+              "likes": 1,
+              "replies": 0,
+              "date": "2025-12-31"
+            },
+            {
+              "text": "✅ CHECK THE PRICE of the Oracle Dual Boiler : https://breville.oie8.net/ra92a3 🎁 **FREE GUIDE**: \"The Secrets of Espresso Extraction\" -- Download for free: https://go.cafelista.com/Espresso-Guide Would you buy the Oracle Dual Boiler ?",
+              "likes": 1,
+              "replies": 0,
+              "date": "2025-12-31"
+            },
+            {
+              "text": "My experience is a bit different. Automatic milk frothing is really great. Heating Up Times is very great as well. But… 1.) Vibration pump for this price, 2.) I have less possibilities to adjust the volume in manual mode compared to automatic mode. Just in time based mode you can",
+              "likes": 1,
+              "replies": 0,
+              "date": "2026-01-03"
+            },
+            {
+              "text": "When you put the portafilter in.. does it move the entire machine because it’s light weight plastic?",
+              "likes": 0,
+              "replies": 0,
+              "date": "2026-10-12"
+            },
+            {
+              "text": "Thanks for the video. Apart from the screen, what are the actual upgrades compared to the oracle touch? Is the grinder or anything else better in any way??",
+              "likes": 0,
+              "replies": 0,
+              "date": "2026-03-28"
+            },
+            {
+              "text": "What are we comparing 'excellent coffee' to here? I used to have an Oracle Touch. The automated grinding and tamping mechanism might sound revolutionary on paper, but in practice, when compared to a decent semi-automatic machine and a dedicated grinder, it's mediocre at best—and ",
+              "likes": 0,
+              "replies": 0,
+              "date": "2026-06-07"
+            }
+          ],
+          "error": null
+        },
+        {
+          "title": "How to Repair a Faulty Solenoid Valve on Breville Dual Boilers BES920 BES980 BES990",
+          "url": "https://www.youtube.com/watch?v=eBOloJDa8Uo",
+          "date": "2024-02-16",
+          "channel": "BrevTech",
+          "questions": [
+            {
+              "text": "hi mate, thanks for this video. I'm getting leakage by the hole next to the grouphead when pouring a shot. also the pressure is way down so i'm assuming its a solenoid valve issue. I asked a local coffee repair service in bristol and they were quoting £250-£350 for a service/repa",
+              "likes": 3,
+              "replies": 0,
+              "date": "2024-04-11"
+            },
+            {
+              "text": "My solenoid has a lot of scale buildup to the point where I definitely have to replace it however, there is a little bit of scale buildup where the solenoid connects to the group head. What is the best way to clean that metal plate? Thanks so much for your help as was driving mys",
+              "likes": 2,
+              "replies": 0,
+              "date": "2024-03-21"
+            },
+            {
+              "text": "Thank you for the video! I'm just wondering do you have the seals for sale?",
+              "likes": 2,
+              "replies": 0,
+              "date": "2025-05-05"
+            },
+            {
+              "text": "Replaced my solenoid 'guts' today, yay! That is fixed, thank you! No more noise. Bad news is that I have no hot water still and no espresso. The steam wand is working just fine, though (that's an improvement over where I was prior). Is it possible that when the solenoid went kapu",
+              "likes": 1,
+              "replies": 0,
+              "date": "2024-05-14"
+            },
+            {
+              "text": "Awesome video! I have been repairing an old Breville Oracle BES980XL over the past month. I have scoured the internet for answers but cannot find a solution to my problem anywhere, Maybe you could help? Everything works well on my machine - BUT when the machine heats up to temper",
+              "likes": 1,
+              "replies": 0,
+              "date": "2024-04-11"
+            },
+            {
+              "text": "Thankyou for your videos! I have a quick question. On my dual boiler, I start and stop the extraction with the manual button but when I stop the extraction it always pours an extra 5-10g after stopping. Is this a solenoid issue or just a quirk of the machine? Thanks in advance fo",
+              "likes": 1,
+              "replies": 0,
+              "date": "2025-05-06"
+            },
+            {
+              "text": "I feel like this video misses one of the most important steps: how do you actually disassemble the solenoid? I've tried using two sets of pliers in reverse of the way that you reassembled it, but nothing is budging and it's getting chewed up",
+              "likes": 1,
+              "replies": 0,
+              "date": "2026-10-03"
+            },
+            {
+              "text": "My oracle has a buzzing noise when I first switch it on. Always thought that was the pump.",
+              "likes": 0,
+              "replies": 0,
+              "date": "2026-12-10"
+            },
+            {
+              "text": "Is the solenoid on a BES920 dual boiler one piece? I couldn't crack it open. It has what looks like a six sided shape on the base but applying lots of force on that only stripped it. The metal seems quite soft and it wouldn't budge.",
+              "likes": 0,
+              "replies": 0,
+              "date": "2026-08-15"
+            },
+            {
+              "text": "Thanks for the video. About to investigate a friend's machine which sounds like it has the solenoid issue. Can you please explain how the two white gaskets (and the screw/pin?) go together and in what order? I saw another video and it only seemed to have one? I understand your po",
+              "likes": 0,
+              "replies": 0,
+              "date": "2025-07-07"
+            }
+          ],
+          "error": null
+        }
+      ]
+    },
+    {
+      "q": "breville oracle touch problems",
+      "videos": [
+        {
+          "title": "Your Breville Oracle Touch is Leaking and This Might Be Why",
+          "url": "https://www.youtube.com/watch?v=1dTXM9Qf9I8",
+          "date": "2025-08-29",
+          "channel": "BrewFix",
+          "questions": [
+            {
+              "text": "Hi my oracle touch every time it starts I see water leaking from the tray and from underneath then when it empties the tank ask for more water and when I added water starts all over again! It says error boiler not responding on the secret manual! Any idea? Thanks",
+              "likes": 0,
+              "replies": 0,
+              "date": "2026-10-13"
+            },
+            {
+              "text": "Is the order of the probes important? Or anyway to tell what probe goes where? My wires are not placed like yours.. from the grinder side I have blue, red, yellow/ green. Machine have been serviced by sage a couple of times, so I suspect that they might have switched up the wires",
+              "likes": 0,
+              "replies": 0,
+              "date": "2025-11-25"
+            },
+            {
+              "text": "Is $300 a good price for a oracle bes980xl that doesn't heat past 150f?",
+              "likes": 0,
+              "replies": 0,
+              "date": "2026-01-13"
+            }
+          ],
+          "error": null
+        },
+        {
+          "title": "Breville Oracle Touch Pump Failure — Diagnosed &amp; Fixed | Kanen Coffee",
+          "url": "https://www.youtube.com/watch?v=CL-SonB6zrg",
+          "date": "2026-09-25",
+          "channel": "Kanen Coffee, LLC.",
+          "questions": [
+            {
+              "text": "My oracle touch is not working correctly. When I start the grinder the water starts to flow from the group head even if it’s not heated yet and it doesn’t stop until it runs out of water from the tank. If I turn off the machine and turn it back on then the water starts to flow fr",
+              "likes": 0,
+              "replies": 0,
+              "date": "2026-11-20"
+            }
+          ],
+          "error": null
+        },
+        {
+          "title": "Breville Oracle Touch Maintenance - Tamping Issues - Wavy Tamp",
+          "url": "https://www.youtube.com/watch?v=h4eczI5waSU",
+          "date": "2020-03-14",
+          "channel": "Coffee Wiser",
+          "questions": [
+            {
+              "text": "I’m getting wavy Tamps. I received a new connector and a new tamp fan. The problem still exists, not all the time but consistently. What else can cause this?",
+              "likes": 5,
+              "replies": 0,
+              "date": "2020-06-03"
+            },
+            {
+              "text": "Hi Coffee Wiser, and thanks for taking the time to make that video. It was just what I needed to see if I was missing a part. The problem that I have is that, when I plug the \"tamping fan \" (with the screw tighten and everything) it remains loose, it spins freely. So when grind, ",
+              "likes": 1,
+              "replies": 0,
+              "date": "2024-01-21"
+            },
+            {
+              "text": "I got 4-5 ridges showing on the little screw piece, but when grinding at 20, the machine leaves a terrible tamp... Why is that? I then adjusted the height again back to the original setting and I got a better tamp (still not clean, not flat at all), so how do I get the 18g -20g o",
+              "likes": 1,
+              "replies": 0,
+              "date": "2022-06-01"
+            },
+            {
+              "text": "Thanks, I had the screw, I adjusted it so I could get 18g instead of 22g and in the process the screw must have fallen out. Do you know what size the grub screw is by any chance? Also like your machine I also have the magnetic fan without turning it like the old instructions say ",
+              "likes": 1,
+              "replies": 0,
+              "date": "2021-04-09"
+            },
+            {
+              "text": "i have the tamp connector the style that was sent to you, do you know how that one connects to the machine? i can’t seem to figure it out",
+              "likes": 1,
+              "replies": 0,
+              "date": "2023-01-24"
+            },
+            {
+              "text": "Hi I just ordered oracle touch. I'll be getting it in about 2 days. Am wondering if there is an introductory video you've made as to how to set everything up properly before you start pulling shots? Thanks again. Been watching your videos and preparing myself for any future probl",
+              "likes": 1,
+              "replies": 0,
+              "date": "2020-05-05"
+            },
+            {
+              "text": "I'm having the same problem with my new Oracle Touch. Producing a wavy tamp. I checked and I do have that little screw so I'm not missing mine. Any other suggestions on ways to fix?",
+              "likes": 1,
+              "replies": 0,
+              "date": "2020-03-30"
+            },
+            {
+              "text": "How many grams should you have in your basket",
+              "likes": 0,
+              "replies": 0,
+              "date": "2026-10-28"
+            },
+            {
+              "text": "Mine just started doing this. I've owned it for 2 months. Has the same design for the tamp fan as yours. My screw wasn't loose, and I adjusted the fan the first day of ownership. Have been using the same coffee with zero issues since the day I got it. So looks like I'm probably g",
+              "likes": 0,
+              "replies": 0,
+              "date": "2020-04-27"
+            },
+            {
+              "text": "I recently had issues with my Grinder unit and watched your video for assistance. Your tamp fan holder was different then mine, I have the piece like the one they sent you for your replacement screw. For some reason the grinder unit became misaligned. When I called Breville for a",
+              "likes": 0,
+              "replies": 0,
+              "date": "2021-03-17"
+            }
+          ],
+          "error": null
+        }
+      ]
+    },
+    {
+      "q": "breville barista express impress problems",
+      "videos": [
+        {
+          "title": "How To Reset and Fix Common Breville Espresso Machine Problems",
+          "url": "https://www.youtube.com/watch?v=9KrE79BUR44",
+          "date": "2025-11-22",
+          "channel": "Seattle Coffee Gear",
+          "questions": [
+            {
+              "text": "My grind size is as low as it will go, im using more than enough coffee, ive done backflow and full descale. During back flow I get perfect pressure. When trying to brew I get too low pressure and its too fast",
+              "likes": 6,
+              "replies": 0,
+              "date": "2025-12-20"
+            },
+            {
+              "text": "my shot volume problem is on the express (on the left), but you showed how to fix it for the machine on the right… wish you showed it for both machines. gotta look for another video",
+              "likes": 3,
+              "replies": 0,
+              "date": "2026-07-04"
+            },
+            {
+              "text": "My machine is only showing pressure up to about 10 O'Clock on the meter and it is taking a real long time to pull a double shot. The cappuccino tastes weak. If I grind finer the pressure does not go up but the shot takes even longer.",
+              "likes": 3,
+              "replies": 0,
+              "date": "2026-01-28"
+            },
+            {
+              "text": "on my brand new non-impress express model my first double shot comes out fine, but if i immediately try to make a second double shot the pressure gauge goes up to espresso range like expected (same as the first double shot) but almost nothing comes out, anyone else see this or ha",
+              "likes": 3,
+              "replies": 0,
+              "date": "2025-12-07"
+            },
+            {
+              "text": "Thanks! My machine heats up when it’s plugged in and the machine is powered off. I Put a new control board (green board) in it and it’s still doing the same thing any other ideas?",
+              "likes": 1,
+              "replies": 0,
+              "date": "2026-05-20"
+            },
+            {
+              "text": "What if you still don’t have any pressure after you do the disc test?",
+              "likes": 1,
+              "replies": 0,
+              "date": "2026-09-07"
+            },
+            {
+              "text": "Re-set of machine didn’t work a still runs until I manually stop it. Any other ideas?",
+              "likes": 1,
+              "replies": 0,
+              "date": "2026-02-08"
+            },
+            {
+              "text": "My pressure gage doesn't move at all?? 😢",
+              "likes": 1,
+              "replies": 0,
+              "date": "2026-11-27"
+            },
+            {
+              "text": "What to do when the ports filter handles fall off while making the espresso shot? Is the issue with gasket or something else?",
+              "likes": 1,
+              "replies": 0,
+              "date": "2026-01-13"
+            },
+            {
+              "text": "Hot water is coming out of the hot water spout AND the group head at the same time, why and how can I fix it? Google suggests descaling but I don't have an option on my machine for that. Do I just buy descaler and run it through the machine? (BES 870)",
+              "likes": 1,
+              "replies": 0,
+              "date": "2026-04-26"
+            }
+          ],
+          "error": null
+        },
+        {
+          "title": "Breville Barista Express - Stop in 5 seconds - Fix!",
+          "url": "https://www.youtube.com/watch?v=SN41PUjhHBY",
+          "date": "2026-01-31",
+          "channel": "Greg and Taryn's Place",
+          "questions": [
+            {
+              "text": "does the upside method help fix the steam wand stopping 5-10 seconds after started? because it looks like this has something to do with the coffee brewing part",
+              "likes": 0,
+              "replies": 0,
+              "date": "2026-06-14"
+            },
+            {
+              "text": "So mine will pull like regular hot water into the cup totally fine. But when I connect the portafilter w espresso grounds, the shot stops pullling after a few seconds ??? Is this my issue as well?",
+              "likes": 0,
+              "replies": 0,
+              "date": "2026-08-04"
+            },
+            {
+              "text": "Mine only worked for few cycles and came back to 5 seconds. It’s pretty much after I turn off the power cord it works for one or two cycles so I guess I need a new sensor",
+              "likes": 0,
+              "replies": 0,
+              "date": "2026-10-24"
+            },
+            {
+              "text": "Thanks a lot for the tips! One question: why do you install the water filter into a full water tank? Is there a benefit of that compared to installing it into an empty one and then filling it with water?",
+              "likes": 0,
+              "replies": 0,
+              "date": "2026-02-22"
+            },
+            {
+              "text": "Did not work for me! Now what?",
+              "likes": 0,
+              "replies": 0,
+              "date": "2026-11-05"
+            },
+            {
+              "text": "What the heck are you doing ? 😂 This has nothing to do with the real issue Air Locks on this machines do not EXIST The real Issue is faulty connection at the flow meter caused by a leaky elbow at the heater ( so common that sage upgraded the elbow later on ) This might work few ",
+              "likes": 0,
+              "replies": 0,
+              "date": "2026-10-20"
+            }
+          ],
+          "error": null
+        },
+        {
+          "title": "Fixing the Barista Express’s biggest issue",
+          "url": "https://www.youtube.com/watch?v=CpfzHzkt4_Q",
+          "date": "2025-06-10",
+          "channel": "Noah Stern",
+          "questions": [
+            {
+              "text": "Do not do this if you’re already dialed in! I adjusted mine down to a 3 on the inner burr and now I have to put the outside grind setting to the max otherwise my shots don’t flow at all. Going to have to adjust the inner burr back up to 4 or 5 range to even things back out.",
+              "likes": 24,
+              "replies": 0,
+              "date": "2025-06-12"
+            },
+            {
+              "text": "Great tip! Is there anything I can do to get the steam even hotter as well? I feel like that's the only setback compared to a really expensive espresso machine. I feel like I get a more paint like texture out of a more expensive machine.",
+              "likes": 2,
+              "replies": 0,
+              "date": "2025-06-10"
+            },
+            {
+              "text": "Seems ours is stuck and can't be removed (easily) - any tips for removing? cheers",
+              "likes": 1,
+              "replies": 0,
+              "date": "2025-10-18"
+            },
+            {
+              "text": "How does it turn ? Mine doesn’t seem to want to budge",
+              "likes": 0,
+              "replies": 0,
+              "date": "2026-01-26"
+            },
+            {
+              "text": "Guess what my breville didn’t come with that adjustable grinder do I have to find it on Amazon?",
+              "likes": 0,
+              "replies": 0,
+              "date": "2026-04-24"
+            },
+            {
+              "text": "Can you please help me .. my bottomless is loose is not getting tight I don’t understand why . I just got this machine two weeks ago",
+              "likes": 0,
+              "replies": 0,
+              "date": "2025-09-27"
+            },
+            {
+              "text": "Mine doesn't have this adjustment on the burrs :-/",
+              "likes": 0,
+              "replies": 0,
+              "date": "2025-06-11"
+            },
+            {
+              "text": "What grind size do you have for it please?",
+              "likes": 0,
+              "replies": 0,
+              "date": "2026-03-25"
+            },
+            {
+              "text": "Mine doesn't have the inner grinder adjustment. 🥺. What do I do then?",
+              "likes": 0,
+              "replies": 0,
+              "date": "2025-07-20"
+            },
+            {
+              "text": "would you say that the newer version which is with this small screen and is couple of hundreds dollars more expensive worth it?",
+              "likes": 0,
+              "replies": 0,
+              "date": "2025-12-10"
+            }
+          ],
+          "error": null
+        }
+      ]
+    }
+  ],
+  "reddit": [
+    {
+      "subreddit": "espresso",
+      "q": null,
+      "posts": [
+        {
+          "title": "Solid state relay and main control box/board seems to be shorted [Diletta Bello+]",
+          "url": "https://www.reddit.com/r/espresso/comments/1yn985g/",
+          "date": "2026-12-17",
+          "author": "UsernameNick",
+          "comments": 0,
+          "excerpt": "I'm looking for some help, I have a Diletta Bello+ and the board seems to be shorted. Tried to bring it to a repair shop but they weren't able to help with the issue or getting a replacement board. I emailed Seattle Coffee Gear, I tried messaging the creator of the board Pro Elind and Quick Mill but"
+        },
+        {
+          "title": "[Sage grinder] Dialing in, help",
+          "url": "https://www.reddit.com/r/espresso/comments/1yn97ec/",
+          "date": "2026-12-17",
+          "author": "titcchy",
+          "comments": 0,
+          "excerpt": "As follows, need help dialing in Sage grinder to my gaggia e24 pro. Can't seem to get the settings right was wondering if I'm missing a certain setting. The fine isn't fine enough or you don't get the 36g extract pour. Maybe it's the gaggia instead? Looking for advice overall. Ideally don't want to "
+        },
+        {
+          "title": "Démontage meule [Eureka Mignon Zero]",
+          "url": "https://www.reddit.com/r/espresso/comments/1yn809u/",
+          "date": "2026-12-17",
+          "author": "kernelfox",
+          "comments": 0,
+          "excerpt": "Bonjour à tous ! Je suis l'heureux proprietaire d'un eureka mignon zero. Dernièrement je trouve qu'il s'encrasse vite, le poids en sortie varie d'un gramme en plus ou en moins à chaque shot. J'ai beaucoup de café coincé dans le porte meule. Est ce que quelqu'un parmi vous a déjà eu besoin de demonte"
+        },
+        {
+          "title": "DF54 o DF64 (+138 USD)",
+          "url": "https://www.reddit.com/r/espresso/comments/1yn6v4n/",
+          "date": "2026-12-17",
+          "author": "Dark_Blood_",
+          "comments": 0,
+          "excerpt": "No sé por cuál molinillo decantarme. La DF54 la encontré a 437 USD y la DF64 Gen 2 a 575 USD. Quiero poder hacer café en la máquina espresso y en la V60 y Moka Italiana. Tengo una máquina de café espresso Oster PrimaLatte. Más adelante quisiera comprar una máquina de espresso profesional. También en"
+        },
+        {
+          "title": "Shimmed grinder works well now [Casabrews Marenza]",
+          "url": "https://www.reddit.com/r/espresso/comments/1yn6o9h/",
+          "date": "2026-12-17",
+          "author": "rwcomcast",
+          "comments": 0,
+          "excerpt": "I've been struggling with my Casabrews Marenza grinder for 6 months and finally decided to shim it and it now works well. **TL;DR: 10x12 mm DIN 988 stainless steel shims work** Before shimming, I had the grinder set as low as it would go (well past the zero mark, maybe -5 or so) and I'd still get ve"
+        },
+        {
+          "title": "Steaming Lattes With FIT Milk, Game Changer!!",
+          "url": "https://www.reddit.com/r/espresso/comments/1yn6hls/",
+          "date": "2026-12-17",
+          "author": "ComplexSet",
+          "comments": 0,
+          "excerpt": "I use Darigold, more protein, less sugar, and the texture is better than regular whole milk AND it's easier to steam and make latte art with IMO. If you haven't tried it, give it a shot!"
+        },
+        {
+          "title": "Shimmed my grinder - works great [Casabrews Maraneza]",
+          "url": "https://www.reddit.com/r/espresso/comments/1yn6hk3/",
+          "date": "2026-12-17",
+          "author": "rwcomcast",
+          "comments": 0,
+          "excerpt": "I've been struggling with my Casabrews Marenza grinder for 6 months and finally decided to shim it. It works beautifully now. **TL;DR: 10x12 mm DIN 988 stainless steel shims work** Before shimming, I had the grinder set as low as it would go (well past the zero mark, maybe @ -5 or so) and I'd still "
+        },
+        {
+          "title": "Why is my americano this foamy?",
+          "url": "https://www.reddit.com/r/espresso/comments/1yn5z8k/",
+          "date": "2026-12-17",
+          "author": "4rty7",
+          "comments": 0,
+          "excerpt": "Sometimes the creama is clear and looks really good and sometimes its like this, filled with bubbles and foamy. I dont change anything, i pour hot water then run the shot over it every time but the results are inconsistent. What should i doublr check?"
+        },
+        {
+          "title": "Long Black",
+          "url": "https://www.reddit.com/r/espresso/comments/1yn5q9v/",
+          "date": "2026-12-17",
+          "author": "giant_BOB",
+          "comments": 0,
+          "excerpt": "LUCCA Solo Eureka Specialita Fellow EKG corvo Luna 11th hour Nightmare before Christmas PID 198deg Water 196deg 20g in 40g out 30sec in 80g water Anyone else pull Long Blacks?"
+        },
+        {
+          "title": "Based on these general vibes, recommend a bag",
+          "url": "https://www.reddit.com/r/espresso/comments/1yn5p8i/",
+          "date": "2026-12-17",
+          "author": "_muylocopinocchio",
+          "comments": 1,
+          "excerpt": "These have been my favourite tasting notes so far, and looking for similar vibes in my next bag. Jammy espresso seems to be my favourite, as they make the most delicious flat whites (to me, at least). Looking at these tasting notes, what bag am I missing out on? Also, what regions/bean species shoul"
+        },
+        {
+          "title": "Two espressos, separate cups [Breville Bambino]",
+          "url": "https://www.reddit.com/r/espresso/comments/1yn5fp2/",
+          "date": "2026-12-17",
+          "author": "analog_time_machine",
+          "comments": 4,
+          "excerpt": "New Bambino owner here; although I have a healthy amount of barista experience in the rearview. I like my espresso the way the post title states it, but when pulling a double shot one side gets about twice as much espresso as the other. I'm still using the factory basic portafilter (unmodified). Any"
+        },
+        {
+          "title": "Grinder for good espresso but also filter [$1000]",
+          "url": "https://www.reddit.com/r/espresso/comments/1yn4rw9/",
+          "date": "2026-12-17",
+          "author": "sopel10",
+          "comments": 3,
+          "excerpt": "Hi! I'm just starting my journey to good espresso/coffee. I've had super automatics and they coffee kept getting worse and worse, so decided to go down this rabbit hole. I originally set my budget very high (for someone just jumping in I think) at $3.5k, but now I'm pulling it back since I want to t"
+        },
+        {
+          "title": "1ZPRESSO J Ultra. Vs cheaper grinders. [No budget]",
+          "url": "https://www.reddit.com/r/espresso/comments/1yn38n9/",
+          "date": "2026-12-17",
+          "author": "RichardRichard777",
+          "comments": 4,
+          "excerpt": "Hi, I want to buy K6 or C5 ESP pro is there a big diffrence in taste between 1ZPRESSO J Ultra and cheaper alternatives? I drink only dark and medium roast"
+        },
+        {
+          "title": "Coarser or finer or.... Longer shot? [Bambino plus & DF54]",
+          "url": "https://www.reddit.com/r/espresso/comments/1yn1eeq/",
+          "date": "2026-12-17",
+          "author": "Ryubob",
+          "comments": 6,
+          "excerpt": "Since my last post on making progress... 17g in, 35g out in about 34s. I used the auto shot pull to reduce the variables and time it from the moment I press the button.. The shot was better but still more acidic than espresso's at coffee bars I've had... Now do I dial coarser as it's acidic? Do I di"
+        },
+        {
+          "title": "Long brewing time [Apex V2]",
+          "url": "https://www.reddit.com/r/espresso/comments/1yn00az/",
+          "date": "2026-12-17",
+          "author": "zaixdrew",
+          "comments": 3,
+          "excerpt": "I'm curious to know what people think about this. Lately I bought myself a blind shaker to add to the workflow. I only use lavazza oro coffee beans (I have 2kg of it, just consuming it before I order new beans from my local roasters). Before the blind shaker, my workow is: Apex V2 18g, 36g out, 28-3"
+        },
+        {
+          "title": "IMS precision baskets and dark roasts",
+          "url": "https://www.reddit.com/r/espresso/comments/1ymzoxc/",
+          "date": "2026-12-17",
+          "author": "synthwave_man",
+          "comments": 9,
+          "excerpt": "I'm currently experimenting with an IMS basket for the Breville/Sage Barista Express, basket model: b62.52th24e I'm using an external grinder, the DC63 What i instantly noticed: With the IMS, you have to grind at least 3 steps finer compared to the standard basket. With light or medium roasts, this "
+        }
+      ]
+    },
+    {
+      "subreddit": "Coffee",
+      "q": null,
+      "posts": [
+        {
+          "title": "[MOD] The Daily Question Thread",
+          "url": "https://www.reddit.com/r/Coffee/comments/1yn01sp/",
+          "date": "2026-12-17",
+          "author": "menschmaschine5",
+          "comments": 2,
+          "excerpt": "Welcome to the daily [/r/Coffee](https://www.reddit.com/r/Coffee) question thread! There are no stupid questions here, ask a question and get an answer! We all have to start somewhere and sometimes it is hard to figure out just what you are doing right or doing wrong. Luckily, the [/r/Coffee](https:"
+        }
+      ]
+    }
+  ],
+  "sources": {
+    "autocomplete": {
+      "ok": 60,
+      "failed": 0
+    },
+    "web": {
+      "ok": 8,
+      "failed": 0,
+      "error": null,
+      "skipped": null,
+      "byProvider": {
+        "tavily": 8
+      }
+    },
+    "questions": {
+      "provider": "serpapi",
+      "ok": 4,
+      "failed": 0,
+      "error": null,
+      "skipped": null
+    },
+    "youtube": {
+      "ok": 6,
+      "failed": 0,
+      "units": 618,
+      "error": null,
+      "skipped": null
+    },
+    "reddit": {
+      "ok": 2,
+      "failed": 3,
+      "posts": 17,
+      "error": "HTTP 422",
+      "skipped": null
+    }
+  }
+}

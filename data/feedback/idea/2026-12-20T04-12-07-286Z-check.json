@@ -1,0 +1,18 @@
+{
+  "id": "2026-12-20T04-12-07-286Z-check",
+  "agent": "idea",
+  "source": "check",
+  "at": "2026-12-20T04:12:07.286Z",
+  "itemIds": [
+    "single-dose-to-hopper-or-grind-by-weight-grinder"
+  ],
+  "findings": [
+    {
+      "severity": "minor",
+      "problem": "single-dose-to-hopper-or-grind-by-weight-grinder: all signals come from one site (coffeetime.freeflarum.com)",
+      "evidence": "deterministic check",
+      "suggestion": "Address in the prompt if it recurs."
+    }
+  ],
+  "addressedBy": null
+}

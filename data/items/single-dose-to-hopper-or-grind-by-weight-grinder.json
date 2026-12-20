@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "single-dose-to-hopper-or-grind-by-weight-grinder",
+  "type": "new-post",
+  "niche": "coffee",
+  "status": "idea",
+  "attempts": 0,
+  "revisions": 0,
+  "createdAt": "2026-12-20T04:12:07.289Z",
+  "updatedAt": "2026-12-20T04:12:07.289Z",
+  "artifacts": {
+    "idea": "data/ideas/single-dose-to-hopper-or-grind-by-weight-grinder.json"
+  },
+  "history": [
+    {
+      "at": "2026-12-20T04:12:07.289Z",
+      "from": null,
+      "to": "idea",
+      "by": "idea",
+      "reason": "generated"
+    }
+  ]
+}

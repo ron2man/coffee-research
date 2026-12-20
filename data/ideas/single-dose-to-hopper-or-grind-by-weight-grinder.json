@@ -1,0 +1,42 @@
+{
+  "id": "single-dose-to-hopper-or-grind-by-weight-grinder",
+  "question": "I drink the same espresso beans every day and I'm tired of weighing out single doses. Should my next grinder be a hopper grinder, maybe one that grinds by weight, and will I lose anything compared with my single-dose grinder?",
+  "audience": "Home espresso owners in the UK (and the US) who already have a capable single-dose grinder (Niche Zero, DF83, Mazzer Philos) and mostly drink one coffee, often milk drinks. They want a quicker daily workflow without losing cup quality. Budgets in the evidence run from about £500 to £2.5k.",
+  "market": "GB",
+  "language": "en",
+  "pain": "Single dosing means weighing beans for every shot (or every other day), and they no longer want that routine. But most well-regarded grinders are single-dose, and they don't know whether a hopper or grind-by-weight grinder will hold its retention and quality.",
+  "decision": "Keep the current single-dose grinder and streamline the routine (for example pre-weighed doses), move to a timed hopper grinder, or pay more for a grind-by-weight hopper grinder. The choice depends on how many shots they pull a day, how often they change beans, and how much retention they will accept.",
+  "contentType": "buying-decision",
+  "demand": {
+    "kind": "qualitative",
+    "signals": [
+      {
+        "url": "https://coffeetime.freeflarum.com/api/discussions/3981",
+        "date": "2026-11-07",
+        "note": "Opening post by mhansrod, 'Grinder Reccomendation around the £500 - Not a Niche'. A Niche Zero owner wants to swap to a grinder with a hopper because the household mostly drinks the same coffee daily, and says it must at least match the Niche. GB market: budget in GBP (£500) on a UK forum."
+      },
+      {
+        "url": "https://coffeetime.freeflarum.com/api/discussions/4000",
+        "date": "2026-11-23",
+        "note": "Opening post by M5Sime, 'Ceado Rev Zero WAM'. A DF83 owner on an ACS Vostok who no longer wants to single dose (weighs 18 g every other day) asks for a hopper grinder with less retention, is interested in grind-by-weight, and asks whether a ~£2.5k Rev Zero is overkill. They note that most high-end grinders are single-dose. In a follow-up post the same poster says they will look at the Eureka Atom 75. GB market: price in GBP."
+      },
+      {
+        "url": "https://coffeetime.freeflarum.com/api/discussions/4021",
+        "date": "2026-12-09",
+        "note": "Opening post by Dazzer12, 'Gb w grinders'. Asks for opinions on grind-by-weight grinders (Mahlkönig W64, Eureka Stark W, Atom 64) because they may be more convenient, and asks whether Mahlkönig or Eureka is better. Their 'Consistency' thread (4009) shows they currently use a Mazzer Philos, a single-dose grinder, and Bella Embankment beans (a UK roaster's blend). This post shows no GBP price. Coffee Time is a UK forum. All three counting posters are on Coffee Time: Reddit archive searches returned HTTP 422 this run, demandSignals.reddit had no matching post, and a web search found only retailer and affiliate roundups, no owner threads."
+      }
+    ]
+  },
+  "competitorGap": "I opened Whole Latte Love's low-retention grinder comparison. It is dated 2022 and only defines retention (under 0.5 g as 'zero'). It never says when a hopper suits someone who drinks one coffee daily, and never covers grind-by-weight hopper grinders. Clive Coffee's single-dose page returned 403. From search snippets only, it steers people who rotate coffees toward single-dose grinders, and affiliate roundups (Homegrounds, Coffeeblog) do the same. None of these pages answers the reverse question these owners ask: when a hopper or grind-by-weight grinder is the better fit, and what changes about retention, staling beans in the hopper and dose accuracy.",
+  "valueAdd": "A decision rule built on shots per day, how often the beans change and how much retention is acceptable. It sets out the trade-offs of timed versus grind-by-weight hopper grinders against a single-dose grinder (purge after a bean change, beans going stale in the hopper, dose drift with timed grinding). It includes an honest keep-yours path: keep the single-dose grinder and pre-weigh a week's doses into tubes, which removes most of the daily faff at no cost.",
+  "commercialPath": [
+    "hopper espresso grinder",
+    "grind-by-weight espresso grinder",
+    "dose tubes or bean cellars (keep-yours path)"
+  ],
+  "overlapsWith": [
+    "mid-range-grinder-owner-pricier-grinder-worth-it",
+    "mid-range-grinder-pricier-upgrade-worth-it",
+    "hopper-grinder-under-wall-cabinet-clearance"
+  ]
+}
