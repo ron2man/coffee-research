@@ -7,7 +7,7 @@
   "attempts": 0,
   "revisions": 1,
   "createdAt": "2026-12-19T17:11:20.139Z",
-  "updatedAt": "2026-12-20T02:06:41.914Z",
+  "updatedAt": "2026-12-20T03:05:45.454Z",
   "artifacts": {
     "idea": "data/ideas/hopper-grinder-under-wall-cabinet-clearance.json",
     "idea-judge": "data/idea-scores/hopper-grinder-under-wall-cabinet-clearance.json",
@@ -15,7 +15,8 @@
     "angle": "data/briefs/hopper-grinder-under-wall-cabinet-clearance.json",
     "toolsmith": "data/tools/hopper-grinder-under-wall-cabinet-clearance.json",
     "writer": "content/drafts/hopper-grinder-under-wall-cabinet-clearance.json",
-    "post-judge": "data/reviews/hopper-grinder-under-wall-cabinet-clearance.json"
+    "post-judge": "data/reviews/hopper-grinder-under-wall-cabinet-clearance.json",
+    "illustrator": "data/illustrations/hopper-grinder-under-wall-cabinet-clearance.json"
   },
   "history": [
     {
