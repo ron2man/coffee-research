@@ -1,0 +1,88 @@
+{
+  "thesis": "Stay with a label-checked bottled water unless you will also remineralise, because no countertop RO unit's water is shown ready for an espresso machine on its own.",
+  "reader": "An owner of a tank-fed espresso machine in a very hard water area who uses bottled water (for example {{product:volvic-natural-mineral-water}}) to avoid scale, wants to stop buying bottles, and can't fit under-sink RO.",
+  "readerDecision": "Keep buying a suitable bottled water, switch to a countertop RO unit and add minerals back, or use an ion-exchange filter jug plus minerals, judged by cost per litre for their volume, effort and scale risk.",
+  "whatCompetitorsMiss": [
+    "Seattle Coffee Gear says to read the bottle label and notes in passing that alkalinity matters, but no opened page shows how to work out hardness from the label's calcium and magnesium, or warns that the big 'dry residue' figure is not hardness.",
+    "No opened page compares cost per litre. Seattle Coffee Gear gives no costs, and Bob Vila gives the unit price but nothing on filter life. None points out that a filter rated '12 months, whichever comes first' costs a light user the same each year as a heavy one.",
+    "Bob Vila's countertop RO review never mentions remineralisation or espresso machines, and Seattle Coffee Gear covers remineralisation only for plumbed and under-sink RO. No page tells a countertop RO buyer that the water needs minerals added back before it goes in the machine.",
+    "Bob Vila says only that the waste tank is easy to empty. No opened page says how much reject water a countertop unit makes for each jug of purified water, or how much counter height it needs to lift out the tank.",
+    "The Coffee Time opening post says, in passing, that ZeroWater-style filters don't last long on 200-300 ppm water, but no opened page gives the maker's filter life by tap-water TDS, which is what decides whether the jug route works in a very hard water area."
+  ],
+  "ourContribution": "decision-rule",
+  "contributionDetail": "Rule: start from bottled water you've checked, and move off it only if your volume makes RO cheaper and you accept adding minerals back. Three checks, each one step of the picker.\n1) Read your bottle's label (espresso-water/hardness-bands, volvic-natural-mineral-water/label-composition, hardness-calculated). Hardness as CaCO3 = 2.497 x calcium + 4.118 x magnesium (mg/L). Worked example: calcium 12 and magnesium 8 give about 63, at the soft/moderately-hard border on the retailer's bands. The '130' on the same label is dry residue, not hardness. Use the label's calcium and magnesium only, not bicarbonate. A retailer calls bottled water 'a legitimate option for low-volume use' if you read the label (espresso-water/scg-bottled-low-volume). Scale on bottled water: one owner's machine came back scaled after using only this water, and the cause was never established (owner-scaled-on-volvic). Present this as a reason to keep descaling as your machine's manual says. Don't present it as proof that bottled water fails.\n2) Price your own litres. Bottles: your price per litre x the litres a week your machine uses. RO: the filter replacement cost ÷ the litres you will actually draw before the filter's time limit. One countertop unit's filter is rated 1,100 gallons or 12 months, whichever comes first, and a tester estimated about one filter a year (waterdrop-m6/filter-life-cost). Editorial judgement: at espresso-only volumes the 12-month limit comes first, so the filter is a fixed yearly cost, and RO only wins once your bottle spend per year is above filter + minerals + the unit spread over its life. UK owners in one thread split on whether it pays, and one says 'for the cost just use bottled' (espresso-water/owner-countertop-ro-uk-thread).\n3) If you pick countertop RO, it is not machine-ready as it comes. Retailers say RO needs minerals added back (espresso-water/ro-needs-remineralising). One tested unit cut calcium from 91.4 to 0.484 ppm and has no mineral stage (waterdrop-m6/no-remineralisation). It made 78 oz of purified water and 54 oz of reject water from one tank (waste-ratio-measured), and needs about 13.75 x 9 in of counter and about 18 in of height to lift the tank (size-and-tanks). Whether any model's built-in mineral stage gives water in a range suitable for espresso has not been established: say so plainly.\n4) Jug route: a carbon jug does not soften (espresso-water/jug-filters-dont-soften). An ion-exchange jug strips water to 0 TDS (zerowater-jug/owner-zero-tds-route), so it also needs minerals added back. Its maker rates a filter at 8-15 gallons on 301-400 TDS tap water and 8 or fewer above 400 (zerowater-jug/filter-life-by-tds), so in a very hard water area cartridges go fast. Owners cut the load by pre-filtering bottled water. Cartridge cost per litre is unknown, so tell readers to price it themselves.\nPicker questions: your tap hardness band; how many litres a week your machine uses; will you add minerals back yourself; do you have counter space and height for a unit. Outcomes: keep a label-checked bottle / countertop RO plus minerals / ion-exchange jug plus minerals (only if your tap water is below the very-hard band or you pre-filter).",
+  "mustInclude": [
+    "The label test the reader can run tonight on the bottle they already buy: hardness from calcium and magnesium with the formula and a worked example, and why the dry-residue/TDS figure misleads.",
+    "The keep-your-bottles path stated first as a valid answer for low-volume drinkers, with the one-owner scale report framed honestly (cause unknown) and descaling kept up as the machine's manual says.",
+    "A fill-in cost-per-litre method using the reader's own prices, including the editorial point that a 12-month filter limit makes RO a fixed yearly cost at espresso-only volumes.",
+    "A plain statement that RO and ion-exchange jug water both need minerals added back before going in the machine, and that no countertop unit's mineral stage is shown to give espresso-suitable water. Tell readers to follow their mineral concentrate maker's instructions and their machine maker's water guidance.",
+    "A countertop RO practicality check: reject water per jug of purified water, counter footprint and lift-out height.",
+    "Per-market note: the ion-exchange jug's online store has closed in the UK, so describe the jug route generically there. The bottled-water example names a product whose card only has a GB variant, so in other markets the worked example should describe it as 'a low-mineral spring water' with the same label numbers.",
+    "Ending: if you're unsure, keep your bottles and use the picker. If your water or machine is giving trouble beyond scale, contact your machine maker's support (for Breville/Sage machines, Breville/Sage support)."
+  ],
+  "leaveOut": [
+    "All prices and price-per-litre figures from cards or threads (bottle, unit, filter): the post runs in every market and the reader uses their own numbers.",
+    "Converting bicarbonate to alkalinity: no source for the factor.",
+    "Owners' home mineral doses (teaspoon of concentrate, ml of bicarbonate solution) as recipes: unchecked against any target.",
+    "Waterdrop UK model names, SKUs and the UK home-page prices: maker pages unread.",
+    "Any claim that a countertop unit's mineral stage makes espresso-suitable water: unknown.",
+    "Guesses about why the owner's machine scaled (steam boiler concentration, tap-water use, bicarbonate).",
+    "Corrosion claims about mineral-free water, the history of water standards, spec tables, and UK supermarket own-brand waters with no label data on a card.",
+    "Ion-exchange jug cartridge cost per litre: unknown."
+  ],
+  "assets": [
+    "stop-bottled-water-route-picker"
+  ],
+  "offerTouchpoints": [
+    {
+      "productId": "volvic-natural-mineral-water",
+      "role": "dont-buy"
+    },
+    {
+      "productId": "waterdrop-m6",
+      "role": "alternative"
+    },
+    {
+      "productId": "zerowater-jug",
+      "role": "alternative"
+    }
+  ],
+  "claimIds": [
+    "espresso-water/scg-bottled-low-volume",
+    "espresso-water/ro-needs-remineralising",
+    "espresso-water/jug-filters-dont-soften",
+    "espresso-water/hardness-bands",
+    "espresso-water/owner-countertop-ro-uk-thread",
+    "volvic-natural-mineral-water/label-composition",
+    "volvic-natural-mineral-water/hardness-calculated",
+    "volvic-natural-mineral-water/owner-scaled-on-volvic",
+    "waterdrop-m6/no-remineralisation",
+    "waterdrop-m6/waste-ratio-measured",
+    "waterdrop-m6/filter-life-cost",
+    "waterdrop-m6/size-and-tanks",
+    "zerowater-jug/filter-life-by-tds",
+    "zerowater-jug/gb-store-closed",
+    "zerowater-jug/owner-zero-tds-route"
+  ],
+  "competitorsReviewed": [
+    {
+      "url": "https://www.seattlecoffeegear.com/blogs/learning-center/hard-water-espresso-machine",
+      "summary": "Opened this run. A US retailer guide. It calls bottled water reasonable for low-volume use if you read the label, recommends moderate spring water, covers RO only as plumbed or under-sink systems with a remineralisation stage, says carbon jugs help flavour more than scale, and notes in passing that alkalinity is worth checking. It misses countertop RO entirely, running costs, plastic waste, and how to work out hardness from a label's calcium and magnesium."
+    },
+    {
+      "url": "https://www.bobvila.com/reviews/waterdrop-m6-review/",
+      "summary": "Opened this run. Staff review of the Waterdrop M6 (May 2026). It covers setup, cleaner-tasting coffee and tea, an easy-to-empty built-in waste tank, and says the unit is not small. It suggests it suits households that buy bottled water. It doesn't cover remineralisation, filter life, how much reject water the unit makes, or espresso machines, so it leaves this reader without the one fact that matters: the water needs minerals added back."
+    },
+    {
+      "url": "https://coffeetime.freeflarum.com/api/discussions/2811",
+      "summary": "Opened this run (forum thread read through the API; only post 1 and post 127 of 127 loaded). In post 1, an E61 owner on 200-300 ppm water says ZeroWater-style filters plus remineralising don't last long, and asks about RO or a cheaper, less wasteful way. Post 127 is an owner who bought an under-sink tankless RO with remineralisation. The loaded posts cover nothing on countertop units, cost per litre, maker filter life by TDS, or bottled water."
+    }
+  ],
+  "titleOptions": [
+    "Countertop RO won't replace your bottles until you add minerals",
+    "Hard water: keep bottled water or buy a countertop RO for espresso?",
+    "Stop buying bottled water for your machine? Read the label first"
+  ],
+  "slug": "hard-water-stop-bottled-countertop-ro-or-keep-bottles",
+  "metaDescription": "Read hardness from your bottle's label, price your own litres, and see what a countertop RO or filter jug really needs before you stop buying bottles."
+}
