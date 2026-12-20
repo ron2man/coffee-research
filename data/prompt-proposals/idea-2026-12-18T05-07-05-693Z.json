@@ -1,7 +1,7 @@
 {
   "id": "idea-2026-12-18T05-07-05-693Z",
   "agent": "idea",
-  "status": "open",
+  "status": "rejected",
   "at": "2026-12-18T05:07:05.693Z",
   "summary": "Makes a site's minimum from the niche guidance a hard check before the agent returns. It also bans widening `audience`, `question` or `decision` so that an off-situation signal can count, tightens the no-repeat search rule, and requires opening at least one competing page for `competitorGap`. The niche guidance gets the new list of empty searches and two Coffee Time rules: a YouTube comment doesn't lift a two-poster card, and prefer posters who don't already count on another card.",
   "changes": [
@@ -27,5 +27,8 @@
     "2026-12-17T18-09-33-018Z-check"
   ],
   "notAddressed": [],
-  "niche": "coffee"
+  "niche": "coffee",
+  "rejectionReason": "Not applied automatically: engine/agents/idea/prompt.md changed after the proposal was written. Its feedback stays open, so the tuner proposes again from the current text.",
+  "rejectedBy": "scheduler",
+  "rejectedAt": "2026-12-20T06:05:33.420Z"
 }

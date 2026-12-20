@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "barista-express-impress-or-more-automatic-machine-for-milk-drinks",
+  "type": "new-post",
+  "niche": "coffee",
+  "status": "idea",
+  "attempts": 0,
+  "revisions": 0,
+  "createdAt": "2026-12-20T06:13:32.773Z",
+  "updatedAt": "2026-12-20T06:13:32.773Z",
+  "artifacts": {
+    "idea": "data/ideas/barista-express-impress-or-more-automatic-machine-for-milk-drinks.json"
+  },
+  "history": [
+    {
+      "at": "2026-12-20T06:13:32.773Z",
+      "from": null,
+      "to": "idea",
+      "by": "idea",
+      "reason": "generated"
+    }
+  ]
+}
