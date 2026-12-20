@@ -3,17 +3,18 @@
   "id": "barista-express-impress-or-more-automatic-machine-for-milk-drinks",
   "type": "new-post",
   "niche": "coffee",
-  "status": "briefed",
+  "status": "drafted",
   "attempts": 0,
   "revisions": 0,
   "createdAt": "2026-12-20T06:13:32.773Z",
-  "updatedAt": "2026-12-20T19:06:42.879Z",
+  "updatedAt": "2026-12-20T20:07:44.397Z",
   "artifacts": {
     "idea": "data/ideas/barista-express-impress-or-more-automatic-machine-for-milk-drinks.json",
     "idea-judge": "data/idea-scores/barista-express-impress-or-more-automatic-machine-for-milk-drinks.json",
     "research": "data/research/barista-express-impress-or-more-automatic-machine-for-milk-drinks.json",
     "angle": "data/briefs/barista-express-impress-or-more-automatic-machine-for-milk-drinks.json",
-    "toolsmith": "data/tools/barista-express-impress-or-more-automatic-machine-for-milk-drinks.json"
+    "toolsmith": "data/tools/barista-express-impress-or-more-automatic-machine-for-milk-drinks.json",
+    "writer": "content/drafts/barista-express-impress-or-more-automatic-machine-for-milk-drinks.json"
   },
   "history": [
     {
@@ -43,6 +44,13 @@
       "to": "briefed",
       "by": "angle",
       "reason": "There is a distinct contribution: a rule based on who makes the milk drink each morning and which hands-on steps that person will accept. Supported claims back each machine's steps. The Impress has a manual wand only. The Ninja Premier makes you match the grind dial, press the tamper, remove the funnel and lock in the portafilter. It also needs 2-3 calibration brews for each new bean, and its whisk and basket are hand-washed after every use. The bean-to-cup machine makes one-touch milk drinks. None of the competitors I opened counts steps per person or offers a keep-yours path. Searches run: the reader's question as written; site:reddit.com/r/espresso (no threads returned); site:reddit.com (none returned); site:coffeeforums.co.uk (no coffeeforums pages, but a Mumsnet forum thread came up and was opened). Opened 3 pages this run: coffeeblog.co.uk, the Mumsnet thread and the CoffeeGeek first look. The Tom's Guide comparison loaded without its article body, so I didn't count it and didn't try that host again. Limits on naming products: the Meraki card has no market variants, so it is left out. The Magnifica Evo card has a US variant only, so the post describes the bean-to-cup category and uses that model's claim only as evidence of what such machines do. The Ninja workflow claims come from the UK ES601UK guides. Readers who may own a Bambino Plus or an Encore are dont-buy touchpoints."
+    },
+    {
+      "at": "2026-12-20T20:07:44.397Z",
+      "from": "briefed",
+      "to": "drafted",
+      "by": "writer",
+      "reason": "Cards I opened in full with Read in this run: knowledge/machines/ninja-luxe-cafe-premier.md, knowledge/machines/breville-barista-express-impress.md, knowledge/machines/delonghi-magnifica-evo.md, knowledge/machines/bambino-plus.md. I cite only supported claims from these four cards. I followed the brief: who makes the milk drinks picks the machine. The post includes the free latte test, the milk-drink-machine-picker tool, a keep-yours path for Bambino Plus owners with the auto-steam guide link, the pod-switcher link and the closing rule about the smallest purchase.\n\nScoping decisions:\n(1) Every Ninja workflow, calibration, frothing and cleaning claim comes from the GB ES601UK guides (variantId es601uk-gb). The body says they come from the quick start guide for one market's edition. Only the weight dosing, 25 settings and hands-free frothing are stated for both editions (weight-dosing-auto-froth). Research request: read the US ES601 owner's guide so the steps can be unscoped.\n(2) Warranty: the brief's mustInclude asks for the market difference, and the house rules keep warranty and market names out of the body. So I wrote it once, scoped by what the reader sees ('if your guarantee page mentions registering within 28 days…'). For faults the post sends readers to {{brand:ninja-luxe-cafe-premier}} support or the shop. If the lint or judge rejects this, cut that sentence.\n(3) The Magnifica Evo is US-only and the leaveOut says not to name it. I use its claim, unnamed, as 'the one bean-to-cup product page I read, for one market's edition of one model'. It is not in productIds because it is never named with a token.\n(4) The Meraki, the Luxe Café Pro ES701 and the Baratza Encore are not named. The Pro is described only as 'a sibling model from the same range' where Kev's reliability remark is about it.\n\nCard tensions I kept visible: the Ninja frothing section says to hand-wash the whisk after each use, while the cleaning section lists the whisk as dishwasher safe. The body says both. Request: research should check which applies.\n\nofferIds: ninja-luxe-cafe-premier (pick) and breville-barista-express-impress (alternative), as in the brief's touchpoints. This matches the opening verdict, which tells a milk maker who won't steam to buy the assisted auto-froth machine and the one who will to buy the Impress. The Bambino Plus is not offered (keep-yours) and no bean-to-cup model is offered (unnamed, US-only card). No accessory offers: no step uses a descaler or tablets from a card.\n\nChecks I did: product names in the body are all tokens, and I searched for bare 'Ninja', 'Breville', 'Sage', 'Impress', 'Premier', 'Bambino' and 'De'Longhi' outside tokens and the sources section. No market name appears outside the sources section. The phrase 'hands-on review' appears nowhere. The Impress puck procedure keeps the purge advice and both dose corrections with their controls (Dose button, Razor). The Ninja steps keep the knock-out and the wand wipe and purge. Raw description is about 135 characters. The title resolves to 66 characters ({{short}} = 'Barista Express Impress'), so I added a seoTitle of about 55. No time figure appears in the opening; the 30-second, 90-second, 6-minute and 90-minute figures are each attributed to the Ninja guide."
     }
   ]
 }
