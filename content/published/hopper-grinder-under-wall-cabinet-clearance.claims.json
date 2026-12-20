@@ -1,0 +1,57 @@
+{
+  "slug": "hopper-grinder-under-wall-cabinet-clearance",
+  "itemId": "hopper-grinder-under-wall-cabinet-clearance",
+  "claims": [
+    {
+      "statement": "Eureka gives the Mignon Libra (55 mm burrs) a height of 390 mm (about 15.4 in) with its 300 g bean hopper.",
+      "claimIds": [
+        "eureka-mignon-libra/height-standard-hopper"
+      ]
+    },
+    {
+      "statement": "The Libra handbook lists a second, bracketed configuration: a 510 g hopper and a height of 430 mm (about 16.9 in). It does not name that hopper or say how it is supplied.",
+      "claimIds": [
+        "eureka-mignon-libra/height-large-hopper"
+      ]
+    },
+    {
+      "statement": "The handbook's filling steps: close the bean container with the tab at its base, remove the lid, fill the container with beans, put the lid back on and pull the tab to let the beans through. Filling is done from the top, so the lid has to come off upward.",
+      "claimIds": [
+        "eureka-mignon-libra/fill-from-top",
+        "eureka-mignon-libra-65-all-purpose/fill-from-top"
+      ]
+    },
+    {
+      "statement": "The bean container is held in its seat by a locking screw at the back of the grinder, so it is not designed to be lifted off for each refill.",
+      "claimIds": [
+        "eureka-mignon-libra/hopper-screw-fixed",
+        "eureka-mignon-libra-65-all-purpose/fill-from-top"
+      ]
+    },
+    {
+      "statement": "Eureka's Libra 65 AP page lists only the 350 g hopper; its suggested accessories include no shorter or alternative hopper.",
+      "claimIds": [
+        "eureka-mignon-libra-65-all-purpose/no-alternative-hopper-listed",
+        "eureka-mignon-libra-65-all-purpose/hopper-capacity"
+      ]
+    },
+    {
+      "statement": "Ceado gives the Life WAM's dimensions as '150 x 200 x 390h mm', a height of about 15.4 in.",
+      "claimIds": [
+        "ceado-life-wam/height"
+      ]
+    },
+    {
+      "statement": "Eureka gives the Mignon Specialità's dimensions as 120 mm wide, 140 mm deep and 350 mm high (about 13.8 in), with its standard bean hopper.",
+      "claimIds": [
+        "eureka-mignon-specialita/height"
+      ]
+    },
+    {
+      "statement": "Niche Coffee lists the Niche Zero's height as 311 mm (about 12.2 in).",
+      "claimIds": [
+        "niche-zero/height"
+      ]
+    }
+  ]
+}
