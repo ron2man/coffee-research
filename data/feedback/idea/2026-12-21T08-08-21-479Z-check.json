@@ -1,0 +1,18 @@
+{
+  "id": "2026-12-21T08-08-21-479Z-check",
+  "agent": "idea",
+  "source": "check",
+  "at": "2026-12-21T08:08:21.479Z",
+  "itemIds": [
+    "oracle-dual-boiler-new-noise-which-sound-which-part"
+  ],
+  "findings": [
+    {
+      "severity": "minor",
+      "problem": "oracle-dual-boiler-new-noise-which-sound-which-part: signal from 2022-05-06 is older than 24 months (https://www.ifixit.com/Answers/View/731721/Very+loud+buzzing+noise+Breville+Oracle+Touch+when+plugged+in)",
+      "evidence": "deterministic check",
+      "suggestion": "Address in the prompt if it recurs."
+    }
+  ],
+  "addressedBy": null
+}

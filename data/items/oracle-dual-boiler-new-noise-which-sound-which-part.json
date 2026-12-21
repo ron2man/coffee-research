@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "oracle-dual-boiler-new-noise-which-sound-which-part",
+  "type": "new-post",
+  "niche": "coffee",
+  "status": "idea",
+  "attempts": 0,
+  "revisions": 0,
+  "createdAt": "2026-12-21T08:08:21.483Z",
+  "updatedAt": "2026-12-21T08:08:21.483Z",
+  "artifacts": {
+    "idea": "data/ideas/oracle-dual-boiler-new-noise-which-sound-which-part.json"
+  },
+  "history": [
+    {
+      "at": "2026-12-21T08:08:21.483Z",
+      "from": null,
+      "to": "idea",
+      "by": "idea",
+      "reason": "generated"
+    }
+  ]
+}

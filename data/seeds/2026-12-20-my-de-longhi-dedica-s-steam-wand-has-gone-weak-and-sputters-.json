@@ -4,8 +4,8 @@
   "note": "Leads opened by the operator 2026-12-20 on iFixit Answers (DeLonghi Dedica EC680 device feed, https://proxy.ifixit.com/Answers/Device/DeLonghi_Dedica_EC680?rss=yes). (1) Cazza, 2025-10-14, https://www.ifixit.com/Answers/View/921789/Why+is+my+steam+wand+delivering+very+weak+inconsistent+jet : 'Why is my steam wand delivering very weak, inconsistent jet'. (2) Sylvie Brodeur, 2025-07-25, https://www.ifixit.com/Answers/View/909054/milk+frother+not+enough+steam : frother isn't making enough steam; a small rubber part was out of place when she removed the wand. (3) A third owner, 2026-01-16, https://www.ifixit.com/Answers/View/936318/Steam+and+water+only+drip+out+for+a+few+seconds,+loud+pulsing+sound : newly bought, espresso works but steam and hot water only drip for a few seconds with a loud pulsing sound (Hebrew name, likely outside our markets: support only). None of the three states a country, so a counting US or UK signal is still needed: check demandSignals.reddit and the Arctic Shift archive (title 'Dedica', r/espresso and r/Coffee), MoneySavingExpert and Mumsnet. Manufacturer pages to use: De'Longhi's 'Why is my steam wand not frothing the milk' FAQ exists for en-gb and en-us. A different brand and price level from the Breville focus (card: knowledge/machines/delonghi-dedica.md).",
   "by": "root",
   "at": "2026-12-20T05:49:31.654Z",
-  "status": "open",
-  "considered": 2,
+  "status": "no-demand",
+  "considered": 3,
   "itemIds": [],
   "attempts": [
     {
@@ -17,6 +17,11 @@
       "at": "2026-12-21T00:12:51.301Z",
       "cards": [],
       "why": "No card yet. Plenty of owners report the problem, but none of them is shown to be in the US or UK. What I opened: the iFixit Dedica EC680 feed and its threads (Cazza 2025-10-14, weak inconsistent jet, one comment asking about descaling; Sylvie Brodeur 2025-07-25, not enough steam and a rubber part out of place; BrianC 2023-10-13, wand leaks during shots, older). None gives a location: the '$75+ domestic shipping' banner belongs to the site, not the poster. From the r/espresso archive (Arctic Shift, title 'Dedica steam'), I read bolbolitoo (2026-04-16, milk only gets warm), Abdooull (2026-03-22, odd steaming behaviour on a two-year-old machine), Master_M788 (2026-08-28, new machine spits water and won't froth), FrankCubetas (2026-11-19, steam bubbling into the tank). None shows a location. A second group asks why the steam wand drips water while a shot is pulling (Hands0meZer0, Sad_Classroom_5468, Mvsterious88, MrHappyHour007, June to August 2026), which is a different cause: a steam valve or seal leaking under brew pressure. It could become its own card, but it also has no US/UK poster. One Spanish post asks about a wand adapter (a modification). A web search aimed at Mumsnet and MoneySavingExpert found no Dedica steam threads, only manufacturer pages (De'Longhi's en-gb 'steam wand not frothing' FAQ). The r/Coffee archive search failed (HTTP 422). Next run: look for a UK or US poster in Mumsnet, MSE or Amazon UK Q&A with different wording ('Dedica frother', 'Dedica wand drips'), or let the seed close. Unrelated to the seed, the same archive search found UK and US Dedica owners looking to upgrade, which became the card dedica-owner-move-up-at-800-or-keep. That card is not linked to this seed."
+    },
+    {
+      "at": "2026-12-21T08:08:21.482Z",
+      "cards": [],
+      "why": "No card this run. I found no US or UK owner signal. I opened the iFixit Dedica EC680 device feed (12 questions) and the Cazza (2025-10-14) and Sylvie Brodeur (2025-07-25) steam threads. Both are real weak-steam questions, but neither states a country and neither has answers. demandSignals.reddit had no Dedica posts. The Arctic Shift title search ('dedica', r/espresso) returned HTTP 422 on all three tries, so I couldn't check the archive. One web search aimed at Mumsnet and MoneySavingExpert threads about a Dedica wand not frothing returned only De'Longhi FAQ pages (en-gb and en-us), with no forum threads. Next run: retry the Arctic Shift search, or look for a UK owner on MoneySavingExpert with a different phrasing (for example 'Dedica no steam')."
     }
   ]
 }
