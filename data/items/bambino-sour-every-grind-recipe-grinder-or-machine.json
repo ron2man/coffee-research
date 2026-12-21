@@ -3,13 +3,14 @@
   "id": "bambino-sour-every-grind-recipe-grinder-or-machine",
   "type": "new-post",
   "niche": "coffee",
-  "status": "idea",
+  "status": "rejected",
   "attempts": 0,
   "revisions": 0,
   "createdAt": "2026-12-21T00:12:51.303Z",
-  "updatedAt": "2026-12-21T00:12:51.303Z",
+  "updatedAt": "2026-12-21T01:07:31.613Z",
   "artifacts": {
-    "idea": "data/ideas/bambino-sour-every-grind-recipe-grinder-or-machine.json"
+    "idea": "data/ideas/bambino-sour-every-grind-recipe-grinder-or-machine.json",
+    "idea-judge": "data/idea-scores/bambino-sour-every-grind-recipe-grinder-or-machine.json"
   },
   "history": [
     {
@@ -18,6 +19,13 @@
       "to": "idea",
       "by": "idea",
       "reason": "generated"
+    },
+    {
+      "at": "2026-12-21T01:07:31.613Z",
+      "from": "idea",
+      "to": "rejected",
+      "by": "idea-judge",
+      "reason": "Rejected at 19 of 30: demand is real (4 recent r/espresso posts), but 3 of the 4 are routine dial-in questions, only one asks about upgrading, and the diagnosis order largely repeats our published Barista Express and Pro sour guide and the SGP too-coarse guide. Re-propose it only with signals from another site from owners who have already fixed the recipe and still get sour shots."
     }
   ]
 }

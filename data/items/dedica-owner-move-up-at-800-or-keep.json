@@ -3,13 +3,14 @@
   "id": "dedica-owner-move-up-at-800-or-keep",
   "type": "new-post",
   "niche": "coffee",
-  "status": "idea",
+  "status": "idea_approved",
   "attempts": 0,
   "revisions": 0,
   "createdAt": "2026-12-21T00:12:51.304Z",
-  "updatedAt": "2026-12-21T00:12:51.304Z",
+  "updatedAt": "2026-12-21T01:07:31.612Z",
   "artifacts": {
-    "idea": "data/ideas/dedica-owner-move-up-at-800-or-keep.json"
+    "idea": "data/ideas/dedica-owner-move-up-at-800-or-keep.json",
+    "idea-judge": "data/idea-scores/dedica-owner-move-up-at-800-or-keep.json"
   },
   "history": [
     {
@@ -18,6 +19,13 @@
       "to": "idea",
       "by": "idea",
       "reason": "generated"
+    },
+    {
+      "at": "2026-12-21T01:07:31.612Z",
+      "from": "idea",
+      "to": "idea_approved",
+      "by": "idea-judge",
+      "reason": "Advanced: two recent r/espresso Dedica upgrade posts (one GBP, one USD), and the Complete Home Barista Dedica page I opened sorts machines by buyer profile, never diagnoses the complaint, and lists a 54 mm Bambino Plus as an upgrade. Inside the move-up-to-prosumer journey. Feasibility is only partly verified: I saw machine specs in search snippets and opened no manufacturer page, so research must open spec pages for the single-boiler PID and heat-exchanger candidates."
     }
   ]
 }

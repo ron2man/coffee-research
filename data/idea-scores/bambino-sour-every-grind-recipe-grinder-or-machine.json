@@ -1,0 +1,28 @@
+{
+  "scores": {
+    "demandEvidence": {
+      "score": 3,
+      "reason": "Counted 4 recent posts, all from r/espresso and read in the Arctic Shift archive: 1ym8tb8 (2026-12-16, Sage name so UK/EU, sour at every grind on an SGP, asks whether to upgrade the machine or grinder), 1ykrnhm (2026-12-14, market unknown, sour, 18 g in 34 g out in 24 s on an Encore ESP), 1ykaoo0 (2026-12-14, market unknown, sour at Encore ESP setting 18) and 1yn1eeq (2026-12-17, acidic at 17 g in 35 g out in 34 s on a DF54; the same person's 1ykj804 uses the Sage name). Only 1ym8tb8 asks the upgrade question. The Home-Barista thread is snippet only and not counted."
+    },
+    "competitorGap": {
+      "score": 3,
+      "reason": "I opened completehomebarista.com/guides/breville-bambino-grind-settings: its sour fix is generic (go finer, increase dose), with no gram amounts and nothing on when the grinder is the limit. A Home-Barista Bambino sour thread ranks (search snippet only), and generic sour-espresso dial-in advice is everywhere."
+    },
+    "valueAddWithoutExperience": {
+      "score": 3,
+      "reason": "A diagnosis order per grinder is useful but mostly generic dial-in logic. The one new part is the split between the grinder hitting its limit and the recipe."
+    },
+    "evidenceFeasibility": {
+      "score": 3,
+      "reason": "The Seattle Coffee Gear Bambino product guide page (opened) gives the single-wall dose of 16-19 g and the fast-flow fix. It doesn't cover the card's fixed-temperature and light-roast claim, and the Breville PDFs aren't readable here."
+    },
+    "commercialFit": {
+      "score": 4,
+      "reason": "An honest keep-both default, with a grinder upgrade only if the current grinder can't go fine enough."
+    },
+    "overlap": {
+      "score": 3,
+      "reason": "Overlaps with the published barista-express-pro-sour-bitter-what-to-change-first (the same sour diagnosis order), smart-grinder-pro-too-coarse-at-finest-setting and bambino-leave-pressurized-basket-for-your-grinder. dedica-owner-move-up-at-800-or-keep: status idea, a different reader."
+    }
+  }
+}
