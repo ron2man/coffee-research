@@ -3,11 +3,11 @@
   "id": "hard-water-stop-bottled-countertop-ro-or-keep-bottles",
   "type": "new-post",
   "niche": "coffee",
-  "status": "briefed",
+  "status": "drafted",
   "attempts": 0,
   "revisions": 1,
   "createdAt": "2026-12-18T06:09:42.439Z",
-  "updatedAt": "2026-12-21T06:12:15.674Z",
+  "updatedAt": "2026-12-21T14:06:18.305Z",
   "artifacts": {
     "idea": "data/ideas/hard-water-stop-bottled-countertop-ro-or-keep-bottles.json",
     "idea-judge": "data/idea-scores/hard-water-stop-bottled-countertop-ro-or-keep-bottles.json",
@@ -94,6 +94,13 @@
       "to": "briefed",
       "by": "human:root",
       "reason": "Only one blocker left (post judge, 2026-12-20 17:06): in 'When I'd choose differently', the RO branch gives the counter space and height in centimetres only (about 35 × 23 cm, 46 cm). Add inches next to them, metric first, as the body already does. Change nothing else: the judge says both earlier blockers are fixed and the draft beats all three competing pages."
+    },
+    {
+      "at": "2026-12-21T14:06:18.305Z",
+      "from": "briefed",
+      "to": "drafted",
+      "by": "writer",
+      "reason": "Revision for the human note (and the judge's single blocking action). Cards opened in full with Read in this run: knowledge/accessories/espresso-water.md, knowledge/accessories/volvic-natural-mineral-water.md, knowledge/accessories/waterdrop-m6.md, knowledge/accessories/zerowater-jug.md. I also read the previous draft (content/drafts/hard-water-stop-bottled-countertop-ro-or-keep-bottles.json) to compare against it. Every cited claim is still supported on these cards, and the claim statements are unchanged. No unknown claims are used (bicarbonate-to-alkalinity, label-composition-maker).\n\nThe only change to the body is in 'When I'd choose differently', RO branch. Before: \"as long as you have about 35 × 23 cm of counter and 46 cm of height (the tester's figures for one unit)\". After: \"as long as you have about 35 × 23 cm (13.75 × 9 in) of counter and 46 cm (18 in) of height (the tester's figures for one unit)\". The inch figures come from waterdrop-m6/size-and-tanks, which that branch already relied on. Nothing else changed, as the human note asks: title, seoTitle, description (still 147 raw characters), productIds, offerIds (empty), tools, claims and the rest of the body are all identical to the previous draft.\n\nNot changed, because the note says change nothing else: the judge's optional improvements (the opening's \"plus the unit itself\" wording, and a claim for the Whole Latte Love magnesium-jug sentence, which still carries no claim ID). Research follow-ups still open: a claim for that Whole Latte Love suggestion on espresso-water.md, and cards for water hardness test strips and for a mineral concentrate whose maker gives a dose. The ending recommends both, but neither has a card or offer yet."
     }
   ]
 }
