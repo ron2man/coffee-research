@@ -1,0 +1,18 @@
+{
+  "id": "2026-12-21T05-07-24-086Z-check",
+  "agent": "writer",
+  "source": "check",
+  "at": "2026-12-21T05:07:24.086Z",
+  "itemIds": [
+    "dedica-owner-move-up-at-800-or-keep"
+  ],
+  "findings": [
+    {
+      "severity": "major",
+      "problem": "dedica-owner-move-up-at-800-or-keep: seoTitle is 67 characters (max 60)",
+      "evidence": "deterministic check (run rejected)",
+      "suggestion": "Fix in the prompt so the agent stops producing this."
+    }
+  ],
+  "addressedBy": null
+}
