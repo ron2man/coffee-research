@@ -3,14 +3,15 @@
   "id": "dedica-owner-move-up-at-800-or-keep",
   "type": "new-post",
   "niche": "coffee",
-  "status": "idea_approved",
+  "status": "researched",
   "attempts": 0,
   "revisions": 0,
   "createdAt": "2026-12-21T00:12:51.304Z",
-  "updatedAt": "2026-12-21T01:07:31.612Z",
+  "updatedAt": "2026-12-21T02:11:26.610Z",
   "artifacts": {
     "idea": "data/ideas/dedica-owner-move-up-at-800-or-keep.json",
-    "idea-judge": "data/idea-scores/dedica-owner-move-up-at-800-or-keep.json"
+    "idea-judge": "data/idea-scores/dedica-owner-move-up-at-800-or-keep.json",
+    "research": "data/research/dedica-owner-move-up-at-800-or-keep.json"
   },
   "history": [
     {
@@ -26,6 +27,13 @@
       "to": "idea_approved",
       "by": "idea-judge",
       "reason": "Advanced: two recent r/espresso Dedica upgrade posts (one GBP, one USD), and the Complete Home Barista Dedica page I opened sorts machines by buyer profile, never diagnoses the complaint, and lists a 54 mm Bambino Plus as an upgrade. Inside the move-up-to-prosumer journey. Feasibility is only partly verified: I saw machine specs in search snippets and opened no manufacturer page, so research must open spec pages for the single-boiler PID and heat-exchanger candidates."
+    },
+    {
+      "at": "2026-12-21T02:11:26.610Z",
+      "from": "idea_approved",
+      "to": "researched",
+      "by": "research",
+      "reason": "The decision can be answered from supported claims. De'Longhi's UK and US FAQ treats the Dedica being too hot after steaming as normal and gives a cool-down step. Lelit's stores list two PID single boilers near the budget. The Anna has a LELIT57 group, not LELIT58, and costs £509.95 / $599.95 but is out of stock in both markets. The Victoria has a LELIT58 group and costs £759.95, but it is $999.95 in the US, over the US budget. The Gaggia Classic E24 has a 58 mm portafilter and a 120cc boiler, and no PID is listed. The only heat exchanger checked, the Lelit MaraX, costs £1,299.95 / $1,699.95. Every product the post would name now has GB and US variants; the Dedica gains a US EC685M variant. Still open: no current Gaggia Classic price in either market, no other heat exchanger near the budget checked, and only one readable editorial competitor found."
     }
   ]
 }
