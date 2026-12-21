@@ -1,7 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { generateKeyPairSync } from 'node:crypto';
-import { existsSync, mkdtempSync, readFileSync, rmSync } from 'node:fs';
+import { existsSync, mkdirSync, mkdtempSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { TRAFFIC_DIR, readersSummary, trafficSnapshot, writeTrafficSnapshots } from '../report/traffic.mjs';
@@ -28,6 +28,8 @@ function fakeGoogle({ gscStatus = 200, gaStatus = 200 } = {}) {
     }
     if (url.includes('searchAnalytics')) {
       if (gscStatus !== 200) return { ok: false, status: gscStatus, json: async () => ({ error: { message: 'User does not have sufficient permission' } }) };
+      // By page the totals include rare queries that Google leaves out of the page × query table.
+      if (JSON.parse(options.body).dimensions.length === 1) return { ok: true, json: async () => ({ rows: [{ keys: ['https://example.com/en-us/guides/a-guide/'], clicks: 5, impressions: 60, position: 9 }] }) };
       return { ok: true, json: async () => ({ rows: [{ keys: ['https://example.com/en-us/guides/a-guide/', 'why is my shot sour'], clicks: 2, impressions: 40, position: 8.2 }] }) };
     }
     return { ok: false, status: 404, json: async () => ({}) };
@@ -79,10 +81,27 @@ test('readers: guides across markets, channels, search queries and the site\'s o
   const days = await Promise.all(['2026-11-25', '2026-11-26'].map((date) => trafficSnapshot({ key, reporting, date, fetchImpl })));
   const r = readersSummary(days);
   assert.equal(r.views, 40);
-  assert.deepEqual(r.guides.map((g) => [g.slug, g.views, g.impressions, g.clicks]), [['a-guide', 28, 80, 4]]);
+  assert.deepEqual(r.guides.map((g) => [g.slug, g.views, g.impressions, g.clicks]), [['a-guide', 28, 120, 10]], 'per guide: totals by page');
+  assert.deepEqual(r.search, { clicks: 10, impressions: 120 }, 'clicks on rare queries count');
   assert.equal(r.guides[0].engagementSecondsPerView, 29);
   assert.equal(r.channels.Direct, 18);
   assert.deepEqual(r.queries[0], { query: 'why is my shot sour', clicks: 4, impressions: 80, position: 8.2 });
   assert.equal(r.events.tool_complete, 6);
   assert.equal(readersSummary([]), null);
+});
+
+test('a snapshot saved with only page × query rows is fetched again for its page totals', async (t) => {
+  const root = mkdtempSync(join(tmpdir(), 'traffic-refetch-'));
+  t.after(() => rmSync(root, { recursive: true, force: true }));
+  const now = new Date('2026-11-29T10:00:00Z');
+  mkdirSync(join(root, TRAFFIC_DIR), { recursive: true });
+  const old = { schemaVersion: 1, date: '2026-11-26', ga4: null, searchConsole: { rows: [] } };
+  writeFileSync(join(root, TRAFFIC_DIR, '2026-11-26.json'), JSON.stringify(old));
+  const readersOld = readersSummary([old]);
+  assert.equal(readersOld.search.clicks, 0);
+  const written = await writeTrafficSnapshots(root, { reporting }, { now, env, fetchImpl: fakeGoogle().fetchImpl, backfillDays: 1 });
+  assert.deepEqual(written, [`${TRAFFIC_DIR}/2026-11-26.json`]);
+  const s = JSON.parse(readFileSync(join(root, TRAFFIC_DIR, '2026-11-26.json'), 'utf8'));
+  assert.deepEqual(s.searchConsole.pages, [{ page: 'https://example.com/en-us/guides/a-guide/', clicks: 5, impressions: 60, position: 9 }]);
+  assert.deepEqual(await writeTrafficSnapshots(root, { reporting }, { now, env, fetchImpl: fakeGoogle().fetchImpl, backfillDays: 1 }), [], 'now complete');
 });

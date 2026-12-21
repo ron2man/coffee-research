@@ -56,12 +56,17 @@ export async function trafficSnapshot({ key, reporting, date, fetchImpl = fetch 
     try {
       const token = await accessToken(key, { scopes: [SCOPES.searchConsoleRead], fetchImpl });
       const site = encodeURIComponent(reporting.searchConsoleSite);
-      const data = await googleJson(fetchImpl, token, `https://www.googleapis.com/webmasters/v3/sites/${site}/searchAnalytics/query`, {
+      const query = (dimensions) => googleJson(fetchImpl, token, `https://www.googleapis.com/webmasters/v3/sites/${site}/searchAnalytics/query`, {
         method: 'POST',
-        body: { startDate: date, endDate: date, dimensions: ['page', 'query'], rowLimit: 500 },
+        body: { startDate: date, endDate: date, dimensions, rowLimit: 500 },
       });
+      // Google leaves rare (anonymized) queries out of any table grouped by query, but keeps them
+      // in a table grouped by page. On a new site most clicks come from rare queries, so totals and
+      // per-guide clicks come from `pages`; `rows` only names the queries Google shows.
+      const [byPage, byQuery] = await Promise.all([query(['page']), query(['page', 'query'])]);
       out.searchConsole = {
-        rows: (data.rows ?? []).map((r) => ({ page: r.keys[0], query: r.keys[1], clicks: num(r.clicks), impressions: num(r.impressions), position: round(num(r.position), 1) })),
+        pages: (byPage.rows ?? []).map((r) => ({ page: r.keys[0], clicks: num(r.clicks), impressions: num(r.impressions), position: round(num(r.position), 1) })),
+        rows: (byQuery.rows ?? []).map((r) => ({ page: r.keys[0], query: r.keys[1], clicks: num(r.clicks), impressions: num(r.impressions), position: round(num(r.position), 1) })),
       };
     } catch (error) {
       out.errors.searchConsole = error.status === 403 ? `Search Console refused (${error.message}): add the service account as a user of the property, and enable the Search Console API in its project` : error.message;
@@ -71,9 +76,20 @@ export async function trafficSnapshot({ key, reporting, date, fetchImpl = fetch 
   return out;
 }
 
+/** A snapshot written before Search Console totals by page were kept: fetch that day again. */
+function beforePageTotals(path) {
+  try {
+    const sc = JSON.parse(readFileSync(path, 'utf8')).searchConsole;
+    return Boolean(sc?.rows && !sc.pages);
+  } catch {
+    return false;
+  }
+}
+
 /**
  * Called by the tick: write the snapshot for the day `lagDays` ago if it's missing (and the
- * previous missing days, up to `backfillDays`). Returns the paths written. Does nothing without a key or
+ * previous missing days, up to `backfillDays`). A day saved before Search Console totals by page
+ * were kept counts as missing. Returns the paths written. Does nothing without a key or
  * a reporting config.
  */
 export async function writeTrafficSnapshots(root, niche, { now = new Date(), env = process.env, fetchImpl = fetch, backfillDays = 7, force = false } = {}) {
@@ -94,7 +110,7 @@ export async function writeTrafficSnapshots(root, niche, { now = new Date(), env
   for (let t = latest - (backfillDays - 1) * dayMs; t <= latest; t += dayMs) {
     const date = day(t);
     const path = `${TRAFFIC_DIR}/${date}.json`;
-    if (existsSync(join(root, path))) continue;
+    if (existsSync(join(root, path)) && !beforePageTotals(join(root, path))) continue;
     const snapshot = await trafficSnapshot({ key, reporting, date, fetchImpl });
     if (snapshot.errors && !snapshot.ga4 && !snapshot.searchConsole) {
       failed = true;
@@ -134,7 +150,9 @@ export function readersSummary(snapshots) {
     }
     for (const c of s.ga4?.channels ?? []) channels[c.channel] = (channels[c.channel] ?? 0) + c.sessions;
     for (const [name, count] of Object.entries(s.ga4?.events ?? {})) events[name] = (events[name] ?? 0) + count;
-    for (const r of s.searchConsole?.rows ?? []) {
+    // Totals per page include rare queries Google hides from the query table; older snapshots have only rows.
+    const pageTotals = s.searchConsole?.pages ?? s.searchConsole?.rows ?? [];
+    for (const r of pageTotals) {
       clicks += r.clicks;
       impressions += r.impressions;
       const slug = guideOf(r.page);
@@ -142,6 +160,8 @@ export function readersSummary(snapshots) {
         const g = (guides[slug] ??= { views: 0, users: 0, engagedSessions: 0, engagementSeconds: 0, clicks: 0, impressions: 0 });
         g.clicks += r.clicks; g.impressions += r.impressions;
       }
+    }
+    for (const r of s.searchConsole?.rows ?? []) {
       const q = (queries[r.query] ??= { clicks: 0, impressions: 0, positionSum: 0, n: 0 });
       q.clicks += r.clicks; q.impressions += r.impressions; q.positionSum += r.position * r.impressions; q.n += r.impressions;
     }
