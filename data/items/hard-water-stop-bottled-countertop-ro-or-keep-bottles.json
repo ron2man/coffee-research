@@ -7,7 +7,7 @@
   "attempts": 0,
   "revisions": 1,
   "createdAt": "2026-12-18T06:09:42.439Z",
-  "updatedAt": "2026-12-21T15:06:20.280Z",
+  "updatedAt": "2026-12-21T16:05:44.526Z",
   "artifacts": {
     "idea": "data/ideas/hard-water-stop-bottled-countertop-ro-or-keep-bottles.json",
     "idea-judge": "data/idea-scores/hard-water-stop-bottled-countertop-ro-or-keep-bottles.json",
@@ -15,7 +15,8 @@
     "angle": "data/briefs/hard-water-stop-bottled-countertop-ro-or-keep-bottles.json",
     "toolsmith": "data/tools/hard-water-stop-bottled-countertop-ro-or-keep-bottles.json",
     "writer": "content/drafts/hard-water-stop-bottled-countertop-ro-or-keep-bottles.json",
-    "post-judge": "data/reviews/hard-water-stop-bottled-countertop-ro-or-keep-bottles.json"
+    "post-judge": "data/reviews/hard-water-stop-bottled-countertop-ro-or-keep-bottles.json",
+    "illustrator": "data/illustrations/hard-water-stop-bottled-countertop-ro-or-keep-bottles.json"
   },
   "history": [
     {
