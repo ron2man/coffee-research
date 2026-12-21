@@ -2,46 +2,44 @@
   "scores": {
     "readerValueVsCompetitors": {
       "score": 4,
-      "reason": "It beats all three opened pages on the reader's actual decision. It gives the label sum (\"hardness ≈ 2.497 × calcium + 4.118 × magnesium\") with a worked example, a fill-in yearly cost for bottles, RO and jug, and the point that \"the 12-month limit comes first\", which makes RO a fixed cost for light users. It also has a countertop RO check that none of them covers. Two opened pages try to answer the question: Seattle Coffee Gear and Whole Latte Love. The score is held at 4 because one blocking item is left: the RO branch gives counter and height in metric only (\"about 35 × 23 cm of counter and 46 cm of height\")."
+      "reason": "The draft settles the decision better than every opened page. It has the label sum (\"hardness ≈ 2.497 × calcium + 4.118 × magnesium\" with the worked example giving 63, against the misleading 130), a fill-in yearly cost method, and the point that \"the 12-month limit comes first\", which makes RO a fixed cost. Seattle Coffee Gear says \"read the label\" without saying which fields. Whole Latte Love skips bottled water. Espresso Parts writes for cafes. I've held it at 4 because the opening's \"plus the unit itself\" disagrees with the later formula (\"the unit's price ÷ the years you expect it to last\"), and a reader doing the sum could trip on that."
     },
     "distinctivenessVoice": {
       "score": 5,
-      "reason": "It opens with a verdict in a human voice (\"keep buying it for now, but check the label tonight\") and argues it all the way through. Lines like \"a light user pays the same as a heavy one. That tilts the sum towards bottles\" give it a personal edge, and the sections don't follow one repeated template."
+      "reason": "It commits in the first line (\"keep buying it for now, but check the label tonight\") and keeps a first-person voice throughout (\"I've left it out rather than guess\"). The sections vary in shape: a formula, a cost list, three needs, and the decision branches."
     },
     "honestyAboutLimits": {
       "score": 5,
-      "reason": "It states each unknown once and plainly: the bicarbonate factor (\"I couldn't find a source I trust... so I've left it out rather than guess\"), that no countertop unit's mineral stage has been tested, the unknown cause of the scaled Volvic machine, and the missing cartridge price. The sources section says \"I did not test any water, filter, jug or machine.\""
+      "reason": "It says each unknown once: \"I found no countertop unit whose built-in mineral stage has been shown to give water in a range suited to espresso\", the bicarbonate gap, the missing cartridge price, and that the owner's scale report has a cause that \"is unknown\". The sources section states \"I did not test any water, filter, jug or machine\"."
     },
     "evidenceIntegrity": {
       "score": 4,
-      "reason": "Factual statements match the claims, and nothing I opened contradicts them. Two small things: the Whole Latte Love magnesium-jug sentence has no claim ID, although the page I opened supports it; and the opening's \"a year of filters plus minerals plus the unit itself\" doesn't match the later sum, which spreads the unit's price over the years it lasts."
+      "reason": "The factual statements match the claims, including filter life, waste ratio, footprint, the ZeroWater TDS table and the store closure. The Whole Latte Love magnesium-jug sentence (\"suggests a magnesium-cartridge jug that softens water for machines with small reservoirs\") matches the page I opened in this run, but it still has no claim ID."
     },
     "topicFit": {
       "score": 5,
-      "reason": "It delivers the brief's thesis and every mustInclude item for the hard-water bottle buyer: the label test, keeping bottles as a valid path, the cost method with the 12-month point, remineralising for both RO and jug water, the RO practicality check, generic wording for the jug in the market where its store has closed, and an ending that points to the machine maker's support."
+      "reason": "It delivers the brief's thesis, keep label-checked bottles unless you will remineralise. It covers every mustInclude item: the label test, the keep path, the cost method, remineralising, the RO practicality check, a market-neutral jug note, and an ending with the maker's support."
     }
   },
   "wouldForward": true,
   "competitorComparison": [
     {
       "url": "https://www.seattlecoffeegear.com/blogs/learning-center/hard-water-espresso-machine",
-      "weGiveThatTheyDont": "It says to read the label but never explains how. We give the calcium-and-magnesium formula, show that the big dry-residue figure isn't hardness, and add a cost-per-year method. We also cover countertop RO (it covers under-sink RO only), its reject water and space needs, and how long a filter jug lasts at each tap-water TDS."
+      "weGiveThatTheyDont": "It says to read the bottle label but not which fields. We show how to get hardness from calcium and magnesium and why dry residue misleads. We also add countertop RO (reject water, footprint, lift-out height, no mineral stage) and a yearly cost method with the 12-month filter cap. The page has none of these."
     },
     {
       "url": "https://wholelattelove.com/blog/water-and-your-machine",
-      "weGiveThatTheyDont": "It is a BWT product catalogue: it warns against RO and lists cartridges by °dH. It says nothing about bottled water, countertop RO, or how to compare running costs. We give a bottled-water path with a label test, a cost comparison the reader fills in, and the countertop RO checks."
+      "weGiveThatTheyDont": "It sells BWT cartridges and a magnesium pitcher but never covers bottled water or countertop RO, and gives no way to compare running costs. We give the keep-your-bottles path with a label test and a cost-per-year sum that uses the reader's own prices."
     },
     {
       "url": "https://www.espressoparts.com/blogs/news/how-water-chemistry-affects-espresso-machines-hardness-chloride-scale-and-ro-water",
-      "weGiveThatTheyDont": "It is written for café installations (water testing, chloride, sizing a commercial RO) and doesn't cover bottled water, filter jugs or home countertop units. We answer the home reader's question of bottles, countertop RO or a jug, with costs and a test they can run tonight."
+      "weGiveThatTheyDont": "It's aimed at cafe installations: commercial RO sizing and chloride. It never mentions bottled water, jugs or home countertop units. We answer the home owner's stop-buying-bottles decision directly."
     }
   ],
-  "blockingActions": [
-    "In \"When I'd choose differently\", add US units to the RO branch so that \"as long as you have about 35 × 23 cm of counter and 46 cm of height\" reads \"about 35 × 23 cm (13.75 × 9 in) of counter and 46 cm (18 in) of height\"."
-  ],
+  "blockingActions": [],
   "optionalImprovements": [
-    "Make the opening's sum match the later formula: change \"higher than a year of filters plus minerals plus the unit itself\" to \"...plus the unit's price spread over the years it lasts\".",
-    "Add a claim for the Whole Latte Love magnesium-cartridge jug suggestion (wholelattelove.com/blog/water-and-your-machine) to espresso-water.md, so that \"Whole Latte Love's water article suggests a magnesium-cartridge jug...\" maps to a claim ID.",
-    "Research cards for hardness test strips and a mineral concentrate whose maker gives a dose. The ending recommends both (\"use hardness test strips\", \"find a mineral concentrate whose maker gives a dose\"), but neither has a card or offer."
+    "Make the opening match the cost formula: change \"higher than a year of filters plus minerals plus the unit itself\" to \"higher than a year of filters plus minerals plus the unit's price spread over its life\".",
+    "Research follow-up: add a claim for Whole Latte Love's magnesium-cartridge jug suggestion (wholelattelove.com/blog/water-and-your-machine) to espresso-water.md and cite it on that sentence.",
+    "Research follow-up: add cards for water hardness test strips and for a mineral concentrate whose maker gives a dose. The ending recommends both, but neither has a card or offer yet."
   ]
 }
