@@ -95,6 +95,17 @@ function readDir(root, dir) {
 
 const inRange = (iso, from, to) => iso && iso >= from && iso < to;
 
+/**
+ * When a demand collection ran: its file name (`2026-12-20T06-06-28-230Z.json`), else `collectedAt`,
+ * else noon on its `date`. Several collections run each day, so a date alone would drop the morning
+ * ones on the window's last day.
+ */
+function collectedAt({ name, data }) {
+  const m = /^(\d{4}-\d{2}-\d{2})T(\d{2})-(\d{2})-(\d{2})(?:-(\d{3}))?Z\.json$/.exec(name);
+  if (m) return `${m[1]}T${m[2]}:${m[3]}:${m[4]}.${m[5] ?? '000'}Z`;
+  return data.collectedAt ?? (data.date ? `${data.date}T12:00:00Z` : null);
+}
+
 /** The week ending at `to` (exclusive), from committed files only. */
 export function weekReport(root, { to = new Date(), days = 7 } = {}) {
   const end = to.toISOString();
@@ -124,7 +135,7 @@ export function weekReport(root, { to = new Date(), days = 7 } = {}) {
   const missingDays = Array.from({ length: days }, (_, i) => day(Date.parse(start) + i * dayMs)).filter((d) => !coveredDays.has(d));
 
   // Demand collections in the window: which sources worked.
-  const demand = readDir(root, 'data/demand').filter((f) => inRange(`${f.data.date ?? ''}T12:00:00Z`, start, end) || inRange(f.data.collectedAt, start, end));
+  const demand = readDir(root, 'data/demand').filter((f) => inRange(collectedAt(f), start, end));
   const sources = {};
   for (const { data } of demand) {
     for (const [name, s] of Object.entries(data.sources ?? {})) {
