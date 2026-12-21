@@ -1,0 +1,96 @@
+{
+  "slug": "hard-water-stop-bottled-countertop-ro-or-keep-bottles",
+  "itemId": "hard-water-stop-bottled-countertop-ro-or-keep-bottles",
+  "claims": [
+    {
+      "statement": "The Volvic 1.5 L label as listed by Morrisons gives, in mg per litre: calcium 12, magnesium 8, bicarbonates 74, dry residue at 180°C 130.",
+      "claimIds": [
+        "volvic-natural-mineral-water/label-composition"
+      ]
+    },
+    {
+      "statement": "Using the Standard Methods 2340 B formula (hardness as CaCO3, mg/L = 2.497 x calcium + 4.118 x magnesium), Volvic's listed calcium 12 and magnesium 8 mg/L give a total hardness of about 63 mg/L as CaCO3. The '130' on the label is dry residue (total dissolved minerals at 180°C), not hardness.",
+      "claimIds": [
+        "volvic-natural-mineral-water/hardness-calculated"
+      ]
+    },
+    {
+      "statement": "Seattle Coffee Gear classes water 'under about 60 parts per million' as soft, 60 to 120 as moderately hard, 120 to 180 as hard, and above 180 as very hard.",
+      "claimIds": [
+        "espresso-water/hardness-bands"
+      ]
+    },
+    {
+      "statement": "Seattle Coffee Gear calls bottled water 'a legitimate option for low-volume use, with one caveat: read the label', says 'some popular brands are well outside a good brewing range in either direction', and that 'spring water in the moderate range works well'.",
+      "claimIds": [
+        "espresso-water/scg-bottled-low-volume"
+      ]
+    },
+    {
+      "statement": "One Coffee Time owner wrote that their machine, 'less than a year old', 'just came back from repair with bad limescale buildup', although 'I've only used Volvic, which says it has a TDS of 130'. They had thought that 'would be low enough to avoid problems'. They don't name the machine, and no repair report is quoted, so the cause is not established.",
+      "claimIds": [
+        "volvic-natural-mineral-water/owner-scaled-on-volvic"
+      ]
+    },
+    {
+      "statement": "The test page reports the M6RF replacement cartridge as rated for 1,100 gallons or 12 months, whichever comes first. The tester estimates running costs at one filter a year (plus a small amount of electricity).",
+      "claimIds": [
+        "waterdrop-m6/filter-life-cost"
+      ]
+    },
+    {
+      "statement": "In one Coffee Time thread ('Water woes.', 15-18 December 2026) owners differ on countertop RO versus bottled water. LMSC says relatives use a non-remineralising Waterdrop unit and that 'this waterdrop filter is expected to last a year'. Cuprajake says 'for the cost just use bottled, decent stuff' and that RO filters and membranes are less recyclable than bottles. Owners add minerals back with their own home recipes.",
+      "claimIds": [
+        "espresso-water/owner-countertop-ro-uk-thread"
+      ]
+    },
+    {
+      "statement": "Reverse osmosis water needs minerals added before it goes into an espresso machine: Seattle Coffee Gear says RO 'strips water almost completely', Fresh Water Systems says 'an RO system with a remineralization cartridge is essential' for coffee, and Whole Latte Love calls using distilled or RO water 'one of the worst things you can do'.",
+      "claimIds": [
+        "espresso-water/ro-needs-remineralising"
+      ]
+    },
+    {
+      "statement": "The tested M6H has no remineralisation stage. In the lab panel, calcium fell from 91.4 to 0.484 ppm. The tester says the M6HG version adds remineralisation; it was not tested.",
+      "claimIds": [
+        "waterdrop-m6/no-remineralisation"
+      ]
+    },
+    {
+      "statement": "From one full feed tank the tester measured 78 oz of purified water and 54 oz of reject water, a 1.44:1 ratio, against the maker's claimed 3:1.",
+      "claimIds": [
+        "waterdrop-m6/waste-ratio-measured"
+      ]
+    },
+    {
+      "statement": "The tester measured the M6H's footprint at about 13.75 x 9 in, and says it needs about 18 in of vertical clearance to lift out the feed tank.",
+      "claimIds": [
+        "waterdrop-m6/size-and-tanks"
+      ]
+    },
+    {
+      "statement": "Two retailers say a filter jug does not soften water: Seattle Coffee Gear says a basic carbon pitcher 'is not primarily a softener', and Fresh Water Systems lists 'Does not remove water hardness' as a disadvantage of pitcher filters.",
+      "claimIds": [
+        "espresso-water/jug-filters-dont-soften"
+      ]
+    },
+    {
+      "statement": "In a Coffee Time thread, mhansrod says they run Tesco Ashbeck through a ZeroWater jug to reduce the load on the filter, that the filtered water reads 0, and that they don't remineralise yet. MediumRoastSteam replies: 'Whatever water you put through the ZeroWater jug will result in 0 TDS.'",
+      "claimIds": [
+        "zerowater-jug/owner-zero-tds-route"
+      ]
+    },
+    {
+      "statement": "ZeroWater's expected life per filter falls as tap water TDS rises: 25-40 gallons at 051-200, 15-25 at 201-300, 8-15 at 301-400, and 8 gallons or less at 401 and above. ZeroWater recommends replacing the filter when the meter reads 006 or higher.",
+      "claimIds": [
+        "zerowater-jug/filter-life-by-tds"
+      ]
+    },
+    {
+      "statement": "zerowater.co.uk redirects to shop.culligan.co.uk, which says 'Culligan ZeroWater is now closed' and links to a ZeroWater brand page at Lakeland.",
+      "claimIds": [
+        "zerowater-jug/gb-store-closed"
+      ]
+    }
+  ]
+}
