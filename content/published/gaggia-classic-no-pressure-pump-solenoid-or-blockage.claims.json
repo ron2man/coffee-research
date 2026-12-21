@@ -1,0 +1,78 @@
+{
+  "slug": "gaggia-classic-no-pressure-pump-solenoid-or-blockage",
+  "itemId": "gaggia-classic-no-pressure-pump-solenoid-or-blockage",
+  "claims": [
+    {
+      "statement": "For 'No brewing', Gaggia's malfunction table lists three checks: there is water in the tank, the filter is not clogged because the coffee is too fine or too pressed, and the screen is clean.",
+      "claimIds": [
+        "gaggia-classic-e24/no-brewing-checks"
+      ]
+    },
+    {
+      "statement": "When reinserting the water tank, Gaggia says to make sure the silicone tubes are inside the tank and are neither twisted nor blocked.",
+      "claimIds": [
+        "gaggia-classic-e24/tank-tubes-check"
+      ]
+    },
+    {
+      "statement": "Gaggia's manual says the pump self-primer 'might not work temporarily because of an air bubble'. If no water comes out of the brew unit, place a cup under the steam wand, open the steam/hot water knob, press the brew button and dispense about a cup of water from the wand, then close the knob and press the brew button again.",
+      "claimIds": [
+        "gaggia-classic-e24/loading-circuit-air-bubble"
+      ]
+    },
+    {
+      "statement": "A retailer guide says: if water flows normally through the steam wand but not the group head, the pump and water supply are working. If the wand also gives no water, the problem is upstream, likely an air lock or pump failure. Little or no flow from the group with the portafilter removed confirms a blockage or valve issue inside the machine.",
+      "claimIds": [
+        "gaggia-classic-e24/steam-vs-group-split"
+      ]
+    },
+    {
+      "statement": "Whole Latte Love says that if the pump in a Gaggia Classic, Pro, Evo or E24 makes a loud rattling sound but no water flows through the group head or steam wand, a force prime may be all that's needed. It describes a force prime as for a brand-new pump or one that hasn't been used in a while, when the pump runs but no water is drawn.",
+      "claimIds": [
+        "gaggia-classic-e24/rattle-force-prime"
+      ]
+    },
+    {
+      "statement": "Gaggia says to regularly brush residual coffee grounds off the screen and wash it with hot water, and to descale every 2 months with Gaggia descaler only, never vinegar or other descaling agents.",
+      "claimIds": [
+        "gaggia-classic-e24/screen-and-descale"
+      ]
+    },
+    {
+      "statement": "Gaggia recommends monthly brew-group cleaning with a blind filter and cleaning tablets: run the pump for 5 seconds, stop, and the water 'will flow into the drip tray through the drain pipe'. Repeat at least 10 times.",
+      "claimIds": [
+        "gaggia-classic-e24/backflush-drain-pipe"
+      ]
+    },
+    {
+      "statement": "The same retailer guide names the Gaggia Classic Pro as a machine with a three-way solenoid valve. It says 'a clog is far more common than an outright failure', and that if cleaning doesn't help, the solenoid is the likely culprit.",
+      "claimIds": [
+        "gaggia-classic-e24/solenoid-clog-common"
+      ]
+    },
+    {
+      "statement": "Gaggia Direct UK lists the Classic E24's over-pressure valve as '11-15 Bar OPV', so the factory OPV is not a 9 bar setting.",
+      "claimIds": [
+        "gaggia-classic-e24/gb-opv-11-15-bar"
+      ]
+    },
+    {
+      "statement": "One blog states the 2019 Gaggia Classic Pro's over-pressure valve is 'set to around 12 bars' out of the box.",
+      "claimIds": [
+        "gaggia-classic-e24/coffeeblog-2019-opv"
+      ]
+    },
+    {
+      "statement": "Gaggia gives the Classic E24 pump a nominal pressure of 15 bar.",
+      "claimIds": [
+        "gaggia-classic-e24/pump-nominal-15-bar"
+      ]
+    },
+    {
+      "statement": "One UK owner of a Gaggia Classic bought used nearly 20 years ago reports that the pour slowed and then stopped, and a blind basket with a gauge never rose above 4 bar with the OPV set to 9 bar. They had backflushed, descaled and stripped the solenoid, and blowing through it with compressed air changed nothing. With the pump disconnected and run into a cup, water flowed but was 'very sputtery'. Replies suggested clearing the solenoid block with fuse wire, cleaning the brew-head mesh screen and scraping coffee out of the aluminium block. No resolution is recorded.",
+      "claimIds": [
+        "gaggia-classic-e24/owner-singletrack-4bar"
+      ]
+    }
+  ]
+}
