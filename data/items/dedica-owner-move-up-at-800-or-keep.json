@@ -3,11 +3,11 @@
   "id": "dedica-owner-move-up-at-800-or-keep",
   "type": "new-post",
   "niche": "coffee",
-  "status": "briefed",
-  "attempts": 1,
+  "status": "blocked",
+  "attempts": 2,
   "revisions": 0,
   "createdAt": "2026-12-21T00:12:51.304Z",
-  "updatedAt": "2026-12-21T05:07:24.087Z",
+  "updatedAt": "2026-12-21T06:07:08.886Z",
   "artifacts": {
     "idea": "data/ideas/dedica-owner-move-up-at-800-or-keep.json",
     "idea-judge": "data/idea-scores/dedica-owner-move-up-at-800-or-keep.json",
@@ -43,7 +43,16 @@
       "to": "briefed",
       "by": "angle",
       "reason": "There is a distinct contribution: a decision rule that starts from the Dedica owner's main complaint. The overheating after steaming has a fix De'Longhi documents. Milk-workflow complaints aren't solved by the single boilers this budget buys. Only a shot complaint justifies a new machine, and what the budget buys differs by market (the Victoria is under budget in the UK and over it in the US; the Anna isn't 58 mm and is out of stock). Searches: the reader's question as written, site:reddit.com/r/espresso (it returned no Reddit threads), and site:coffeeforums.co.uk. Three pages were opened this run: Complete Home Barista, Coffee Blog's Dedica review, and a Singletrack forum thread (all posts read, but it is from 2019 and only partly on point). Failures: the coffeeforums.co.uk thread redirected to a bot-gated host and was not read, and the Overclockers forum thread returned 403. No recent forum thread on this exact question loaded. Still open from research: Gaggia prices, any heat exchanger near the budget, and whether the reader's grinders limit a 58 mm machine. The brief keeps all three out of the post's claims."
+    },
+    {
+      "at": "2026-12-21T06:07:08.886Z",
+      "from": "briefed",
+      "to": "blocked",
+      "by": "scheduler",
+      "reason": "writer failed 2 times: quality checks failed: dedica-owner-move-up-at-800-or-keep: seoTitle is 67 characters (max 60)"
     }
   ],
-  "lastError": "quality checks failed: dedica-owner-move-up-at-800-or-keep: seoTitle is 67 characters (max 60)"
+  "lastError": "quality checks failed: dedica-owner-move-up-at-800-or-keep: seoTitle is 67 characters (max 60)",
+  "resumeStatus": "briefed",
+  "blockedReason": "writer failed 2 times: quality checks failed: dedica-owner-move-up-at-800-or-keep: seoTitle is 67 characters (max 60)"
 }
