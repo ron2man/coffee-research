@@ -3,11 +3,11 @@
   "id": "dedica-owner-move-up-at-800-or-keep",
   "type": "new-post",
   "niche": "coffee",
-  "status": "blocked",
-  "attempts": 2,
+  "status": "briefed",
+  "attempts": 0,
   "revisions": 0,
   "createdAt": "2026-12-21T00:12:51.304Z",
-  "updatedAt": "2026-12-21T06:07:08.886Z",
+  "updatedAt": "2026-12-21T06:12:06.286Z",
   "artifacts": {
     "idea": "data/ideas/dedica-owner-move-up-at-800-or-keep.json",
     "idea-judge": "data/idea-scores/dedica-owner-move-up-at-800-or-keep.json",
@@ -50,9 +50,13 @@
       "to": "blocked",
       "by": "scheduler",
       "reason": "writer failed 2 times: quality checks failed: dedica-owner-move-up-at-800-or-keep: seoTitle is 67 characters (max 60)"
+    },
+    {
+      "at": "2026-12-21T06:12:06.286Z",
+      "from": "blocked",
+      "to": "briefed",
+      "by": "human:root",
+      "reason": "Writer failed twice on seoTitle length (67 > 60) because {{short:delonghi-dedica}} fills in the full 23-character name; a writer note for this item now gives the filled-in length. Retry now instead of waiting 24h for the automatic one."
     }
-  ],
-  "lastError": "quality checks failed: dedica-owner-move-up-at-800-or-keep: seoTitle is 67 characters (max 60)",
-  "resumeStatus": "briefed",
-  "blockedReason": "writer failed 2 times: quality checks failed: dedica-owner-move-up-at-800-or-keep: seoTitle is 67 characters (max 60)"
+  ]
 }
