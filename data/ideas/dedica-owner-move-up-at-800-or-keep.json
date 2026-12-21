@@ -1,0 +1,49 @@
+{
+  "id": "dedica-owner-move-up-at-800-or-keep",
+  "question": "I've had a De'Longhi Dedica for years with a decent grinder. What's the best machine to upgrade to for about £800 / $800, or should I keep it?",
+  "audience": "Long-time De'Longhi Dedica owners in the UK and US who already have an espresso-capable grinder (Baratza Encore ESP, Breville/Sage Smart Grinder Pro) and have a budget of about £800 / $700-800 for the next machine.",
+  "market": "GB",
+  "language": "en",
+  "pain": "Their shots are inconsistent, milk steaming is unreliable, and the machine overheats if they pull a shot right after steaming. They want a 58 mm machine but don't know what that budget really gets them.",
+  "decision": "Keep the Dedica (with a non-pressurized basket or a wand fix) and spend on the grinder, move to a 58 mm single boiler with PID, or go to a larger-boiler machine such as a heat exchanger, chosen by whether their complaint is shot consistency, steaming or steam-to-shot recovery. This reader differs from the Bambino card's: they already accept their grinder and are weighing a machine change.",
+  "contentType": "buying-decision",
+  "demand": {
+    "kind": "qualitative",
+    "signals": [
+      {
+        "url": "https://www.reddit.com/r/espresso/comments/1yb0h7f/",
+        "date": "2026-12-02",
+        "note": "r/espresso, pitu86: 'Upgrade to Delonghi Dedica [£800]'. Wants to replace their Dedica, which they use with a Baratza Encore ESP. Shots are inconsistent, milk steaming is inconsistent, and the machine overheats when they pull a shot right after steaming. Wants to spend under £800 and would prefer a 58 mm portafilter. Market: GBP budget in the title (read from the full post in the Arctic Shift archive). Counting."
+      },
+      {
+        "url": "https://www.reddit.com/r/espresso/comments/1y38ult/",
+        "date": "2026-11-23",
+        "note": "r/espresso, OkLeader736: 'Upgrade from DeLonghi Dedica/Breville Smart grinder pro RM [$800]'. Has had a Dedica and a refurbished Breville Smart Grinder Pro for about five years, has a $700-800 budget, is watching Black Friday sales, and asks for the best way to upgrade. Market: dollar budget and Breville (not Sage) naming, as the post shows. Counting."
+      },
+      {
+        "url": "https://www.reddit.com/r/espresso/comments/1y8big6/",
+        "date": "2026-11-29",
+        "note": "r/espresso, ExitLogical3026: wants to upgrade from a Dedica but is put off by the 10+ minute warm-up of boiler machines, since the Dedica is ready in about 30 seconds. Support only: a warm-up question already covered by our published fast-heat-up guide, and no location shown."
+      },
+      {
+        "url": "https://coffeetime.freeflarum.com/api/discussions/804",
+        "date": "2022-05-30",
+        "note": "Older: Coffee Time (UK forum) thread 'Profitec 400'. Per the search listing, a member says the Dedica doesn't handle finer grinds well and is shopping with about a £1,200 budget. Support only (older than 24 months and a higher budget). Checked: a Coffee Time search for 'Dedica' found no other recent upgrade question. Earlier runs found nothing on Mumsnet, MoneySavingExpert, iFixit or CoffeeGeek for Dedica upgrades (per niche guidance), so the counting signals come from one site (r/espresso)."
+      }
+    ]
+  },
+  "competitorGap": "Complete Home Barista's 'Upgrading from DeLonghi Dedica' (opened) sorts machines by buyer profile (Bambino Plus, Gaggia Classic Pro, Lelit Anna PID, Rancilio Silvia, Breville Dual Boiler) with USD price tiers. It never asks which problem the reader has (inconsistent shots vs weak steaming vs overheating after steam), and it treats the Bambino Plus as an upgrade even though it is 54 mm, which pitu86 doesn't want. Its keep-the-Dedica path is a list of mods, with no rule for when a mod is enough. Generic 'best espresso machine' lists from Tom's Guide and CNN (snippets only) don't start from a Dedica owner who already has a grinder.",
+  "valueAdd": "A decision rule that starts from the Dedica owner's main complaint and their grinder, and says what the £800 / $800 budget actually fixes. A single boiler with PID fixes shot consistency but not steam-then-shot workflow. Larger-boiler machines fix steaming but cost heat-up time. If the grinder is the real limit, the Dedica stays. It includes an honest keep-the-Dedica option (non-pressurized basket, wand fix, or putting the budget into the grinder) and notes that both posters' grinders may also limit a better machine.",
+  "commercialPath": [
+    "58 mm single-boiler espresso machine with PID",
+    "heat-exchanger espresso machine",
+    "espresso grinder"
+  ],
+  "overlapsWith": [
+    "upgrade-from-barista-express-worth-it",
+    "sage-owner-moving-up-fast-heat-up-for-unpredictable-mornings",
+    "single-boiler-owner-dual-boiler-worth-it-for-your-drinks",
+    "fast-heat-up-machine-unplanned-coffee-real-ready-time",
+    "bambino-sour-every-grind-recipe-grinder-or-machine"
+  ]
+}

@@ -5,13 +5,18 @@
   "by": "root",
   "at": "2026-12-20T05:49:31.654Z",
   "status": "open",
-  "considered": 1,
+  "considered": 2,
   "itemIds": [],
   "attempts": [
     {
       "at": "2026-12-20T06:13:32.772Z",
       "cards": [],
       "why": "No card: I found no counting signal from a US or UK owner. I opened Cazza's iFixit question (2025-10-14). It has no answers, one comment suggesting descaling, and no location. I also opened the iFixit Dedica EC680 feed: Sylvie Brodeur and the third owner state no country either. The Arctic Shift r/Coffee search for 'dedica' found two steam-wand titles: 'New delonghi dedica arte steam wand not working' (2026-09-20) and 'Dedica Duo machine steamer not working' (2026-04-08). Both bodies were removed and neither shows a location, so they don't count. The r/espresso 'dedica' search returned HTTP 422. Coffee Time had no Dedica steam thread. Web searches for Dedica steam problems on Mumsnet and MoneySavingExpert found no owner threads, only De'Longhi FAQ pages, completehomebarista and JustAnswer (which is blocked). No Dedica owners appear in demandSignals.reddit. Leave the seed open. A later run could check MoneySavingExpert directly, or look for a Dedica Arte or Duo steam thread with a $ or £ price."
+    },
+    {
+      "at": "2026-12-21T00:12:51.301Z",
+      "cards": [],
+      "why": "No card yet. Plenty of owners report the problem, but none of them is shown to be in the US or UK. What I opened: the iFixit Dedica EC680 feed and its threads (Cazza 2025-10-14, weak inconsistent jet, one comment asking about descaling; Sylvie Brodeur 2025-07-25, not enough steam and a rubber part out of place; BrianC 2023-10-13, wand leaks during shots, older). None gives a location: the '$75+ domestic shipping' banner belongs to the site, not the poster. From the r/espresso archive (Arctic Shift, title 'Dedica steam'), I read bolbolitoo (2026-04-16, milk only gets warm), Abdooull (2026-03-22, odd steaming behaviour on a two-year-old machine), Master_M788 (2026-08-28, new machine spits water and won't froth), FrankCubetas (2026-11-19, steam bubbling into the tank). None shows a location. A second group asks why the steam wand drips water while a shot is pulling (Hands0meZer0, Sad_Classroom_5468, Mvsterious88, MrHappyHour007, June to August 2026), which is a different cause: a steam valve or seal leaking under brew pressure. It could become its own card, but it also has no US/UK poster. One Spanish post asks about a wand adapter (a modification). A web search aimed at Mumsnet and MoneySavingExpert found no Dedica steam threads, only manufacturer pages (De'Longhi's en-gb 'steam wand not frothing' FAQ). The r/Coffee archive search failed (HTTP 422). Next run: look for a UK or US poster in Mumsnet, MSE or Amazon UK Q&A with different wording ('Dedica frother', 'Dedica wand drips'), or let the seed close. Unrelated to the seed, the same archive search found UK and US Dedica owners looking to upgrade, which became the card dedica-owner-move-up-at-800-or-keep. That card is not linked to this seed."
     }
   ]
 }

@@ -1,0 +1,53 @@
+{
+  "id": "bambino-sour-every-grind-recipe-grinder-or-machine",
+  "question": "My Bambino (or Bambino Plus) shots taste sour or acidic whatever grind setting I use. Is it my recipe, my grinder or the machine, and do I need to upgrade one of them?",
+  "audience": "New owners of a Breville Bambino or Bambino Plus (sold as the Sage Bambino in the UK) who use an entry espresso grinder such as the Smart Grinder Pro, Baratza Encore ESP or DF54, mostly beginners in the US and UK.",
+  "market": "GB",
+  "language": "en",
+  "pain": "Every shot comes out sour or acidic even after grinding finer step by step, and they can't tell whether the fault is their technique, the grinder or the Bambino.",
+  "decision": "Work through the recipe and beans first (yield, shot time, dose, roast and rest), then check whether the grinder can go fine enough, and only then decide whether to upgrade the grinder or the machine, or keep both. The posters' likely causes differ (fast shots from a coarse grind on an Encore ESP, a sour 1:2 at 34 s, and sour at every setting on a Smart Grinder Pro), but each one asks the same question, what to change and whether to upgrade. A diagnosis order answers that whatever the cause turns out to be, so the causes are grouped on purpose.",
+  "contentType": "troubleshooter-tool",
+  "demand": {
+    "kind": "qualitative",
+    "signals": [
+      {
+        "url": "https://www.reddit.com/r/espresso/comments/1ym8tb8/",
+        "date": "2026-12-16",
+        "note": "r/espresso, Background-Chip-8735: owns a 'Sage Bambino' and a 'Sage Smart Grinder Pro' and gets sour shots at every grind size with fresh Pact beans. Asks whether to upgrade the machine, the grinder or both. Market: uses the Sage name, which is the UK/EU name for Breville, and buys beans from Pact (read from the full post in the Arctic Shift archive). Counting."
+      },
+      {
+        "url": "https://www.reddit.com/r/espresso/comments/1ykrnhm/",
+        "date": "2026-12-14",
+        "note": "r/espresso, Bigr_545: Breville Bambino Plus with a Baratza Encore ESP. Every shot is sour, the latest 18 g in and 34 g out in 24 s at setting 9, and they have been grinding finer each time. Asks for help dialling in. No location shown. Counting."
+      },
+      {
+        "url": "https://www.reddit.com/r/espresso/comments/1ykaoo0/",
+        "date": "2026-12-14",
+        "note": "r/espresso, tassyeats: newer home barista with a Bambino and an Encore ESP at setting 18, grinding 18 g and running to 36 g. Shots are sour, and they ask for tips to get a better shot. No location shown. Counting."
+      },
+      {
+        "url": "https://www.reddit.com/r/espresso/comments/1yn1eeq/",
+        "date": "2026-12-17",
+        "note": "r/espresso, Ryubob: Bambino Plus and DF54, 17 g in and 35 g out in about 34 s with the auto shot. Still more acidic than café espresso, and asks whether to grind coarser, grind finer or pull a longer shot. Their earlier post (1ykj804, 2026-12-14, same person, not counted separately) calls the machine a 'Sage Bambino+' and uses Square Mile Red Brick beans. Market: the Sage name in the earlier post. Counting (one person)."
+      },
+      {
+        "url": "https://www.home-barista.com/tips/breville-sage-bambino-sour-coffee-no-matter-what-i-try-and-do-newbie-t87361.html",
+        "date": "2026-12-21",
+        "note": "Snippet only, not counted: a Home-Barista thread titled 'Breville/Sage Bambino - Sour coffee no matter what I try and do (newbie)'. The site returns 403 from here, so the date is the date seen, not the post date. Also checked: a Coffee Time search for 'Bambino sour' found no matching thread. Every counting signal comes from Reddit (r/espresso)."
+      }
+    ]
+  },
+  "competitorGap": "Sage UK's 'What causes sour espresso?' blog (opened) gives generic fixes: grind finer, 92-96 °C water, medium or dark roast, descale. It doesn't mention the Bambino, gives no dose guidance, and never says when the grinder or the machine is the real limit. It also suggests room-temperature water while warning that cool water hinders extraction. Clive Coffee and Seattle Coffee Gear sour-espresso guides (search snippets only) are machine-agnostic. Home-Barista's Bambino sour thread exists but couldn't be read here (snippet only). Our published guides cover sour shots on the Barista Express/Pro and a Smart Grinder Pro that's too coarse at setting 1. None covers a Bambino owner with a separate grinder who is asking whether to upgrade.",
+  "valueAdd": "A step-by-step diagnosis for the Bambino: read the shot (time, yield, first drip), fix the recipe (dose for the stock basket, ratio, roast and rest), check whether the grinder still has finer settings left or is at its limit (with separate branches for the Encore ESP, Smart Grinder Pro and DF54), and only then decide about upgrades. Most readers should keep both the Bambino and the grinder. The guide says plainly that the Bambino's fixed brew temperature makes very light roasts harder, so changing beans can beat buying gear.",
+  "commercialPath": [
+    "espresso grinder (only if the current one can't go fine enough)",
+    "scale"
+  ],
+  "overlapsWith": [
+    "barista-express-pro-sour-bitter-what-to-change-first",
+    "smart-grinder-pro-too-coarse-at-finest-setting",
+    "bambino-leave-pressurized-basket-for-your-grinder",
+    "grinder-shot-times-swing-check-before-upgrading",
+    "dedica-owner-move-up-at-800-or-keep"
+  ]
+}
