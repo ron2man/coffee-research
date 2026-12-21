@@ -3,17 +3,18 @@
   "id": "dedica-owner-move-up-at-800-or-keep",
   "type": "new-post",
   "niche": "coffee",
-  "status": "briefed",
+  "status": "drafted",
   "attempts": 0,
   "revisions": 0,
   "createdAt": "2026-12-21T00:12:51.304Z",
-  "updatedAt": "2026-12-21T06:12:06.286Z",
+  "updatedAt": "2026-12-21T11:07:35.247Z",
   "artifacts": {
     "idea": "data/ideas/dedica-owner-move-up-at-800-or-keep.json",
     "idea-judge": "data/idea-scores/dedica-owner-move-up-at-800-or-keep.json",
     "research": "data/research/dedica-owner-move-up-at-800-or-keep.json",
     "angle": "data/briefs/dedica-owner-move-up-at-800-or-keep.json",
-    "toolsmith": "data/tools/dedica-owner-move-up-at-800-or-keep.json"
+    "toolsmith": "data/tools/dedica-owner-move-up-at-800-or-keep.json",
+    "writer": "content/drafts/dedica-owner-move-up-at-800-or-keep.json"
   },
   "history": [
     {
@@ -57,6 +58,13 @@
       "to": "briefed",
       "by": "human:root",
       "reason": "Writer failed twice on seoTitle length (67 > 60) because {{short:delonghi-dedica}} fills in the full 23-character name; a writer note for this item now gives the filled-in length. Retry now instead of waiting 24h for the automatic one."
+    },
+    {
+      "at": "2026-12-21T11:07:35.247Z",
+      "from": "briefed",
+      "to": "drafted",
+      "by": "writer",
+      "reason": "Cards opened in full with Read in this run: knowledge/machines/delonghi-dedica.md, knowledge/machines/lelit-anna.md, knowledge/machines/lelit-victoria.md, knowledge/machines/gaggia-classic-e24.md, knowledge/machines/lelit-marax.md. I found the grinder cards (baratza-encore-esp, breville-smart-grinder-pro) by glob but did not open them, so the post doesn't name those grinders and cites none of their claims.\n\nPrevious failure fixed (human note applied): seoTitle is now \"{{short:delonghi-dedica}} upgrade: shots, milk or keep it?\". With the 23-character filled-in name that is 23 + 33 = 56 characters. The title \"Upgrading from a {{product:delonghi-dedica}}? Let your complaint decide\" fills in to 17 + 23 + 27 = 67 characters (max 70). The raw description is 135 characters and fills in to 134.\n\nChoices and gaps:\n- The post never names a market. Per-market budget fit is written as \"a budget of about 800 in pounds / in dollars\", matching the picker's currency question. No store prices appear in the text.\n- The milk branch only makes claims about the Victoria. The cards have no steam or brew-while-steam facts for the Anna or the Classic, or any Dedica steam figure, so the body says these are unknown and does not generalise to \"all single boilers\".\n- The Victoria is never called PID. The body says the MaraX is the only heat exchanger I checked, not that none exists near the budget.\n- The Classic's no-PID and 120 ml boiler claim has the GB variantId. The body scopes the boiler size and spec list to \"the manufacturer's shop for one edition\" and keeps the gaggia.com/manuals no-PID finding, which is in the same claim statement.\n- offerIds: lelit-victoria (pick), gaggia-classic-e24 and lelit-anna, following the brief's touchpoints. The opening tells shot-complaint readers to buy the Victoria. Anna is out of stock in both stores; I kept it as an alternative because the brief lists it and the post's dollar branch points to it. Drop it if the offers box can't show stock.\n- Research requests: (1) a Dedica steam or heat-up source, so the quick-start contrast can be stated; (2) any heat exchanger near the budget; (3) Gaggia Classic prices in both markets; (4) Anna and Classic steam/brew switching facts."
     }
   ]
 }
