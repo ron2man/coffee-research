@@ -7,7 +7,7 @@
   "attempts": 0,
   "revisions": 1,
   "createdAt": "2026-12-19T07:08:30.210Z",
-  "updatedAt": "2026-12-21T09:06:19.739Z",
+  "updatedAt": "2026-12-21T10:05:47.708Z",
   "artifacts": {
     "idea": "data/ideas/gaggia-classic-no-pressure-pump-solenoid-or-blockage.json",
     "idea-judge": "data/idea-scores/gaggia-classic-no-pressure-pump-solenoid-or-blockage.json",
@@ -15,7 +15,8 @@
     "angle": "data/briefs/gaggia-classic-no-pressure-pump-solenoid-or-blockage.json",
     "toolsmith": "data/tools/gaggia-classic-no-pressure-pump-solenoid-or-blockage.json",
     "writer": "content/drafts/gaggia-classic-no-pressure-pump-solenoid-or-blockage.json",
-    "post-judge": "data/reviews/gaggia-classic-no-pressure-pump-solenoid-or-blockage.json"
+    "post-judge": "data/reviews/gaggia-classic-no-pressure-pump-solenoid-or-blockage.json",
+    "illustrator": "data/illustrations/gaggia-classic-no-pressure-pump-solenoid-or-blockage.json"
   },
   "history": [
     {
