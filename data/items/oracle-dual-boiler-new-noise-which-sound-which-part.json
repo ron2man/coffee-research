@@ -3,13 +3,14 @@
   "id": "oracle-dual-boiler-new-noise-which-sound-which-part",
   "type": "new-post",
   "niche": "coffee",
-  "status": "idea",
+  "status": "rejected",
   "attempts": 0,
   "revisions": 0,
   "createdAt": "2026-12-21T08:08:21.483Z",
-  "updatedAt": "2026-12-21T08:08:21.483Z",
+  "updatedAt": "2026-12-21T17:06:24.539Z",
   "artifacts": {
-    "idea": "data/ideas/oracle-dual-boiler-new-noise-which-sound-which-part.json"
+    "idea": "data/ideas/oracle-dual-boiler-new-noise-which-sound-which-part.json",
+    "idea-judge": "data/idea-scores/oracle-dual-boiler-new-noise-which-sound-which-part.json"
   },
   "history": [
     {
@@ -18,6 +19,13 @@
       "to": "idea",
       "by": "idea",
       "reason": "generated"
+    },
+    {
+      "at": "2026-12-21T17:06:24.539Z",
+      "from": "idea",
+      "to": "rejected",
+      "by": "idea-judge",
+      "reason": "Total 18 of 30, below the bar of 20. The demand is real, but it rests on one recent verified UK thread (Singletrack 2026-09-16). Both Reddit posts were unreadable because the archive returned 530 twice. No Breville or Sage source maps a noise to a part, so the diagnosis would rest on forum guesses. Re-score if the Reddit posts verify or a readable official or repair source on Oracle noise turns up."
     }
   ]
 }
