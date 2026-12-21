@@ -3,11 +3,11 @@
   "id": "hard-water-stop-bottled-countertop-ro-or-keep-bottles",
   "type": "new-post",
   "niche": "coffee",
-  "status": "needs_human",
+  "status": "briefed",
   "attempts": 0,
   "revisions": 1,
   "createdAt": "2026-12-18T06:09:42.439Z",
-  "updatedAt": "2026-12-20T15:06:39.861Z",
+  "updatedAt": "2026-12-21T06:12:15.674Z",
   "artifacts": {
     "idea": "data/ideas/hard-water-stop-bottled-countertop-ro-or-keep-bottles.json",
     "idea-judge": "data/idea-scores/hard-water-stop-bottled-countertop-ro-or-keep-bottles.json",
@@ -87,8 +87,13 @@
       "to": "needs_human",
       "by": "post-judge",
       "reason": "revise limit (1) reached: Query: hard water espresso machine countertop RO or bottled water; pages opened: 3 (https://www.seattlecoffeegear.com/blogs/learning-center/hard-water-espresso-machine, https://wholelattelove.com/blog/water-and-your-machine, https://www.espressoparts.com/blogs/news/how-water-chemistry-affects-espresso-machines-hardness-chloride-scale-and-ro-water); links: 0 inline, 0 guide (budget 2 inline, 3 guide).\nDropped pages: breville.com support article ka0QU000002VvldYAC (it loaded but showed only \"Article is unavailable\"), all home-barista.com results (niche rule), and clivecoffee.com (403).\n\nThe revision fixed both earlier blocking issues. Gallons now come after litres (\"about 4,160 litres (1,100 gallons of 3.785 litres each)\"). The opening now reads \"A jug that strips water to zero doesn't get you out of that either.\" The Whole Latte Love magnesium-jug sentence matches the page I opened this run: an AQUAlizer pitcher that softens water and \"suits super-automatics or machines with small reservoirs.\"\n\nThe draft is still clearly better than all three pages. None of them shows how to get hardness from a label's calcium and magnesium. None gives a cost method or the 12-month filter cap, and none covers countertop RO practicalities such as reject water, footprint and lift-out height.\n\nOne rule still blocks it. In \"When I'd choose differently\", the RO branch tells the reader to check their space in metric only: \"as long as you have about 35 × 23 cm of counter and 46 cm of height\". The body gives inches for the same figures, but this decision step doesn't, so it fails the niche's dual-unit rule.\n\nThe title \"Stop buying bottled water for your machine? Read the label first\" makes one problem-first promise and contains no product token, so it reads the same in every market. The ending stands alone: keep the bottles if the sum favours them; otherwise check the tap water first, then find a mineral concentrate, then contact the machine maker's support. It needs no unpublished guide or tool.\n\nOffers: offerIds is empty, which fits the keep-your-bottles verdict. A human reviewing the publish request should know that the ending recommends buying hardness test strips and a mineral concentrate, and neither has a card or offer. That calls for a research follow-up, not a hold.\n\nThis draft has already used its one revision (\"revisions\": 1). The fix left is a single phrase."
+    },
+    {
+      "at": "2026-12-21T06:12:15.674Z",
+      "from": "needs_human",
+      "to": "briefed",
+      "by": "human:root",
+      "reason": "Only one blocker left (post judge, 2026-12-20 17:06): in 'When I'd choose differently', the RO branch gives the counter space and height in centimetres only (about 35 × 23 cm, 46 cm). Add inches next to them, metric first, as the body already does. Change nothing else: the judge says both earlier blockers are fixed and the draft beats all three competing pages."
     }
-  ],
-  "resumeStatus": "drafted",
-  "blockedReason": "revise limit (1) reached: Query: hard water espresso machine countertop RO or bottled water; pages opened: 3 (https://www.seattlecoffeegear.com/blogs/learning-center/hard-water-espresso-machine, https://wholelattelove.com/blog/water-and-your-machine, https://www.espressoparts.com/blogs/news/how-water-chemistry-affects-espresso-machines-hardness-chloride-scale-and-ro-water); links: 0 inline, 0 guide (budget 2 inline, 3 guide).\nDropped pages: breville.com support article ka0QU000002VvldYAC (it loaded but showed only \"Article is unavailable\"), all home-barista.com results (niche rule), and clivecoffee.com (403).\n\nThe revision fixed both earlier blocking issues. Gallons now come after litres (\"about 4,160 litres (1,100 gallons of 3.785 litres each)\"). The opening now reads \"A jug that strips water to zero doesn't get you out of that either.\" The Whole Latte Love magnesium-jug sentence matches the page I opened this run: an AQUAlizer pitcher that softens water and \"suits super-automatics or machines with small reservoirs.\"\n\nThe draft is still clearly better than all three pages. None of them shows how to get hardness from a label's calcium and magnesium. None gives a cost method or the 12-month filter cap, and none covers countertop RO practicalities such as reject water, footprint and lift-out height.\n\nOne rule still blocks it. In \"When I'd choose differently\", the RO branch tells the reader to check their space in metric only: \"as long as you have about 35 × 23 cm of counter and 46 cm of height\". The body gives inches for the same figures, but this decision step doesn't, so it fails the niche's dual-unit rule.\n\nThe title \"Stop buying bottled water for your machine? Read the label first\" makes one problem-first promise and contains no product token, so it reads the same in every market. The ending stands alone: keep the bottles if the sum favours them; otherwise check the tap water first, then find a mineral concentrate, then contact the machine maker's support. It needs no unpublished guide or tool.\n\nOffers: offerIds is empty, which fits the keep-your-bottles verdict. A human reviewing the publish request should know that the ending recommends buying hardness test strips and a mineral concentrate, and neither has a card or offer. That calls for a research follow-up, not a hold.\n\nThis draft has already used its one revision (\"revisions\": 1). The fix left is a single phrase."
+  ]
 }
