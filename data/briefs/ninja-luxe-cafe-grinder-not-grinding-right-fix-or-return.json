@@ -1,0 +1,76 @@
+{
+  "thesis": "A new {{product:ninja-luxe-cafe-premier}} grinder that still won't grind properly after the owner's guide's own clean-out belongs back with the seller, not in more home troubleshooting.",
+  "reader": "An owner in the first weeks with a new or refurbished {{product:ninja-luxe-cafe-premier}}. The grinder chops beans, won't grind below a certain setting, has a dial that spins without clicking, or shows ADD BEANS even after a clean-out. They're still inside the seller's return window or the manufacturer's warranty, and support has been slow to reply. Mostly US (retail and refurbished units), but the same machine is sold in the UK.",
+  "readerDecision": "Keep the machine once a home check fixes the grinder, or stop troubleshooting and return it or claim under warranty while the window is open.",
+  "whatCompetitorsMiss": [
+    "None of the pages I opened gives an order of checks for each symptom that ends in a clear point to stop and return a new unit. Coffee Kev gives step-by-step fixes for some problems, but each one ends with 'contact Ninja'. The Woot threads just point buyers to customer service.",
+    "A chopped-bean grind and a grind dial that moves with no clicks appear only as owner reports in the Woot thread, with no guidance on what to check or whether they justify a return. Coffee Kev doesn't cover either.",
+    "No page separates the normal behaviour from a fault on fine settings. Ninja's guide says the grinder may start by itself when you move from very coarse to very fine with the portafilter in, and that new beans need 2-3 calibration brews. Coffee Kev puts 'can't grind fine enough' down to beans only. The Woot owner who can't go below 23 got no answer.",
+    "Warranty differences by market get no real coverage. Coffee Kev mentions warranty only in passing, for a six-month-old leaking machine. One Woot post mentions a seller return period but gives no keep-or-return rule. No page tells UK owners that registering extends the guarantee.",
+    "Coffee Kev's comment reply suggests the owner shim the burrs with washers. On a new unit still under warranty, no page warns against home modifications before claiming."
+  ],
+  "ourContribution": "diagnosis",
+  "contributionDetail": "Troubleshooter 'luxe-cafe-grinder-fix-or-return'. Q1 asks which symptom the reader sees. Each branch runs the documented checks, then ends in either 'keep it' or 'return/claim'.\n\n(A) ADD BEANS or no grounds with beans in the hopper:\n- Run the guide's steps: unplug and push the beans toward the burrs, reseat the hopper, remove and reinsert the portafilter with the funnel, brush out the grinding cradle (gb-no-grounds-add-beans).\n- If that fails, do the guide's burr clean-out: empty the hopper, lift it off, turn the upper burr anticlockwise to the ALIGN arrow, lift it out, brush both burrs and the cradle. No water on the burrs (gb-burr-clean-out). Coffee Kev says a clean usually fixes ADD BEANS and 'if not, it could be a fault' (reviewer-add-beans-clogged-burrs).\n- Still failing after a full clean-out means return or claim. A US Best Buy owner was in exactly this state, and SharkNinja's only answer was to send them to a specialist (owner-bestbuy-add-beans-after-clean).\n- If water has got into the grinder, go straight to Ninja support (gb-no-grounds-add-beans).\n\n(B) Won't grind fine, or won't grind below a setting:\n- First rule out the normal causes. The scale runs from 25 (coarsest) to 1 (finest), and the grinder may switch itself on when moving from very coarse to very fine with the portafilter in (gb-grind-scale). That is normal, not a fault.\n- Use whole beans within 20 days of the roast date, not cold or frozen. Clear the old beans by holding START GRIND. Reset Barista Assist with _h04 (no factory reset needed) and allow 2-3 calibration brews (gb-calibration-new-beans, gb-barista-assist-reset-fresh-beans).\n- If it still won't grind below a setting with fresh beans, return or claim. A Woot owner hit this below 23 with several beans (owner-woot-refurb-grinder-faults).\n\n(C) Chopped, uneven grind:\n- Do the burr clean-out, then refit the upper burr at the ALIGN arrow (gb-burr-clean-out).\n- Editorial judgement: a burr that isn't seated is the only home-fixable cause we can point to. Neither the guide nor the owners link chopped beans to it.\n- Still chopped after that means return or claim (owner-woot-refurb-grinder-faults).\n\n(D) The dial turns freely with no clicks:\n- Editorial judgement, based on one owner report: the original unit's dial 'just moved indefinitely', and the replacement's dial clicks and works (owner-woot-refurb-grinder-faults).\n- The guide doesn't describe detents, so present this as an owner report, not a spec. There's nothing to fix at home: return or claim.\n\nSide note for refurbished units:\n- Grounds already in the burrs on arrival (owner-woot-refurb-grinder-faults) are a reason to do the clean-out before judging. Editorial: not a fault on their own.\n\nEnding (return-or-claim step):\n- Contact the seller first while their return window is open. Refurbished units can have their own terms, so check the seller's window.\n- After that, claim under the manufacturer warranty (warranty-by-market): US 1 year limited. UK 1 year, or 2 years if registered within 28 days, so UK owners should register now.\n- Record what to send: a short video of the symptom, the grind setting, the roast date of the beans, and which checks were done.\n- Editorial: if the seller is silent for days, contact Ninja support too rather than waiting out the window.\n\nKeep path: once a check fixes it, keep the machine. Nothing needs buying.",
+  "mustInclude": [
+    "Open with the rule: run the owner's guide checks for your symptom, and if the grinder still misbehaves, return it or claim. Don't keep troubleshooting a new machine.",
+    "A test the reader can run now on their own machine: put fresh whole beans in, reset Barista Assist with _h04, clear the old beans by holding START GRIND, and grind at the recommended setting. Note whether it grinds and whether the grounds look even.",
+    "Say what is normal so the reader doesn't return a working machine: the grinder may start by itself when the dial goes from very coarse to very fine with the portafilter in, and new beans take 2-3 calibration brews.",
+    "Scope the sources honestly. The manufacturer steps come from the ES600-series owner's guide (UK edition) because the US guide couldn't be read. A dial without clicks and a chopped grind are owner reports, not manufacturer-documented faults.",
+    "Per market: US warranty is 1 year limited. UK is 1 year, extended to 2 if registered within 28 days of purchase. Return windows vary by seller and by refurbished vs new, so tell readers to check their seller's window. Give no figure.",
+    "Don't modify the grinder (shims, forcing the burr, water on the burrs) before claiming. Use only the brush and the guide's clean-out steps.",
+    "For support, tell readers to contact the seller first, then Ninja support for their own market. No phone numbers or addresses.",
+    "A short list of what to record before contacting anyone: a video of the symptom, the grind setting, the beans' roast date, and the checks already done."
+  ],
+  "leaveOut": [
+    "The hopper gate as a cause. It comes only from video snippets and isn't in Ninja's guide.",
+    "Any return-window figure: Ninja US 60 days, a possible restocking fee, Woot's 30-day return period, the 30-day en-gb page. All unverified or snippet-only.",
+    "Warranty terms for Woot refurbished units (unknown).",
+    "Support phone numbers and retailer names in the reader layer.",
+    "Shimming burrs with washers, from a Coffee Kev comment reply.",
+    "James Hoffmann's opinion of the grind quality, which is hearsay in the Woot thread.",
+    "Fault rates or a claim that these are known ES601 defects. These are owner reports only.",
+    "Prices, refurbished deal prices, spec tables, frothing, cold brew and the Luxe Café Pro/Mini models.",
+    "SKU codes until a human confirms them."
+  ],
+  "assets": [
+    "luxe-cafe-grinder-fix-or-return"
+  ],
+  "offerTouchpoints": [
+    {
+      "productId": "ninja-luxe-cafe-premier",
+      "role": "dont-buy"
+    }
+  ],
+  "claimIds": [
+    "ninja-luxe-cafe-premier/gb-grind-scale",
+    "ninja-luxe-cafe-premier/gb-no-grounds-add-beans",
+    "ninja-luxe-cafe-premier/gb-burr-clean-out",
+    "ninja-luxe-cafe-premier/gb-calibration-new-beans",
+    "ninja-luxe-cafe-premier/gb-barista-assist-reset-fresh-beans",
+    "ninja-luxe-cafe-premier/owner-woot-refurb-grinder-faults",
+    "ninja-luxe-cafe-premier/owner-bestbuy-add-beans-after-clean",
+    "ninja-luxe-cafe-premier/reviewer-add-beans-clogged-burrs",
+    "ninja-luxe-cafe-premier/warranty-by-market"
+  ],
+  "competitorsReviewed": [
+    {
+      "url": "https://coffeeblog.co.uk/ninja-luxe-cafe-espresso-problems-solutions/",
+      "summary": "Opened this run. Coffee Kev, updated 5 June 2026. Three problems: an erratic ratio setting, over-reliance on Barista Assist, and the wrong beans (it lists 'can't grind fine enough' as a bean problem). Says ADD BEANS is usually clogged burrs: remove the top burr and vacuum, 'if not, it could be a fault'. Undated reader comments cover jamming and a grind range that shifted. Kev's replies are to clean, power cycle, contact Ninja, or shim the burrs. What it misses for this reader: chopped beans, a dial without clicks, a point at which to stop and return a new unit, return windows and market warranty differences. Warranty comes up only in passing, for a leaking machine."
+    },
+    {
+      "url": "https://forums.woot.com/t/ninja-es601-ninja-luxe-caf-espresso-machine-silver/2636930.md?page=3",
+      "summary": "Opened this run (page 3 only, posts 47-67; pages 1, 2 and 4 not read). US buyers of refurbished ES601 units in Nov 2026 report a chopped-bean grind, no grinding below 23 after hours of trying different beans, a dial that 'moved indefinitely' on the first unit while the replacement clicks and works, and grounds already in the burrs on arrival. Other posts say to fill in Woot's form and allow 48+ hours. One owner had no reply after 72 hours. What it misses: any checks to run before giving up, how to tell normal behaviour from a fault, and warranty terms."
+    },
+    {
+      "url": "https://forums.woot.com/t/refurbished-ninja-r-es601-luxe-cafe-premier-series-espresso-machine/2335069",
+      "summary": "Opened this run (first page only, 20 posts, Feb 2026). Refurbished R-ES601 buyers report an INSTALL HOPPER light that won't clear (one says Ninja called it a frequent sensor issue and returned the unit) and grounds spilling. One reply suggests the inner burr isn't fully locked or bean remnants are blocking the hopper, and says to vacuum. One user mentions a seller return period. What it misses: the ADD BEANS, fine-setting and chopped-grind symptoms, an order of checks, and any manufacturer warranty or keep-or-return rule."
+    }
+  ],
+  "titleOptions": [
+    "{{product:ninja-luxe-cafe-premier}} grinder not right? Fix it or send it back",
+    "New {{product:ninja-luxe-cafe-premier}} chopping beans? Check before returning",
+    "{{product:ninja-luxe-cafe-premier}} says ADD BEANS after cleaning? Return it"
+  ],
+  "slug": "ninja-luxe-cafe-grinder-not-grinding-right-fix-or-return",
+  "metaDescription": "Grinder on your new Luxe Café Premier chopping beans, stuck on coarse or showing ADD BEANS? Run the manual's checks, then know when to return it."
+}

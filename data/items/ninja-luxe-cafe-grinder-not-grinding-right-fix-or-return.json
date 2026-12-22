@@ -3,15 +3,16 @@
   "id": "ninja-luxe-cafe-grinder-not-grinding-right-fix-or-return",
   "type": "new-post",
   "niche": "coffee",
-  "status": "researched",
+  "status": "briefed",
   "attempts": 0,
   "revisions": 0,
   "createdAt": "2026-12-22T10:07:48.187Z",
-  "updatedAt": "2026-12-22T12:10:51.321Z",
+  "updatedAt": "2026-12-22T13:07:18.450Z",
   "artifacts": {
     "idea": "data/ideas/ninja-luxe-cafe-grinder-not-grinding-right-fix-or-return.json",
     "idea-judge": "data/idea-scores/ninja-luxe-cafe-grinder-not-grinding-right-fix-or-return.json",
-    "research": "data/research/ninja-luxe-cafe-grinder-not-grinding-right-fix-or-return.json"
+    "research": "data/research/ninja-luxe-cafe-grinder-not-grinding-right-fix-or-return.json",
+    "angle": "data/briefs/ninja-luxe-cafe-grinder-not-grinding-right-fix-or-return.json"
   },
   "history": [
     {
@@ -34,6 +35,13 @@
       "to": "researched",
       "by": "research",
       "reason": "The decision can be answered from supported claims. The checks come from Ninja's ES600-series owner's guide (UK ES601UK edition, catalog copy). The 'faulty unit' symptoms come from dated US owner reports (Woot refurbished units, Nov 2026; Best Buy Q&A, about Feb 2026). The warranty term per market is an existing claim. Limits for the writer: (1) The US ES601 guide couldn't be read (Ninja US support returns 403 or redirects), so the manufacturer steps are scoped to the UK edition. (2) A hopper gate and a grind dial without detents come from owners only. (3) Ninja's US return window and the warranty on Woot refurbished units are unverified, so the post should say 'check your seller's window' and give no number. (4) sharkninja.com and sharkninja.co.uk returned 403 again, so the ES601 and ES601UK SKUs weren't re-checked this run. They stay as recorded earlier, and a human should confirm them before the product is named with SKUs. Brand-wide return and guarantee terms (Ninja US 60-day returns, the Ninja UK guarantee claim process) need a shared Ninja warranty card, which doesn't exist yet. I didn't add them to this product card."
+    },
+    {
+      "at": "2026-12-22T13:07:18.450Z",
+      "from": "researched",
+      "to": "briefed",
+      "by": "angle",
+      "reason": "There is a distinct contribution to make: a troubleshooter that starts from the symptom. It runs the owner's-guide checks first and ends at a clear return-or-claim point. No page I opened gives that stop point. Coffee Kev's page and both Woot threads end every problem with \"contact Ninja/Woot\".\n\nSearches (4): the reader's question as written; site:reddit.com and site:reddit.com/r/espresso, which returned no Reddit results; and site:forums.woot.com, which returned real forum threads.\n\nPages opened this run (3): the Coffee Kev problems page; Woot thread 2636930, page 3 only (the .md endpoint, posts 47-67); and the Woot R-ES601 refurb thread, first page only (20 posts). No other page was fetched.\n\nNotes for the writer:\n- Owner's-guide steps come from the UK edition. The US guide couldn't be read and is scoped that way.\n- The hopper gate (video snippets only), every return-window figure and the support phone numbers stay out.\n- No guide in existingContent covers a Ninja machine, so I planned no {{guide:}} links. The Breville built-in grinder and warranty guides are about a different brand's machines and process.\n- The ending is a return or warranty claim, not a purchase, so the only offer touchpoint is the dont-buy one for the reader's own machine.\n- Open item from research: a human should confirm the ES601/ES601UK SKUs before the product is shown with SKUs."
     }
   ]
 }
