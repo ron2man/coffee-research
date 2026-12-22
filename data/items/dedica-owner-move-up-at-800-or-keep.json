@@ -1,0 +1,79 @@
+{
+  "schemaVersion": 1,
+  "id": "dedica-owner-move-up-at-800-or-keep",
+  "type": "new-post",
+  "niche": "coffee",
+  "status": "passed",
+  "attempts": 0,
+  "revisions": 0,
+  "createdAt": "2026-12-21T00:12:51.304Z",
+  "updatedAt": "2026-12-21T13:05:49.573Z",
+  "artifacts": {
+    "idea": "data/ideas/dedica-owner-move-up-at-800-or-keep.json",
+    "idea-judge": "data/idea-scores/dedica-owner-move-up-at-800-or-keep.json",
+    "research": "data/research/dedica-owner-move-up-at-800-or-keep.json",
+    "angle": "data/briefs/dedica-owner-move-up-at-800-or-keep.json",
+    "toolsmith": "data/tools/dedica-owner-move-up-at-800-or-keep.json",
+    "writer": "content/drafts/dedica-owner-move-up-at-800-or-keep.json",
+    "post-judge": "data/reviews/dedica-owner-move-up-at-800-or-keep.json",
+    "illustrator": "data/illustrations/dedica-owner-move-up-at-800-or-keep.json"
+  },
+  "history": [
+    {
+      "at": "2026-12-21T00:12:51.304Z",
+      "from": null,
+      "to": "idea",
+      "by": "idea",
+      "reason": "generated"
+    },
+    {
+      "at": "2026-12-21T01:07:31.612Z",
+      "from": "idea",
+      "to": "idea_approved",
+      "by": "idea-judge",
+      "reason": "Advanced: two recent r/espresso Dedica upgrade posts (one GBP, one USD), and the Complete Home Barista Dedica page I opened sorts machines by buyer profile, never diagnoses the complaint, and lists a 54 mm Bambino Plus as an upgrade. Inside the move-up-to-prosumer journey. Feasibility is only partly verified: I saw machine specs in search snippets and opened no manufacturer page, so research must open spec pages for the single-boiler PID and heat-exchanger candidates."
+    },
+    {
+      "at": "2026-12-21T02:11:26.610Z",
+      "from": "idea_approved",
+      "to": "researched",
+      "by": "research",
+      "reason": "The decision can be answered from supported claims. De'Longhi's UK and US FAQ treats the Dedica being too hot after steaming as normal and gives a cool-down step. Lelit's stores list two PID single boilers near the budget. The Anna has a LELIT57 group, not LELIT58, and costs £509.95 / $599.95 but is out of stock in both markets. The Victoria has a LELIT58 group and costs £759.95, but it is $999.95 in the US, over the US budget. The Gaggia Classic E24 has a 58 mm portafilter and a 120cc boiler, and no PID is listed. The only heat exchanger checked, the Lelit MaraX, costs £1,299.95 / $1,699.95. Every product the post would name now has GB and US variants; the Dedica gains a US EC685M variant. Still open: no current Gaggia Classic price in either market, no other heat exchanger near the budget checked, and only one readable editorial competitor found."
+    },
+    {
+      "at": "2026-12-21T03:07:42.547Z",
+      "from": "researched",
+      "to": "briefed",
+      "by": "angle",
+      "reason": "There is a distinct contribution: a decision rule that starts from the Dedica owner's main complaint. The overheating after steaming has a fix De'Longhi documents. Milk-workflow complaints aren't solved by the single boilers this budget buys. Only a shot complaint justifies a new machine, and what the budget buys differs by market (the Victoria is under budget in the UK and over it in the US; the Anna isn't 58 mm and is out of stock). Searches: the reader's question as written, site:reddit.com/r/espresso (it returned no Reddit threads), and site:coffeeforums.co.uk. Three pages were opened this run: Complete Home Barista, Coffee Blog's Dedica review, and a Singletrack forum thread (all posts read, but it is from 2019 and only partly on point). Failures: the coffeeforums.co.uk thread redirected to a bot-gated host and was not read, and the Overclockers forum thread returned 403. No recent forum thread on this exact question loaded. Still open from research: Gaggia prices, any heat exchanger near the budget, and whether the reader's grinders limit a 58 mm machine. The brief keeps all three out of the post's claims."
+    },
+    {
+      "at": "2026-12-21T06:07:08.886Z",
+      "from": "briefed",
+      "to": "blocked",
+      "by": "scheduler",
+      "reason": "writer failed 2 times: quality checks failed: dedica-owner-move-up-at-800-or-keep: seoTitle is 67 characters (max 60)"
+    },
+    {
+      "at": "2026-12-21T06:12:06.286Z",
+      "from": "blocked",
+      "to": "briefed",
+      "by": "human:root",
+      "reason": "Writer failed twice on seoTitle length (67 > 60) because {{short:delonghi-dedica}} fills in the full 23-character name; a writer note for this item now gives the filled-in length. Retry now instead of waiting 24h for the automatic one."
+    },
+    {
+      "at": "2026-12-21T11:07:35.247Z",
+      "from": "briefed",
+      "to": "drafted",
+      "by": "writer",
+      "reason": "Cards opened in full with Read in this run: knowledge/machines/delonghi-dedica.md, knowledge/machines/lelit-anna.md, knowledge/machines/lelit-victoria.md, knowledge/machines/gaggia-classic-e24.md, knowledge/machines/lelit-marax.md. I found the grinder cards (baratza-encore-esp, breville-smart-grinder-pro) by glob but did not open them, so the post doesn't name those grinders and cites none of their claims.\n\nPrevious failure fixed (human note applied): seoTitle is now \"{{short:delonghi-dedica}} upgrade: shots, milk or keep it?\". With the 23-character filled-in name that is 23 + 33 = 56 characters. The title \"Upgrading from a {{product:delonghi-dedica}}? Let your complaint decide\" fills in to 17 + 23 + 27 = 67 characters (max 70). The raw description is 135 characters and fills in to 134.\n\nChoices and gaps:\n- The post never names a market. Per-market budget fit is written as \"a budget of about 800 in pounds / in dollars\", matching the picker's currency question. No store prices appear in the text.\n- The milk branch only makes claims about the Victoria. The cards have no steam or brew-while-steam facts for the Anna or the Classic, or any Dedica steam figure, so the body says these are unknown and does not generalise to \"all single boilers\".\n- The Victoria is never called PID. The body says the MaraX is the only heat exchanger I checked, not that none exists near the budget.\n- The Classic's no-PID and 120 ml boiler claim has the GB variantId. The body scopes the boiler size and spec list to \"the manufacturer's shop for one edition\" and keeps the gaggia.com/manuals no-PID finding, which is in the same claim statement.\n- offerIds: lelit-victoria (pick), gaggia-classic-e24 and lelit-anna, following the brief's touchpoints. The opening tells shot-complaint readers to buy the Victoria. Anna is out of stock in both stores; I kept it as an alternative because the brief lists it and the post's dollar branch points to it. Drop it if the offers box can't show stock.\n- Research requests: (1) a Dedica steam or heat-up source, so the quick-start contrast can be stated; (2) any heat exchanger near the budget; (3) Gaggia Classic prices in both markets; (4) Anna and Classic steam/brew switching facts."
+    },
+    {
+      "at": "2026-12-21T12:06:54.116Z",
+      "from": "drafted",
+      "to": "passed",
+      "by": "post-judge",
+      "reason": "Query: upgrade from delonghi dedica; pages opened: 3 (https://completehomebarista.com/progression/upgrade-from-delonghi-dedica/, https://www.ozbargain.com.au/node/689309, https://coffeeblog.co.uk/delonghi-dedica-coffee-machine-review/); links: 0 inline, 2 guide (budget 2 inline, 3 guide).\nThe first query's results were mostly De'Longhi product and manual pages and retail listings (Best Buy), so I ran a second query: \"upgrade from delonghi dedica reddit\". It returned no Reddit threads. Pages dropped: coffeeness.de/en/delonghi-ec702-review (403), the r/espresso thread 1yb0h7f (the fetcher can't open reddit.com), and the De'Longhi and Best Buy pages (they're listings and don't answer the question). Coffee Blog's Dedica review answers the reader's question, so it counts as the third opened page. Two of the opened pages really try to answer the question: Complete Home Barista and Coffee Blog. OzBargain is a deal thread with some owner comments.\n\nThe external URLs are all inside the collapsed \"How this guide was put together\" section, and the prose has none.\n\nThe title, \"Upgrading from a {{product:delonghi-dedica}}? Let your complaint decide\", makes one clear, problem-first promise. It reads fine with either market's model name filled in.\n\nThe ending stands on its own:\n- Readers whose complaint is milk or the after-steam wait keep the Dedica and save.\n- Readers whose complaint is shots, and whose grinder passes the check, buy one 58 mm single boiler chosen by budget currency.\n- The post says to ask support or the shop about stock.\n\nBoth guide links point to published guides, and the picker tool exists. The opening and the ending send each reader the same way. Every measurement the reader acts on has both units: 300 ml (10 fl oz), 250 ml (8.5 fl oz), 120 ml (4 fl oz). No bare market brand appears in any step. The offers (Victoria, Classic E24, Anna) all match what the post recommends, and the post doesn't offer the Dedica the reader already owns.\n\nRemaining issues are optional:\n- A stale pointer: \"The last section covers which one\".\n- An unsupported description of Coffee Blog: \"a site run by the founder of a coffee company\".\n- The {{model:}} support-page aside cites a claim that covers only the US EC685M page."
+    }
+  ]
+}

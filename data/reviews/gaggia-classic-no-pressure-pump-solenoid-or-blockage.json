@@ -1,48 +1,48 @@
 {
   "scores": {
     "readerValueVsCompetitors": {
-      "reason": "On its own the prose beats all three pages I opened. It is the only one with gauge context (\"Don't read your gauge against 9 bar unless you or a previous owner set the OPV there\") and a stop rule plus a written quote (\"Ask the repairer for a written quote that says which part has failed, pump or OPV\"). It stays at 4 because the embedded tool, which the reader meets first, still tells them that about 9 bar is fine.",
-      "score": 4
+      "score": 4,
+      "reason": "It settles the decision better than every page I opened. It gives an ordered sequence (\"tank, prime, screen, backflush, solenoid\"), gauge context, and a stop rule with \"Ask the repairer for a written quote that says which part has failed, pump or OPV\". Seattle Coffee Gear and Roasty stop at professional help or the boiler. It gets a 4, not a 5, because two steps the reader acts on aren't explained: \"This post doesn't cover how to force-prime\", and the solenoid step says clean it but gives no method."
     },
     "distinctivenessVoice": {
-      "reason": "There's one clear opinion from the first paragraph (\"don't order a pump yet… I'd keep the machine and pay for a repair rather than replace it\") and a first-person voice (\"So I won't give you one\"). The sections vary in shape. It stays at 4 because 'When I'd choose differently' is thin: three short bullets, two of which repeat earlier branches.",
-      "score": 4
+      "score": 5,
+      "reason": "One clear opinion from the first line: \"don't order a pump yet… Even then, I'd keep the machine and pay for a repair rather than replace it.\" The voice is human (\"So I won't give you one\"). The sections vary, and none repeats the summary."
     },
     "honestyAboutLimits": {
-      "reason": "It states each gap once, plainly: \"No manufacturer or test source I could read gives a gauge figure that separates a worn pump from an OPV fault\", \"This post doesn't cover how to force-prime\", the unconfirmed US OPV setting, and \"I did not test, measure or repair any of these machines.\" There's no hedging chain.",
-      "score": 5
+      "score": 5,
+      "reason": "It states each gap once and plainly: \"No manufacturer or test source I could read gives a gauge figure that separates a worn pump from an OPV fault. So I won't give you one.\" It also has \"I couldn't confirm the factory OPV setting for the other edition\", the scope note for older machines, and \"I did not test, measure or repair any of these machines.\""
     },
     "evidenceIntegrity": {
-      "reason": "Every body statement maps to a claim, and the attributions are correct (\"Another retailer says…\", \"This one is owner advice, not the manufacturer's\"). The embedded tool, part of what the reader acts on, still reads \"a reading of about 9 bar is not a fault in itself\" and splits the gauge at \"Around 9 bar or more\" / \"Well below 9 bar\". The only published figure is 11–15 bar for one edition, so the tool contradicts the corrected body.",
-      "score": 3
+      "score": 4,
+      "reason": "Every factual statement maps to a claim, and the 9 bar error is gone. The solenoid advice (\"a clog is far more common than an outright failure\") is correctly attributed. It gets a 4 because it doesn't mention the counterpoint in the Coffee Time thread, where an admin says the coil can fail even when the plunger moves. Nothing I opened contradicts the draft."
     },
     "topicFit": {
-      "reason": "It answers the brief's thesis for the brief's reader. The split test comes early, the scope note, the safety line, gauge context by edition, the Singletrack 4 bar case and a repairer ending are all there. The brief's chosen contribution is the tool, and the tool currently disagrees with the post on the gauge step.",
-      "score": 4
+      "score": 5,
+      "reason": "It delivers the brief's thesis for the handy owner. The wand-versus-group split comes early. It has the scope note, the gauge context by edition, the 4 bar owner case framed as unresolved, the safety line, and an ending that says keep the machine and ask support for a service agent, without naming a part."
     }
   },
-  "wouldForward": false,
+  "wouldForward": true,
   "competitorComparison": [
     {
       "url": "https://www.seattlecoffeegear.com/blogs/learning-center/espresso-machine-no-water-flow",
-      "weGiveThatTheyDont": "Steps specific to the Gaggia Classic from its manual (tank tubes, priming through the wand after it runs dry, the backflush drain-pipe note), the block behind the screen, gauge and OPV context with the 11–15 bar listing, and a DIY stop rule ending in a written quote that names the part. SCG never mentions a gauge or the OPV and ends at 'professional diagnosis' at its own shop."
+      "weGiveThatTheyDont": "Gauge and OPV context by edition, with the warning not to read a gauge against 9 bar. The Classic's own manual steps: the tank tubes, priming through the steam wand, and the backflush drain pipe being normal. The aluminium block behind the screen. A stop rule plus a written-quote step, where they end with a generic 'needs professional diagnosis'."
     },
     {
       "url": "https://www.roastycoffee.com/troubleshooting-gaggia-espresso-machines",
-      "weGiveThatTheyDont": "The backflush and block checks, the point that solenoid clogs beat failures (so clean it before you buy one), any gauge or OPV context, and a repair-not-replace stop rule. Roasty treats a pump you can hear as working and ends with 'Consider cleaning or replacing your boiler'."
+      "weGiveThatTheyDont": "A fixed order of checks, the backflush and screen steps, gauge context, and the lost-prime case after the wand or tank runs dry. It also tells the reader to keep the machine and get a quote that names the failed part. Roasty ends at 'clean or replace the boiler'."
     },
     {
       "url": "https://coffeetime.freeflarum.com/api/discussions/2762",
-      "weGiveThatTheyDont": "An ordered set of checks (screen, backflush, solenoid, block) and a clear point at which to pay a repairer. The thread jumps to a multimeter test of the solenoid coil and ends unresolved."
+      "weGiveThatTheyDont": "A complete, resolved path: the split test, the clean-out order and the stop rule. The thread ends unresolved, with only a suggestion to test the coil with a multimeter."
     }
   ],
-  "blockingActions": [
-    "Fix the embedded tool's gauge step so it matches the corrected body. In content/tools/gaggia-classic-no-flow-troubleshooter.json, the options \"Around 9 bar or more\" / \"Well below 9 bar\" and the 'nine-ok' result (\"About 9 bar isn't a fault: pay for a repair… so a reading of about 9 bar is not a fault in itself\") use 9 bar as the cut-off, which the only published figure (11–15 bar for one edition) doesn't support. Either the toolsmith reworks the gauge question, for example 'Close to your OPV setting' / 'Far below your OPV setting', and rewrites 'nine-ok' without 9 bar, or the writer removes the line \"{{tool gaggia-classic-no-flow-troubleshooter}}\" so the post doesn't embed a tool that contradicts \"Don't read your gauge against 9 bar unless you or a previous owner set the OPV there.\""
-  ],
+  "blockingActions": [],
   "optionalImprovements": [
-    "Roasty (opened this run) says that water coming out of the decompression pipe but not the group or wand means the solenoid needs replacing. The draft only says \"clean it before you buy a new one\". If research adds that sign as a claim, one sentence would tell the reader when cleaning won't be enough.",
-    "The Coffee Time thread (opened this run) has an admin noting that a solenoid coil can fail even when the plunger moves freely. If research supports it, mention after \"a clog is far more common than an outright failure\" that a clean solenoid that still won't open is a repairer job.",
-    "'When I'd choose differently' repeats branches from the body (\"Your wand flows, and the group runs fine with the portafilter off\"). A genuinely different case, such as an owner who already has a gauge reading close to the OPV setting but a weak pour, would earn the section.",
-    "Research follow-ups: cards for the pre-E24 Classic and the 2019–2023 Classic Pro, and claims for the force-prime procedure and solenoid cleaning, so the post can give those methods instead of sending the reader to a repairer."
+    "Add a claim and a short method for force-priming, so the reader isn't sent to a repairer just because \"This post doesn't cover how to force-prime\".",
+    "Add a claim for how to clean the solenoid, so \"So clean it before you buy a new one\" comes with a method.",
+    "Mention the attributed counterpoint from the Coffee Time thread: an admin says the solenoid coil can fail even when the plunger moves freely. This would sit next to \"a clog is far more common than an outright failure\".",
+    "Add cards for the Gaggia descaler and cleaning tablets the steps require (\"the manufacturer's own descaler\", \"cleaning tablets\") so the post can carry offers.",
+    "Add cards for the pre-E24 Classic and the 2019–2023 Classic Pro, which most of the no-flow owner reports involve.",
+    "Fix content/tools/gaggia-classic-no-flow-troubleshooter.json, which still uses 9 bar as a cut-off, before any post embeds it."
   ]
 }

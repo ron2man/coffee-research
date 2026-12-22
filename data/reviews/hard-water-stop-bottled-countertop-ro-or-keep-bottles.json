@@ -1,0 +1,45 @@
+{
+  "scores": {
+    "readerValueVsCompetitors": {
+      "score": 4,
+      "reason": "The draft settles the decision better than every opened page. It has the label sum (\"hardness ≈ 2.497 × calcium + 4.118 × magnesium\" with the worked example giving 63, against the misleading 130), a fill-in yearly cost method, and the point that \"the 12-month limit comes first\", which makes RO a fixed cost. Seattle Coffee Gear says \"read the label\" without saying which fields. Whole Latte Love skips bottled water. Espresso Parts writes for cafes. I've held it at 4 because the opening's \"plus the unit itself\" disagrees with the later formula (\"the unit's price ÷ the years you expect it to last\"), and a reader doing the sum could trip on that."
+    },
+    "distinctivenessVoice": {
+      "score": 5,
+      "reason": "It commits in the first line (\"keep buying it for now, but check the label tonight\") and keeps a first-person voice throughout (\"I've left it out rather than guess\"). The sections vary in shape: a formula, a cost list, three needs, and the decision branches."
+    },
+    "honestyAboutLimits": {
+      "score": 5,
+      "reason": "It says each unknown once: \"I found no countertop unit whose built-in mineral stage has been shown to give water in a range suited to espresso\", the bicarbonate gap, the missing cartridge price, and that the owner's scale report has a cause that \"is unknown\". The sources section states \"I did not test any water, filter, jug or machine\"."
+    },
+    "evidenceIntegrity": {
+      "score": 4,
+      "reason": "The factual statements match the claims, including filter life, waste ratio, footprint, the ZeroWater TDS table and the store closure. The Whole Latte Love magnesium-jug sentence (\"suggests a magnesium-cartridge jug that softens water for machines with small reservoirs\") matches the page I opened in this run, but it still has no claim ID."
+    },
+    "topicFit": {
+      "score": 5,
+      "reason": "It delivers the brief's thesis, keep label-checked bottles unless you will remineralise. It covers every mustInclude item: the label test, the keep path, the cost method, remineralising, the RO practicality check, a market-neutral jug note, and an ending with the maker's support."
+    }
+  },
+  "wouldForward": true,
+  "competitorComparison": [
+    {
+      "url": "https://www.seattlecoffeegear.com/blogs/learning-center/hard-water-espresso-machine",
+      "weGiveThatTheyDont": "It says to read the bottle label but not which fields. We show how to get hardness from calcium and magnesium and why dry residue misleads. We also add countertop RO (reject water, footprint, lift-out height, no mineral stage) and a yearly cost method with the 12-month filter cap. The page has none of these."
+    },
+    {
+      "url": "https://wholelattelove.com/blog/water-and-your-machine",
+      "weGiveThatTheyDont": "It sells BWT cartridges and a magnesium pitcher but never covers bottled water or countertop RO, and gives no way to compare running costs. We give the keep-your-bottles path with a label test and a cost-per-year sum that uses the reader's own prices."
+    },
+    {
+      "url": "https://www.espressoparts.com/blogs/news/how-water-chemistry-affects-espresso-machines-hardness-chloride-scale-and-ro-water",
+      "weGiveThatTheyDont": "It's aimed at cafe installations: commercial RO sizing and chloride. It never mentions bottled water, jugs or home countertop units. We answer the home owner's stop-buying-bottles decision directly."
+    }
+  ],
+  "blockingActions": [],
+  "optionalImprovements": [
+    "Make the opening match the cost formula: change \"higher than a year of filters plus minerals plus the unit itself\" to \"higher than a year of filters plus minerals plus the unit's price spread over its life\".",
+    "Research follow-up: add a claim for Whole Latte Love's magnesium-cartridge jug suggestion (wholelattelove.com/blog/water-and-your-machine) to espresso-water.md and cite it on that sentence.",
+    "Research follow-up: add cards for water hardness test strips and for a mineral concentrate whose maker gives a dose. The ending recommends both, but neither has a card or offer yet."
+  ]
+}

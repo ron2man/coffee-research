@@ -1,0 +1,28 @@
+{
+  "scores": {
+    "demandEvidence": {
+      "score": 3,
+      "reason": "Counted 2 recent signals, both from r/espresso and read in the Arctic Shift archive: 1yb0h7f (2026-12-02, GB, 800 GBP budget, Dedica with an Encore ESP, inconsistent shots and steaming, wand too hot to pull right after steaming, wants 58 mm) and 1y38ult (2026-11-23, market unknown, 700-800 USD budget, Black Friday, Dedica with a refurbished SGP, asks how to upgrade but lists no complaints, so the card's symptom list comes only from 1yb0h7f). Related, not counted: 1y8big6 and the 2022 Coffee Time thread (neither opened)."
+    },
+    "competitorGap": {
+      "score": 4,
+      "reason": "I opened completehomebarista.com/progression/upgrade-from-delonghi-dedica: it lists price tiers (Bambino Plus, Gaggia Classic Pro, Lelit Anna PID, Silvia, Breville Dual Boiler), doesn't diagnose by complaint, ignores overheating after steaming and whether an Encore ESP or SGP is good enough, and contradicts its own 58 mm argument. The TechRadar and Expert Reviews roundups (search snippets) are generic."
+    },
+    "valueAddWithoutExperience": {
+      "score": 3,
+      "reason": "A rule that matches the complaint to the boiler type (shot consistency to a PID single boiler, steam-then-shot to a heat exchanger, a weak grinder to keeping the Dedica) can be built from specs and owner reports, but the steaming and recovery trade-offs lean on reviewers' tests."
+    },
+    "evidenceFeasibility": {
+      "score": 3,
+      "reason": "The main claim, that a single boiler must wait and cool after steaming while a heat exchanger doesn't, appears in the Gaggia Classic Evo Pro search results (Whole Latte Love, kaffeemacher), but I opened no manufacturer spec page. Capped at 3. Research should open the Gaggia Classic Pro E24 and Lelit spec pages next."
+    },
+    "commercialFit": {
+      "score": 5,
+      "reason": "A real buy-or-keep decision with a budget: keep the Dedica and upgrade the grinder, a PID single boiler, or a heat exchanger."
+    },
+    "overlap": {
+      "score": 4,
+      "reason": "Related published posts: upgrade-from-barista-express-worth-it (a different starting machine) and fast-heat-up-machine-unplanned-coffee-real-ready-time (warm-up only). No published post starts from a Dedica. sage-owner-moving-up-fast-heat-up-for-unpredictable-mornings and single-boiler-owner-dual-boiler-worth-it-for-your-drinks: status not in input."
+    }
+  }
+}

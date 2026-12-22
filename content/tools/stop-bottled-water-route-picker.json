@@ -1,0 +1,189 @@
+{
+  "id": "stop-bottled-water-route-picker",
+  "title": "Stop buying bottled water for your machine?",
+  "questions": [
+    {
+      "key": "tap",
+      "text": "How hard is your tap water?",
+      "options": [
+        [
+          "soft",
+          "Under 120 ppm (soft or moderately hard)"
+        ],
+        [
+          "hard",
+          "120 to 180 ppm (hard)"
+        ],
+        [
+          "veryhard",
+          "Over 180 ppm (very hard)"
+        ],
+        [
+          "unknown",
+          "I don't know"
+        ]
+      ]
+    },
+    {
+      "key": "label",
+      "text": "Have you worked out your bottle's hardness from its calcium and magnesium?",
+      "options": [
+        [
+          "under",
+          "Yes: under 120"
+        ],
+        [
+          "over",
+          "Yes: 120 or more"
+        ],
+        [
+          "notyet",
+          "Not yet"
+        ]
+      ]
+    },
+    {
+      "key": "cost",
+      "text": "Over a year, which costs you less: bottles, or RO filters plus minerals?",
+      "options": [
+        [
+          "bottles",
+          "Bottles"
+        ],
+        [
+          "ro",
+          "RO filters plus minerals"
+        ],
+        [
+          "notyet",
+          "I haven't worked it out yet"
+        ]
+      ]
+    },
+    {
+      "key": "minerals",
+      "text": "Will you add minerals back to filtered water yourself?",
+      "options": [
+        [
+          "yes",
+          "Yes"
+        ],
+        [
+          "no",
+          "No"
+        ]
+      ]
+    },
+    {
+      "key": "space",
+      "text": "Do you have about 35 x 23 cm (14 x 9 in) of counter and 46 cm (18 in) of height?",
+      "options": [
+        [
+          "yes",
+          "Yes"
+        ],
+        [
+          "no",
+          "No"
+        ]
+      ]
+    }
+  ],
+  "results": {
+    "read-label": {
+      "title": "Read your bottle's label first",
+      "text": "Hardness as CaCO3 is about 2.497 x calcium + 4.118 x magnesium (mg/L). Calcium 12 and magnesium 8 give about 63, on the soft/moderate border on one retailer's bands. Ignore the bigger dry-residue or TDS figure: it isn't hardness. Work it out, then run this picker again."
+    },
+    "switch-bottle": {
+      "title": "Pick a softer bottled water before anything else",
+      "text": "One retailer counts 120 ppm and up as hard, and says spring water in the moderate range works well. Compare the calcium and magnesium on other labels and pick one that works out under 120. Keep descaling as your machine's manual says."
+    },
+    "keep-bottles": {
+      "title": "Keep your label-checked bottled water",
+      "text": "A retailer calls bottled water a legitimate option for low-volume use if you read the label, and yours checks out. RO or jug water needs minerals added back, so if you won't do that or bottles cost you less, stay put. One owner's machine scaled on low-mineral bottled water, cause unknown, so keep descaling as your manual says."
+    },
+    "price-it": {
+      "title": "Price your own litres before buying a unit",
+      "text": "Bottles: your price per litre x litres a year. RO: a year of filters plus minerals plus the unit spread over its life. One unit's filter is rated 12 months or 1,100 gallons, whichever comes first, so at espresso-only volumes it's a fixed yearly cost. Work it out, then run this picker again."
+    },
+    "ro-minerals": {
+      "title": "Countertop RO, with minerals added back every time",
+      "text": "RO water isn't machine-ready: one tested unit cut calcium to almost nothing and has no mineral stage, and no unit's built-in stage is shown to give espresso-suitable water. Add minerals as your concentrate's maker says and follow your machine maker's water guidance. Expect reject water: one unit made 54 oz for every 78 oz of purified water."
+    },
+    "jug-minerals": {
+      "title": "An ion-exchange jug plus minerals, if your tap isn't very hard",
+      "text": "A carbon jug doesn't soften water, but an ion-exchange jug strips it to near 0 TDS, so it needs minerals added back too. One maker rates its filter at 8-15 gallons on 301-400 TDS tap water, so price the cartridges yourself. Add minerals as your concentrate's maker says and follow your machine maker's water guidance."
+    },
+    "keep-no-room": {
+      "title": "Keep bottles: very hard water wears jug filters out fast",
+      "text": "Without room for an RO unit, the jug is the other route, and on very hard water its cartridges go fast: the maker rates one at 8-15 gallons on 301-400 TDS tap water, 8 or fewer above 400. Some owners pre-filter bottled water to spare it, which keeps the bottles anyway. Stay with a label-checked bottle and keep descaling as your manual says."
+    },
+    "test-tap": {
+      "title": "Test your tap water before choosing a jug",
+      "text": "The jug route depends on how hard your tap water is: its filters run out fastest on very hard water. Check your water supplier's published figures or use hardness test strips, then run this picker again. Until then, keep your label-checked bottles."
+    }
+  },
+  "rules": [
+    {
+      "when": {
+        "label": "notyet"
+      },
+      "result": "read-label"
+    },
+    {
+      "when": {
+        "label": "over"
+      },
+      "result": "switch-bottle"
+    },
+    {
+      "when": {
+        "minerals": "no"
+      },
+      "result": "keep-bottles"
+    },
+    {
+      "when": {
+        "cost": "bottles"
+      },
+      "result": "keep-bottles"
+    },
+    {
+      "when": {
+        "cost": "notyet"
+      },
+      "result": "price-it"
+    },
+    {
+      "when": {
+        "space": "yes"
+      },
+      "result": "ro-minerals"
+    },
+    {
+      "when": {
+        "tap": "veryhard"
+      },
+      "result": "keep-no-room"
+    },
+    {
+      "when": {
+        "tap": "unknown"
+      },
+      "result": "test-tap"
+    },
+    {
+      "when": {
+        "tap": "soft"
+      },
+      "result": "jug-minerals"
+    },
+    {
+      "when": {
+        "tap": "hard"
+      },
+      "result": "jug-minerals"
+    }
+  ],
+  "default": "keep-bottles"
+}

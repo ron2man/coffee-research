@@ -1,0 +1,21 @@
+{
+  "id": "2026-12-21-my-breville-sage-oracle-or-dual-boiler-has-started-making-a-",
+  "text": "My Breville/Sage Oracle (or Dual Boiler) has started making a new loud noise (a buzz or zap from the boiler, a grinding or rattling when brewing, louder on the first cup or since a firmware update); is it normal, a cheap valve or pump fix I can check first, or the start of the end, and is it worth a repair quote?",
+  "note": "Leads opened by the operator 2026-12-21. (1) easily on Singletrack (British forum, prices in GBP), 2026-09-16, https://singletrackworld.com/forum/off-topic/sage-oracle-steam-wand-problem/ : an 8-year-old Sage Oracle (not Touch); the steam boiler buzzes at power-on, stops when the steam lever is raised; next day shots were too low in pressure to form a puck; descaling didn't help; asks end-of-life or cheap fix. Replies: one owner paid Sage about GBP 225 for a steam wand repair; another blames the 3-way/steam solenoid. (2) Steve on iFixit, 2024-07-25, https://www.ifixit.com/Answers/View/861153/Dual+Boiler+making+loud+zapping+noise : Breville Dual Boiler BES900, brief loud zapping noise, sometimes pressure drops to zero then returns to 9; answers suggest the OPV or a solenoid, or a failing pump; country not stated. Not opened by me (from demandSignals.reddit, r/espresso, check them through Arctic Shift): Time_Welder86, 2026-11-16, 'Noise after update [Sage The Oracle Dual Boiler]' (1xxjyqz), loud noise when brewing since a firmware update; Unique-Effort3274, 2026-10-30, 'Machine Making Noise [Breville Oracle Touch]' (1xj2kpz), noise on the first cup of the day only. Focus products (Oracle Dual Boiler, Oracle Touch). Overlap to avoid: the published ageing-oracle-touch-repair-quote-or-replace covers the quote-or-replace decision; this one starts from the sound (which noise points to which part, what is normal) before any quote.",
+  "by": "root",
+  "at": "2026-12-21T05:39:41.335Z",
+  "status": "used",
+  "considered": 1,
+  "itemIds": [
+    "oracle-dual-boiler-new-noise-which-sound-which-part"
+  ],
+  "attempts": [
+    {
+      "at": "2026-12-21T08:08:21.482Z",
+      "cards": [
+        "oracle-dual-boiler-new-noise-which-sound-which-part"
+      ],
+      "why": "Became oracle-dual-boiler-new-noise-which-sound-which-part. I opened the Singletrack thread (UK, GBP, 2026-09-16) and both r/espresso posts through Arctic Shift: Time_Welder86 (2026-11-16, the Sage Oracle Dual Boiler that got loud after an update; no replies) and Unique-Effort3274 (2026-10-30, noise on the first cup only; two replies suggesting air in the lines). I also opened an older iFixit Oracle Touch buzzing question (2022, support only) and Seattle Coffee Gear's generic pump-noise guide for the competitor gap. I didn't open the iFixit Dual Boiler zapping thread (2024-07-25, older than 24 months anyway), so it isn't cited. Home-Barista Oracle noise threads appeared in search results only and weren't fetched."
+    }
+  ]
+}

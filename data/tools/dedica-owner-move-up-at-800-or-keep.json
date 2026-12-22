@@ -1,0 +1,181 @@
+{
+  "tools": [
+    {
+      "id": "dedica-upgrade-complaint-picker",
+      "title": "Replace your Dedica or keep it? Start from your main complaint",
+      "questions": [
+        {
+          "key": "complaint",
+          "text": "Which complaint do you most want this budget to fix?",
+          "options": [
+            [
+              "hot",
+              "Too hot to brew right after steaming (the coffee buttons blink)"
+            ],
+            [
+              "milk",
+              "Weak steaming, or several milk drinks in a row"
+            ],
+            [
+              "shots",
+              "Inconsistent shots"
+            ]
+          ]
+        },
+        {
+          "key": "grinder",
+          "text": "Have you run the shot-swing check on your grinder?",
+          "options": [
+            [
+              "notyet",
+              "Not yet"
+            ],
+            [
+              "grinder",
+              "Yes, and it pointed to the grinder or beans"
+            ],
+            [
+              "passed",
+              "Yes, and the grinder checked out"
+            ]
+          ]
+        },
+        {
+          "key": "currency",
+          "text": "Which currency is your budget in?",
+          "options": [
+            [
+              "pounds",
+              "Pounds"
+            ],
+            [
+              "dollars",
+              "Dollars"
+            ]
+          ]
+        },
+        {
+          "key": "priority",
+          "text": "What matters most in your next machine?",
+          "options": [
+            [
+              "both",
+              "58 mm and a temperature display, even if I stretch the budget"
+            ],
+            [
+              "pid",
+              "Temperature control within budget; 58 mm isn't essential"
+            ],
+            [
+              "fiftyeight",
+              "58 mm within budget; temperature control can wait"
+            ]
+          ]
+        }
+      ],
+      "results": {
+        "cooldown-keep": {
+          "title": "Keep your Dedica: run the cool-down after steaming",
+          "text": "De'Longhi says blinking coffee buttons after frothing mean it's too hot to brew, and gives a fix: open the steam dial, let water run until it stops, close it, then brew. A single boiler wouldn't remove the wait either: Coffee Blog timed the Victoria at about 35 s back to shot temperature after steaming. Keep yours and save the budget."
+        },
+        "milk-keep": {
+          "title": "Keep your Dedica and save towards a bigger-boiler machine",
+          "text": "The single boilers in this budget won't fix milk. On the Victoria you don't brew and steam at once; Coffee Blog timed about 90 s to steam-ready, and the reviewer says it suits occasional milk drinks, not back-to-back ones. The one heat exchanger we checked is listed far above this budget, so our judgement is: keep yours and save."
+        },
+        "run-check": {
+          "title": "Check your grinder before blaming the Dedica",
+          "text": "Shots are the one complaint a new machine can fix, but only if the grinder isn't the cause. Run the shot-swing check from the guide first, then come back and answer again."
+        },
+        "grinder-side": {
+          "title": "Keep your Dedica: fix the grinder side first",
+          "text": "If the shot-swing check pointed at the grinder or beans, a new machine won't steady your shots. Follow that check's fixes and keep your Dedica. If shots still swing once the grinder checks out, run this picker again."
+        },
+        "victoria-pounds": {
+          "title": "Buy one 58 mm single boiler: the Lelit Victoria",
+          "text": "In pounds, {{product:lelit-victoria}} fits inside your budget: a single 300 ml boiler, a LELIT58 group and a display showing coffee and steam temperature. You brew and steam one after the other, and like any boiler machine it takes a few minutes to be ready from cold.",
+          "productId": "lelit-victoria"
+        },
+        "victoria-stretch": {
+          "title": "Stretch the budget for the Lelit Victoria",
+          "text": "In dollars, {{product:lelit-victoria}} is listed over your budget. Our judgement: if you want 58 mm and a temperature display, stretch for it rather than settle. It has a single 300 ml boiler and a LELIT58 group; you brew and steam one after the other.",
+          "productId": "lelit-victoria"
+        },
+        "anna-wait": {
+          "title": "Wait for the Lelit Anna, and keep your Dedica until then",
+          "text": "{{product:lelit-anna}} fits your budget and has a PID-controlled 250 ml boiler, but its group is Lelit's 57 mm, not 58 mm, and it was out of stock where we checked. Keep your Dedica meanwhile and ask Lelit or your retailer about current stock.",
+          "productId": "lelit-anna"
+        },
+        "classic-58": {
+          "title": "Accept the Gaggia Classic: 58 mm, no temperature control",
+          "text": "{{product:gaggia-classic-e24}} has a 58 mm portafilter and ships with traditional as well as pressurised baskets. None of the Gaggia sources we checked lists a PID, so you give up temperature control. We couldn't confirm a current price, so check it fits your budget first.",
+          "productId": "gaggia-classic-e24"
+        }
+      },
+      "rules": [
+        {
+          "when": {
+            "complaint": "hot"
+          },
+          "result": "cooldown-keep"
+        },
+        {
+          "when": {
+            "complaint": "milk"
+          },
+          "result": "milk-keep"
+        },
+        {
+          "when": {
+            "complaint": "shots",
+            "grinder": "notyet"
+          },
+          "result": "run-check"
+        },
+        {
+          "when": {
+            "complaint": "shots",
+            "grinder": "grinder"
+          },
+          "result": "grinder-side"
+        },
+        {
+          "when": {
+            "complaint": "shots",
+            "grinder": "passed",
+            "currency": "pounds"
+          },
+          "result": "victoria-pounds"
+        },
+        {
+          "when": {
+            "complaint": "shots",
+            "grinder": "passed",
+            "currency": "dollars",
+            "priority": "both"
+          },
+          "result": "victoria-stretch"
+        },
+        {
+          "when": {
+            "complaint": "shots",
+            "grinder": "passed",
+            "currency": "dollars",
+            "priority": "pid"
+          },
+          "result": "anna-wait"
+        },
+        {
+          "when": {
+            "complaint": "shots",
+            "grinder": "passed",
+            "currency": "dollars",
+            "priority": "fiftyeight"
+          },
+          "result": "classic-58"
+        }
+      ],
+      "default": "run-check"
+    }
+  ],
+  "skipped": []
+}

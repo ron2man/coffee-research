@@ -1,0 +1,45 @@
+{
+  "scores": {
+    "readerValueVsCompetitors": {
+      "score": 4,
+      "reason": "It settles the decision better than every page opened. The rule \"The person who will make most of the drinks makes the test latte… That list picks the machine\", the five-step Ninja per-shot list and the upkeep list (\"2-3 brews… whenever you switch beans\", hand-washing the whisk) are things none of the competitors give. Capped at 4 because a reader comparing Breville's own automatic-milk sibling, the Touch Impress, which the Sur La Table page pitches for exactly this reader, finds it unmentioned."
+    },
+    "distinctivenessVoice": {
+      "score": 5,
+      "reason": "It holds one clear opinion from the first line: \"don't buy the {{product:breville-barista-express-impress}}\" if the milk maker won't steam. It also takes a firm stance on split households: \"Choose for the button person's mornings, because they're the one who will give up on a machine that's a chore.\" The voice is human, and the sections don't follow a template."
+    },
+    "honestyAboutLimits": {
+      "score": 5,
+      "reason": "It states each unknown once and plainly. \"I didn't test any of these machines\", \"I haven't read its guide\" for the other edition, and the bean-to-cup branch is \"knowing its daily cleaning is the open question\". The reliability remarks are labelled \"his impression, not fault data\". There's no chain of hedges."
+    },
+    "evidenceIntegrity": {
+      "score": 5,
+      "reason": "Every factual statement maps to a claim. The Impress steps match impress-puck-auto-dose-tamp, the Ninja steps match gb-espresso-steps, gb-auto-froth-steps and gb-cleaning, and the warranty matches warranty-by-market. Kev's quotes match what I read on coffeeblog.co.uk in this run (\"rarely hear about faults\", \"more reports of teething problems\"). The whisk tension between the hand-wash and dishwasher instructions is kept visible rather than smoothed over."
+    },
+    "topicFit": {
+      "score": 5,
+      "reason": "It delivers the brief's thesis directly: whoever makes the milk drinks picks the machine. It covers all the mustInclude items: the free test first, \"no automatic milk texturing\", the Ninja's hidden steps, reliability labelled as one reviewer's impressions, the warranty difference by edition, the Bambino Plus keep-yours path with its guide link, and the smallest-purchase ending with the pod-switcher link."
+    }
+  },
+  "wouldForward": true,
+  "competitorComparison": [
+    {
+      "url": "https://blog.bestbuy.ca/appliances/small-appliances/breville-barista-express-impress-review",
+      "weGiveThatTheyDont": "A 2022 retailer review that praises the Impress wand and points hands-off buyers to the Barista Touch. We give a test for who makes the drinks, the Ninja's actual per-shot and upkeep steps, a bean-to-cup branch and a keep-yours path, none of which it covers."
+    },
+    {
+      "url": "https://learn.surlatable.com/all-about-breville-barista-touch-impress/",
+      "weGiveThatTheyDont": "A retailer guide that sells the Touch Impress's auto milk to busy households, with no comparison of the steps per drink. We give a non-Breville auto-froth option with its calibration and washing costs, a bean-to-cup branch, a keep-yours test and a rule for split households."
+    },
+    {
+      "url": "https://coffeeblog.co.uk/ninja-luxe-cafe-pro-vs-sage-barista-express-impress/",
+      "weGiveThatTheyDont": "It compares features and says the Ninja is easier and the Impress gives more control, but it doesn't discuss who in the household makes the drinks, whisk washing, bean-to-cup machines or keeping a current machine, and it covers the Pro 701 rather than the Premier. We give all of these, plus the Premier's 2-3 calibration brews per bean change."
+    }
+  ],
+  "blockingActions": [],
+  "optionalImprovements": [
+    "Research follow-up: add a Barista Touch Impress milk claim to the barista-touch card. Then, under \"When I'd choose differently\", add one sentence on readers who want to stay with Breville and have automatic milk. Right now the post never mentions the Touch Impress, which the Sur La Table guide positions for exactly this reader.",
+    "The bean-to-cup branch (\"Go bean-to-cup, knowing its daily cleaning is the open question\") recommends a purchase that has no card variant or offer in either market. Research a bean-to-cup model with variants for both markets so the branch can name one.",
+    "Research follow-up: read the US ES601 owner's guide. The steps could then lose the qualifier \"Those steps come from the quick start guide for one market's edition\", and the conflict between the hand-wash and dishwasher instructions for the whisk could be settled."
+  ]
+}

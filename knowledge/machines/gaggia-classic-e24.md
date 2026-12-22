@@ -1,6 +1,6 @@
 # Gaggia Classic E24 (Classic Pro E24)
 
-Evidence for no-flow and low-pressure diagnosis. Claims taken from the manuals cover the E24 generation. Older Classic and 2019 Classic Pro owners can use them as the closest manufacturer guidance.
+Evidence for no-flow and low-pressure diagnosis, and the basic specs of a 58 mm entry single boiler. Claims taken from the manuals cover the E24 generation. Older Classic and 2019 Classic Pro owners can use them as the closest manufacturer guidance.
 
 ```json
 {
@@ -8,7 +8,7 @@ Evidence for no-flow and low-pressure diagnosis. Claims taken from the manuals c
   "id": "gaggia-classic-e24",
   "name": "Gaggia Classic E24",
   "category": "machines",
-  "updatedAt": "2026-12-19",
+  "updatedAt": "2026-12-21",
   "variants": [
     {"id": "classic-pro-e24-us", "markets": ["US"], "name": "Gaggia Classic Pro E24", "brand": "Gaggia"},
     {"id": "classic-e24-gb", "markets": ["GB"], "name": "Gaggia Classic E24", "brand": "Gaggia"}
@@ -17,7 +17,7 @@ Evidence for no-flow and low-pressure diagnosis. Claims taken from the manuals c
     {"id": "manual-usa", "url": "https://www.gaggia.com/app/uploads/2023/10/6420-010-43466-MANUAL-GAG.-CLASSIC-E24-USA-Rev-00-6.pdf", "type": "manufacturer", "accessedAt": "2026-12-18"},
     {"id": "manual-eu", "url": "https://www.gaggia.com/app/uploads/2023/10/6420-010-43452-MANUAL-GAG.-CLASSIC-E24-EU-Rev-00-3.pdf", "type": "manufacturer", "accessedAt": "2026-12-18"},
     {"id": "gaggia-product", "url": "https://www.gaggia.com/manual-machines/new-classic-e24/", "type": "manufacturer", "accessedAt": "2026-12-18"},
-    {"id": "gaggia-direct-gb", "url": "https://www.gaggiadirect.com/classic-e24-brass.html", "type": "manufacturer", "accessedAt": "2026-12-19"},
+    {"id": "gaggia-direct-gb", "url": "https://www.gaggiadirect.com/classic-e24-brass.html", "type": "manufacturer", "accessedAt": "2026-12-21"},
     {"id": "gaggia-na-us", "url": "https://www.gaggia-na.com/products/gaggia-classic-pro", "type": "manufacturer", "accessedAt": "2026-12-19"},
     {"id": "scg-no-flow", "url": "https://www.seattlecoffeegear.com/blogs/learning-center/espresso-machine-no-water-flow", "type": "merchant", "accessedAt": "2026-12-19"},
     {"id": "wll-pump-replacement", "url": "https://www.wholelattelove.com/blogs/support-articles/4411058228243", "type": "merchant", "accessedAt": "2026-12-19"},
@@ -40,7 +40,9 @@ Evidence for no-flow and low-pressure diagnosis. Claims taken from the manuals c
     {"id": "steam-vs-group-split", "statement": "A retailer guide says: if water flows normally through the steam wand but not the group head, the pump and water supply are working. If the wand also gives no water, the problem is upstream, likely an air lock or pump failure. Little or no flow from the group with the portafilter removed confirms a blockage or valve issue inside the machine.", "status": "supported", "verifiedAt": "2026-12-19", "evidence": [{"sourceId": "scg-no-flow", "locator": "'Run the diagnostic split': steam wand test and test without the portafilter"}]},
     {"id": "solenoid-clog-common", "statement": "The same retailer guide names the Gaggia Classic Pro as a machine with a three-way solenoid valve. It says 'a clog is far more common than an outright failure', and that if cleaning doesn't help, the solenoid is the likely culprit.", "status": "supported", "verifiedAt": "2026-12-19", "evidence": [{"sourceId": "scg-no-flow", "locator": "'Check the solenoid valve' section"}]},
     {"id": "rattle-force-prime", "statement": "Whole Latte Love says that if the pump in a Gaggia Classic, Pro, Evo or E24 makes a loud rattling sound but no water flows through the group head or steam wand, a force prime may be all that's needed. It describes a force prime as for a brand-new pump or one that hasn't been used in a while, when the pump runs but no water is drawn.", "status": "supported", "verifiedAt": "2026-12-19", "evidence": [{"sourceId": "wll-pump-replacement", "locator": "Visible introduction, 'Gaggia Classic Pro: Pump Replacement'"}, {"sourceId": "wll-force-prime", "locator": "Visible introduction, 'Gaggia Classic Pro: Force Prime'"}], "note": "Only the introductions are public. The steps sit behind a login."},
-    {"id": "owner-singletrack-4bar", "statement": "One UK owner of a Gaggia Classic bought used nearly 20 years ago reports that the pour slowed and then stopped, and a blind basket with a gauge never rose above 4 bar with the OPV set to 9 bar. They had backflushed, descaled and stripped the solenoid, and blowing through it with compressed air changed nothing. With the pump disconnected and run into a cup, water flowed but was 'very sputtery'. Replies suggested clearing the solenoid block with fuse wire, cleaning the brew-head mesh screen and scraping coffee out of the aluminium block. No resolution is recorded.", "status": "supported", "verifiedAt": "2026-12-19", "evidence": [{"sourceId": "singletrack-experts", "locator": "JonEdwards posts 06/03/2026 8:42 pm and 07/03/2026 9:52 am and 10:44 am; replies by BigJohn 06/03 and 08/03, IHN 08/03/2026"}]}
+    {"id": "owner-singletrack-4bar", "statement": "One UK owner of a Gaggia Classic bought used nearly 20 years ago reports that the pour slowed and then stopped, and a blind basket with a gauge never rose above 4 bar with the OPV set to 9 bar. They had backflushed, descaled and stripped the solenoid, and blowing through it with compressed air changed nothing. With the pump disconnected and run into a cup, water flowed but was 'very sputtery'. Replies suggested clearing the solenoid block with fuse wire, cleaning the brew-head mesh screen and scraping coffee out of the aluminium block. No resolution is recorded.", "status": "supported", "verifiedAt": "2026-12-19", "evidence": [{"sourceId": "singletrack-experts", "locator": "JonEdwards posts 06/03/2026 8:42 pm and 07/03/2026 9:52 am and 10:44 am; replies by BigJohn 06/03 and 08/03, IHN 08/03/2026"}]},
+    {"id": "portafilter-58-baskets", "statement": "Gaggia lists a 58 mm portafilter for the Classic E24. The filters included are pressurised single/double plus traditional single and double baskets (the EU-type versions list a traditional single/pod basket).", "status": "supported", "verifiedAt": "2026-12-18", "evidence": [{"sourceId": "gaggia-product", "locator": "'Highlights' (58 mm) and 'Filters included'"}], "note": "From the catalog record of gaggia.com (retrieved 2026-12-18)."},
+    {"id": "gb-boiler-120cc-no-pid", "variantId": "classic-e24-gb", "statement": "Gaggia Direct UK describes the Classic E24 as a 'Brass Boiler Machine' with a 'Capacity 120cc CW510-Lead free brass* brew boiler'. Its spec list does not mention a PID or other temperature control, and the catalog found no PID listed on gaggia.com or in the E24 manuals.", "status": "supported", "verifiedAt": "2026-12-21", "evidence": [{"sourceId": "gaggia-direct-gb", "locator": "TECHNICAL SPECIFICATIONS, boiler line 'Capacity 120cc ... brass* brew boiler'"}, {"sourceId": "gaggia-product", "locator": "Specifications: no PID listed (catalog check, retrieved 2026-12-18)"}], "note": "The Gaggia Direct page shows no price and an outdated stock note ('should be in stock by the end of October 2024')."}
   ]
 }
 ```

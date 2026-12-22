@@ -1,10 +1,12 @@
 {
   "itemId": "hopper-grinder-under-wall-cabinet-clearance",
   "slug": "hopper-grinder-under-wall-cabinet-clearance",
-  "status": "open",
+  "status": "merged",
   "branch": "publish/hopper-grinder-under-wall-cabinet-clearance",
   "sha": "a7ec52a256fea862714ccef19670a66f2d29da1a",
   "prUrl": "https://github.com/ron2man/coffee-research/pull/92",
   "requestedBy": "scheduler (passed the judge)",
-  "at": "2026-12-20T03:05:46.913Z"
+  "at": "2026-12-20T03:05:46.913Z",
+  "mergedAt": "2026-12-21T03:07:42.556Z",
+  "mergedBy": "scheduler (veto window passed)"
 }

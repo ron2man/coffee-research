@@ -7,14 +7,14 @@
       "reason": "score 56.7: 18 problem searches, 151 troubleshooting rows, 7 documents, same brand as the cluster"
     },
     {
-      "productId": "breville-oracle-touch",
-      "since": "2026-12-15T13:05:24.557Z",
-      "reason": "score 100: 32 problem searches, 150 troubleshooting rows, 6 documents, same brand as the cluster"
-    },
-    {
       "productId": "breville-barista-express-impress",
       "since": "2026-12-17T14:05:23.898Z",
       "reason": "score 118.75: 38 problem searches, 140 troubleshooting rows, 7 documents, same brand as the cluster"
+    },
+    {
+      "productId": "breville-barista-touch",
+      "since": "2026-12-21T18:05:23.024Z",
+      "reason": "score 92.25: 30 problem searches, 106 troubleshooting rows, 9 documents, same brand as the cluster"
     }
   ],
   "covered": [
@@ -59,10 +59,16 @@
       "at": "2026-12-17T14:05:23.898Z",
       "guides": 3,
       "reason": "idea queue empty; most covered active product (3 guides)"
+    },
+    {
+      "productId": "breville-oracle-touch",
+      "at": "2026-12-21T18:05:23.024Z",
+      "guides": 2,
+      "reason": "idea queue empty for 4 reviews in a row; most covered active product (2 guides)"
     }
   ],
   "excluded": [],
-  "lastReviewAt": "2026-12-19T15:05:23.782Z",
+  "lastReviewAt": "2026-12-21T18:05:23.024Z",
   "history": [
     {
       "at": "2026-11-28T17:05:14.718Z",
@@ -734,6 +740,123 @@
       "scores": [],
       "probe": null,
       "note": "no change"
+    },
+    {
+      "at": "2026-12-20T18:05:21.214Z",
+      "trigger": "idea queue empty",
+      "added": [],
+      "removed": [],
+      "scores": [],
+      "probe": null,
+      "note": "no change"
+    },
+    {
+      "at": "2026-12-21T18:05:23.024Z",
+      "trigger": "idea queue empty",
+      "added": [
+        "breville-barista-touch"
+      ],
+      "removed": [
+        {
+          "productId": "breville-oracle-touch",
+          "guides": 2,
+          "reason": "idea queue empty for 4 reviews in a row; most covered active product (2 guides)"
+        }
+      ],
+      "scores": [
+        {
+          "productId": "breville-barista-touch",
+          "category": "machines",
+          "brand": "breville",
+          "troubleshooting": 106,
+          "documents": 9,
+          "material": 2.46,
+          "adjacent": true,
+          "demand": 30,
+          "examples": [
+            "why is my breville barista touch not brewing",
+            "why is my breville barista touch leaking water",
+            "breville barista touch tamper size",
+            "breville barista touch not working",
+            "breville barista touch won't turn on"
+          ],
+          "score": 92.25
+        },
+        {
+          "productId": "gaggia-classic-e24",
+          "category": "machines",
+          "brand": "gaggia",
+          "troubleshooting": 50,
+          "documents": 5,
+          "material": 2.21,
+          "adjacent": false,
+          "demand": 17,
+          "examples": [
+            "is the gaggia classic pro e24 worth it",
+            "is the gaggia classic pro e24 a good espresso machine",
+            "the gaggia classic pro e24",
+            "gaggia classic pro troubleshooting",
+            "how to clean gaggia classic pro"
+          ],
+          "score": 37.57
+        },
+        {
+          "productId": "ninja-luxe-cafe-premier",
+          "category": "machines",
+          "brand": "ninja",
+          "troubleshooting": 53,
+          "documents": 2,
+          "material": 2.13,
+          "adjacent": false,
+          "demand": 15,
+          "examples": [
+            "is the ninja luxe cafe premier worth it",
+            "is the ninja luxe cafe premier good",
+            "is the ninja luxe café premier espresso machine any good",
+            "is the ninja luxe cafe premier or pro better",
+            "the ninja luxe café premier series"
+          ],
+          "score": 31.95
+        },
+        {
+          "productId": "baratza-vario-plus",
+          "category": "grinders",
+          "brand": "baratza",
+          "troubleshooting": 9,
+          "documents": 8,
+          "material": 1.85,
+          "adjacent": false,
+          "demand": 5,
+          "examples": [
+            "baratza vario troubleshooting",
+            "baratza repair program",
+            "baratza customer support",
+            "how to clean baratza",
+            "baratza vario motor not running"
+          ],
+          "score": 9.25
+        },
+        {
+          "productId": "df64-gen-2",
+          "category": "grinders",
+          "brand": "turin",
+          "troubleshooting": 13,
+          "documents": 3,
+          "material": 1.83,
+          "adjacent": false,
+          "demand": 3,
+          "examples": [
+            "the solo df64 gen 2 grinder with red speed burrs",
+            "the solo df64 gen 2 grinder with dlc burrs",
+            "the solo df64 gen 2 grinder"
+          ],
+          "score": 5.49
+        }
+      ],
+      "probe": {
+        "asked": 48,
+        "failed": 0
+      }
     }
   ]
 }

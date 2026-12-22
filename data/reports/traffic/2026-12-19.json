@@ -1,0 +1,124 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-19",
+  "ga4": {
+    "pages": [
+      {
+        "path": "/en-us/guides/bambino-plus-auto-steam-failing-fix-or-replace/",
+        "views": 2,
+        "users": 2,
+        "engagedSessions": 0,
+        "engagementSeconds": 3
+      },
+      {
+        "path": "/",
+        "views": 1,
+        "users": 1,
+        "engagedSessions": 1,
+        "engagementSeconds": 0
+      },
+      {
+        "path": "/en-gb/guides/builtin-grinder-stopped-clear-it-or-call-support/",
+        "views": 1,
+        "users": 1,
+        "engagedSessions": 1,
+        "engagementSeconds": 81
+      },
+      {
+        "path": "/en-us/",
+        "views": 1,
+        "users": 1,
+        "engagedSessions": 1,
+        "engagementSeconds": 0
+      }
+    ],
+    "channels": [
+      {
+        "channel": "Organic Search",
+        "sessions": 3,
+        "users": 3
+      },
+      {
+        "channel": "Direct",
+        "sessions": 1,
+        "users": 1
+      }
+    ],
+    "events": {
+      "scroll_depth": 18,
+      "page_view": 5,
+      "session_start": 4,
+      "first_visit": 3,
+      "scroll": 3,
+      "tool_complete": 2,
+      "user_engagement": 2
+    }
+  },
+  "searchConsole": {
+    "rows": [
+      {
+        "page": "https://yourcoffeesetup.com/en-gb/guides/barista-express-pro-clean-descale-routine/",
+        "query": "how to clean sage barista express",
+        "clicks": 0,
+        "impressions": 1,
+        "position": 48
+      },
+      {
+        "page": "https://yourcoffeesetup.com/en-gb/guides/barista-express-pro-clean-descale-routine/",
+        "query": "how to descale sage barista pro",
+        "clicks": 0,
+        "impressions": 1,
+        "position": 48
+      },
+      {
+        "page": "https://yourcoffeesetup.com/en-gb/guides/barista-express-pro-clean-descale-routine/",
+        "query": "sage barista express descale instructions",
+        "clicks": 0,
+        "impressions": 1,
+        "position": 47
+      },
+      {
+        "page": "https://yourcoffeesetup.com/en-gb/guides/builtin-grinder-stopped-clear-it-or-call-support/",
+        "query": "sage grinder stuck",
+        "clicks": 0,
+        "impressions": 1,
+        "position": 10
+      },
+      {
+        "page": "https://yourcoffeesetup.com/en-us/guides/ageing-oracle-touch-repair-or-replace/",
+        "query": "breville barista touch problems",
+        "clicks": 0,
+        "impressions": 1,
+        "position": 24
+      },
+      {
+        "page": "https://yourcoffeesetup.com/en-us/guides/ageing-oracle-touch-repair-or-replace/",
+        "query": "breville oracle",
+        "clicks": 0,
+        "impressions": 1,
+        "position": 4
+      },
+      {
+        "page": "https://yourcoffeesetup.com/en-us/guides/barista-express-pro-clean-descale-routine/",
+        "query": "breville barista express descale",
+        "clicks": 0,
+        "impressions": 1,
+        "position": 56
+      },
+      {
+        "page": "https://yourcoffeesetup.com/en-us/guides/barista-express-pro-clean-descale-routine/",
+        "query": "breville clean descale light",
+        "clicks": 0,
+        "impressions": 1,
+        "position": 66
+      },
+      {
+        "page": "https://yourcoffeesetup.com/en-us/guides/first-espresso-setup-bambino-plus-grinder-or-all-in-one/",
+        "query": "breville bambino plus with grinder",
+        "clicks": 0,
+        "impressions": 1,
+        "position": 11
+      }
+    ]
+  }
+}

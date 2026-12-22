@@ -1,0 +1,28 @@
+{
+  "scores": {
+    "demandEvidence": {
+      "score": 4,
+      "reason": "Five verified signals from two sites. Four are recent US r/espresso posts read through Arctic Shift: 1yhkgra (2026-12-10, wants a hands-off milk routine, Impress vs Ninja Luxe Pro), 1ybwl43 (2026-12-03, partner wants speed, Impress vs Meraki), 1ygpntu (2026-12-09, Touch or Touch Impress vs KitchenAid KF4 for convenient lattes) and 1yl5o72 (2026-12-15, Nespresso beginner afraid of a chore, Impress vs Terra Kaffe Demi). The fifth is UK Mumsnet 5451219 (2025-11-27, a foolproof flat-white machine the husband can run alone, with Sage, Ninja and De'Longhi suggested); I opened it and it counts because the OP asked before deciding. Related, not counted: 1yk5gpa (2026-12-13), whose asker puts quality over convenience, so it misses the trigger."
+    },
+    "competitorGap": {
+      "score": 3,
+      "reason": "I opened coffeeblog.co.uk's Ninja Luxe Cafe Pro 701 vs Sage Express Impress comparison (updated 2026-06-29). It covers auto vs manual milk and calls the Ninja suited to mixed households. It never mentions the Meraki or superautomatics, never lays out the morning workflow, and leaves unanswered a reader comment asking whether to keep a Barista Express, so this specific reader is only partly served."
+    },
+    "valueAddWithoutExperience": {
+      "score": 3,
+      "reason": "A rule based on who makes the drinks and how many steps each machine takes per morning can be built from the machines' published features. The card's question of whether automation costs shot quality or reliability can only lean on owner reports, not testing."
+    },
+    "evidenceFeasibility": {
+      "score": 3,
+      "reason": "I opened Breville's en-ca BES876 product page: it confirms dosing set from the last grind, a tamp of about 22 lb with a twist, and a manual steam wand only. That is the Impress half of the claim. Research should next open the Ninja Luxe Cafe and Meraki official spec or support pages for their auto-milk and grind-by-weight workflows, and a superautomatic's milk-cleaning steps."
+    },
+    "commercialFit": {
+      "score": 4,
+      "reason": "A real buying choice between an assisted manual machine, an automated grinder-machine and a superautomatic, with an honest keep-your-setup path for owners whose real problem is the milk routine."
+    },
+    "overlap": {
+      "score": 3,
+      "reason": "The published first-espresso-setup-bambino-plus-grinder-or-all-in-one and pod-to-espresso-without-grinder-pre-ground guides touch the same buyers but decide on other axes. The status of first-machine-bambino-plus-grinder-or-barista-express-impress and uk-nespresso-to-beans-bean-to-cup-or-espresso-machine is not in the input."
+    }
+  }
+}

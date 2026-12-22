@@ -1,0 +1,46 @@
+{
+  "scores": {
+    "readerValueVsCompetitors": {
+      "score": 4,
+      "reason": "It settles the decision better than every page I opened. Complete Home Barista sorts machines by USD price tier and never asks about the complaint, overheating after steaming, heat exchangers, the Anna's group or UK pricing. Coffee Blog's Dedica review says 'leave the machine until it eventually gives up' but has nothing for a reader who already has a good grinder. The draft opens with a rule built on the complaint ('Replace the Dedica only when inconsistent shots are the complaint and your grinder has passed a check'), gives De'Longhi's free cool-down fix and splits the purchase by budget currency. Held at 4 because a reader would trip on 'The last section covers which one': the last section is the sources list, not the buying section."
+    },
+    "distinctivenessVoice": {
+      "score": 5,
+      "reason": "One clear opinion in the first line ('keep it and keep the money'), a human voice throughout ('I'd rather do that than settle', 'I would keep the Dedica for milk and save for a bigger machine'), and section shapes that vary rather than repeat a template."
+    },
+    "honestyAboutLimits": {
+      "score": 5,
+      "reason": "It says once and plainly what is unknown: 'I have no steam figures for the Dedica, {{product:lelit-anna}} or {{product:gaggia-classic-e24}}', 'The one heat exchanger I checked… I didn't check any others', 'I couldn't confirm a current price'. It credits the timings to the reviewer: 'That is one reviewer with one machine', 'none of the timings here are mine'. It never claims to have tested anything."
+    },
+    "evidenceIntegrity": {
+      "score": 4,
+      "reason": "The cool-down fix, the Victoria timings, the boiler sizes, the group types, stock and budget fit all match the claims, and no price appears in the text. Two statements go past their evidence. 'Coffee Blog, a site run by the founder of a coffee company' has no claim behind it, and the Victoria card doesn't support it. 'The support page for the {{model:delonghi-dedica}} also lists a guide called \"How to quickly cool the boiler\"' fills in each market's model, but the claim covers only the US EC685M page. Neither is in a step the reader acts on, and no opened page contradicts either."
+    },
+    "topicFit": {
+      "score": 5,
+      "reason": "It delivers the brief's thesis: replace the Dedica only for shots, not milk. It includes the cool-down test, Coffee Blog's 90 s / 35 s timings credited to the reviewer, per-market budget fit (Victoria inside the pound budget and over the dollar one, Anna LELIT57 and out of stock, Classic 58 mm with no PID), the keep-yours path and both required guide links."
+    }
+  },
+  "wouldForward": true,
+  "competitorComparison": [
+    {
+      "url": "https://completehomebarista.com/progression/upgrade-from-delonghi-dedica/",
+      "weGiveThatTheyDont": "A choice that starts from the reader's main complaint (after-steam heat, milk or shots). De'Longhi's documented cool-down fix for blinking buttons after frothing. The single-boiler brew/steam wait with a reviewer's timings. A heat exchanger price check against the budget. The Anna's LELIT57 group and out-of-stock status. What the budget buys in pounds versus dollars. Their page lists only USD tiers with no currency label, and the keep-it path is a list of mods."
+    },
+    {
+      "url": "https://coffeeblog.co.uk/delonghi-dedica-coffee-machine-review/",
+      "weGiveThatTheyDont": "A path for a reader who already has a decent grinder. The after-steam overheating fix. What an £800 / $800 single boiler changes for shots versus milk drinks. A named 58 mm buy for each currency. Their review only says to upgrade the grinder and basket and keep the machine."
+    },
+    {
+      "url": "https://www.ozbargain.com.au/node/689309",
+      "weGiveThatTheyDont": "Any decision rule at all. The thread is a sale post where owners trade anecdotes (one moved to a 54 mm Bambino Plus, one heats milk in a microwave), with nothing on overheating, 58 mm options, heat exchangers or budget fit."
+    }
+  ],
+  "blockingActions": [],
+  "optionalImprovements": [
+    "Fix the stale pointer in the shots section: 'If the grinder checks out, a different machine is a reasonable buy. The last section covers which one.' The last section is 'How this guide was put together'. Change it to 'The \"If shots are the complaint\" section below covers which one', or move 'When I'd choose differently' after the buying section.",
+    "Cut or source 'The Victoria figures come from Coffee Blog, a site run by the founder of a coffee company.' No claim or card supports this description of the source. Keep only 'Treat them as one reviewer's account of one machine', or add a claim that backs the affiliation.",
+    "Scope 'The support page for the {{model:delonghi-dedica}} also lists a guide called \"How to quickly cool the boiler\"' to the US support page, or cut it. The claim covers only the US EC685M page, and the token fills in a different model in the other market.",
+    "The {{short:lelit-anna}} offer is out of stock in both stores, as the post says. If the offers box can't show stock, drop lelit-anna from offerIds so readers aren't sent to a 'Notify Me' page."
+  ]
+}

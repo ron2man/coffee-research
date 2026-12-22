@@ -1,0 +1,100 @@
+{
+  "thesis": "Replace your Dedica only when shots, not milk, are the complaint you want this budget to fix.",
+  "reader": "A long-time {{product:delonghi-dedica}} owner in the UK or US who already has an espresso-capable grinder (for example an {{product:baratza-encore-esp}} or {{product:breville-smart-grinder-pro}}). They have roughly £800 / $800 and complain about inconsistent shots, unreliable steaming, or the machine being too hot to brew right after steaming.",
+  "readerDecision": "Keep the Dedica and use the documented cool-down step, move to a 58 mm single boiler, or hold off for a bigger-boiler machine. The choice depends on which complaint matters most.",
+  "whatCompetitorsMiss": [
+    "Complete Home Barista sorts machines by price tier and buyer profile but never asks which complaint the reader has. Coffee Blog's review gives a general keep-the-machine rule (grinder and basket first), also without sorting by complaint.",
+    "None of the three pages opened mentions that De'Longhi treats the Dedica being too hot to brew after frothing as expected, with a documented cool-down step via the steam dial.",
+    "Complete Home Barista only implies the single-boiler brew-steam switch, through its note that the Dual Boiler does both at once. No page opened gives the timed wait or says single boilers suit occasional rather than back-to-back milk drinks.",
+    "No page opened mentions heat exchangers or how far the one checked sits above this budget.",
+    "Complete Home Barista lists the Lelit Anna as a performance upgrade without saying its group is LELIT57, not LELIT58, or that it is out of stock in both markets. For a reader who wants 58 mm, that matters.",
+    "No page opened says what this budget buys in each market: the Victoria fits a UK budget but not a US one."
+  ],
+  "ourContribution": "decision-rule",
+  "contributionDetail": "Rule: choose by your main complaint (the post builds this into the dedica-upgrade-complaint-picker).\n\n1) 'Too hot to brew right after steaming' (coffee buttons blinking after frothing): De'Longhi documents this as expected and gives a fix. Open the steam dial and let water run until it stops, close it, then brew. Keep the Dedica. Moving to a single boiler doesn't remove the wait either: Coffee Blog timed the Victoria at about 35 s back to shot temperature after steaming (claims delonghi-dedica/after-steam-cool-down, lelit-victoria/brew-steam-switching).\n\n2) 'Steaming is weak or I make several milk drinks in a row': the single boilers in budget aren't the fix. On the Victoria you don't brew and steam at the same time, steam takes about 90 s to be ready, and the reviewer says it suits occasional milk drinks, not back-to-back ones. The one heat exchanger checked (MaraX) is listed well above £800 / $800 in both markets. Editorial judgement: keep the Dedica and save towards a bigger-boiler machine rather than spend the budget on a single boiler. Don't say no heat exchanger exists near the budget, only that the one checked is far above it.\n\n3) 'My shots are inconsistent and I trust my grinder': first run the shot-swing check (one line plus a link to the grinder-shot-times-swing guide / grinder-shot-swing-troubleshooter; don't repeat its steps). If the grinder passes, this is the one complaint a new machine fixes. Options by market:\n- UK: the Victoria (single 300 ml boiler, LELIT58 group, LCC temperature display) fits inside £800.\n- US: the Victoria is listed over $800. Within budget, the Anna has a PID-controlled 250 ml boiler but a LELIT57 group, not 58 mm, and is out of stock in both markets. The Classic E24 / Classic Pro E24 has a 58 mm portafilter, a 120cc boiler (UK listing) and no PID listed.\n- Editorial judgement: a US reader set on 58 mm and temperature control stretches the budget for the Victoria. Otherwise wait for the Anna to come back or accept the Classic without PID.\n\nEnding: if the free fixes cover your complaint, buy nothing. If shots are the complaint and the grinder checks out, the smallest sensible purchase is the 58 mm single boiler your market's budget allows.",
+  "mustInclude": [
+    "A test on the machine they own: steam milk, and if the coffee buttons blink, run De'Longhi's cool-down (steam dial open until the water stops, then closed) before pulling the shot. If that ends the complaint, it isn't a reason to replace the Dedica.",
+    "The single-boiler trade-off in plain words, with Coffee Blog's timings (about 90 s to steam-ready, about 35 s back to shot temperature) credited to that reviewer, not to us.",
+    "Per-market differences: the Victoria is inside a UK £800 budget but over a US $800 one. The Anna is out of stock in both markets and uses a LELIT57 group, not 58 mm. The Classic E24 / Classic Pro E24 is 58 mm with no PID listed.",
+    "The keep-yours path stated outright: for milk and after-steam complaints, the Dedica stays and the budget is saved.",
+    "Link {{guide:grinder-shot-times-swing-check-before-upgrading|check why shot times swing at the same grind setting}} for the shot-consistency branch.",
+    "Link {{guide:fast-heat-up-machine-unplanned-coffee-real-ready-time|how fast boiler machines are really ready}} as a note that any boiler machine gives up the Dedica's quick start.",
+    "Ending: buy nothing if a free fix covers the complaint. Otherwise buy one 58 mm single boiler chosen by market. For anything beyond that, contact Lelit/Gaggia or the retailer for current stock."
+  ],
+  "leaveOut": [
+    "Store prices for any machine in the text (they differ by market and change). Say only whether a machine is inside or over the budget.",
+    "The Dedica's portafilter diameter, heating system and whether its baskets are pressurised (unconfirmed)",
+    "Dedica mods (OPV changes, wand swaps, aftermarket portafilters)",
+    "Calling the Anna a 58 mm machine",
+    "Calling the Victoria PID-controlled (the Lelit sheets don't say it)",
+    "Any claim that no heat exchanger exists near £800 / $800 (only one was checked)",
+    "Any claim that the Encore ESP or Smart Grinder Pro limits a 58 mm machine (unverified hypothesis)",
+    "Gaggia Classic prices (unconfirmed in both markets)",
+    "Rancilio Silvia (prices and availability unverified)",
+    "The Bambino Plus and other 54 mm machines",
+    "Spec tables, machine history, generic puck-prep tips"
+  ],
+  "assets": [
+    "dedica-upgrade-complaint-picker"
+  ],
+  "offerTouchpoints": [
+    {
+      "productId": "delonghi-dedica",
+      "role": "dont-buy"
+    },
+    {
+      "productId": "baratza-encore-esp",
+      "role": "dont-buy"
+    },
+    {
+      "productId": "breville-smart-grinder-pro",
+      "role": "dont-buy"
+    },
+    {
+      "productId": "lelit-victoria",
+      "role": "primary"
+    },
+    {
+      "productId": "gaggia-classic-e24",
+      "role": "alternative"
+    },
+    {
+      "productId": "lelit-anna",
+      "role": "alternative"
+    }
+  ],
+  "claimIds": [
+    "delonghi-dedica/after-steam-cool-down",
+    "lelit-victoria/brew-steam-switching",
+    "lelit-victoria/single-boiler-lcc",
+    "lelit-victoria/price-gb",
+    "lelit-victoria/price-us",
+    "lelit-anna/pid-boiler-group",
+    "lelit-anna/price-gb",
+    "lelit-anna/price-us",
+    "gaggia-classic-e24/portafilter-58-baskets",
+    "gaggia-classic-e24/gb-boiler-120cc-no-pid",
+    "lelit-marax/on-sale-gb",
+    "lelit-marax/on-sale-us"
+  ],
+  "competitorsReviewed": [
+    {
+      "url": "https://completehomebarista.com/progression/upgrade-from-delonghi-dedica/",
+      "summary": "Opened this run. Sorts upgrades into USD tiers: Bambino Plus and Classic Pro, then the Lelit Anna and Silvia, then the Dual Boiler. Says the grinder matters more than the machine and lists Dedica mods for tight budgets. Misses for this reader: it never asks which complaint they have, ignores the after-steam overheating and De'Longhi's fix, never mentions heat exchangers, gives no portafilter size for the Anna and doesn't flag that it's out of stock, and uses USD only."
+    },
+    {
+      "url": "https://coffeeblog.co.uk/delonghi-dedica-coffee-machine-review/",
+      "summary": "Opened this run. A UK review of the Dedica EC685 covering pressurised baskets, a basket or portafilter swap and the Panarello wand. In a reader reply, the reviewer's rule is to upgrade the grinder and basket and keep the machine until it dies. It names the Classic Pro and Bambino Plus as entry steps up. Misses for this reader: no mention of overheating after steaming or its fix, no talk of what an £800 machine changes for milk drinks versus shots, and nothing for a reader who already has a decent grinder."
+    },
+    {
+      "url": "https://singletrackworld.com/forum/off-topic/delonghi-dedica-alternative-to-the-gaggia-classic/",
+      "summary": "Opened this run (all 11 posts read, 5-6 April 2019). A UK forum thread weighing a new Dedica against a Gaggia Classic. Owners call the Dedica quick and decent; others criticise its pressurised baskets, and one suggests a used PID machine and budgeting for a grinder. Misses for this reader: it's a first-purchase question from 2019, not an upgrade from a Dedica, with nothing on steaming, the brew-steam wait or what a larger budget buys."
+    }
+  ],
+  "titleOptions": [
+    "Moving on from a Dedica? Let your main complaint pick the machine",
+    "Upgrading from a Dedica with a good grinder: shots or milk first?"
+  ],
+  "slug": "dedica-owner-move-up-at-800-or-keep",
+  "metaDescription": "Dedica shots, steaming or the wait after milk? See which one a new machine near your budget fixes, and when to keep yours."
+}

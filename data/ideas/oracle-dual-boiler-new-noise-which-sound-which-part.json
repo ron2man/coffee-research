@@ -1,0 +1,47 @@
+{
+  "id": "oracle-dual-boiler-new-noise-which-sound-which-part",
+  "seedId": "2026-12-21-my-breville-sage-oracle-or-dual-boiler-has-started-making-a-",
+  "question": "My Breville (Sage) Oracle or Oracle Dual Boiler has started making a loud new noise (a buzz or growl at switch-on, a loud noise when brewing, or a noise only on the first cup of the day). Is it normal, something I can check or fix cheaply, or a sign the machine is on its way out?",
+  "audience": "Owners of an older Breville Oracle, Oracle Touch or Oracle Dual Boiler (sold as Sage in the UK) whose machine still works but has developed a new noise. Seen from a UK owner of an 8-year-old Sage Oracle and from r/espresso owners, one of whom calls the machine Sage.",
+  "market": "GB",
+  "language": "en",
+  "pain": "The machine has started making a loud new noise. In some cases pressure drops or shots turn to slop afterwards, and the owner can't tell whether it is harmless air in the lines or the start of a costly repair.",
+  "decision": "Treat it as normal and keep using the machine, try a cheap check first (purging air from the lines, backflushing, descaling, a firmware or settings question), fit a known part such as the steam solenoid, or book a repair quote. The causes differ: steam solenoid, pump pulling air, or possibly a firmware change. The card is a diagnostic tool, though, and what it decides (normal, check it yourself, or get a quote) is the same whichever cause is found. Matching when the noise happens to a likely part is the content.",
+  "contentType": "troubleshooter-tool",
+  "demand": {
+    "kind": "qualitative",
+    "signals": [
+      {
+        "url": "https://singletrackworld.com/forum/off-topic/sage-oracle-steam-wand-problem/",
+        "date": "2026-09-16",
+        "note": "UK owner (British forum; replies quote GBP prices) 'easily' has an 8-year-old Sage Oracle (not Touch). A growl or buzz starts at power-on and stops when the steam switch is on or the wand is raised. They ask whether it is end of life or an easy fix. Later replies by the same poster say espresso pressure became too low to form a puck and descaling didn't help. Reply FunkyDunc paid Sage about GBP 225 for a steam wand repair. Reply somafunk suggests a 3-way steam solenoid valve and a backflush, as a suggestion only. Off-topic board, used because no better readable UK source turned up (Coffee Forums UK and Home-Barista can't be reached from here). Counting, UK market."
+      },
+      {
+        "url": "https://www.reddit.com/r/espresso/comments/1xxjyqz/",
+        "date": "2026-11-16",
+        "note": "r/espresso post by Time_Welder86, 'Noise after update [Sage The Oracle Dual Boiler]'. Since installing the update the machine offered, it makes a very loud noise when brewing, as if there were no water, though the tank is full. They ask whether the update caused it. Calls the machine Sage, the UK/Europe name; no country stated. No replies in the archive. Counting."
+      },
+      {
+        "url": "https://www.reddit.com/r/espresso/comments/1xj2kpz/",
+        "date": "2026-10-30",
+        "note": "r/espresso post by Unique-Effort3274, 'Machine Making Noise [Breville Oracle Touch]'. For about a month there has been a noise only on the first cup after the machine sits for hours, despite regular cleaning and descaling. They ask the cause and the fix. Reply DoctorDazzling7718 suggests, as a guess, the pump pulling air, running water through the group first, and calling Breville if it gets louder. No location stated. Counting, but not a market signal."
+      },
+      {
+        "url": "https://www.ifixit.com/Answers/View/731721/Very+loud+buzzing+noise+Breville+Oracle+Touch+when+plugged+in",
+        "date": "2022-05-06",
+        "note": "Older: iFixit question by Gosh Biggles. A very loud buzz from an Oracle Touch when plugged in, with operation unaffected. The poster has read it may be a solenoid and asks for replacement steps. No answers. Support only, because of its age."
+      }
+    ]
+  },
+  "competitorGap": "I opened Seattle Coffee Gear's 'Why Is My Espresso Machine Pump Loud or Noisy?'. It is generic vibratory-pump advice (airlocks, scale, loose mounts, pump lifespan) and never names the Oracle or Dual Boiler, the steam solenoid, a buzz that stops when the steam lever is raised, or a noise only on the first cup. An iFixit Oracle Touch buzzing question (2022) has no answers. Breville's own pages: a search found no Oracle-specific noise article (not opened). Overlap: the published ageing-oracle-touch-repair-or-replace starts from a repair quote. This card starts earlier, from the sound itself, before any quote, and its signals (Singletrack 2026-09-16 and two r/espresso posts from Oct–Nov 2026) are new.",
+  "valueAdd": "A when-does-it-happen diagnosis order: at switch-on and stops when the steam lever is raised (steam solenoid side), first shot after sitting (likely air: purge first), loud when brewing with no water reaching the pump (tank seating, filter, prime). After that, a clear line for when to stop checking and ask for a quote, and the owner-reported Sage steam-wand repair price as a reference point. Keep-what-you-have path: most of these checks cost nothing, and a noisy but working machine may be fine to keep using.",
+  "commercialPath": [
+    "replacement steam solenoid valve (genuine part)",
+    "espresso cleaning tablets for a backflush"
+  ],
+  "overlapsWith": [
+    "ageing-oracle-touch-repair-quote-or-replace",
+    "ageing-oracle-touch-repair-or-replace",
+    "dual-boiler-bes920-temperature-fault-triac-probe-or-replace"
+  ]
+}

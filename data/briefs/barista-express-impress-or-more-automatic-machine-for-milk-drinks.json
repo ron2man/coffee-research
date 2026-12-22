@@ -1,0 +1,93 @@
+{
+  "thesis": "Let whoever makes the morning milk drinks choose the machine: the Impress only suits a household where that person will learn a manual steam wand.",
+  "reader": "A home coffee drinker (US or UK) choosing a machine mainly for daily lattes and flat whites. Often one person in the household enjoys dialling in and another wants a push-button routine. Some come from pods. Some own a working entry setup, such as a Bambino Plus, or a basic machine with a Baratza Encore.",
+  "readerDecision": "Barista Express Impress (assisted dose and tamp, manual milk), an assisted grind-and-froth machine like {{product:ninja-luxe-cafe-premier}}, a bean-to-cup machine with automatic milk, or keep the current setup.",
+  "whatCompetitorsMiss": [
+    "None of the pages opened counts the hands-on steps each machine asks for per drink. Coffeeblog mentions 'households with mixed tastes' only in passing, and none of them builds the choice around the person who actually makes the drinks.",
+    "None says the Ninja Premier still has the owner turn the grind dial to the recommended number, press the tamper, remove the funnel and lock in the portafilter. CoffeeGeek mentions the tamper and grind recommendation but not the full per-shot sequence.",
+    "Calibration on new beans: coffeeblog only says grind prompts can be turned back on when changing beans. None says Ninja's guide calls for 2-3 calibration brews each time the beans change.",
+    "Daily milk-side upkeep: CoffeeGeek notes a removable whisk, but none says the whisk is meant to be hand-washed after every use and the wand wiped straight away.",
+    "Bean-to-cup machines aren't compared with the Impress or the Ninja in coffeeblog or CoffeeGeek. The Mumsnet thread suggests one in a single reply without comparing steps.",
+    "None offers a keep-what-you-have path. Coffeeblog leaves a Barista Express owner's 'should I switch' comment unanswered, and none points out that a Bambino Plus already froths milk hands-free."
+  ],
+  "ourContribution": "decision-rule",
+  "contributionDetail": "A rule asked from the point of view of the person who makes the milk drink most mornings. Branches: (1) That person will learn to steam by hand → the Impress. It grinds into a cradled portafilter, a lever tamps at a fixed force, a gauge shows under- or over-dose (fixed with 'A Bit More' or the Razor), and milk is manual only (impress-puck-auto-dose-tamp, heat-and-milk-vs-bambino-plus). Coffee Kev's impression is that it gets few fault reports beyond some dosing-sensor issues; present that as a reviewer impression, not data (reviewer-impress-vs-ninja). (2) That person wants hands-free milk but will do a few portafilter steps → an assisted grind-and-froth machine like {{product:ninja-luxe-cafe-premier}}. It doses by weight, the owner matches the grind dial, presses the tamper, removes the funnel and locks in, and auto-froth takes about 90 seconds and can be queued after the shot (weight-dosing-auto-froth, gb-espresso-steps, gb-auto-froth-steps). Costs to show: 2-3 calibration brews whenever beans change (gb-calibration-new-beans); hand-washing the basket, portafilter and whisk after each use, a clean cycle of about 6 minutes and a descale of about 90 minutes when the lights call for them (gb-cleaning). Coffee Kev reports more teething problems across the Luxe range; again a reviewer impression (reviewer-luxe-range-reliability). Warranty differs by market: 1 year in the US, 2 years in the UK if registered within 28 days (warranty-by-market). (3) That person won't handle a portafilter at all → a bean-to-cup machine. One-touch milk drinks with automatic dosing (one-touch-milk-drinks, used as an example of the category, not a named recommendation). Editorial judgement: its daily cleaning routine isn't established in our sources, so the post says so rather than calling it effort-free. (4) Split household (one enthusiast, one push-button user) → editorial judgement: choose for the push-button person's mornings. The Impress works only if they accept the wand; otherwise branch 2 is the compromise, and the enthusiast gives up the control Kev credits the Impress with. (5) Keep yours: a working Bambino Plus already froths milk hands-free (heat-and-milk-vs-bambino-plus), so if the shots are fine, a new machine solves nothing. For owners of other working setups, editorial judgement: run the morning test below first. If only the milk step is the complaint, the machine choice is about milk, not shots. Free test on what they own: the person who'll make the drinks does one full latte on the current setup and notes each step they skipped, disliked or asked someone else to do. That list decides the branch.",
+  "mustInclude": [
+    "The free test first: the person who makes most of the drinks does one full latte on what the household owns now and lists the steps they disliked or skipped. That list picks the branch.",
+    "Plain statement that the Impress has no automatic milk option: its assisted dosing and tamping help with the shot, not the milk.",
+    "The Ninja's hidden steps and upkeep in one short list: match the grind dial, press the tamper, remove the funnel, 2-3 calibration brews per new bean, and hand-wash the whisk, basket and portafilter after use. Note that the workflow comes from the UK guides and that the US page lists the same weight dosing and hands-free frothing.",
+    "Reliability points labelled as one reviewer's impressions (few Impress faults, more Luxe-range teething reports), not counted fault data.",
+    "Warranty differences by market for the Ninja (1 year US; 2 years UK if registered within 28 days). For faults on any machine, contact the manufacturer's support rather than a named retailer.",
+    "Keep-yours path: Bambino Plus owners already have hands-free milk. Link {{guide:bambino-plus-auto-steam-failing-fix-or-replace|fixing a failing Bambino Plus auto-steam before replacing it}} for owners whose auto-milk is the problem.",
+    "Ending: if the test says the milk maker won't steam by hand, the smallest sensible purchase is the assisted auto-froth machine, not a bean-to-cup machine, unless they refuse portafilter steps too. Point pod switchers still deciding on a grinder at {{guide:first-espresso-setup-bambino-plus-grinder-or-all-in-one|choosing a Bambino Plus and grinder or an all-in-one}}."
+  ],
+  "leaveOut": [
+    "Prices, sale prices and budgets in any currency.",
+    "The Meraki by name: its card has no market variants and its current model, sale markets and tamping are unknown.",
+    "Naming the Magnifica Evo or any specific bean-to-cup model: the card has a US variant only. Describe the category.",
+    "The Ninja Luxe Café Pro (ES701) and its extra froth styles: not in the catalog.",
+    "Any minutes-per-latte totals for the whole routine: no source timed one.",
+    "Claims about bean-to-cup shot or milk quality compared with the Impress or the Ninja: no test was read.",
+    "Bean-to-cup daily cleaning steps (brew unit, milk carafe): not established.",
+    "The Impress's dimensions and grind-setting count disputes, the US Impress warranty length, spec tables and brand history.",
+    "'We tested' or any hands-on language."
+  ],
+  "assets": [
+    "milk-drink-machine-picker"
+  ],
+  "offerTouchpoints": [
+    {
+      "productId": "ninja-luxe-cafe-premier",
+      "role": "primary"
+    },
+    {
+      "productId": "breville-barista-express-impress",
+      "role": "alternative"
+    },
+    {
+      "productId": "bambino-plus",
+      "role": "dont-buy"
+    },
+    {
+      "productId": "baratza-encore",
+      "role": "dont-buy"
+    },
+    {
+      "role": "dont-buy"
+    }
+  ],
+  "claimIds": [
+    "breville-barista-express-impress/impress-puck-auto-dose-tamp",
+    "breville-barista-express-impress/heat-and-milk-vs-bambino-plus",
+    "breville-barista-express-impress/reviewer-impress-vs-ninja",
+    "ninja-luxe-cafe-premier/weight-dosing-auto-froth",
+    "ninja-luxe-cafe-premier/gb-espresso-steps",
+    "ninja-luxe-cafe-premier/gb-calibration-new-beans",
+    "ninja-luxe-cafe-premier/gb-auto-froth-steps",
+    "ninja-luxe-cafe-premier/gb-cleaning",
+    "ninja-luxe-cafe-premier/warranty-by-market",
+    "ninja-luxe-cafe-premier/reviewer-luxe-range-reliability",
+    "delonghi-magnifica-evo/one-touch-milk-drinks"
+  ],
+  "competitorsReviewed": [
+    {
+      "url": "https://coffeeblog.co.uk/ninja-luxe-cafe-pro-vs-sage-barista-express-impress/",
+      "summary": "Opened this run. Coffee Kev compares the Ninja Luxe Café Pro 701 with the Impress: auto-dosing and grind prompts against puck-system volume dosing, auto, manual and cold froth against manual steaming only, purge and drip-tray upkeep, and more Luxe-range teething reports against few Impress faults. Verdict: Ninja for ease and a wide menu, Impress for control. What it misses for this reader: it mentions 'households with mixed tastes' only in passing, counts no daily steps, doesn't cover the Premier, calibration brews or whisk washing, ignores bean-to-cup machines, and leaves a Barista Express owner's switch question unanswered (no keep-yours path)."
+    },
+    {
+      "url": "https://www.mumsnet.com/talk/food_and_recipes/5478070-expresso-coffee-machine",
+      "summary": "Opened this run (all 17 posts read: the original post and 16 replies). A UK parent upgrading from an old Dedica wants an easy espresso machine for chaotic mornings. Replies split: the Impress 'does a lot of the hard work' bar frothing milk; the Ninja's barista assist is easier for less experienced users; a De'Longhi bean-to-cup with a fridge milk jug; a Bambino with ESE pods. What it misses: no step-by-step comparison, no calibration or cleaning costs, nothing on choosing for the person who'll actually make the drinks, and nobody suggests keeping the current machine."
+    },
+    {
+      "url": "https://coffeegeek.com/reviews/firstlooks/ninja-luxe-cafe-premier-first-look-review/",
+      "summary": "Opened this run. A first look at the Ninja Luxe Café Premier: a recommended grind setting per drink, a scale in the dosing cradle, a pillar tamper with the dosing collar, froth modes including cold, a removable magnetic whisk and a purge button. It compares parts with the Barista Express (not the Impress), with formal results still pending. What it misses: no frothing time, no calibration on bean change, no hand-wash cadence for the whisk, no bean-to-cup comparison, nothing on households with different users or on keeping a current machine."
+    }
+  ],
+  "titleOptions": [
+    "Barista Express Impress or push-button lattes? Ask the milk maker",
+    "Lattes at home: let whoever steams the milk pick the machine",
+    "Impress or a more automatic machine? Start with who makes the lattes"
+  ],
+  "slug": "barista-express-impress-or-automatic-machine-for-milk-drinks",
+  "metaDescription": "Impress, assisted auto-froth machine or bean-to-cup for daily lattes? A simple rule based on who makes the milk drinks, plus a keep-yours path."
+}

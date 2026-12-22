@@ -1,0 +1,78 @@
+{
+  "slug": "barista-express-impress-or-automatic-machine-for-milk-drinks",
+  "itemId": "barista-express-impress-or-more-automatic-machine-for-milk-drinks",
+  "claims": [
+    {
+      "statement": "The Impress heats with a Thermocoil and PID control and has a manual 360-degree steam wand; neither booklet lists automatic milk texturing.",
+      "claimIds": [
+        "breville-barista-express-impress/heat-and-milk-vs-bambino-plus"
+      ]
+    },
+    {
+      "statement": "The Impress puck system grinds into the portafilter held in a cradle, then a lever tamps the coffee with a fixed 10 kg (22 lb) force finished with a 7-degree twist. A dose-level gauge shows under-dose, ideal or over-dose, and the machine adjusts the next auto-dose time from that reading. For an under-dose the owner presses Dose for 'A Bit More'; for an over-dose they trim with the Razor tool. Changing the grind size affects the dose: finer can under-dose and coarser can over-dose. The booklet recommends purging retained grinds before the first coffee of the day.",
+      "claimIds": [
+        "breville-barista-express-impress/impress-puck-auto-dose-tamp"
+      ]
+    },
+    {
+      "statement": "In his Ninja Luxe Café Pro 701 vs Sage Barista Express Impress guide (updated 29 June 2026), Coffee Kev says the Impress offers manual steaming only ('more skill, more control'). On reliability he writes 'I rarely hear about faults' with the Impress, beyond a few dosing sensor issues.",
+      "claimIds": [
+        "breville-barista-express-impress/reviewer-impress-vs-ninja"
+      ]
+    },
+    {
+      "statement": "Ninja says the Luxe Café Premier's conical burr grinder uses a built-in scale to dose by weight for the selected drink, has 25 grind settings and froths milk hands-free.",
+      "claimIds": [
+        "ninja-luxe-cafe-premier/weight-dosing-auto-froth"
+      ]
+    },
+    {
+      "statement": "The UK quick start guide's espresso steps are: place the funnel on the portafilter, insert it in the grinding cradle, select the drink, check that the current grind setting matches the recommended setting and turn the grind dial until it does, press START GRIND without touching the portafilter, press the assisted tamper all the way down until it meets the funnel, remove the funnel, lock the portafilter into the group head and press START BREW, which 'will take about 30 seconds'. Afterwards the owner knocks out the grounds.",
+      "claimIds": [
+        "ninja-luxe-cafe-premier/gb-espresso-steps"
+      ]
+    },
+    {
+      "statement": "The UK guide says the machine must be calibrated with 2-3 brews before the first espresso, and 'you will have to do this whenever you are switching the type of beans'. The recommended grind changes over time 'to account for aging beans'. The owner should let go of the portafilter as soon as it is in the cradle so the scale can weigh the dose.",
+      "claimIds": [
+        "ninja-luxe-cafe-premier/gb-calibration-new-beans"
+      ]
+    },
+    {
+      "statement": "For auto frothing, the UK guides say to fill the jug with the whisk installed, put the wand in the jug on the platform, choose dairy or plant-based milk and a froth style, and press START FROTH; it takes 'about 90 seconds'. Afterwards wipe the wand with a damp cloth immediately; pushing the wand down starts an automatic purge. Remove the whisk and hand-wash it after each use. Frothing can be queued during the brew to start immediately after the brew finishes. A manual frothing mode is also available.",
+      "claimIds": [
+        "ninja-luxe-cafe-premier/gb-auto-froth-steps"
+      ]
+    },
+    {
+      "statement": "The UK quick start guide says to clean the basket and portafilter after each brew by hand-washing both. A clean cycle takes about 6 minutes and is run when the CLEAN light comes on; a descale takes about 90 minutes and is run when the descale light comes on. The funnel, whisk, cleaning disc, water reservoir, bean hopper and drip tray components are dishwasher safe.",
+      "claimIds": [
+        "ninja-luxe-cafe-premier/gb-cleaning"
+      ]
+    },
+    {
+      "statement": "Ninja lists a 1 year limited warranty for the US ES601. The UK guide gives a 1 year standard guarantee, extended to 2 years if the product is registered within 28 days of purchase.",
+      "claimIds": [
+        "ninja-luxe-cafe-premier/warranty-by-market"
+      ]
+    },
+    {
+      "statement": "In a Luxe Café Pro 701 vs Sage Barista Express Impress guide (updated 29 June 2026), Coffee Kev writes that 'The Ninja Luxe range has had more reports of teething problems' than he would expect from an established brand, and describes Ninja support as generally good.",
+      "claimIds": [
+        "ninja-luxe-cafe-premier/reviewer-luxe-range-reliability"
+      ]
+    },
+    {
+      "statement": "De'Longhi's US page lists '7 one-touch or customized coffee drinks', including cappuccino and latte macchiato. It says the LatteCrema System is designed 'to automatically craft espresso beverages' with milk or milk alternatives, and that the conical burr grinder 'delivers a precise, consistent dose of freshly ground coffee'.",
+      "claimIds": [
+        "delonghi-magnifica-evo/one-touch-milk-drinks"
+      ]
+    },
+    {
+      "statement": "Breville's Bambino Plus booklet lists automatic hands-free milk texturing. Sage UK's Bambino Plus page says it has a hands-free wand with 3 milk temperatures and 3 textures.",
+      "claimIds": [
+        "breville-barista-express-impress/heat-and-milk-vs-bambino-plus"
+      ]
+    }
+  ]
+}

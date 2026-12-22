@@ -1,0 +1,187 @@
+{
+  "tools": [
+    {
+      "id": "milk-drink-machine-picker",
+      "title": "Impress, auto-froth or bean-to-cup? Ask the milk maker",
+      "questions": [
+        {
+          "key": "setup",
+          "text": "What do you make milk drinks on now?",
+          "options": [
+            [
+              "bp-ok",
+              "A Bambino Plus that works, and the shots are fine"
+            ],
+            [
+              "bp-failing",
+              "A Bambino Plus whose auto-steam is failing"
+            ],
+            [
+              "other",
+              "Another espresso machine, or a Bambino Plus with poor shots"
+            ],
+            [
+              "pods",
+              "Pods, or no espresso machine yet"
+            ]
+          ]
+        },
+        {
+          "key": "test",
+          "text": "Has the milk maker made one full latte on it and listed the steps they disliked?",
+          "options": [
+            [
+              "notyet",
+              "Not yet"
+            ],
+            [
+              "done",
+              "Yes, we have the list"
+            ],
+            [
+              "nomachine",
+              "We can't: no espresso machine to test on",
+              {
+                "setup": "pods"
+              }
+            ]
+          ]
+        },
+        {
+          "key": "list",
+          "text": "What did the milk maker dislike, or expect to dislike?",
+          "options": [
+            [
+              "nothing",
+              "Nothing: they were happy with the routine",
+              {
+                "setup": [
+                  "bp-ok",
+                  "bp-failing",
+                  "other"
+                ]
+              }
+            ],
+            [
+              "shot",
+              "Only the shot steps (grind, dose, tamp); steaming milk is fine"
+            ],
+            [
+              "milk",
+              "Steaming milk by hand; the portafilter steps are fine"
+            ],
+            [
+              "both",
+              "All of it: they want push-button drinks, no portafilter"
+            ]
+          ]
+        },
+        {
+          "key": "household",
+          "text": "Does someone else in the house want to dial in shots themselves?",
+          "options": [
+            [
+              "yes",
+              "Yes"
+            ],
+            [
+              "no",
+              "No"
+            ]
+          ]
+        }
+      ],
+      "results": {
+        "fix-bambino": {
+          "title": "Fix the Bambino Plus auto-steam before replacing it",
+          "text": "Your Bambino Plus already froths milk hands-free, which is the feature you'd be shopping for. Work through {{guide:bambino-plus-auto-steam-failing-fix-or-replace|fixing a failing Bambino Plus auto-steam}} first. The Impress would take hands-free milk away: its steam wand is manual only."
+        },
+        "keep-bambino": {
+          "title": "Keep your Bambino Plus",
+          "text": "It already froths milk hands-free and your shots are fine, so a new machine solves nothing here. The Impress would add assisted dosing and tamping but take away automatic milk: its steam wand is manual only."
+        },
+        "run-test": {
+          "title": "Run the free latte test first",
+          "text": "The person who makes most of the drinks makes one full latte on what you own now and writes down every step they skipped, disliked or handed to someone else. That list picks the machine, so come back with it."
+        },
+        "keep-yours": {
+          "title": "Keep your current setup",
+          "text": "If the person who makes the drinks was happy with every step, a new machine won't change their mornings. Spend nothing for now. If one step starts to grate later, run the test again and come back."
+        },
+        "impress": {
+          "title": "The Barista Express Impress fits your milk maker",
+          "text": "Your milk maker will steam by hand and wants help with the shot. {{product:breville-barista-express-impress}} grinds into a cradled portafilter, a lever tamps at a fixed force and a gauge shows under- or over-dose. Milk is manual only. One reviewer's impression is that it gets few faults beyond some dosing-sensor issues.",
+          "productId": "breville-barista-express-impress"
+        },
+        "assisted": {
+          "title": "An assisted auto-froth machine is the smallest step",
+          "text": "{{product:ninja-luxe-cafe-premier}} doses by weight and froths milk hands-free in about 90 seconds. You still match the grind dial, press the tamper, remove the funnel and lock in. Expect 2-3 calibration brews per new bean and hand-wash the whisk, basket and portafilter after use. One reviewer reports more teething problems across the range.",
+          "productId": "ninja-luxe-cafe-premier"
+        },
+        "assisted-split": {
+          "title": "Choose for the push-button person: an assisted auto-froth machine",
+          "text": "Choose for the mornings of whoever won't steam by hand. {{product:ninja-luxe-cafe-premier}} froths milk hands-free and doses by weight, but still asks for grind-dial, tamper and portafilter steps, plus 2-3 calibration brews per new bean. The enthusiast gives up some of the control the Impress offers.",
+          "productId": "ninja-luxe-cafe-premier"
+        },
+        "bean-to-cup": {
+          "title": "A bean-to-cup machine with automatic milk",
+          "text": "If the milk maker won't handle a portafilter or steam milk, look at a bean-to-cup machine: it doses automatically and makes milk drinks at one touch. Our sources don't establish its daily cleaning, so don't assume it's effort-free. If portafilter steps turn out acceptable, an assisted auto-froth machine is the smaller purchase."
+        }
+      },
+      "rules": [
+        {
+          "when": {
+            "setup": "bp-failing"
+          },
+          "result": "fix-bambino"
+        },
+        {
+          "when": {
+            "setup": "bp-ok"
+          },
+          "result": "keep-bambino"
+        },
+        {
+          "when": {
+            "setup": "other",
+            "test": "notyet"
+          },
+          "result": "run-test"
+        },
+        {
+          "when": {
+            "list": "nothing"
+          },
+          "result": "keep-yours"
+        },
+        {
+          "when": {
+            "list": "shot"
+          },
+          "result": "impress"
+        },
+        {
+          "when": {
+            "list": "milk",
+            "household": "yes"
+          },
+          "result": "assisted-split"
+        },
+        {
+          "when": {
+            "list": "milk"
+          },
+          "result": "assisted"
+        },
+        {
+          "when": {
+            "list": "both"
+          },
+          "result": "bean-to-cup"
+        }
+      ],
+      "default": "run-test"
+    }
+  ],
+  "skipped": []
+}

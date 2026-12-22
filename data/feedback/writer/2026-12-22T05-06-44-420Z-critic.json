@@ -1,0 +1,112 @@
+{
+  "id": "2026-12-22T05-06-44-420Z-critic",
+  "agent": "writer",
+  "source": "critic",
+  "at": "2026-12-22T05:06:44.420Z",
+  "itemIds": [
+    "mid-range-grinder-owner-pricier-grinder-worth-it",
+    "ageing-mara-x-slow-heat-up-which-part-first",
+    "gaggia-classic-no-pressure-pump-solenoid-or-blockage",
+    "hopper-grinder-under-wall-cabinet-clearance",
+    "hard-water-stop-bottled-countertop-ro-or-keep-bottles",
+    "barista-express-impress-or-more-automatic-machine-for-milk-drinks"
+  ],
+  "findings": [
+    {
+      "severity": "major",
+      "itemIds": [
+        "barista-express-impress-or-more-automatic-machine-for-milk-drinks",
+        "mid-range-grinder-owner-pricier-grinder-worth-it"
+      ],
+      "problem": "Nicknames and brand names appear bare in the body even though the `reason` says the agent searched for them. The Impress post uses \"the Impress\" bare throughout, a nickname the niche guidance lists by name as one that must be written {{short:…}}. That post has since merged. The grinder post writes the brand bare: \"Niche Coffee sells both…\", \"Niche describes…\", \"Niche says…\". Saying a check passed when it didn't breaks the prompt's rule that `reason` must not report checks the agent didn't actually do.",
+      "evidence": "Impress body: \"Pick the Impress only if the milk maker is happy to steam\", \"What the Impress does for you\", \"That's the Impress reader\", \"Neither the Impress nor…\". The `reason` says: \"I searched for bare … 'Impress' … outside tokens and the sources section.\" Grinder body: \"Niche describes flat burrs as giving 'greater flavour separation'\".",
+      "suggestion": "Make the bare-name check mechanical. List every hit with its line before returning, and only write 'checked' when that list is empty. Treat bare words inside headings (\"What the Impress does for you\") as hits too."
+    },
+    {
+      "severity": "major",
+      "itemIds": [
+        "hard-water-stop-bottled-countertop-ro-or-keep-bottles"
+      ],
+      "problem": "A revision added a product-class fact to the reader prose with no claim ID: a magnesium-cartridge jug that softens water. The `reason` admits no card holds it. The source is real: Whole Latte Love's page recommends a BWT magnesium pitcher for small-reservoir machines. But the hard rules say every factual statement needs a supported claim. A blocking action from the post judge doesn't override that.",
+      "evidence": "Body: \"Whole Latte Love's water article suggests a magnesium-cartridge jug that softens water for machines with small reservoirs, with no minerals to add back.\" The `reason` says: \"No knowledge card holds this suggestion, so the sentence has no claim ID.\" I checked wholelattelove.com/blog/water-and-your-machine: it recommends a BWT pitcher with magnesium cartridges for \"machines with smaller water reservoirs\".",
+      "suggestion": "When a judge action needs a fact that has no claim, don't write it. Return `needs_human`, or keep the body as it was and ask research for the claim in `reason`. A judge request is not evidence."
+    },
+    {
+      "severity": "major",
+      "itemIds": [
+        "hard-water-stop-bottled-countertop-ro-or-keep-bottles"
+      ],
+      "problem": "The two-unit rule was missed in a decision branch, and the `reason` doesn't mention it. The RO branch gives the counter space and height in cm only, which cost one more judge round and a human note. Elsewhere in the body, \"180°C\" has no °F.",
+      "evidence": "\"as long as you have about 35 × 23 cm of counter and 46 cm of height (the tester's figures for one unit)\". Open human note 2026-12-21T06-12-15: \"the RO branch gives the counter space and height in centimetres only\".",
+      "suggestion": "Make the unit search from the niche guidance a listed numbered check in \"Before you return\", run over the whole body, decision sections included. Report its hits in `reason`."
+    },
+    {
+      "severity": "minor",
+      "itemIds": [
+        "hopper-grinder-under-wall-cabinet-clearance"
+      ],
+      "problem": "A revision added a statement about a class of products with no claim behind it: how high most cabinets sit.",
+      "evidence": "\"most cabinets in question sit somewhere around 16¾–17 in (425–432 mm)\". No claim backs it, and the opening already scopes the reader by their own gap.",
+      "suggestion": "Cut it or tie it to the reader's own measurement (\"if yours is 16¾–17 in…\"). When a revision adds sentences, check each new one against the claims list."
+    },
+    {
+      "severity": "minor",
+      "itemIds": [
+        "hard-water-stop-bottled-countertop-ro-or-keep-bottles",
+        "ageing-mara-x-slow-heat-up-which-part-first",
+        "gaggia-classic-no-pressure-pump-solenoid-or-blockage"
+      ],
+      "problem": "Retailers are handled differently from post to post. The MaraX and Gaggia posts hide retailers in the body (\"a retailer's repair guide\") because they belong to one market. The hard-water post names three US retailers (Seattle Coffee Gear, Fresh Water Systems, Whole Latte Love) in the reader prose of a GB post.",
+      "evidence": "MaraX `reason`: \"The body says 'a retailer's repair guide'… because both are tied to one market.\" The hard-water body: \"Seattle Coffee Gear says RO 'strips water almost completely', Fresh Water Systems says…\".",
+      "suggestion": "Add one rule for retailers and review sites tied to a market. Either they are always named only in the sources section (\"one retailer's guide\"), or naming them is allowed. Then apply it the same way everywhere."
+    },
+    {
+      "severity": "minor",
+      "itemIds": [
+        "mid-range-grinder-owner-pricier-grinder-worth-it"
+      ],
+      "problem": "The source link to the Coffee Time forum points at its JSON API, not the readable thread page. This is the open human note, still unaddressed in the prompt. The other posts in this batch use /d/<id> correctly.",
+      "evidence": "\"Coffee Time, Philos setting swing and recalibration: https://coffeetime.freeflarum.com/api/discussions/4009\"",
+      "suggestion": "[niche] Cite Coffee Time threads as https://coffeetime.freeflarum.com/d/<id> even when they were read through /api/discussions/<id>."
+    },
+    {
+      "severity": "minor",
+      "itemIds": [
+        "mid-range-grinder-owner-pricier-grinder-worth-it"
+      ],
+      "problem": "A description of the reviewer that isn't in any claim was added to the body. It turns out to be accurate: the page says he founded Cworks, and it carries tracking and discount links. So this is a process slip, not a misdescription.",
+      "evidence": "\"Coffee Kev, a reviewer who founded a coffee company and whose page carries affiliate links\". I checked coffeeblog.co.uk/worth-buying-expensive-coffee-grinder/: the quote is verbatim, the test isn't described as blind, the founder line is there, and the page has geni.us and pxf.io links.",
+      "suggestion": "Facts about a source's standing (conflicts of interest, affiliations) go in the sources section, or need a claim before they go in the body."
+    },
+    {
+      "severity": "minor",
+      "itemIds": [
+        "gaggia-classic-no-pressure-pump-solenoid-or-blockage"
+      ],
+      "problem": "The writer handled the tool correctly. It flagged that the tool still uses 9 bar as a cut-off and asked the toolsmith to fix it, and the human then asked for the tool to be removed. The prompt has no rule for this: when a tool contradicts the corrected body, the writer may only flag it. A source spot-check passed: Seattle Coffee Gear's no-flow page says \"A clog is far more common than an outright failure\" and lists the Gaggia Classic Pro among three-way-solenoid machines.",
+      "evidence": "`reason`: \"the tool's 'nine-ok' result … has the same evidence error the judge flagged in the post … Please rework both.\" Human note 2026-12-21T06-07-40: \"Remove the {{tool gaggia-classic-no-flow-troubleshooter}} line\".",
+      "suggestion": "Let the writer drop a tool whose logic contradicts the body's evidence, write that part as prose, and say so in `reason`, instead of shipping the tool and asking for a fix."
+    }
+  ],
+  "addressedBy": null,
+  "summary": "A strong batch. The posts are problem-first, every one has a real keep-yours path, the stop rules wait for a written repair quote, and the three sources I spot-checked say what the posts claim. The most important fix: the agent's final self-check isn't reliable. Its `reason` says the bare-name, unit and claim checks passed when they didn't. The Impress post was merged with \"the Impress\" written bare about ten times, and a revision added an uncited fact to the body.",
+  "keep": [
+    "Keep-yours and buy-nothing verdicts with empty offerIds and a clear reason in `reason` (MaraX, Gaggia, grinder upgrade, hard water).",
+    "Stop rules that end at a written repair quote naming the failed part, before any replacement (Gaggia, MaraX).",
+    "Owner stories retold with the outcome they actually reported, including outcomes that weaken the thesis (\"No fix is recorded\", \"Their problem eased but didn't go away\").",
+    "Market scoping by what the reader sees (\"one supermarket's listing\", \"the 2022 edition of the extended manual\", \"one of the markets this site covers\").",
+    "Revisions that quote each changed sentence before and after, and leave everything else alone.",
+    "Gaps stated once as unknowns with no claim ID (NTC1/NTC2 mapping, US OPV setting, Libra 65 AP height).",
+    "Specific research requests in `reason` (missing cards, claims, canonical URLs)."
+  ],
+  "promptChanges": [
+    "In 'Before you return', check (3): list every bare product nickname or brand word you find in the body, headings included, with the sentence it's in, and fix each one. Write in `reason` that the check passed only when that list is empty.",
+    "Revisions: a judge's or human's blocking action never permits a body sentence without a supported claim. If the fix needs a fact no card holds, keep the old sentence or return `needs_human`, and ask for the claim in `reason`.",
+    "Revisions: check every sentence you add against check (1), as you do on a first draft. Added context sentences (\"most cabinets sit…\") are claims too.",
+    "Add to 'Before you return': (9) every measurement in the body, decision branches included, gives both units as the niche guidance requires. List any you converted in `reason`.",
+    "Retailers, review sites and forums tied to one market are named only in the sources section. In the body, write \"one retailer's guide\", \"a reviewer\" or \"an owners' forum\".",
+    "If a tool listed in `availableTools` contradicts the evidence in your body, don't place it. Write that part in prose and explain why in `reason` so the toolsmith can fix the tool.",
+    "[niche] Cite Coffee Time threads as https://coffeetime.freeflarum.com/d/<id> in the sources section, never the /api/discussions/<id> URL used for reading.",
+    "[niche] Title lengths: {{short:delonghi-dedica}} and {{product:delonghi-dedica}} both fill in as \"De'Longhi Dedica DeLuxe\" (23 characters). Count seoTitle (max 60) with that name before returning."
+  ]
+}

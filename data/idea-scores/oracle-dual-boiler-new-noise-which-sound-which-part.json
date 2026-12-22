@@ -1,0 +1,28 @@
+{
+  "scores": {
+    "demandEvidence": {
+      "score": 3,
+      "reason": "1 recent verified in-market signal, plus 1 old one: https://singletrackworld.com/forum/off-topic/sage-oracle-steam-wand-problem/ (2026-09-16, UK, GBP prices) matches the trigger, a buzz at switch-on that stops when the steam switch is on or the wand is raised, then low pressure, with descaling not helping. The card describes it accurately, but the solenoid fix is only a suggestion from a reply. https://www.ifixit.com/Answers/View/731721/... (2022-05-06, market unknown, no answers) matches too but is old support only. Both r/espresso posts (1xxjyqz, 1xj2kpz) are unverified: Arctic Shift returned 530 twice, so the firmware-update noise and first-cup noise claims are not counted."
+    },
+    "competitorGap": {
+      "score": 4,
+      "reason": "I opened Seattle Coffee Gear's 'Why Is My Espresso Machine Pump Loud or Noisy?'. It is generic pump advice (airlock, scale, mounts, pump wear) and never names the Oracle, the steam solenoid or a noise that stops when the wand is raised. Home-Barista thread titles such as 'Oracle Touch - Noisy since power on' rank but could not be opened, so they are not counted as a strong competitor."
+    },
+    "valueAddWithoutExperience": {
+      "score": 3,
+      "reason": "A diagnosis order by when the noise happens (switch-on, first cup, brewing) could beat generic pump articles. But the link from each sound to a part comes only from scattered owner guesses, so the rule risks false confidence without hands-on checks."
+    },
+    "evidenceFeasibility": {
+      "score": 2,
+      "reason": "The main decision, which sound points to which part, is not published by Breville or Sage. Attempt 1: manualslib.mx Sage Oracle BES980 troubleshooting page 27 covers no noise, buzz, pump or solenoid entry. Attempt 2: a site:breville.com support search for Oracle noise found no support page. The Breville PDF manuals can't be read here, so the guide would rest on forum replies."
+    },
+    "commercialFit": {
+      "score": 3,
+      "reason": "There is an honest choice between keeping the machine, a cheap check, a solenoid part or a repair quote. But the parts path depends on an unconfirmed diagnosis, and the repair-or-replace step is already owned by a published guide."
+    },
+    "overlap": {
+      "score": 3,
+      "reason": "The published ageing-oracle-touch-repair-or-replace covers the repair-or-replace decision once a quote is in hand. This card starts earlier, from the sound, but it ends in the same quote step. The statuses of ageing-oracle-touch-repair-quote-or-replace and dual-boiler-bes920-temperature-fault-triac-probe-or-replace are not in the input."
+    }
+  }
+}

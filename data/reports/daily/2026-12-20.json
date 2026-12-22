@@ -1,0 +1,349 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-20",
+  "ticks": 24,
+  "agents": {
+    "post-judge": {
+      "runs": 5,
+      "failed": 0,
+      "minutes": 6.7,
+      "costUsd": 2.79
+    },
+    "writer": {
+      "runs": 5,
+      "failed": 1,
+      "minutes": 8,
+      "costUsd": 3.55
+    },
+    "illustrator": {
+      "runs": 2,
+      "failed": 0,
+      "minutes": 0.6,
+      "costUsd": 0.41
+    },
+    "idea": {
+      "runs": 2,
+      "failed": 0,
+      "minutes": 13.2,
+      "costUsd": 3.68
+    },
+    "idea-judge": {
+      "runs": 2,
+      "failed": 0,
+      "minutes": 2.6,
+      "costUsd": 0.87
+    },
+    "research": {
+      "runs": 2,
+      "failed": 0,
+      "minutes": 11.8,
+      "costUsd": 4.28
+    },
+    "angle": {
+      "runs": 3,
+      "failed": 1,
+      "minutes": 7.4,
+      "costUsd": 2.13
+    },
+    "toolsmith": {
+      "runs": 2,
+      "failed": 0,
+      "minutes": 2.2,
+      "costUsd": 0.78
+    }
+  },
+  "failures": [
+    {
+      "at": "2026-12-20T06:05:33.421Z",
+      "workflow": "prompt-auto-apply",
+      "agent": null,
+      "itemId": null,
+      "error": "engine/agents/idea/prompt.md changed after the proposal was written"
+    },
+    {
+      "at": "2026-12-20T08:08:18.619Z",
+      "workflow": "agent:angle",
+      "agent": "angle",
+      "itemId": "hard-water-stop-bottled-countertop-ro-or-keep-bottles",
+      "error": "angle artifact for hard-water-stop-bottled-countertop-ro-or-keep-bottles failed schema validation: /competitorsReviewed/1/url must match format \"uri\""
+    },
+    {
+      "at": "2026-12-20T11:05:26.828Z",
+      "workflow": "prompt-auto-apply",
+      "agent": null,
+      "itemId": null,
+      "error": "niches/coffee/agents/idea-judge.md changed after the proposal was written"
+    },
+    {
+      "at": "2026-12-20T13:06:39.676Z",
+      "workflow": "agent:writer",
+      "agent": "writer",
+      "itemId": "hard-water-stop-bottled-countertop-ro-or-keep-bottles",
+      "error": "quality checks failed: hard-water-stop-bottled-countertop-ro-or-keep-bottles: names the US market (\"US\": \"…replacement cartridge: 1,100 US gallons (about 4,160 litres)…\"); every market reads this text, so describe the difference without the market (e.g. \"one edition of the manual\")"
+    }
+  ],
+  "runnerUnavailable": 0,
+  "transitions": [
+    {
+      "itemId": null,
+      "from": "6b2a94e4754c64ddb40ee57993848b29b5a50e18",
+      "to": "3d41ff8a176a58dbcb78d4e3702bef3818aa2ae8",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": "hopper-grinder-under-wall-cabinet-clearance",
+      "from": "drafted",
+      "to": "briefed",
+      "by": "post-judge"
+    },
+    {
+      "itemId": null,
+      "from": "3d41ff8a176a58dbcb78d4e3702bef3818aa2ae8",
+      "to": "9239768e5104de923e523d83479d63d7e7661276",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": "hopper-grinder-under-wall-cabinet-clearance",
+      "from": "briefed",
+      "to": "drafted",
+      "by": "writer"
+    },
+    {
+      "itemId": null,
+      "from": "9239768e5104de923e523d83479d63d7e7661276",
+      "to": "95835d59290bbf52692ca1c05263b3797334d6ef",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": "hopper-grinder-under-wall-cabinet-clearance",
+      "from": "drafted",
+      "to": "passed",
+      "by": "post-judge"
+    },
+    {
+      "itemId": null,
+      "from": "95835d59290bbf52692ca1c05263b3797334d6ef",
+      "to": "d08fcff79c73a32f32c6600bcb380a8efe66398b",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": null,
+      "from": "d08fcff79c73a32f32c6600bcb380a8efe66398b",
+      "to": "499ad5b17cd1379c70d31734235b7ffbdff6040a",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": "single-dose-to-hopper-or-grind-by-weight-grinder",
+      "from": null,
+      "to": "idea",
+      "by": "idea"
+    },
+    {
+      "itemId": null,
+      "from": "499ad5b17cd1379c70d31734235b7ffbdff6040a",
+      "to": "ac64e2e0f22f05f5ace20f87f2582797f809f258",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": "single-dose-to-hopper-or-grind-by-weight-grinder",
+      "from": "idea",
+      "to": "rejected",
+      "by": "idea-judge"
+    },
+    {
+      "itemId": null,
+      "from": "ac64e2e0f22f05f5ace20f87f2582797f809f258",
+      "to": "2c7120e736e0f1eadeec9fddca3cde32788be83e",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": "barista-express-impress-or-more-automatic-machine-for-milk-drinks",
+      "from": null,
+      "to": "idea",
+      "by": "idea"
+    },
+    {
+      "itemId": null,
+      "from": "2c7120e736e0f1eadeec9fddca3cde32788be83e",
+      "to": "9c210ec78df30f11f21f9f8fd85d73e45f460986",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": "ageing-mara-x-slow-heat-up-which-part-first",
+      "from": null,
+      "to": "published",
+      "by": "publish-sync"
+    },
+    {
+      "itemId": "hard-water-stop-bottled-countertop-ro-or-keep-bottles",
+      "from": "idea_approved",
+      "to": "researched",
+      "by": "research"
+    },
+    {
+      "itemId": null,
+      "from": "9c210ec78df30f11f21f9f8fd85d73e45f460986",
+      "to": "0e16f0ba8ecae78fa568bdf490ce376d399c4324",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": null,
+      "from": "0e16f0ba8ecae78fa568bdf490ce376d399c4324",
+      "to": "be2cbea27fd959622153d1d8a871c294375ab7a5",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": "hard-water-stop-bottled-countertop-ro-or-keep-bottles",
+      "from": "researched",
+      "to": "briefed",
+      "by": "angle"
+    },
+    {
+      "itemId": null,
+      "from": "be2cbea27fd959622153d1d8a871c294375ab7a5",
+      "to": "f8dbb681ef114d017de9a455eddd55aa140889a5",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": null,
+      "from": "f8dbb681ef114d017de9a455eddd55aa140889a5",
+      "to": "f49f6f2c05635fd43d4501659d23fde6cb2e953a",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": "hard-water-stop-bottled-countertop-ro-or-keep-bottles",
+      "from": "briefed",
+      "to": "drafted",
+      "by": "writer"
+    },
+    {
+      "itemId": null,
+      "from": "f49f6f2c05635fd43d4501659d23fde6cb2e953a",
+      "to": "cbcadd6c442be46ce9fc47e81249c6e36055673c",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": "hard-water-stop-bottled-countertop-ro-or-keep-bottles",
+      "from": "drafted",
+      "to": "briefed",
+      "by": "post-judge"
+    },
+    {
+      "itemId": null,
+      "from": "cbcadd6c442be46ce9fc47e81249c6e36055673c",
+      "to": "7861312b19461c59a790c96825d835c9f37fd048",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": null,
+      "from": "7861312b19461c59a790c96825d835c9f37fd048",
+      "to": "167f40013be18e8cb485a454770941984f4995a9",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": "hard-water-stop-bottled-countertop-ro-or-keep-bottles",
+      "from": "briefed",
+      "to": "drafted",
+      "by": "writer"
+    },
+    {
+      "itemId": null,
+      "from": "167f40013be18e8cb485a454770941984f4995a9",
+      "to": "fc3a1f75e1ba6985f77b820534067ca85ae659d6",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": "hard-water-stop-bottled-countertop-ro-or-keep-bottles",
+      "from": "drafted",
+      "to": "needs_human",
+      "by": "post-judge"
+    },
+    {
+      "itemId": null,
+      "from": "fc3a1f75e1ba6985f77b820534067ca85ae659d6",
+      "to": "e4784ba3f54f411bee03390bbfd4bbc01e525e9f",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": "barista-express-impress-or-more-automatic-machine-for-milk-drinks",
+      "from": "idea",
+      "to": "idea_approved",
+      "by": "idea-judge"
+    },
+    {
+      "itemId": null,
+      "from": "e4784ba3f54f411bee03390bbfd4bbc01e525e9f",
+      "to": "2d803e497849be99bb23f6cb3a3434fc06a8e256",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": "barista-express-impress-or-more-automatic-machine-for-milk-drinks",
+      "from": "idea_approved",
+      "to": "researched",
+      "by": "research"
+    },
+    {
+      "itemId": null,
+      "from": "2d803e497849be99bb23f6cb3a3434fc06a8e256",
+      "to": "1db97270e9a7b5b139380c06d921c54fcff7ca30",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": "barista-express-impress-or-more-automatic-machine-for-milk-drinks",
+      "from": "researched",
+      "to": "briefed",
+      "by": "angle"
+    },
+    {
+      "itemId": null,
+      "from": "1db97270e9a7b5b139380c06d921c54fcff7ca30",
+      "to": "d4589f9ecb68128515e55eea7b9dc1ddd2acd59d",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": null,
+      "from": "d4589f9ecb68128515e55eea7b9dc1ddd2acd59d",
+      "to": "88dfcbb7365dd743f2671bbd795b031529845907",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": "barista-express-impress-or-more-automatic-machine-for-milk-drinks",
+      "from": "briefed",
+      "to": "drafted",
+      "by": "writer"
+    },
+    {
+      "itemId": null,
+      "from": "88dfcbb7365dd743f2671bbd795b031529845907",
+      "to": "8ff50b79c0b862ad6f33223304b4f3ea5132e978",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": null,
+      "from": "8ff50b79c0b862ad6f33223304b4f3ea5132e978",
+      "to": "1cfeed4c5a31a7bbf383462a18f4252019bbae21",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": "barista-express-impress-or-more-automatic-machine-for-milk-drinks",
+      "from": "drafted",
+      "to": "passed",
+      "by": "post-judge"
+    },
+    {
+      "itemId": null,
+      "from": "1cfeed4c5a31a7bbf383462a18f4252019bbae21",
+      "to": "5b4aa5091e9148badd7df7d2cd30a9f0fd11c46a",
+      "by": "catalog-sync"
+    }
+  ],
+  "focus": [
+    {
+      "status": "completed",
+      "trigger": "idea queue empty",
+      "added": [],
+      "removed": [],
+      "error": null
+    }
+  ]
+}

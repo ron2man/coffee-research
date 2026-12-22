@@ -1,0 +1,327 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-21",
+  "ticks": 24,
+  "agents": {
+    "idea": {
+      "runs": 4,
+      "failed": 0,
+      "minutes": 16.6,
+      "costUsd": 6.01
+    },
+    "idea-judge": {
+      "runs": 2,
+      "failed": 0,
+      "minutes": 3,
+      "costUsd": 1.03
+    },
+    "research": {
+      "runs": 1,
+      "failed": 0,
+      "minutes": 6,
+      "costUsd": 2.09
+    },
+    "angle": {
+      "runs": 1,
+      "failed": 0,
+      "minutes": 2.3,
+      "costUsd": 0.73
+    },
+    "toolsmith": {
+      "runs": 1,
+      "failed": 0,
+      "minutes": 0.9,
+      "costUsd": 0.38
+    },
+    "writer": {
+      "runs": 5,
+      "failed": 2,
+      "minutes": 7.3,
+      "costUsd": 3.26
+    },
+    "post-judge": {
+      "runs": 3,
+      "failed": 0,
+      "minutes": 3.2,
+      "costUsd": 1.57
+    },
+    "illustrator": {
+      "runs": 3,
+      "failed": 0,
+      "minutes": 1,
+      "costUsd": 0.65
+    }
+  },
+  "failures": [
+    {
+      "at": "2026-12-21T05:07:24.088Z",
+      "workflow": "agent:writer",
+      "agent": "writer",
+      "itemId": "dedica-owner-move-up-at-800-or-keep",
+      "error": "quality checks failed: dedica-owner-move-up-at-800-or-keep: seoTitle is 67 characters (max 60)"
+    },
+    {
+      "at": "2026-12-21T06:07:08.887Z",
+      "workflow": "agent:writer",
+      "agent": "writer",
+      "itemId": "dedica-owner-move-up-at-800-or-keep",
+      "error": "quality checks failed: dedica-owner-move-up-at-800-or-keep: seoTitle is 67 characters (max 60)"
+    }
+  ],
+  "runnerUnavailable": 0,
+  "transitions": [
+    {
+      "itemId": null,
+      "from": "5b4aa5091e9148badd7df7d2cd30a9f0fd11c46a",
+      "to": "faa0922f6b226b3fa22174cea90b7194e3a538b5",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": "bambino-sour-every-grind-recipe-grinder-or-machine",
+      "from": null,
+      "to": "idea",
+      "by": "idea"
+    },
+    {
+      "itemId": "dedica-owner-move-up-at-800-or-keep",
+      "from": null,
+      "to": "idea",
+      "by": "idea"
+    },
+    {
+      "itemId": null,
+      "from": "faa0922f6b226b3fa22174cea90b7194e3a538b5",
+      "to": "6a6ea80751ee088a15f1fab775f1f9119eab4d3d",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": "dedica-owner-move-up-at-800-or-keep",
+      "from": "idea",
+      "to": "idea_approved",
+      "by": "idea-judge"
+    },
+    {
+      "itemId": "bambino-sour-every-grind-recipe-grinder-or-machine",
+      "from": "idea",
+      "to": "rejected",
+      "by": "idea-judge"
+    },
+    {
+      "itemId": null,
+      "from": "6a6ea80751ee088a15f1fab775f1f9119eab4d3d",
+      "to": "1cec5f6ecf8cb9f62ab3a2453a10f73767112c43",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": "dedica-owner-move-up-at-800-or-keep",
+      "from": "idea_approved",
+      "to": "researched",
+      "by": "research"
+    },
+    {
+      "itemId": null,
+      "from": "1cec5f6ecf8cb9f62ab3a2453a10f73767112c43",
+      "to": "57c4d093ac9983364f756bbf76c37d724f860ab9",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": "dedica-owner-move-up-at-800-or-keep",
+      "from": "researched",
+      "to": "briefed",
+      "by": "angle"
+    },
+    {
+      "itemId": null,
+      "from": "57c4d093ac9983364f756bbf76c37d724f860ab9",
+      "to": "6a454da91cb653628ce40dff01194f19c4112974",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": "hopper-grinder-under-wall-cabinet-clearance",
+      "from": null,
+      "to": "published",
+      "by": "publish-sync"
+    },
+    {
+      "itemId": null,
+      "from": "6a454da91cb653628ce40dff01194f19c4112974",
+      "to": "6a59e71ee9ddc042e7964ee645dbbacf5e6400aa",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": null,
+      "from": "6a59e71ee9ddc042e7964ee645dbbacf5e6400aa",
+      "to": "0aca1c187ed87e00095a4b297341b2e057d7924d",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": "dedica-owner-move-up-at-800-or-keep",
+      "from": "briefed",
+      "to": "blocked",
+      "by": "writer"
+    },
+    {
+      "itemId": null,
+      "from": "0aca1c187ed87e00095a4b297341b2e057d7924d",
+      "to": "476c5d11d37b9d7886ed3d6cf423c121c2fc5a9d",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": "gaggia-classic-no-pressure-pump-solenoid-or-blockage",
+      "from": "briefed",
+      "to": "drafted",
+      "by": "writer"
+    },
+    {
+      "itemId": null,
+      "from": "476c5d11d37b9d7886ed3d6cf423c121c2fc5a9d",
+      "to": "0de46ab057af9df05390a7a49536ec5dd6b916c0",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": "oracle-dual-boiler-new-noise-which-sound-which-part",
+      "from": null,
+      "to": "idea",
+      "by": "idea"
+    },
+    {
+      "itemId": null,
+      "from": "0de46ab057af9df05390a7a49536ec5dd6b916c0",
+      "to": "1f69365b7b27721af535aea89a6add115c9ec4bf",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": "gaggia-classic-no-pressure-pump-solenoid-or-blockage",
+      "from": "drafted",
+      "to": "passed",
+      "by": "post-judge"
+    },
+    {
+      "itemId": null,
+      "from": "1f69365b7b27721af535aea89a6add115c9ec4bf",
+      "to": "c76a7b4175cf494262f462d98c7bd9eb287c18c7",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": null,
+      "from": "c76a7b4175cf494262f462d98c7bd9eb287c18c7",
+      "to": "6756572c89a0b5c36609ef4c8732a98fdfd4a403",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": "dedica-owner-move-up-at-800-or-keep",
+      "from": "briefed",
+      "to": "drafted",
+      "by": "writer"
+    },
+    {
+      "itemId": null,
+      "from": "6756572c89a0b5c36609ef4c8732a98fdfd4a403",
+      "to": "e69774e6552db954a84c2bcbaf9ea056c1cc7c2c",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": "dedica-owner-move-up-at-800-or-keep",
+      "from": "drafted",
+      "to": "passed",
+      "by": "post-judge"
+    },
+    {
+      "itemId": null,
+      "from": "e69774e6552db954a84c2bcbaf9ea056c1cc7c2c",
+      "to": "e386598d1a47cd1d05e0bbb6c4d4850bde8bf45c",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": null,
+      "from": "e386598d1a47cd1d05e0bbb6c4d4850bde8bf45c",
+      "to": "4a41f66770f3c1f44597c8ab0b0cfdadb770003b",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": "hard-water-stop-bottled-countertop-ro-or-keep-bottles",
+      "from": "briefed",
+      "to": "drafted",
+      "by": "writer"
+    },
+    {
+      "itemId": null,
+      "from": "4a41f66770f3c1f44597c8ab0b0cfdadb770003b",
+      "to": "ff8259d51e9f37c64759586c22328c02aff54f04",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": "hard-water-stop-bottled-countertop-ro-or-keep-bottles",
+      "from": "drafted",
+      "to": "passed",
+      "by": "post-judge"
+    },
+    {
+      "itemId": null,
+      "from": "ff8259d51e9f37c64759586c22328c02aff54f04",
+      "to": "a18d7f4d103f6311a96146c604adea9c60a2b04e",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": null,
+      "from": "a18d7f4d103f6311a96146c604adea9c60a2b04e",
+      "to": "3d11cbb65ee1500824ce3cc35a843ce1dbf5144e",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": "oracle-dual-boiler-new-noise-which-sound-which-part",
+      "from": "idea",
+      "to": "rejected",
+      "by": "idea-judge"
+    },
+    {
+      "itemId": null,
+      "from": "3d11cbb65ee1500824ce3cc35a843ce1dbf5144e",
+      "to": "ff1caabc09129a5ac04e7a5f2bea1f1eea605e82",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": null,
+      "from": "ff1caabc09129a5ac04e7a5f2bea1f1eea605e82",
+      "to": "ac1f88925a0e591753fd0c101b0b22a1de1b063b",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": null,
+      "from": "ac1f88925a0e591753fd0c101b0b22a1de1b063b",
+      "to": "cef5a2aeec0b61b3fe33754852c8035b6a8f3498",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": null,
+      "from": "cef5a2aeec0b61b3fe33754852c8035b6a8f3498",
+      "to": "f8199b5b91ee3c3fc249bc9f49ec6ed28922ef88",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": null,
+      "from": "f8199b5b91ee3c3fc249bc9f49ec6ed28922ef88",
+      "to": "dd5e663ee602e33edd82449f05ad6fbe6d8479b7",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": null,
+      "from": "dd5e663ee602e33edd82449f05ad6fbe6d8479b7",
+      "to": "6de5fc622b78e011d5867f10ff5c24f1c2dd74b4",
+      "by": "catalog-sync"
+    }
+  ],
+  "focus": [
+    {
+      "status": "completed",
+      "trigger": "idea queue empty",
+      "added": [
+        "breville-barista-touch"
+      ],
+      "removed": [
+        "breville-oracle-touch"
+      ],
+      "error": null
+    }
+  ]
+}

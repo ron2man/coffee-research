@@ -1,7 +1,7 @@
 {
   "id": "idea-judge-2026-12-18T10-06-30-064Z",
   "agent": "idea-judge",
-  "status": "open",
+  "status": "rejected",
   "at": "2026-12-18T10:06:30.064Z",
   "summary": "Tighten the idea judge where both critic reports agree. Partial signal matches no longer count. A competitorGap above 3 needs a competitor page the judge actually opened. An evidenceFeasibility cap needs two named attempts. A new, stricter bar applies to borderline single-site cards, which stops the 5-of-5 advance pattern. Overlap statuses must be stated consistently. The coffee notes now say Coffee Time counts as one site and that Breville/Sage and Lelit product pages are readable.",
   "changes": [
@@ -25,5 +25,8 @@
     "2026-12-18T09-06-26-177Z-critic"
   ],
   "notAddressed": [],
-  "niche": "coffee"
+  "niche": "coffee",
+  "rejectionReason": "Not applied automatically: niches/coffee/agents/idea-judge.md changed after the proposal was written. Its feedback stays open, so the tuner proposes again from the current text.",
+  "rejectedBy": "scheduler",
+  "rejectedAt": "2026-12-20T11:05:26.827Z"
 }
