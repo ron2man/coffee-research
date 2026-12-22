@@ -1,0 +1,108 @@
+{
+  "id": "2026-12-22T07-06-38-669Z-critic",
+  "agent": "idea",
+  "source": "critic",
+  "at": "2026-12-22T07:06:38.669Z",
+  "itemIds": [
+    "hard-water-stop-bottled-countertop-ro-or-keep-bottles",
+    "ageing-mara-x-slow-heat-up-which-part-first",
+    "gaggia-classic-no-pressure-pump-solenoid-or-blockage",
+    "sage-barista-express-impress-under-wall-cupboards-fit",
+    "hopper-grinder-under-wall-cabinet-clearance",
+    "single-dose-to-hopper-or-grind-by-weight-grinder",
+    "barista-express-impress-or-more-automatic-machine-for-milk-drinks",
+    "bambino-sour-every-grind-recipe-grinder-or-machine",
+    "dedica-owner-move-up-at-800-or-keep",
+    "oracle-dual-boiler-new-noise-which-sound-which-part"
+  ],
+  "findings": [
+    {
+      "severity": "major",
+      "itemIds": [],
+      "problem": "Searches and fetches are still repeated across runs, so the runs produce nothing. The last critic named 'Barista Express Impress red light flashing' and 'Gaggia Classic Pro steam wand weak … upgrade' as dead ends. Both were run again. The Impress query appears in all five recent runs, and the last four runs (21T18, 21T22, 22T02, 22T06) produced no cards. The agent also keeps swapping site names into the same query ('ifixit …', 'mumsnet …', 'moneysavingexpert …', 'coffeeforums.com …' + Barista Touch), which the prompt already counts as the same search. It also refetches the same arctic-shift title searches (espresso&title=impress, BrevilleCoffee&title=touch), which returned 500/530 in every run, twice within run 21T22.",
+      "evidence": "recentRuns searches: '\"Barista Express Impress\" red light flashing won't brew question' (21T18), '…won't grind' (21T22), '…won't brew help' (22T02), '…won't brew' (22T06), plus 21T08. Failed fetches: arctic-shift …subreddit=espresso&title=impress → HTTP 530 (21T18, 21T22 ×2), HTTP 500 (22T02). Barista Touch grinder or milk queries appear in 21T18, 21T22 and 22T02 with no card.",
+      "suggestion": "Put the dead ends in the niche empty-search list as exact strings, and make the agent check that list and the input's earlier queries before every search. Treat an arctic-shift search URL that failed in an earlier run as unavailable for that run. After two empty runs on one product (Barista Touch / Impress), switch products or journeys."
+    },
+    {
+      "severity": "major",
+      "itemIds": [
+        "single-dose-to-hopper-or-grind-by-weight-grinder"
+      ],
+      "problem": "A signal already counted on an existing card is counted again without saying so. Coffee Time discussion 4000 (M5Sime) was a counting signal on mid-range-grinder-owner-pricier-grinder-worth-it, as the previous critic recorded. Here it counts again, and the note doesn't name the earlier card. Without it the card has two Coffee Time posters, below the three-poster minimum for that site. The third counting poster, Dazzer12 (4021), is the prolific member the last critic flagged, and also appears on the hard-water card.",
+      "evidence": "Previous critic: 'Grinder card: 3991 and 4000 counting'. This card's signal: 'coffeetime.freeflarum.com/api/discussions/4000 … Opening post by M5Sime'. I opened 4000 and the content matches (DF83, no longer wants to single dose, Rev Zero ~£2.5k, Atom 75 in a later post), so the paraphrase is accurate. Only the reuse is the problem. overlapsWith lists the earlier card, but the signal note doesn't.",
+      "suggestion": "Before counting a URL, check whether it appears on any card in `existing`. If it does, it is support only, unless the note names the earlier card and counts a different person's post. Recount the card after removing reused signals."
+    },
+    {
+      "severity": "major",
+      "itemIds": [
+        "sage-barista-express-impress-under-wall-cupboards-fit"
+      ],
+      "problem": "A post the agent couldn't read counts as one of only two counting signals. The note says the archived text 'cuts off mid-sentence, so the exact question can't be read', yet the post counts. The prompt says a signal must come from someone asking this card's question, and the niche guidance gives the arctic-shift ids endpoint for reading the full post. The other signal, Mumsnet, checks out: I opened it, the 41.5 cm vs 39.8 cm figures and the nodogz reply match, and the OP was undecided on 7 Feb before buying on 17 Feb.",
+      "evidence": "Reddit 1ocp07i note: 'The archived text cuts off mid-sentence, so the exact question can't be read … The only reply just links a product.' My fetch of arctic-shift /api/posts/ids?ids=1ocp07i returned HTTP 500, so the full post may not have been readable this run either.",
+      "suggestion": "If the question in a post's text can't be read in full, the post is support only. Try the ids endpoint once. If it fails, find another poster or mark the card unmeasured."
+    },
+    {
+      "severity": "minor",
+      "itemIds": [
+        "bambino-sour-every-grind-recipe-grinder-or-machine"
+      ],
+      "problem": "A Home-Barista search snippet is listed as a signal with today's date as its 'date', even though the site returns 403 and the niche guidance says not to spend effort on it. A made-up date in the signals array can mislead the judge and the age checks, even with the label 'not counted'.",
+      "evidence": "Signal url home-barista.com/…t87361.html, date '2026-12-21', note 'the date is the date seen, not the post date'.",
+      "suggestion": "Mention snippet-only pages in competitorGap or in another signal's note, never as a signal entry with an invented date."
+    },
+    {
+      "severity": "minor",
+      "itemIds": [
+        "barista-express-impress-or-more-automatic-machine-for-milk-drinks",
+        "oracle-dual-boiler-new-noise-which-sound-which-part"
+      ],
+      "problem": "Counting signals are stretched past the card's question or product. On the Impress card, _briinicole is weighing a Breville Touch against a KitchenAid KF4, not the Impress against Ninja or Meraki, and the note admits it ('with the Touch instead of the Express'). On the Oracle card, a firmware-update brewing noise on an 'Oracle Dual Boiler', a steam-solenoid buzz on an Oracle and a first-cup noise on an Oracle Touch are grouped together. The decision-grouping explanation is there, but the reader keeps getting wider.",
+      "evidence": "Impress card: '1ygpntu … Counting signal: the same assisted-Breville vs more-automatic choice, with the Touch instead of the Express'. The Impress card still has three clean counting signals without it.",
+      "suggestion": "Count a post only when it names the card's product or decision. When a note has to explain a substitution, mark the post support only. The card usually has enough without it."
+    },
+    {
+      "severity": "minor",
+      "itemIds": [
+        "ageing-mara-x-slow-heat-up-which-part-first",
+        "hard-water-stop-bottled-countertop-ro-or-keep-bottles"
+      ],
+      "problem": "Market evidence and revisit evidence are weak. The Mara X card's only UK hint is 'BB supply', taken to mean a UK shop. The hard-water card revisits a rejected card but says 'The earlier card's signals aren't shown in the input', so whether its signals are new can't be checked. Its posts came out of the countertop RO and bottled-water searches the last critic flagged as repeats.",
+      "evidence": "Mara X 3667 note: \"The 'BB' mention points to a UK shop\". Hard-water competitorGap: 'Revisits the rejected uk-hard-water-espresso-machine-water-and-descale…'.",
+      "suggestion": "Write market evidence exactly as the page shows it and don't infer a shop's country from initials. When a revisit's earlier signals aren't visible, say the new-signal rule can't be verified, and rely on the newest posts (dated after the rejection)."
+    },
+    {
+      "severity": "minor",
+      "itemIds": [
+        "hard-water-stop-bottled-countertop-ro-or-keep-bottles",
+        "ageing-mara-x-slow-heat-up-which-part-first",
+        "single-dose-to-hopper-or-grind-by-weight-grinder",
+        "gaggia-classic-no-pressure-pump-solenoid-or-blockage",
+        "dedica-owner-move-up-at-800-or-keep",
+        "oracle-dual-boiler-new-noise-which-sound-which-part"
+      ],
+      "problem": "The open automated warnings in this batch are mostly harmless. Each 'older than 24 months' warning points to a signal correctly prefixed 'Older:' and marked support only. The 'all signals from one site (Coffee Time)' warning is harmless on the hard-water card, which has three posters, and on the Mara X card, which is marked unmeasured. On the single-dose card it isn't: once 4000 is removed, the card falls below the bar.",
+      "evidence": "Older: prefixes on 343, 837, 804 and iFixit 731721. Hard-water card counts JRW666, erkal and veganwithabeef.",
+      "suggestion": "Close the older-signal warnings for these items, and the one-site warnings for hard-water and Mara X. Keep the single-dose warning open until the reuse is fixed."
+    }
+  ],
+  "addressedBy": null,
+  "summary": "The ten cards are better than the last batch. Most have a specific reader, one decision and an honest keep-yours path. Several fixes from the last review took hold: the Coffee Time gate held, so the Mara X card was correctly marked unmeasured, cards are paired with Reddit and Singletrack, and diagnostic cards say why their grouped causes lead to the same decision. Two things still need fixing. First, the agent reuses already-counted signals and counts posts it couldn't read. Second, and most important, it keeps rerunning dead searches and dead archive URLs: four runs in a row since 2026-12-21T08 returned no cards, and every one of them repeated 'Barista Express Impress red light flashing' and the failing arctic-shift title searches.",
+  "keep": [
+    "The Coffee Time three-poster gate now holds: the Mara X card has two Coffee Time posters and is marked `unmeasured` instead of `qualitative`.",
+    "Diagnostic cards (Gaggia, Mara X, Oracle, Bambino sour) say in `decision` why different causes lead to the same diagnostic decision.",
+    "Market evidence is quoted as the page shows it: GBP or USD budgets in Reddit titles, the Sage naming, Pact and Square Mile beans, Mumsnet as a UK site, and the Singletrack off-topic board with the reason given.",
+    "'Already decided' and 'outcome report' are applied consistently (Mumsnet Abkbjbjb, WalkUpstairs7106, the Mara X follow-ups, the Dazzer12 reply).",
+    "competitorGap names a page the agent opened (Seattle Coffee Gear, Batch Coffee, Complete Home Barista, coffeeblog, Sage UK blog) and labels snippets.",
+    "Following the niche guidance, the Dedica seed was answered from the Reddit posts in demandSignals instead of rerunning the dead Mumsnet/MSE/iFixit searches.",
+    "Honest keep-yours paths with modest commercialPath (pre-weighed dose tubes, keep the pod machine until there's space, keep the Dedica and spend on the grinder)."
+  ],
+  "promptChanges": [
+    "Add to 'Before you return' item 3: 'For each counting URL, search `existing` for it. If it is already on an existing card, it is support only unless the note names that card and counts a different person's post. Then recount the card.'",
+    "Add to the evidence rules: 'A post whose question you couldn't read in full (truncated text, a failed fetch) is support only. Don't count it on the strength of its title.'",
+    "Add to the evidence rules: 'Never list a snippet-only or unreadable page as a signal. Mention it in competitorGap or in another signal's note. Never give a signal a date you didn't read, except one calculated from a relative age as described above.'",
+    "Strengthen the no-repeat rule: 'A URL that failed (HTTP 4xx or 5xx) in an earlier run shown in the input is unavailable for this run: don't fetch it again. After two runs in a row with no card for a product, don't search that product in the next run.'",
+    "[niche] Add to the empty-search list (exact strings and rewordings): 'Barista Express Impress red light flashing (won't brew / won't grind)', 'Barista Touch / Touch Impress grinder clicking or not grinding', 'Barista Touch milk not hot enough / lukewarm', 'Impress \"a bit more\" dose indicator', 'Gaggia Classic Pro steam wand weak, upgrade wand or new machine', and the same queries with ifixit, mumsnet, moneysavingexpert, coffeegeek or coffeeforums.com added.",
+    "[niche] Arctic Shift: 'The posts/search endpoint has returned 500/530 for subreddit=espresso&title=impress, title=touch and BrevilleCoffee since 2026-12-21. Try one search per run at most. If it fails, use demandSignals.reddit and move on. Don't retry the same URL in the run.'",
+    "[niche] Coffee Time: 'Dazzer12 and M5Sime threads already count on existing cards. Look for other posters first, and name the earlier card in the note if one of their posts is used.'"
+  ]
+}
