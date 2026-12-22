@@ -3,18 +3,19 @@
   "id": "ninja-luxe-cafe-grinder-not-grinding-right-fix-or-return",
   "type": "new-post",
   "niche": "coffee",
-  "status": "drafted",
+  "status": "briefed",
   "attempts": 0,
-  "revisions": 0,
+  "revisions": 1,
   "createdAt": "2026-12-22T10:07:48.187Z",
-  "updatedAt": "2026-12-22T16:07:14.989Z",
+  "updatedAt": "2026-12-22T17:07:08.813Z",
   "artifacts": {
     "idea": "data/ideas/ninja-luxe-cafe-grinder-not-grinding-right-fix-or-return.json",
     "idea-judge": "data/idea-scores/ninja-luxe-cafe-grinder-not-grinding-right-fix-or-return.json",
     "research": "data/research/ninja-luxe-cafe-grinder-not-grinding-right-fix-or-return.json",
     "angle": "data/briefs/ninja-luxe-cafe-grinder-not-grinding-right-fix-or-return.json",
     "toolsmith": "data/tools/ninja-luxe-cafe-grinder-not-grinding-right-fix-or-return.json",
-    "writer": "content/drafts/ninja-luxe-cafe-grinder-not-grinding-right-fix-or-return.json"
+    "writer": "content/drafts/ninja-luxe-cafe-grinder-not-grinding-right-fix-or-return.json",
+    "post-judge": "data/reviews/ninja-luxe-cafe-grinder-not-grinding-right-fix-or-return.json"
   },
   "history": [
     {
@@ -51,6 +52,13 @@
       "to": "drafted",
       "by": "writer",
       "reason": "Fix for the previous failure: the seoTitle is now \"{{product:ninja-luxe-cafe-premier}} grinder not right? Fix or return\". With the card name \"Ninja Luxe Café Premier\" (23 characters in both markets) filled in, it is 56 characters. The title is 65 characters filled in. The raw description string is 153 characters.\n\nCard I opened in full with Read this run: knowledge/machines/ninja-luxe-cafe-premier.md. I read every claim on it, including the unknown one, us-guide-grinder-sections. Because of that unknown, every manufacturer step in the body is scoped to \"the one edition of the manual I could read\" and never presented as what every edition says.\n\nAll gb-* claims are on the es601uk-gb variant. Every sentence that uses one is scoped to the edition I read, or to \"the quick guide\" from that same edition. The owner reports (es601-us) are described as single buyers in a refurbished-unit thread or on a retailer Q&A, and no market or retailer is named outside the sources section. The warranty claim covers both markets, so it appears inside a section scoped to the reader's own guarantee page (\"one edition lists… the other gives…\").\n\nofferIds is empty. The verdict is keep it once a check works, otherwise return or claim, so there's nothing to buy. The brief's only touchpoint is dont-buy for the reader's own machine, which must never be offered. No Ninja cleaning consumable has a card.\n\nGaps for research:\n(1) The gb-burr-clean-out claim covers removing and brushing the burrs but not refitting the burr and hopper. The body sends readers to the manual for that step. Please add the refit steps to the claim.\n(2) The manual's silence on whether the dial clicks comes from a card note, not a claim. The body states it as the limit of my reading.\n(3) The US owner's guide is still unread. Once it's read and matches, the scoping can be lifted.\n(4) Return windows and refurbished-unit warranty terms are still unverified. A shared Ninja warranty/returns card would let the post give them.\n\nThe chopped-grind advice (check the burr sits fully home) and the advice to contact brand support if the seller goes quiet are labelled as my own judgement in the body. No SKU or {{model:}} token is used, because the SKUs are still unconfirmed."
+    },
+    {
+      "at": "2026-12-22T17:07:08.813Z",
+      "from": "drafted",
+      "to": "briefed",
+      "by": "post-judge",
+      "reason": "Query: ninja luxe cafe grinder not grinding; pages opened: 5 (https://www.bestbuy.com/site/questions/ninja-luxe-caf-premier-series-3-in-1-espresso-coffee-and-cold-brew-machine-with-grinder-and-scale-and-hands-free-frother-stainless-steel/6582908/question/60093589-24bd-30d8-bd76-d05f351d16b4, https://www.dailymotion.com/video/x9kndsm, https://www.seattlecoffeegear.com/blogs/learning-center/why-is-my-grinder-not-grinding, https://coffeeblog.co.uk/ninja-luxe-cafe-espresso-problems-solutions/, https://www.tastingtable.com/2329249/common-customer-complaints-ninja-coffee-makers/); links: 0 inline, 0 guide (budget 2 inline, 3 guide).\nSearch notes: the top two Best Buy results are copies of the same Q&A (two colour variants), so they count as one competitor. The Dailymotion page loaded with only a header and no video content, so I dropped it. Seattle Coffee Gear covers standalone grinders in general, with nothing on Ninja or built-in grinders. I kept it as the top on-topic-ish result. I also searched \"ninja luxe cafe grinder not grinding reddit\". It returned no Reddit threads, only the same Best Buy page plus Tasting Table. Tasting Table loaded but has a single line on the Luxe grinder and no guidance, so it's off-topic. I opened Coffee Kev directly because it is the only page that actually tries to answer this question. Pages that answer the reader's question: Best Buy (barely, it only says \"call us\") and Coffee Kev.\n\nThe draft is strong. It opens with a clear stop rule (\"do the manual's checks for that symptom and stop there\"). Each symptom gets its own branch and ends in keep or return/claim. It separates normal behaviour (the grinder switching itself on when the dial moves, the 2–3 calibration brews) from faults. The warranty is handled in a market-neutral way through \"check the guarantee page of your manual\". No competitor gives a stop point or tells the reader what to record before contacting anyone.\n\nOne blocking issue: the title. With the market name filled in it reads \"Ninja Luxe Café Premier grinder not right? Fix it or send it back\". \"Not right\" is vague. It names none of the symptoms a reader would search for (chopped beans, won't grind fine, ADD BEANS), so the title does not make one clear promise. Rewrite it. The seoTitle has the same \"not right\" wording.\n\nNothing else is blocking. Units: the only measurement is \"within 20 days\", so no unit pair is needed. No market-specific retailer appears in the reader layer. Retailer names appear only in the sources section. offerIds is empty, which is correct for a return-or-keep verdict. {{brand:}} is a supported token (site/lib/templates.mjs). The ending stands alone: return or claim, and if the warranty has also run out, get a written repair quote. The Coffeeworks attribution is supported by the knowledge card."
     }
   ]
 }

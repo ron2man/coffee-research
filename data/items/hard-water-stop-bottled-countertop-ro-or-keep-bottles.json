@@ -3,11 +3,11 @@
   "id": "hard-water-stop-bottled-countertop-ro-or-keep-bottles",
   "type": "new-post",
   "niche": "coffee",
-  "status": "passed",
+  "status": "published",
   "attempts": 0,
   "revisions": 1,
   "createdAt": "2026-12-18T06:09:42.439Z",
-  "updatedAt": "2026-12-21T16:05:44.526Z",
+  "updatedAt": "2026-12-22T17:05:27.079Z",
   "artifacts": {
     "idea": "data/ideas/hard-water-stop-bottled-countertop-ro-or-keep-bottles.json",
     "idea-judge": "data/idea-scores/hard-water-stop-bottled-countertop-ro-or-keep-bottles.json",
@@ -109,6 +109,13 @@
       "to": "passed",
       "by": "post-judge",
       "reason": "Query: hard water espresso machine countertop RO or bottled water; pages opened: 3 (https://www.seattlecoffeegear.com/blogs/learning-center/hard-water-espresso-machine, https://wholelattelove.com/blog/water-and-your-machine, https://www.espressoparts.com/blogs/news/how-water-chemistry-affects-espresso-machines-hardness-chloride-scale-and-ro-water); links: 0 inline, 0 guide (budget 2 inline, 3 guide).\nPages I skipped: all home-barista.com results (niche rule, 403); the breville.com support article ka0QU000002VvldYAC and clivecoffee.com (both failed in earlier runs on this item, so I opened the next on-topic results instead). Espresso Parts mostly covers cafe installations. Seattle Coffee Gear and Whole Latte Love do try to answer the home reader's question, which makes two on-topic competitors.\n\nI reviewed this draft from scratch. The only change since the last review is the one the human asked for. The RO branch in \"When I'd choose differently\" now reads \"about 35 × 23 cm (13.75 × 9 in) of counter and 46 cm (18 in) of height\", so the dual-unit rule is met. I checked every step the reader acts on. Volumes come in litres with gallons (\"about 95–150 litres (25–40 gallons)\"). The bottle and RO volumes give oz with L. The only °C-only figure is \"dry residue (total dissolved minerals at 180°C)\". That explains a label line and isn't something the reader does, so it doesn't fall under the units rule.\n\nThe draft is better than all three opened pages. None of them shows how to get hardness from a label's calcium and magnesium. None gives a cost method or the 12-month filter cap, and none covers countertop RO waste water or lift-out height. Seattle Coffee Gear says to \"read the label\" but doesn't say which fields. Whole Latte Love gives no advice on bottled water at all.\n\nNothing on an opened page contradicts the draft. Whole Latte Love's AQUAlizer magnesium pitcher, which \"suits super-automatics or machines with small reservoirs\", is already described in the draft's jug section and attributed to that page.\n\nTitle: \"Stop buying bottled water for your machine? Read the label first\" makes one problem-first promise. It has no product token, so it reads the same in every market. The ending stands on its own and points one way: keep the bottles if the label and the sum allow it; otherwise check the tap water first, then find a mineral concentrate, then contact the machine maker's support. It depends on no unpublished guide or tool. Prose never names Breville or Sage as a bare brand. The retailer names only attribute sources and don't change what the reader does.\n\nOffers: offerIds is empty, which fits the keep-your-bottles verdict. A human reviewing the publish request should know that the ending recommends buying hardness test strips and a mineral concentrate, and neither has a card or offer. That needs a research follow-up, not a hold. The Whole Latte Love magnesium-jug sentence also still has no claim ID."
+    },
+    {
+      "at": "2026-12-22T17:05:27.079Z",
+      "from": "passed",
+      "to": "published",
+      "by": "scheduler",
+      "reason": "content/published/hard-water-stop-bottled-countertop-ro-or-keep-bottles.md is on main"
     }
   ]
 }
