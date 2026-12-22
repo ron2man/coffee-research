@@ -5,6 +5,13 @@
   "by": "root",
   "at": "2026-12-22T05:42:04.356Z",
   "status": "open",
-  "considered": 0,
-  "itemIds": []
+  "considered": 1,
+  "itemIds": [],
+  "attempts": [
+    {
+      "at": "2026-12-22T06:09:01.199Z",
+      "cards": [],
+      "why": "No card this run: only one counting thread for this cause. I opened the Woot ES601 thread, page 3 (https://forums.woot.com/t/ninja-es601-ninja-luxe-caf-espresso-machine-silver/2636930.md?page=3). It is one US signal, but it has problems as evidence. The units Woot sold were billed as refurbished, and posters there dispute that, so the readers are refurb buyers, not new owners. Wooter69716517 (2026-11-07, 'more of a chopped bean') had already messaged Woot, and Wooter726901105 (2026-11-08, 'won't grind beans if set below 23') says they want a replacement. Both have effectively already chosen return or replacement. fearvier (2026-11-07) is an outcome report: the replacement works. mo0ey (2026-11-06) asks whether the unit came used, not about grinding. No post on that page mentions watery shots. One Woot thread counts as one signal however many posters it has. I opened a Best Buy Q&A on the Luxe Café Premier from NinjaUser1, about 10 months old, so roughly 2026-02. Its cause is different: the grinder won't run and shows 'Add Beans' even after cleaning. Ninja's reply only gives the support phone number, so it doesn't count toward the chop/coarse/watery cause. I searched Mumsnet, MoneySavingExpert, Singletrack, CoffeeGeek, coffeeforums.com, iFixit and Coffee Time for a GB or second US owner. That found only Mumsnet buying-advice threads about Ninja machines and one coffeeforums.com buying thread, none with this grinder problem. The CoffeeGeek full review loaded but cut off before its comments. A CoffeeGeek search snippet mentions Reddit users reporting grinder drift toward setting 1; that is snippet only and I didn't count it. The Reddit archive (arctic-shift) returned HTTP 500 for r/espresso and r/NinjaLuxeCafe searches, and demandSignals.reddit was empty (HTTP 500), so I couldn't check Reddit. A later run should retry the archive for 'ninja' or 'luxe' in r/espresso and r/Coffee. If two owners there describe a new unit chopping or running watery at the finest setting and haven't yet returned it, the seed becomes a troubleshooter card (beans and Barista Assist override first, then return within the window), with the Woot thread as a supporting US signal."
+    }
+  ]
 }
