@@ -4,14 +4,23 @@
   "note": "Leads opened by the operator 2026-12-22. Woot's forum thread on the Ninja ES601 Luxe Café (Woot sells and ships to US addresses only, so a US signal), page 3, https://forums.woot.com/t/ninja-es601-ninja-luxe-caf-espresso-machine-silver/2636930.md?page=3 : Wooter69716517, 2026-11-07, just received it, 'it is not grinding, it's more of a chopped bean'; Wooter726901105, 2026-11-08, 'My grinder is not working properly, won't grind beans if set below 23', then no reply from Ninja support after 72 hours and wants a replacement; fearvier, 2026-11-07, the grind dial on the first unit 'just moved indefinitely', the replacement works; mo0ey, 2026-11-06, ground beans already in the burrs, asks 'Is this supposed to come as used?'. Background, not a lead: Coffee Kev's '3 Common Ninja Luxe Cafe Espresso Problems & Solutions' (coffeeblog.co.uk, updated 2026-06-05) says Barista Assist's grind is 'just a rough guide', to adjust one or two settings from it by roast, and that light roasts can make the grinder struggle; its owner comments are undated, so don't count them as leads. The card ninja-luxe-cafe-premier already has the UK guide's calibration rule (2-3 brews on new beans) and the warranty by market. Find a GB owner too (Mumsnet, MSE, Singletrack, the Reddit archive). The decision is: settings and beans first, then return or warranty claim, with keep-it as the default once a check passes. A new brand and price level, not the Breville focus.",
   "by": "root",
   "at": "2026-12-22T05:42:04.356Z",
-  "status": "open",
-  "considered": 1,
-  "itemIds": [],
+  "status": "used",
+  "considered": 2,
+  "itemIds": [
+    "ninja-luxe-cafe-grinder-not-grinding-right-fix-or-return"
+  ],
   "attempts": [
     {
       "at": "2026-12-22T06:09:01.199Z",
       "cards": [],
       "why": "No card this run: only one counting thread for this cause. I opened the Woot ES601 thread, page 3 (https://forums.woot.com/t/ninja-es601-ninja-luxe-caf-espresso-machine-silver/2636930.md?page=3). It is one US signal, but it has problems as evidence. The units Woot sold were billed as refurbished, and posters there dispute that, so the readers are refurb buyers, not new owners. Wooter69716517 (2026-11-07, 'more of a chopped bean') had already messaged Woot, and Wooter726901105 (2026-11-08, 'won't grind beans if set below 23') says they want a replacement. Both have effectively already chosen return or replacement. fearvier (2026-11-07) is an outcome report: the replacement works. mo0ey (2026-11-06) asks whether the unit came used, not about grinding. No post on that page mentions watery shots. One Woot thread counts as one signal however many posters it has. I opened a Best Buy Q&A on the Luxe Café Premier from NinjaUser1, about 10 months old, so roughly 2026-02. Its cause is different: the grinder won't run and shows 'Add Beans' even after cleaning. Ninja's reply only gives the support phone number, so it doesn't count toward the chop/coarse/watery cause. I searched Mumsnet, MoneySavingExpert, Singletrack, CoffeeGeek, coffeeforums.com, iFixit and Coffee Time for a GB or second US owner. That found only Mumsnet buying-advice threads about Ninja machines and one coffeeforums.com buying thread, none with this grinder problem. The CoffeeGeek full review loaded but cut off before its comments. A CoffeeGeek search snippet mentions Reddit users reporting grinder drift toward setting 1; that is snippet only and I didn't count it. The Reddit archive (arctic-shift) returned HTTP 500 for r/espresso and r/NinjaLuxeCafe searches, and demandSignals.reddit was empty (HTTP 500), so I couldn't check Reddit. A later run should retry the archive for 'ninja' or 'luxe' in r/espresso and r/Coffee. If two owners there describe a new unit chopping or running watery at the finest setting and haven't yet returned it, the seed becomes a troubleshooter card (beans and Barista Assist override first, then return within the window), with the Woot thread as a supporting US signal."
+    },
+    {
+      "at": "2026-12-22T10:07:48.186Z",
+      "cards": [
+        "ninja-luxe-cafe-grinder-not-grinding-right-fix-or-return"
+      ],
+      "why": "Became ninja-luxe-cafe-grinder-not-grinding-right-fix-or-return. I opened the Woot page-3 thread (two US owners who still have grinder problems: one gets chopped beans, one can't grind below setting 23; fearvier's dial fault is an outcome report) and a Best Buy US Q&A ('Add Beans', not grinding after a clean-out, about 10 months ago). I also opened Coffee Kev's coffeeblog.co.uk guide for the competitor gap. Its owner comments are undated, so I didn't count them. No UK owner found: web searches for a Luxe Café grinder problem turned up no Mumsnet or MSE threads, and the Reddit archive (arctic-shift) returned HTTP 500 for both r/espresso and r/NinjaKitchen. demandSignals.reddit was empty because of an HTTP 500 too. The 'watery shots whatever I set' part of the seed had no owner signal, so the card covers grinder faults only. Next run could look for a GB owner on Mumsnet or Singletrack, and in the Reddit archive once it works."
     }
   ]
 }

@@ -1,0 +1,38 @@
+{
+  "id": "ninja-luxe-cafe-grinder-not-grinding-right-fix-or-return",
+  "seedId": "2026-12-22-my-new-ninja-luxe-cafe-s-grinder-doesn-t-seem-right-it-chops",
+  "question": "My new Ninja Luxe Café's grinder isn't grinding properly (the beans come out chopped, it won't grind below a certain setting, or it says 'Add Beans' and won't grind even after I cleaned it out), so is there something I should check first, or should I return it or claim under warranty?",
+  "audience": "US owners of a recently bought or refurbished Ninja Luxe Café (ES601 / Premier Series), in the first weeks of ownership. The same machine is sold in the UK, but no UK owner post was found this run.",
+  "market": "US",
+  "language": "en",
+  "pain": "The built-in grinder on a new machine is chopping beans, won't grind on fine settings, or won't grind at all after cleaning, and support or the seller has been slow to answer.",
+  "decision": "Run quick checks first (hopper gate, burrs and chute cleared, grind dial seated, Barista Assist reset for new beans), then decide between keeping it once a check passes and returning or claiming it while the return window or warranty is still open. The signals have different likely causes (dial or burr fault, clogged chute or sensor), but the decision doesn't depend on which one it is: if the checks don't fix it, a new machine goes back either way.",
+  "contentType": "troubleshooter-tool",
+  "demand": {
+    "kind": "qualitative",
+    "signals": [
+      {
+        "url": "https://forums.woot.com/t/ninja-es601-ninja-luxe-caf-espresso-machine-silver/2636930.md?page=3",
+        "date": "2026-11-08",
+        "note": "Woot deal thread for the refurbished Ninja ES601 Luxe Café. Woot ships to US addresses only, so this is a US signal. Wooter726901105 (2026-11-08) says their grinder won't grind beans if set below 23, then says Woot hasn't answered their replacement request after 72 hours. Wooter69716517 (2026-11-07) has just received it and says it's 'not grinding, it's more of a chopped bean' and is waiting for Woot to reply. Support only: fearvier (2026-11-07) says the grind dial on their first unit didn't click and the replacement works, which is an outcome report. mo0ey (2026-11-06) found ground beans already in the burrs and asks whether the unit came used, a different question. One thread, counted as one signal."
+      },
+      {
+        "url": "https://www.bestbuy.com/site/questions/ninja-luxe-caf-premier-series-3-in-1-espresso-coffee-and-cold-brew-machine-with-grinder-and-scale-and-hands-free-frother-stainless-steel/6582908/question/60093589-24bd-30d8-bd76-d05f351d16b4",
+        "date": "2026-02-22",
+        "note": "Approximate date from age '10 months ago'. Best Buy (US retailer) Q&A: NinjaUser1 gets an 'Add Beans' error on their Luxe Café Premier, says it isn't grinding, and says they already took it apart to clean out coffee residue. The only answer, from a SharkNinja Product Expert, gives no fix and asks them to call a product specialist. The owner still has the problem, so this counts. US market (Best Buy US)."
+      },
+      {
+        "url": "https://www.bestbuy.com/site/questions/ninja-luxe-caf-premier-series-3-in-1-espresso-coffee-and-cold-brew-machine-with-grinder-and-scale-and-hands-free-frother-cyberspace/6644057?page=2",
+        "date": "2024-12-22",
+        "note": "Older: approximate date from age '2 years ago'. Best Buy US Q&A listing page: Vikranth gets almost no crema even at the finest grind setting (1) with beans about 8 weeks old, and asks how to check pressure. A SharkNinja expert says to follow the grind setting guidance closely and to call support. Support only: too old, and a crema question rather than a grinder fault."
+      }
+    ]
+  },
+  "competitorGap": "I opened Coffee Kev's '3 Common Ninja Luxe Cafe Espresso Problems & Solutions' (coffeeblog.co.uk). It covers a ratio fault, treating Barista Assist's grind as a rough guide, and the wrong beans. It also mentions clogged burrs behind the 'Add Beans' error and says a grinder that can't grind fine enough can come from the wrong beans. It gives no order of checks for a new unit, no point at which to stop and return it, and no warranty or return-window guidance. Its owner comments about grinder jams and shifted grind ranges are undated, and Kev's answer to them is 'contact Ninja'. On the Best Buy Q&A I opened, SharkNinja's answers just send owners to phone support. Video walkthroughs of the 'Add Beans' error (hopper gate, dial stuck between settings, chute debris) were seen as search snippets only.",
+  "valueAdd": "A short troubleshooter for the first weeks of ownership. It runs the checks an owner can do in ten minutes (hopper gate, burr and chute clean-out, dial seated at the ends of its range, Barista Assist reset, fresh medium-dark beans), names the symptoms that mean the unit itself is faulty (dial with no detents, no grinding below a setting with fresh beans, 'Add Beans' after a clean-out), and gives a clear return-or-claim step with what to record, including the shorter windows on refurbished units. Keeping the machine is the default once a check passes; nothing needs buying.",
+  "commercialPath": [],
+  "overlapsWith": [
+    "barista-express-impress-or-more-automatic-machine-for-milk-drinks",
+    "builtin-grinder-stopped-clear-it-or-call-support"
+  ]
+}
