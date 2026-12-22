@@ -1,0 +1,194 @@
+{
+  "id": "luxe-cafe-grinder-fix-or-return",
+  "title": "Luxe Café grinder: fix it at home or send it back?",
+  "questions": [
+    {
+      "key": "symptom",
+      "text": "What is your grinder doing?",
+      "options": [
+        [
+          "addbeans",
+          "ADD BEANS or no grounds, with beans in the hopper"
+        ],
+        [
+          "fine",
+          "It won't grind fine, or won't grind below a certain setting"
+        ],
+        [
+          "chopped",
+          "The grounds look chopped and uneven"
+        ],
+        [
+          "dial",
+          "The grind dial turns freely with no clicks"
+        ],
+        [
+          "water",
+          "Water got into the grinder"
+        ]
+      ]
+    },
+    {
+      "key": "tried",
+      "text": "What have you tried so far?",
+      "options": [
+        [
+          "notyet",
+          "Nothing from the owner's guide yet"
+        ],
+        [
+          "quick",
+          "Pushed beans down, reseated the hopper, brushed the cradle: still failing",
+          {
+            "symptom": "addbeans"
+          }
+        ],
+        [
+          "cleaned",
+          "Did the guide's full burr clean-out, and it still happens",
+          {
+            "symptom": [
+              "addbeans",
+              "chopped"
+            ]
+          }
+        ],
+        [
+          "beans",
+          "Fresh beans, _h04 reset and 2-3 calibration brews: still stuck",
+          {
+            "symptom": "fine"
+          }
+        ],
+        [
+          "done",
+          "I've tried what I could, and it still happens",
+          {
+            "symptom": [
+              "dial",
+              "water"
+            ]
+          }
+        ],
+        [
+          "fixed",
+          "A check fixed it and it grinds properly now",
+          {
+            "symptom": [
+              "addbeans",
+              "fine",
+              "chopped"
+            ]
+          }
+        ]
+      ]
+    },
+    {
+      "key": "window",
+      "text": "Is the seller's return window still open?",
+      "options": [
+        [
+          "open",
+          "Yes, it's still open"
+        ],
+        [
+          "closed",
+          "No, it has closed"
+        ],
+        [
+          "unsure",
+          "I'm not sure"
+        ]
+      ]
+    }
+  ],
+  "results": {
+    "keep": {
+      "title": "Keep it: the check fixed your grinder",
+      "text": "Your grinder works now, so keep the machine; nothing needs buying. New beans take 2-3 brews to calibrate, so expect the recommended setting to move a little. If the fault comes back after another clean-out, run this check again."
+    },
+    "water-support": {
+      "title": "Water in the grinder: contact Ninja support now",
+      "text": "The owner's guide says to call Ninja if water gets into the grinder, so don't try to dry it or take it apart yourself. Contact the seller too if their return window is open. Record a short video, when it happened and what you've done so far."
+    },
+    "quick-steps": {
+      "title": "Run the guide's ADD BEANS steps first",
+      "text": "Unplug, gently push the beans down toward the burrs and reseat the hopper firmly. Then remove and reinsert the portafilter with the funnel and brush out the grinding cradle. Whole beans only, never cold or frozen. If it grinds, keep it; if not, run this check again."
+    },
+    "clean-out": {
+      "title": "Do the guide's burr clean-out",
+      "text": "Unplug, empty and lift off the hopper, turn the upper burr anticlockwise to the ALIGN arrow, lift it out and brush both burrs and the cradle. No water, no shims, no forcing. Refit the burr at ALIGN. Grounds already in the burrs of a refurbished unit aren't a fault on their own. If it grinds properly, keep it; if not, run this check again."
+    },
+    "fresh-beans-test": {
+      "title": "Rule out the normal causes before calling it a fault",
+      "text": "Settings run from 25 (coarsest) to 1 (finest), and the grinder may start by itself when you turn from very coarse to very fine with the portafilter in: that's normal. Load whole beans within 20 days of roasting, hold START GRIND to clear the old ones, reset Barista Assist with _h04 and allow 2-3 calibration brews. Then run this check again."
+    },
+    "return-seller": {
+      "title": "Stop troubleshooting: send it back to the seller",
+      "text": "A grinder still misbehaving after the guide's checks, or a dial that spins without clicks, points to the unit. Contact the seller first; refurbished units can have their own terms. Send a video, the grind setting, the beans' roast date and the checks done. If they're silent for days, contact Ninja support too."
+    },
+    "warranty-claim": {
+      "title": "Claim under the manufacturer's warranty",
+      "text": "Contact Ninja support for your market. Some versions carry a 1-year limited warranty; others give 1 year, or 2 if registered within 28 days of purchase, so register now if yours does. Send a video, the grind setting, the beans' roast date and the checks done. Don't shim, force or wet the grinder first."
+    },
+    "check-window": {
+      "title": "Find your return window, then return or claim",
+      "text": "Check the seller's return window in your order details; it varies by seller and can differ for refurbished units. If it's open, return it to the seller; if not, claim under the manufacturer's warranty. Either way, record a video, the grind setting, the beans' roast date and the checks done."
+    }
+  },
+  "rules": [
+    {
+      "when": {
+        "symptom": "water"
+      },
+      "result": "water-support"
+    },
+    {
+      "when": {
+        "tried": "fixed"
+      },
+      "result": "keep"
+    },
+    {
+      "when": {
+        "symptom": "addbeans",
+        "tried": "notyet"
+      },
+      "result": "quick-steps"
+    },
+    {
+      "when": {
+        "symptom": "addbeans",
+        "tried": "quick"
+      },
+      "result": "clean-out"
+    },
+    {
+      "when": {
+        "symptom": "chopped",
+        "tried": "notyet"
+      },
+      "result": "clean-out"
+    },
+    {
+      "when": {
+        "symptom": "fine",
+        "tried": "notyet"
+      },
+      "result": "fresh-beans-test"
+    },
+    {
+      "when": {
+        "window": "open"
+      },
+      "result": "return-seller"
+    },
+    {
+      "when": {
+        "window": "closed"
+      },
+      "result": "warranty-claim"
+    }
+  ],
+  "default": "check-window"
+}
