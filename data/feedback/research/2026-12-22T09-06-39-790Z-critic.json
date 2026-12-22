@@ -1,0 +1,116 @@
+{
+  "id": "2026-12-22T09-06-39-790Z-critic",
+  "agent": "research",
+  "source": "critic",
+  "at": "2026-12-22T09:06:39.790Z",
+  "itemIds": [
+    "ageing-mara-x-slow-heat-up-which-part-first",
+    "gaggia-classic-no-pressure-pump-solenoid-or-blockage",
+    "hopper-grinder-under-wall-cabinet-clearance",
+    "hard-water-stop-bottled-countertop-ro-or-keep-bottles",
+    "barista-express-impress-or-more-automatic-machine-for-milk-drinks",
+    "dedica-owner-move-up-at-800-or-keep"
+  ],
+  "findings": [
+    {
+      "severity": "major",
+      "itemIds": [
+        "hard-water-stop-bottled-countertop-ro-or-keep-bottles",
+        "dedica-owner-move-up-at-800-or-keep"
+      ],
+      "problem": "StructuredOutput keeps failing on oversized or badly escaped JSON. One cause is that the agent copies out every card it touches in full, even to add one or two claims. In the Dedica run it re-emitted the whole 17-claim gaggia-classic-e24 card and the Victoria card just to add two claims to each. Every retry risks the run producing nothing.",
+      "evidence": "recentRuns: the 2026-12-21 run failed StructuredOutput ('could not be parsed as JSON… 17293 bytes'). The 2026-12-20 water run failed twice (30347 and 27556 bytes) before succeeding.",
+      "suggestion": "Before writing, add up the size of the full card text being returned. If it is over about 40 KB, drop the cards that only gain a nice-to-have claim (a price, a minor spec). Write card JSON compactly: one claim object per line, no pretty-printed nesting."
+    },
+    {
+      "severity": "major",
+      "itemIds": [
+        "hard-water-stop-bottled-countertop-ro-or-keep-bottles"
+      ],
+      "problem": "The back-off and budget rules are still broken in the same way the open feedback described. waterdropfilter.co.uk was fetched twice in one run after a 429, and the run made 17 fetches against a budget of about 15. That open feedback item is not yet addressed.",
+      "evidence": "recentRuns 2026-12-20: two waterdropfilter.co.uk fetches (M6SL, then C1SL), both HTTP 429. Summary 'fetches: 17'.",
+      "suggestion": "Keep a running list of domains that returned 429 or 403 during the run and check it before every fetch. Stop at 15 fetches."
+    },
+    {
+      "severity": "minor",
+      "itemIds": [
+        "ageing-mara-x-slow-heat-up-which-part-first"
+      ],
+      "problem": "The claimIds contradict the agent's own advice. The reason and unknowns say the guide should stop at owner checks, before the Clive teardown, and that the element resistance doesn't apply to GB. Yet claimIds hand the writer retailer-element-test (US only, multimeter on the element) and both teardown claims.",
+      "evidence": "reason: 'The guide should stop at the owner checks.' unknowns: 'The guide should stop at the safe external checks before the Clive teardown steps.' claimIds include 'lelit-marax/retailer-element-test', 'retailer-sensor-cleaning' and 'retailer-fill-probe'.",
+      "suggestion": "Keep claimIds consistent with the advice in reason. If a claim should only be used to say 'this is where you stop and call a technician', say so in reason, or leave it out of claimIds."
+    },
+    {
+      "severity": "minor",
+      "itemIds": [
+        "hopper-grinder-under-wall-cabinet-clearance"
+      ],
+      "problem": "There is no way to hand a disputed claim to the writer. The Libra 65 AP height dispute (390 vs 406 mm) is central to the fit answer. The learned entry tells the writer to 'present it as a dispute and plan with the taller figure', but claimIds can only hold supported claims, so the writer has nothing to cite for it.",
+      "evidence": "learned[2] cites eureka-mignon-libra-65-all-purpose/height (status disputed). That claim is missing from claimIds.",
+      "suggestion": "When a disputed figure decides the answer, also add two supported claims, one per source (e.g. 'Eureka's manual gives 406 mm'), and put those in claimIds. Keep the disputed claim to record the conflict."
+    },
+    {
+      "severity": "minor",
+      "itemIds": [
+        "barista-express-impress-or-more-automatic-machine-for-milk-drinks",
+        "dedica-owner-move-up-at-800-or-keep",
+        "hopper-grinder-under-wall-cabinet-clearance"
+      ],
+      "problem": "Competitor coverage is thin, and the runs that came up short searched very little. The Dedica run did 4 searches and found 1 competitor. The Impress run did 3 searches and found 2. The water run did 3 searches and found 2. 'Fewer than three' is allowed, but it is being reached after one reader-phrased query.",
+      "evidence": "recentRuns searches: 2026-12-21 (4, one reader-phrased), 2026-12-20 Impress (3), 2026-12-20 water (3). Competitors listed: 1, 2 and 2.",
+      "suggestion": "Before listing fewer than three competitors, run at least two more searches phrased the way a reader would ask, e.g. 'is X worth upgrading from Y' or 'X or Y for lattes'. Spend those searches instead of a second fetch on a secondary spec."
+    },
+    {
+      "severity": "minor",
+      "itemIds": [
+        "barista-express-impress-or-more-automatic-machine-for-milk-drinks"
+      ],
+      "problem": "The keep-what-you-have path got no new research. The agent spotted the gap itself, but still returned done. A keep-yours path that rests on a Bambino Plus comparator claim parked on another product's card is weak.",
+      "evidence": "unknowns: 'Keep-what-you-have path (Casabrews with an Encore, or a Bambino with a grinder…): no claims were added for this run.'",
+      "suggestion": "For upgrade questions, add at least one supported claim for the keep-yours path before returning done: a fix, a setting, or a cheap add-on for the current setup. The Dedica run did this well with De'Longhi's after-steam cool-down FAQ."
+    },
+    {
+      "severity": "minor",
+      "itemIds": [
+        "barista-express-impress-or-more-automatic-machine-for-milk-drinks"
+      ],
+      "problem": "The Ninja card's dates are inconsistent. The reason says the catalog recorded HTTP 403 for the US page on 2026-12-19, yet the source accessedAt and the claim verifiedAt are both 2026-12-19, and the locator says 'retrieved 2026-12-18/19'.",
+      "evidence": "ninja-us-es601 accessedAt '2026-12-19'. weight-dosing-auto-froth verifiedAt '2026-12-19'. reason: 'the catalog recorded HTTP 403 for them on 2026-12-19'.",
+      "suggestion": "Use the date of the catalog's last successful retrieval, not the date it last tried and got a 403."
+    },
+    {
+      "severity": "minor",
+      "itemIds": [
+        "ageing-mara-x-slow-heat-up-which-part-first",
+        "hard-water-stop-bottled-countertop-ro-or-keep-bottles",
+        "gaggia-classic-no-pressure-pump-solenoid-or-blockage"
+      ],
+      "problem": "Several open feedback items look addressed and can be closed. New Coffee Time sources use the public /d/ URL with the API URL in the locator. Catalog claims carry the catalog's retrieval date (niche-zero/height 2026-11-28, gaggia portafilter 2026-12-18). Kev's Cworks tie is recorded on every new claim that cites him. No run parked claims on another product's card. One leftover: rewritten cards still carry older /api/ Coffee Time URLs (eureka-mignon-specialita coffeetime-3710, niche-zero coffeetime-3204), because sources are copied verbatim.",
+      "evidence": "lelit-marax sources: 'coffeetime.freeflarum.com/d/3734-…' with the API URL in the locator. The Specialità card rewrite kept 'https://coffeetime.freeflarum.com/api/discussions/3710'.",
+      "suggestion": "Close the API-URL, catalog-date and Cworks findings. Allow one more edit to unchanged sources on rewrite: convert '/api/discussions/<id>' to '/d/<id>'."
+    }
+  ],
+  "addressedBy": null,
+  "summary": "A strong, honest batch. All three spot-checks matched the agent's descriptions: Gaggia Direct says '11-15 Bar OPV' with a 120cc boiler, no PID and no price; Seattle Coffee Gear calls bottled water 'a legitimate option for low-volume use' and never mentions countertop RO; the Dedica-upgrade competitor never mentions overheating, heat exchangers or the Anna's group. Several earlier critic findings now look fixed. The biggest problem is mechanical. The agent rewrites whole cards it barely touches, so its output fails to parse (two of five runs needed retries at 17-30 KB). It also still refetches domains that returned 429 and goes over the fetch budget.",
+  "keep": [
+    "'Not read: HTTP <code>' locators, with the exact URLs to re-fetch listed in unknowns.",
+    "Dropping SKUs seen only in image file names (MaraX PESMX02, Anna PESAN06) and saying so in reason.",
+    "Scoping US-retailer figures to the US variant and adding an unknown claim for the GB equivalent (MaraX element resistance).",
+    "Correcting the idea's premise from a manufacturer page (Gaggia OPV is 11-15 bar, not 9). Verified against Gaggia Direct.",
+    "Recording a manufacturer contradicting itself as disputed, and saying which documents were read (Libra 65 AP 390 vs 406 mm).",
+    "Competitor critiques that name the reader-specific gap. Verified on completehomebarista's Dedica page and Seattle Coffee Gear's water page.",
+    "Saying plainly in reason which products can't be named yet and why (Meraki, Libra, Life WAM).",
+    "Keep-yours evidence from the manufacturer's own troubleshooting (Dedica cool-down FAQ, Gaggia priming and screen checks)."
+  ],
+  "promptChanges": [
+    "Before calling StructuredOutput, estimate the output size. If the full card texts add up to more than about 40 KB, drop the card changes that only add a non-essential claim (price, minor spec) and list them in unknowns as 'not carded to keep output small'.",
+    "Write card JSON compactly: one claim object per line, no extra indentation inside the fenced block.",
+    "Keep a list of domains that returned 429 or 403 during this run and check it before every fetch. Never fetch a listed domain again in the same run, even a different page on it.",
+    "Make claimIds match the advice in reason: if reason says the guide should stop before a step, don't hand the writer the claims that describe doing that step.",
+    "When a disputed figure decides the answer, also add one supported claim per source stating what that source says, and put those in claimIds, so the writer can present the dispute.",
+    "For an upgrade or replace decision, add at least one supported claim for the keep-what-you-have path before returning done.",
+    "Before listing fewer than three competitors, run at least two more searches phrased as a reader would ask the question.",
+    "When rewriting a card, you may convert an unchanged source URL of the form '/api/discussions/<id>' to the public '/d/<id>' form without re-fetching.",
+    "For a claim taken from the catalog, use the date of the catalog's last successful retrieval, not the date of a failed retrieval."
+  ]
+}
