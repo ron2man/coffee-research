@@ -47,6 +47,44 @@
     }
   },
   "searchConsole": {
+    "pages": [
+      {
+        "page": "https://yourcoffeesetup.com/en-us/guides/barista-express-pro-clean-descale-routine/",
+        "clicks": 1,
+        "impressions": 20,
+        "position": 17.6
+      },
+      {
+        "page": "https://yourcoffeesetup.com/en-us/guides/barista-pro-stops-after-seconds-three-beeps/",
+        "clicks": 1,
+        "impressions": 27,
+        "position": 7.9
+      },
+      {
+        "page": "https://yourcoffeesetup.com/en-us/guides/barista-express-pro-grinder-too-fast-at-setting-1/",
+        "clicks": 0,
+        "impressions": 3,
+        "position": 4.7
+      },
+      {
+        "page": "https://yourcoffeesetup.com/en-us/guides/barista-express-pro-sour-bitter-what-to-change-first/",
+        "clicks": 0,
+        "impressions": 11,
+        "position": 5.5
+      },
+      {
+        "page": "https://yourcoffeesetup.com/en-us/guides/grinder-for-barista-express-and-pro/",
+        "clicks": 0,
+        "impressions": 3,
+        "position": 7.7
+      },
+      {
+        "page": "https://yourcoffeesetup.com/en-us/guides/upgrade-from-barista-express-worth-it/",
+        "clicks": 0,
+        "impressions": 6,
+        "position": 9
+      }
+    ],
     "rows": [
       {
         "page": "https://yourcoffeesetup.com/en-us/guides/barista-express-pro-clean-descale-routine/",

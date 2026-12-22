@@ -33,6 +33,80 @@
     }
   },
   "searchConsole": {
+    "pages": [
+      {
+        "page": "https://yourcoffeesetup.com/en-gb/guides/bambino-leave-pressurized-basket-for-your-grinder/",
+        "clicks": 0,
+        "impressions": 1,
+        "position": 10
+      },
+      {
+        "page": "https://yourcoffeesetup.com/en-gb/guides/bambino-shot-start-time-normal-grind-or-reprogram/",
+        "clicks": 0,
+        "impressions": 1,
+        "position": 1
+      },
+      {
+        "page": "https://yourcoffeesetup.com/en-gb/guides/grinder-for-barista-express-and-pro/",
+        "clicks": 0,
+        "impressions": 1,
+        "position": 14
+      },
+      {
+        "page": "https://yourcoffeesetup.com/en-us/guides/bambino-leave-pressurized-basket-for-your-grinder/",
+        "clicks": 0,
+        "impressions": 1,
+        "position": 15
+      },
+      {
+        "page": "https://yourcoffeesetup.com/en-us/guides/bambino-plus-auto-steam-failing-fix-or-replace/",
+        "clicks": 0,
+        "impressions": 1,
+        "position": 10
+      },
+      {
+        "page": "https://yourcoffeesetup.com/en-us/guides/bambino-shot-start-time-normal-grind-or-reprogram/",
+        "clicks": 0,
+        "impressions": 1,
+        "position": 7
+      },
+      {
+        "page": "https://yourcoffeesetup.com/en-us/guides/barista-express-pro-clean-descale-routine/",
+        "clicks": 0,
+        "impressions": 4,
+        "position": 6
+      },
+      {
+        "page": "https://yourcoffeesetup.com/en-us/guides/barista-express-pro-grinder-too-fast-at-setting-1/",
+        "clicks": 0,
+        "impressions": 1,
+        "position": 6
+      },
+      {
+        "page": "https://yourcoffeesetup.com/en-us/guides/barista-express-pro-sour-bitter-what-to-change-first/",
+        "clicks": 0,
+        "impressions": 8,
+        "position": 8.8
+      },
+      {
+        "page": "https://yourcoffeesetup.com/en-us/guides/barista-pro-stops-after-seconds-three-beeps/",
+        "clicks": 0,
+        "impressions": 11,
+        "position": 10.4
+      },
+      {
+        "page": "https://yourcoffeesetup.com/en-us/guides/grinder-for-barista-express-and-pro/",
+        "clicks": 0,
+        "impressions": 1,
+        "position": 22
+      },
+      {
+        "page": "https://yourcoffeesetup.com/en-us/guides/upgrade-from-barista-express-worth-it/",
+        "clicks": 0,
+        "impressions": 1,
+        "position": 7
+      }
+    ],
     "rows": [
       {
         "page": "https://yourcoffeesetup.com/en-us/guides/barista-express-pro-sour-bitter-what-to-change-first/",

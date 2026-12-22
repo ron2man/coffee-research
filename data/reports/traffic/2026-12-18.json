@@ -28,6 +28,188 @@
     }
   },
   "searchConsole": {
+    "pages": [
+      {
+        "page": "https://yourcoffeesetup.com/en-us/guides/bambino-plus-auto-steam-failing-fix-or-replace/",
+        "clicks": 1,
+        "impressions": 9,
+        "position": 6.4
+      },
+      {
+        "page": "https://yourcoffeesetup.com/en-gb/guides/bambino-leave-pressurized-basket-for-your-grinder/",
+        "clicks": 0,
+        "impressions": 2,
+        "position": 20
+      },
+      {
+        "page": "https://yourcoffeesetup.com/en-gb/guides/bambino-little-or-no-water-through-coffee/",
+        "clicks": 0,
+        "impressions": 3,
+        "position": 4
+      },
+      {
+        "page": "https://yourcoffeesetup.com/en-gb/guides/bambino-plus-auto-steam-failing-fix-or-replace/",
+        "clicks": 0,
+        "impressions": 3,
+        "position": 9.7
+      },
+      {
+        "page": "https://yourcoffeesetup.com/en-gb/guides/bambino-shot-start-time-normal-grind-or-reprogram/",
+        "clicks": 0,
+        "impressions": 5,
+        "position": 5.4
+      },
+      {
+        "page": "https://yourcoffeesetup.com/en-gb/guides/barista-express-pro-clean-descale-routine/",
+        "clicks": 0,
+        "impressions": 1,
+        "position": 1
+      },
+      {
+        "page": "https://yourcoffeesetup.com/en-gb/guides/barista-express-pro-grinder-too-fast-at-setting-1/",
+        "clicks": 0,
+        "impressions": 1,
+        "position": 10
+      },
+      {
+        "page": "https://yourcoffeesetup.com/en-gb/guides/barista-express-pro-sour-bitter-what-to-change-first/",
+        "clicks": 0,
+        "impressions": 3,
+        "position": 10
+      },
+      {
+        "page": "https://yourcoffeesetup.com/en-gb/guides/barista-pro-stops-after-seconds-three-beeps/",
+        "clicks": 0,
+        "impressions": 4,
+        "position": 5.3
+      },
+      {
+        "page": "https://yourcoffeesetup.com/en-gb/guides/breville-sage-warranty-repair-same-fault-refund-or-replace/",
+        "clicks": 0,
+        "impressions": 3,
+        "position": 7.3
+      },
+      {
+        "page": "https://yourcoffeesetup.com/en-gb/guides/builtin-grinder-stopped-clear-it-or-call-support/",
+        "clicks": 0,
+        "impressions": 6,
+        "position": 9.2
+      },
+      {
+        "page": "https://yourcoffeesetup.com/en-gb/guides/first-espresso-setup-bambino-plus-grinder-or-all-in-one/",
+        "clicks": 0,
+        "impressions": 3,
+        "position": 9
+      },
+      {
+        "page": "https://yourcoffeesetup.com/en-gb/guides/oracle-jet-single-basket-dial-in/",
+        "clicks": 0,
+        "impressions": 2,
+        "position": 4
+      },
+      {
+        "page": "https://yourcoffeesetup.com/en-gb/guides/smart-grinder-pro-dosing-funnel-fit/",
+        "clicks": 0,
+        "impressions": 3,
+        "position": 12
+      },
+      {
+        "page": "https://yourcoffeesetup.com/en-gb/guides/smart-grinder-pro-too-coarse-at-finest-setting/",
+        "clicks": 0,
+        "impressions": 4,
+        "position": 6.3
+      },
+      {
+        "page": "https://yourcoffeesetup.com/en-us/guides/ageing-oracle-touch-repair-or-replace/",
+        "clicks": 0,
+        "impressions": 2,
+        "position": 6
+      },
+      {
+        "page": "https://yourcoffeesetup.com/en-us/guides/bambino-leave-pressurized-basket-for-your-grinder/",
+        "clicks": 0,
+        "impressions": 1,
+        "position": 11
+      },
+      {
+        "page": "https://yourcoffeesetup.com/en-us/guides/bambino-little-or-no-water-through-coffee/",
+        "clicks": 0,
+        "impressions": 7,
+        "position": 3.3
+      },
+      {
+        "page": "https://yourcoffeesetup.com/en-us/guides/bambino-shot-start-time-normal-grind-or-reprogram/",
+        "clicks": 0,
+        "impressions": 4,
+        "position": 6
+      },
+      {
+        "page": "https://yourcoffeesetup.com/en-us/guides/barista-express-pro-clean-descale-routine/",
+        "clicks": 0,
+        "impressions": 6,
+        "position": 43.5
+      },
+      {
+        "page": "https://yourcoffeesetup.com/en-us/guides/barista-express-pro-grinder-too-fast-at-setting-1/",
+        "clicks": 0,
+        "impressions": 5,
+        "position": 6
+      },
+      {
+        "page": "https://yourcoffeesetup.com/en-us/guides/barista-express-pro-sour-bitter-what-to-change-first/",
+        "clicks": 0,
+        "impressions": 2,
+        "position": 10
+      },
+      {
+        "page": "https://yourcoffeesetup.com/en-us/guides/barista-pro-stops-after-seconds-three-beeps/",
+        "clicks": 0,
+        "impressions": 8,
+        "position": 9.6
+      },
+      {
+        "page": "https://yourcoffeesetup.com/en-us/guides/breville-sage-warranty-repair-same-fault-refund-or-replace/",
+        "clicks": 0,
+        "impressions": 1,
+        "position": 9
+      },
+      {
+        "page": "https://yourcoffeesetup.com/en-us/guides/builtin-grinder-stopped-clear-it-or-call-support/",
+        "clicks": 0,
+        "impressions": 1,
+        "position": 11
+      },
+      {
+        "page": "https://yourcoffeesetup.com/en-us/guides/oracle-jet-single-basket-dial-in/",
+        "clicks": 0,
+        "impressions": 1,
+        "position": 9
+      },
+      {
+        "page": "https://yourcoffeesetup.com/en-us/guides/pod-to-espresso-without-grinder-pre-ground/",
+        "clicks": 0,
+        "impressions": 6,
+        "position": 7.8
+      },
+      {
+        "page": "https://yourcoffeesetup.com/en-us/guides/smart-grinder-pro-dosing-funnel-fit/",
+        "clicks": 0,
+        "impressions": 3,
+        "position": 6.7
+      },
+      {
+        "page": "https://yourcoffeesetup.com/en-us/guides/upgrade-from-barista-express-worth-it/",
+        "clicks": 0,
+        "impressions": 2,
+        "position": 25.5
+      },
+      {
+        "page": "https://yourcoffeesetup.com/en-us/guides/working-oracle-or-dual-boiler-upgrade-worth-it/",
+        "clicks": 0,
+        "impressions": 3,
+        "position": 7
+      }
+    ],
     "rows": [
       {
         "page": "https://yourcoffeesetup.com/en-gb/guides/first-espresso-setup-bambino-plus-grinder-or-all-in-one/",
