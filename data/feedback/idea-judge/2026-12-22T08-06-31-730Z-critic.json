@@ -1,0 +1,110 @@
+{
+  "id": "2026-12-22T08-06-31-730Z-critic",
+  "agent": "idea-judge",
+  "source": "critic",
+  "at": "2026-12-22T08:06:31.730Z",
+  "itemIds": [
+    "ageing-mara-x-slow-heat-up-which-part-first",
+    "gaggia-classic-no-pressure-pump-solenoid-or-blockage",
+    "hopper-grinder-under-wall-cabinet-clearance",
+    "sage-barista-express-impress-under-wall-cupboards-fit",
+    "single-dose-to-hopper-or-grind-by-weight-grinder",
+    "barista-express-impress-or-more-automatic-machine-for-milk-drinks",
+    "dedica-owner-move-up-at-800-or-keep",
+    "bambino-sour-every-grind-recipe-grinder-or-machine",
+    "oracle-dual-boiler-new-noise-which-sound-which-part"
+  ],
+  "findings": [
+    {
+      "severity": "major",
+      "itemIds": [
+        "dedica-owner-move-up-at-800-or-keep"
+      ],
+      "problem": "An advanced card got its evidenceFeasibility cap with no attempt at the primary source. The open 2026-12-16 finding says 'I did not open' is never a valid reason to cap, and that a card you advance needs two named attempts. The run used one spec search and read snippets only. It never tried the Gaggia, Lelit or Breville spec or support HTML pages, which the niche notes call readable.",
+      "evidence": "evidenceFeasibility: 'appears in the Gaggia Classic Evo Pro search results (Whole Latte Love, kaffeemacher), but I opened no manufacturer spec page. Capped at 3.' The advance reason: 'I saw machine specs in search snippets and opened no manufacturer page'. Run 2026-12-21T01 made 8 fetches, and all of them went to signals and competitors.",
+      "suggestion": "Before advancing, name two attempts at the primary source: a site-restricted search, then a fetch. If both fail, list them. If neither was tried, the card can't advance in this run."
+    },
+    {
+      "severity": "major",
+      "itemIds": [
+        "ageing-mara-x-slow-heat-up-which-part-first",
+        "bambino-sour-every-grind-recipe-grinder-or-machine",
+        "single-dose-to-hopper-or-grind-by-weight-grinder"
+      ],
+      "problem": "The judge still counts signals that its own notes say miss the trigger, although an open finding rules out partial counts. On the Mara X card this decides the outcome. Without 3667 the card has one recent signal of unknown market and is weaker than the advance reason suggests, which leans on 'two threads'.",
+      "evidence": "Mara X counts 3667 as one of 'Two verified signals' while saying it 'matches the start-up trigger but is a water-level fault, not slow heat-up'. The Bambino sour card writes 'Counted 4 recent posts' and then 'Only 1ym8tb8 asks the upgrade question'; its reason says 3 of 4 are routine dial-in. The single-dose card counts 4021 although 'the match is partial'.",
+      "suggestion": "Move every signal whose note says 'partial', 'but' or 'doesn't mention' the trigger into 'related, not counted' before scoring. State the final count, and base the advance reason on that count."
+    },
+    {
+      "severity": "major",
+      "itemIds": [
+        "ageing-mara-x-slow-heat-up-which-part-first",
+        "hopper-grinder-under-wall-cabinet-clearance",
+        "dedica-owner-move-up-at-800-or-keep",
+        "barista-express-impress-or-more-automatic-machine-for-milk-drinks"
+      ],
+      "problem": "The borderline-card problem from 2026-12-18 is still open. All four advances have evidenceFeasibility 3 and totals of 20 to 22, and three rest on demand from a single site (Coffee Time, or r/espresso). The Mara X card advanced at exactly 20 with demand 3 from one site, gap 3, feasibility 3 and the market unknown. That is the weakest profile the bar allows, and research inherits an unsourced symptom-to-part mapping.",
+      "evidence": "Mara X: 'Just clears the bar at 20/30 ... both come from one site'. Hopper: '2 verified signals on 1 site', 21/30. Dedica: 'both from r/espresso', 22/30, feasibility unverified. Impress milk: 20/30, gap 3, feasibility 3.",
+      "suggestion": "Apply the stricter bar from the earlier critic: if demandEvidence is 3 from one site and evidenceFeasibility is 3, advance only when the total is at least 22 and competitorGap is at least 4 on an opened page. Otherwise reject with 'needs a second venue or a readable primary source'."
+    },
+    {
+      "severity": "major",
+      "itemIds": [
+        "hopper-grinder-under-wall-cabinet-clearance",
+        "single-dose-to-hopper-or-grind-by-weight-grinder",
+        "barista-express-impress-or-more-automatic-machine-for-milk-drinks",
+        "dedica-owner-move-up-at-800-or-keep"
+      ],
+      "problem": "StructuredOutput still gets a serialized string on its first call. This happened in 4 of the 5 recent runs, and every prompt warning so far has failed to stop it. Each failure costs a turn.",
+      "evidence": "recentRuns 2026-12-19T18, 2026-12-20T05, 2026-12-20T16 and 2026-12-21T01 each show '__unparsedToolInput.raw: {\\\"decisions\\\": ...' with 'could not be parsed as JSON'.",
+      "suggestion": "Engine: JSON.parse __unparsedToolInput.raw, or a decisions value that arrives as a string, and validate the result before counting the call as failed. Don't add more prompt text."
+    },
+    {
+      "severity": "minor",
+      "itemIds": [
+        "dedica-owner-move-up-at-800-or-keep"
+      ],
+      "problem": "The competitor description is mostly right, but it undersells the page on the one point that matters for the keep-yours path. I opened completehomebarista.com/progression/upgrade-from-delonghi-dedica. It does list the price tiers, does argue for 58 mm while listing the Bambino Plus, and doesn't map complaints to machines. It does, however, say 'Grinder priority often exceeds machine priority' and gives the example of a Dedica with a good grinder beating a Silvia with a cheap one. So the 'upgrade the grinder, keep the Dedica' angle is partly covered already.",
+      "evidence": "competitorGap: '... ignores overheating after steaming and whether an Encore ESP or SGP is good enough'. On the page: a grinder-priority section that suggests a $100-200 burr grinder for the Classic Pro and Bambino.",
+      "suggestion": "When you describe what a competitor misses, also name what it already covers that overlaps the card's main decision, so research doesn't present that as new."
+    },
+    {
+      "severity": "minor",
+      "itemIds": [
+        "oracle-dual-boiler-new-noise-which-sound-which-part"
+      ],
+      "problem": "Arctic Shift is unreliable from this environment. It returned 530 twice in the Oracle run, and 500 in my own spot-check. The judge handled this correctly by not counting unreadable posts. But the card was rejected partly for unverified demand caused by an outage, not by missing evidence.",
+      "evidence": "Run 2026-12-21T17: two 530 responses on posts/ids?ids=1xxjyqz,1xj2kpz. My fetch of ids=1yb0h7f,1y38ult returned HTTP 500.",
+      "suggestion": "When Arctic Shift fails, retry once with a single id per request. Then write 'archive down, re-score when readable' in the reject reason, separate from real evidence gaps, so a later run re-scores the card instead of treating the demand as weak."
+    },
+    {
+      "severity": "minor",
+      "itemIds": [
+        "hopper-grinder-under-wall-cabinet-clearance",
+        "single-dose-to-hopper-or-grind-by-weight-grinder",
+        "dedica-owner-move-up-at-800-or-keep"
+      ],
+      "problem": "The run log still marks successful fetches as failed. This repeats the open 2026-12-18 logging finding, which is still valid. It isn't the judge's fault.",
+      "evidence": "In recentRuns, eureka.co.it (with 'Height: 390 mm' in the note), coffeetime 3981 (with the title and date in the note) and completehomebarista (with price tiers in the note) are all marked ok:false.",
+      "suggestion": "Engine: mark a WebFetch as failed only on an HTTP error or a bot-block body. Keep the open finding until that's fixed."
+    }
+  ],
+  "addressedBy": null,
+  "summary": "Signal descriptions are still accurate, and the judge now rejects borderline cards (4 of 9) with useful re-score conditions. The Singletrack Gaggia thread checked out exactly, and the Complete Home Barista Dedica page mostly did. The main problem is that the judge still counts signals that don't match the card's trigger, and still advances single-site cards with feasibility 3 at 20 to 22 points, sometimes without trying the primary source at all (Dedica). StructuredOutput failed on the first call in 4 of 5 runs, so that fix belongs in the engine.",
+  "keep": [
+    "Accurate signal descriptions with URL, date, symptom, market and card overstatements. The Singletrack Gaggia thread (6 March 2026, under 4 bar with the OPV at 9, solenoid stripped, no confirmed fix, UK) matched exactly. The date corrections on the hopper and Impress Reddit posts are good too.",
+    "Rejections with concrete re-score conditions that name venues that work (another Reddit post, YouTube comments, readable official sources), and 'cleared the bar' wording that keeps scores and reasons consistent.",
+    "Documented feasibility attempts on the Oracle card (the manualslib.mx page, then a site:breville.com search), and on the Gaggia card (two Whole Latte Love articles behind a login, a wiki redirect, and the next page to open).",
+    "Advance reasons that say which reader the guide owns and which published guides it must not repeat (the Impress milk card vs the first-espresso-setup guide; the hopper card vs the Impress cupboard card).",
+    "Focus used only as a tiebreak ('outside the focus products but cleared the bar on its own').",
+    "Not counting posts that couldn't be read (the Arctic Shift 530s) and Home-Barista titles seen only in search results."
+  ],
+  "promptChanges": [
+    "In step 1: Before scoring, move every signal your note calls partial, adjacent or missing the trigger into 'related, not counted'. Write the final count, and use only that count in the advance or reject reason.",
+    "In step 3: For a card you advance, name at least two attempts at the primary source (a site-restricted search and a fetch) before scoring evidenceFeasibility. 'I opened no manufacturer page' with no attempts listed means the card isn't advanced in this run.",
+    "In Choosing: If demandEvidence is 3 from a single site and evidenceFeasibility is 3, advance only when the total is at least 22 and competitorGap is at least 4, confirmed on a competitor page you opened. Otherwise reject with 'needs a second venue or a readable primary source'.",
+    "In step 2: When you name what a competitor misses, also name in a few words anything it already covers that overlaps the card's main decision or its keep-yours path.",
+    "[niche] If the Arctic Shift archive returns 5xx, retry once with one post id per request. If it still fails, write 'archive unavailable, re-score when readable' and keep that apart from real demand gaps.",
+    "Engine, not prompt: parse __unparsedToolInput.raw, or a string decisions value, before failing a StructuredOutput call, and stop logging WebFetch summaries as failed fetches."
+  ]
+}
