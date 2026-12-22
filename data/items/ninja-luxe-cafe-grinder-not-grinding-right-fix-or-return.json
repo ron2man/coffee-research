@@ -3,17 +3,18 @@
   "id": "ninja-luxe-cafe-grinder-not-grinding-right-fix-or-return",
   "type": "new-post",
   "niche": "coffee",
-  "status": "briefed",
-  "attempts": 1,
+  "status": "drafted",
+  "attempts": 0,
   "revisions": 0,
   "createdAt": "2026-12-22T10:07:48.187Z",
-  "updatedAt": "2026-12-22T15:07:17.138Z",
+  "updatedAt": "2026-12-22T16:07:14.989Z",
   "artifacts": {
     "idea": "data/ideas/ninja-luxe-cafe-grinder-not-grinding-right-fix-or-return.json",
     "idea-judge": "data/idea-scores/ninja-luxe-cafe-grinder-not-grinding-right-fix-or-return.json",
     "research": "data/research/ninja-luxe-cafe-grinder-not-grinding-right-fix-or-return.json",
     "angle": "data/briefs/ninja-luxe-cafe-grinder-not-grinding-right-fix-or-return.json",
-    "toolsmith": "data/tools/ninja-luxe-cafe-grinder-not-grinding-right-fix-or-return.json"
+    "toolsmith": "data/tools/ninja-luxe-cafe-grinder-not-grinding-right-fix-or-return.json",
+    "writer": "content/drafts/ninja-luxe-cafe-grinder-not-grinding-right-fix-or-return.json"
   },
   "history": [
     {
@@ -43,7 +44,13 @@
       "to": "briefed",
       "by": "angle",
       "reason": "There is a distinct contribution to make: a troubleshooter that starts from the symptom. It runs the owner's-guide checks first and ends at a clear return-or-claim point. No page I opened gives that stop point. Coffee Kev's page and both Woot threads end every problem with \"contact Ninja/Woot\".\n\nSearches (4): the reader's question as written; site:reddit.com and site:reddit.com/r/espresso, which returned no Reddit results; and site:forums.woot.com, which returned real forum threads.\n\nPages opened this run (3): the Coffee Kev problems page; Woot thread 2636930, page 3 only (the .md endpoint, posts 47-67); and the Woot R-ES601 refurb thread, first page only (20 posts). No other page was fetched.\n\nNotes for the writer:\n- Owner's-guide steps come from the UK edition. The US guide couldn't be read and is scoped that way.\n- The hopper gate (video snippets only), every return-window figure and the support phone numbers stay out.\n- No guide in existingContent covers a Ninja machine, so I planned no {{guide:}} links. The Breville built-in grinder and warranty guides are about a different brand's machines and process.\n- The ending is a return or warranty claim, not a purchase, so the only offer touchpoint is the dont-buy one for the reader's own machine.\n- Open item from research: a human should confirm the ES601/ES601UK SKUs before the product is shown with SKUs."
+    },
+    {
+      "at": "2026-12-22T16:07:14.989Z",
+      "from": "briefed",
+      "to": "drafted",
+      "by": "writer",
+      "reason": "Fix for the previous failure: the seoTitle is now \"{{product:ninja-luxe-cafe-premier}} grinder not right? Fix or return\". With the card name \"Ninja Luxe Café Premier\" (23 characters in both markets) filled in, it is 56 characters. The title is 65 characters filled in. The raw description string is 153 characters.\n\nCard I opened in full with Read this run: knowledge/machines/ninja-luxe-cafe-premier.md. I read every claim on it, including the unknown one, us-guide-grinder-sections. Because of that unknown, every manufacturer step in the body is scoped to \"the one edition of the manual I could read\" and never presented as what every edition says.\n\nAll gb-* claims are on the es601uk-gb variant. Every sentence that uses one is scoped to the edition I read, or to \"the quick guide\" from that same edition. The owner reports (es601-us) are described as single buyers in a refurbished-unit thread or on a retailer Q&A, and no market or retailer is named outside the sources section. The warranty claim covers both markets, so it appears inside a section scoped to the reader's own guarantee page (\"one edition lists… the other gives…\").\n\nofferIds is empty. The verdict is keep it once a check works, otherwise return or claim, so there's nothing to buy. The brief's only touchpoint is dont-buy for the reader's own machine, which must never be offered. No Ninja cleaning consumable has a card.\n\nGaps for research:\n(1) The gb-burr-clean-out claim covers removing and brushing the burrs but not refitting the burr and hopper. The body sends readers to the manual for that step. Please add the refit steps to the claim.\n(2) The manual's silence on whether the dial clicks comes from a card note, not a claim. The body states it as the limit of my reading.\n(3) The US owner's guide is still unread. Once it's read and matches, the scoping can be lifted.\n(4) Return windows and refurbished-unit warranty terms are still unverified. A shared Ninja warranty/returns card would let the post give them.\n\nThe chopped-grind advice (check the burr sits fully home) and the advice to contact brand support if the seller goes quiet are labelled as my own judgement in the body. No SKU or {{model:}} token is used, because the SKUs are still unconfirmed."
     }
-  ],
-  "lastError": "quality checks failed: ninja-luxe-cafe-grinder-not-grinding-right-fix-or-return: seoTitle is 62 characters (max 60)"
+  ]
 }
