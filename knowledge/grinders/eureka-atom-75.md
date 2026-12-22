@@ -9,7 +9,7 @@
   "updatedAt": "2026-12-14",
   "variants": [],
   "sources": [
-    {"id": "coffeetime-3744", "url": "https://coffeetime.freeflarum.com/api/discussions/3744", "type": "owner-report", "accessedAt": "2026-12-14"}
+    {"id": "coffeetime-3744", "url": "https://coffeetime.freeflarum.com/d/3744", "type": "owner-report", "accessedAt": "2026-12-14"}
   ],
   "claims": [
     {

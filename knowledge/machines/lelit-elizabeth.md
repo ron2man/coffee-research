@@ -64,25 +64,25 @@
     },
     {
       "id": "coffeetime-3757",
-      "url": "https://coffeetime.freeflarum.com/api/discussions/3757",
+      "url": "https://coffeetime.freeflarum.com/d/3757",
       "type": "owner-report",
       "accessedAt": "2026-12-16"
     },
     {
       "id": "coffeetime-3760",
-      "url": "https://coffeetime.freeflarum.com/api/posts?filter[discussion]=3760",
+      "url": "https://coffeetime.freeflarum.com/d/3760",
       "type": "owner-report",
       "accessedAt": "2026-12-16"
     },
     {
       "id": "coffeetime-3489",
-      "url": "https://coffeetime.freeflarum.com/api/posts?filter[discussion]=3489",
+      "url": "https://coffeetime.freeflarum.com/d/3489",
       "type": "owner-report",
       "accessedAt": "2026-12-16"
     },
     {
       "id": "coffeetime-143",
-      "url": "https://coffeetime.freeflarum.com/api/posts?filter[discussion]=143",
+      "url": "https://coffeetime.freeflarum.com/d/143",
       "type": "owner-report",
       "accessedAt": "2026-12-16"
     },
