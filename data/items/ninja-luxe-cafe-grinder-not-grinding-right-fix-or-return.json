@@ -4,10 +4,10 @@
   "type": "new-post",
   "niche": "coffee",
   "status": "briefed",
-  "attempts": 0,
+  "attempts": 1,
   "revisions": 0,
   "createdAt": "2026-12-22T10:07:48.187Z",
-  "updatedAt": "2026-12-22T14:06:31.649Z",
+  "updatedAt": "2026-12-22T15:07:17.138Z",
   "artifacts": {
     "idea": "data/ideas/ninja-luxe-cafe-grinder-not-grinding-right-fix-or-return.json",
     "idea-judge": "data/idea-scores/ninja-luxe-cafe-grinder-not-grinding-right-fix-or-return.json",
@@ -44,5 +44,6 @@
       "by": "angle",
       "reason": "There is a distinct contribution to make: a troubleshooter that starts from the symptom. It runs the owner's-guide checks first and ends at a clear return-or-claim point. No page I opened gives that stop point. Coffee Kev's page and both Woot threads end every problem with \"contact Ninja/Woot\".\n\nSearches (4): the reader's question as written; site:reddit.com and site:reddit.com/r/espresso, which returned no Reddit results; and site:forums.woot.com, which returned real forum threads.\n\nPages opened this run (3): the Coffee Kev problems page; Woot thread 2636930, page 3 only (the .md endpoint, posts 47-67); and the Woot R-ES601 refurb thread, first page only (20 posts). No other page was fetched.\n\nNotes for the writer:\n- Owner's-guide steps come from the UK edition. The US guide couldn't be read and is scoped that way.\n- The hopper gate (video snippets only), every return-window figure and the support phone numbers stay out.\n- No guide in existingContent covers a Ninja machine, so I planned no {{guide:}} links. The Breville built-in grinder and warranty guides are about a different brand's machines and process.\n- The ending is a return or warranty claim, not a purchase, so the only offer touchpoint is the dont-buy one for the reader's own machine.\n- Open item from research: a human should confirm the ES601/ES601UK SKUs before the product is shown with SKUs."
     }
-  ]
+  ],
+  "lastError": "quality checks failed: ninja-luxe-cafe-grinder-not-grinding-right-fix-or-return: seoTitle is 62 characters (max 60)"
 }
