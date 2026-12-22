@@ -3,11 +3,11 @@
   "id": "gaggia-classic-no-pressure-pump-solenoid-or-blockage",
   "type": "new-post",
   "niche": "coffee",
-  "status": "passed",
+  "status": "published",
   "attempts": 0,
   "revisions": 1,
   "createdAt": "2026-12-19T07:08:30.210Z",
-  "updatedAt": "2026-12-21T10:05:47.708Z",
+  "updatedAt": "2026-12-22T11:05:28.578Z",
   "artifacts": {
     "idea": "data/ideas/gaggia-classic-no-pressure-pump-solenoid-or-blockage.json",
     "idea-judge": "data/idea-scores/gaggia-classic-no-pressure-pump-solenoid-or-blockage.json",
@@ -95,6 +95,13 @@
       "to": "passed",
       "by": "post-judge",
       "reason": "Query: gaggia classic pump running but no water from group head; pages opened: 3 (https://www.seattlecoffeegear.com/blogs/learning-center/espresso-machine-no-water-flow, https://www.roastycoffee.com/troubleshooting-gaggia-espresso-machines, https://coffeetime.freeflarum.com/api/discussions/2762); links: 0 inline, 0 guide (budget 2 inline, 3 guide).\nWhat I skipped and why:\n- home-barista.com results: the niche rule says that site returns 403.\n- wiki.wholelattelove.com and the Whole Latte Love support pages: earlier runs found them redirected or behind a login.\n- The Coffee Time thread: I opened it through its API URL because the /d/ HTML page doesn't load.\n- Singletrack 'gaggia classic problem 1' and the iFixit 466600 question: earlier runs found them off-topic, and three pages had already loaded.\n\nThis revision only removes the embedded tool, as the human asked. The last blocking problem is gone: nothing in the post uses 9 bar as a cut-off any more. The gauge section now says \"Don't read your gauge against 9 bar unless you or a previous owner set the OPV there.\"\n\nHow it compares:\n- Seattle Coffee Gear covers the same split test and solenoid point. It never mentions a gauge or the OPV, and it ends with \"the issue is internal and needs professional diagnosis\".\n- Roasty ends with cleaning or replacing the boiler.\n- The Coffee Time thread is unresolved.\n- Only this draft puts the steps in a fixed order, puts a gauge reading in context, and gives a stop rule plus a written-quote step.\n\nOther checks:\n- Title: it still makes one clear promise and reads well in both markets (\"Gaggia Classic Pro E24 runs but won't pour? Don't buy a pump yet\" / \"Gaggia Classic E24 runs…\").\n- Direction: the opening (\"I'd keep the machine and pay for a repair\") and the ending (\"a repair job on a machine worth keeping\") point the same way.\n- No guide dependencies, and no automated blocking checks.\n- Units: pressure is in bar, which the niche unit rule doesn't cover. \"About a cup\" is the manual's vessel, not a measured volume.\n- Offers: offerIds is empty, which fits the buy-nothing verdict. But the free fix does tell the reader to use the manufacturer's own descaler and cleaning tablets, and neither has a card or offer. A human reviewing the publish request should know that.\n\nStill worth following up (optional): claims for the force-prime method and for solenoid cleaning, and cards for the pre-E24 Classic and the 2019 Classic Pro."
+    },
+    {
+      "at": "2026-12-22T11:05:28.578Z",
+      "from": "passed",
+      "to": "published",
+      "by": "scheduler",
+      "reason": "content/published/gaggia-classic-no-pressure-pump-solenoid-or-blockage.md is on main"
     }
   ]
 }

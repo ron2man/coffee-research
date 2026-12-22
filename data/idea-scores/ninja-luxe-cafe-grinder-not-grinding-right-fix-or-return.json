@@ -1,0 +1,28 @@
+{
+  "scores": {
+    "demandEvidence": {
+      "score": 4,
+      "reason": "Two verified signals, both recent and both US: https://forums.woot.com/t/ninja-es601-ninja-luxe-caf-espresso-machine-silver/2636930.md?page=3 (2026-11-08, won't grind below setting 23 even with several beans; 2026-11-07, 'more of a chopped bean'; one thread counted once; Woot ships only to the US) and the Best Buy Q&A 60093589 (about 2026-02-22, Add Beans error and still not grinding after taking it apart to clean; the only answer is a SharkNinja referral to phone support). Related, not counted: the dial-did-not-click post on Woot (2026-11-07) is an outcome report, and the Best Buy crema question (about 2024-12) is old and not about a grinder fault."
+    },
+    "competitorGap": {
+      "score": 4,
+      "reason": "I searched 'Ninja Luxe Cafe grinder not grinding Add Beans error fix' and opened coffeeblog.co.uk '3 Common Ninja Luxe Cafe Espresso Problems & Solutions'. It covers clearing clogged burrs for the Add Beans error but not chopped beans, a dial without detents or a refusal to grind below a setting, and its warranty advice is just 'contact Ninja Support'. The other top results are SharkNinja answers that point to phone support and Dailymotion videos I saw only as snippets."
+    },
+    "valueAddWithoutExperience": {
+      "score": 4,
+      "reason": "A ten-minute check order plus a rule for which symptoms on a new unit mean it is faulty and should go back can beat the current advice to call support, and none of it needs hands-on testing."
+    },
+    "evidenceFeasibility": {
+      "score": 3,
+      "reason": "The guide's main decision rests on the manufacturer's checks for Add Beans and for grind range, plus the return and warranty terms. I made four attempts and couldn't read any of them: old-support.ninjakitchen.com ES600 Series Troubleshooting Guide (403), manuals.plus ES601 (403), a support.ninjakitchen.com attachment (redirects to support.sharkninja.com), and an Amazon PDF that turned out to be logo artwork, not the manual. Research should next try the support.sharkninja.com Luxe Cafe help pages and the Woot and Ninja warranty pages."
+    },
+    "commercialFit": {
+      "score": 3,
+      "reason": "The decision is honest (keep the machine once a check passes, or return or claim it within the window) but nothing needs buying, so the affiliate angle is thin, and a replacement-machine angle would have to stay secondary."
+    },
+    "overlap": {
+      "score": 3,
+      "reason": "It partly overlaps the published builtin-grinder-stopped-clear-it-or-call-support (a Breville/Sage built-in grinder stopping) but adds a different brand and the return-window decision. The card's other overlap id is not in the input under that slug; the closest existing post, barista-express-impress-or-automatic-machine-for-milk-drinks (published), does not overlap."
+    }
+  }
+}
