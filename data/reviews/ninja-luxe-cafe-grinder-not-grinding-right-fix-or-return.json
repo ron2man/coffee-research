@@ -1,47 +1,46 @@
 {
   "scores": {
     "readerValueVsCompetitors": {
-      "score": 4,
-      "reason": "It settles the decision better than every page opened. Coffee Kev ends grinder problems with \"contact Ninja support\" and even points to washer shims. Best Buy only gives a phone number. Seattle Coffee Gear is generic. The draft gives a branch per symptom ending in \"return it or claim\", plus a \"record: a short video… the roast date… the checks you did\" list. It's capped at 4 because the title (\"grinder not right?\") undersells it in search, and only two opened pages really try to answer the question."
+      "reason": "It beats every page I opened. Best Buy's only answer is a phone number. Seattle Coffee Gear is generic and says nothing about built-in grinders. Coffee Kev ends each problem with \"contact Ninja\". The draft gives a stop rule per symptom (\"If it still says ADD BEANS after a full clean-out, return it or claim\") and a list of what to record. Capped at 4 because a step the reader acts on still misstates the bean advice.",
+      "score": 4
     },
     "distinctivenessVoice": {
-      "score": 4,
-      "reason": "It has one clear opinion: \"A machine this new doesn't need more home troubleshooting\". The first-person judgement is labelled (\"That's my own judgement\", \"That's where I'd stop\"). The symptom branches share a template (checks, then a quote, then \"Return it or claim\"), but that suits a troubleshooter."
+      "reason": "One clear opinion in a human voice: \"A machine this new doesn't need more home troubleshooting\" and \"I'd send it back rather than keep cleaning a new machine.\" The symptom branches vary in shape instead of following one template.",
+      "score": 4
     },
     "honestyAboutLimits": {
-      "score": 5,
-      "reason": "The source scoping is stated once, plainly: \"from the one edition of the manual I could read… if yours differs, follow yours\". Faulty-unit signs are labelled as owner reports. Return windows are \"couldn't verify… go by the window in your own order details\". The burr-seating idea is flagged as judgement. Sentences aren't each hedged."
+      "reason": "It scopes the sources once, plainly: \"from the one edition of the manual I could read\". It names its owner reports as owner reports (\"all I have is one owner's report\") and admits \"I couldn't verify return windows\", without hedging every line.",
+      "score": 5
     },
     "evidenceIntegrity": {
-      "score": 4,
-      "reason": "Manual steps match the gb-* claims (ALIGN arrow, no water on the burrs, _h04, 2–3 calibration brews, the grinder switching on when the dial moves). Owner quotes (\"won't grind beans if set below 23\", \"more of a chopped bean\", \"just moved indefinitely\") match the Woot claim, and the Kev quotes match his page as opened this run. The one thin spot is \"The refitting steps are in the manual\": the claim doesn't cover refitting, so the reader acting on the chopped-grind branch (\"check that it sits fully home\") has no supported refit steps."
+      "reason": "Most statements map to claims. But \"Coffee Kev recommends medium or dark roasts\" is contradicted by his page, which recommends medium/dark blends and says to avoid medium roasts. The claim card's \"medium/dark\" was widened to \"medium or dark\".",
+      "score": 3
     },
     "topicFit": {
-      "score": 5,
-      "reason": "It answers the brief's thesis directly. A new unit that still fails after the manual's clean-out goes back. The draft covers every mustInclude item: the _h04/START GRIND test, the normal behaviours, the scoping, no-figure return windows, no shims or water, seller first then brand support, and the what-to-record list. It respects the leaveOut list (no hopper gate, no phone numbers, no SKUs)."
+      "reason": "It answers the brief's thesis directly: run the manual's clean-out, and if the grinder still misbehaves, \"send it back to the seller while the return window is open, or claim under the warranty\". Every mustInclude item is there, including the normal behaviours, what to record, and no modifications before a claim.",
+      "score": 5
     }
   },
   "wouldForward": true,
   "competitorComparison": [
     {
-      "url": "https://www.bestbuy.com/site/questions/ninja-luxe-caf-premier-series-3-in-1-espresso-coffee-and-cold-brew-machine-with-grinder-and-scale-and-hands-free-frother-stainless-steel/6582908/question/60093589-24bd-30d8-bd76-d05f351d16b4",
-      "weGiveThatTheyDont": "The manual's ADD BEANS checks in order, the burr clean-out, and a clear rule that ADD BEANS after a full clean-out means return or claim. The only answer on that page is SharkNinja asking the owner to phone a specialist."
-    },
-    {
-      "url": "https://coffeeblog.co.uk/ninja-luxe-cafe-espresso-problems-solutions/",
-      "weGiveThatTheyDont": "Branches for a chopped grind and a dial that doesn't click (Kev covers neither), a point to stop and return a new unit, what to record before contacting anyone, market warranty terms with the register-within-28-days note, and a warning not to modify the grinder before claiming. Kev suggests forum washer shims instead."
+      "url": "https://www.bestbuy.com/site/questions/ninja-luxe-caf-premier-series-3-in-1-espresso-coffee-and-cold-brew-machine-with-grinder-and-scale-and-hands-free-frother-cyberspace/6582908/question/60093589-24bd-30d8-bd76-d05f351d16b4",
+      "weGiveThatTheyDont": "The manual's ADD BEANS checks in order, the burr clean-out, a clear point to stop and return or claim, and what to record. The manufacturer's answer there is only a support phone number."
     },
     {
       "url": "https://www.seattlecoffeegear.com/blogs/learning-center/why-is-my-grinder-not-grinding",
-      "weGiveThatTheyDont": "Anything specific to the Luxe Café's built-in grinder: ADD BEANS, the _h04 Barista Assist reset, the 25-to-1 scale, and the grinder switching on when the dial moves. It also gives a keep-or-return decision. SCG only covers standalone grinders and says to contact support for a seized motor."
+      "weGiveThatTheyDont": "Anything specific to this machine: the 25-to-1 grind scale, the _h04 Barista Assist reset, 2–3 calibration brews, a self-starting grinder as normal behaviour, and a keep-or-return rule for a new unit. That page covers standalone grinders only."
+    },
+    {
+      "url": "https://coffeeblog.co.uk/ninja-luxe-cafe-espresso-problems-solutions/",
+      "weGiveThatTheyDont": "Coverage of chopped grounds and a dial that doesn't click, a stop point for a new unit, warranty terms per market, and a list of what to record. It also warns against home modifications before a claim, where that page passes on the washer-shim idea."
     }
   ],
   "blockingActions": [
-    "Rewrite the title so it names the symptom and makes one promise. \"{{product:ninja-luxe-cafe-premier}} grinder not right? Fix it or send it back\" is vague (\"not right\"). For example: \"{{product:ninja-luxe-cafe-premier}} grinder failing? When to stop and return it\", or \"New {{product:ninja-luxe-cafe-premier}} chopping beans or showing ADD BEANS?\". Keep it within 70 characters with the 23-character name filled in. Change the seoTitle \"…grinder not right? Fix or return\" the same way and keep it within 60 characters."
+    "In test step 1, change \"the reviewer Coffee Kev recommends medium or dark roasts with a roasted-on date, so I'd use one of those rather than a light roast\" to match his page: he recommends medium/dark (medium-dark) blends with a roasted-on date and says to avoid light, light/medium and medium roasts. For example: \"the reviewer Coffee Kev recommends medium-dark roasts with a roasted-on date and says to avoid light and medium roasts, so I'd use one of those.\""
   ],
   "optionalImprovements": [
-    "\"The refitting steps are in the manual.\" The chopped-grind branch asks the reader to \"check that it sits fully home\" on refit, but the post gives no refit steps. Once research adds the refit steps to the gb-burr-clean-out claim, give them in one sentence (line up the orange arrow with ALIGN, drop it in, turn it clockwise to lock) so the reader doesn't have to leave the post.",
-    "In the won't-grind-fine branch, Kev also says some fresh, high-grown washed medium roasts may need a finer grind than the machine reaches. You could add a clause saying the bean test should use a medium-dark roast with a roasted-on date, so a reader on a light washed coffee doesn't return a working unit. The draft already mentions medium or dark, but doesn't tie it to the test.",
-    "The three symptom branches all end in \"Return it or claim.\" with the same rhythm. Varying one ending, or merging the dial and chopped branches into one \"no home fix\" paragraph, would read less templated."
+    "The burr clean-out still says \"The refitting steps are in the manual.\" Once research adds the refit steps to the gb-burr-clean-out claim, put them in the body so the reader can finish the clean-out without switching documents.",
+    "The title names only chopped beans, though the post covers ADD BEANS and a grinder that won't go fine too. That's fine as one promise. If search data later shows ADD BEANS is the bigger query, consider leading with that symptom instead."
   ]
 }
