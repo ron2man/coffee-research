@@ -1,0 +1,8 @@
+{
+  "drawing": {
+    "id": "steam-boiler-off-leak-test",
+    "alt": "Line drawing of two boilers side by side above a drip tray, with an on/off switch beside them. The switch lever and a drip under the steam boiler are in red.",
+    "caption": "Switch the steam boiler off and see if the drip stops: that tells you which side is leaking.",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 180\" width=\"240\" height=\"180\" fill=\"none\" stroke=\"#111\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n<rect x=\"30\" y=\"24\" width=\"64\" height=\"76\" rx=\"14\"/>\n<rect x=\"112\" y=\"24\" width=\"64\" height=\"76\" rx=\"14\"/>\n<path d=\"M62 100v20M144 100v14\"/>\n<path d=\"M144 124c-5 8-7 12-7 15a7 7 0 0 0 14 0c0-3-2-7-7-15z\" stroke=\"#d92b22\"/>\n<rect x=\"24\" y=\"152\" width=\"160\" height=\"14\" rx=\"4\"/>\n<path d=\"M176 62h20\" stroke-dasharray=\"4 8\"/>\n<rect x=\"196\" y=\"36\" width=\"28\" height=\"56\" rx=\"8\"/>\n<path d=\"M210 64v18\" stroke=\"#d92b22\" stroke-width=\"6\"/>\n<circle cx=\"210\" cy=\"64\" r=\"4\" fill=\"#111\"/>\n</svg>"
+  }
+}

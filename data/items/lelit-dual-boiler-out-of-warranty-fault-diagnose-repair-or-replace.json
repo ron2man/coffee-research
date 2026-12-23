@@ -7,7 +7,7 @@
   "attempts": 0,
   "revisions": 1,
   "createdAt": "2026-12-23T11:09:33.723Z",
-  "updatedAt": "2026-12-23T11:42:09.354Z",
+  "updatedAt": "2026-12-23T11:42:50.427Z",
   "artifacts": {
     "idea": "data/ideas/lelit-dual-boiler-out-of-warranty-fault-diagnose-repair-or-replace.json",
     "idea-judge": "data/idea-scores/lelit-dual-boiler-out-of-warranty-fault-diagnose-repair-or-replace.json",
@@ -15,7 +15,8 @@
     "angle": "data/briefs/lelit-dual-boiler-out-of-warranty-fault-diagnose-repair-or-replace.json",
     "toolsmith": "data/tools/lelit-dual-boiler-out-of-warranty-fault-diagnose-repair-or-replace.json",
     "writer": "content/drafts/lelit-dual-boiler-out-of-warranty-fault-diagnose-repair-or-replace.json",
-    "post-judge": "data/reviews/lelit-dual-boiler-out-of-warranty-fault-diagnose-repair-or-replace.json"
+    "post-judge": "data/reviews/lelit-dual-boiler-out-of-warranty-fault-diagnose-repair-or-replace.json",
+    "illustrator": "data/illustrations/lelit-dual-boiler-out-of-warranty-fault-diagnose-repair-or-replace.json"
   },
   "history": [
     {
