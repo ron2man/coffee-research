@@ -5,13 +5,18 @@
   "by": "root",
   "at": "2026-12-23T10:37:11.849Z",
   "status": "open",
-  "considered": 1,
+  "considered": 2,
   "itemIds": [],
   "attempts": [
     {
       "at": "2026-12-23T11:09:33.719Z",
       "cards": [],
       "why": "No card this run: only one counting signal. I opened AVForums 'Upgrading bean to cup machine' (Cocksure, Shrewsbury, 2026-07-13). It counts, though Cocksure later bought an Eletta Explore, and rousetafarian's one-line reply is support only. Overclockers UK pages 545 and 534 returned 403, so Karl's and Haggisman's posts couldn't be read. A search found a Badger and Blade thread about a weak DeLonghi ESAM 4500, but it returned 403. An iFixit/DeLonghi search turned up only how-to wikis, no owner questions. Still need a readable second owner, ideally in the US (Woot, Best Buy Q&A)."
+    },
+    {
+      "at": "2026-12-23T12:16:27.703Z",
+      "cards": [],
+      "why": "No card this run: I could read only one counting signal. Opened and read: AVForums 'Upgrading bean to cup machine' (Cocksure, Shrewsbury, 2026-07-13). Cocksure has a 7+ year-old DeLonghi ESAM 2800 and asks what a good upgrade would be. They later bought an Eletta Explore, but the opening post was still undecided, so it counts. rousetafarian's 14-year-old DeLonghi in the same thread is support only. Couldn't read (HTTP 403): both Overclockers UK pages the operator cited (p.545 Karl, p.535 Haggisman) and the MoneySavingExpert Melitta GBP 600 repair thread, so none of them counted. Checked for a US owner: Woot threads for the refurbished Magnifica Evo (2026-05-31), the Magnifica Plus ECAM32070SB (2026-04) and the Magnifica Plus (2026-08) are all new buyers reporting refurb faults or returns, with no owner of an old machine weighing service or replacement. Mumsnet 'coffee machine recommendations' (TigerInTheZoo, 2026-12-12): their unnamed machine broke and the brand is gone, so it's a different decision; roses2 in that thread had already replaced a dead Magnifica (already decided). Singletrack 'death of a coffee machine' (2019) and 'my coffee machine just died' (2017) are both older than 24 months, support only. Next run: try loading the Overclockers pages again, or look for owners on AVForums or iFixit DeLonghi ECAM Answers with a quality complaint rather than a fault."
     }
   ]
 }

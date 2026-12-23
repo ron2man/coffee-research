@@ -4,8 +4,8 @@
   "note": "Lead opened and read by the operator 2026-12-23. Mumsnet (British site; prices in pounds), 'Is a really good coffee at home down to the beans or down to the machine?', https://www.mumsnet.com/talk/_chat/5483491-is-a-really-good-coffee-at-home-down-to-the-beans-or-down-to-the-machine : Dup, 2026-01-30 00:55, uses a plunge cafetière and asks 'should I spend a few hundred on a fancy bean to cup machine? Or do I just need to buy the very best, freshest ground coffee I can, and my plunge cafetière is good enough?'. 86 replies over 4 pages, split: some say the machine (a Gaggia beat a De'Longhi bean-to-cup), others say beans and fresh grinding matter most and a burr grinder beats pre-ground. Related, not the same question: Mumsnet 'Help me choose a coffee machine please', https://www.mumsnet.com/talk/am_i_being_unreasonable/5500544-help-me-choose-a-coffee-machine-please , Winderwall, 2026-03-07, wants a daily flat white at home instead of buying one. Find a US owner asking the same (keep the press and buy a grinder, or buy a machine). Keep-yours path is central: a burr grinder and fresh beans for the cafetière may be the answer. Different brand and price level from the Breville focus (De'Longhi bean-to-cup, Baratza Encore). Check overlap with pod-to-espresso-without-grinder-pre-ground and first-espresso-setup-bambino-plus-grinder-or-all-in-one: this reader drinks black coffee from a press, not pods.",
   "by": "root",
   "at": "2026-12-23T05:48:24.795Z",
-  "status": "open",
-  "considered": 2,
+  "status": "no-demand",
+  "considered": 3,
   "itemIds": [],
   "attempts": [
     {
@@ -17,6 +17,11 @@
       "at": "2026-12-23T11:09:33.719Z",
       "cards": [],
       "why": "No card this run: only one counting signal. I opened the Mumsnet 'beans or machine' thread: Dup (2026-01-30) counts. The replies give opinions (beans, burr grinder, moka pot, AeroPress) but no other poster asks the same question about their own press. I found no US owner; no separate US search was made this run. Retry with a US French-press owner weighing a grinder against a machine."
+    },
+    {
+      "at": "2026-12-23T12:16:27.702Z",
+      "cards": [],
+      "why": "No card this run: I found only one counting signal. Opened and read: Mumsnet 'Is a really good coffee at home down to the beans or down to the machine?' (Dup, 2026-01-30, UK). Dup uses a plunge cafetière and asks whether to spend a few hundred on a bean-to-cup or buy the freshest coffee and keep the cafetière. That one counts. Replies (soupmaker: moka pot plus a Krups grinder and local-roaster beans; JanuaryJasmine: would get a grinder if still drinking black) are support only. Mumsnet 'coffee machine or grinder and cafetiere' (Ejecteject, 2024-02-28) asks nearly the same question, but it is older than 24 months, so support only. Mumsnet 'are bean to coffee machines worth it' (damekindness, 2025-08-08) is from a filter-machine user, not a cafetière user, so it doesn't count. A reply there from Thaawtsom, who prefers their cafetière, is support only. For a US owner I tried a general French-press-to-espresso search: it returned only old Home-Barista threads (that site returns 403 from here) and older forums. A TexAgs 'Espresso Machines - Educate Me' thread (opened 2025-12-01, Ag_07) is from a pour-over user, not a cafetière user, and is about which espresso machine to buy, so it doesn't fit. Next run: look for a second UK or US cafetière or French-press owner on MoneySavingExpert or Woot, or on Coffee Time brewed-coffee threads."
     }
   ]
 }

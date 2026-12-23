@@ -5,13 +5,18 @@
   "by": "root",
   "at": "2026-12-23T10:37:42.562Z",
   "status": "open",
-  "considered": 1,
+  "considered": 2,
   "itemIds": [],
   "attempts": [
     {
       "at": "2026-12-23T11:09:33.720Z",
       "cards": [],
       "why": "No card this run. The Overclockers UK page 534 returned 403, so alex24, Cleisthenes and Raymond Lin couldn't be read. I opened the Singletrack 'Coffee machines' thread: redmex had already bought a refurbished Bambino Plus to retire their Classic and Silvia (already decided, support only), and quarkfark's unused Classic is a side remark. A Coffee Time search for 'Gaggia Classic' found no owner asking the service, mod or retire question. No US owner found."
+    },
+    {
+      "at": "2026-12-23T12:16:27.703Z",
+      "cards": [],
+      "why": "No card this run: fewer than two counting signals I could read. Overclockers UK p.534 (alex24, Cleisthenes, Raymond Lin) returned HTTP 403, so it can't count. Opened Singletrack off-topic 'Coffee machines' (2026-11-20; no better UK source loaded for this): redmex opened the thread but had already bought a Bambino Plus to retire a Classic and a Silvia (already decided, support only); quarkfark's Classic has sat unused for 18 months and they ask about easy-to-clean machines. That is one possible signal, but it's about cleaning effort, not temperature, steam or PID. A Coffee Time search for 'Gaggia Classic' (sorted newest) found no owner asking whether to refurb, mod or retire one: only nostalgia threads (3985, 3868) and sale listings. US searches turned up only YouTube restoration videos with no located commenters. Next run: try Overclockers again, or Woot and TexAgs threads on the Gaggia Classic Pro."
     }
   ]
 }
