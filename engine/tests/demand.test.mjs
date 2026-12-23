@@ -266,9 +266,33 @@ test('Reddit posts come from Arctic Shift: newest per subreddit, then a title se
   assert.equal(result.reddit[0].posts.length, 1, 'deleted and removed posts are dropped');
   assert.equal(result.reddit[2].posts.length, 0, 'a post already seen in this collection is not repeated');
   assert.equal(result.sources.reddit.posts, 2);
+  assert.equal(result.sources.reddit.newest, '2025-12-12');
+  assert.match(result.sources.reddit.note, /stopped collecting new posts/, 'an archive whose newest post is old says so');
 
   const down = await collectDemand(withReddit, { cards, fetchImpl: async (url) => (url.includes('suggestqueries') ? { ok: true, json: async () => ['q', []] } : { ok: true, json: async () => ({ data: null, error: 'Timeout. Maybe slow down a bit' }) }), env: {}, today: '2026-12-18', redditPauseMs: 0 });
   assert.equal(down.sources.reddit.failed, 3, 'stops after three failures in a row');
   assert.match(down.sources.reddit.error, /Timeout/);
+  assert.equal(down.sources.reddit.failures.length, 3, 'each failed request is recorded');
+  assert.match(down.sources.reddit.note, /did not answer.*Don't open arctic-shift URLs/, 'the agent is told not to spend its run on the archive');
   assert.match((await collectDemand(niche, { cards, fetchImpl: fakeFetch(), env: {}, today: '2026-12-18' })).sources.reddit.skipped, /demand\.reddit/);
+});
+
+test('Reddit: a refused title search (HTTP 422) skips that subreddit\'s title searches, without stopping the rest', async () => {
+  const calls = [];
+  const withReddit = { ...niche, focus: { ...niche.focus, products: [...(niche.focus?.products ?? []), ...(niche.focus?.products ?? [])] }, demand: { ...niche.demand, reddit: { subreddits: ['busy', 'quiet'], latest: 5, perProduct: 3, maxAgeDays: 30 } } };
+  const fetchImpl = async (url, options) => {
+    if (!url.includes('arctic-shift')) return fakeFetch()(url, options);
+    const u = new URL(url);
+    calls.push([u.searchParams.get('subreddit'), u.searchParams.get('title')]);
+    if (u.searchParams.get('subreddit') === 'busy' && u.searchParams.get('title')) return { ok: false, status: 422, json: async () => ({}) };
+    return { ok: true, json: async () => ({ data: [{ id: `p-${calls.length}`, created_utc: Date.parse('2026-12-17T10:00:00Z') / 1000, author: 'owner', title: 'Question', selftext: 'text' }] }) };
+  };
+  const result = await collectDemand(withReddit, { cards, fetchImpl, env: {}, today: '2026-12-18', redditPauseMs: 0 });
+  const busyTitles = calls.filter(([sub, title]) => sub === 'busy' && title);
+  assert.equal(busyTitles.length, 1, 'one refused title search, then none for that subreddit');
+  assert.ok(calls.some(([sub, title]) => sub === 'quiet' && title), 'the other subreddit is still searched');
+  assert.equal(result.sources.reddit.failed, 1);
+  assert.deepEqual(result.sources.reddit.failures[0], { subreddit: 'busy', q: busyTitles[0][1], error: 'HTTP 422' });
+  assert.equal(result.sources.reddit.newest, '2026-12-17');
+  assert.equal(result.sources.reddit.note, null, 'a fresh archive needs no note');
 });
