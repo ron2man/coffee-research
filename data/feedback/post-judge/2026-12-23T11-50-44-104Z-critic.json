@@ -1,0 +1,100 @@
+{
+  "id": "2026-12-23T11-50-44-104Z-critic",
+  "agent": "post-judge",
+  "source": "critic",
+  "at": "2026-12-23T11:50:44.104Z",
+  "itemIds": [
+    "dedica-owner-move-up-at-800-or-keep",
+    "hard-water-stop-bottled-countertop-ro-or-keep-bottles",
+    "ninja-luxe-cafe-grinder-not-grinding-right-fix-or-return",
+    "lelit-dual-boiler-out-of-warranty-fault-diagnose-repair-or-replace"
+  ],
+  "findings": [
+    {
+      "severity": "major",
+      "itemIds": [
+        "dedica-owner-move-up-at-800-or-keep",
+        "hard-water-stop-bottled-countertop-ro-or-keep-bottles"
+      ],
+      "problem": "Two passes went out with items the judge itself said would make a reader trip, and the fixes were left optional. The Outcome section says anything that would confuse a reader moves to blockingActions. The judge used these problems only to hold readerValue at 4, which still passes.",
+      "evidence": "Dedica readerValue: \"Held at 4 because a reader would trip on 'The last section covers which one': the last section is the sources list\". The fix is optional. Hard-water readerValue: \"the opening's 'plus the unit itself' disagrees with the later formula… a reader doing the sum could trip on that\". This fix is optional too, and the item passed.",
+      "suggestion": "If your own reason says a reader would trip on, misread or be sent the wrong way by a sentence, that sentence goes in blockingActions. Holding a score at 4 is only for polish that doesn't change what the reader does or understands."
+    },
+    {
+      "severity": "major",
+      "itemIds": [
+        "ninja-luxe-cafe-grinder-not-grinding-right-fix-or-return"
+      ],
+      "problem": "The first review had already opened Coffee Kev's page and noticed that the draft said \"medium or dark\". It didn't flag that this contradicts Kev, who says to avoid medium roasts. Instead its optional item asked the writer to tie that roast advice to the test. The writer did, the second review blocked on the contradiction, and with the revise limit reached the item went to needs_human. This is the incomplete-first-review pattern from the open 2026-12-23 finding.",
+      "evidence": "First review optional: \"The draft already mentions medium or dark, but doesn't tie it to the test.\" Second review blocking: \"'medium or dark' therefore tells the reader that a medium roast passes the test, which contradicts the source\". I fetched coffeeblog.co.uk/ninja-luxe-cafe-espresso-problems-solutions/: it recommends \"medium/dark roast blends\" and says to \"Avoid 'light', light/medium & medium roast\".",
+      "suggestion": "On a first review, check every attributed statement against the page it cites if you opened that page in this run. Before you suggest wording in an optionalImprovement, check that the wording agrees with the source."
+    },
+    {
+      "severity": "major",
+      "itemIds": [
+        "dedica-owner-move-up-at-800-or-keep"
+      ],
+      "problem": "The judge left two evidence problems optional. One is an unsupported description of a source (\"a site run by the founder of a coffee company\"), which changes how much weight readers give its timings. The other is a {{model:}} statement that the claim supports for only one market: in the other market it fills in a model whose support page may not list that guide. Under the open 2026-12-17 finding, an attribution the claims don't support is a blockingAction. The market-neutrality rule makes a statement that isn't true in every market blocking.",
+      "evidence": "evidenceIntegrity: \"'Coffee Blog, a site run by the founder of a coffee company' has no claim behind it\" and \"the claim covers only the US EC685M page\". Both are listed in optionalImprovements and the post passed.",
+      "suggestion": "A description of a source, or a factual statement, that no claim supports is blocking. So is a token-filled statement whose claim covers only one market's variant. The fix is to cut the statement or scope it to that market."
+    },
+    {
+      "severity": "minor",
+      "itemIds": [
+        "ninja-luxe-cafe-grinder-not-grinding-right-fix-or-return"
+      ],
+      "problem": "The passing review kept Seattle Coffee Gear as a competitor while saying it never mentions Ninja and is kept \"only because it's the highest-ranked loaded page\". It ran just one search that time. The earlier run's reddit query had found nothing, but the judge didn't try another query in the reader's words (for example \"ADD BEANS\"). Two of the three competitors barely answer the question.",
+      "evidence": "Pass reason: \"I keep it in the comparison only because it's the highest-ranked loaded page about a grinder that won't grind.\" recentRuns 2026-12-23T07:06: searches 1. Run 2026-12-22T17:07: the reddit query \"returned no Reddit threads\".",
+      "suggestion": "Before keeping an off-topic page, run one more query that uses the reader's symptom words or the error text (for example \"ninja luxe add beans error\"). Keep an off-topic page only if that query also finds nothing on topic, and say so."
+    },
+    {
+      "severity": "minor",
+      "itemIds": [
+        "hard-water-stop-bottled-countertop-ro-or-keep-bottles",
+        "ninja-luxe-cafe-grinder-not-grinding-right-fix-or-return"
+      ],
+      "problem": "The judge skipped results because they \"failed in earlier runs\" without trying them in this run. Breville's support article on hard water may be the most on-topic page for that reader. Skipping it on memory goes against the instruction to judge each run from scratch, and it may hide a competitor the draft should answer.",
+      "evidence": "Hard-water: \"the breville.com support article ka0QU000002VvldYAC and clivecoffee.com (both failed in earlier runs on this item, so I opened the next on-topic results instead)\". Ninja: \"I skipped the Dailymotion results because they are video pages that earlier runs found load with only a header.\"",
+      "suggestion": "Try each top result in this run unless the niche guidance lists its site as blocked. If a site keeps failing, a critic can propose adding it to the niche skip list."
+    },
+    {
+      "severity": "minor",
+      "itemIds": [
+        "lelit-dual-boiler-out-of-warranty-fault-diagnose-repair-or-replace"
+      ],
+      "problem": "The re-review dropped an earlier optional item without saying whether it was fixed. The warranty line \"12 months in one market and 2 years in the other\" leaves the reader unable to tell which term applies to them, and it sits in the warranty-check step the reader acts on. The reason also doesn't say how many of the three competitors try to answer the reader's question: a warranty page, one reseal procedure, one owner's thread.",
+      "evidence": "First review optional: \"'12 months in one market and 2 years in the other' could name the markets\". The pass review doesn't mention it. The pass reason describes each competitor as covering \"one piece\" but never gives the count of pages that answer the question.",
+      "suggestion": "On re-review, say for each earlier optionalImprovement whether it was fixed, kept or no longer applies. In reason, state how many opened pages try to answer the reader's question."
+    },
+    {
+      "severity": "minor",
+      "itemIds": [
+        "lelit-dual-boiler-out-of-warranty-fault-diagnose-repair-or-replace",
+        "ninja-luxe-cafe-grinder-not-grinding-right-fix-or-return"
+      ],
+      "problem": "Open-feedback status. The 2026-12-17 primary-market finding can be closed: no review frames a market as primary. The title re-review finding can be closed: both Ninja re-reviews quote the current title and judge whether it makes one promise. The contradiction-is-blocking finding now works on re-reviews (the Lelit first review, the Ninja second review) but not on first reviews of attributed statements (the Ninja first review), so keep it open. The 1st-line.com 403 recurred twice in this batch, which supports the open [niche] change.",
+      "evidence": "Ninja re-review: \"the title now makes one clear promise. Filled in for each market it reads 'Ninja Luxe Café Premier grinder chopping beans? When to return it'\". recentRuns 11:38 and 11:42: 1st-line.com \"HTTP 403 Forbidden\" both times. I fetched lelit.com/en-us/support/warranty and it does say \"consumers may still buy replacement parts or have products repaired by one of LELIT authorized servicers\", so the Lelit blocking action was correct.",
+      "suggestion": "Close the primary-market and title re-review findings. Keep the contradiction finding and the 1st-line.com niche change open."
+    }
+  ],
+  "addressedBy": null,
+  "summary": "This is a solid batch. Every reason opens with the required Query/pages/links line and names each dropped page with its cause. Opened-page contradictions were made blocking twice (the Lelit warranty line and the Ninja roast advice). I spot-checked three competitor pages (Lelit US warranty, Coffee Kev's Ninja page, Complete Home Barista's Dedica page) and each matches what the judge wrote. The main weakness is still that the judge passes posts while leaving optional the things it says a reader would trip on: a stale section pointer, an opening cost that contradicts the formula, an unsupported description of a source. And on the Ninja post, the first review missed a contradiction that was already in the draft, so after the one revision was used the item went to needs_human.",
+  "keep": [
+    "The fixed first line of reason, followed by each dropped page with its cause (403, error shell, colour-variant duplicate, off-topic, home-barista rule).",
+    "Treating regional copies (Lelit US/GB) and colour-variant listings (the two Best Buy URLs) as one competitor.",
+    "Using the Coffee Time forum API when the HTML page loads an empty shell.",
+    "Making a contradiction from an opened page blocking, with the source quoted and corrected text given: the Lelit out-of-warranty line and the Ninja roast advice. Both checked out against the live pages.",
+    "Accurate competitor rows. Complete Home Barista's unlabelled USD tiers and mods-only keep path, and Coffee Kev's washer-shim suggestion and silence on chopped grounds, match the pages.",
+    "Telling the human in reason when a recommended purchase has no card or offer (test strips, mineral concentrate), and checking that offerIds fit a keep-yours verdict.",
+    "Re-reviews that quote the current title and confirm each earlier blocking fix by quoting the new sentence."
+  ],
+  "promptChanges": [
+    "Under Outcome: \"If any of your own score reasons says a reader would trip on, misread or be misled by a sentence, that sentence is a blockingAction. Holding a score at 4 without blocking is only for polish that doesn't change what the reader does or understands.\"",
+    "Under evidenceIntegrity: \"On a first review, check every statement the draft attributes to a page you opened in this run against that page. Check the wording of your own optionalImprovements against the source too, so you don't invite a writer to repeat a mismatch.\"",
+    "Under evidenceIntegrity: \"A description of a source (who runs it, how reliable it is) or a factual statement that no claim supports is a blockingAction, not a softening.\"",
+    "Under Market neutrality: \"A statement filled in through a {{model:}} or {{product:}} token whose claim covers only one market's variant is blocking. Scope it to that market or cut it.\"",
+    "Under step 2: \"Try each top result in this run unless the niche guidance lists its site as blocked. Don't skip a page because an earlier run failed to load it.\"",
+    "Under step 2: \"Before keeping an off-topic page as a competitor, run one more query in the reader's symptom words or error text. Keep the off-topic page only if that query also finds no on-topic page, and say so.\"",
+    "Under Reason: \"State how many opened pages try to answer the reader's question. On re-review, say for each earlier optionalImprovement whether it was fixed, kept or no longer applies.\""
+  ]
+}
