@@ -1,0 +1,287 @@
+{
+  "tools": [
+    {
+      "id": "bean-to-cup-not-hot-troubleshooter",
+      "title": "Why your bean-to-cup drinks aren't hot enough",
+      "questions": [
+        {
+          "key": "brand",
+          "text": "Which machine do you have?",
+          "options": [
+            [
+              "ninja",
+              "Ninja Luxe Café"
+            ],
+            [
+              "delonghi",
+              "De'Longhi bean-to-cup"
+            ],
+            [
+              "other",
+              "Another make"
+            ]
+          ]
+        },
+        {
+          "key": "drink",
+          "text": "Which drinks come out too cool?",
+          "options": [
+            [
+              "black",
+              "Black coffee is cool too"
+            ],
+            [
+              "milk",
+              "Only milk drinks (latte, cappuccino)"
+            ]
+          ]
+        },
+        {
+          "key": "cup",
+          "text": "Do you preheat the cup before the drink goes in?",
+          "options": [
+            [
+              "no",
+              "No, it goes in cold"
+            ],
+            [
+              "yes",
+              "Yes: hot water, a rinse or the cup tray"
+            ]
+          ]
+        },
+        {
+          "key": "rinse",
+          "text": "Do you run a rinse just before brewing?",
+          "options": [
+            [
+              "no",
+              "No"
+            ],
+            [
+              "yes",
+              "Yes, every time"
+            ]
+          ]
+        },
+        {
+          "key": "setting",
+          "text": "Is the coffee temperature on its highest setting?",
+          "options": [
+            [
+              "never",
+              "No, or I've never changed it"
+            ],
+            [
+              "high",
+              "Yes, it's on the highest level"
+            ],
+            [
+              "none",
+              "My manual shows no temperature setting",
+              {
+                "brand": [
+                  "delonghi",
+                  "other"
+                ]
+              }
+            ]
+          ]
+        },
+        {
+          "key": "milkfix",
+          "text": "Have you tried a hotter milk or coffee setting and less milk?",
+          "options": [
+            [
+              "notyet",
+              "Not yet"
+            ],
+            [
+              "tried",
+              "Yes, and milk drinks are still too cool"
+            ],
+            [
+              "na",
+              "Doesn't apply: black coffee is cool too"
+            ]
+          ]
+        },
+        {
+          "key": "measured",
+          "text": "Have you measured black coffee at the spout with a thermometer?",
+          "options": [
+            [
+              "no",
+              "No, or I don't have a thermometer"
+            ],
+            [
+              "within",
+              "Yes: 70-80°C or above"
+            ],
+            [
+              "below",
+              "Yes: below 70°C"
+            ]
+          ]
+        },
+        {
+          "key": "priority",
+          "text": "How much do very hot milky drinks matter to you?",
+          "options": [
+            [
+              "most",
+              "A lot: they're nearly all I drink and must be hot"
+            ],
+            [
+              "ok",
+              "I can live with them warm"
+            ]
+          ]
+        }
+      ],
+      "results": {
+        "preheat-cup": {
+          "title": "Preheat the cup first",
+          "text": "A cold cup takes heat out of a small drink fast. Rinse the cup with hot water and empty it, or warm it on the machine's cup tray. Ninja also suggests a thinner-walled cup close to the drink's size and a water-only shot into it first. Try it for a day, then run this check again."
+        },
+        "rinse-first": {
+          "title": "Run a rinse just before you brew",
+          "text": "The machine cools within a few minutes of the last drink. De'Longhi says to press the rinse button before brewing (on LatteCrema Magnifica Evo builds, press and hold it). Ninja says to rinse the portafilter under hot water and dry the basket. Then brew and run this check again."
+        },
+        "ninja-hi": {
+          "title": "Set your Ninja's brew temperature to HI",
+          "text": "Your Ninja ships on M, the middle level, so if you never changed it you're not on the hottest. Ninja's guide: hold SIZE for 3 seconds, go to _h06 and choose HI. Some versions use a BREW TEMP button pressed before brewing, so check your manual. Then run this check again."
+        },
+        "raise-setting": {
+          "title": "Raise the temperature setting, if your model has one",
+          "text": "De'Longhi says to raise the coffee temperature in the display menu and turn off eco settings if present; your manual has the steps. Not every model has these, so check the manual rather than guess. On other makes, look for a brew temperature setting in the manual. Then run this check again."
+        },
+        "milk-ninja": {
+          "title": "Turn up your Ninja's froth temperature",
+          "text": "Ninja has a separate froth temperature setting (_h07: LO, M is the default, HI). Set it to HI, don't pick a cold-foam style if you want heat, and check the wand isn't clogged. Then run this check again."
+        },
+        "milk-carafe": {
+          "title": "Change the drink, not the machine",
+          "text": "De'Longhi keeps carafe milk below scalding on purpose: overheating spoils its fats and proteins, and the milk starts at fridge temperature. Its fix for hotter milk drinks: a higher coffee temperature, more coffee and less milk, and a preheated cup. Try those for a few days, then run this check again."
+        },
+        "contact-support": {
+          "title": "Send your reading to the manufacturer's support",
+          "text": "De'Longhi says coffee should leave the spouts at 70-80°C. No maker publishes a reading that means a fault, so we set no cut-off. If black coffee stays below that target after every step, contact your manufacturer's support with the reading and the steps you tried."
+        },
+        "ninja-descale": {
+          "title": "Descale, then test one black coffee",
+          "text": "The last step in Ninja's 'not hot enough' list is descaling, so run the descale cycle from your manual if it's due. Then test: right after a rinse, brew one black coffee into a preheated cup on HI and compare it with the first drink of the day. Measure at the spout if you have a kitchen thermometer."
+        },
+        "measure": {
+          "title": "Run one test before deciding",
+          "text": "Right after a rinse, brew one black coffee into a preheated cup on the hottest setting and compare it with the first drink of the day. If you have a kitchen thermometer, measure at the spout: De'Longhi's stated target is 70-80°C. Then run this check again with your reading."
+        },
+        "switch": {
+          "title": "Only if hot lattes matter most: consider a steam wand",
+          "text": "You've tried the cup, rinse, setting and milk fixes and your milky drinks are still too cool. A machine with a steam wand lets you heat the milk yourself; that's our judgement, and it changes how you make every drink. Our guide on steam-wand versus auto-froth machines walks through the choice."
+        },
+        "milk-by-design": {
+          "title": "Keep yours: auto-frothed milk runs cooler",
+          "text": "Milk drinks from an auto-frother stay cooler than black coffee; De'Longhi says it keeps carafe milk below scalding on purpose. If warm is livable, keep your machine with the warmer cup, the rinse and the higher setting you've set."
+        },
+        "keep": {
+          "title": "Keep your machine",
+          "text": "You've covered the cup, the rinse and the setting, and nothing points to a fault. Keep your machine with those habits. If drinks turn cool again later, run this check again."
+        }
+      },
+      "rules": [
+        {
+          "when": {
+            "cup": "no"
+          },
+          "result": "preheat-cup"
+        },
+        {
+          "when": {
+            "rinse": "no"
+          },
+          "result": "rinse-first"
+        },
+        {
+          "when": {
+            "brand": "ninja",
+            "setting": "never"
+          },
+          "result": "ninja-hi"
+        },
+        {
+          "when": {
+            "setting": "never"
+          },
+          "result": "raise-setting"
+        },
+        {
+          "when": {
+            "brand": "ninja",
+            "drink": "milk",
+            "milkfix": "notyet"
+          },
+          "result": "milk-ninja"
+        },
+        {
+          "when": {
+            "brand": "ninja",
+            "drink": "milk",
+            "milkfix": "na"
+          },
+          "result": "milk-ninja"
+        },
+        {
+          "when": {
+            "drink": "milk",
+            "milkfix": "notyet"
+          },
+          "result": "milk-carafe"
+        },
+        {
+          "when": {
+            "drink": "milk",
+            "milkfix": "na"
+          },
+          "result": "milk-carafe"
+        },
+        {
+          "when": {
+            "measured": "below"
+          },
+          "result": "contact-support"
+        },
+        {
+          "when": {
+            "brand": "ninja",
+            "drink": "black",
+            "measured": "no"
+          },
+          "result": "ninja-descale"
+        },
+        {
+          "when": {
+            "drink": "black",
+            "measured": "no"
+          },
+          "result": "measure"
+        },
+        {
+          "when": {
+            "drink": "milk",
+            "priority": "most"
+          },
+          "result": "switch"
+        },
+        {
+          "when": {
+            "drink": "milk"
+          },
+          "result": "milk-by-design"
+        }
+      ],
+      "default": "keep"
+    }
+  ],
+  "skipped": []
+}
