@@ -4,7 +4,18 @@
   "note": "Leads opened and read by the operator session 2026-12-23, all Mumsnet (UK). (1) SesameLeafChomper, 2026-03-08, https://www.mumsnet.com/index.php/talk/am_i_being_unreasonable/5500544-help-me-choose-a-coffee-machine-please : 11 years with a De'Longhi bean-to-cup, 'the only downside is that the coffee isn't scalding hot'; same thread Coconutter24, 2026-03-08, a recent Ninja: 'My only complaint is even of the highest setting the coffee isn't hot enough' (same thread). (2) WineBeforeWhine, 2025-11-22, https://www.mumsnet.com/talk/_chat/5433494-coffee-machines?page=2 : moved from Nespresso to a De'Longhi Rivelia (named 2026-02-25), 'find the coffee isn't as hot as from the Nespresso. And I've set it to high.' (3) MermaidMummy06, 2025-08-09, https://www.mumsnet.com/talk/_chat/5388319-are-bean-to-coffee-machines-worth-it?page=2 : De'Longhi Magnifica owner, 'I froth my own milk, because the auto milk carafes just aren't hot enough.' Support, not counted: Best Buy Q&A (US) on the Ninja Luxe Café Premier, Elayne (dated only '1 year ago') asks whether the coffee is truly hot; the SharkNinja answer names three brew temperature settings (BREW TEMP button). Keep path sources: De'Longhi support 'The coffee is not hot enough' per model (e.g. https://support.delonghi.com/en/distinta/The-coffee-is-not-hot-enough-2735, Magnifica Evo and ESAM4200 versions), De'Longhi UK FAQ on milk temperature (https://www.delonghi.com/en-gb/faqs/What-is-the-temperature-of-the-milk-on-an-automatic-bean-to-cup-machine/a/33750 : raise coffee temperature in the menu, pre-heat the cup, more coffee less milk). The ninja-luxe-cafe-premier card has no brew-temperature claim yet. All owners UK: find a dated US owner (Woot Ninja or Magnifica threads). Overlap: not the open ageing bean-to-cup seed (service or replace) nor the Ninja grinder guide; no published guide covers drink temperature.",
   "by": "root",
   "at": "2026-12-23T12:22:56.321Z",
-  "status": "open",
-  "considered": 0,
-  "itemIds": []
+  "status": "used",
+  "considered": 1,
+  "itemIds": [
+    "bean-to-cup-coffee-not-hot-enough-setting-habit-or-switch"
+  ],
+  "attempts": [
+    {
+      "at": "2026-12-23T12:31:59.279Z",
+      "cards": [
+        "bean-to-cup-coffee-not-hot-enough-setting-habit-or-switch"
+      ],
+      "why": "Became bean-to-cup-coffee-not-hot-enough-setting-habit-or-switch. I opened all three Mumsnet threads. Two posters count: WineBeforeWhine in her own thread, and Coconutter24 as a reply with detail. SesameLeafChomper, MermaidMummy06 (an outcome report: froths own milk) and Focalpoint (2024, older) are support only. The Best Buy Ninja Luxe Q&A loaded twice but only has a would-be buyer (Elayne). I found no dated US owner. Overclockers UK and MSE returned 403 or had no matching thread. All counting signals are from Mumsnet, so the judge may score it low. I narrowed the question to coffee temperature, the problem the posters describe, and kept milk and switching machines as decision branches."
+    }
+  ]
 }

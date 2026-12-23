@@ -4,8 +4,8 @@
   "note": "Leads opened and read by the operator session 2026-12-23. (1) Overclockers UK espresso thread p.534 (UK forum), https://forums.overclockers.co.uk/threads/siliconslaves-how-to-make-espresso-thread.17887005/page-534 : alex24, 2025-09-08, 'Has anyone tried installing or even seen the Gaggimate yet?' and 'Without a PID it's just a bit of a faff to get really consistent results' (9 bar OPV mod done, 'It's easy to run out of steam too'); Begbie, 2025-09-08, paid GBP 80 and will 'probably keep the gaggia forever' (keep path); Cleisthenes, 2025-09-09, steaming for two milk drinks: 'it doesn't have enough puff'; Raymond Lin, 2025-09-09, wants only 'a more stable temperature', finds the Gaggimate 'a lot more complicated than plug and play'. (2) Singletrack 'Coffee machines' (UK forum), https://singletrackworld.com/forum/off-topic/coffee-machines-2/ : redmex, 2026-11-20, opened the thread: a Gaggia Classic and a Rancilio Silvia both needing refurbs, bought a GBP 185 Bambino Plus and a grinder to retire them, asks 'Anyone else moved with the times?'; quarkfark, 2026-11-20, a Classic unused for 18 months because their partner wants a self-cleaning machine. Card gaggia-classic-e24 has the E24 manuals; the Gaggimate docs (docs.gaggimate.eu) say what the kit involves. The move-up-to-prosumer journey names Gaggia Classic owners; this one stays at a similar cost (keep, mod, or a modest modern machine), unlike the rejected single-boiler-owner-dual-boiler-worth-it-for-your-drinks. Not the published Gaggia no-pressure fault guide. No US owner yet.",
   "by": "root",
   "at": "2026-12-23T10:37:42.562Z",
-  "status": "open",
-  "considered": 2,
+  "status": "no-demand",
+  "considered": 3,
   "itemIds": [],
   "attempts": [
     {
@@ -17,6 +17,11 @@
       "at": "2026-12-23T12:16:27.703Z",
       "cards": [],
       "why": "No card this run: fewer than two counting signals I could read. Overclockers UK p.534 (alex24, Cleisthenes, Raymond Lin) returned HTTP 403, so it can't count. Opened Singletrack off-topic 'Coffee machines' (2026-11-20; no better UK source loaded for this): redmex opened the thread but had already bought a Bambino Plus to retire a Classic and a Silvia (already decided, support only); quarkfark's Classic has sat unused for 18 months and they ask about easy-to-clean machines. That is one possible signal, but it's about cleaning effort, not temperature, steam or PID. A Coffee Time search for 'Gaggia Classic' (sorted newest) found no owner asking whether to refurb, mod or retire one: only nostalgia threads (3985, 3868) and sale listings. US searches turned up only YouTube restoration videos with no located commenters. Next run: try Overclockers again, or Woot and TexAgs threads on the Gaggia Classic Pro."
+    },
+    {
+      "at": "2026-12-23T12:31:59.278Z",
+      "cards": [],
+      "why": "No card this run. Overclockers UK page 534 (alex24, Cleisthenes, Raymond Lin) returned 403, so none of those posts can count. I opened the Singletrack 'Coffee machines' thread: redmex (2026-11-20) has already decided (bought a £185 Bambino Plus to retire the Classic and Silvia), so it is support only. quarkfark's Classic has sat unused for 18 months, and they aren't weighing service, a PID or a new machine. somafunk describes 1990s-2015 machines, an old experience. A Coffee Time search for 'gaggia classic' found no owner asking this. A web search for Gaggia Classic PID-or-upgrade threads returned only Home-Barista and Coffee Forums UK (both unreadable from here) and vendor pages. No US owner. The seed stays open."
     }
   ]
 }

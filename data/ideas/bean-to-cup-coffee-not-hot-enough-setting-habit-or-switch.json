@@ -1,0 +1,51 @@
+{
+  "id": "bean-to-cup-coffee-not-hot-enough-setting-habit-or-switch",
+  "seedId": "2026-12-23-the-coffee-or-milk-drinks-from-my-bean-to-cup-de-longhi-sage",
+  "question": "My bean-to-cup makes coffee that isn't hot enough even with the temperature set to high, so is there anything that makes it hotter, or do I have to live with it?",
+  "audience": "UK owners of an automatic bean-to-cup machine (De'Longhi, Ninja Luxe Café or similar, including people who recently moved from Nespresso) whose drinks come out warm rather than hot even on the highest temperature setting. Bean-to-cup machines with the same settings are sold in the US.",
+  "market": "GB",
+  "language": "en",
+  "pain": "Drinks from the machine come out hot but not 'hot hot', even with the temperature set to high, and some owners find them cooler than their old Nespresso.",
+  "decision": "Fix it with settings and habits (pre-heated cups, a rinse before brewing, the temperature menu, less milk or milk frothed separately), have the machine checked if the coffee is far below De'Longhi's stated 70-80°C at the spouts, or keep it as it is. Moving to a machine with a steam wand is only the last option.",
+  "contentType": "troubleshooter-tool",
+  "demand": {
+    "kind": "qualitative",
+    "signals": [
+      {
+        "url": "https://www.mumsnet.com/talk/_chat/5433494-coffee-machines?page=2",
+        "date": "2025-11-22",
+        "note": "UK (Mumsnet). WineBeforeWhine opened this thread on 2025-10-26, tired of Nespresso after 20 years. In a later post in her own thread she says she enjoys the new machine but finds the coffee isn't as hot as from the Nespresso, even though she has set it to high. Counting: her own problem, still unresolved in the post."
+      },
+      {
+        "url": "https://www.mumsnet.com/index.php/talk/am_i_being_unreasonable/5500544-help-me-choose-a-coffee-machine-please",
+        "date": "2026-03-08",
+        "note": "UK (Mumsnet). Reply in a help-me-choose thread. Coconutter24 has a Ninja that grinds the beans and froths the milk. Their only complaint is that even on the highest setting the coffee isn't hot enough: 'it's hot but not hot hot'. Counting as a replier's own problem, described with detail (highest setting tried). Same thread, support only: SesameLeafChomper, 11 years with a De'Longhi bean-to-cup, says the only downside is that the coffee isn't scalding hot."
+      },
+      {
+        "url": "https://www.mumsnet.com/talk/_chat/5388319-are-bean-to-coffee-machines-worth-it?page=2",
+        "date": "2025-08-09",
+        "note": "UK (Mumsnet). Support only: an outcome report. MermaidMummy06, a De'Longhi Magnifica owner, says they froth their own milk because the auto milk carafes aren't hot enough, which is the workaround they already settled on."
+      },
+      {
+        "url": "https://www.mumsnet.com/talk/_chat/5043135-bean-to-cup-coffee-machines?page=1",
+        "date": "2024-04-04",
+        "note": "Older: Mumsnet (UK). Focalpoint says their De'Longhi's coffee is just not hot enough, so they have mostly gone back to instant. In the same thread, CormorantStrikesBack mentions a 'secret way of turning the temp up'. Support only because it is older than 24 months."
+      },
+      {
+        "url": "https://www.bestbuy.com/site/questions/ninja-luxe-caf-premier-series-3-in-1-espresso-coffee-and-cold-brew-machine-with-grinder-and-scale-and-hands-free-frother-stainless-steel/12743564?page=2",
+        "date": "2025-12-23",
+        "note": "US (Best Buy). Approximate date from age '1 year ago'. Support only: Elayne, a would-be buyer who doesn't say she owns it, asks whether the Ninja Luxe's coffee and espresso come out truly hot and whether the temperature can be raised. The SharkNinja answer names three brew temperature settings on a BREW TEMP button. Also checked: Overclockers UK (403), MoneySavingExpert (no matching thread found) and Best Buy's other Ninja Luxe Q&A page (the same question). No owner thread outside Mumsnet turned up, so all counting signals are from one site."
+      }
+    ]
+  },
+  "competitorGap": "De'Longhi's Magnifica Evo support page 'The coffee is not hot enough' (opened) gives one cause, cups not pre-heated, and one fix: rinse the cups or run a rinse cycle. It says the coffee should leave the spouts at 70-80°C, but it doesn't mention the temperature setting, milk drinks, or when to call service. The Best Buy answer for the Ninja Luxe only names the BREW TEMP button. Snippet only (not opened): De'Longhi's UK FAQ on milk temperature, and older forum threads where owners measured 65-72°C. No page puts the causes in order (cold cup, idle machine, temperature menu, milk dilution, carafe milk temperature, a real fault) or says what reading means the machine needs a service rather than a new habit.",
+  "valueAdd": "A short diagnosis order an owner can follow with a kitchen thermometer: pre-heat the cup and run a rinse, then check the temperature menu, then measure at the spout against the maker's 70-80°C. Then cut the milk-to-coffee ratio or froth the milk separately for milky drinks, and a clear reading that means 'book a service'. The default answer is to keep the machine. Switching to a steam-wand machine is offered only to people for whom very hot milky drinks matter most and no setting gets close.",
+  "commercialPath": [
+    "standalone milk frother",
+    "kitchen thermometer"
+  ],
+  "overlapsWith": [
+    "barista-express-impress-or-more-automatic-machine-for-milk-drinks",
+    "barista-express-impress-or-automatic-machine-for-milk-drinks"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "id": "2026-12-23T12-31-59-275Z-check",
+  "agent": "idea",
+  "source": "check",
+  "at": "2026-12-23T12:31:59.275Z",
+  "itemIds": [
+    "bean-to-cup-coffee-not-hot-enough-setting-habit-or-switch"
+  ],
+  "findings": [
+    {
+      "severity": "minor",
+      "problem": "bean-to-cup-coffee-not-hot-enough-setting-habit-or-switch: signal from 2024-04-04 is older than 24 months (https://www.mumsnet.com/talk/_chat/5043135-bean-to-cup-coffee-machines?page=1)",
+      "evidence": "deterministic check",
+      "suggestion": "Address in the prompt if it recurs."
+    }
+  ],
+  "addressedBy": null
+}
