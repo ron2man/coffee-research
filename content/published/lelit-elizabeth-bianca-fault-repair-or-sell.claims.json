@@ -1,0 +1,107 @@
+{
+  "slug": "lelit-elizabeth-bianca-fault-repair-or-sell",
+  "itemId": "lelit-dual-boiler-out-of-warranty-fault-diagnose-repair-or-replace",
+  "claims": [
+    {
+      "statement": "Of the five owner threads read, only one ended with a confirmed fix: a replaced safety valve stopped steam bubbling into the tank on an Elizabeth V3; the other four (recurring venting, water under the tray, dead after a wiring error, a Bianca steam boiler with no power) posted no resolution or confirmed cause.",
+      "claimIds": [
+        "lelit-elizabeth/owner-steam-into-tank-valve-fixed",
+        "lelit-elizabeth/owner-steam-into-tank-recurring",
+        "lelit-elizabeth/owner-water-under-tray-unresolved",
+        "lelit-elizabeth/owner-dead-after-wiring-error",
+        "lelit-bianca/owner-steam-boiler-no-power"
+      ]
+    },
+    {
+      "statement": "In Great Britain Lelit gives a voluntary 2-year manufacturer guarantee from original purchase. Claims go to Lelit Customer Support directly and are not available through retailers.",
+      "claimIds": [
+        "lelit-elizabeth/guarantee-gb-claim-route"
+      ]
+    },
+    {
+      "statement": "In the US, LELIT gives a 12-month limited warranty from purchase. To claim, the owner contacts LELIT Consumer Support with proof of purchase.",
+      "claimIds": [
+        "lelit-elizabeth/warranty-us-claim-route"
+      ]
+    },
+    {
+      "statement": "The PL92T manual says: 'In the event of any fault or malfunction, do not attempt to carry out repairs. Switch the appliance off, remove the plug and contact the Service Centre.' It accepts no liability for repairs not carried out by authorised service centres or for tampering with any of the appliance components, and says the warranty will be void in those cases. It also says to contact an authorised technician or the nearest service centre for any problem.",
+      "claimIds": [
+        "lelit-elizabeth/manual-no-home-repairs"
+      ]
+    },
+    {
+      "statement": "The PL162T manual says that in the event of any fault or malfunction the owner should not attempt to carry out repairs, but switch the appliance off, remove the plug and contact the Service Centre. It accepts no liability for repairs not carried out by authorised service centres or for tampering with any of the appliance components, and says the warranty will be void in those cases.",
+      "claimIds": [
+        "lelit-bianca/manual-no-home-repairs"
+      ]
+    },
+    {
+      "statement": "The PL92T manual's display alarms include three for the steam boiler: 03 (the steam boiler filling phase has exceeded the maximum time of 150 seconds), 04 (steam boiler temperature probe in short circuit) and 05 (steam boiler temperature probe faulty or disconnected). With 04 or 05 the steam boiler functions are disabled and the machine can still dispense coffee and hot water. For all three the manual says to contact the service center. A separate missing-water alarm asks the owner to refill the tank with water at room temperature.",
+      "claimIds": [
+        "lelit-elizabeth/manual-steam-boiler-alarms"
+      ]
+    },
+    {
+      "statement": "The PL162T manual's display alarms include three for the steam boiler: 03 (the steam boiler filling phase has exceeded the maximum time of 150 seconds), 04 (steam boiler temperature probe in short circuit) and 05 (steam boiler temperature probe faulty or disconnected). With 04 or 05 the steam boiler functions are disabled and the manual says the machine 'will be able to dispense just coffee'. For all three it says to contact the service center. A separate missing-water alarm asks the owner to refill the tank.",
+      "claimIds": [
+        "lelit-bianca/manual-steam-boiler-alarms"
+      ]
+    },
+    {
+      "statement": "The PL162T programming menu has a 'Steam boiler enabling/disabling' parameter. With the steam boiler set to OFF, hot water and steam are not available and the display shows an 'E' symbol for 'Economy' mode. In stand-by (programmable from 30 to 540 minutes, or OFF), the steam boiler is switched off and the coffee boiler is held at 70 °C after the set time without use, and an icon shows every 5 seconds.",
+      "claimIds": [
+        "lelit-bianca/manual-steam-boiler-switch"
+      ]
+    },
+    {
+      "statement": "In the PL92T manual edition read, the programming menu lists seven parameters, including steam boiler on/off.",
+      "claimIds": [
+        "lelit-elizabeth/manual-coffee-temp-range"
+      ]
+    },
+    {
+      "statement": "The PL92T and PL162T manuals' troubleshooting tables cover six problems. For no power, the home checks are only the power cord plugs; a damaged power cable goes to the service centre. For a set temperature not reached, an interrupted circuit breaker or an LCC that isn't working both go to the service centre. For no steam, the only listed fix is clearing the hole at the end of the steam wand with a needle. The tables have no entry for steam venting into the water tank, water under the drip tray or a leak.",
+      "claimIds": [
+        "lelit-elizabeth/manual-troubleshooting-scope",
+        "lelit-bianca/manual-troubleshooting-scope"
+      ]
+    },
+    {
+      "statement": "Clive Coffee's help article for an Elizabeth steam boiler that fails to heat says to unplug the machine and let it cool, remove the top panel (T20 Torx), and find the two safety switches on top of the steam boiler. Fully pressing each switch's centre button gives a slight click if it had tripped. If neither had tripped and the boiler still won't heat, test continuity across the two spade connectors of each switch: 'A lack of continuity, even when the center button is fully depressed, indicates a faulty safety switch'.",
+      "claimIds": [
+        "lelit-elizabeth/merchant-clive-steam-safety-switches"
+      ]
+    },
+    {
+      "statement": "An owner of an Elizabeth V3, about four years old, reported the steam boiler 'bubbling' steam into the water tank once at temperature. A reply identified the safety valve. The owner replaced the safety valve and reported that the hissing had stopped.",
+      "claimIds": [
+        "lelit-elizabeth/owner-steam-into-tank-valve-fixed"
+      ]
+    },
+    {
+      "statement": "An owner of an Elizabeth v1, almost six years old, reported steam going back through the return line into the tank. A safety valve replacement had fixed the same fault the year before. The owner descaled and fitted a new valve; later the new valve was still opening at start-up or when the boiler refilled. They suspected the temperature or fill probe. No resolution was posted.",
+      "claimIds": [
+        "lelit-elizabeth/owner-steam-into-tank-recurring"
+      ]
+    },
+    {
+      "statement": "An owner reported water under the Elizabeth's drip tray, then on the counter. Following a test run with the steam boiler off (if the problem persists it can only be the group), they found the machine behaved normally with the steam boiler off. Replies suggested a perished seal, possibly the heating-element seal. The owner said it might be beyond their repair skills. No cause was confirmed.",
+      "claimIds": [
+        "lelit-elizabeth/owner-water-under-tray-unresolved"
+      ]
+    },
+    {
+      "statement": "An owner of a four-year-old Elizabeth replaced the brew boiler to group gasket, then connected a cable to the wrong prong of the brew boiler solenoid. On power-up it shorted out and blew the circuit breaker in their house. After moving the cable back, 'nothing happens at all'. A reply said it 'May have blown a PCB'. No resolution was posted.",
+      "claimIds": [
+        "lelit-elizabeth/owner-dead-after-wiring-error"
+      ]
+    },
+    {
+      "statement": "A UK owner reported a Bianca steam boiler 'not functioning' with no power to the element. A shop that specialises in another brand checked the elements, found no scale, and declined to order multiple non-returnable electrical parts, so the owner collected it unrepaired. A reply asked whether the service boiler had been switched off by mistake. No outcome was posted.",
+      "claimIds": [
+        "lelit-bianca/owner-steam-boiler-no-power"
+      ]
+    }
+  ]
+}
