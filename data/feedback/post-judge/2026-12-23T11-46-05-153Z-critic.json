@@ -1,0 +1,110 @@
+{
+  "id": "2026-12-23T11-46-05-153Z-critic",
+  "agent": "post-judge",
+  "source": "critic",
+  "at": "2026-12-23T11:46:05.153Z",
+  "itemIds": [
+    "ageing-mara-x-slow-heat-up-which-part-first",
+    "gaggia-classic-no-pressure-pump-solenoid-or-blockage",
+    "hopper-grinder-under-wall-cabinet-clearance",
+    "hard-water-stop-bottled-countertop-ro-or-keep-bottles",
+    "barista-express-impress-or-more-automatic-machine-for-milk-drinks"
+  ],
+  "findings": [
+    {
+      "severity": "major",
+      "itemIds": [
+        "gaggia-classic-no-pressure-pump-solenoid-or-blockage",
+        "hard-water-stop-bottled-countertop-ro-or-keep-bottles"
+      ],
+      "problem": "First reviews aren't complete, so a second review finds a new blocking problem after the only revision has been used, and the item drops to needs_human. In the Gaggia post, the first review flagged the 9 bar error in the body but never read the embedded tool, which contained the same error. The second review found it in the tool and the item went to a human. In the hard-water post, the first review asked for litres next to every gallon figure but didn't flag the RO branch's metric-only counter and height. The second review blocked on that one phrase and sent the item to a human.",
+      "evidence": "Gaggia second review: \"content/tools/gaggia-classic-no-flow-troubleshooter.json still has the error the body just dropped… 'Around 9 bar or more' / 'Well below 9 bar'\". The first review never mentions the tool. Hard-water second review: \"as long as you have about 35 × 23 cm of counter and 46 cm of height… fails the niche's dual-unit rule\". The first review's units action covered gallons only.",
+      "suggestion": "On a first review, Read every `{{tool …}}` the body embeds and judge the tool's text like the body. Sweep every measurement the reader acts on (cm, mm, in, L, gal, °, kg, lb) in one pass, the way the hopper-grinder first review did, so that one revision fixes everything."
+    },
+    {
+      "severity": "major",
+      "itemIds": [
+        "ageing-mara-x-slow-heat-up-which-part-first"
+      ],
+      "problem": "In the pass review, the judge noticed that a page it opened contradicts a factual statement in the draft and left the fix optional. Its prompt says a factual statement that an opened page contradicts is a blocking action. This is the same pattern as the open 2026-12-17 finding (Kaffeemacher figure), so that prompt change hasn't taken hold.",
+      "evidence": "evidenceIntegrity: \"the post repeats the retailer's 'coffee-mode sensor in the heat exchanger', while the Seattle Coffee Gear guide I opened puts the second sensor 'at the group head'… it doesn't change any step\". I fetched the SCG guide, and it says \"the Mara X has a second temperature sensor at the group head itself.\" The fix appears only as the optional item \"Consider noting that sources disagree…\".",
+      "suggestion": "Treat any draft fact that an opened page contradicts as a blockingAction, even when it is attributed or not in an action step. Make the fix the attributed counter-evidence or cutting the detail. \"It doesn't change a step\" is not a reason to downgrade it."
+    },
+    {
+      "severity": "major",
+      "itemIds": [
+        "ageing-mara-x-slow-heat-up-which-part-first"
+      ],
+      "problem": "The judge misdescribed a competitor in both runs. It says the Seattle Coffee Gear guide has no troubleshooting for weak steam. The page has a 'Steam Pressure Too High / Too Low' entry that points to OPV adjustment, which is a suspect the draft may not cover for low steam pressure.",
+      "evidence": "competitorComparison (pass): \"has no slow-heat-up, weak-steam or fault-light troubleshooting\". First review: \"has no troubleshooting for slow heat-up or weak steam\". The page I fetched says: \"Steam Pressure Too High / Too Low… If out of range, the OPV (over-pressure valve) may need adjustment — this is a service-level task.\"",
+      "suggestion": "Before writing 'has no X' about a competitor, scan the page's troubleshooting or FAQ headings for X. If the page offers a cause the draft leaves out, record it, as an optionalImprovement at least, and as blocking if it changes which part the reader suspects."
+    },
+    {
+      "severity": "major",
+      "itemIds": [
+        "ageing-mara-x-slow-heat-up-which-part-first"
+      ],
+      "problem": "The judge passed the post while saying the core diagnostic test can mislead. It said a reader could misread a healthy idle pressure as a fault, then left the fix optional. The prompt is partly to blame: one rule says an optional item a reader trips over only caps the score at 4, while the Outcome section says anything that would confuse a reader moves to blockingActions.",
+      "evidence": "readerValue reason: \"the core test asks for readings 'at 10 minutes and again at 24 minutes', but the pass mark is the warm-up peak ('never gets past 1 bar'). A reader could miss the peak and misread a healthy idle pressure.\" outcome: passed. The fix ('the highest reading you see') is optional.",
+      "suggestion": "Clarify the rule. If a step the reader acts on could lead them to the wrong diagnosis or purchase, it is blocking. Score caps without blocking are for polish (phrasing, a missing detail that doesn't change the action)."
+    },
+    {
+      "severity": "minor",
+      "itemIds": [
+        "hopper-grinder-under-wall-cabinet-clearance"
+      ],
+      "problem": "The opening and the ending give slightly different directions, and the judge kept this optional although step 8 says that kind of mismatch is blocking. The pass also went out with an empty offers box for the main recommendation. The judge disclosed that correctly in the reason.",
+      "evidence": "Optional item: \"Add the Life WAM to the closing list… so the ending matches the opening sentence 'a {{product:eureka-mignon-libra}} or a {{product:ceado-life-wam}} will physically fit… buy it'\". The readerValue reason holds the score at 4 because \"A reader comparing the two… will notice.\"",
+      "suggestion": "If the opening recommends a product that the ending's buy order leaves out, treat it as an opening/ending mismatch (blocking) and quote both sentences."
+    },
+    {
+      "severity": "minor",
+      "itemIds": [
+        "ageing-mara-x-slow-heat-up-which-part-first",
+        "barista-express-impress-or-more-automatic-machine-for-milk-drinks"
+      ],
+      "problem": "The competitor sets are thin, and the reasons don't say whether the 'at least two pages try to answer the question' condition is met. For Mara X, the three pages were a forum API endpoint, a second thread of which only 2 posts loaded and which covers a new machine, and a product guide. For the Barista Express Impress post, they were two retailer blogs (one about a different model) and one comparison. Both scored 4, so nothing passed wrongly on this, but the reasoning isn't shown.",
+      "evidence": "Mara X: \"343 (opening and final posts) loaded\". Its row: \"This is a new machine's low steam pressure\". Impress: \"Best Buy Canada, Sur La Table… retailer blogs\". Neither reason states how many of the opened pages answer the reader's question.",
+      "suggestion": "In reason, state how many opened pages try to answer the reader's question. A page where only a fraction of the posts loaded counts as partially opened, and the judge should say so."
+    },
+    {
+      "severity": "minor",
+      "itemIds": [
+        "ageing-mara-x-slow-heat-up-which-part-first",
+        "hopper-grinder-under-wall-cabinet-clearance",
+        "gaggia-classic-no-pressure-pump-solenoid-or-blockage"
+      ],
+      "problem": "Several open critic findings from 2026-12-17 now look resolved and can be closed. The judge no longer frames any market as primary. Re-reviews say whether the title makes one clear promise. Off-topic pages are dropped and replaced (Coffee Time thread 1405, iFixit 466600, Singletrack). The run-log quirk didn't come up. The contradiction-is-blocking finding is only half fixed: the hard-water post followed it, the Mara X post didn't.",
+      "evidence": "Hard-water first review made Whole Latte Love's magnesium jug blocking. I checked the page and it says \"perfect for super-automatics or machines with smaller water reservoirs\". Re-reviews: \"The title still makes one clear promise and reads cleanly in both markets\". Gaggia: \"iFixit 466600… off-topic and left out of the comparison\".",
+      "suggestion": "Close the primary-market, title re-review and off-topic competitor findings. Keep the contradiction-is-blocking finding open."
+    },
+    {
+      "severity": "minor",
+      "itemIds": [],
+      "problem": "Recent Lelit Elizabeth runs hit a 403 from 1st-line.com twice, using a fetch each time. The niche guidance names home-barista.com as blocked but no other sites.",
+      "evidence": "recentRuns 2026-12-23T11:38 and 11:42: \"https://1st-line.com/... HTTP 403 Forbidden\" in both.",
+      "suggestion": "Add 1st-line.com to the niche list of sites that return 403, next to home-barista.com."
+    }
+  ],
+  "addressedBy": null,
+  "summary": "This is a good batch. Every reason opens with the required Query/pages/links line and names each dropped page with its cause. The judge has stopped counting off-topic pages as competitors and checks the title on every re-review. Two of my three spot-checks confirmed what it wrote; the Seattle Coffee Gear Mara X guide was described wrongly in both of its runs. The main fix: first reviews miss things that later force a needs_human after one small fix (an embedded tool's content, a measurement given in one unit only). The judge also still leaves opened-page contradictions as optional in some passes.",
+  "keep": [
+    "The fixed first line of reason, followed by each dropped or skipped page and why (403, error shell, login, off-topic, home-barista rule).",
+    "Using the forum API when the Coffee Time HTML pages load an empty shell. It turns an unreachable page into a usable one.",
+    "Blocking actions that quote the current sentence and give the corrected text with both units, as in the hopper-grinder first review, which covered every gap, margin and tape height in one action.",
+    "Making a contradiction from an opened competitor blocking, as in the hard-water review's Whole Latte Love magnesium jug. The source checked out.",
+    "Accurate competitor descriptions. Complete Home Barista's 13.4 in Specialità and 10.6 in Niche Zero, and its silence on refilling, match the page.",
+    "Checking that offers fit the verdict, and telling the human in reason when a recommended purchase has no card or offer (test strips, mineral concentrate, the Libra's missing variants, the bean-to-cup branch).",
+    "When the fix lies outside the writer's reach (the embedded tool), spelling out both options and telling the human how to route it."
+  ],
+  "promptChanges": [
+    "Under How to judge: \"On a first review, Read every `{{tool …}}` the body embeds and judge its questions and results like body text. A tool that contradicts the body, or a source, is a blockingAction.\"",
+    "Under How to judge: \"On a first review, list every measurement the reader acts on and check each against the units rule in one pass. A draft gets one revision, so a units problem found only on re-review sends the item to a human.\"",
+    "Under evidenceIntegrity: \"A factual statement that a page you opened in this run contradicts is a blockingAction even when it is attributed to a source or not in an action step. Fix it with attributed counter-evidence or by cutting the detail. 'It doesn't change any step' is not a reason to make it optional.\"",
+    "Under Outcome: \"If a step the reader acts on could lead them to the wrong diagnosis or the wrong purchase (for example, a test whose pass mark doesn't match what it tells them to record), that is blocking. Score caps without blocking are only for polish.\"",
+    "Under step 2: \"Before writing that a competitor 'has no' troubleshooting, figure or advice on X, check its troubleshooting or FAQ headings for X. If it offers a cause or figure the draft lacks, record it.\"",
+    "Under Reason: \"Say how many opened pages try to answer the reader's question. If only part of a page loaded (for example 2 of 24 posts), say so.\"",
+    "Under step 8: \"If the opening recommends a product that the ending's buy order leaves out, that is an opening/ending mismatch. Quote both sentences.\"",
+    "[niche] Add: \"1st-line.com returns 403 to the fetcher. Skip it like home-barista.com.\""
+  ]
+}
