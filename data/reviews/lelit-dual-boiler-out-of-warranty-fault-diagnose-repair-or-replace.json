@@ -2,45 +2,44 @@
   "scores": {
     "readerValueVsCompetitors": {
       "score": 4,
-      "reason": "Each page opened covers one piece: warranty terms (Lelit), one Australian shop's repair offer (Eastlink), or one resealing job (Clive fill probe). The draft takes all four symptoms to one side of the machine and then to a quote (\"If you see one of these numbers, the machine has already named the fault, so go straight to the quote\"). It also gives a repair-or-sell rule. It's held at 4 because the out-of-warranty repair sentence is contradicted by a page opened this run."
+      "reason": "It settles the decision better than every page opened. The Lelit warranty pages give terms only. Clive's fill-probe article covers one leak fix. Coffee Time 3470 is one owner's valve swap. The draft goes from symptom to side of the machine to \"Get a written quote for that part plus labour\", then to a keep-or-sell rule. It gets a 4, not a 5: it leaves out the US page's out-of-warranty parts and servicer line, which would help a reader looking for a repairer, and the sources section has a confusing line about an error page."
     },
     "distinctivenessVoice": {
-      "score": 4,
-      "reason": "It argues a clear position: \"Don't sell it for parts yet\", with first-person rules like \"stop buying valves and ask a technician to check the probe and the fill side\". The voice is human throughout. The warranty paragraph reads stiffly: \"12 months in one market and 2 years in the other\"."
+      "score": 5,
+      "reason": "It commits from the first line (\"Don't sell it for parts yet\") and states its own rules plainly: \"one safety-valve replacement is a fair first quote. If the venting comes back after a new valve, stop buying valves\" and \"In my view, a boiler or element seal isn't a home job.\" The sections vary in shape and don't follow a template."
     },
     "honestyAboutLimits": {
-      "score": 4,
-      "reason": "It's plain about the gaps: \"I did not test, open or repair either machine\", \"I give no figures because I found no reliable source\", and the older manual edition. One stated limit is wrong, though: \"I found no manufacturer page about paid repairs after the warranty ends\" (the US warranty page covers this)."
+      "score": 5,
+      "reason": "It says once and plainly that \"of the five owner threads I read, only one ended with a confirmed fix\", that \"I give no figures because I found no reliable source for part prices, labour or resale values\", and that it did \"not test, open or repair either machine\". It is clear that the safety-switch steps are untested on the Bianca, and that they come from a retailer, not the manufacturer, at the owner's own risk."
     },
     "evidenceIntegrity": {
-      "score": 3,
-      "reason": "The alarms, menu settings, troubleshooting scope, Clive procedure and owner threads all match the claims closely. But \"I found no manufacturer page about paid repairs after the warranty ends\" is contradicted by lelit.com/en-us/support/warranty, which says out-of-warranty owners can buy parts or use a Lelit authorised servicer. That sentence sits in the step the reader acts on."
+      "score": 4,
+      "reason": "The body statements match the claims: the alarms 03/04/05, the Bianca's \"just coffee\" versus the Elizabeth's coffee and hot water, the 'E' Economy symbol, the stand-by range of 30 to 540 minutes, the troubleshooting-table scope, and each owner thread's outcome. The Coffee Time 3470 thread I opened confirms that the safety valve fixed the venting. One wrinkle: \"the UK support page returned an error\" sits next to a UK guarantee page that loaded this run and is listed in the sources, so a reader can't tell which page failed."
     },
     "topicFit": {
       "score": 5,
-      "reason": "It delivers the brief's thesis, \"name the failing part and price that one repair\", for an ageing, out-of-warranty Elizabeth or Bianca owner. It covers the must-includes: the display and menu tests, the no-home-repairs framing, the Bianca caveat on the safety switches, both owner cases, and the quote-vs-net-cost ending."
+      "reason": "It answers the brief's thesis directly: name the failing part, price that one repair, keep the machine by default. It covers all four symptoms, the warning against home repairs, the warranty check first, and both guide links, and it leaves out every item in leaveOut (prices, the valve pressure, the Bianca fuse, the hose-pulling test)."
     }
   },
   "wouldForward": true,
   "competitorComparison": [
     {
       "url": "https://lelit.com/en-us/support/warranty",
-      "weGiveThatTheyDont": "The Lelit warranty pages (US, plus the UK guarantee as a regional copy) give claim steps and one line on authorised servicers after expiry. They give no diagnosis and no repair-or-sell rule. We give the alarm codes, the steam-boiler-off test and a decision rule."
-    },
-    {
-      "url": "https://eastlinkespresso.com.au/lelit-coffee-machines-repair/",
-      "weGiveThatTheyDont": "An Australian shop's offer for Melbourne only, with the generic manual fault table and \"we'll tell you if it isn't worth it\". We give owners anywhere a self-check order for venting, leaks, no steam and a dead machine, and a quote-vs-net-replacement rule they can apply themselves."
+      "weGiveThatTheyDont": "Lelit's warranty pages (US, plus the GB guarantee copy) give terms and the claim process but offer no diagnosis. We give the reader the alarm codes, a free test of switching the steam boiler off to find the failing side, and a rule for repairing versus selling once the warranty is over."
     },
     {
       "url": "https://support.clivecoffee.com/en/lelit-elizabeth-fill-probe-leak",
-      "weGiveThatTheyDont": "A single procedure for resealing the fill probe, with no symptom triage, nothing on Bianca and no repair-or-replace guidance. We give the steam-boiler-off test to locate a leak, plus when to stop and get a quote."
+      "weGiveThatTheyDont": "Clive's article covers one fix: re-sealing the fill probe, with no unplug or cool-down warning. We help the reader work out which side is leaking before anything is opened, flag the manual's warning against home repairs, and say when to hand the job to a technician or sell."
+    },
+    {
+      "url": "https://coffeetime.freeflarum.com/api/discussions/3470",
+      "weGiveThatTheyDont": "One owner's thread in which a new safety valve stopped steam venting into the tank. We put that next to a case where the venting came back after a new valve, turn the pair into a stop-swapping-valves rule, and cover the other three symptoms."
     }
   ],
-  "blockingActions": [
-    "Replace \"I found no manufacturer page about paid repairs after the warranty ends, so ask {{brand:lelit-elizabeth}} support which authorised service centre covers your area\" with a sentence that matches the sources. Lelit's US warranty page says that after expiry owners can buy parts or use a Lelit authorised servicer. The UK guarantee page doesn't mention paid repairs. Either way, ask support which authorised service centre covers your area. Add a claim for the US out-of-warranty line, or cite the existing warranty-us-claim-route card if it covers that line."
-  ],
+  "blockingActions": [],
   "optionalImprovements": [
-    "Make the warranty line less stiff for the UK reader: \"12 months in one market and 2 years in the other\" could name the markets (UK and US) so readers know which applies to them.",
-    "Consider a one-line pointer in the water-under-the-tray branch saying that a steam leak at the fill-probe fitting is a known Elizabeth spot to mention to the technician (Clive's fill-probe article). Keep it a technician pointer; the brief leaves out the reseal procedure itself."
+    "Reword the sources line \"I also found no manufacturer page describing an out-of-warranty repair route in the UK: the UK support page returned an error\". The UK guarantee page loaded and is listed in the sources, so either name the page that failed or drop the clause about the error.",
+    "Once research adds a claim for the Lelit US warranty page's sentence that out-of-warranty owners \"may still buy replacement parts or have products repaired by one of LELIT authorized servicers\", add it to \"Repair or sell: the rule\", scoped to one market's warranty page, so readers know an authorised repair route exists.",
+    "Research follow-up: add Bianca warranty claims for each market, and confirm whether the Elizabeth safety-switch procedure applies to the Bianca, so Bianca owners can get past \"go straight to a quote\"."
   ]
 }
