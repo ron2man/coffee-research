@@ -1,0 +1,34 @@
+{
+  "id": "hot-water-split-test",
+  "alt": "Line drawing of an espresso machine from the front with a jug under the hot-water outlet and a cup under the empty group head, and beside it the water tank with its filter lifted out. The two water flows, the tank's water level and the filter are in red.",
+  "caption": "Start at 1. If 1 or 2 stops after a few seconds, go on to 3 and 4.",
+  "key": [
+    {
+      "text": "**Hot-water outlet.** Portafilter out, jug under it, dial to hot water. It stops by itself after 60 seconds, so a few seconds and a beep is not that.",
+      "claimIds": [
+        "barista-pro/hot-water-60s-auto-stop"
+      ]
+    },
+    {
+      "text": "**Empty group head.** No portafilter, a cup under it, press 1 CUP, as the manual has you do before every shot anyway.",
+      "claimIds": [
+        "barista-pro/purge-group-head-preheat"
+      ]
+    },
+    {
+      "text": "**Water tank.** Push it down until it locks and fill it well above MIN.",
+      "claimIds": [
+        "barista-pro/troubleshooting-no-flow-rows"
+      ]
+    },
+    {
+      "text": "**Water filter.** Lift it out of the tank and run the hot-water test again. Soak a new filter in cold water for 5 minutes before fitting it.",
+      "claimIds": [
+        "barista-pro/water-filter-soak-5-min"
+      ]
+    }
+  ],
+  "itemId": "barista-pro-stops-after-seconds-three-beeps",
+  "by": "diagrammer",
+  "at": "2026-12-23T15:36:39.270Z"
+}

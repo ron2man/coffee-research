@@ -9,7 +9,7 @@ category: "machines"
 primaryQuery: "barista pro stops after a few seconds and beeps three times"
 relatedQueries: ["barista pro beeps 3 times and stops","barista pro hot water stops after 5 seconds","barista pro shot cuts out after a few seconds","barista pro stops pouring and beeps","barista pro flow meter problem"]
 publishedAt: "2026-11-28"
-updatedAt: "2026-12-10"
+updatedAt: "2026-12-23"
 productIds: ["barista-pro"]
 offerIds: ["breville-machine-descaler"]
 tools: ["barista-pro-cutout-troubleshooter"]
@@ -27,6 +27,8 @@ The troubleshooter below asks what you've already tried and stops at your next s
 {{tool barista-pro-cutout-troubleshooter}}
 
 ## The test that splits the problem in two
+
+{{figure hot-water-split-test}}
 
 It takes about a minute. Take the portafilter out, put a jug under the hot-water outlet and turn the dial to hot water. The manual says hot water stops by itself after 60 seconds, so a full minute of flow is normal. A few seconds and a beep is not the timeout. Next, put a cup under the empty group head and press 1 CUP. The manual has you do this anyway before every shot to preheat the group.
 
