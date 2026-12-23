@@ -7,7 +7,7 @@
   "attempts": 0,
   "revisions": 0,
   "createdAt": "2026-11-27T11:20:26.781Z",
-  "updatedAt": "2026-11-29T17:05:50.665Z",
+  "updatedAt": "2026-12-23T15:36:39.270Z",
   "artifacts": {
     "idea": "data/ideas/barista-pro-stops-after-seconds-three-beeps.json",
     "idea-judge": "data/idea-scores/barista-pro-stops-after-seconds-three-beeps.json",
@@ -15,7 +15,8 @@
     "angle": "data/briefs/barista-pro-stops-after-seconds-three-beeps.json",
     "toolsmith": "data/tools/barista-pro-stops-after-seconds-three-beeps.json",
     "writer": "content/drafts/barista-pro-stops-after-seconds-three-beeps.json",
-    "post-judge": "data/reviews/barista-pro-stops-after-seconds-three-beeps.json"
+    "post-judge": "data/reviews/barista-pro-stops-after-seconds-three-beeps.json",
+    "diagrammer": "data/figures/barista-pro-stops-after-seconds-three-beeps.json"
   },
   "history": [
     {

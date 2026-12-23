@@ -1,0 +1,35 @@
+{
+  "figure": {
+    "id": "hot-water-split-test",
+    "alt": "Line drawing of an espresso machine from the front with a jug under the hot-water outlet and a cup under the empty group head, and beside it the water tank with its filter lifted out. The two water flows, the tank's water level and the filter are in red.",
+    "caption": "Start at 1. If 1 or 2 stops after a few seconds, go on to 3 and 4.",
+    "key": [
+      {
+        "text": "**Hot-water outlet.** Portafilter out, jug under it, dial to hot water. It stops by itself after 60 seconds, so a few seconds and a beep is not that.",
+        "claimIds": [
+          "barista-pro/hot-water-60s-auto-stop"
+        ]
+      },
+      {
+        "text": "**Empty group head.** No portafilter, a cup under it, press 1 CUP, as the manual has you do before every shot anyway.",
+        "claimIds": [
+          "barista-pro/purge-group-head-preheat"
+        ]
+      },
+      {
+        "text": "**Water tank.** Push it down until it locks and fill it well above MIN.",
+        "claimIds": [
+          "barista-pro/troubleshooting-no-flow-rows"
+        ]
+      },
+      {
+        "text": "**Water filter.** Lift it out of the tank and run the hot-water test again. Soak a new filter in cold water for 5 minutes before fitting it.",
+        "claimIds": [
+          "barista-pro/water-filter-soak-5-min"
+        ]
+      }
+    ],
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 480 350\" width=\"480\" height=\"350\" fill=\"none\" stroke=\"#111\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n<path d=\"M20 30h260v70H80v170H20z\"/><rect x=\"20\" y=\"270\" width=\"260\" height=\"26\"/>\n<rect x=\"130\" y=\"100\" width=\"70\" height=\"14\"/><path d=\"M150 122v14M165 128v14M180 122v14\" stroke=\"#d92b22\"/>\n<path d=\"M140 230h50v24a14 14 0 0 1-14 14h-22a14 14 0 0 1-14-14z\"/>\n<path d=\"M252 100v40\" stroke-width=\"7\"/><path d=\"M252 150v44\" stroke=\"#d92b22\" stroke-dasharray=\"6 8\"/>\n<path d=\"M228 206h48l-4 62h-40z\"/>\n<rect x=\"310\" y=\"150\" width=\"90\" height=\"140\" rx=\"8\"/><path d=\"M314 182h82\" stroke=\"#d92b22\" stroke-width=\"3\"/><path d=\"M310 262h18\" stroke-width=\"3\"/>\n<path d=\"M345 108v28M335 126l10 10 10-10\"/>\n<path d=\"M400 190L418 190\" stroke-width=\"2\" stroke-dasharray=\"2 8\"/>\n<rect x=\"422\" y=\"150\" width=\"30\" height=\"70\" rx=\"6\" stroke=\"#d92b22\"/>\n<path d=\"M258 100L294 54\" stroke-width=\"2\"/>\n<circle cx=\"306\" cy=\"40\" r=\"16\" fill=\"#111\" stroke=\"none\"/><text x=\"306\" y=\"47\" text-anchor=\"middle\" font-family=\"Helvetica, Arial, sans-serif\" font-size=\"20\" font-weight=\"700\" fill=\"#fff\" stroke=\"none\">1</text>\n<path d=\"M130 110L114 138\" stroke-width=\"2\"/>\n<circle cx=\"104\" cy=\"152\" r=\"16\" fill=\"#111\" stroke=\"none\"/><text x=\"104\" y=\"159\" text-anchor=\"middle\" font-family=\"Helvetica, Arial, sans-serif\" font-size=\"20\" font-weight=\"700\" fill=\"#fff\" stroke=\"none\">2</text>\n<path d=\"M355 292L355 306\" stroke-width=\"2\"/>\n<circle cx=\"355\" cy=\"322\" r=\"16\" fill=\"#111\" stroke=\"none\"/><text x=\"355\" y=\"329\" text-anchor=\"middle\" font-family=\"Helvetica, Arial, sans-serif\" font-size=\"20\" font-weight=\"700\" fill=\"#fff\" stroke=\"none\">3</text>\n<path d=\"M437 222L437 236\" stroke-width=\"2\"/>\n<circle cx=\"437\" cy=\"252\" r=\"16\" fill=\"#111\" stroke=\"none\"/><text x=\"437\" y=\"259\" text-anchor=\"middle\" font-family=\"Helvetica, Arial, sans-serif\" font-size=\"20\" font-weight=\"700\" fill=\"#fff\" stroke=\"none\">4</text>\n</svg>",
+    "anchor": "The test that splits the problem in two"
+  }
+}
