@@ -296,3 +296,67 @@ test('Reddit: a refused title search (HTTP 422) skips that subreddit\'s title se
   assert.equal(result.sources.reddit.newest, '2026-12-17');
   assert.equal(result.sources.reddit.note, null, 'a fresh archive needs no note');
 });
+
+test('Reddit switched off in niche.json makes no request and says why', async () => {
+  const calls = [];
+  const off = { ...niche, demand: { ...niche.demand, reddit: { enabled: false, subreddits: ['x'], latest: 5 } } };
+  const result = await collectDemand(off, { cards, fetchImpl: fakeFetch(calls), env: {}, today: '2026-12-23', redditPauseMs: 0 });
+  assert.match(result.sources.reddit.skipped, /disabled/);
+  assert.equal(result.sources.reddit.ok + result.sources.reddit.failed, 0);
+  assert.ok(!calls.some((c) => c.url.includes('arctic-shift')), 'no archive request');
+});
+
+const flarumPage = (ids, { date = '2026-12-01T10:00:00+00:00' } = {}) => ({
+  data: ids.map((id) => ({
+    type: 'discussions', id: String(id),
+    attributes: { title: id === 3 ? 'For Sale: Grinder, collection only' : `Why is my M ${id} sour?`, createdAt: id === 4 ? '2025-01-01T00:00:00+00:00' : date, commentCount: 5 },
+    relationships: { user: { data: { type: 'users', id: `u${id}` } }, firstPost: { data: { type: 'posts', id: `p${id}` } } },
+  })),
+  included: ids.flatMap((id) => [
+    { type: 'users', id: `u${id}`, attributes: { username: `owner${id}`, displayName: `Owner ${id}` } },
+    { type: 'posts', id: `p${id}`, attributes: { contentHtml: `<p>Grind <b>${id}</b>, 18 g in.</p>` } },
+  ]),
+});
+
+test('forum source: newest discussions, then a search per focus product and term, with author, date and thread URL', async () => {
+  const withForum = { ...niche, demand: { ...niche.demand, forums: [{ id: 'f', type: 'flarum', base: 'https://forum.example', market: 'GB', latest: 5, perQuery: 3, terms: ['Brand'], maxAgeDays: 90, maxRequests: 10, skipTitles: 'for sale' }] } };
+  const calls = [];
+  const fetchImpl = async (url, options) => {
+    if (url.includes('suggestqueries')) return { ok: true, json: async () => ['q', []] };
+    const u = new URL(url);
+    calls.push({ q: u.searchParams.get('filter[q]'), limit: u.searchParams.get('page[limit]'), sort: u.searchParams.get('sort'), accept: options?.headers?.Accept });
+    return { ok: true, json: async () => flarumPage(u.searchParams.get('filter[q]') ? [1, 2] : [1, 3, 4]) };
+  };
+  const result = await collectDemand(withForum, { cards, fetchImpl, env: {}, today: '2026-12-23', redditPauseMs: 0, forumPauseMs: 0 });
+  assert.deepEqual(calls.map((c) => [c.q, c.limit]), [[null, '5'], ['M', '3'], ['Brand', '3']], 'newest first, then the product by its short name, then the terms');
+  assert.ok(calls.every((c) => c.sort === '-createdAt'));
+  const st = result.sources.forums.f;
+  assert.equal(st.ok, 3);
+  assert.equal(st.requests, 3);
+  assert.equal(st.newest, '2026-12-01');
+  assert.deepEqual(result.forums[0].discussions, [{ id: '1', title: 'Why is my M 1 sour?', url: 'https://forum.example/d/1', date: '2026-12-01', author: 'owner1', replies: 4, excerpt: 'Grind 1, 18 g in.' }], 'sale listings and old threads are dropped');
+  assert.deepEqual(result.forums[1].discussions.map((d) => d.id), ['2'], 'a thread already seen in this collection is not repeated');
+  assert.equal(st.discussions, 2);
+});
+
+test('forum source: the request cap holds, failures are recorded and three in a row stop it', async () => {
+  const capped = { ...niche, demand: { ...niche.demand, forums: [{ id: 'f', type: 'flarum', base: 'https://forum.example', market: 'US', latest: 5, terms: ['a', 'b', 'c', 'd'], maxRequests: 2 }] } };
+  let n = 0;
+  const okFetch = async (url) => (url.includes('suggestqueries') ? { ok: true, json: async () => ['q', []] } : (n += 1, { ok: true, json: async () => flarumPage([1]) }));
+  const capResult = await collectDemand(capped, { cards, fetchImpl: okFetch, env: {}, today: '2026-12-23', forumPauseMs: 0 });
+  assert.equal(n, 2, 'never more than maxRequests');
+  assert.equal(capResult.sources.forums.f.requests, 2);
+
+  const down = { ...capped, demand: { ...capped.demand, forums: [{ ...capped.demand.forums[0], maxRequests: 10 }] } };
+  const failFetch = async (url) => (url.includes('suggestqueries') ? { ok: true, json: async () => ['q', []] } : { ok: false, status: 503 });
+  const result = await collectDemand(down, { cards, fetchImpl: failFetch, env: {}, today: '2026-12-23', forumPauseMs: 0 });
+  const st = result.sources.forums.f;
+  assert.equal(st.failed, 3, 'stops after three failures in a row');
+  assert.equal(st.failures.length, 3);
+  assert.match(st.error, /HTTP 503/);
+  assert.match(st.note, /did not answer/);
+
+  const off = await collectDemand({ ...niche, demand: { ...niche.demand, forums: [{ ...capped.demand.forums[0], enabled: false }] } }, { cards, fetchImpl: failFetch, env: {}, today: '2026-12-23', forumPauseMs: 0 });
+  assert.match(off.sources.forums.f.skipped, /disabled/);
+  assert.deepEqual((await collectDemand(niche, { cards, fetchImpl: failFetch, env: {}, today: '2026-12-23' })).sources.forums, {}, 'no forums configured: nothing to report');
+});
