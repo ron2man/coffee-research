@@ -2,17 +2,19 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync, readdirSync } from 'node:fs';
 import { join } from 'node:path';
-import { figureIds, figurePath, loadFigures } from '../lib/figures.mjs';
+import { figureIds, loadFigures } from '../lib/figures.mjs';
 import { loadSiteData, siteDir } from '../lib/site-data.mjs';
 import { diagram, localize, postBody } from '../lib/templates.mjs';
 
 const figures = loadFigures(siteDir);
+const handMade = Object.keys(figures).filter((id) => figures[id].source === 'site').sort();
 
 test('every diagram has alt text, a caption, and one key line per number in the drawing', () => {
   const files = readdirSync(join(siteDir, 'public/assets/figures')).map((n) => n.replace(/\.svg$/, '')).sort();
-  assert.deepEqual(files, Object.keys(figures).sort(), 'one SVG per entry in figures.json');
+  assert.deepEqual(files, handMade, 'one SVG per entry in figures.json');
+  // The diagrammer's figures (content/figures) are held to the same rules.
   for (const [id, figure] of Object.entries(figures)) {
-    const svg = readFileSync(join(siteDir, 'public', figurePath(id)), 'utf8');
+    const svg = readFileSync(figure.file, 'utf8');
     assert.ok(figure.alt?.length > 40 && figure.caption, `${id}: alt and caption`);
     assert.ok(figure.width > 0 && figure.height > 0, `${id}: size`);
     const numbers = [...svg.matchAll(/<text [^>]*>([^<]*)<\/text>/g)].map((m) => m[1]);
@@ -34,7 +36,10 @@ test('guides show the diagrams they ask for, in every market, before the sources
     }
     ids.forEach((id) => used.add(id));
   }
-  assert.deepEqual([...used].sort(), Object.keys(figures).sort(), 'no unused diagram');
+  // Hand-made diagrams are site work made for a guide; the diagrammer's wait in content/figures
+  // until their guide's publishing PR merges.
+  assert.deepEqual(handMade.filter((id) => !used.has(id)), [], 'no unused hand-made diagram');
+  for (const id of used) assert.ok(figures[id], `${id}: a guide uses a diagram that doesn't exist`);
 });
 
 test('an unknown diagram stops the build instead of leaving a gap', () => {

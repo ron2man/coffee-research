@@ -512,6 +512,69 @@ test('illustrator draws a passed guide its own drawing, without moving the item;
   assert.match(JSON.parse(readFileSync(join(root, y.artifacts.illustrator), 'utf8')).skipped, /2 attempts failed/);
 });
 
+test('diagrammer draws a briefed guide its figure before the first draft; the writer gets it; failures decline without blocking', async (t) => {
+  const { writeJsonAtomic } = await import('../state/store.mjs');
+  const root = sandbox(t);
+  const figure = fixture('diagrammer').artifact.figure;
+  const claimIds = figure.key.flatMap((line) => line.claimIds);
+  const briefed = (id) => {
+    for (const name of ['idea', 'research', 'angle']) {
+      const artifact = name === 'idea' ? ideaCard(id) : { ...fixture(name).artifact, claimIds };
+      writeJsonAtomic(join(root, `data/${name}-${id}.json`), artifact);
+    }
+    saveItem(root, { ...newItem({ id, niche: 'coffee', status: 'briefed', by: 'test' }), artifacts: { idea: `data/idea-${id}.json`, research: `data/research-${id}.json`, angle: `data/angle-${id}.json` } });
+  };
+  briefed('x');
+  const pair = allAgents.filter((a) => ['diagrammer', 'writer'].includes(a.name));
+  let input;
+  const uncited = { ...figure, key: [{ ...figure.key[0], claimIds: ['bambino-plus/us-cleaning-alert'] }, ...figure.key.slice(1)] };
+  const bad = await tick({ root, agents: pair, runner: fakeRunner({ diagrammer: (i) => { input = i; return { artifact: { figure: uncited } }; } }) });
+  assert.equal(bad.ran, 'diagrammer', 'runs before the writer');
+  assert.match(bad.error, /not one the guide's research or brief cites/);
+  assert.deepEqual(input.citableClaimIds, [...new Set(claimIds)].sort());
+  assert.match(input.style.root, /viewBox="0 0 480 H"/);
+  const good = await tick({ root, agents: pair, runner: fakeRunner({ diagrammer: () => ({ artifact: { figure } }) }) });
+  assert.deepEqual(good.assist, { target: 'x', built: [figure.id], skipped: [] });
+  assert.equal(readFileSync(join(root, `content/figures/${figure.id}.svg`), 'utf8').trim(), figure.svg.trim());
+  assert.deepEqual(JSON.parse(readFileSync(join(root, `content/figures/${figure.id}.json`), 'utf8')).key, figure.key);
+  let x = loadItems(root).items.find((i) => i.id === 'x');
+  assert.equal(x.status, 'briefed', 'status unchanged');
+  assert.equal(x.attempts, 0);
+  assert.equal(x.lastError, undefined, "the diagrammer's failure isn't shown to the writer");
+  assert.equal(JSON.parse(readFileSync(join(root, x.artifacts.diagrammer), 'utf8')).figure.svg, undefined, 'the record later agents read has no SVG');
+  let writerInput;
+  const draft = fixture('writer');
+  const [head, ...tail] = draft.artifact.body.split('\n\n');
+  const body = [head, `{{figure ${figure.id}}}`, ...tail].join('\n\n');
+  const written = await tick({ root, agents: pair, runner: fakeRunner({ writer: (i) => { writerInput = i; return { ...draft, artifact: { ...draft.artifact, body } }; } }) });
+  assert.equal(written.ran, 'writer');
+  assert.equal(written.error, undefined, written.error);
+  assert.equal(writerInput.artifacts.diagrammer.figure.id, figure.id);
+  x = loadItems(root).items.find((i) => i.id === 'x');
+  assert.equal(x.status, 'drafted');
+
+  // Two failures decline the figure; the item is not blocked and the writer goes on without one.
+  briefed('y');
+  const twice = fakeRunner({ diagrammer: () => ({ artifact: { figure: { ...figure, id: 'another-figure', svg: figure.svg.replace('>1<', '>Wand<') } } }), writer: (i) => { writerInput = i; return draft; } });
+  const first = await tick({ root, agents: pair, runner: twice });
+  assert.match(first.error, /exactly the numbers 1, 2, 3/);
+  const second = await tick({ root, agents: pair, runner: twice });
+  assert.deepEqual(second.failures[0].declined, ['figure']);
+  const y = loadItems(root).items.find((i) => i.id === 'y');
+  assert.equal(y.status, 'briefed', 'not blocked');
+  const next = await tick({ root, agents: pair, runner: twice });
+  assert.equal(next.ran, 'writer');
+  assert.match(writerInput.artifacts.diagrammer.skipped, /2 attempts failed/);
+
+  // A guide that already has a draft (a revision) keeps what its first draft had.
+  briefed('z');
+  const z = loadItems(root).items.find((i) => i.id === 'z');
+  writeJsonAtomic(join(root, 'content/drafts/z.json'), draft.artifact);
+  saveItem(root, { ...z, artifacts: { ...z.artifacts, writer: 'content/drafts/z.json' } });
+  const revision = await tick({ root, agents: pair, runner: fakeRunner({ writer: () => draft }) });
+  assert.equal(revision.ran, 'writer');
+});
+
 test('the idea judge gets what the demand collector read for each signal', async (t) => {
   const { writeJsonAtomic } = await import('../state/store.mjs');
   const root = sandbox(t);

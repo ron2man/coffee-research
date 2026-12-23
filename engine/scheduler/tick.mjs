@@ -21,6 +21,7 @@ import { categoryIds } from '../state/niche.mjs';
 import { loadCardsSync, validateCard } from '../state/knowledge.mjs';
 import { runChecks } from '../feedback/checks.mjs';
 import { addFeedback, openFeedback, readReviewState } from '../feedback/store.mjs';
+import { figureIds } from '../state/figures.mjs';
 import { applyAssist, assistCandidates, buildAssistInput, checkAssistArtifact, declineAfterFailures, previousFailuresField } from './assist.mjs';
 import { listTools } from '../state/tools.mjs';
 import { libraryCatalog } from '../library/library.mjs';
@@ -210,6 +211,7 @@ function buildInput(root, niche, agent, chosenItems, allItems) {
     return runChecks(agent.recheck.agent, [{ itemId: item.id, artifact: artifacts[agent.recheck.agent] }], {
       today: new Date().toISOString().slice(0, 10), cards, markets: niche.markets, existingContent: contentIndex(root),
       tools: new Set(listTools(root).map((tool) => tool.id)),
+      ...(niche.figures ? { figures: figureIds(root, niche.figures) } : {}),
     });
   };
   // What the demand collector already read for each card's signals (engine/demand/evidence.mjs).
@@ -668,6 +670,7 @@ export async function tick({ root = repoRoot, runner, now = new Date(), nicheId,
         cards: cardsWith(root, niche, cardChanges),
         markets: niche.markets,
         tools: new Set(listTools(root).map((tool) => tool.id)),
+        ...(niche.figures ? { figures: figureIds(root, niche.figures) } : {}),
         existingContent: contentIndex(root),
       });
       if (checks.blocking.length) {

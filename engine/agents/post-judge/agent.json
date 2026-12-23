@@ -17,7 +17,8 @@
   "inputArtifacts": [
     "idea",
     "angle",
-    "writer"
+    "writer",
+    "diagrammer"
   ],
   "artifactDir": "data/reviews",
   "runner": {

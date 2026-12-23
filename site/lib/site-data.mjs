@@ -82,7 +82,7 @@ export function loadSiteData({ root = repoRoot, mode = siteMode(), now = Date.no
 
   const categories = categoryCounts(niche.categories ?? [], posts);
   const site = {
-    name: niche.name, markets, cards, tools: loadTools(root), figures: loadFigures(siteDir), disclosure, categories, finder,
+    name: niche.name, markets, cards, tools: loadTools(root), figures: loadFigures(siteDir, root), disclosure, categories, finder,
     allCategories: niche.categories ?? [], mock: preview ? loadMock() : null, pages: new Set(),
     guideAliases: guideAliases(root),
     illustrationFile: (id) => illustrationFile(id, { siteDir, root }),

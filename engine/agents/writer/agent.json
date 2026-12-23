@@ -13,7 +13,8 @@
     "research",
     "angle",
     "post-judge",
-    "toolsmith"
+    "toolsmith",
+    "diagrammer"
   ],
   "artifactDir": "content/drafts",
   "runner": {

@@ -205,8 +205,8 @@ const SOURCES_OPEN = '<details class="sources" id="how-made">';
 
 /** A numbered diagram with its key. */
 export function diagram(id, figure) {
-  if (!figure) throw new Error(`Unknown figure ${id}: add it to site/figures.json`);
-  return `<figure class="diagram"><div class="diagram-tile"><img src="${assetUrl(figurePath(id))}" alt="${escape(figure.alt)}" width="${figure.width}" height="${figure.height}" loading="lazy"></div>
+  if (!figure) throw new Error(`Unknown figure ${id}: add it to site/figures.json or content/figures`);
+  return `<figure class="diagram"><div class="diagram-tile"><img src="${figure.file ? assetUrl(figurePath(id), figure.file) : assetUrl(figurePath(id))}" alt="${escape(figure.alt)}" width="${figure.width}" height="${figure.height}" loading="lazy"></div>
 <ol class="diagram-key">${figure.key.map((text) => `<li>${inline(text)}</li>`).join('')}</ol>
 <figcaption>Illustration. ${escape(figure.caption)}</figcaption></figure>`;
 }

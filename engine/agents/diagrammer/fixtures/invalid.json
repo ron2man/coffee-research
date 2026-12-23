@@ -1,0 +1,17 @@
+{
+  "artifact": {
+    "figure": {
+      "id": "Wand Test",
+      "alt": "short",
+      "caption": "x",
+      "key": [
+        {
+          "text": "Steam wand",
+          "claimIds": []
+        }
+      ],
+      "svg": "<svg></svg>"
+    },
+    "skipped": "both at once"
+  }
+}

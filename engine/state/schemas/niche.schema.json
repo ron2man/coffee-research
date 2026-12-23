@@ -654,6 +654,78 @@
           "type": "string"
         }
       }
+    },
+    "figures": {
+     "type": "object",
+     "additionalProperties": false,
+     "description": "House style for numbered diagrams (figures) inside guides, drawn by the diagrammer agent and checked by engine/state/figures.mjs; the hand-made ones in libraryFile/libraryDir are held to the same rules. paper: the page colour, for shapes that hide lines behind them; numberFill: the colour of the numbers on their badges.",
+     "required": [
+      "width",
+      "minHeight",
+      "maxHeight",
+      "stroke",
+      "accent"
+     ],
+     "properties": {
+      "width": {
+       "type": "integer",
+       "minimum": 1
+      },
+      "minHeight": {
+       "type": "integer",
+       "minimum": 1
+      },
+      "maxHeight": {
+       "type": "integer",
+       "minimum": 1
+      },
+      "stroke": {
+       "type": "string",
+       "pattern": "^#[0-9a-fA-F]{3,6}$"
+      },
+      "accent": {
+       "type": "string",
+       "pattern": "^#[0-9a-fA-F]{3,6}$"
+      },
+      "paper": {
+       "type": "string",
+       "pattern": "^#[0-9a-fA-F]{3,6}$"
+      },
+      "numberFill": {
+       "type": "string",
+       "pattern": "^#[0-9a-fA-F]{3,6}$"
+      },
+      "strokeWidth": {
+       "type": "number",
+       "exclusiveMinimum": 0
+      },
+      "maxBytes": {
+       "type": "integer",
+       "minimum": 500
+      },
+      "maxShapes": {
+       "type": "integer",
+       "minimum": 3
+      },
+      "maxAccents": {
+       "type": "integer",
+       "minimum": 1
+      },
+      "minKey": {
+       "type": "integer",
+       "minimum": 1
+      },
+      "maxKey": {
+       "type": "integer",
+       "minimum": 1
+      },
+      "libraryFile": {
+       "type": "string"
+      },
+      "libraryDir": {
+       "type": "string"
+      }
+     }
     }
   }
 }

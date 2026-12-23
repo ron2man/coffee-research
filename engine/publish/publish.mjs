@@ -14,6 +14,7 @@ import { runChecks } from '../feedback/checks.mjs';
 import { githubUrl, pushFilesToBranch } from '../scheduler/git.mjs';
 import { illustrationFor } from '../scheduler/assist.mjs';
 import { ILLUSTRATIONS_DIR } from '../state/illustrations.mjs';
+import { agentFigures, figureIds, figureMarkers, FIGURES_DIR } from '../state/figures.mjs';
 import { agentsDir } from '../agents/registry.mjs';
 
 export const PUBLISHED_DIR = 'content/published';
@@ -73,6 +74,7 @@ export function publishProblems(root, item) {
   const checks = runChecks('writer', [{ itemId: item.id, artifact: draft }], {
     today: new Date().toISOString().slice(0, 10), cards, markets: niche.markets,
     existingContent: contentIndex(root), tools: new Set(listTools(root).map((t) => t.id)),
+    ...(niche.figures ? { figures: figureIds(root, niche.figures) } : {}),
   });
   problems.push(...checks.blocking.map((b) => b.replace(/^[^:]+: /, '')));
   // Every guide gets its own drawing before it goes out (the illustrator, an assist agent, runs on
@@ -109,6 +111,15 @@ export function requestPublish(root, itemId, { by = 'human', now = new Date(), p
   for (const ext of ['svg', 'json']) {
     const path = `${ILLUSTRATIONS_DIR}/${drawing?.id}.${ext}`;
     if (drawing?.id && existsSync(join(root, path))) files[path] = readFileSync(join(root, path), 'utf8');
+  }
+  // Likewise the diagrammer's figures the post shows (hand-made ones are already in site/).
+  const agentMade = agentFigures(root);
+  for (const id of new Set(figureMarkers(draft.body))) {
+    if (!agentMade[id]) continue;
+    for (const ext of ['svg', 'json']) {
+      const path = `${FIGURES_DIR}/${id}.${ext}`;
+      if (existsSync(join(root, path))) files[path] = readFileSync(join(root, path), 'utf8');
+    }
   }
   const branch = `publish/${draft.slug}`;
   const title = `Publish: ${draft.slug}`;

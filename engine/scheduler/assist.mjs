@@ -3,13 +3,16 @@
 //   tools         the toolsmith builds the interactive tools (pickers / troubleshooters) a brief or
 //                 draft asks for, before the writer writes (or rewrites) the post;
 //   illustration  the illustrator draws a passed guide its own line drawing before its publishing
-//                 pull request opens (engine/state/illustrations.mjs).
+//                 pull request opens (engine/state/illustrations.mjs);
+//   figure        the diagrammer draws a briefed guide's numbered diagram before the writer writes the
+//                 first draft, so the text and the judge see it (engine/state/figures.mjs).
 import { existsSync } from 'node:fs';
 import { join } from 'node:path';
 import { readJson, saveItem, writeJsonAtomic, writeTextAtomic } from '../state/store.mjs';
 import { artifactForInput } from '../state/artifact-input.mjs';
 import { listTools, toolProblems, TOOLS_DIR } from '../state/tools.mjs';
 import { drawingProblems, exampleIllustrations, ILLUSTRATIONS_DIR, svgRoot, takenIllustrationIds } from '../state/illustrations.mjs';
+import { exampleFigures, figureIds, figureProblems, FIGURES_DIR, styleForInput } from '../state/figures.mjs';
 
 const kind = (agent) => agent?.assists ?? 'tools';
 
@@ -25,6 +28,7 @@ export function missingTools(root, item, { agentName = 'toolsmith', existing = n
 /** Items in the agent's input status that need its help, oldest first. */
 export function assistCandidates({ agent, root, items, niche = null }) {
   if (kind(agent) === 'illustration') return illustrationCandidates({ agent, root, items, niche });
+  if (kind(agent) === 'figure') return figureCandidates({ agent, root, items, niche });
   const existing = new Set(listTools(root).map((t) => t.id));
   return items
     .filter((item) => item.status === agent.inputStatus)
@@ -35,6 +39,7 @@ export function assistCandidates({ agent, root, items, niche = null }) {
 
 export function buildAssistInput({ root, niche, agent, candidate }) {
   if (kind(agent) === 'illustration') return buildIllustrationInput({ root, niche, agent, candidate });
+  if (kind(agent) === 'figure') return buildFigureInput({ root, niche, agent, candidate });
   const { item } = candidate;
   return {
     niche,
@@ -68,6 +73,7 @@ export const previousFailuresField = (item, agentName) => {
 /** Returns a problem string, or null. */
 export function checkAssistArtifact(artifact, input, { agent = null, cards, markets }) {
   if (kind(agent) === 'illustration') return checkIllustration(artifact, input);
+  if (kind(agent) === 'figure') return checkFigure(artifact, input, { cards, markets });
   const asked = new Set(input.missingTools);
   const answered = [...artifact.tools.map((t) => t.id), ...artifact.skipped.map((s) => s.id)];
   const unknown = answered.filter((id) => !asked.has(id));
@@ -83,6 +89,7 @@ export function checkAssistArtifact(artifact, input, { agent = null, cards, mark
 
 export function applyAssist({ root, agent, candidate, artifact, written }) {
   if (kind(agent) === 'illustration') return applyIllustration({ root, agent, candidate, artifact, written });
+  if (kind(agent) === 'figure') return applyFigure({ root, agent, candidate, artifact, written });
   for (const tool of artifact.tools) {
     const path = `${TOOLS_DIR}/${tool.id}.json`;
     writeJsonAtomic(join(root, path), tool);
@@ -106,6 +113,7 @@ export function applyAssist({ root, agent, candidate, artifact, written }) {
  */
 export function declineAfterFailures({ root, agentName, agent = null, item, error, attempts }) {
   if (kind(agent) === 'illustration') return declineIllustration({ root, agent, item, error, attempts });
+  if (kind(agent) === 'figure') return declineFigure({ root, agent, item, error, attempts });
   const missing = missingTools(root, item, { agentName });
   const path = item.artifacts[agentName] ?? `data/tools/${item.id}.json`;
   const previous = read(root, item, agentName);
@@ -190,4 +198,70 @@ export function illustrationFor(root, item, agentName = 'illustrator') {
   if (!record) return null;
   if (record.drawing && existsSync(join(root, ILLUSTRATIONS_DIR, `${record.drawing.id}.svg`))) return { id: record.drawing.id };
   return { skipped: record.skipped ?? 'the drawing file is missing' };
+}
+
+// ── Figure: one numbered diagram per briefed guide, before its first draft ────────────────────
+
+/**
+ * Briefed items with a brief, no draft yet and no figure decision. Runs once per guide, before the
+ * first draft: a revision keeps the figure the first draft had (or its absence).
+ */
+function figureCandidates({ agent, root, items, niche }) {
+  if (!niche?.figures) return [];
+  return items
+    .filter((item) => item.status === agent.inputStatus && item.artifacts.angle && !item.artifacts.writer && !item.artifacts[agent.name])
+    .map((item) => ({ target: item.id, item }))
+    .sort((a, b) => a.item.updatedAt.localeCompare(b.item.updatedAt));
+}
+
+/** The claim IDs a guide's figure may cite: those its research and brief cite. */
+const citableClaims = (root, item) => [...new Set([...(read(root, item, 'research')?.claimIds ?? []), ...(read(root, item, 'angle')?.claimIds ?? [])])].sort();
+
+function buildFigureInput({ root, niche, agent, candidate }) {
+  const { item } = candidate;
+  return {
+    today: new Date().toISOString().slice(0, 10),
+    item: { id: item.id, status: item.status },
+    artifacts: Object.fromEntries((agent.inputArtifacts ?? []).map((name) => [name, artifactForInput(read(root, item, name))]).filter(([, v]) => v)),
+    citableClaimIds: citableClaims(root, item),
+    style: styleForInput(niche.figures),
+    examples: exampleFigures(root, niche.figures),
+    takenIds: [...figureIds(root, niche.figures)].sort(),
+    ...previousFailuresField(item, agent.name),
+  };
+}
+
+function checkFigure(artifact, input, { cards, markets }) {
+  if (!artifact.figure) return null; // skipped, with a reason
+  const problems = figureProblems(artifact.figure, { style: input.style, taken: new Set(input.takenIds), citable: new Set(input.citableClaimIds), cards, markets });
+  return problems.length ? `figure: ${problems.join('; ')}` : null;
+}
+
+function applyFigure({ root, agent, candidate, artifact, written }) {
+  const path = `${agent.artifactDir}/${candidate.item.id}.json`;
+  const at = new Date().toISOString();
+  if (artifact.figure) {
+    const { id, alt, caption, key, svg } = artifact.figure;
+    writeTextAtomic(join(root, FIGURES_DIR, `${id}.svg`), `${svg.trim()}\n`);
+    writeJsonAtomic(join(root, FIGURES_DIR, `${id}.json`), { id, alt, caption, key, itemId: candidate.item.id, by: agent.name, at });
+    // The record later agents read: what the figure shows, not its SVG.
+    writeJsonAtomic(join(root, path), { figure: { id, alt, caption, key } });
+    written.push(`${FIGURES_DIR}/${id}.svg`, `${FIGURES_DIR}/${id}.json`);
+  } else {
+    writeJsonAtomic(join(root, path), { skipped: artifact.skipped });
+  }
+  // A success clears this agent's earlier failure, so the writer isn't shown it as its own.
+  const { lastError, ...rest } = candidate.item;
+  const item = { ...rest, attempts: 0, artifacts: { ...candidate.item.artifacts, [agent.name]: path }, updatedAt: at };
+  saveItem(root, item);
+  written.push(path, `data/items/${item.id}.json`);
+  return { target: item.id, built: artifact.figure ? [artifact.figure.id] : [], skipped: artifact.figure ? [] : ['figure'] };
+}
+
+/** After repeated failures the guide goes on without a figure: the writer writes it in prose. */
+function declineFigure({ root, agent, item, error, attempts }) {
+  const path = item.artifacts[agent.name] ?? `${agent.artifactDir}/${item.id}.json`;
+  const skipped = `Not drawn: ${attempts} attempts failed the scheduler's checks (last: ${error.slice(0, 400)}). Write the guide without a figure.`;
+  writeJsonAtomic(join(root, path), { skipped });
+  return { path, declined: ['figure'], item: { ...item, artifacts: { ...item.artifacts, [agent.name]: path } } };
 }
