@@ -3,18 +3,19 @@
   "id": "bean-to-cup-coffee-not-hot-enough-setting-habit-or-switch",
   "type": "new-post",
   "niche": "coffee",
-  "status": "briefed",
+  "status": "drafted",
   "attempts": 0,
   "revisions": 0,
   "createdAt": "2026-12-23T12:31:59.281Z",
-  "updatedAt": "2026-12-23T15:19:24.120Z",
+  "updatedAt": "2026-12-23T15:22:03.508Z",
   "artifacts": {
     "idea": "data/ideas/bean-to-cup-coffee-not-hot-enough-setting-habit-or-switch.json",
     "idea-judge": "data/idea-scores/bean-to-cup-coffee-not-hot-enough-setting-habit-or-switch.json",
     "research": "data/research/bean-to-cup-coffee-not-hot-enough-setting-habit-or-switch.json",
     "angle": "data/briefs/bean-to-cup-coffee-not-hot-enough-setting-habit-or-switch.json",
     "toolsmith": "data/tools/bean-to-cup-coffee-not-hot-enough-setting-habit-or-switch.json",
-    "diagrammer": "data/figures/bean-to-cup-coffee-not-hot-enough-setting-habit-or-switch.json"
+    "diagrammer": "data/figures/bean-to-cup-coffee-not-hot-enough-setting-habit-or-switch.json",
+    "writer": "content/drafts/bean-to-cup-coffee-not-hot-enough-setting-habit-or-switch.json"
   },
   "history": [
     {
@@ -44,6 +45,13 @@
       "to": "briefed",
       "by": "angle",
       "reason": "There is a distinct contribution. Neither opened bean-to-cup competitor puts the makers' own fixes in order: which drink is cool (black or milky), cold cup, a machine that cooled after the last drink, a temperature setting left on the factory default, then milk dilution. One opened page covers drip and pod brewers instead. All of these fixes are documented by Ninja (UK owner's guide, plus a SharkNinja US answer) and De'Longhi (UK FAQs and Magnifica Evo help pages). I ran two searches: the reader's question as written, and site:reddit.com, which returned only De'Longhi help pages and an MSE thread. I then ran a third, site:mumsnet.com. Coolblue (coolblue.nl) returned 403, so I skipped its sister domains. The MoneySavingExpert thread also returned 403 and I skipped that host. I opened three pages this run: Which?, a Mumsnet thread (all 12 posts on its only page) and howtofixit.net. No source gives a reading that means 'book a service', so the post gives no fault cut-off. The 70-80 degree spout figure is presented only as De'Longhi's stated target. No milk frother or thermometer has a knowledge card, so the ending names no purchase. For readers whose milky drinks still disappoint, it links the existing guide on steam-wand versus auto-froth machines."
+    },
+    {
+      "at": "2026-12-23T15:22:03.508Z",
+      "from": "briefed",
+      "to": "drafted",
+      "by": "writer",
+      "reason": "Cards opened in full with Read this run: knowledge/machines/ninja-luxe-cafe-premier.md and knowledge/machines/delonghi-magnifica-evo.md. I cite only supported claims from these two cards. I read the unknown claims (service-threshold, temperature-menu-levels, us-guide-grinder-sections) and kept them out of `claims`. In the body they appear only as the limits of what I read: no published fault reading, and the Magnifica Evo's temperature menu and eco setting are unconfirmed.\n\nScoping: every Ninja guide claim has the GB variant ID, so the body calls it \"one edition of the owner's guide\". The default M level is only stated for that edition. The US BREW TEMP point is attributed to a manufacturer representative's answer on a retailer Q&A page. The De'Longhi FAQs are en-gb only, so the body calls them \"one regional edition\". The 70-80 °C target is also attributed to the model-scoped ECAM29X.2Y/3Y help page, which is in that claim's evidence. I left out the FAQ's warm-up and outlet advice and the Eco Mode hypothesis, as the brief's leaveOut asks.\n\nofferIds is empty. The brief's touchpoints are both dont-buy, and the verdict is to keep the machine. No card exists for a kitchen thermometer or a standalone milk frother, and the post recommends buying neither. The Breville descaler card doesn't fit these machines. Research requests: (1) a US Ninja ES601 owner's guide copy, to check the default brew temperature and the 'Coffee is not hot enough' entry; (2) the Magnifica Evo full manual, for its temperature menu and eco setting; (3) the en-us De'Longhi milk-temperature and increase-temperature FAQs, so the body can drop the regional scoping.\n\nNo card statement contains the phrase the lint bans, so none was reworded. Checks I ran: no bare brand or product names outside tokens (outside the sources section), no market names outside the sources section, both units on °C figures, 0 inline links, title 59 characters with no tokens (so no seoTitle), and the description at 143 characters."
     }
   ]
 }

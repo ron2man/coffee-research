@@ -1,0 +1,81 @@
+{
+  "title": "Bean-to-cup coffee not hot enough? Try the free fixes first",
+  "slug": "bean-to-cup-coffee-not-hot-enough-setting-habit-or-switch",
+  "description": "Bean-to-cup drinks warm, not hot? A short check order: cup, rinse, temperature setting, milk ratio, and what to tell support if it stays cool.",
+  "market": "GB",
+  "language": "en",
+  "primaryQuery": "bean to cup coffee not hot enough",
+  "relatedQueries": [
+    "how to make bean to cup coffee hotter",
+    "bean to cup latte not hot enough",
+    "ninja luxe cafe coffee not hot",
+    "delonghi coffee not hot enough",
+    "bean to cup milk not hot"
+  ],
+  "productIds": [
+    "ninja-luxe-cafe-premier",
+    "delonghi-magnifica-evo"
+  ],
+  "offerIds": [],
+  "tools": [
+    "bean-to-cup-not-hot-troubleshooter"
+  ],
+  "body": "Whether you have a {{product:ninja-luxe-cafe-premier}}, a {{product:delonghi-magnifica-evo}} or another bean-to-cup, keep it and work through the cup, the timing and the settings first. The fixes these manufacturers publish for coffee that isn't hot enough are free: a preheated cup, hot water run through just before you brew, and a higher temperature setting. If only your lattes are lukewarm, part of that is deliberate, and the fix is in the recipe, not a new machine. Only if black coffee stays cool after all of it should you contact support, and then with a reading.\n\n{{tool bean-to-cup-not-hot-troubleshooter}}\n\n## Start with which drink is cool\n\nBlack coffee and milky drinks need different fixes. If your black coffee is cool too, work through the cup, the rinse and the setting below. If only lattes and cappuccinos disappoint, do the cup and the setting, then go to the milk section.\n\nHere's a test you can run on the machine you already own. Right after a rinse, brew one black coffee into a preheated cup on the hottest setting your machine has. Compare it with how the first drink of the day usually comes out. If the test drink is clearly hotter, the problem was a habit, and you now know the fix.\n\n## Black coffee: cup, rinse, setting\n\nBoth manufacturers publish a checklist. In one edition of the {{short:ninja-luxe-cafe-premier}} owner's guide, the entry \"Coffee is not hot enough\" lists five steps:\n\n1. Rinse the portafilter under hot water before grinding. The basket must be completely dry before you grind.\n2. Rinse the cup under hot water before brewing.\n3. Raise the brew temperature.\n4. Use a heated froth setting. Every froth setting is heated except cold foam, which is marked with a snowflake.\n5. Descale the machine.\n\nOne regional edition of the {{brand:delonghi-magnifica-evo}} FAQ on hotter coffee from its bean-to-cup machines also has five:\n\n1. Raise the temperature in the display menu.\n2. Press rinse before you ask for a coffee.\n3. Warm the cups on the machine's cup shelf.\n4. Or fill the cup with hot water and empty it.\n5. Turn off the eco settings if your machine has them.\n\nThe figure puts these steps in the order I'd try them.\n\n{{figure bean-to-cup-warm-drink-checks}}\n\n**The cup (1).** The manufacturer's help page for {{short:delonghi-magnifica-evo}} versions labelled ECAM29X.2Y or ECAM29X.3Y names one cause, cups that weren't preheated. It gives one fix: run the cup under the hot tap, or put it under the spouts and run a rinse cycle into it. The {{short:ninja-luxe-cafe-premier}} guide goes further. It says to pick a cup close in size to the drink and made of thinner material. It also says to run a water-only double shot through the portafilter into the cup, tip the water out, and dry the cup and portafilter before brewing. And it suggests standing the mug on the heated cup tray while the machine heats up after grinding.\n\n**Hot water through first (2).** The help page for {{short:delonghi-magnifica-evo}} versions labelled ECAM29X.6Y to ECAM29X.8Y EX:2 says the internal circuits cool down once 2-3 minutes have passed since the last coffee. Its fix is to press and hold the rinse button for a few seconds before you make the next one. The {{short:ninja-luxe-cafe-premier}} guide's version of this step is a water flush before the drink, plus the hot-water rinse of the portafilter.\n\n**The setting (3).** On the {{short:ninja-luxe-cafe-premier}}, that edition of the guide sets brew temperature in Additional Settings: hold SIZE for 3 seconds, turn the centre dial to _h06, and choose LO, M or HI. In that edition M is the factory default, so if you've never changed it, you aren't on the hottest level. The guide's troubleshooting entry calls this BREW TEMP. Separately, a manufacturer representative answering a shopper on a retailer's Q&A page said the machine has three brew temperature settings, set with a BREW TEMP button on the control panel before brewing. I couldn't read the other edition of the guide, so use whichever control your own panel and manual show, and pick the top level.\n\nOn a {{brand:delonghi-magnifica-evo}} machine, the FAQ's first step is the temperature setting in the display menu, and the full steps are in the instruction manual. I couldn't confirm that the {{short:delonghi-magnifica-evo}} has a temperature menu or an eco setting, so check your own manual before you go hunting for one. On another make, look in the manual for a coffee temperature setting.\n\n**Descaling, on the {{short:ninja-luxe-cafe-premier}}.** It's the last step on that guide's list. Do it once the free steps haven't helped, following the descale instructions in your manual.\n\n## Milky drinks: cooler on purpose (4)\n\nOne regional edition of the {{brand:delonghi-magnifica-evo}} FAQ on milk temperature explains this. It says the carafe heats milk to the level that best keeps its flavour and aroma, starting from 4-5 °C (39-41 °F) out of the fridge. Heating it further, the FAQ says, damages the milk's natural fats and proteins and gives a UHT-like taste. It gives no figure for the heated milk. So a lukewarm carafe latte isn't a sign of a fault. The FAQ's fix is in the recipe: raise the coffee temperature in the menu (see the manual), use more coffee and less milk, and preheat the cup.\n\nOn the {{short:ninja-luxe-cafe-premier}}, that edition of the guide gives froth temperature its own setting: _h07 in Additional Settings, with LO, M (the default) and HI. Its entry \"Milk froth is not hot enough\" names three things to check, in this order:\n\n1. The froth style: cold foam, marked with a snowflake, won't get hot.\n2. A clogged steam wand: take the tip off with the wrench on the cleaning brush and clear the inside with the brush's needle.\n3. The froth temperature setting itself.\n\n## When I'd choose differently\n\nIf milky drinks are nearly all you drink and they must be properly hot, the recipe changes and the froth setting may not be enough. If they didn't get close, a machine with a steam wand lets you heat the milk yourself. That's my judgement, not a manufacturer's, and it changes how you make every drink, so read {{guide:barista-express-impress-or-automatic-machine-for-milk-drinks|choosing between a steam-wand machine and an auto-froth machine for daily lattes}} before you sell anything.\n\nIf you mostly drink black coffee and the test drink came out hot, you have nothing to buy and nothing to report. Keep the warm cup and the rinse as habits.\n\n## If black coffee stays cool after every step\n\nThis is where a reading helps (5). If you have a kitchen thermometer, measure the black coffee as it leaves the spouts. The {{short:delonghi-magnifica-evo}} help page for ECAM29X.2Y/3Y versions and the regional FAQ both say coffee should leave the spouts at 70-80 °C (158-176 °F). Treat that as one manufacturer's target for its own machines, not a fault line. None of the manufacturer pages I read says which reading means a machine needs a service, and I won't invent one.\n\nIf the black coffee still seems cool after the cup, the rinse, the top setting and (on the {{short:ninja-luxe-cafe-premier}}) a descale, contact your machine's manufacturer support or the shop you bought it from. Have your receipt and model number ready, along with your reading if you took one and the list of steps you tried. A reading and a list of steps give support something concrete to judge, which a vague \"not hot enough\" doesn't.\n\n## How this guide was put together\n\nI read the manufacturers' own troubleshooting entries, settings pages and FAQs on drink and milk temperature, plus one manufacturer representative's answer on a retailer's Q&A page. I compared them and put the steps in an order an owner can follow. I did not test these machines, and I took no temperature readings myself. The Ninja steps come from the UK edition of the owner's guide (ES601UK), because I couldn't read a US edition. The US brew temperature point comes from a SharkNinja answer on Best Buy. The De'Longhi FAQs I read are from its UK site. The two Magnifica Evo help pages are model-specific. I found no manufacturer source giving a temperature that means a fault, and I couldn't confirm whether the Magnifica Evo has a temperature menu or an eco setting.\n\n- Ninja Luxe Café ES601UK owner's guide (UK edition): [ninjakitchen.ie PDF](https://www.ninjakitchen.ie/cdn/shop/files/ES601UK_IB_MP_240620_Mv1_LR.pdf?v=17205419040238184050)\n- SharkNinja answer on brew temperature settings, Best Buy Q&A (US): [bestbuy.com](https://www.bestbuy.com/site/questions/ninja-luxe-caf-premier-series-3-in-1-espresso-coffee-and-cold-brew-machine-with-grinder-and-scale-and-hands-free-frother-stainless-steel/12743564?page=2)\n- De'Longhi UK FAQ, \"Coffee temp\": [delonghi.com](https://www.delonghi.com/en-gb/faqs/Coffee-temp/a/33609)\n- De'Longhi UK FAQ, \"How can I increase the temperature of my coffee on my Bean to Cup machine\": [delonghi.com](https://www.delonghi.com/en-gb/faqs/How-can-I-increase-the-temperature-of-my-coffee-on-my-Bean-to-Cup-machine/a/8510)\n- De'Longhi UK FAQ on milk temperature on automatic bean-to-cup machines: [delonghi.com](https://www.delonghi.com/en-gb/faqs/What-is-the-temperature-of-the-milk-on-an-automatic-bean-to-cup-machine/a/33750)\n- De'Longhi help, Magnifica Evo ECAM29X.2Y/3Y, \"The coffee is not hot enough\": [support.delonghi.com](https://support.delonghi.com/en/magnifica-evo-ecam29X.2Y-ecam29X.3Y/The-coffee-is-not-hot-enough-d048)\n- De'Longhi help, Magnifica Evo ECAM29X.6Y-8Y EX:2, \"The coffee is not hot enough\": [support.delonghi.com](https://support.delonghi.com/en/magnifica-evo-ecam29X.6Y-ecam29X.8Y-EX2/The-coffee-is-not-hot-enough-b219)",
+  "claims": [
+    {
+      "statement": "The UK owner's guide's troubleshooting entry 'Coffee is not hot enough' lists five steps: preheat the portafilter by rinsing it under hot water before grinding (the basket must be completely dry before grinding); preheat the cup by rinsing it under hot water before brewing; increase the brew temperature with BREW TEMP; use a heated froth setting (all froth settings are heated except cold foam, marked with a snowflake); and descale the machine.",
+      "claimIds": [
+        "ninja-luxe-cafe-premier/gb-not-hot-enough-troubleshooting"
+      ]
+    },
+    {
+      "statement": "The UK owner's guide sets brew temperature in Additional Settings: hold SIZE for 3 seconds, turn the centre dial to _h06 and choose LO, M (the default) or HI. For a hotter drink it says to use a cup close in size to the drink and made of thinner material, and to run a water-only double shot through the portafilter into the cup, then discard the water and dry the cup and portafilter before brewing. Its Best Brewing Practices add: run a water flush before the drink to increase the brew temperature, and put the mug on the heated cup tray while the machine heats up after grinding.",
+      "claimIds": [
+        "ninja-luxe-cafe-premier/gb-brew-temp-menu-and-preheat"
+      ]
+    },
+    {
+      "statement": "The UK guide's Additional Settings include _h07 Froth Temperature (LO, M default, HI). Its 'Milk froth is not hot enough' entry says froth temperature depends on the froth style selected (COLD FOAM, marked with a snowflake, will not get hot), the steam wand may be clogged (remove the tip with the wrench on the brush and clear the inside with the brush's needle), and the froth temperature can be set to low, medium or high in _h07.",
+      "claimIds": [
+        "ninja-luxe-cafe-premier/gb-froth-temp-and-eco"
+      ]
+    },
+    {
+      "statement": "On Best Buy US, a SharkNinja Product Expert said the Ninja Luxe 'offers three brew temperature settings', and the temperature is adjusted before brewing by pressing the BREW TEMP button on the control panel.",
+      "claimIds": [
+        "ninja-luxe-cafe-premier/us-brew-temp-three-settings"
+      ]
+    },
+    {
+      "statement": "De'Longhi UK's FAQ 'Coffee temp' says the coffee 'should be reaching a temperature of between 70-80 degrees when it is coming out of the coffee spouts'; the figure is repeated on the Magnifica Evo ECAM29X.2Y-ECAM29X.3Y help page.",
+      "claimIds": [
+        "delonghi-magnifica-evo/delonghi-coffee-temp-70-80-gb"
+      ]
+    },
+    {
+      "statement": "De'Longhi's help page 'The coffee is not hot enough' for the Magnifica Evo ECAM29X.2Y-ECAM29X.3Y gives one cause, cups not preheated, and one fix: warm the cups by running them under a hot water tap or by placing them under the machine and running a rinse cycle.",
+      "claimIds": [
+        "delonghi-magnifica-evo/magnifica-evo-29x2y-not-hot-cups"
+      ]
+    },
+    {
+      "statement": "De'Longhi's help page 'The coffee is not hot enough' for the Magnifica Evo ECAM29X.6Y-ECAM29X.8Y EX:2 gives one cause: the internal circuits have cooled down because 2-3 minutes have passed since the last coffee was made. The fix is to press and hold the rinse button for a few seconds before making coffee.",
+      "claimIds": [
+        "delonghi-magnifica-evo/magnifica-evo-29x8y-not-hot-rinse"
+      ]
+    },
+    {
+      "statement": "De'Longhi UK's FAQ 'How can I increase the temperature of my coffee on my Bean to Cup machine' lists five steps: increase the temperature setting in the digital display menu (full instructions in the instruction manual); press the rinse button before requesting a coffee; pre-warm the cups on the machine's cup shelf; or add hot water to the cup and empty it before the coffee is delivered; and turn off the eco settings if present.",
+      "claimIds": [
+        "delonghi-magnifica-evo/delonghi-gb-faq-increase-temp"
+      ]
+    },
+    {
+      "statement": "De'Longhi UK's FAQ on milk temperature on an automatic bean-to-cup machine gives no figure for the heated milk. It says the carafe heats milk to a level that best preserves its flavour and aroma and that the milk starts at 4-5 C from the fridge. Overheating, it says, damages the milk's natural fats and proteins and gives a UHT-like taste. To make milk drinks hotter it suggests raising the coffee temperature in the menu (see the instruction manual), using more coffee and less milk, and preheating the cup.",
+      "claimIds": [
+        "delonghi-magnifica-evo/delonghi-gb-faq-milk-temp"
+      ]
+    }
+  ],
+  "humanData": []
+}
