@@ -4,7 +4,18 @@
   "note": "Leads opened and read by the operator session 2026-12-23. UK: (1) Highnone, Mumsnet, 2025-10-15, https://www.mumsnet.com/talk/_chat/5427871-coffee-machine-advice-please : Sage Nespresso's pump failed and it 'does not froth the milk at all'; wants convenience and fresh beans, asks 'can anyone recommend a good machine?'; replies point to a Magnifica S around GBP 300 or a Gaggia Anima. (2) Jamieg85, MoneySavingExpert, 2025-09-30, https://forums.moneysavingexpert.com/discussion/6631543/faulty-dolce-gusto-machine-advice-required : Dolce Gusto Mini-Me just under 3 years old, out of warranty, rust flaking into drinks; replies split between a new pod machine (~GBP 50), bean-to-cup (born_again: ~GBP 20/kg beans vs ~GBP 5 for 8 pods) and Nespresso; prowla calls bean-to-cup 'maybe not very money-saving'. Support: TigerInTheZoo and Gabbycat245, Mumsnet 5609124, 2026-12-12 (Gabbycat245 went from a broken bean-to-cup back to Nespresso: 'a bit of a faff with the grounds and the cleaning'). US: TexAgs Food & Spirits (Texas community, USD budgets), https://texags.com/forums/67/topics/3582078/1 : Max Power, 2025-12-02, 'My wife has a Nespresso right now and is looking to upgrade'; htxag09, 2025-12-13, 'I haven't been happy with the nespresso pods lately so still want something better' (bought a Barista Touch Impress 2026-02-03); Ag_07 (opening post, 2025-12-01, left a Keurig, budget under USD 1,000); HouseDivided06 chose a Dinamica because his wife 'would absolutely never use something that required as much work' (support). Same thread, so count it as one US site. The pods-to-espresso journey (niche.json, added 2026-12-13) covers this reader; the 11-23 rejection of uk-nespresso-to-beans-bean-to-cup-or-espresso-machine was partly 'outside the focus cluster', which no longer holds. Different from it: starts from a broken or disappointing pod machine and 'buy the same again' is a valid answer. Not the published pod-to-espresso-without-grinder-pre-ground.",
   "by": "root",
   "at": "2026-12-23T10:37:37.890Z",
-  "status": "open",
-  "considered": 0,
-  "itemIds": []
+  "status": "used",
+  "considered": 1,
+  "itemIds": [
+    "broken-or-disappointing-pod-machine-what-replaces-it"
+  ],
+  "attempts": [
+    {
+      "at": "2026-12-23T11:09:33.721Z",
+      "cards": [
+        "broken-or-disappointing-pod-machine-what-replaces-it"
+      ],
+      "why": "Became broken-or-disappointing-pod-machine-what-replaces-it. I opened the Mumsnet Highnone thread (UK, counting) and the TexAgs 'Espresso Machines - Educate Me' thread (US, counting, one signal). The MoneySavingExpert Dolce Gusto thread returned 403, so it isn't used. The Mumsnet 5609124 link returned 404, so TigerInTheZoo and Gabbycat245 couldn't be checked."
+    }
+  ]
 }

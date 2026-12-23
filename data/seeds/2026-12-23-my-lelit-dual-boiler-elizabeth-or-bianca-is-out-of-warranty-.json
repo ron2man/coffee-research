@@ -4,7 +4,18 @@
   "note": "Leads opened and read by the operator session 2026-12-23, all on Coffee Time (UK forum; dates and authors from its discussion API; cite /d/<id>). Elizabeth: (1) pdionne, 2025-12-20, https://coffeetime.freeflarum.com/d/3592 : six-year-old v1, steam back into the tank, safety valve replaced again and the fault returned, asks 'could it be the safety valve again? Is it normal to change this part every year or so?', later suspects the temperature or fill probe. (2) erkal, 2025-12-22, https://coffeetime.freeflarum.com/d/3597 : water under the drip tray and hissing near the pressure release, asks 'What shall I do?', names Bella Barista as a repair option. (3) polutropon, 2025-11-18, https://coffeetime.freeflarum.com/d/3563 : four-year-old machine shorted after a DIY group gasket job, asks 'should I just sell it for parts and buy something new'. (4) NewyChris, 2025-08-18, https://coffeetime.freeflarum.com/d/3447 : second-hand V3, steam boiler overheats and vents near 160C, a third sensor fitted under parts warranty and the fault returned. Bianca: (5) cityshlacker, 2025-06-08, https://coffeetime.freeflarum.com/d/3365 : 2022 machine out of warranty, only the power ring lights; fixed by a new LCC bought from Bella Barista. (6) Lewi, 2026-01-27, https://coffeetime.freeflarum.com/d/3639 : steam boiler element has no power, a shop wouldn't order parts, asks for a repairer in Hampshire; a reply points to the boiler's resettable fuse. More Elizabeth fault threads to check on the dual-boiler tag page: /d/3470, 3480, 3419, 3485, 3489, 3458. Do not count Coffee Time 3734: the lelit-elizabeth card already cites it. Cards lelit-elizabeth and lelit-bianca exist. Needs an official Lelit source that maps a symptom to a part (Lelit manuals, Lelit Insider) before research. No US owner yet. Overlap: the published Elizabeth guides are dial-in and bitter shots; same shape as ageing-mara-x-slow-heat-up-which-part-first but other machines and symptoms.",
   "by": "root",
   "at": "2026-12-23T10:37:40.179Z",
-  "status": "open",
-  "considered": 0,
-  "itemIds": []
+  "status": "used",
+  "considered": 1,
+  "itemIds": [
+    "lelit-dual-boiler-out-of-warranty-fault-diagnose-repair-or-replace"
+  ],
+  "attempts": [
+    {
+      "at": "2026-12-23T11:09:33.720Z",
+      "cards": [
+        "lelit-dual-boiler-out-of-warranty-fault-diagnose-repair-or-replace"
+      ],
+      "why": "Became lelit-dual-boiler-out-of-warranty-fault-diagnose-repair-or-replace. I read Coffee Time /d/3592, 3597, 3563 and 3639 through the discussion API: four counting posters, and Lewi (Hampshire) is the UK market signal. I didn't use /d/3734. I didn't read 3447 or 3365 (3365 is a fixed outcome anyway). Still no US owner, and the brief still needs an official Lelit source that maps symptoms to parts."
+    }
+  ]
 }

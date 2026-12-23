@@ -1,0 +1,46 @@
+{
+  "id": "lelit-dual-boiler-out-of-warranty-fault-diagnose-repair-or-replace",
+  "seedId": "2026-12-23-my-lelit-dual-boiler-elizabeth-or-bianca-is-out-of-warranty-",
+  "question": "My Lelit Elizabeth (or Bianca) is out of warranty and has developed a fault, so which part do I check first, can I fix it myself or find someone who will, or should I sell it for parts and replace it?",
+  "audience": "UK owners of Lelit dual-boiler machines (Elizabeth v1 to v3, Bianca) that are several years old and out of warranty. They are comfortable taking the top cover off but unsure which part has failed or who will repair it.",
+  "market": "GB",
+  "language": "en",
+  "pain": "An ageing Lelit dual boiler has started venting steam back into the tank, leaking under the drip tray, losing steam-boiler power, or has gone dead after a DIY repair. Parts and repairers are hard to find.",
+  "decision": "Do a set of safe checks myself (which valve is venting, fill probe, steam-boiler safety switches, boiler power switch), take it to a repairer, or sell it for parts and replace it. The causes differ (safety valve or probe, a leak, a tripped switch, a shorted board), but the decision order is the same for all of them: identify the part, compare its cost and the repair route with the machine's resale value, then decide. That is why these faults are grouped as one troubleshooter.",
+  "contentType": "troubleshooter-tool",
+  "demand": {
+    "kind": "qualitative",
+    "signals": [
+      {
+        "url": "https://coffeetime.freeflarum.com/d/3592",
+        "date": "2025-12-20",
+        "note": "Coffee Time (UK enthusiast forum). pdionne's Elizabeth v1 (about 26,000 coffees, probably never descaled) is sending steam back through the return line into the tank. They replaced the steam boiler safety valve for the same fault last year. They ask whether the valve has failed again and whether replacing it every year or so is normal. In a later post they say they suspect the temperature or fill probe. Counting signal (no location stated)."
+      },
+      {
+        "url": "https://coffeetime.freeflarum.com/d/3597",
+        "date": "2025-12-22",
+        "note": "Coffee Time. erkal's Elizabeth hisses more often, condensation forms above the drip-tray vent, and water collects under the tray even though the tray isn't leaking. They ask 'What shall I do?'. A reply from MediumRoastSteam points to a brew-boiler gasket leak thread but says it may be a different issue. Counting signal (no location stated)."
+      },
+      {
+        "url": "https://coffeetime.freeflarum.com/d/3563",
+        "date": "2025-11-18",
+        "note": "Coffee Time. polutropon's four-year-old Elizabeth was dripping behind the group. During a DIY gasket job they connected a cable to the wrong solenoid prong, which tripped the house breaker, and the machine now shows no power. They ask which parts to buy, how to check the damage, and whether to repair it or sell it for parts and buy new. A reply (Uncletits) suggests the PCB may have blown. Counting signal."
+      },
+      {
+        "url": "https://coffeetime.freeflarum.com/d/3639",
+        "date": "2026-01-27",
+        "note": "UK market: Lewi asks for repairers 'in Hampshire or nearby counties' (Coffee Time). The steam boiler on their Bianca gives no pressure or heat, and the element looks fine but gets no power. Their usual contact can no longer be reached, so they ask for advice and a repairer. A reply (memzey) asks whether the service boiler was switched off by mistake. Counting signal, and the card's market signal."
+      }
+    ]
+  },
+  "competitorGap": "Opened Clive Coffee's 'Lelit Elizabeth: testing the steam boiler safety switches'. It covers only a steam boiler that won't heat (press the reset, test continuity) and says nothing about venting into the tank, leaks, repair routes or when to replace the machine. Search snippets (not opened) show scattered Home-Barista and Coffee Time threads that each chase one valve (OPV, anti-vacuum valve, safety valve) and a generic, not Lelit-specific, fault site (techfaultfix). No single page maps symptom to part to repair-or-replace for Elizabeth and Bianca owners. Our published Elizabeth guide covers bitter shots on a new machine, and the Mara X guide covers a different machine.",
+  "valueAdd": "A symptom-first troubleshooter: pick the symptom (steam into the tank, water under the tray, no steam heat, dead after a repair). It gives the order of checks an owner can do safely, says which water or electrical steps to leave to a technician, and ends with a repair-or-replace rule that compares the likely part cost with the machine's resale value. Keep-yours is the default, because most of these faults are a valve, probe, switch or board, not the end of the machine. Based on Lelit manuals and repair documentation, not hands-on testing.",
+  "commercialPath": [
+    "replacement parts (safety valve, probe, safety switch, control board)",
+    "repair service"
+  ],
+  "overlapsWith": [
+    "ageing-mara-x-slow-heat-up-which-part-first",
+    "lelit-elizabeth-new-owner-bitter-shots-temperature-or-dial-in"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "id": "2026-12-23T11-09-33-716Z-check",
+  "agent": "idea",
+  "source": "check",
+  "at": "2026-12-23T11:09:33.716Z",
+  "itemIds": [
+    "broken-or-disappointing-pod-machine-what-replaces-it",
+    "lelit-dual-boiler-out-of-warranty-fault-diagnose-repair-or-replace"
+  ],
+  "findings": [
+    {
+      "severity": "minor",
+      "problem": "lelit-dual-boiler-out-of-warranty-fault-diagnose-repair-or-replace: all signals come from one site (coffeetime.freeflarum.com)",
+      "evidence": "deterministic check",
+      "suggestion": "Address in the prompt if it recurs."
+    }
+  ],
+  "addressedBy": null
+}

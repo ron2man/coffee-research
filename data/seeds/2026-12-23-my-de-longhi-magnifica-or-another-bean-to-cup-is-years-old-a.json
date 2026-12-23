@@ -5,6 +5,13 @@
   "by": "root",
   "at": "2026-12-23T10:37:11.849Z",
   "status": "open",
-  "considered": 0,
-  "itemIds": []
+  "considered": 1,
+  "itemIds": [],
+  "attempts": [
+    {
+      "at": "2026-12-23T11:09:33.719Z",
+      "cards": [],
+      "why": "No card this run: only one counting signal. I opened AVForums 'Upgrading bean to cup machine' (Cocksure, Shrewsbury, 2026-07-13). It counts, though Cocksure later bought an Eletta Explore, and rousetafarian's one-line reply is support only. Overclockers UK pages 545 and 534 returned 403, so Karl's and Haggisman's posts couldn't be read. A search found a Badger and Blade thread about a weak DeLonghi ESAM 4500, but it returned 403. An iFixit/DeLonghi search turned up only how-to wikis, no owner questions. Still need a readable second owner, ideally in the US (Woot, Best Buy Q&A)."
+    }
+  ]
 }

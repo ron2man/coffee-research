@@ -5,13 +5,18 @@
   "by": "root",
   "at": "2026-12-23T05:48:24.795Z",
   "status": "open",
-  "considered": 1,
+  "considered": 2,
   "itemIds": [],
   "attempts": [
     {
       "at": "2026-12-23T08:08:11.264Z",
       "cards": [],
       "why": "No card this run: I found only one counting thread. I opened the Mumsnet thread 5483491 from the seed note. Its opening post by Dup (2026-01-30, UK site) asks the seed's question and counts. On page 3, Newname26 (2026-08-09) asks about a grinder and cafetière, but they use a filter machine and instant coffee now, not a press, and it's the same thread, so it can't be a second signal. Newbutoldfather (2026-08-10) uses a cafetière but isn't weighing a purchase. I also opened Mumsnet 5018057 'coffee machine or grinder and cafetiere'. Ejecteject asks almost the seed's question, but on 2024-02-28, which is older than 24 months. They also own an unused Nespresso rather than using a press. Support only. A Singletrack off-topic thread (bobbyspangles) is from 2014, too old. Searches for a US French-press owner weighing a burr grinder against an espresso or bean-to-cup machine found only home-barista threads (blocked here), old Google Groups posts and retailer or blog guides, with no dated owner question. A MoneySavingExpert bean-to-cup thread appeared only as a snippet, so I didn't count it. I couldn't search Reddit: the scheduler's Reddit source failed (HTTP 500) and the archive API returned HTTP 500 on every try (r/Coffee 'french press' and 'cafetiere' title searches). A later run should retry r/Coffee through the archive for 'french press' plus 'grinder' or 'bean to cup' posts. That's the likeliest place for a US owner asking this."
+    },
+    {
+      "at": "2026-12-23T11:09:33.719Z",
+      "cards": [],
+      "why": "No card this run: only one counting signal. I opened the Mumsnet 'beans or machine' thread: Dup (2026-01-30) counts. The replies give opinions (beans, burr grinder, moka pot, AeroPress) but no other poster asks the same question about their own press. I found no US owner; no separate US search was made this run. Retry with a US French-press owner weighing a grinder against a machine."
     }
   ]
 }

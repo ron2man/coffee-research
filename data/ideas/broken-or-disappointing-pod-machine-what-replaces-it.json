@@ -1,0 +1,40 @@
+{
+  "id": "broken-or-disappointing-pod-machine-what-replaces-it",
+  "seedId": "2026-12-23-my-pod-machine-nespresso-dolce-gusto-or-keurig-has-broken-st",
+  "question": "My Nespresso has broken, or I'm just not happy with the pods any more, so which machine should replace it for a milky coffee or two a day?",
+  "audience": "Long-time pod-machine owners (Nespresso, including the Sage/Breville-made Nespresso models) in the UK and US. Their machine has failed, or they are fed up with the coffee. They drink one or two milk drinks a day, usually as the only coffee drinker in the house or for a partner, and want fresh-bean flavour without losing convenience.",
+  "market": "GB",
+  "language": "en",
+  "pain": "The pod machine has stopped working (one owner's pump failed and it no longer froths milk) or the pods taste worse than they used to. The owner needs a replacement and is offered a confusing spread of bean-to-cup machines, manual espresso machines and more pods.",
+  "decision": "What to replace the pod machine with: the same pod machine again, a bean-to-cup with an automatic or easy milk system, or a manual espresso machine with a grinder. The choice depends on who in the house makes the drinks, how much hands-on work they will accept, and the yearly cost at one or two drinks a day. Unlike pod-to-espresso-without-grinder-pre-ground (a reader who rules out a grinder), this reader starts from a broken or disappointing machine and is open to every option, including buying the same pod machine again.",
+  "contentType": "buying-decision",
+  "demand": {
+    "kind": "qualitative",
+    "signals": [
+      {
+        "url": "https://www.mumsnet.com/talk/_chat/5427871-coffee-machine-advice-please",
+        "date": "2025-10-15",
+        "note": "UK market (Mumsnet, a British site, with prices in GBP in the replies). Highnone, the only coffee drinker in the house, makes one latte or flat white a day before work. Their Sage Nespresso's pump has failed and it doesn't froth milk. They want fresh-bean flavour and convenience and ask for a machine recommendation. Replies suggest a De'Longhi Magnifica S at about £300 (caramac04), a Gaggia Anima (MamaBobo) and a Breville Barista Max (TwinklyRoseTurtle). Counting signal."
+      },
+      {
+        "url": "https://texags.com/forums/67/topics/3582078/1",
+        "date": "2025-12-13",
+        "note": "US market (TexAgs, a Texas A&M community; the thread's budgets are in USD). The 'Espresso Machines - Educate Me' thread has two pod owners. htxag09 (2025-12-13) writes 'I haven't been happy with the nespresso pods lately so still want something better', and Max Power (2025-12-02) writes 'My wife has a Nespresso right now and is looking to upgrade'. Both still faced the decision when they posted. Both later bought Breville machines (htxag09 a Touch Impress on 2026-02-03), so the follow-ups are outcomes, not extra signals. Opening poster Ag_07 had left a Keurig for pour-over (support only). Counted as one signal because it is one thread."
+      }
+    ]
+  },
+  "competitorGap": "Opened CoffeeGeek's 'Bean to cup machines: Nespresso killers'. It argues for a super-automatic such as the Magnifica Start on cost (about $0.85 per pod vs $0.41 per drink) and never treats a broken pod machine, buying the same machine again, or who in the house will run the machine. Cost calculators found in search (Which?, Ideal Home, Gear Patrol; snippets only, not opened) compare pods with beans but leave out repairs and the extra daily work. Overlaps the rejected uk-nespresso-to-beans-bean-to-cup-or-espresso-machine. New counting signals not used by that card: the Mumsnet Highnone thread (broken Sage Nespresso) and the TexAgs thread (a US Nespresso owner). The pods-to-espresso journey has been in focus since 2026-12-13, which answers the earlier 'outside the focus cluster' rejection.",
+  "valueAdd": "A short decision rule built on three inputs: who makes the drinks (one-button user or a willing hobbyist), drinks per day, and milk or black. It returns one of: buy the same pod machine again (an honest, cheap answer when convenience wins), a bean-to-cup with automatic milk, or a manual machine with a grinder. Each option shows the yearly running cost and the extra daily work (grounds, cleaning, milk), using published prices rather than tests.",
+  "commercialPath": [
+    "pod machine (same again)",
+    "bean-to-cup machine",
+    "entry espresso machine with automatic milk",
+    "entry espresso machine and grinder"
+  ],
+  "overlapsWith": [
+    "uk-nespresso-to-beans-bean-to-cup-or-espresso-machine",
+    "pod-to-espresso-without-grinder-pre-ground",
+    "first-machine-bambino-plus-grinder-or-barista-express-impress",
+    "barista-express-impress-or-more-automatic-machine-for-milk-drinks"
+  ]
+}

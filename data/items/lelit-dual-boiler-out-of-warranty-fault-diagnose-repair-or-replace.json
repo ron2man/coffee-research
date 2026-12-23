@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "lelit-dual-boiler-out-of-warranty-fault-diagnose-repair-or-replace",
+  "type": "new-post",
+  "niche": "coffee",
+  "status": "idea",
+  "attempts": 0,
+  "revisions": 0,
+  "createdAt": "2026-12-23T11:09:33.723Z",
+  "updatedAt": "2026-12-23T11:09:33.723Z",
+  "artifacts": {
+    "idea": "data/ideas/lelit-dual-boiler-out-of-warranty-fault-diagnose-repair-or-replace.json"
+  },
+  "history": [
+    {
+      "at": "2026-12-23T11:09:33.723Z",
+      "from": null,
+      "to": "idea",
+      "by": "idea",
+      "reason": "generated"
+    }
+  ]
+}
