@@ -1,0 +1,46 @@
+{
+  "scores": {
+    "readerValueVsCompetitors": {
+      "score": 4,
+      "reason": "Each page opened covers one piece: warranty terms (Lelit), one Australian shop's repair offer (Eastlink), or one resealing job (Clive fill probe). The draft takes all four symptoms to one side of the machine and then to a quote (\"If you see one of these numbers, the machine has already named the fault, so go straight to the quote\"). It also gives a repair-or-sell rule. It's held at 4 because the out-of-warranty repair sentence is contradicted by a page opened this run."
+    },
+    "distinctivenessVoice": {
+      "score": 4,
+      "reason": "It argues a clear position: \"Don't sell it for parts yet\", with first-person rules like \"stop buying valves and ask a technician to check the probe and the fill side\". The voice is human throughout. The warranty paragraph reads stiffly: \"12 months in one market and 2 years in the other\"."
+    },
+    "honestyAboutLimits": {
+      "score": 4,
+      "reason": "It's plain about the gaps: \"I did not test, open or repair either machine\", \"I give no figures because I found no reliable source\", and the older manual edition. One stated limit is wrong, though: \"I found no manufacturer page about paid repairs after the warranty ends\" (the US warranty page covers this)."
+    },
+    "evidenceIntegrity": {
+      "score": 3,
+      "reason": "The alarms, menu settings, troubleshooting scope, Clive procedure and owner threads all match the claims closely. But \"I found no manufacturer page about paid repairs after the warranty ends\" is contradicted by lelit.com/en-us/support/warranty, which says out-of-warranty owners can buy parts or use a Lelit authorised servicer. That sentence sits in the step the reader acts on."
+    },
+    "topicFit": {
+      "score": 5,
+      "reason": "It delivers the brief's thesis, \"name the failing part and price that one repair\", for an ageing, out-of-warranty Elizabeth or Bianca owner. It covers the must-includes: the display and menu tests, the no-home-repairs framing, the Bianca caveat on the safety switches, both owner cases, and the quote-vs-net-cost ending."
+    }
+  },
+  "wouldForward": true,
+  "competitorComparison": [
+    {
+      "url": "https://lelit.com/en-us/support/warranty",
+      "weGiveThatTheyDont": "The Lelit warranty pages (US, plus the UK guarantee as a regional copy) give claim steps and one line on authorised servicers after expiry. They give no diagnosis and no repair-or-sell rule. We give the alarm codes, the steam-boiler-off test and a decision rule."
+    },
+    {
+      "url": "https://eastlinkespresso.com.au/lelit-coffee-machines-repair/",
+      "weGiveThatTheyDont": "An Australian shop's offer for Melbourne only, with the generic manual fault table and \"we'll tell you if it isn't worth it\". We give owners anywhere a self-check order for venting, leaks, no steam and a dead machine, and a quote-vs-net-replacement rule they can apply themselves."
+    },
+    {
+      "url": "https://support.clivecoffee.com/en/lelit-elizabeth-fill-probe-leak",
+      "weGiveThatTheyDont": "A single procedure for resealing the fill probe, with no symptom triage, nothing on Bianca and no repair-or-replace guidance. We give the steam-boiler-off test to locate a leak, plus when to stop and get a quote."
+    }
+  ],
+  "blockingActions": [
+    "Replace \"I found no manufacturer page about paid repairs after the warranty ends, so ask {{brand:lelit-elizabeth}} support which authorised service centre covers your area\" with a sentence that matches the sources. Lelit's US warranty page says that after expiry owners can buy parts or use a Lelit authorised servicer. The UK guarantee page doesn't mention paid repairs. Either way, ask support which authorised service centre covers your area. Add a claim for the US out-of-warranty line, or cite the existing warranty-us-claim-route card if it covers that line."
+  ],
+  "optionalImprovements": [
+    "Make the warranty line less stiff for the UK reader: \"12 months in one market and 2 years in the other\" could name the markets (UK and US) so readers know which applies to them.",
+    "Consider a one-line pointer in the water-under-the-tray branch saying that a steam leak at the fill-probe fitting is a known Elizabeth spot to mention to the technician (Clive's fill-probe article). Keep it a technician pointer; the brief leaves out the reseal procedure itself."
+  ]
+}

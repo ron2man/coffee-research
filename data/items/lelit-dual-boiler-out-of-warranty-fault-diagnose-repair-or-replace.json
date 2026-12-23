@@ -3,18 +3,19 @@
   "id": "lelit-dual-boiler-out-of-warranty-fault-diagnose-repair-or-replace",
   "type": "new-post",
   "niche": "coffee",
-  "status": "drafted",
+  "status": "briefed",
   "attempts": 0,
-  "revisions": 0,
+  "revisions": 1,
   "createdAt": "2026-12-23T11:09:33.723Z",
-  "updatedAt": "2026-12-23T11:36:36.801Z",
+  "updatedAt": "2026-12-23T11:38:39.506Z",
   "artifacts": {
     "idea": "data/ideas/lelit-dual-boiler-out-of-warranty-fault-diagnose-repair-or-replace.json",
     "idea-judge": "data/idea-scores/lelit-dual-boiler-out-of-warranty-fault-diagnose-repair-or-replace.json",
     "research": "data/research/lelit-dual-boiler-out-of-warranty-fault-diagnose-repair-or-replace.json",
     "angle": "data/briefs/lelit-dual-boiler-out-of-warranty-fault-diagnose-repair-or-replace.json",
     "toolsmith": "data/tools/lelit-dual-boiler-out-of-warranty-fault-diagnose-repair-or-replace.json",
-    "writer": "content/drafts/lelit-dual-boiler-out-of-warranty-fault-diagnose-repair-or-replace.json"
+    "writer": "content/drafts/lelit-dual-boiler-out-of-warranty-fault-diagnose-repair-or-replace.json",
+    "post-judge": "data/reviews/lelit-dual-boiler-out-of-warranty-fault-diagnose-repair-or-replace.json"
   },
   "history": [
     {
@@ -51,6 +52,13 @@
       "to": "drafted",
       "by": "writer",
       "reason": "Attempt 2. The last run failed because the title was 75 characters and the seoTitle 61. I checked engine/state/tokens.mjs and found that {{short:}} fills in with the card's full name (\"Lelit Elizabeth PL92T\", 21 characters; \"Lelit Bianca PL162T\", 19), so here it is longer than {{product:}} (\"Lelit Elizabeth\", 15; \"Lelit Bianca\", 12). The title now uses only {{product:}} tokens: \"Faulty Lelit Elizabeth or Lelit Bianca? Don't sell it yet\" is 57 characters filled in. That is at most 60, so there is no seoTitle. The raw description string is 154 characters.\n\nCards I opened in full with Read this run: knowledge/machines/lelit-elizabeth.md, knowledge/machines/lelit-bianca.md, knowledge/machines/lelit-marax.md. The MaraX card is opened only so I can name the product for the guide link; I cite none of its claims.\n\nofferIds is empty. Both touchpoints are dont-buy and the verdict is to keep the machine. No consumable card applies to these steps.\n\nScoping:\n- Warranty is scoped to the Elizabeth guarantee pages (\"12 months in one market and 2 years in the other\", citing the GB and US claims). There is no Bianca warranty claim, so for that machine the post only says to contact support or the shop.\n- No market, regulator or retailer is named outside the sources section. In the body the retailer is \"a retailer's help article\" and the forum is \"an owner forum\".\n\nKept out per the leaveOut: part and labour prices, resale figures, the 5.5 bar figure, the Bianca resettable fuse, the hose-isolation test, the probe-fitting re-seal, and the solenoid-disconnect suggestion from thread 3563 (a wiring step).\n\nThings for research to check or add:\n(1) The brief said a tripped breaker goes to the service centre under no power. The card puts the interrupted circuit breaker under 'set temperature not reached', so the post attributes it that way.\n(2) Add a claim on whether Lelit support refers out-of-warranty owners to service centres. The body only says the manual tells owners to contact an authorised technician or the nearest service centre, and that I found no manufacturer page on paid out-of-warranty repairs (gb-out-of-warranty-repair-route is unknown and is not cited).\n(3) Add a Bianca warranty claim for each market.\n(4) Check whether the safety-switch procedure applies to the Bianca.\n\nNo card statement contains 'hands-on review'."
+    },
+    {
+      "at": "2026-12-23T11:38:39.506Z",
+      "from": "drafted",
+      "to": "briefed",
+      "by": "post-judge",
+      "reason": "Query: lelit elizabeth out of warranty fault repair or sell; pages opened: 3 (https://lelit.com/en-us/support/warranty with its regional copy https://www.lelit.com/en-gb/support/guarantee, counted as one; https://eastlinkespresso.com.au/lelit-coffee-machines-repair/; https://support.clivecoffee.com/en/lelit-elizabeth-fill-probe-leak); links: 0 inline, 2 guide (budget 2 inline, 3 guide).\nPages dropped: the home-barista.com results (niche rule). coffeetime.freeflarum.com/d/1320 loaded only a hard-refresh error, and the topic was a jammed steam knob anyway. The primary query surfaced mostly warranty pages, so I ran a second query, \"lelit elizabeth steam boiler fault repair reddit\". It returned no Reddit threads. The 1st-line.com Elizabeth steam-boiler page from that query returned 403, so I opened Clive's fill-probe article instead.\n\nThe post holds up well. The recommendation is in the first paragraph (\"Don't sell it for parts yet… get a written quote for that one part\"). It gives two free tests that need only the display and the menu. It is honest that \"only one ended with a confirmed fix\". It ends with a repair-or-sell rule and an exit for \"Nobody will take the job\". None of the pages opened maps symptoms to a side of the machine and then to a decision.\n\nOne blocking issue. The body says \"I found no manufacturer page about paid repairs after the warranty ends\". The Lelit US warranty page opened this run (and listed in the draft's own sources) says that after the warranty expires, owners can buy replacement parts or have the machine repaired by a Lelit authorised servicer. The UK guarantee page doesn't mention this, so the sources section's narrower wording (\"no manufacturer page describing an out-of-warranty repair route in the UK\") is accurate. The body sentence is not.\n\nThe title now makes one clear promise: \"Faulty Lelit Elizabeth or Lelit Bianca? Don't sell it yet\" reads well in both markets. Units are fine: \"70 °C (158 °F)\". offerIds is empty, which matches a keep-your-machine verdict. The post recommends no purchase that lacks a card. automatedChecks.blocking is empty."
     }
   ]
 }
