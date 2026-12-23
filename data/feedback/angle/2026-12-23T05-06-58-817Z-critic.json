@@ -1,0 +1,122 @@
+{
+  "id": "2026-12-23T05-06-58-817Z-critic",
+  "agent": "angle",
+  "source": "critic",
+  "at": "2026-12-23T05:06:58.817Z",
+  "itemIds": [
+    "ageing-mara-x-slow-heat-up-which-part-first",
+    "gaggia-classic-no-pressure-pump-solenoid-or-blockage",
+    "hopper-grinder-under-wall-cabinet-clearance",
+    "hard-water-stop-bottled-countertop-ro-or-keep-bottles",
+    "barista-express-impress-or-more-automatic-machine-for-milk-drinks",
+    "dedica-owner-move-up-at-800-or-keep",
+    "ninja-luxe-cafe-grinder-not-grinding-right-fix-or-return"
+  ],
+  "findings": [
+    {
+      "severity": "major",
+      "itemIds": [
+        "ageing-mara-x-slow-heat-up-which-part-first",
+        "gaggia-classic-no-pressure-pump-solenoid-or-blockage",
+        "hopper-grinder-under-wall-cabinet-clearance",
+        "hard-water-stop-bottled-countertop-ro-or-keep-bottles",
+        "barista-express-impress-or-more-automatic-machine-for-milk-drinks",
+        "dedica-owner-move-up-at-800-or-keep"
+      ],
+      "problem": "The forum search still starts with Reddit, and Reddit never comes back. In six of seven runs the Reddit search (and often `site:coffeegeek.com` or `site:coffeeforums.co.uk` too) returned nothing from that site. The hopper brief ran four `site:` searches, reviewed no forum thread, and measured its gaps against three editorial pages. The only run that found good forum material went straight to a forum that answers (`site:forums.woot.com` in the Ninja run). The niche guidance still lists `site:reddit.com/r/espresso` first, and the 2026-12-18 suggestion to reorder it hasn't been applied.",
+      "evidence": "recentRuns: 'site:reddit.com/r/espresso upgrade from Dedica', 'site:reddit.com/r/espresso countertop reverse osmosis…', 'site:reddit.com Barista Express Impress vs Ninja…'. Hopper reason: 'four forum-style searches with site: operators… None returned a page from the forum named… no forum thread was reviewed'. Gaggia reason: 'Neither site: search returned a page from its target forum.' Ninja: 'site:forums.woot.com… returned real forum threads.'",
+      "suggestion": "Change the niche forum list so it starts with forums that actually return results (Coffee Time, singletrackworld, OzBargain, Woot or other retailer forums for appliance models, Mumsnet for household buying questions), with Reddit as a last try at most. In the shared prompt: after one `site:` search comes back empty, switch to a different forum rather than trying another variant of the same site."
+    },
+    {
+      "severity": "major",
+      "itemIds": [
+        "gaggia-classic-no-pressure-pump-solenoid-or-blockage",
+        "hard-water-stop-bottled-countertop-ro-or-keep-bottles"
+      ],
+      "problem": "The Coffee Time fix is only half adopted. The MaraX run used the forum's posts API, read all 9 posts and listed the plain thread URL. The Gaggia and water runs still fetched `/api/discussions/<id>`, got posts 1 and 4, and posts 1 and 127 of 127, and listed the API URL as the competitor. The water brief's forum 'competitor' rests on 2 posts of a 127-post thread, so its gaps against that thread mean little.",
+      "evidence": "Gaggia competitorsReviewed url: 'https://coffeetime.freeflarum.com/api/discussions/2762', summary: 'posts 1 and 4 read, posts 2-3 returned only IDs'. Water url: '.../api/discussions/2811', summary: 'only post 1 and post 127 of 127 loaded'. MaraX reason: 'I read all 9 posts through the forum's posts API, and the brief lists the normal thread URL.'",
+      "suggestion": "Add the posts endpoint to the niche guidance (still an open finding). Always list the public thread URL in competitorsReviewed, never an API URL. If under about a quarter of a thread loads, don't count it as a competitor; review another page instead."
+    },
+    {
+      "severity": "major",
+      "itemIds": [
+        "hopper-grinder-under-wall-cabinet-clearance",
+        "hard-water-stop-bottled-countertop-ro-or-keep-bottles"
+      ],
+      "problem": "Some buying touchpoints point to products that can't be named in every market, even though the post runs in all of them. The hopper brief makes the Libra `primary`, but its card has no market variants, so the writer can't use a token, and the brief's own leaveOut bans 'US or UK availability… for the Libra'. The water brief makes `waterdrop-m6` and `zerowater-jug` alternatives, but both cards have US variants only, and the jug's GB store has closed. The Impress brief faced the same problem and handled it correctly: it described the bean-to-cup category and made no touchpoint for the US-only Magnifica Evo. So the agent is inconsistent about this.",
+      "evidence": "Hopper: offerTouchpoints {\"role\":\"primary\",\"productId\":\"eureka-mignon-libra\"}; reason: 'the Libra… cards have no market variants'. Water reason: 'Waterdrop and ZeroWater appear only as touchpoints… both card variants are US-only'. Impress reason: 'The Magnifica Evo card has a US variant only, so the post describes the bean-to-cup category.'",
+      "suggestion": "A `primary` or `alternative` product must have a card variant in every market the post targets. If it doesn't, describe the category in the ending and use only a product that resolves everywhere (or none). If an every-market alternative exists, such as the Specialità or Niche Zero in the hopper brief, make that the `primary`."
+    },
+    {
+      "severity": "minor",
+      "itemIds": [
+        "hopper-grinder-under-wall-cabinet-clearance"
+      ],
+      "problem": "The thesis and one title are written in inches for a US cabinet height ('Under a 16–17 inch cabinet'), but the post runs in every market. UK readers measure in mm and their cabinet heights differ. The brief puts mm in mustInclude but builds the thesis around one market's standard.",
+      "evidence": "thesis: 'Under a 16–17 inch cabinet, buy a hopper grinder only if…'; titleOptions: 'Grinder under a 16–17 inch cabinet? Check you can still fill it'.",
+      "suggestion": "Keep market-specific measurements out of the thesis and titles ('under a wall cabinet'). Put inch and mm bands in the picker and mustInclude."
+    },
+    {
+      "severity": "minor",
+      "itemIds": [
+        "hard-water-stop-bottled-countertop-ro-or-keep-bottles"
+      ],
+      "problem": "The water brief's ending sends readers to 'Breville/Sage support' in a post that isn't about any Breville machine. The niche rule on Breville/Sage support wording was pasted in where it doesn't apply.",
+      "evidence": "mustInclude: '…contact your machine maker's support (for Breville/Sage machines, Breville/Sage support).'",
+      "suggestion": "Apply brand-specific support wording only when the reader's product is that brand. Otherwise write 'your machine maker's support'."
+    },
+    {
+      "severity": "minor",
+      "itemIds": [
+        "ninja-luxe-cafe-grinder-not-grinding-right-fix-or-return"
+      ],
+      "problem": "The brief bans 'Woot's 30-day return period' as 'unverified or snippet-only'. But that figure appears in the Woot thread page the agent opened, where a reply says items 'can be self-returned within 30 days'. Leaving the figure out of the post is still right, because return windows vary by seller, but the reason given misdescribes the source.",
+      "evidence": "leaveOut: 'Any return-window figure: … Woot's 30-day return period… All unverified or snippet-only.' I checked Woot 2636930.md?page=3: @lioncow, 7 Nov 2026: 'Items without Li-Ion batteries can be self-returned within 30 days.'",
+      "suggestion": "Give the real reason for a leaveOut entry (for example 'one seller's term, varies by seller'), and don't call something snippet-only if it was on a page opened this run."
+    },
+    {
+      "severity": "minor",
+      "itemIds": [
+        "dedica-owner-move-up-at-800-or-keep"
+      ],
+      "problem": "Harmless, but the tuner should know: recentRuns logs the Complete Home Barista fetch as failed, yet its note holds page content, and my fetch confirms the brief's summary (USD tiers, Anna listed without group size, no heat exchangers or after-steam overheating). 'Opened this run' is accurate here. The run log is misclassifying the fetch; the agent didn't misreport it.",
+      "evidence": "recentRuns failed[0] note: '**Recommended machines:** Breville Bambino Plus, Gaggia Classic Pro, Lelit Anna PID…'. My check of completehomebarista.com/progression/upgrade-from-delonghi-dedica/ matches the summary.",
+      "suggestion": "No prompt change needed. The run logger should treat a fetch that returns content as a success."
+    },
+    {
+      "severity": "minor",
+      "itemIds": [
+        "ageing-mara-x-slow-heat-up-which-part-first",
+        "gaggia-classic-no-pressure-pump-solenoid-or-blockage",
+        "hard-water-stop-bottled-countertop-ro-or-keep-bottles",
+        "barista-express-impress-or-more-automatic-machine-for-milk-drinks",
+        "dedica-owner-move-up-at-800-or-keep"
+      ],
+      "problem": "Close these open findings from the 2026-12-18 review: none recurs in this batch. No mustInclude entry restates a standard style rule. No thesis joins two imperative claims. Products the reader may own are `dont-buy` (bambino-plus and baratza-encore in the Impress brief; the Dedica and both grinders in the Dedica brief). Competitor figures I spot-checked are copied, not merged.",
+      "evidence": "Impress offerTouchpoints: bambino-plus dont-buy and baratza-encore dont-buy. All seven mustInclude lists contain content only, 6–8 entries each.",
+      "suggestion": "Mark the earlier style-rule, two-claim-thesis and reader-owned-primary findings as resolved. Keep the matching pre-return checks."
+    }
+  ],
+  "addressedBy": null,
+  "summary": "A strong batch. All seven briefs argue a clear thesis a reader can act on, each has a dont-buy path tied to the reader's own product, and they label editorial judgement honestly. I spot-checked three pages (Complete Home Barista's Dedica page, Woot thread 2636930 page 3, Coffee Kev's Ninja problems page) and all match the briefs closely. Most of the 2026-12-18 findings are fixed. The main remaining fix is the forum search: six of seven runs still start with `site:reddit.com/r/espresso`, get nothing back, and end up with no forum thread or with a thread read through 2 of its 127 posts.",
+  "keep": [
+    "Theses are one actionable opinion, sized to the evidence, and most end in keep-yours unless a named condition holds (Dedica: 'only when shots, not milk, are the complaint'; Ninja: return after the guide's own clean-out).",
+    "Precise whatCompetitorsMiss entries checked against opened pages. The Coffee Kev and Complete Home Barista spot-checks confirmed 'warranty only in passing', shimming in a comment reply only, and no heat exchangers or Anna group size.",
+    "Dropping claims that would force different advice per market (MaraX element resistance, which is US-only) and saying so in `reason`.",
+    "Editorial-judgement labels on inferred branches, and owner reports kept distinct from manufacturer documents (Ninja dial detents, MaraX sensor-without-lights).",
+    "Honest fetch reporting: partial reads named by post number, failed hosts skipped, excluded pages explained (Roasty left out due to cap, Tom's Guide body didn't load).",
+    "Per-market notes in mustInclude (Ninja warranty 1y US vs 2y UK if registered; Victoria inside a UK budget, over a US one) without phone numbers or retailers.",
+    "Using the posts API for a Coffee Time thread and listing the plain thread URL (MaraX run).",
+    "Going to a forum that actually returns results for the product (`site:forums.woot.com` for a refurbished Ninja)."
+  ],
+  "promptChanges": [
+    "[niche] Replace the forum-search example list with: start with `site:coffeetime.freeflarum.com`, `site:singletrackworld.com`, `site:ozbargain.com.au`, or a retailer forum for appliance models (e.g. `site:forums.woot.com`), or `site:mumsnet.com` for household buying questions. Reddit, coffeegeek.com and coffeeforums.co.uk rarely return results from the search tool; try them only last.",
+    "[niche] coffeeforums.co.uk threads redirect to a paywalled bot gate (tollbit). Don't follow the redirect; pick another forum.",
+    "[niche] Coffee Time (coffeetime.freeflarum.com): fetch `https://coffeetime.freeflarum.com/api/posts?filter[discussion]=<id>&page[limit]=50` for the full thread; `/api/discussions/<id>` returns only a few posts. In competitorsReviewed, list the public thread URL `https://coffeetime.freeflarum.com/d/<id>-<slug>`, never an API URL.",
+    "Step 1: \"If a `site:` search returns nothing from that site, run the next forum search on a different forum, not another variant of the same one. If only a small part of a thread loads (under about a quarter of its posts), don't count it as a competitor; review another page.\"",
+    "Step 7: \"A product in `primary` or `alternative` must have a knowledge-card variant in every market the post targets. If it has no variants, or variants in one market only, describe the category in the ending instead and choose a product that resolves everywhere, or none.\"",
+    "Step 10: \"Keep market-specific units and standards (cabinet heights in inches, voltages, currencies) out of the thesis, titles and metaDescription. Put both units in mustInclude or the picker.\"",
+    "Pre-return check: \"Brand-specific support wording (e.g. 'Breville/Sage support') appears only when the reader's product is that brand.\"",
+    "Step 5: \"In each `leaveOut` entry, give the true reason (unconfirmed, varies by seller or market, one owner's report). Don't call a figure snippet-only if it was on a page you opened this run.\""
+  ]
+}
