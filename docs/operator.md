@@ -24,6 +24,7 @@ Directly on main, through the CLIs (they validate and log every change) with `--
 - Focus: `npm run focus -- review | allow <id> | undo`.
 - Prompt proposals: `hold` one that would make an agent worse or contradicts the principles, `reject` one that is wrong (with the reason), `apply` one early when it fixes a failure that is happening now.
 - Feedback: `npm run feedback -- add <agent> "..."` to point the tuner at a pattern.
+- A boost (docs/operations.md, "Boost"), only when the project lead asks for one: `npm run boost -- start --hours N --reason "..." --commit`, and `npm run boost -- stop --commit` when he asks to stop or the queue runs dry. Say it in the log and the story.
 - Its own log in `data/reports/operator/`.
 
 Through a pull request with the `operator` label (it merges itself after 24 hours with green checks unless it gets the `hold` label; engine/publish/operator-prs.mjs):
@@ -35,7 +36,7 @@ Through a pull request with the `operator` label (it merges itself after 24 hour
 - Change the quality bar: the deterministic checks (`engine/feedback/checks.mjs`), schemas and their limits, the judges' thresholds, the style guide, or the principles in `CLAUDE.md`. It makes the system meet the bar, never lowers it. If it thinks the bar is wrong, it says so to the project lead.
 - Touch reader-facing paths (`site/`, `content/published/`, `data/offers/`, `wrangler.jsonc`) or merge, hold or close publishing PRs. A guide that should not ship: write it in the log and the story, the project lead adds `hold`.
 - Spend money, add services or keys, change accounts, affiliate settings or consent, or anything on the scheduler's machine.
-- Raise the run budget (`TICK_MAX_RUNS_PER_DAY`) or the pace.
+- Raise the run budget (`TICK_MAX_RUNS_PER_DAY`) or the pace, including starting a boost, unless the project lead asked for it.
 - Claim first-hand experience or write guide text itself.
 - Undo a decision the project lead made (a rejection, hold or note by `human:…`) without his say.
 

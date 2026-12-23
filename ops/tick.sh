@@ -16,6 +16,8 @@ CONFIG="$HOME/.config/yourcoffeesetup"
 if [ -f "$CONFIG/env" ]; then set -a; . "$CONFIG/env"; set +a; fi
 # The weekly sprint (ops/sprint.sh) runs ticks back to back before the usage reset, above the daily cap.
 if [ -n "${TICK_SPRINT:-}" ]; then export TICK_MAX_RUNS_PER_DAY="${TICK_SPRINT_MAX_RUNS:-40}"; fi
+# A boost (data/scheduler/boost.json) sets its own cap, which wins over the env file.
+if [ -n "${TICK_SPRINT:-}" ] && [ -n "${TICK_BOOST_MAX_RUNS:-}" ]; then export TICK_MAX_RUNS_PER_DAY="$TICK_BOOST_MAX_RUNS"; fi
 # Read without exporting: only bws itself gets the token, never the tick or the agents.
 BWS_ACCESS_TOKEN="" BWS_PROJECT_ID=""
 if [ -f "$CONFIG/bws" ]; then . "$CONFIG/bws"; fi
@@ -54,5 +56,33 @@ mkdir -p .backoffice
 # change here takes effect in the same run rather than the next one.
 if [ "$STATUS" = 75 ] && [ -z "${TICK_SH_RELOADED:-}" ]; then
   exec env TICK_SH_RELOADED=1 /bin/bash "$SCRIPT" "$@"
+fi
+# A boost: data/scheduler/boost.json on main (`npm run boost -- start`, synced by the tick above)
+# asks for ticks back to back until a set time. Not from inside a sprint or boost (those call this
+# script for each tick); ops/sprint.sh itself refuses to run while another sprint or boost holds
+# .backoffice/sprint.lock. Under systemd the boost gets its own transient unit, because this
+# service has a start timeout and would kill a long boost; elsewhere (launchd, cron) it takes over
+# this process.
+if [ "$STATUS" = 0 ] && [ -z "${TICK_SPRINT:-}" ]; then
+  BOOST_MINUTES=$(node ops/boost.mjs minutes 2>/dev/null || echo 0)
+  case "$BOOST_MINUTES" in ''|*[!0-9]*) BOOST_MINUTES=0 ;; esac
+  if [ "$BOOST_MINUTES" -gt 0 ] && [ -d .backoffice/sprint.lock ] && kill -0 "$(cat .backoffice/sprint.lock/pid 2>/dev/null || echo 0)" 2>/dev/null; then
+    BOOST_MINUTES=0 # a sprint or boost is already running; it reads the boost file itself
+  fi
+  if [ "$BOOST_MINUTES" -gt 0 ]; then
+    UNIT="$(basename "$PWD" | tr -c 'A-Za-z0-9\n-' '-')-boost"
+    if [ -n "${INVOCATION_ID:-}" ] && command -v systemd-run >/dev/null 2>&1 \
+      && systemd-run --user --quiet --collect --unit="$UNIT" --working-directory="$PWD" \
+        --setenv=PATH="$PATH" --setenv=TICK_BOOST=1 /bin/bash "$PWD/ops/sprint.sh" "$BOOST_MINUTES" >/dev/null 2>&1; then
+      echo "$(date -u +%Y-%m-%dT%H:%M:%SZ) boost: started $UNIT for $BOOST_MINUTES minutes (systemctl --user status $UNIT)" >> .backoffice/tick.log
+    else
+      # Under systemd without systemd-run, stay inside the 3-hour start timeout; the next hourly
+      # tick carries on with what is left.
+      if [ -n "${INVOCATION_ID:-}" ] && [ "$BOOST_MINUTES" -gt 170 ]; then BOOST_MINUTES=170; fi
+      echo "$(date -u +%Y-%m-%dT%H:%M:%SZ) boost: running ticks back to back for $BOOST_MINUTES minutes in this process" >> .backoffice/tick.log
+      HARD_END=""; [ -n "${INVOCATION_ID:-}" ] && HARD_END=$(( $(date +%s) + BOOST_MINUTES * 60 ))
+      exec env TICK_BOOST=1 TICK_BOOST_HARD_END="$HARD_END" /bin/bash ops/sprint.sh "$BOOST_MINUTES"
+    fi
+  fi
 fi
 exit "$STATUS"

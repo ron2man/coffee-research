@@ -39,6 +39,7 @@ npm run site:preview                       # preview site on http://127.0.0.1:43
 npm run site:build:production              # what the live site builds (published posts only)
 npm run schedule -- doctor|claim|install|status|logs   # the scheduler job (run in the scheduler's own clone)
 npm run schedule -- sprint install|status|uninstall    # weekly sprint: ticks back to back before the usage reset (Thu 22:00-01:40)
+npm run boost -- start --hours N --reason "..." --commit | stop --commit | status   # ticks back to back until a set time, started from anywhere
 node backoffice/server.mjs                 # dashboard
 ```
 
