@@ -1,0 +1,79 @@
+{
+  "thesis": "Treat a lukewarm bean-to-cup drink as a cup, warm-up or setting problem before you call it a fault or replace the machine.",
+  "reader": "An owner of an automatic bean-to-cup machine (for example {{product:ninja-luxe-cafe-premier}} or {{product:delonghi-magnifica-evo}}, often someone who recently moved from pods) whose coffee or milk drinks come out warm rather than hot, sometimes even after they think they set the temperature to high.",
+  "readerDecision": "Fix it with free settings and habits, contact the manufacturer's support with a reading if black coffee stays cool, accept that carafe milk drinks run cooler by design, or (last option) move to a machine with a steam wand.",
+  "whatCompetitorsMiss": [
+    "None of the three opened pages mentions a coffee temperature menu on a bean-to-cup, or that the Ninja Luxe Café ships on its middle brew temperature, so an owner who never changed it is not on the hottest setting.",
+    "Which? only suggests using priming water to warm the cup. No opened page says the machine itself cools within a few minutes of the last drink, or that a rinse before brewing deals with that.",
+    "Only the Mumsnet thread notes that milk drinks run cooler, and only as owner anecdote (use the steam arm, or the microwave). None explains that carafe milk is kept below scalding on purpose, or gives the maker's fix: more coffee, less milk, a hotter coffee setting.",
+    "No opened page gives a bean-to-cup spout temperature target or says what to do with a thermometer reading. howtofixit.net gives a drip-brewer brewing range and only 'noticeably cooler than usual'.",
+    "No page splits the diagnosis by which drink is cool (black coffee versus milky drinks), even though the causes and fixes differ."
+  ],
+  "ourContribution": "diagnosis",
+  "contributionDetail": "A short check order that starts from which drink is cool. Each step rests on a manufacturer claim unless marked as editorial.\n\n1. Which drink is cool? Black coffee too → steps 2-5. Only milk drinks → steps 2, 4 and 6.\n2. Cup: preheat it. De'Longhi: pre-warm cups on the cup shelf, or fill the cup with hot water and empty it (UK FAQ). The Magnifica Evo ECAM29X.2Y/3Y help page names cold cups as the cause and says to rinse cups with hot water or run a rinse cycle into them. Ninja: rinse the cup under hot water, use a cup close to the drink's size with thinner walls, run a water-only double shot into the cup first, warm the mug on the heated cup tray.\n3. Machine has cooled since the last drink: De'Longhi's Magnifica Evo ECAM29X.6Y-8Y EX:2 page says the internal circuits cool 2-3 minutes after the last coffee, and the fix is to press and hold the rinse button before brewing. The UK FAQ also says to press rinse before requesting a coffee. Ninja: rinse the portafilter under hot water and dry the basket.\n4. Setting: Ninja UK guide: Additional Settings _h06 (hold SIZE for 3 seconds), LO/M/HI, M is the factory default, so set HI. In the US, SharkNinja says there are three brew temperature settings on a BREW TEMP button, pressed before brewing. De'Longhi: raise the temperature in the display menu (the manual has the steps) and turn off eco settings if your model has them. Whether a given De'Longhi model has this menu varies, so the post tells the reader to check their manual, not to assume.\n5. Ninja only: its 'not hot enough' list ends with descaling.\n6. Milk drinks: De'Longhi keeps carafe milk below scalding on purpose (overheating spoils the milk's fats and proteins; milk starts at 4-5 C from the fridge). Its fix: a higher coffee temperature, more coffee and less milk, a preheated cup. Ninja: set froth temperature (_h07) to HI, don't use a cold-foam style if you want heat, and check the wand isn't clogged.\n7. Still cool after all of this (editorial judgement): measure black coffee at the spout with a kitchen thermometer you already own, then compare with De'Longhi's stated 70-80 degree target. Send the reading and the steps you tried to the manufacturer's support. The post sets no cut-off of its own.\n8. Live with it or switch (editorial judgement): keep the machine by default. A steam-wand machine is only for readers to whom very hot milky drinks matter most and for whom step 6 didn't get close.",
+  "mustInclude": [
+    "A test the reader can run on their own machine: right after a rinse, brew one black coffee into a preheated cup on the hottest setting, and compare it with the first drink of the day. If a kitchen thermometer is at hand, measure at the spout against De'Longhi's stated 70-80 degree target, framed only as that maker's target.",
+    "The point that a Ninja owner who never changed the setting is on M, not the hottest level, with the UK menu path. Note that US owners use the BREW TEMP button, per SharkNinja, and that the US guide's wording wasn't checked.",
+    "The point that carafe milk is kept below scalding on purpose, so a latte will be cooler than black coffee. Give the maker's fix (more coffee, less milk, hotter coffee setting, preheated cup) as the free route.",
+    "For De'Longhi owners, which help page applies depends on the model: cold cups for ECAM29X.2Y/3Y, the rinse button for the ECAM29X.6Y-8Y EX:2 (LatteCrema) builds. The temperature menu and eco settings are 'if your model has them, see the manual'.",
+    "An honest line that no manufacturer publishes a reading that means a fault. If black coffee stays cool after every step, contact the manufacturer's support with the reading and what was tried, and let the reader find their market's contact.",
+    "The 'When I'd choose differently' case: only for readers who mostly drink milky drinks and still find them too cool. Link {{guide:barista-express-impress-or-automatic-machine-for-milk-drinks|choosing between a steam-wand machine and an auto-froth machine for daily lattes}}.",
+    "The keep-yours path as the default ending: most readers should finish with the same machine, a warmer cup and a changed setting."
+  ],
+  "leaveOut": [
+    "Any spout or cup reading presented as the point where the machine is faulty or needs a service (no source gives one).",
+    "Degree values for the Ninja LO/M/HI levels (not published).",
+    "Any claim that Ninja's boiler-off-after-brewing power-saving setting makes the next drink cooler (an unconfirmed hypothesis).",
+    "Stating as fact that a specific Magnifica Evo model has a temperature menu (unknown; tell the reader to check the manual).",
+    "De'Longhi FAQ's warm-up time and boiler-outlet advice (written for pump espresso machines, not bean-to-cup).",
+    "Retailer temperature ranges and owner-measured readings from old threads (not read or not carded).",
+    "Drip-machine causes and DIY part replacement (heating elements, thermostats, high-altitude modes, warming plates).",
+    "Microwaving drinks or milk as a recommended fix.",
+    "Prices, retailer names, per-market phone numbers, spec tables, history of bean-to-cup machines."
+  ],
+  "assets": [
+    "bean-to-cup-not-hot-troubleshooter"
+  ],
+  "offerTouchpoints": [
+    {
+      "productId": "ninja-luxe-cafe-premier",
+      "role": "dont-buy"
+    },
+    {
+      "productId": "delonghi-magnifica-evo",
+      "role": "dont-buy"
+    }
+  ],
+  "claimIds": [
+    "ninja-luxe-cafe-premier/gb-not-hot-enough-troubleshooting",
+    "ninja-luxe-cafe-premier/gb-brew-temp-menu-and-preheat",
+    "ninja-luxe-cafe-premier/gb-froth-temp-and-eco",
+    "ninja-luxe-cafe-premier/us-brew-temp-three-settings",
+    "delonghi-magnifica-evo/delonghi-coffee-temp-70-80-gb",
+    "delonghi-magnifica-evo/magnifica-evo-29x2y-not-hot-cups",
+    "delonghi-magnifica-evo/magnifica-evo-29x8y-not-hot-rinse",
+    "delonghi-magnifica-evo/delonghi-gb-faq-increase-temp",
+    "delonghi-magnifica-evo/delonghi-gb-faq-milk-temp"
+  ],
+  "competitorsReviewed": [
+    {
+      "url": "https://www.which.co.uk/news/article/five-mistakes-you-could-be-making-with-your-espresso-machine-amuAw5V6eQIG",
+      "summary": "Opened this run. A Which? list of five espresso machine mistakes. On temperature it only covers the cold cup: warm it with priming water, hot tap water or a cup warmer. The rest is water and descaling, grind, beans and milk-system cleaning. For this reader it misses temperature menus, the machine cooling between drinks, why milk drinks run cooler, any temperature target and what to do if coffee stays cool."
+    },
+    {
+      "url": "https://www.mumsnet.com/talk/am_i_being_unreasonable/3095625-To-asak-if-delonghi-bean-to-cup-machines-make-HOT-coffee",
+      "summary": "Opened this run (all 12 posts on the only page). An older UK thread asking whether De'Longhi bean-to-cups make hot coffee. Owners mostly say the black coffee is hot. Two say milk from the carafe or milk island isn't very hot, and suggest using the steam arm or microwaving the milk and mug. No reply mentions temperature settings, preheating the cup with a rinse, a target temperature or a thermometer, and none explains why carafe milk is cooler."
+    },
+    {
+      "url": "https://howtofixit.net/coffee-machine-not-hot-enough/",
+      "summary": "Opened this run. Ranks for the question but is written for drip and pod brewers. Causes: cold mug, High Altitude mode, limescale, faulty heating element or thermostat, weak power supply, dirty warming plate, with DIY part replacement. It gives a drip brewing range rather than a spout target, and it contradicts itself on how much a cold mug cools coffee. It misses bean-to-cup temperature menus, rinse-before-brewing, milk drinks and a reading-based next step."
+    }
+  ],
+  "titleOptions": [
+    "Bean-to-cup coffee not hot enough? Try the free fixes first",
+    "Lukewarm drinks from your bean-to-cup? Check cup, rinse and setting",
+    "Bean-to-cup lattes lukewarm? Why milk runs cooler and what helps"
+  ],
+  "slug": "bean-to-cup-coffee-not-hot-enough-setting-habit-or-switch",
+  "metaDescription": "Bean-to-cup drinks warm, not hot? A short check order: cup, rinse, temperature setting, milk ratio, and what to tell support if it stays cool."
+}

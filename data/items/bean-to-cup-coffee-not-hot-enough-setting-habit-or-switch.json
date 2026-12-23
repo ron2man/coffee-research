@@ -3,15 +3,16 @@
   "id": "bean-to-cup-coffee-not-hot-enough-setting-habit-or-switch",
   "type": "new-post",
   "niche": "coffee",
-  "status": "researched",
+  "status": "briefed",
   "attempts": 0,
   "revisions": 0,
   "createdAt": "2026-12-23T12:31:59.281Z",
-  "updatedAt": "2026-12-23T12:40:05.765Z",
+  "updatedAt": "2026-12-23T15:16:09.988Z",
   "artifacts": {
     "idea": "data/ideas/bean-to-cup-coffee-not-hot-enough-setting-habit-or-switch.json",
     "idea-judge": "data/idea-scores/bean-to-cup-coffee-not-hot-enough-setting-habit-or-switch.json",
-    "research": "data/research/bean-to-cup-coffee-not-hot-enough-setting-habit-or-switch.json"
+    "research": "data/research/bean-to-cup-coffee-not-hot-enough-setting-habit-or-switch.json",
+    "angle": "data/briefs/bean-to-cup-coffee-not-hot-enough-setting-habit-or-switch.json"
   },
   "history": [
     {
@@ -34,6 +35,13 @@
       "to": "researched",
       "by": "research",
       "reason": "The decision can be answered from supported manufacturer claims. Ninja's UK owner's guide (catalog copy) has a 'Coffee is not hot enough' entry with five steps, plus temperature menus: brew LO/M/HI with Medium as the factory default, and froth LO/M/HI. A SharkNinja answer confirms three brew temperature settings in the US. De'Longhi gives the 70-80 degree spout target (UK FAQ and the Magnifica Evo ECAM29X.2Y/3Y help page), a five-step UK FAQ for raising coffee temperature, a milk-temperature FAQ (more coffee, less milk, preheat the cup) and the Magnifica Evo ECAM29X.6Y-8Y rinse-button fix. The idea judge's note is corrected: the rinse-button page with no 70-80 figure is the ECAM29X.6Y-8Y EX:2 page (b219), not Magnifica Evo Next. The ECAM29X.2Y-3Y page (d048) does give 70-80 degrees and does mention cups. No source says what reading means 'book a service'. That is recorded as an unknown claim, so the post must leave that threshold unstated or not invent one. The De'Longhi UK FAQs are range-wide bean-to-cup answers. They sit on the Magnifica Evo card, scoped in their notes, because it is the only De'Longhi bean-to-cup card. If more De'Longhi bean-to-cup cards are added, these four claims should move to a shared De'Longhi bean-to-cup card. The Magnifica Evo GB variant is added without a SKU: only the en-gb support centre page for ECAM290.81.TB EX:2 was read, not a GB product page."
+    },
+    {
+      "at": "2026-12-23T15:16:09.988Z",
+      "from": "researched",
+      "to": "briefed",
+      "by": "angle",
+      "reason": "There is a distinct contribution. Neither opened bean-to-cup competitor puts the makers' own fixes in order: which drink is cool (black or milky), cold cup, a machine that cooled after the last drink, a temperature setting left on the factory default, then milk dilution. One opened page covers drip and pod brewers instead. All of these fixes are documented by Ninja (UK owner's guide, plus a SharkNinja US answer) and De'Longhi (UK FAQs and Magnifica Evo help pages). I ran two searches: the reader's question as written, and site:reddit.com, which returned only De'Longhi help pages and an MSE thread. I then ran a third, site:mumsnet.com. Coolblue (coolblue.nl) returned 403, so I skipped its sister domains. The MoneySavingExpert thread also returned 403 and I skipped that host. I opened three pages this run: Which?, a Mumsnet thread (all 12 posts on its only page) and howtofixit.net. No source gives a reading that means 'book a service', so the post gives no fault cut-off. The 70-80 degree spout figure is presented only as De'Longhi's stated target. No milk frother or thermometer has a knowledge card, so the ending names no purchase. For readers whose milky drinks still disappoint, it links the existing guide on steam-wand versus auto-froth machines."
     }
   ]
 }
