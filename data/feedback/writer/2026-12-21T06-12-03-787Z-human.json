@@ -14,5 +14,5 @@
       "suggestion": "Your seoTitle failed the length check twice at 67 characters (max 60). Lengths count after tokens fill in: both {{product:delonghi-dedica}} and {{short:delonghi-dedica}} fill in as \"De'Longhi Dedica DeLuxe\" (23 characters; {{short:}} keeps a brand that is the same in every market). Count the seoTitle with that 23-character name and keep it at 60 or under; check the title (max 70) and the description the same way before returning."
     }
   ],
-  "addressedBy": null
+  "addressedBy": "writer-2026-12-22T03-06-54-791Z"
 }

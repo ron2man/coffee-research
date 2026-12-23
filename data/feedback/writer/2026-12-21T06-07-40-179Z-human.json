@@ -14,5 +14,5 @@
       "suggestion": "Remove the {{tool gaggia-classic-no-flow-troubleshooter}} line and drop the tool from tools: the tool still uses 9 bar as the cut-off, which the body already corrected, and the prose already covers every step. Don't use 9 bar as a cut-off anywhere. Keep the rest of the body the judge called the strongest page on this query."
     }
   ],
-  "addressedBy": null
+  "addressedBy": "writer-2026-12-22T03-06-54-791Z:not-addressed"
 }

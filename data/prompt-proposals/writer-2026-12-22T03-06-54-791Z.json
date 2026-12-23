@@ -1,7 +1,7 @@
 {
   "id": "writer-2026-12-22T03-06-54-791Z",
   "agent": "writer",
-  "status": "open",
+  "status": "applied",
   "at": "2026-12-22T03:06:54.791Z",
   "summary": "Three small fixes for the writer. Sources must link to the page a reader can open, not an API endpoint (Coffee Time: /d/<id>, not /api/discussions/<id>). Unit names that contain a market name, like \"US gallons\", count as market names. Title and seoTitle lengths must be counted with `{{short:…}}` filled in at its longest name, which can still include the brand.",
   "changes": [
@@ -37,5 +37,7 @@
       "why": "This is a revision note for one post (add inches to the RO counter dimensions). The niche guidance already asks for both units, metric first, on every dimension in a decision, and has the writer search for cm before returning. So this was a slip, not a missing rule, and the humanNotes revision fixes it."
     }
   ],
-  "niche": "coffee"
+  "niche": "coffee",
+  "appliedAt": "2026-12-23T05:48:43.179Z",
+  "appliedBy": "root"
 }
