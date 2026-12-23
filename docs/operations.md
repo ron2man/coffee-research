@@ -97,6 +97,22 @@ touch .backoffice/sprint.stop                            # stop after the tick i
 - Log: `.backoffice/sprint.log`, one line per tick.
 - The reset time comes from the account (the limit message says when it resets). If it moves, for example with the clocks in spring, reinstall with new times.
 
+### Boost: ticks back to back, started from anywhere
+
+A boost is a sprint you start without touching the scheduler's machine, for example from a cloud session when the week's usage is going unused (decision 2026-12-23). It is a committed file, `data/scheduler/boost.json`, that asks for ticks back to back until a set time:
+
+```sh
+npm run boost -- start --hours 3 --reason "unused weekly usage" --commit   # optional: --max-runs 60
+npm run boost -- status
+npm run boost -- stop --commit                                             # ends it after the tick in progress
+```
+
+- After each hourly tick (which syncs main first), `ops/tick.sh` reads the file (`node ops/boost.mjs minutes`). If time is left and no sprint or boost is running, it starts `ops/sprint.sh` as a boost: under systemd in its own transient unit (`systemctl --user status <checkout>-boost`), because the hourly service has a 3-hour start timeout; under launchd or cron in the tick's own process. So a boost starts within an hour of the commit, and nothing needs installing on the machine.
+- The boost follows the file after every tick: `stop` ends it, and a new `start` extends it. At most 8 hours from `start`; a malformed, expired or longer file is ignored (`npm run validate` reports a malformed one).
+- Its ticks may make up to 40 agent runs in 24 hours, like the sprint, or the file's `maxRuns` (at most 80). Everything else is the sprint's: the usage-limit wait, the 3-failure stop, idea every hour, `.backoffice/sprint.log` (its lines say "boost").
+- Only one sprint or boost runs at a time (`.backoffice/sprint.lock` holds its process id; a lock whose process is gone is taken over). A boost still running on Thursday at 22:00 makes that night's sprint skip; it carries on until its own end.
+- It needs work waiting, like the sprint: approved ideas or seeds with leads. Without them it mostly runs the critic, the tuner and empty idea runs.
+
 ## Focus: which products ideas start from
 
 The idea agent and the demand collector start from the **focus**: a few products whose owners' problems the site covers next (spec section 2: build around equipment, one product at a time). `niches/coffee/niche.json` `focus.products` is only the starting list; the live list is `data/focus/state.json`, kept by a review in the tick (`engine/focus/focus.mjs`, no AI):

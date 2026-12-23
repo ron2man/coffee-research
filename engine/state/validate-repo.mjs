@@ -11,6 +11,7 @@ import { categoryIds } from './niche.mjs';
 import { loadCardsSync } from './knowledge.mjs';
 import { listTools, toolProblems } from './tools.mjs';
 import { illustrationRecordProblems } from './illustrations.mjs';
+import { boostProblems, readBoost } from '../../ops/boost.mjs';
 
 export function validateRepo(root = repoRoot) {
   const errors = [];
@@ -48,6 +49,9 @@ export function validateRepo(root = repoRoot) {
     // Drawings in content/illustrations, held to the same rules as new ones from the illustrator.
     if (niche.illustrations) errors.push(...illustrationRecordProblems(root, niche.illustrations));
   }
+  // A committed boost request (ops/boost.mjs): the scheduler ignores a malformed one, so say so here.
+  const boost = readBoost(root);
+  if (boost !== null) for (const problem of boost === 'unreadable' ? ['not valid JSON'] : boostProblems(boost)) errors.push(`data/scheduler/boost.json: ${problem}`);
   return { agents: agents.length, items: items.length, errors };
 }
 
