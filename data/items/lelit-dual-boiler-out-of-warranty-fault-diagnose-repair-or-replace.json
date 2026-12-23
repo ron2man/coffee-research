@@ -4,10 +4,10 @@
   "type": "new-post",
   "niche": "coffee",
   "status": "idea_approved",
-  "attempts": 0,
+  "attempts": 1,
   "revisions": 0,
   "createdAt": "2026-12-23T11:09:33.723Z",
-  "updatedAt": "2026-12-23T11:11:39.284Z",
+  "updatedAt": "2026-12-23T11:17:43.008Z",
   "artifacts": {
     "idea": "data/ideas/lelit-dual-boiler-out-of-warranty-fault-diagnose-repair-or-replace.json",
     "idea-judge": "data/idea-scores/lelit-dual-boiler-out-of-warranty-fault-diagnose-repair-or-replace.json"
@@ -27,5 +27,6 @@
       "by": "idea-judge",
       "reason": "Advanced at exactly 20/30: four recent verified Coffee Time threads on ageing Elizabeth/Bianca faults (one site, so demand stays at 3), and the Clive Coffee page I opened covers only switch testing for a steam boiler that won't heat. Feasibility for the venting and leak routes is unverified (the Lelit manual pages returned 403 or an unreadable PDF), so research must open the Lelit PL92T manual first and should not claim that most of these faults are cheap fixes."
     }
-  ]
+  ],
+  "lastError": "lelit-dual-boiler-out-of-warranty-fault-diagnose-repair-or-replace: invalid card knowledge/machines/lelit-bianca.md: Claim manual-not-read has an invalid status or evidence list"
 }
