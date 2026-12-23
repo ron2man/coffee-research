@@ -28,7 +28,8 @@
             }
           }
         },
-        "svg": { "type": "string", "minLength": 50, "maxLength": 3500 }
+        "svg": { "type": "string", "minLength": 50, "maxLength": 3500 },
+        "anchor": { "type": "string", "minLength": 8, "maxLength": 200, "description": "Only for an already-published guide (input `retrofit`): the exact heading, or the first words of the paragraph, the figure goes after." }
       }
     },
     "skipped": { "type": "string", "minLength": 1 }

@@ -5,14 +5,18 @@
 //   illustration  the illustrator draws a passed guide its own line drawing before its publishing
 //                 pull request opens (engine/state/illustrations.mjs);
 //   figure        the diagrammer draws a briefed guide's numbered diagram before the writer writes the
-//                 first draft, so the text and the judge see it (engine/state/figures.mjs).
+//                 first draft, so the text and the judge see it (engine/state/figures.mjs). On idle
+//                 ticks it also draws one for a guide published before it existed, from that guide's
+//                 claims file; the figure reaches readers through its own PR (engine/state/figure-retrofit.mjs).
 import { existsSync } from 'node:fs';
 import { join } from 'node:path';
 import { readJson, saveItem, writeJsonAtomic, writeTextAtomic } from '../state/store.mjs';
 import { artifactForInput } from '../state/artifact-input.mjs';
 import { listTools, toolProblems, TOOLS_DIR } from '../state/tools.mjs';
 import { drawingProblems, exampleIllustrations, ILLUSTRATIONS_DIR, svgRoot, takenIllustrationIds } from '../state/illustrations.mjs';
-import { exampleFigures, figureIds, figureProblems, FIGURES_DIR, styleForInput } from '../state/figures.mjs';
+import { exampleFigures, figureIds, figureMarkers, figureProblems, FIGURES_DIR, styleForInput } from '../state/figures.mjs';
+import { anchorProblems, MAX_OPEN_RETROFITS, pendingRetrofits, publishedClaimIds, readPublished, retrofitRequests, RETROFITS_DIR, splitPublished } from '../state/figure-retrofit.mjs';
+import { guideImpressions } from '../report/traffic.mjs';
 
 const kind = (agent) => agent?.assists ?? 'tools';
 
@@ -208,10 +212,33 @@ export function illustrationFor(root, item, agentName = 'illustrator') {
  */
 function figureCandidates({ agent, root, items, niche }) {
   if (!niche?.figures) return [];
-  return items
+  const briefed = items
     .filter((item) => item.status === agent.inputStatus && item.artifacts.angle && !item.artifacts.writer && !item.artifacts[agent.name])
     .map((item) => ({ target: item.id, item }))
     .sort((a, b) => a.item.updatedAt.localeCompare(b.item.updatedAt));
+  return [...briefed, ...retrofitCandidates({ agent, root, items })];
+}
+
+/**
+ * Published guides with no figure and no figure decision yet, for idle ticks only (`idle: true`:
+ * the planner runs them when nothing else can run). Guides Google already shows come first. None
+ * while MAX_OPEN_RETROFITS figure PRs are waiting, and never a guide that had a request before
+ * (one closed by hand stays closed).
+ */
+export function retrofitCandidates({ agent, root, items, now = new Date() }) {
+  if (pendingRetrofits(root).length >= MAX_OPEN_RETROFITS) return [];
+  const asked = new Set(retrofitRequests(root).map((r) => r.slug));
+  const impressions = guideImpressions(root, { now });
+  const out = [];
+  for (const item of items.filter((i) => i.status === 'published' && i.artifacts.writer && !i.artifacts[agent.name])) {
+    const slug = read(root, item, 'writer')?.slug;
+    if (!slug || asked.has(slug)) continue;
+    const parts = splitPublished(readPublished(root, slug) ?? '');
+    if (!parts || figureMarkers(parts.body).length) continue;
+    if (!publishedClaimIds(root, slug).length) continue;
+    out.push({ target: item.id, item, idle: true, retrofit: { slug }, impressions: impressions.get(slug) ?? 0 });
+  }
+  return out.sort((a, b) => b.impressions - a.impressions || a.retrofit.slug.localeCompare(b.retrofit.slug));
 }
 
 /** The claim IDs a guide's figure may cite: those its research and brief cite. */
@@ -219,11 +246,20 @@ const citableClaims = (root, item) => [...new Set([...(read(root, item, 'researc
 
 function buildFigureInput({ root, niche, agent, candidate }) {
   const { item } = candidate;
+  const retrofit = candidate.retrofit
+    ? (() => {
+      const { front, body } = splitPublished(readPublished(root, candidate.retrofit.slug));
+      const title = JSON.parse(front.find((line) => line.startsWith('title:'))?.slice(6).trim() ?? '""');
+      return { guide: { slug: candidate.retrofit.slug, title, body } };
+    })()
+    : null;
   return {
     today: new Date().toISOString().slice(0, 10),
     item: { id: item.id, status: item.status },
+    ...(retrofit ? { retrofit: true, ...retrofit } : {}),
     artifacts: Object.fromEntries((agent.inputArtifacts ?? []).map((name) => [name, artifactForInput(read(root, item, name))]).filter(([, v]) => v)),
-    citableClaimIds: citableClaims(root, item),
+    // A published guide's figure rests only on what that guide already cites (its claims file).
+    citableClaimIds: retrofit ? publishedClaimIds(root, candidate.retrofit.slug) : citableClaims(root, item),
     style: styleForInput(niche.figures),
     examples: exampleFigures(root, niche.figures),
     takenIds: [...figureIds(root, niche.figures)].sort(),
@@ -234,6 +270,10 @@ function buildFigureInput({ root, niche, agent, candidate }) {
 function checkFigure(artifact, input, { cards, markets }) {
   if (!artifact.figure) return null; // skipped, with a reason
   const problems = figureProblems(artifact.figure, { style: input.style, taken: new Set(input.takenIds), citable: new Set(input.citableClaimIds), cards, markets });
+  if (input.retrofit) {
+    if (!artifact.figure.anchor) problems.push('a published guide needs `anchor`: the heading or first words of the paragraph the figure goes after');
+    else problems.push(...anchorProblems(input.guide.body, artifact.figure.anchor));
+  }
   return problems.length ? `figure: ${problems.join('; ')}` : null;
 }
 
@@ -241,12 +281,19 @@ function applyFigure({ root, agent, candidate, artifact, written }) {
   const path = `${agent.artifactDir}/${candidate.item.id}.json`;
   const at = new Date().toISOString();
   if (artifact.figure) {
-    const { id, alt, caption, key, svg } = artifact.figure;
+    const { id, alt, caption, key, svg, anchor } = artifact.figure;
     writeTextAtomic(join(root, FIGURES_DIR, `${id}.svg`), `${svg.trim()}\n`);
     writeJsonAtomic(join(root, FIGURES_DIR, `${id}.json`), { id, alt, caption, key, itemId: candidate.item.id, by: agent.name, at });
-    // The record later agents read: what the figure shows, not its SVG.
-    writeJsonAtomic(join(root, path), { figure: { id, alt, caption, key } });
+    // The record matches the artifact schema (validate checks it); later agents get it without the
+    // SVG (artifactForInput).
+    writeJsonAtomic(join(root, path), { figure: { id, alt, caption, key, svg: svg.trim(), ...(candidate.retrofit ? { anchor } : {}) } });
     written.push(`${FIGURES_DIR}/${id}.svg`, `${FIGURES_DIR}/${id}.json`);
+    if (candidate.retrofit) {
+      // A published guide: the figure goes out in its own PR (the tick's publishing step opens it).
+      const request = `${RETROFITS_DIR}/${candidate.retrofit.slug}.json`;
+      writeJsonAtomic(join(root, request), { slug: candidate.retrofit.slug, itemId: candidate.item.id, figureId: id, anchor, status: 'queued', at });
+      written.push(request);
+    }
   } else {
     writeJsonAtomic(join(root, path), { skipped: artifact.skipped });
   }

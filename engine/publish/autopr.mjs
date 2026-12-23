@@ -24,9 +24,9 @@ function requests(root) {
 }
 
 export const HOLD_LABEL = 'hold';
-const checksGreen = (rollup = []) => rollup.length > 0 && rollup.every((c) => ['SUCCESS', 'NEUTRAL', 'SKIPPED'].includes(c.conclusion ?? c.state));
+export const checksGreen = (rollup = []) => rollup.length > 0 && rollup.every((c) => ['SUCCESS', 'NEUTRAL', 'SKIPPED'].includes(c.conclusion ?? c.state));
 const RED = ['FAILURE', 'ERROR', 'TIMED_OUT', 'CANCELLED', 'STARTUP_FAILURE', 'ACTION_REQUIRED'];
-const checksRed = (rollup = []) => rollup.some((c) => RED.includes(c.conclusion || c.state));
+export const checksRed = (rollup = []) => rollup.some((c) => RED.includes(c.conclusion || c.state));
 // A publishing branch is cut from main when the post passes. If main was red at that moment (a
 // site test a later commit fixes), the PR's checks stay red forever, because nothing re-runs them
 // and the PR never merges. So a red, unheld PR gets its branch brought up to date with main, at
