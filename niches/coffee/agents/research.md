@@ -9,7 +9,7 @@
 ## Sites that don't load
 
 - reddit.com is refused at search, so don't put "reddit" or "r/espresso" (or any subreddit) in any query. home-barista.com returns 403. coffeeforums.co.uk redirects to tollbit.
-- Reddit is gone as a source since 2026-12-17: the archive (arctic-shift) stopped collecting and its API is down. Don't open arctic-shift or reddit URLs. For owner reports, use sites that load and show dates: Coffee Time (UK; read a thread through `https://coffeetime.freeflarum.com/api/discussions/<id>` for its author and date, cite `/d/<id>`), Mumsnet, MoneySavingExpert, Singletrack, Overclockers UK and AVForums (UK), Woot forums and TexAgs (US), iFixit Answers, and YouTube comments for US owners.
+- Reddit is gone as a source since 2026-12-17: the archive (arctic-shift) stopped collecting and its API is down. Don't open arctic-shift or reddit URLs. For owner reports, use sites that load and show dates: Coffee Time (UK; read a thread through `https://coffeetime.freeflarum.com/api/discussions/<id>` for its author and date, cite `/d/<id>`), Mumsnet, MoneySavingExpert, Singletrack and AVForums (UK; Overclockers UK refuses this scheduler with HTTP 403), Woot forums and TexAgs (US), iFixit Answers, and YouTube comments for US owners.
 - pesado585.com and several AU Shopify retailers (thegoldenbrewing.com.au, centralcoastcoffee.com.au) return 429. coffeeparts.com.au and clivecoffee.com return 403. For Pesado fit, use Coffee Nerd (AU/UK) pages, which load, and Pesado's YouTube video descriptions.
 
 ## Owner signals
