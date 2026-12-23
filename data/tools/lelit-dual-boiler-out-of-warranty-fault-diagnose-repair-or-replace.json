@@ -1,0 +1,285 @@
+{
+  "tools": [
+    {
+      "id": "lelit-dual-boiler-fault-troubleshooter",
+      "title": "Elizabeth or Bianca fault: name the part, then repair or sell",
+      "questions": [
+        {
+          "key": "model",
+          "text": "Which machine do you have?",
+          "options": [
+            [
+              "elizabeth",
+              "Lelit Elizabeth (any version)"
+            ],
+            [
+              "bianca",
+              "Lelit Bianca"
+            ]
+          ]
+        },
+        {
+          "key": "warranty",
+          "text": "Is it still under warranty?",
+          "options": [
+            [
+              "yes",
+              "Yes"
+            ],
+            [
+              "unsure",
+              "I'm not sure"
+            ],
+            [
+              "no",
+              "No, it's out of warranty"
+            ]
+          ]
+        },
+        {
+          "key": "alarm",
+          "text": "Is there an alarm number on the display?",
+          "options": [
+            [
+              "none",
+              "No number"
+            ],
+            [
+              "a03",
+              "03"
+            ],
+            [
+              "a0405",
+              "04 or 05"
+            ]
+          ]
+        },
+        {
+          "key": "symptom",
+          "text": "What is the machine doing?",
+          "options": [
+            [
+              "tank",
+              "Steam or water bubbling back into the tank"
+            ],
+            [
+              "tray",
+              "Water under the drip tray or on the counter"
+            ],
+            [
+              "nosteam",
+              "The steam boiler doesn't heat"
+            ],
+            [
+              "dead",
+              "Dead (no power) after a DIY repair"
+            ]
+          ]
+        },
+        {
+          "key": "tried",
+          "text": "Have you done this tool's free check for that symptom?",
+          "options": [
+            [
+              "notyet",
+              "Not yet, or I'm not sure what it is"
+            ],
+            [
+              "persists",
+              "Yes, and the fault is still there"
+            ]
+          ]
+        },
+        {
+          "key": "history",
+          "text": "Have you already replaced a part or reset a switch for this fault?",
+          "options": [
+            [
+              "none",
+              "No"
+            ],
+            [
+              "failed",
+              "Yes, and the fault came back"
+            ]
+          ]
+        },
+        {
+          "key": "quote",
+          "text": "If you have a written repair quote, how does it compare?",
+          "options": [
+            [
+              "none",
+              "No written quote yet"
+            ],
+            [
+              "clear",
+              "Clearly below a replacement minus what mine would sell for"
+            ],
+            [
+              "close",
+              "Close to a replacement minus what mine would sell for"
+            ],
+            [
+              "failed",
+              "A paid repair for this fault has already failed"
+            ]
+          ]
+        }
+      ],
+      "results": {
+        "warranty-claim": {
+          "title": "Still covered? Claim before you open anything",
+          "text": "Lelit's warranty terms differ by market, from 12 months to 2 years where we checked, and claims go to Lelit. If you're covered or unsure, check your terms and claim first. The manual says Lelit accepts no liability for tampering, so don't open the case before you know."
+        },
+        "alarm-quote": {
+          "title": "The display has named the fault: get a quote",
+          "text": "03 means the steam boiler took over 150 seconds to fill. 04 or 05 means the steam-boiler probe is shorted, faulty or disconnected, and coffee still works, so keep pulling shots. The manual sends all three to a service centre. Ask Lelit support for an authorised one and a written quote for that part."
+        },
+        "check-setting": {
+          "title": "Check the steam boiler isn't switched off",
+          "text": "Before opening anything, look in the programming menu. On the Bianca the steam boiler can be set OFF (the 'E' Economy symbol) and stand-by turns it off after a set time. The Elizabeth's menu has a steam boiler on/off setting too. If steam comes back, keep your machine. If not, run this check again."
+        },
+        "switch-reset": {
+          "title": "At your own risk: check the steam boiler safety switches",
+          "text": "Unplug, let it cool fully and take off the top panel. Press the centre button on the two safety switches on top of the steam boiler: a click means one had tripped. This is from a retailer's guide, not Lelit, whose manual says not to repair it yourself. If steam stays off, run this check again."
+        },
+        "steam-quote": {
+          "title": "Steam still off: get a quote for the steam side",
+          "text": "The safety-switch reset comes from an Elizabeth guide and isn't confirmed for the Bianca. On an Elizabeth, a reset that didn't click or didn't hold means the switches need testing. Either way, stop here. Ask Lelit support for an authorised service centre and a written quote that names the failed part."
+        },
+        "tank-valve": {
+          "title": "Start with a quote for the steam safety valve",
+          "text": "On one owner's four-year-old Elizabeth, a new safety valve stopped steam bubbling into the tank, so that valve is the first part to price. It isn't guaranteed: on another machine the venting came back after a new valve. Ask Lelit support for an authorised service centre and a written quote."
+        },
+        "tank-stop": {
+          "title": "Stop swapping valves: have the probe and fill side checked",
+          "text": "One owner's Elizabeth kept venting into the tank after a second new valve and a descale. They suspect the probe, and the thread is unresolved. Our rule: one valve swap is a fair try, more is guesswork. Ask a technician to check the probe and fill side and quote for the part they name."
+        },
+        "tray-test": {
+          "title": "Free test: switch the steam boiler off and use it",
+          "text": "Turn the steam boiler off in the menu and use the machine as usual. If the leak stops, it's on the steam side. If it still leaks, it's the group side. This test comes from an owner forum thread, not the manual. Either way you know which side to name when you ask for a quote, so run this check again."
+        },
+        "tray-tech": {
+          "title": "A leak inside is a technician job",
+          "text": "Tell the technician which side the steam-off test pointed to. In our view a perished boiler or element seal isn't a home job, and the manual rules out home repairs. Ask Lelit support for an authorised service centre and a written quote for the named part."
+        },
+        "dead-stop": {
+          "title": "Dead after a DIY job: check the plugs, then stop",
+          "text": "The manual's own checks for no power stop at the power-cord plugs. A tripped breaker or a failed control unit goes to the service centre. In one owner's case a wrongly wired solenoid tripped the house breaker and replies suspected a blown board. Don't keep testing: get a written quote."
+        },
+        "get-quote": {
+          "title": "Get a written quote for one named part",
+          "text": "Ask Lelit support for an authorised service centre in your market and get a written quote for the part plus labour. Compare it with what a replacement would cost you, minus what yours would sell for working or for parts. Then run this check again with the quote."
+        },
+        "keep-repair": {
+          "title": "Keep it: pay for this one repair",
+          "text": "A quote that names one part and sits clearly below a replacement minus your machine's resale value is worth paying, in our judgement. The repair is the smallest sensible step. If the same fault comes back afterwards, run this check again."
+        },
+        "sell-parts": {
+          "title": "Sell it for parts and replace it",
+          "text": "When the quote leaves too small a gap below a replacement minus your machine's resale value, or a paid repair for this fault has already failed, we'd stop spending. That's our judgement. We give no figures because no source supports one, so use local prices for both."
+        }
+      },
+      "rules": [
+        {
+          "when": {
+            "warranty": "yes"
+          },
+          "result": "warranty-claim"
+        },
+        {
+          "when": {
+            "warranty": "unsure"
+          },
+          "result": "warranty-claim"
+        },
+        {
+          "when": {
+            "quote": "close"
+          },
+          "result": "sell-parts"
+        },
+        {
+          "when": {
+            "quote": "failed"
+          },
+          "result": "sell-parts"
+        },
+        {
+          "when": {
+            "quote": "clear"
+          },
+          "result": "keep-repair"
+        },
+        {
+          "when": {
+            "alarm": "a03"
+          },
+          "result": "alarm-quote"
+        },
+        {
+          "when": {
+            "alarm": "a0405"
+          },
+          "result": "alarm-quote"
+        },
+        {
+          "when": {
+            "symptom": "nosteam",
+            "tried": "notyet"
+          },
+          "result": "check-setting"
+        },
+        {
+          "when": {
+            "symptom": "tray",
+            "tried": "notyet"
+          },
+          "result": "tray-test"
+        },
+        {
+          "when": {
+            "symptom": "nosteam",
+            "model": "elizabeth",
+            "history": "none"
+          },
+          "result": "switch-reset"
+        },
+        {
+          "when": {
+            "symptom": "nosteam"
+          },
+          "result": "steam-quote"
+        },
+        {
+          "when": {
+            "symptom": "tank",
+            "history": "failed"
+          },
+          "result": "tank-stop"
+        },
+        {
+          "when": {
+            "symptom": "tank"
+          },
+          "result": "tank-valve"
+        },
+        {
+          "when": {
+            "symptom": "tray"
+          },
+          "result": "tray-tech"
+        },
+        {
+          "when": {
+            "symptom": "dead"
+          },
+          "result": "dead-stop"
+        }
+      ],
+      "default": "get-quote"
+    }
+  ],
+  "skipped": []
+}
