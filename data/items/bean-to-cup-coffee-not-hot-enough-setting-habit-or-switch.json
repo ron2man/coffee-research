@@ -7,7 +7,7 @@
   "attempts": 0,
   "revisions": 1,
   "createdAt": "2026-12-23T12:31:59.281Z",
-  "updatedAt": "2026-12-23T15:27:04.599Z",
+  "updatedAt": "2026-12-23T15:27:47.947Z",
   "artifacts": {
     "idea": "data/ideas/bean-to-cup-coffee-not-hot-enough-setting-habit-or-switch.json",
     "idea-judge": "data/idea-scores/bean-to-cup-coffee-not-hot-enough-setting-habit-or-switch.json",
@@ -16,7 +16,8 @@
     "toolsmith": "data/tools/bean-to-cup-coffee-not-hot-enough-setting-habit-or-switch.json",
     "diagrammer": "data/figures/bean-to-cup-coffee-not-hot-enough-setting-habit-or-switch.json",
     "writer": "content/drafts/bean-to-cup-coffee-not-hot-enough-setting-habit-or-switch.json",
-    "post-judge": "data/reviews/bean-to-cup-coffee-not-hot-enough-setting-habit-or-switch.json"
+    "post-judge": "data/reviews/bean-to-cup-coffee-not-hot-enough-setting-habit-or-switch.json",
+    "illustrator": "data/illustrations/bean-to-cup-coffee-not-hot-enough-setting-habit-or-switch.json"
   },
   "history": [
     {

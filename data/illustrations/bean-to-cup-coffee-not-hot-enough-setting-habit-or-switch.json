@@ -1,0 +1,8 @@
+{
+  "drawing": {
+    "id": "preheated-cup-and-temp-bars",
+    "alt": "Line drawing of a bean-to-cup machine running hot water into a cup, with a thermometer beside it. The rinse stream and the highest of three temperature bars are red.",
+    "caption": "Warm the cup, rinse hot water through first, and pick the top temperature level.",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 180\" width=\"240\" height=\"180\" fill=\"none\" stroke=\"#111\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n<rect x=\"30\" y=\"12\" width=\"132\" height=\"156\" rx=\"8\"/>\n<path d=\"M56 44v-8M70 44v-14\"/>\n<path d=\"M84 44v-20\" stroke=\"#d92b22\"/>\n<circle cx=\"132\" cy=\"34\" r=\"10\"/>\n<rect x=\"48\" y=\"56\" width=\"96\" height=\"98\" rx=\"4\"/>\n<rect x=\"80\" y=\"56\" width=\"32\" height=\"12\" rx=\"3\"/>\n<path d=\"M90 76v20M102 76v20\" stroke=\"#d92b22\"/>\n<path d=\"M70 104h52v24a10 10 0 0 1-10 10h-32a10 10 0 0 1-10-10z\"/>\n<path d=\"M122 110h6a8 8 0 0 1 0 16h-6\"/>\n<path d=\"M54 144h84\"/>\n<circle cx=\"204\" cy=\"150\" r=\"12\"/>\n<path d=\"M198 140v-100a6 6 0 0 1 12 0v100\"/>\n<path d=\"M210 70h6M210 94h6M210 118h6\"/>\n</svg>"
+  }
+}
