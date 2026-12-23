@@ -1,0 +1,48 @@
+{
+  "id": "bean-to-cup-warm-drink-checks",
+  "alt": "Line drawing of a generic bean-to-cup machine from the front: a display panel at the top, coffee spouts over a cup on the drip tray, a milk carafe beside the machine and a thermometer probe under the spouts. The rinse water, the setting bar and the probe tip are in red.",
+  "caption": "The places to check, in order, when drinks come out warm instead of hot.",
+  "key": [
+    {
+      "text": "**Cup.** Preheat it: rinse it under hot water or warm it on the machine's cup shelf or tray, then brew into it.",
+      "claimIds": [
+        "delonghi-magnifica-evo/delonghi-gb-faq-increase-temp",
+        "delonghi-magnifica-evo/magnifica-evo-29x2y-not-hot-cups",
+        "ninja-luxe-cafe-premier/gb-not-hot-enough-troubleshooting",
+        "ninja-luxe-cafe-premier/gb-brew-temp-menu-and-preheat"
+      ]
+    },
+    {
+      "text": "**Coffee spouts.** If a few minutes have passed since the last drink, press rinse before brewing so hot water runs through first.",
+      "claimIds": [
+        "delonghi-magnifica-evo/magnifica-evo-29x8y-not-hot-rinse",
+        "delonghi-magnifica-evo/delonghi-gb-faq-increase-temp",
+        "ninja-luxe-cafe-premier/gb-brew-temp-menu-and-preheat"
+      ]
+    },
+    {
+      "text": "**Display.** Raise the coffee temperature setting. A Ninja ships on M, not HI. Turn off eco settings if your model has them.",
+      "claimIds": [
+        "delonghi-magnifica-evo/delonghi-gb-faq-increase-temp",
+        "ninja-luxe-cafe-premier/gb-brew-temp-menu-and-preheat",
+        "ninja-luxe-cafe-premier/us-brew-temp-three-settings"
+      ]
+    },
+    {
+      "text": "**Milk carafe or jug.** Milk stays below scalding on purpose. Use more coffee and less milk, or a higher froth setting if there is one.",
+      "claimIds": [
+        "delonghi-magnifica-evo/delonghi-gb-faq-milk-temp",
+        "ninja-luxe-cafe-premier/gb-froth-temp-and-eco"
+      ]
+    },
+    {
+      "text": "**Reading at the spouts.** If black coffee still seems cool, measure it here. De'Longhi says it should leave the spouts at 70-80 degrees.",
+      "claimIds": [
+        "delonghi-magnifica-evo/delonghi-coffee-temp-70-80-gb"
+      ]
+    }
+  ],
+  "itemId": "bean-to-cup-coffee-not-hot-enough-setting-habit-or-switch",
+  "by": "diagrammer",
+  "at": "2026-12-23T15:19:24.120Z"
+}
