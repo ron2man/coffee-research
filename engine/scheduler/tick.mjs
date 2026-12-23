@@ -28,6 +28,7 @@ import { libraryCatalog } from '../library/library.mjs';
 import { catalogListing, syncCatalog } from '../catalog/catalog.mjs';
 import { processPublishQueue, syncPublished } from '../publish/publish.mjs';
 import { autoPullRequests } from '../publish/autopr.mjs';
+import { autoFigurePullRequests } from '../publish/figure-prs.mjs';
 import { mergeOperatorPullRequests } from '../publish/operator-prs.mjs';
 import { autocomplete, collectDemand, demandUsage, reusableDemand } from '../demand/collect.mjs';
 import { collectedEvidence, collectedIndex } from '../demand/evidence.mjs';
@@ -109,11 +110,18 @@ export function planTick({ agents, items, runs, schedule = null, now = new Date(
     const queued = seedAgent.queueCap ? items.filter((item) => seedAgent.queueCap.statuses.includes(item.status)).length : 0;
     if (!seedAgent.queueCap || queued < seedAgent.queueCap.max) return { chosen: { agent: seedAgent, items: [] }, skipped: [{ agent: '*', reason: `a seed has waited over ${SEED_WAIT_HOURS}h` }] };
   }
+  // Idle work (an assist candidate marked `idle`, e.g. a figure for an already-published guide)
+  // runs only when nothing else can, and like the critic it stops at the loop budget.
+  let idle = null;
   for (const agent of agents) {
     if (agent.mode === 'assist') {
-      const due = loop.assist?.[agent.name] ?? [];
-      if (!due.length) skipped.push({ agent: agent.name, reason: `no items in ${agent.inputStatus} need it` });
-      else return { chosen: { agent, items: [due[0].item], candidate: due[0] }, skipped };
+      const all = loop.assist?.[agent.name] ?? [];
+      const due = all.filter((c) => !c.idle);
+      if (due.length) return { chosen: { agent, items: [due[0].item], candidate: due[0] }, skipped };
+      if (all.length) {
+        idle ??= { agent, candidate: all[0] };
+        skipped.push({ agent: agent.name, reason: `only idle work (${all[0].target}); waits until nothing else can run` });
+      } else skipped.push({ agent: agent.name, reason: `no items in ${agent.inputStatus} need it` });
       continue;
     }
     if (agent.mode === 'review' || agent.mode === 'tune') {
@@ -154,6 +162,10 @@ export function planTick({ agents, items, runs, schedule = null, now = new Date(
     }
     const batch = agent.mode === 'batch' ? waiting.slice(0, agent.batchSize) : waiting.slice(0, 1);
     return { chosen: { agent, items: batch }, skipped };
+  }
+  if (idle) {
+    if (loop.budgetHeld) skipped.push({ agent: idle.agent.name, reason: `idle work: ${loop.budgetHeld}` });
+    else return { chosen: { agent: idle.agent, items: [idle.candidate.item], candidate: idle.candidate }, skipped };
   }
   return { chosen: null, skipped };
 }
@@ -772,8 +784,9 @@ if (process.argv[1] && resolve(process.argv[1]) === fileURLToPath(import.meta.ur
         const queued = processPublishQueue(root);
         const pr = autoPullRequests(root, loadItems(root).items, { policy }); // a PR for what was just pushed
         const operator = mergeOperatorPullRequests(root); // the operations agent's PRs (docs/operator.md)
-        const more = [...new Set([...auto.written, ...queued, ...pr.written])];
-        if (auto.events.length || pr.events.length || operator.events.length) result.publishing = [...auto.events, ...pr.events, ...operator.events];
+        const figures = autoFigurePullRequests(root, { policy }); // figures for already-published guides
+        const more = [...new Set([...auto.written, ...queued, ...pr.written, ...figures.written])];
+        if (auto.events.length || pr.events.length || operator.events.length || figures.events.length) result.publishing = [...auto.events, ...pr.events, ...operator.events, ...figures.events];
         if (more.length) result.changedFiles = [...(result.changedFiles ?? []), ...more];
       }
       if (freshness?.behind > 0) result.warning = `checkout is ${freshness.behind} commit(s) behind the remote; a real tick here would refuse to run`;

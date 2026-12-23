@@ -541,7 +541,8 @@ test('diagrammer draws a briefed guide its figure before the first draft; the wr
   assert.equal(x.status, 'briefed', 'status unchanged');
   assert.equal(x.attempts, 0);
   assert.equal(x.lastError, undefined, "the diagrammer's failure isn't shown to the writer");
-  assert.equal(JSON.parse(readFileSync(join(root, x.artifacts.diagrammer), 'utf8')).figure.svg, undefined, 'the record later agents read has no SVG');
+  const record = JSON.parse(readFileSync(join(root, x.artifacts.diagrammer), 'utf8'));
+  assert.ok(allAgents.find((a) => a.name === 'diagrammer').validateArtifact(record), 'the record matches the artifact schema (npm run validate)');
   let writerInput;
   const draft = fixture('writer');
   const [head, ...tail] = draft.artifact.body.split('\n\n');
@@ -550,6 +551,7 @@ test('diagrammer draws a briefed guide its figure before the first draft; the wr
   assert.equal(written.ran, 'writer');
   assert.equal(written.error, undefined, written.error);
   assert.equal(writerInput.artifacts.diagrammer.figure.id, figure.id);
+  assert.equal(writerInput.artifacts.diagrammer.figure.svg, undefined, 'later agents get the figure without its SVG');
   x = loadItems(root).items.find((i) => i.id === 'x');
   assert.equal(x.status, 'drafted');
 

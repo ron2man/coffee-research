@@ -46,6 +46,12 @@ A passed article also has an **Approve for publishing** button in the dashboard.
 
 The button stays disabled while something blocks publishing: the draft fails today's writer checks, or `niches/coffee/niche.json` has no disclosure text for a market (the live site refuses to build without it; add it once each market's affiliate terms are checked).
 
+### Figures for guides already published
+
+Guides published before the diagrammer existed get a numbered figure on idle ticks: the diagrammer runs on a published guide only when no other agent can run, and stops at the same loop budget as the critic and tuner (`TICK_LOOP_RESERVE`). Guides Google already shows go first (Search Console impressions over the last 28 days). Each run draws one guide's figure from that guide's own claims file (`content/published/<slug>.claims.json`) and names an `anchor`, the heading or paragraph it goes after; a guide about a decision is skipped and not asked again.
+
+The guide's words are not changed. The tick writes the figure to `content/figures/` and a request to `data/figure-retrofits/<slug>.json`, then pushes branch `figure/<slug>` with the guide plus the `{{figure <id>}}` line and a new `updatedAt`, and opens the PR "Figure: <slug>". It merges itself like a publishing PR (24 hours, green checks, no `hold` label). Closing it leaves the guide as it is, and the guide isn't asked again. At most 3 figure PRs wait at once. When one merges, the request records `figureAddedAt`, so traffic before and after can be compared. One run per guide, about 26 guides in all.
+
 ## Your daily loop (in your own working copy)
 
 ```sh

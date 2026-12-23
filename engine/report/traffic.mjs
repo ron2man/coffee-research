@@ -236,3 +236,29 @@ export function readerQueries(root, niche, { now = new Date(), published = new S
     };
   }).sort((a, b) => b.impressions - a.impressions || b.clicks - a.clicks || a.query.localeCompare(b.query)).slice(0, limit);
 }
+
+/**
+ * guideImpressions(root, { now, days }): Map slug → Google Search impressions over the last `days`
+ * days of snapshots, summed across markets (Search Console totals by page, else query rows).
+ * No snapshots, or unreadable ones, give an empty map.
+ */
+export function guideImpressions(root, { now = new Date(), days = READER_QUERIES.days } = {}) {
+  const out = new Map();
+  const dir = join(root, TRAFFIC_DIR);
+  if (!existsSync(dir)) return out;
+  const from = day(new Date(now).getTime() - days * dayMs);
+  const to = day(now);
+  for (const name of readdirSync(dir).filter((f) => /^\d{4}-\d{2}-\d{2}\.json$/.test(f)).sort()) {
+    const date = name.slice(0, 10);
+    if (date < from || date > to) continue;
+    let snapshot;
+    try { snapshot = JSON.parse(readFileSync(join(dir, name), 'utf8')); } catch { continue; }
+    const sc = snapshot?.searchConsole ?? {};
+    const rows = Array.isArray(sc.pages) && sc.pages.length ? sc.pages : (sc.rows ?? []);
+    for (const r of rows) {
+      const slug = r?.page ? guideOf(r.page) : null;
+      if (slug) out.set(slug, (out.get(slug) ?? 0) + num(r.impressions));
+    }
+  }
+  return out;
+}

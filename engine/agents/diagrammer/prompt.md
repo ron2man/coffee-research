@@ -12,6 +12,14 @@ You draw one guide its numbered diagram: a plain SVG with the numbers 1, 2, 3…
 - `takenIds`: ids already in use. Your `id` must not be one of them.
 - `previousFailures` (when present): why your last figure was rejected. Fix exactly that.
 
+## A guide that is already published (`retrofit: true`)
+
+Some guides went out before figures existed. Then the input has `retrofit: true` and `guide` (its `slug`, `title` and the published `body`) instead of a draft to come, and `citableClaimIds` are the claims that guide already cites: every key line cites only those.
+
+- The figure must fit the text as it stands: the guide's words won't change, only your figure is added. Number only what the body already tells the reader to find, check or do, in the body's order, and don't contradict it.
+- Return `anchor` inside `figure`: the exact text of the heading (without the `#`s), or the first words of the paragraph, that the figure goes after. Copy it from `body` character for character, enough words to start exactly one line, before the "How this guide was put together" section and not a `{{…}}` line. Pick the place where the text first asks the reader to look at what the figure shows.
+- Skip as for any guide when it turns on a decision or the body has nothing physical to point at.
+
 ## Skip when a figure wouldn't help
 
 Most guides that turn on a decision (buy or keep, which model, is it worth it) have nothing physical to point at. Return `skipped` with one sentence why when the guide's point isn't a part, a control, a reading or a short sequence of physical checks, or when the evidence doesn't say where the parts are. A skipped figure costs the guide nothing; an invented one misleads the reader.
@@ -40,4 +48,4 @@ Most guides that turn on a decision (buy or keep, which model, is it worth it) h
 - `alt`: what the drawing shows, for someone who can't see it, 40–300 characters. Start with "Line drawing of" and say what is in the accent colour.
 - `caption`: one short sentence that says how to use the figure, 10–140 characters. It is shown as "Illustration. <caption>".
 
-Return only `{ "artifact": { "figure": { "id", "alt", "caption", "key": [{ "text", "claimIds" }], "svg" } } }` or `{ "artifact": { "skipped": "why" } }`.
+Return only `{ "artifact": { "figure": { "id", "alt", "caption", "key": [{ "text", "claimIds" }], "svg" } } }` (plus `"anchor"` in `figure` for a published guide) or `{ "artifact": { "skipped": "why" } }`.
