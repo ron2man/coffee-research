@@ -1,0 +1,298 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-22",
+  "ticks": 24,
+  "agents": {
+    "tuner": {
+      "runs": 3,
+      "failed": 0,
+      "minutes": 4.1,
+      "costUsd": 1.25
+    },
+    "idea": {
+      "runs": 4,
+      "failed": 0,
+      "minutes": 12.6,
+      "costUsd": 5.25
+    },
+    "critic": {
+      "runs": 4,
+      "failed": 0,
+      "minutes": 4.7,
+      "costUsd": 2.81
+    },
+    "idea-judge": {
+      "runs": 1,
+      "failed": 0,
+      "minutes": 1.1,
+      "costUsd": 0.4
+    },
+    "research": {
+      "runs": 1,
+      "failed": 0,
+      "minutes": 5.2,
+      "costUsd": 2.17
+    },
+    "angle": {
+      "runs": 1,
+      "failed": 0,
+      "minutes": 1.8,
+      "costUsd": 0.63
+    },
+    "toolsmith": {
+      "runs": 1,
+      "failed": 0,
+      "minutes": 1.1,
+      "costUsd": 0.41
+    },
+    "writer": {
+      "runs": 3,
+      "failed": 1,
+      "minutes": 4.8,
+      "costUsd": 1.83
+    },
+    "post-judge": {
+      "runs": 2,
+      "failed": 0,
+      "minutes": 2.7,
+      "costUsd": 1.07
+    }
+  },
+  "failures": [
+    {
+      "at": "2026-12-22T15:07:17.138Z",
+      "workflow": "agent:writer",
+      "agent": "writer",
+      "itemId": "ninja-luxe-cafe-grinder-not-grinding-right-fix-or-return",
+      "error": "quality checks failed: ninja-luxe-cafe-grinder-not-grinding-right-fix-or-return: seoTitle is 62 characters (max 60)"
+    }
+  ],
+  "runnerUnavailable": 0,
+  "transitions": [
+    {
+      "itemId": null,
+      "from": "6de5fc622b78e011d5867f10ff5c24f1c2dd74b4",
+      "to": "b84616dbe8d2615f9a7825ae323a4dce5ddc2a46",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": null,
+      "from": "b84616dbe8d2615f9a7825ae323a4dce5ddc2a46",
+      "to": "4c709d274334d5d381dc705bd62af117f5bf4b95",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": "barista-express-impress-or-more-automatic-machine-for-milk-drinks",
+      "from": null,
+      "to": "published",
+      "by": "publish-sync"
+    },
+    {
+      "itemId": null,
+      "from": "4c709d274334d5d381dc705bd62af117f5bf4b95",
+      "to": "ba3f810673d2904230b236108091d0efe9c48af5",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": null,
+      "from": "ba3f810673d2904230b236108091d0efe9c48af5",
+      "to": "578b4773c38a1ff3e4a8a71a56a989157cad4e14",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": null,
+      "from": "578b4773c38a1ff3e4a8a71a56a989157cad4e14",
+      "to": "93b68ddb06220d35aac4dd5a0dfd9fd453282d50",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": null,
+      "from": "93b68ddb06220d35aac4dd5a0dfd9fd453282d50",
+      "to": "2115c0d597aaaa18a248d6ba7459b0a8352c3238",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": null,
+      "from": "2115c0d597aaaa18a248d6ba7459b0a8352c3238",
+      "to": "348cbbc9ca41d05395ee4c5f16605167b0af28c8",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": null,
+      "from": "348cbbc9ca41d05395ee4c5f16605167b0af28c8",
+      "to": "c6da3aeaeddcaddbdad7553106fc698a12bd0f14",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": null,
+      "from": "c6da3aeaeddcaddbdad7553106fc698a12bd0f14",
+      "to": "592a0725fa53eecc96ed8c20db56cc4f4bdcda29",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": null,
+      "from": "592a0725fa53eecc96ed8c20db56cc4f4bdcda29",
+      "to": "f03bdc1a824e6e2cbd877f162a9cab8657212b51",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": null,
+      "from": "f03bdc1a824e6e2cbd877f162a9cab8657212b51",
+      "to": "e2dffaec828dca704d9c0d7017f12e6952bc5a11",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": "ninja-luxe-cafe-grinder-not-grinding-right-fix-or-return",
+      "from": null,
+      "to": "idea",
+      "by": "idea"
+    },
+    {
+      "itemId": null,
+      "from": "e2dffaec828dca704d9c0d7017f12e6952bc5a11",
+      "to": "eb89d1554e7ceab28d1bb3ef97ec29db08f0cc28",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": "gaggia-classic-no-pressure-pump-solenoid-or-blockage",
+      "from": null,
+      "to": "published",
+      "by": "publish-sync"
+    },
+    {
+      "itemId": "ninja-luxe-cafe-grinder-not-grinding-right-fix-or-return",
+      "from": "idea",
+      "to": "idea_approved",
+      "by": "idea-judge"
+    },
+    {
+      "itemId": null,
+      "from": "eb89d1554e7ceab28d1bb3ef97ec29db08f0cc28",
+      "to": "0192cb7a56e176109510f7dc569c61352b55e956",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": "ninja-luxe-cafe-grinder-not-grinding-right-fix-or-return",
+      "from": "idea_approved",
+      "to": "researched",
+      "by": "research"
+    },
+    {
+      "itemId": null,
+      "from": "0192cb7a56e176109510f7dc569c61352b55e956",
+      "to": "a14aff833a98e7a25feb6ec6546aca10c8aebaaa",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": "ninja-luxe-cafe-grinder-not-grinding-right-fix-or-return",
+      "from": "researched",
+      "to": "briefed",
+      "by": "angle"
+    },
+    {
+      "itemId": null,
+      "from": "a14aff833a98e7a25feb6ec6546aca10c8aebaaa",
+      "to": "bf7e311d6334f002c00eb456fac4d37d7cc49024",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": "dedica-owner-move-up-at-800-or-keep",
+      "from": null,
+      "to": "published",
+      "by": "publish-sync"
+    },
+    {
+      "itemId": null,
+      "from": "bf7e311d6334f002c00eb456fac4d37d7cc49024",
+      "to": "61af8a025eb1fa63369ef96dc3d5265e2e685085",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": null,
+      "from": "61af8a025eb1fa63369ef96dc3d5265e2e685085",
+      "to": "6118fb27aea252aa8b853341d9553c671db00dac",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": "ninja-luxe-cafe-grinder-not-grinding-right-fix-or-return",
+      "from": "briefed",
+      "to": "drafted",
+      "by": "writer"
+    },
+    {
+      "itemId": null,
+      "from": "6118fb27aea252aa8b853341d9553c671db00dac",
+      "to": "6797ae1aa2017c9b8a286c3f4c33e4c1b313f36b",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": "hard-water-stop-bottled-countertop-ro-or-keep-bottles",
+      "from": null,
+      "to": "published",
+      "by": "publish-sync"
+    },
+    {
+      "itemId": "ninja-luxe-cafe-grinder-not-grinding-right-fix-or-return",
+      "from": "drafted",
+      "to": "briefed",
+      "by": "post-judge"
+    },
+    {
+      "itemId": null,
+      "from": "6797ae1aa2017c9b8a286c3f4c33e4c1b313f36b",
+      "to": "0221fc0d549c7dabee4355b6fcf8ba1f569e538e",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": "ninja-luxe-cafe-grinder-not-grinding-right-fix-or-return",
+      "from": "briefed",
+      "to": "drafted",
+      "by": "writer"
+    },
+    {
+      "itemId": null,
+      "from": "0221fc0d549c7dabee4355b6fcf8ba1f569e538e",
+      "to": "fa3cad798088a2a2763f943e1b6898d30ccb9236",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": "ninja-luxe-cafe-grinder-not-grinding-right-fix-or-return",
+      "from": "drafted",
+      "to": "needs_human",
+      "by": "post-judge"
+    },
+    {
+      "itemId": null,
+      "from": "fa3cad798088a2a2763f943e1b6898d30ccb9236",
+      "to": "6f5e8afd6d61c139fda63b33073d670c845253b4",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": null,
+      "from": "6f5e8afd6d61c139fda63b33073d670c845253b4",
+      "to": "64b3f34ca736a079c96b56a25f8343f2d79f8660",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": null,
+      "from": "64b3f34ca736a079c96b56a25f8343f2d79f8660",
+      "to": "3631b3b0869b484d80fd859068ce4b546f0f0014",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": null,
+      "from": "3631b3b0869b484d80fd859068ce4b546f0f0014",
+      "to": "aa52b921537405d0b57e17aae1f80eda5b83893f",
+      "by": "catalog-sync"
+    }
+  ],
+  "focus": [
+    {
+      "status": "completed",
+      "trigger": "idea queue empty",
+      "added": [],
+      "removed": [],
+      "error": null
+    }
+  ]
+}
