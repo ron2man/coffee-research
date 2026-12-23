@@ -141,9 +141,14 @@
     "maxQueries": 60,
     "webSearch": {
       "sites": [
-        "home-barista.com",
-        "coffeegeek.com",
-        "coffeeforums.co.uk"
+        "mumsnet.com",
+        "forums.moneysavingexpert.com",
+        "singletrackworld.com",
+        "forums.overclockers.co.uk",
+        "avforums.com",
+        "forums.woot.com",
+        "texags.com",
+        "ifixit.com/Answers"
       ],
       "maxQueries": 8,
       "providers": [
@@ -164,11 +169,27 @@
       "providers": ["serper", "serpapi"]
     },
     "youtube": {
-      "maxSearches": 6,
+      "maxSearches": 12,
       "videosPerSearch": 3,
-      "commentsPerVideo": 50
+      "commentsPerVideo": 50,
+      "monthlyUnits": 150000
     },
+    "forums": [
+      {
+        "id": "coffeetime",
+        "type": "flarum",
+        "base": "https://coffeetime.freeflarum.com",
+        "market": "GB",
+        "latest": 30,
+        "perQuery": 10,
+        "terms": ["Sage", "Gaggia", "Lelit", "Rancilio", "De'Longhi", "grinder upgrade"],
+        "maxAgeDays": 180,
+        "maxRequests": 12,
+        "skipTitles": "^(for sale|fs\\b|sold\\b|wtb\\b|wanted\\b)|\\bfor sale\\b"
+      }
+    ],
     "reddit": {
+      "enabled": false,
       "subreddits": ["espresso", "Coffee"],
       "latest": 30,
       "perProduct": 10,

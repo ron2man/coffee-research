@@ -509,6 +509,85 @@
               "type": "integer",
               "minimum": 1,
               "description": "Only posts newer than this."
+            },
+            "enabled": {
+              "type": "boolean",
+              "description": "false: make no Reddit request (the archive stopped on 2026-12-17)."
+            },
+            "staleDays": {
+              "type": "integer",
+              "minimum": 1,
+              "description": "Newest post older than this many days: tell the agent the archive is stale."
+            }
+          }
+        },
+        "forums": {
+          "type": "array",
+          "description": "Forums with a public JSON API, read without a key: newest discussions and a search per focus product and term.",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "id",
+              "type",
+              "base",
+              "market"
+            ],
+            "properties": {
+              "id": {
+                "type": "string",
+                "pattern": "^[a-z0-9-]+$"
+              },
+              "type": {
+                "enum": [
+                  "flarum"
+                ]
+              },
+              "base": {
+                "type": "string",
+                "pattern": "^https://[a-z0-9.-]+\\.[a-z]{2,}$",
+                "description": "The forum address, no trailing slash."
+              },
+              "market": {
+                "type": "string",
+                "description": "The market whose product names are searched (a niche market id)."
+              },
+              "enabled": {
+                "type": "boolean"
+              },
+              "latest": {
+                "type": "integer",
+                "minimum": 0,
+                "maximum": 50,
+                "description": "Newest discussions (0: none)."
+              },
+              "perQuery": {
+                "type": "integer",
+                "minimum": 1,
+                "maximum": 50
+              },
+              "terms": {
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "minLength": 2
+                },
+                "description": "Searches besides the focus products (brands, machine types)."
+              },
+              "maxAgeDays": {
+                "type": "integer",
+                "minimum": 1
+              },
+              "maxRequests": {
+                "type": "integer",
+                "minimum": 1,
+                "maximum": 30,
+                "description": "Requests per collection, newest first."
+              },
+              "skipTitles": {
+                "type": "string",
+                "description": "Case-insensitive pattern for titles that are not questions (sale listings)."
+              }
             }
           }
         }

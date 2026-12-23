@@ -17,7 +17,13 @@
 //    search providers stopped returning Reddit threads on 2026-12-12 (Reddit admits few crawlers).
 //    The archive stopped collecting new posts on 2026-12-17 (Reddit blocked it) and its API has
 //    failed often since 2026-12-21, so `sources.reddit.note` tells the agent when the archive
-//    is stale or down, and `failures` records each refused request.
+//    is stale or down, and `failures` records each refused request. A niche can switch the source
+//    off (`demand.reddit.enabled: false`): it then makes no request and says so in `skipped`.
+//  - Forums with a public JSON API (`demand.forums`, no key; Flarum for now): the newest
+//    discussions and a search per focus product and per extra term, each with its id, title,
+//    author, date, the start of the opening post and the thread's own URL (`<base>/d/<id>`), so
+//    the agent gets dated owner questions without spending its run on finding them. One request
+//    every `pauseMs`, at most `maxRequests` per forum per collection.
 // Every source reports what worked, what failed and what was skipped, so a gap is visible.
 // Keyed sources stay within a monthly budget counted from earlier collections in data/demand/.
 import { readdirSync, readFileSync, existsSync } from 'node:fs';
@@ -277,7 +283,80 @@ export async function redditPosts(fetchImpl, { subreddit, title = null, limit = 
     }));
 }
 
-export async function collectDemand(niche, { cards, seeds = [], fetchImpl = fetch, env = process.env, today = new Date().toISOString().slice(0, 10), usage = { web: 0, youtube: 0, providers: {} }, redditPauseMs = 2000 } = {}) {
+/**
+ * Discussions from a Flarum forum's public API: the newest (q null) or a search, newest first.
+ * Each keeps its thread URL (`<base>/d/<id>`, the page a reader can open), the author's username,
+ * the date it was started, the reply count and the start of the opening post.
+ */
+export async function flarumDiscussions(fetchImpl, { base, q = null, limit = 20 }) {
+  const params = new URLSearchParams({ sort: '-createdAt', 'page[limit]': String(Math.min(50, limit)), include: 'user,firstPost' });
+  if (q) params.set('filter[q]', q);
+  const root = base.replace(/\/+$/, '');
+  const data = await getJson(fetchImpl, `${root}/api/discussions?${params}`, { headers: { Accept: 'application/vnd.api+json' } });
+  if (!Array.isArray(data?.data)) throw new Error('unexpected response (no data list)');
+  const included = new Map((data.included ?? []).map((x) => [`${x.type}:${x.id}`, x.attributes ?? {}]));
+  return data.data
+    .filter((d) => d?.id && d.attributes?.title)
+    .map((d) => {
+      const user = included.get(`users:${d.relationships?.user?.data?.id}`);
+      const post = included.get(`posts:${d.relationships?.firstPost?.data?.id}`);
+      return {
+        id: String(d.id),
+        title: clip(d.attributes.title, 200),
+        url: `${root}/d/${d.id}`,
+        date: String(d.attributes.createdAt ?? '').slice(0, 10) || null,
+        author: user?.username ?? user?.displayName ?? null,
+        replies: Number.isInteger(d.attributes.commentCount) ? Math.max(0, d.attributes.commentCount - 1) : null,
+        excerpt: clip(post?.contentHtml ?? post?.content ?? '', 300) || null,
+      };
+    });
+}
+
+/** Forums with a public API (`demand.forums`): newest discussions, then a search per term. Never throws. */
+async function collectForums(niche, { cards, today, fetchImpl, pauseMs }) {
+  const forums = niche.demand?.forums ?? [];
+  const posts = [];
+  const states = {};
+  for (const forum of forums) {
+    const state = { ok: 0, failed: 0, discussions: 0, requests: 0, error: null, skipped: null, newest: null, failures: [], note: null };
+    states[forum.id] = state;
+    if (forum.enabled === false) { state.skipped = `disabled in niche.json (demand.forums ${forum.id})`; continue; }
+    if (forum.type !== 'flarum') { state.skipped = `unsupported forum type ${forum.type}`; continue; }
+    const market = niche.markets.find((m) => m.id === forum.market) ?? niche.markets[0];
+    const after = new Date(Date.parse(`${today}T00:00:00Z`) - (forum.maxAgeDays ?? 120) * 86_400_000).toISOString().slice(0, 10);
+    const skip = forum.skipTitles ? new RegExp(forum.skipTitles, 'i') : null;
+    const terms = [...new Set([...(niche.focus?.products ?? []).map((id) => shortName(cards, market, id)), ...(forum.terms ?? [])])];
+    const searches = [
+      ...(forum.latest ? [{ q: null, limit: forum.latest }] : []),
+      ...terms.map((q) => ({ q, limit: forum.perQuery ?? 10 })),
+    ].slice(0, forum.maxRequests ?? 12);
+    const seen = new Set();
+    let failedInARow = 0;
+    for (const [i, search] of searches.entries()) {
+      if (i && pauseMs) await new Promise((done) => setTimeout(done, pauseMs)); // a volunteer-run forum: go slowly
+      state.requests += 1;
+      try {
+        const found = (await flarumDiscussions(fetchImpl, { base: forum.base, ...search }))
+          .filter((d) => (!d.date || d.date >= after) && !(skip && skip.test(d.title)) && !seen.has(d.id) && seen.add(d.id));
+        posts.push({ forum: forum.id, market: market.id, q: search.q, discussions: found });
+        state.ok += 1;
+        state.discussions += found.length;
+        for (const d of found) if (d.date && (!state.newest || d.date > state.newest)) state.newest = d.date;
+        failedInARow = 0;
+      } catch (error) {
+        state.failed += 1;
+        state.error = error.message;
+        state.failures.push({ q: search.q, error: clip(error.message, 120) });
+        failedInARow += 1;
+        if (failedInARow >= 3) break; // down or refusing: stop for this collection
+      }
+    }
+    if (!state.ok && state.failed) state.note = `${forum.id} did not answer (${state.failed} requests failed, last: ${state.error}); open its threads only if the niche guidance says they load.`;
+  }
+  return { posts, states };
+}
+
+export async function collectDemand(niche, { cards, seeds = [], fetchImpl = fetch, env = process.env, today = new Date().toISOString().slice(0, 10), usage = { web: 0, youtube: 0, providers: {} }, redditPauseMs = 2000, forumPauseMs = 1500 } = {}) {
   const queries = demandQueries(niche, { cards, seeds });
   const first = niche.markets[0].id;
   const englishQueries = [...new Set(queries.filter((x) => x.market === first).map((x) => x.q))];
@@ -288,12 +367,14 @@ export async function collectDemand(niche, { cards, seeds = [], fetchImpl = fetc
     questions: [],
     youtube: [],
     reddit: [],
+    forums: [],
     sources: {
       autocomplete: { ok: 0, failed: 0 },
       web: { ok: 0, failed: 0, error: null, skipped: null },
       questions: { provider: null, ok: 0, failed: 0, error: null, skipped: null },
       youtube: { ok: 0, failed: 0, units: 0, error: null, skipped: null },
       reddit: { ok: 0, failed: 0, posts: 0, error: null, skipped: null, newest: null, failures: [], note: null },
+      forums: {},
     },
   };
 
@@ -404,7 +485,8 @@ export async function collectDemand(niche, { cards, seeds = [], fetchImpl = fetc
   // Reddit: the newest posts in each subreddit, then a title search per focus product. No key.
   const rd = niche.demand?.reddit;
   const rdState = result.sources.reddit;
-  if (!rd?.subreddits?.length) rdState.skipped = 'no demand.reddit.subreddits in niche.json';
+  if (rd?.enabled === false) rdState.skipped = 'disabled in niche.json (demand.reddit.enabled: false)';
+  else if (!rd?.subreddits?.length) rdState.skipped = 'no demand.reddit.subreddits in niche.json';
   else {
     const after = new Date(Date.parse(`${today}T00:00:00Z`) - (rd.maxAgeDays ?? 60) * 86_400_000).toISOString().slice(0, 10);
     const terms = [...new Set((niche.focus?.products ?? []).map((id) => shortName(cards, niche.markets[0], id)))];
@@ -444,5 +526,10 @@ export async function collectDemand(niche, { cards, seeds = [], fetchImpl = fetc
       rdState.note = `The newest Reddit post the archive returned is from ${rdState.newest}, ${ageDays} days before today: the archive has stopped collecting new posts, so questions from the last ${ageDays} days are missing. Look for recent questions on the other sites in the niche guidance.`;
     }
   }
+
+  // Forums with a public API: dated owner questions, no key.
+  const forums = await collectForums(niche, { cards, today, fetchImpl, pauseMs: forumPauseMs });
+  result.forums = forums.posts;
+  result.sources.forums = forums.states;
   return result;
 }

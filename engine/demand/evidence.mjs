@@ -1,5 +1,6 @@
 // What the demand collector already read for a card's signals. The idea agent cites threads and
-// comments from `demandSignals` (search-API snippets, YouTube comments from the Data API) that a
+// comments from `demandSignals` (search-API snippets, YouTube comments from the Data API, forum
+// discussions from a forum's API) that a
 // judge can't reopen with a web fetch: a video page shows no comments, some forums redirect or
 // return 403. This looks each signal URL up in the committed collections (data/demand/*.json) and
 // hands the judge the text the collector saw, with the collection date, so the judge can check it.
@@ -66,6 +67,14 @@ export function collectedIndex(root, { dir = DEMAND_DIR } = {}) {
         add(result.url, {
           source: 'web', via: `${query.provider ?? 'search'} search API`, collectedOn, url: result.url, site: query.site ?? null,
           title: result.title ?? null, date: result.date ?? null, age: result.age ?? null, excerpt: result.excerpt ?? null,
+        });
+      }
+    }
+    for (const query of data.forums ?? []) {
+      for (const d of query.discussions ?? []) {
+        add(d.url, {
+          source: 'forum', via: `${query.forum} forum API`, collectedOn, url: d.url, title: d.title ?? null,
+          date: d.date ?? null, author: d.author ?? null, excerpt: d.excerpt ?? null,
         });
       }
     }
