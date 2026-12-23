@@ -3,11 +3,11 @@
   "id": "lelit-dual-boiler-out-of-warranty-fault-diagnose-repair-or-replace",
   "type": "new-post",
   "niche": "coffee",
-  "status": "briefed",
+  "status": "drafted",
   "attempts": 0,
   "revisions": 1,
   "createdAt": "2026-12-23T11:09:33.723Z",
-  "updatedAt": "2026-12-23T11:38:39.506Z",
+  "updatedAt": "2026-12-23T11:40:15.515Z",
   "artifacts": {
     "idea": "data/ideas/lelit-dual-boiler-out-of-warranty-fault-diagnose-repair-or-replace.json",
     "idea-judge": "data/idea-scores/lelit-dual-boiler-out-of-warranty-fault-diagnose-repair-or-replace.json",
@@ -59,6 +59,13 @@
       "to": "briefed",
       "by": "post-judge",
       "reason": "Query: lelit elizabeth out of warranty fault repair or sell; pages opened: 3 (https://lelit.com/en-us/support/warranty with its regional copy https://www.lelit.com/en-gb/support/guarantee, counted as one; https://eastlinkespresso.com.au/lelit-coffee-machines-repair/; https://support.clivecoffee.com/en/lelit-elizabeth-fill-probe-leak); links: 0 inline, 2 guide (budget 2 inline, 3 guide).\nPages dropped: the home-barista.com results (niche rule). coffeetime.freeflarum.com/d/1320 loaded only a hard-refresh error, and the topic was a jammed steam knob anyway. The primary query surfaced mostly warranty pages, so I ran a second query, \"lelit elizabeth steam boiler fault repair reddit\". It returned no Reddit threads. The 1st-line.com Elizabeth steam-boiler page from that query returned 403, so I opened Clive's fill-probe article instead.\n\nThe post holds up well. The recommendation is in the first paragraph (\"Don't sell it for parts yet… get a written quote for that one part\"). It gives two free tests that need only the display and the menu. It is honest that \"only one ended with a confirmed fix\". It ends with a repair-or-sell rule and an exit for \"Nobody will take the job\". None of the pages opened maps symptoms to a side of the machine and then to a decision.\n\nOne blocking issue. The body says \"I found no manufacturer page about paid repairs after the warranty ends\". The Lelit US warranty page opened this run (and listed in the draft's own sources) says that after the warranty expires, owners can buy replacement parts or have the machine repaired by a Lelit authorised servicer. The UK guarantee page doesn't mention this, so the sources section's narrower wording (\"no manufacturer page describing an out-of-warranty repair route in the UK\") is accurate. The body sentence is not.\n\nThe title now makes one clear promise: \"Faulty Lelit Elizabeth or Lelit Bianca? Don't sell it yet\" reads well in both markets. Units are fine: \"70 °C (158 °F)\". offerIds is empty, which matches a keep-your-machine verdict. The post recommends no purchase that lacks a card. automatedChecks.blocking is empty."
+    },
+    {
+      "at": "2026-12-23T11:40:15.515Z",
+      "from": "briefed",
+      "to": "drafted",
+      "by": "writer",
+      "reason": "Revision 1, fixing the judge's one blocking action.\n\nCards I opened in full with Read this run: knowledge/machines/lelit-elizabeth.md and knowledge/machines/lelit-bianca.md. For knowledge/machines/lelit-marax.md I only checked with Glob that the file exists, so the {{product:lelit-marax}} token in the guide-link line resolves. I cite none of its claims.\n\nChange to the body (the only one). In \"Repair or sell: the rule\" I replaced \"I found no manufacturer page about paid repairs after the warranty ends, so ask {{brand:lelit-elizabeth}} support which authorised service centre covers your area.\" with \"Ask {{brand:lelit-elizabeth}} support which authorised service centre covers your area, and whether it takes machines that are out of warranty.\" The rest of the body, the claims, productIds, tools and offerIds are unchanged from the previous draft.\n\nWhy I didn't cite the US out-of-warranty line: the judge says the US warranty page mentions buying parts or using a Lelit authorised servicer after expiry. The warranty-us-claim-route claim on the Elizabeth card covers only the 12-month term and the claim process, not that line. So I removed the incorrect \"no page\" statement and left the US line uncited. Research: please add a supported claim (for example lelit-elizabeth/warranty-us-after-expiry) quoting the US page's out-of-warranty sentence, and re-check whether a GB page has an equivalent. Once that exists, the rule section can say so, scoped to one market's warranty page.\n\nThe sources section keeps \"no manufacturer page describing an out-of-warranty repair route in the UK\", which the judge accepted as accurate.\n\nI didn't take the optional improvement to name the UK and US in the warranty line, because market names aren't allowed in the body. The two guarantee pages stay described as \"one market… the other\".\n\nStill open for research from the last run: a Bianca warranty claim for each market, and whether the safety-switch procedure applies to the Bianca.\n\nChecks:\n- offerIds is empty: the verdict is to keep the machine, and no consumable card applies.\n- The title \"Faulty Lelit Elizabeth or Lelit Bianca? Don't sell it yet\" is 57 characters filled in, so no seoTitle is needed.\n- The raw description string is 154 characters, unchanged.\n- No claim statement contains \"hands-on review\".\n- Units: 70 °C (158 °F).\n- No market names in the body outside the sources section."
     }
   ]
 }
