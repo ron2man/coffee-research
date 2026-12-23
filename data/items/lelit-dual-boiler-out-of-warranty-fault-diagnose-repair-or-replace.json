@@ -4,10 +4,10 @@
   "type": "new-post",
   "niche": "coffee",
   "status": "briefed",
-  "attempts": 0,
+  "attempts": 1,
   "revisions": 0,
   "createdAt": "2026-12-23T11:09:33.723Z",
-  "updatedAt": "2026-12-23T11:30:00.093Z",
+  "updatedAt": "2026-12-23T11:32:41.788Z",
   "artifacts": {
     "idea": "data/ideas/lelit-dual-boiler-out-of-warranty-fault-diagnose-repair-or-replace.json",
     "idea-judge": "data/idea-scores/lelit-dual-boiler-out-of-warranty-fault-diagnose-repair-or-replace.json",
@@ -44,5 +44,6 @@
       "by": "angle",
       "reason": "There is a contribution only this post makes. The research has Lelit's own alarm codes and steam-boiler settings, the manual's warning against home repairs, one retailer procedure, and owner threads. Together these support a troubleshooter that goes from symptom to the failing side of the machine to a quote, with keeping the machine as the default. I ran two searches: the reader's question, and a forum-style search using site:coffeeforums.co.uk, which returned only Coffee Time and Home-Barista threads. Home-Barista ranked first and was not fetched (niche rule). Coffee Time thread 758 failed through the HTML page and loaded through the posts API, which returned posts 1-20 of 34. Thread 1247 loaded 23 posts through the API. I also opened the Clive Coffee Elizabeth safety-switch article. I opened Lelit's US warranty page as well. It is a manufacturer source that did not rank first, so it is not listed as a competitor. It says only that after the warranty ends, owners can buy parts or use authorised servicers. It gives no diagnosis and no rule for deciding. I opened Clive's Elizabeth collection page too, but it showed only collection names, so it is not listed. Gaps that stay out of the post: no part prices from a parts seller, no UK resale values, and no confirmed out-of-warranty repair route in GB. The repair-or-sell rule is therefore framed as 'get a written quote, then compare', with no figures. I dropped manual-no-descaler-in-tank because no branch uses it."
     }
-  ]
+  ],
+  "lastError": "quality checks failed: lelit-dual-boiler-out-of-warranty-fault-diagnose-repair-or-replace: title is 75 characters with product names filled in (max 70); shorten it and move the detail to the description; lelit-dual-boiler-out-of-warranty-fault-diagnose-repair-or-replace: seoTitle is 61 characters (max 60)"
 }
