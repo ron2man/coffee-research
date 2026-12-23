@@ -6,7 +6,7 @@
 // niche.json reporting: { ga4Property: "<numeric id>", searchConsoleSite: "sc-domain:<domain>",
 // lagDays?: 3 }. Needs GOOGLE_SERVICE_ACCOUNT_JSON (a service account with read access to both).
 // A failed fetch is retried at most every six hours, and never fails the tick.
-import { existsSync, readFileSync } from 'node:fs';
+import { existsSync, readFileSync, readdirSync } from 'node:fs';
 import { join } from 'node:path';
 import { writeJsonAtomic } from '../state/store.mjs';
 import { SCOPES, accessToken, googleJson, serviceAccountKey } from './google.mjs';
@@ -177,4 +177,62 @@ export function readersSummary(snapshots) {
     queries: Object.entries(queries).map(([query, q]) => ({ query, clicks: q.clicks, impressions: q.impressions, position: q.n ? round(q.positionSum / q.n, 1) : null })).sort((a, b) => b.impressions - a.impressions).slice(0, 15),
     errors,
   };
+}
+
+// Our readers' own Google searches, for the idea agent: the queries that showed the site in the
+// last `days` days of snapshots, without AI. A query whose best position is past
+// `noGuidePosition`, or that showed a page that isn't a published guide, is marked `noGuide`: the
+// site doesn't answer it yet. It is demand, not a poster; the agent's counting rules don't change.
+export const READER_QUERIES = { days: 28, limit: 40, noGuidePosition: 20 };
+const OPERATOR = /(^|\s)-?(site|inurl|intitle|intext|allintitle|allinurl|related|cache|filetype):/i;
+
+/**
+ * readerQueries(root, niche, { now, published }): [{ query, market, impressions, clicks, position,
+ * bestPosition, guide, page, noGuide }], most impressions first. `published` is the set of
+ * published guide slugs. No snapshots, or unreadable ones, give an empty list.
+ */
+export function readerQueries(root, niche, { now = new Date(), published = new Set(), days = READER_QUERIES.days, limit = READER_QUERIES.limit, noGuidePosition = READER_QUERIES.noGuidePosition } = {}) {
+  const dir = join(root, TRAFFIC_DIR);
+  if (!existsSync(dir)) return [];
+  const from = day(new Date(now).getTime() - days * dayMs);
+  const to = day(now);
+  const byLocale = new Map((niche?.markets ?? []).map((m) => [String(m.locale ?? '').toLowerCase(), m.id]));
+  const marketOf = (page) => byLocale.get(String(page).replace(/^https?:\/\/[^/]+/, '').match(/^\/([a-z]{2}-[a-z]{2})\//)?.[1]) ?? null;
+  const agg = new Map();
+  for (const name of readdirSync(dir).filter((f) => /^\d{4}-\d{2}-\d{2}\.json$/.test(f)).sort()) {
+    const date = name.slice(0, 10);
+    if (date < from || date > to) continue;
+    let snapshot;
+    try { snapshot = JSON.parse(readFileSync(join(dir, name), 'utf8')); } catch { continue; }
+    for (const r of snapshot?.searchConsole?.rows ?? []) {
+      // Search-operator queries (site:, inurl:, ...) come from tools, not readers.
+      if (!r?.query || OPERATOR.test(r.query)) continue;
+      const market = marketOf(r.page);
+      const key = `${r.query}\u0000${market ?? ''}`;
+      const q = agg.get(key) ?? { query: r.query, market, impressions: 0, clicks: 0, positionSum: 0, bestPosition: null, pages: new Map() };
+      const impressions = num(r.impressions);
+      q.impressions += impressions;
+      q.clicks += num(r.clicks);
+      q.positionSum += num(r.position) * impressions;
+      if (q.bestPosition === null || num(r.position) < q.bestPosition) q.bestPosition = num(r.position);
+      q.pages.set(r.page, (q.pages.get(r.page) ?? 0) + impressions);
+      agg.set(key, q);
+    }
+  }
+  return [...agg.values()].map((q) => {
+    const page = [...q.pages.entries()].sort((a, b) => b[1] - a[1])[0]?.[0] ?? null;
+    const slug = page ? guideOf(page) : null;
+    const guide = slug && published.has(slug) ? slug : null;
+    return {
+      query: q.query,
+      market: q.market,
+      impressions: q.impressions,
+      clicks: q.clicks,
+      position: q.impressions ? round(q.positionSum / q.impressions, 1) : null,
+      bestPosition: q.bestPosition,
+      guide,
+      page: page ? page.replace(/^https?:\/\/[^/]+/, '') : null,
+      noGuide: !guide || q.bestPosition === null || q.bestPosition > noGuidePosition,
+    };
+  }).sort((a, b) => b.impressions - a.impressions || b.clicks - a.clicks || a.query.localeCompare(b.query)).slice(0, limit);
 }

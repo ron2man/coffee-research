@@ -281,6 +281,10 @@
     "collectedEvidence": {
       "type": "boolean",
       "description": "Give the agent, per item, what the demand collector already read for the idea card's signals (YouTube comments, search snippets), so it can verify signals it can't reopen."
+    },
+    "readerQueries": {
+      "type": "boolean",
+      "description": "generate mode: give the agent `readerQueries`, the Google searches that showed the site in the last 28 days of Search Console snapshots (data/reports/traffic), each marked `noGuide` when no published guide answers it (engine/report/traffic.mjs readerQueries)."
     }
   },
   "allOf": [

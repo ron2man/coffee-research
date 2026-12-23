@@ -24,5 +24,6 @@
     ]
   },
   "status": "draft",
-  "acceptsSeeds": true
+  "acceptsSeeds": true,
+  "readerQueries": true
 }

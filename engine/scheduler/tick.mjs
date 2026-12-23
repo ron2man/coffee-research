@@ -32,7 +32,7 @@ import { autocomplete, collectDemand, demandUsage, reusableDemand } from '../dem
 import { collectedEvidence, collectedIndex } from '../demand/evidence.mjs';
 import { initialFocus, readFocus, reviewDue, reviewFocus, withFocus, writeFocus } from '../focus/focus.mjs';
 import { writeDailyDigests } from '../report/report.mjs';
-import { writeTrafficSnapshots } from '../report/traffic.mjs';
+import { readerQueries, writeTrafficSnapshots } from '../report/traffic.mjs';
 import { submitSitemap, writeIndexSnapshot } from '../report/indexing.mjs';
 import { machineIdentity, schedulerCheck, withScheduler } from './host.mjs';
 import { autoApplyProposals } from '../feedback/auto.mjs';
@@ -174,6 +174,16 @@ function knowledgeCardIds(root, niche) {
   }
 }
 
+/** Our readers' Google searches for the idea agent; never fails the run (no snapshots: empty). */
+function readerQueriesInput(root, niche) {
+  try {
+    const published = new Set(contentIndex(root).filter((post) => post.status === 'published').map((post) => post.slug));
+    return readerQueries(root, niche, { published });
+  } catch {
+    return [];
+  }
+}
+
 function buildInput(root, niche, agent, chosenItems, allItems) {
   if (agent.mode === 'generate') {
     return {
@@ -182,6 +192,7 @@ function buildInput(root, niche, agent, chosenItems, allItems) {
       existingContent: contentIndex(root),
       wantedGuides: wantedGuides(root),
       ...(agent.acceptsSeeds ? { seeds: openSeeds(root).map(({ id, text, note }) => ({ id, text, note })) } : {}),
+      ...(agent.readerQueries ? { readerQueries: readerQueriesInput(root, niche) } : {}),
       existing: allItems.map((item) => ({
         id: item.id,
         status: item.status,
