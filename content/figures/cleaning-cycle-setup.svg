@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 340" width="480" height="340" fill="none" stroke="#111" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+<ellipse cx="100" cy="40" rx="16" ry="6" fill="#d92b22" stroke="#d92b22"/>
+<path d="M100 52v12M100 100v12M100 176v28" stroke-dasharray="2 9"/>
+<ellipse cx="100" cy="84" rx="44" ry="10"/>
+<path d="M54 124h92M60 124v30a10 10 0 0 0 10 10h60a10 10 0 0 0 10-10v-30"/>
+<path d="M50 216h100v20a12 12 0 0 1-12 12h-76a12 12 0 0 1-12-12z"/>
+<path d="M150 226h40" stroke-width="10"/>
+<path d="M90 248v12M110 248v12" stroke-width="3"/>
+<rect x="244" y="60" width="36" height="170" rx="6"/>
+<path d="M250 100h24" stroke="#d92b22"/>
+<path d="M280 50h160a10 10 0 0 1 10 10v260h-170z"/>
+<rect x="296" y="130" width="138" height="180" fill="#f5f2ec"/>
+<rect x="330" y="130" width="60" height="14"/>
+<path d="M326 144h68v14a8 8 0 0 1-8 8h-52a8 8 0 0 1-8-8z"/>
+<path d="M394 152h32" stroke-width="10"/>
+<path d="M350 166v10M370 166v10" stroke-width="3"/>
+<path d="M350 186v10M370 192v10" stroke="#d92b22" stroke-width="3"/>
+<path d="M318 210h84v70a8 8 0 0 1-8 8h-68a8 8 0 0 1-8-8z"/>
+<rect x="296" y="288" width="138" height="22"/>
+<path d="M58 144H38M56 84H38M84 40H38M318 250H234M262 58V44M296 299H234" stroke-width="2"/>
+<circle cx="22" cy="144" r="16" fill="#111" stroke="none"/><text x="22" y="151" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="20" font-weight="700" fill="#fff" stroke="none">1</text>
+<circle cx="22" cy="84" r="16" fill="#111" stroke="none"/><text x="22" y="91" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="20" font-weight="700" fill="#fff" stroke="none">2</text>
+<circle cx="22" cy="40" r="16" fill="#111" stroke="none"/><text x="22" y="47" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="20" font-weight="700" fill="#fff" stroke="none">3</text>
+<circle cx="218" cy="250" r="16" fill="#111" stroke="none"/><text x="218" y="257" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="20" font-weight="700" fill="#fff" stroke="none">4</text>
+<circle cx="262" cy="28" r="16" fill="#111" stroke="none"/><text x="262" y="35" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="20" font-weight="700" fill="#fff" stroke="none">5</text>
+<circle cx="218" cy="299" r="16" fill="#111" stroke="none"/><text x="218" y="306" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="20" font-weight="700" fill="#fff" stroke="none">6</text>
+</svg>
