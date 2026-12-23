@@ -1,0 +1,47 @@
+{
+  "scores": {
+    "readerValueVsCompetitors": {
+      "score": 4,
+      "reason": "The draft settles the decision better than every page I opened. AEG has no milk section and no temperature figure, and the De'Longhi page gives one fix (\"press and hold the rinse button\"). The draft adds \"Start with which drink is cool\", Ninja's \"M is the factory default, so if you've never changed it, you aren't on the hottest level\", and a test the reader can run themselves. Capped at 4 because a blocking unit fix is still open in the embedded figure."
+    },
+    "distinctivenessVoice": {
+      "score": 4,
+      "reason": "It commits early: \"keep it and work through the cup, the timing and the settings first\". It also has first-person judgement: \"That's my judgement, not a manufacturer's\" and \"I won't invent one\". The two back-to-back five-step lists in \"Black coffee: cup, rinse, setting\" read more like a report than a voice."
+    },
+    "honestyAboutLimits": {
+      "score": 5,
+      "reason": "It states each limit once and plainly: \"I couldn't confirm that the {{short:delonghi-magnifica-evo}} has a temperature menu or an eco setting\", \"I did not test these machines, and I took no temperature readings myself\", and it treats 70-80 °C as \"one manufacturer's target ..., not a fault line\"."
+    },
+    "evidenceIntegrity": {
+      "score": 4,
+      "reason": "The body's statements match the claims and are carefully scoped (\"In that edition M is the factory default\"). The figure key generalises one line: \"A Ninja ships on M, not HI\" rests on the GB guide only, but cites the US claim, which says nothing about a default."
+    },
+    "topicFit": {
+      "score": 5,
+      "reason": "It delivers the thesis (a cup, warm-up or setting problem before a fault) for this reader, covering every mustInclude: the run-it-yourself test, the Ninja M default and the US BREW TEMP point, milk kept below scalding on purpose, model-specific De'Longhi pages, no fault cut-off, the guide link, and keep-yours as the default."
+    }
+  },
+  "wouldForward": true,
+  "competitorComparison": [
+    {
+      "url": "https://support.aeg.co.uk/support-articles/article/integrated-coffee-machine-the-coffee-isnt-hot-enough-video",
+      "weGiveThatTheyDont": "We split black and milky drinks and explain why carafe milk runs cooler, with the maker's fix. We give a spout target (70-80 °C, attributed to De'Longhi) and a thermometer step, the fact that Ninja ships on its middle setting with the menu path, and a home test. AEG only says \"adjust the set temperature\", with no values."
+    },
+    {
+      "url": "https://support.delonghi.com/en/magnifica-evo-next-ecam31x.6y-ecam31x.8y/The-coffee-is-not-hot-enough-b219",
+      "weGiveThatTheyDont": "This page gives one cause and one fix (circuits cool after 2-3 minutes, so press rinse). We add cup preheating, temperature settings, milk drinks, a target temperature and what to send support if the drink stays cool."
+    },
+    {
+      "url": "https://howtofixit.net/coffee-machine-not-hot-enough/",
+      "weGiveThatTheyDont": "This page is about drip brewers (warming plates, High Altitude mode, DIY heating-element swaps) and contradicts itself on how much a cold mug cools coffee. We cover bean-to-cup temperature menus, rinsing before brewing and carafe milk temperature."
+    }
+  ],
+  "blockingActions": [
+    "Fix the figure key line \"De'Longhi says it should leave the spouts at 70-80 degrees\" in bean-to-cup-warm-drink-checks so it reads \"70-80 °C (158-176 °F)\". Every temperature in a step the reader acts on needs both units."
+  ],
+  "optionalImprovements": [
+    "In the figure key, change \"A Ninja ships on M, not HI\" to something scoped, such as \"One edition of the Ninja guide ships on M, not HI\". Only the GB guide states the default, and the US claim cited there doesn't mention it.",
+    "Cut one of the two back-to-back five-step lists in \"Black coffee: cup, rinse, setting\". The bold sub-sections already walk through the same steps, so the lists read like a report.",
+    "Research follow-up, already raised by the writer: get the US Ninja ES601 guide and the Magnifica Evo full manual so the body can drop \"I couldn't read the other edition of the guide\" and confirm the De'Longhi temperature menu."
+  ]
+}
