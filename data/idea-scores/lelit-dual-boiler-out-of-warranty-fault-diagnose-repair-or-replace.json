@@ -1,0 +1,28 @@
+{
+  "scores": {
+    "demandEvidence": {
+      "score": 3,
+      "reason": "Four verified threads, all on coffeetime.freeflarum.com, read through its Flarum API, so one site: d/3592 (2025-12-20, an Elizabeth v1 venting steam into the tank through the safety valve again a year after replacement, later suspecting the probe), d/3597 (2025-12-22, an Elizabeth leaking under the drip tray and hissing, asking what to do), d/3563 (2025-11-18, an Elizabeth dead after a wrong-prong DIY repair, asking whether to repair or sell for parts) and d/3639 (2026-01-27, a Bianca steam boiler with no power, asking for a repairer in Hampshire, UK); all four are recent; only 3639 shows a market (UK), the other three are market unknown; only 3563 asks the repair-or-replace question, the rest ask for a diagnosis."
+    },
+    "competitorGap": {
+      "score": 4,
+      "reason": "Opened Clive Coffee's 'Lelit Elizabeth: testing the steam boiler safety switches'. It covers only the no-heat check (press the reset, test continuity) and says nothing about venting into the tank, leaks or repair-or-replace; my search 'Lelit Elizabeth steam into water tank safety valve fault repair' otherwise returned scattered single-fault Coffee Time and Home-Barista threads (Home-Barista by title only)."
+    },
+    "valueAddWithoutExperience": {
+      "score": 3,
+      "reason": "A symptom-to-part routing with safe-check limits and a part-cost versus resale rule can beat the scattered threads, but the four faults are diverse and the venting diagnosis (OPV vs safety valve vs probe) is genuinely ambiguous even in owner threads."
+    },
+    "evidenceFeasibility": {
+      "score": 3,
+      "reason": "The main decision rests on which part causes each symptom and its cost. The Clive Coffee switch page I opened covers only the no-heat half; manualmachine.com's PL92T manual and 1st-line's Lelit support page returned 403, and the shopify-hosted Elizabeth PDF was unreadable, so research should open the Lelit PL92T manual and extended manual on manualslib next."
+    },
+    "commercialFit": {
+      "score": 3,
+      "reason": "An honest keep-and-repair versus replace decision with parts and repair services, though the default answer (repair) carries modest commercial value."
+    },
+    "overlap": {
+      "score": 4,
+      "reason": "The published ageing-mara-x-slow-heat-up-which-part-first covers a different Lelit machine, and the published lelit-elizabeth-bitter-shots-grind-or-sensor covers bitter shots on a new machine, not faults on an old one."
+    }
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "scores": {
+    "demandEvidence": {
+      "score": 4,
+      "reason": "Two verified signals on two independent sites: mumsnet.com/talk/_chat/5427871 (2025-10-15, UK, prices in GBP: a broken Sage Nespresso with a failed pump that won't froth, one latte a day, asking what should replace it) and texags.com/forums/67/topics/3582078 (2025-12-13 'haven't been happy with the nespresso pods lately', 2025-12-02 a wife's Nespresso to be upgraded; US; one thread). Both are recent, and one is in-market for GB."
+    },
+    "competitorGap": {
+      "score": 3,
+      "reason": "My search 'Nespresso broken replace with bean to cup or same again latte one a day' returned Nespresso repair FAQs and a singletrackworld 'death of a coffee machine' thread rather than a decision guide (from the search snippets, not opened), so the gap is unverified."
+    },
+    "valueAddWithoutExperience": {
+      "score": 3,
+      "reason": "A rule with running costs could help, but its core inputs (who makes the drinks, milk) are already the decision rule of our published milk-drink picker."
+    },
+    "evidenceFeasibility": {
+      "score": 3,
+      "reason": "Pod and bean prices and Nespresso repair and replacement terms are public (seen in the snippets of Nespresso FAQ results), but I opened no primary source for the yearly cost claim."
+    },
+    "commercialFit": {
+      "score": 4,
+      "reason": "A genuine replace decision that includes buying the same pod machine again as an honest cheap answer."
+    },
+    "overlap": {
+      "score": 2,
+      "reason": "Heavy overlap with the published barista-express-impress-or-automatic-machine-for-milk-drinks (same who-makes-the-milk rule), the published pod-to-espresso-without-grinder-pre-ground and the published first-espresso-setup-bambino-plus-grinder-or-all-in-one; it also re-proposes uk-nespresso-to-beans-bean-to-cup-or-espresso-machine (status not in input; the card calls it rejected)."
+    }
+  }
+}

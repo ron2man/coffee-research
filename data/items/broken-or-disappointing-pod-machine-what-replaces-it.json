@@ -3,13 +3,14 @@
   "id": "broken-or-disappointing-pod-machine-what-replaces-it",
   "type": "new-post",
   "niche": "coffee",
-  "status": "idea",
+  "status": "rejected",
   "attempts": 0,
   "revisions": 0,
   "createdAt": "2026-12-23T11:09:33.722Z",
-  "updatedAt": "2026-12-23T11:09:33.722Z",
+  "updatedAt": "2026-12-23T11:11:39.286Z",
   "artifacts": {
-    "idea": "data/ideas/broken-or-disappointing-pod-machine-what-replaces-it.json"
+    "idea": "data/ideas/broken-or-disappointing-pod-machine-what-replaces-it.json",
+    "idea-judge": "data/idea-scores/broken-or-disappointing-pod-machine-what-replaces-it.json"
   },
   "history": [
     {
@@ -18,6 +19,13 @@
       "to": "idea",
       "by": "idea",
       "reason": "generated"
+    },
+    {
+      "at": "2026-12-23T11:11:39.286Z",
+      "from": "idea",
+      "to": "rejected",
+      "by": "idea-judge",
+      "reason": "Demand is real (a Mumsnet UK signal plus a TexAgs US signal), but the who-makes-the-drinks and milk decision rule duplicates the published barista-express-impress-or-automatic-machine-for-milk-drinks guide and its 'Ask the milk maker' picker, and pod-to-espresso-without-grinder-pre-ground is also published. Rework it around the new trigger only (broken pod machine: repair, buy the same again, or move up) and link the milk guide for the rest."
     }
   ]
 }
