@@ -33,3 +33,5 @@ Journeys (`niche.focus.journeys`: pods-to-espresso, first-grinder, built-in-to-s
 Categories in scope: home espresso machines, grinders and accessories (scales, baskets, tampers, distribution tools, water). Beans are out of scope for now.
 
 Readers coming from capsule or pod machines who want better coffee are in scope: their decisions (whether to upgrade at all, what to buy first, a first espresso machine and grinder on a budget, what the routine really involves) are buying decisions in our categories. Keep the "keep your capsule machine" path honest when it fits them.
+
+Reader searches (`readerQueries`, from 2026-12-23): the queries Google showed our guides for, in both markets. Volumes are small (150 impressions on 2026-12-20, the first clicks). A `noGuide` query, such as a Barista Express or Barista Pro cleaning or descaling query where we rank past 20, can start a card when owners on the sites above ask the same thing; it never replaces a counting signal and never counts as a poster. Check `existingContent` first: a query that shows a guide at a poor position may just need that guide, not a new card.

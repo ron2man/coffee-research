@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { cpSync, mkdtempSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
+import { cpSync, mkdirSync, mkdtempSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { loadAgents } from '../agents/registry.mjs';
@@ -377,6 +377,22 @@ test('seeds: a fresh seed brings the idea run forward, cards cite it, and unused
   assert.match(bad.error, /unknown or closed seed made-up/);
   for (let i = 0; i < 2; i += 1) await tick({ root, agents: onlyIdea, ignoreSchedule: true, runner: fakeRunner({ idea: () => ({ items: [] }) }) });
   assert.equal(listSeeds(root).find((s) => s.id === lever.id).status, 'no-demand');
+});
+
+test('the idea agent sees our readers\' searches (readerQueries); none yet is an empty list', async (t) => {
+  const root = sandbox(t);
+  const onlyIdea = agents.filter((agent) => agent.name === 'idea');
+  let seen;
+  await tick({ root, agents: onlyIdea, runner: fakeRunner({ idea: (input) => { seen = input.readerQueries; return { items: [] }; } }) });
+  assert.deepEqual(seen, [], 'no snapshots yet');
+  mkdirSync(join(root, 'data/reports/traffic'), { recursive: true });
+  const date = new Date(Date.now() - 3 * 86_400_000).toISOString().slice(0, 10);
+  writeFileSync(join(root, 'data/reports/traffic', `${date}.json`), JSON.stringify({ schemaVersion: 1, date, searchConsole: { pages: [], rows: [{ page: 'https://example.com/en-us/guides/not-published/', query: 'a reader question', clicks: 0, impressions: 3, position: 25 }] } }));
+  await tick({ root, agents: onlyIdea, ignoreSchedule: true, runner: fakeRunner({ idea: (input) => { seen = input.readerQueries; return { items: [] }; } }) });
+  assert.equal(seen.length, 1);
+  assert.equal(seen[0].query, 'a reader question');
+  assert.equal(seen[0].market, 'US');
+  assert.equal(seen[0].noGuide, true);
 });
 
 test('a seed that waited 2 hours jumps the queue; wanted guide links reach the agents', async (t) => {
