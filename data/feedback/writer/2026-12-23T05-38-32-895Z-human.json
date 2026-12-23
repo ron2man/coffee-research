@@ -1,0 +1,18 @@
+{
+  "id": "2026-12-23T05-38-32-895Z-human",
+  "agent": "writer",
+  "source": "human",
+  "at": "2026-12-23T05:38:32.895Z",
+  "itemIds": [
+    "ninja-luxe-cafe-grinder-not-grinding-right-fix-or-return"
+  ],
+  "findings": [
+    {
+      "severity": "major",
+      "problem": "Operator, from the post judge's one blocking issue: in test step 1, don't say 'medium or dark'. Coffee Kev's page (coffeeblog.co.uk/ninja-luxe-cafe-espresso-problems-solutions, opened 2026-12-23) recommends medium/dark roast blends, says some medium/dark to dark single origins are fine, and says to avoid light, light/medium and medium roasts and beans without a roasted-on date. Write it as 'medium/dark or dark roast, with a roasted-on date, not a light or medium roast'. Change nothing else; the judge called the rest the best answer it found.",
+      "evidence": "revision requested by root",
+      "suggestion": "Operator, from the post judge's one blocking issue: in test step 1, don't say 'medium or dark'. Coffee Kev's page (coffeeblog.co.uk/ninja-luxe-cafe-espresso-problems-solutions, opened 2026-12-23) recommends medium/dark roast blends, says some medium/dark to dark single origins are fine, and says to avoid light, light/medium and medium roasts and beans without a roasted-on date. Write it as 'medium/dark or dark roast, with a roasted-on date, not a light or medium roast'. Change nothing else; the judge called the rest the best answer it found."
+    }
+  ],
+  "addressedBy": null
+}
