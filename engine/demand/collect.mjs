@@ -15,6 +15,9 @@
 //    fed by Reddit's API; free, no key): the newest posts in the niche's subreddits and a title
 //    search per focus product, each with its date, author, title and the start of its text. Web
 //    search providers stopped returning Reddit threads on 2026-12-12 (Reddit admits few crawlers).
+//    The archive stopped collecting new posts on 2026-12-17 (Reddit blocked it) and its API has
+//    failed often since 2026-12-21, so `sources.reddit.note` tells the agent when the archive
+//    is stale or down, and `failures` records each refused request.
 // Every source reports what worked, what failed and what was skipped, so a gap is visible.
 // Keyed sources stay within a monthly budget counted from earlier collections in data/demand/.
 import { readdirSync, readFileSync, existsSync } from 'node:fs';
@@ -290,7 +293,7 @@ export async function collectDemand(niche, { cards, seeds = [], fetchImpl = fetc
       web: { ok: 0, failed: 0, error: null, skipped: null },
       questions: { provider: null, ok: 0, failed: 0, error: null, skipped: null },
       youtube: { ok: 0, failed: 0, units: 0, error: null, skipped: null },
-      reddit: { ok: 0, failed: 0, posts: 0, error: null, skipped: null },
+      reddit: { ok: 0, failed: 0, posts: 0, error: null, skipped: null, newest: null, failures: [], note: null },
     },
   };
 
@@ -411,21 +414,34 @@ export async function collectDemand(niche, { cards, seeds = [], fetchImpl = fetc
       ...rd.subreddits.flatMap((subreddit) => terms.map((title) => ({ subreddit, title, limit: rd.perProduct ?? 10 }))),
     ];
     const seen = new Set();
+    const noTitleSearch = new Set(); // subreddits whose title search the archive refused (HTTP 422) in this collection
     let failedInARow = 0;
     for (const [i, search] of searches.entries()) {
+      if (search.title && noTitleSearch.has(search.subreddit)) continue;
       if (i && redditPauseMs) await new Promise((done) => setTimeout(done, redditPauseMs)); // a free archive: one request every 2 seconds
       try {
         const posts = (await redditPosts(fetchImpl, { ...search, after })).filter((p) => !seen.has(p.url) && seen.add(p.url));
         result.reddit.push({ subreddit: search.subreddit, q: search.title, posts });
         rdState.ok += 1;
         rdState.posts += posts.length;
+        for (const p of posts) if (p.date && (!rdState.newest || p.date > rdState.newest)) rdState.newest = p.date;
         failedInARow = 0;
       } catch (error) {
         rdState.failed += 1;
         rdState.error = error.message;
+        rdState.failures.push({ subreddit: search.subreddit, q: search.title, error: clip(error.message, 120) });
+        // 422 is a refusal of this kind of search (keyword search on a very active subreddit), not an outage.
+        if (search.title && /HTTP 422/.test(error.message)) { noTitleSearch.add(search.subreddit); continue; }
         failedInARow += 1;
         if (failedInARow >= 3) break; // the archive is down or refusing: stop for this collection
       }
+    }
+    // Tell the agent what the archive is worth this time, so it doesn't spend its run on it.
+    const ageDays = rdState.newest ? Math.round((Date.parse(`${today}T00:00:00Z`) - Date.parse(`${rdState.newest}T00:00:00Z`)) / 86_400_000) : null;
+    if (!rdState.ok && rdState.failed) {
+      rdState.note = `The Reddit archive did not answer (${rdState.failed} of ${rdState.failed} requests failed, last: ${rdState.error}). Don't open arctic-shift URLs in this run; use the other sites in the niche guidance.`;
+    } else if (ageDays !== null && ageDays > (rd.staleDays ?? 3)) {
+      rdState.note = `The newest Reddit post the archive returned is from ${rdState.newest}, ${ageDays} days before today: the archive has stopped collecting new posts, so questions from the last ${ageDays} days are missing. Look for recent questions on the other sites in the niche guidance.`;
     }
   }
   return result;
