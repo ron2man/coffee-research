@@ -7,7 +7,7 @@
   "attempts": 0,
   "revisions": 0,
   "createdAt": "2026-11-25T20:08:27.717Z",
-  "updatedAt": "2026-11-27T18:13:14.782Z",
+  "updatedAt": "2026-12-23T15:38:21.402Z",
   "artifacts": {
     "idea": "data/ideas/barista-express-pro-sour-bitter-what-to-change-first.json",
     "idea-judge": "data/idea-scores/barista-express-pro-sour-bitter-what-to-change-first.json",
@@ -15,7 +15,8 @@
     "angle": "data/briefs/barista-express-pro-sour-bitter-what-to-change-first.json",
     "toolsmith": "data/tools/barista-express-pro-sour-bitter-what-to-change-first.json",
     "writer": "content/drafts/barista-express-pro-sour-bitter-what-to-change-first.json",
-    "post-judge": "data/reviews/barista-express-pro-sour-bitter-what-to-change-first.json"
+    "post-judge": "data/reviews/barista-express-pro-sour-bitter-what-to-change-first.json",
+    "diagrammer": "data/figures/barista-express-pro-sour-bitter-what-to-change-first.json"
   },
   "history": [
     {
