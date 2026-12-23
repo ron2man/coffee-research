@@ -268,10 +268,11 @@
       }
     },
     "assists": {
-      "description": "assist mode: what the agent adds to an item. tools (default): builds the interactive tools a brief or draft asks for (content/tools). illustration: draws the guide's own line drawing (content/illustrations) before its publishing PR opens.",
+      "description": "assist mode: what the agent adds to an item. tools (default): builds the interactive tools a brief or draft asks for (content/tools). illustration: draws the guide's own line drawing (content/illustrations) before its publishing PR opens. figure: draws the guide's numbered diagram (content/figures) before the writer writes the first draft.",
       "enum": [
         "tools",
-        "illustration"
+        "illustration",
+        "figure"
       ]
     },
     "catalog": {

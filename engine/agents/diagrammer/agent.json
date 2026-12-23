@@ -1,0 +1,12 @@
+{
+  "name": "diagrammer",
+  "description": "Draws a briefed guide's numbered diagram (an SVG with the numbers 1..n and a key whose every line cites its claim IDs) before the writer writes the first draft, or skips when the guide's point isn't a physical thing to point at. Does not change the item's status.",
+  "mode": "assist",
+  "assists": "figure",
+  "priority": 52,
+  "inputStatus": "briefed",
+  "inputArtifacts": ["idea", "research", "angle"],
+  "artifactDir": "data/figures",
+  "runner": { "type": "claude", "tools": ["Read", "Glob", "Grep"], "maxTurns": 15 },
+  "status": "draft"
+}

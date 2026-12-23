@@ -119,6 +119,30 @@ test('a drawing made in the same tick, not yet on main, goes out on the publishi
   assert.equal(remoteGit('show', 'publish/post-a:content/illustrations/post-a-art.svg'), drawingSvg().trim());
 });
 
+test("the diagrammer's figure a post uses goes out on the publishing branch", (t) => {
+  const { root, remoteGit } = repo(t);
+  const figure = JSON.parse(readFileSync(join(repoRoot, 'engine/agents/diagrammer/fixtures/valid.json'), 'utf8')).artifact.figure;
+  mkdirSync(join(root, 'content/figures'), { recursive: true });
+  writeFileSync(join(root, `content/figures/${figure.id}.svg`), `${figure.svg}\n`);
+  writeJsonAtomic(join(root, `content/figures/${figure.id}.json`), { id: figure.id, alt: figure.alt, caption: figure.caption, key: figure.key });
+  writeJsonAtomic(join(root, 'content/figures/unused-figure.json'), { id: 'unused-figure', alt: figure.alt, caption: figure.caption, key: figure.key });
+  writeFileSync(join(root, 'content/figures/unused-figure.svg'), `${figure.svg}\n`);
+  const [head, ...tail] = writer().body.split('\n\n');
+  writeJsonAtomic(join(root, 'content/drafts/post-a.json'), { ...writer(), slug: 'post-a', body: [head, `{{figure ${figure.id}}}`, ...tail].join('\n\n') });
+  assert.deepEqual(publishProblems(root, loadItems(root).items[0]), []);
+  requestPublish(root, 'post-a', { openPr: () => null });
+  const files = remoteGit('show', '--name-only', '--format=', 'publish/post-a').split('\n');
+  assert.ok(files.includes(`content/figures/${figure.id}.svg`) && files.includes(`content/figures/${figure.id}.json`), files.join(', '));
+  assert.ok(!files.some((f) => f.includes('unused-figure')), 'only the figures the post shows');
+});
+
+test('a post that names a figure nobody drew cannot go out', (t) => {
+  const { root } = repo(t);
+  const [head, ...tail] = writer().body.split('\n\n');
+  writeJsonAtomic(join(root, 'content/drafts/post-a.json'), { ...writer(), slug: 'post-a', body: [head, '{{figure made-up}}', ...tail].join('\n\n') });
+  assert.match(publishProblems(root, loadItems(root).items[0]).join(), /uses figure made-up, which doesn't exist/);
+});
+
 test('a queued approval is turned into a pull request by the next tick that can push', (t) => {
   const { root, remoteGit } = repo(t);
   queuePublish(root, 'post-a', { by: 'assistant' });

@@ -41,6 +41,10 @@ The same post is shown in every market the site serves. Write it once, so it rea
 
 `availableTools` lists the tools that exist (the toolsmith builds the ones the brief asks for before you write). Place a tool on its own line as `{{tool <id>}}` where the reader should use it, and list it in `tools`. Only use tools that exist: a draft that names a missing tool fails the lint. If the brief asked for a tool the toolsmith skipped (see `artifacts.toolsmith.skipped`), write that part as steps in prose instead.
 
+## Numbered diagrams
+
+When `artifacts.diagrammer.figure` is there, it is this guide's diagram: numbers on the parts or steps, and a `key` saying what each number is. Place it on its own line as `{{figure <id>}}` just before the paragraph that first uses it, and refer to the parts by the key's numbers and words ("the steam wand (1)"); never give a number a meaning the key doesn't. Leave it out if it doesn't fit the post. Use no other figure id: a draft that names a figure that doesn't exist fails the lint. When the diagrammer skipped (`artifacts.diagrammer.skipped`) or there's no diagram, write without one.
+
 ## Linking to our other guides
 
 Link to an existing guide with `{{guide:<slug>|link text}}` (slugs are in `existingContent`). These links don't count toward the inline-link limit. If the natural next read doesn't exist yet, still write the sentence; a guide link to a missing slug shows as plain text until the guide is published.

@@ -1,0 +1,31 @@
+{
+  "artifact": {
+    "figure": {
+      "id": "wand-flows-group-dry",
+      "alt": "Line drawing of an espresso machine from the front: water running from the steam wand into a jug, only a few drops under the group head with no portafilter, and the water tank beside it with its two tubes.",
+      "caption": "Run both outlets before you blame the pump: where the water stops tells you where to look.",
+      "key": [
+        {
+          "text": "**Steam wand.** If water flows here but not at the group, the pump and the water supply are working.",
+          "claimIds": [
+            "gaggia-classic-e24/steam-vs-group-split"
+          ]
+        },
+        {
+          "text": "**Group head, portafilter off.** Little or no flow here points to a blockage or a valve inside the machine.",
+          "claimIds": [
+            "gaggia-classic-e24/steam-vs-group-split"
+          ]
+        },
+        {
+          "text": "**Water tank.** There must be water in it, and its silicone tubes must sit inside, neither twisted nor blocked.",
+          "claimIds": [
+            "gaggia-classic-e24/no-brewing-checks",
+            "gaggia-classic-e24/tank-tubes-check"
+          ]
+        }
+      ],
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 480 290\" width=\"480\" height=\"290\" fill=\"none\" stroke=\"#111\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n<rect x=\"70\" y=\"30\" width=\"230\" height=\"230\" rx=\"10\"/><path d=\"M70 70h230\"/><path d=\"M145 90h80v16h-80z\"/><path d=\"M161 106h48v10h-48z\"/>\n<path d=\"M173 130v8M185 144v8M197 130v8\" stroke=\"#d92b22\"/><rect x=\"120\" y=\"236\" width=\"130\" height=\"14\" rx=\"3\"/>\n<path d=\"M300 100h16v54l-20 36\"/><path d=\"M296 190l-5 9\" stroke=\"#d92b22\" stroke-width=\"7\"/><path d=\"M290 206l-3 22\" stroke=\"#d92b22\"/><path d=\"M262 236h52l-6 34h-40z\"/>\n<rect x=\"356\" y=\"30\" width=\"84\" height=\"130\" rx=\"6\"/><path d=\"M378 160v-96M402 160v-86\" stroke-width=\"3\"/><path d=\"M356 84h84\" stroke-width=\"2\" stroke-dasharray=\"6 6\"/>\n<path d=\"M300 214L388 240\" stroke-width=\"2\"/><circle cx=\"404\" cy=\"244\" r=\"16\" fill=\"#111\" stroke=\"none\"/><text x=\"404\" y=\"251\" text-anchor=\"middle\" font-family=\"Helvetica, Arial, sans-serif\" font-size=\"20\" font-weight=\"700\" fill=\"#fff\" stroke=\"none\">1</text>\n<path d=\"M142 98L50 98\" stroke-width=\"2\"/><circle cx=\"34\" cy=\"98\" r=\"16\" fill=\"#111\" stroke=\"none\"/><text x=\"34\" y=\"105\" text-anchor=\"middle\" font-family=\"Helvetica, Arial, sans-serif\" font-size=\"20\" font-weight=\"700\" fill=\"#fff\" stroke=\"none\">2</text>\n<path d=\"M442 120h4\" stroke-width=\"2\"/><circle cx=\"462\" cy=\"120\" r=\"16\" fill=\"#111\" stroke=\"none\"/><text x=\"462\" y=\"127\" text-anchor=\"middle\" font-family=\"Helvetica, Arial, sans-serif\" font-size=\"20\" font-weight=\"700\" fill=\"#fff\" stroke=\"none\">3</text>\n</svg>"
+    }
+  }
+}

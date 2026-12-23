@@ -210,5 +210,22 @@
     "maxShapes": 40,
     "maxAccents": 3,
     "libraryDir": "site/public/assets/illustrations"
+  },
+  "figures": {
+    "width": 480,
+    "minHeight": 200,
+    "maxHeight": 520,
+    "stroke": "#111",
+    "accent": "#d92b22",
+    "paper": "#f5f2ec",
+    "numberFill": "#fff",
+    "strokeWidth": 4,
+    "maxBytes": 3500,
+    "maxShapes": 40,
+    "maxAccents": 6,
+    "minKey": 2,
+    "maxKey": 6,
+    "libraryFile": "site/figures.json",
+    "libraryDir": "site/public/assets/figures"
   }
 }

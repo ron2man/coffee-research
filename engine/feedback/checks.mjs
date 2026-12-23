@@ -139,6 +139,15 @@ const CHECKS = {
           if (context.tools.has(id) && !markers.includes(id)) warnings.push(`${itemId}: tool ${id} is listed but not placed in the body with {{tool ${id}}}`);
         }
       }
+      if (context.figures) {
+        // A numbered diagram exists only if the diagrammer drew it or a human added it; an unknown
+        // id would stop the site build.
+        const markers = [...body.matchAll(/^\{\{\s*figure\s+([a-z0-9-]+)\s*\}\}\s*$/gm)].map((m) => m[1]);
+        for (const id of new Set(markers)) {
+          if (!context.figures.has(id)) blocking.push(`${itemId}: uses figure ${id}, which doesn't exist (only the figure in artifacts.diagrammer or an existing one may be used)`);
+        }
+        if ((body.match(/\{\{\s*figure\b/g) ?? []).length !== markers.length) blocking.push(`${itemId}: place each {{figure <id>}} on a line of its own`);
+      }
       const slugs = new Set((context.existingContent ?? []).map((post) => post.slug));
       for (const [, slug] of body.matchAll(/\{\{guide:([a-z0-9-]+)(?:\|[^}]*)?\}\}/g)) {
         if (!slugs.has(slug)) warnings.push(`${itemId}: links to guide ${slug}, which doesn't exist yet (rendered as plain text)`);

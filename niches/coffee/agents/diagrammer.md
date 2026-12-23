@@ -1,0 +1,6 @@
+- The guides are about home espresso machines, grinders and their accessories. Good figures: the outlets and parts to check in a no-flow or no-steam diagnosis (water tank and its tubes, steam wand, group head, shower screen, basket, portafilter), the parts of a grinder to take apart or adjust (hopper, upper burr, lower burr, the grind collar), the order of checks in a troubleshooting guide, or the reading the reader compares (a pressure gauge, a light on the panel).
+- Skip for guides that turn on a purchase or upgrade decision, a warranty or repair-quote decision, or a water or beans choice with nothing to point at.
+- Every numbered part and instruction comes from the manual or source the guide's research cites. If the manual doesn't say where a part sits (behind which panel, under which cover), don't place it on the drawing.
+- Keep machines generic: a box with a group head, a portafilter handle and, where the guide needs it, a steam wand, a tank or a gauge. Never a recognisable Breville, Sage, Gaggia, Lelit or other model, and never a brand's logo, button layout or display.
+- Never draw inside a machine past what the guide tells the reader to open. Anything a manual leaves to a repairer stays out of the figure.
+- Look at the hand-made figures in `site/public/assets/figures/` (and their keys in `site/figures.json`) for scale, badges and line weight.

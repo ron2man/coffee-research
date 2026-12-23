@@ -11,6 +11,7 @@ import { categoryIds } from './niche.mjs';
 import { loadCardsSync } from './knowledge.mjs';
 import { listTools, toolProblems } from './tools.mjs';
 import { illustrationRecordProblems } from './illustrations.mjs';
+import { figureRecordProblems } from './figures.mjs';
 import { boostProblems, readBoost } from '../../ops/boost.mjs';
 
 export function validateRepo(root = repoRoot) {
@@ -48,6 +49,8 @@ export function validateRepo(root = repoRoot) {
     for (const tool of listTools(root)) for (const problem of toolProblems(tool, { cards, markets: niche.markets })) errors.push(`tool ${tool.id}: ${problem}`);
     // Drawings in content/illustrations, held to the same rules as new ones from the illustrator.
     if (niche.illustrations) errors.push(...illustrationRecordProblems(root, niche.illustrations));
+    // Figures: the hand-made ones in site/ and the diagrammer's in content/figures, same rules.
+    if (niche.figures) errors.push(...figureRecordProblems(root, niche.figures, { cards, markets: niche.markets }));
   }
   // A committed boost request (ops/boost.mjs): the scheduler ignores a malformed one, so say so here.
   const boost = readBoost(root);
