@@ -1,0 +1,83 @@
+{
+  "thesis": "Don't sell an ageing {{product:lelit-elizabeth}} or {{product:lelit-bianca}} for parts until you've named the failing part and priced that one repair.",
+  "reader": "An owner of an Elizabeth (v1 to v3) or a Bianca that is several years old and out of warranty. The machine now vents steam into the tank, leaks water under the drip tray, won't heat the steam boiler, or has gone dead after a DIY job. They are happy to take the top cover off but don't know which part failed or who will fix it.",
+  "readerDecision": "Run a few safe checks themselves, get a technician's quote for one identified part, or sell the machine for parts and replace it.",
+  "whatCompetitorsMiss": [
+    "Clive Coffee's article covers only a steam boiler that won't heat (the safety-switch reset and continuity test). None of the pages opened takes all four symptoms (steam into the tank, water under the tray, no steam heat, dead after a repair) and sends each one to a side of the machine and a next step.",
+    "None of the pages opened suggests checking whether the steam boiler has been set to OFF (the 'E' Economy symbol) or has been switched off by stand-by, before you open the case for 'no steam'.",
+    "Only one forum thread mentions an 'error code 3', in passing, without saying what it means. None of the pages explains alarms 03, 04 and 05, or that coffee still works with 04 or 05.",
+    "Clive says to replace a faulty switch, and the forum threads suggest DIY fixes. None of them mentions that Lelit's manual tells owners not to attempt repairs and refuses liability for tampering, so none of them presents DIY checks as the owner's own risk.",
+    "No page opened gives a rule for repairing versus selling for parts. Both forum threads stop without a fix, and the most they offer is a suggestion to show the videos to a dealer. None of them says when to stop swapping parts, for example when a new valve doesn't stop the venting."
+  ],
+  "ourContribution": "diagnosis",
+  "contributionDetail": "A troubleshooter that starts from the symptom and ends at one named part and one next step. Facts come from the manuals and the retailer article. Where a step rests on an owner thread or on editorial judgement, it is marked as such.\n\nQ0. Still under warranty? In GB, Lelit's guarantee lasts 2 years from purchase and claims go to Lelit directly (guarantee-gb-claim-route). Elsewhere, check your own warranty. If you are covered, stop: claim before opening anything.\n\nQ1. Is there a number on the display? 03 means the steam boiler took more than 150 s to fill. 04 or 05 means the steam-boiler probe is shorted or faulty. With 04 or 05 the steam side is disabled but coffee still works. For all three the manual says to contact the service centre (manual-steam-boiler-alarms on both cards). The part is named, so go to the quote step, and keep pulling shots in the meantime (editorial).\n\nQ2. No steam heat, no alarm: (a) Check the setting first. On the Bianca, the steam boiler can be set to OFF ('E' Economy) and stand-by turns it off after a set time (lelit-bianca/manual-steam-boiler-switch). The Elizabeth's menu also has a steam-boiler on/off parameter (lelit-elizabeth/manual-coffee-temp-range). One UK Bianca owner who had no steam power was asked exactly this (lelit-bianca/owner-steam-boiler-no-power). (b) Elizabeth only, at the owner's own risk: unplug, let it cool, take off the top panel and press the two safety switches on the steam boiler. A click means one had tripped. No continuity with the button pressed means a faulty switch (merchant-clive-steam-safety-switches, a US retailer, not Lelit). This has not been confirmed for the Bianca, so Bianca owners go to the quote step.\n\nQ3. Steam or water bubbling into the tank: in one owner's Elizabeth V3 a new safety valve stopped it (owner-steam-into-tank-valve-fixed). In another owner's v1, a second new valve plus a descale didn't stop it, and that owner suspects the probe (owner-steam-into-tank-recurring). Rule (editorial): one valve swap is a reasonable try. If the venting comes back after a new valve, stop swapping valves and get a technician to check the probe and fill side.\n\nQ4. Water under the tray or on the counter: the free test. Switch the steam boiler off in the menu and use the machine. If it behaves normally, the leak is on the steam side. If it still leaks, it is the group side (owner-water-under-tray-unresolved, a test from the forum). Editorial: a perished boiler or element seal is a technician job, not a home job.\n\nQ5. Dead after a DIY repair: for no power, the manual's home checks stop at the power-cord plugs. A tripped breaker or a failed control unit goes to the service centre (manual-troubleshooting-scope on both cards). In one owner's case a wrongly wired solenoid tripped the house breaker, and replies raised a blown board (owner-dead-after-wiring-error). Editorial: stop the DIY and get a quote.\n\nEnd (repair-or-sell rule, editorial): get a written quote for the one named part plus labour. Ask Lelit support for an authorised service centre in your market. Compare the quote with what replacing the machine would cost you, minus what yours would sell for working versus for parts locally. Sell for parts only when the quote leaves too small a gap, or when a repair has failed once already. Keep it otherwise. The manual's no-home-repairs warning (manual-no-home-repairs on both cards) frames every step that involves opening the case.",
+  "mustInclude": [
+    "A test the reader can run before opening anything: read any alarm number on the display, then switch the steam boiler off in the menu and see whether the symptom stops. Either result points to one side of the machine.",
+    "Lelit's manuals tell owners not to attempt repairs and refuse liability for tampering. Any step that involves opening the case is presented as the owner's own risk, done unplugged and cool, never as Lelit's advice. Electrical faults and boiler seals are sent to a technician.",
+    "Warranty differs by market. In GB, Lelit gives 2 years and claims go to Lelit directly. Elsewhere the reader checks their own terms. For out-of-warranty repairs, tell readers to contact Lelit support to find an authorised service centre in their market. No phone numbers or shop names.",
+    "Be honest about the owner evidence: one valve swap solved venting into the tank, and in another machine the venting came back after a new valve. Say plainly that a fix is not guaranteed to be cheap.",
+    "The safety-switch reset comes from a US retailer's Elizabeth article and is not confirmed for the Bianca. Bianca owners with no steam heat check the steam-boiler setting, then get a quote.",
+    "Ending as the smallest step: a written quote for one named part, compared against replacement cost minus local resale value, with no figures. Keeping the machine is the default.",
+    "Link {{guide:lelit-elizabeth-bitter-shots-grind-or-sensor|bitter shots on an Elizabeth: check grind before the sensor}} for readers whose complaint is taste rather than a fault, and {{guide:ageing-mara-x-slow-heat-up-which-part-first|a Mara X slow to heat up}} for Mara X owners who landed here."
+  ],
+  "leaveOut": [
+    "Any part price, labour price or resale figure (there is only one owner figure and no source from a parts seller).",
+    "The steam safety valve's opening pressure (from an owner post only).",
+    "A fuse on the Bianca's steam boiler that the owner can reset (forum hearsay, not in the manual).",
+    "Telling readers which of the two valves feeding the tank return is at fault by pulling hoses apart (an unverified hypothesis).",
+    "Re-sealing the threads of the fill-probe fitting, or any other plumbing or wiring step beyond the safety-switch check.",
+    "Naming specific UK repair shops or dealers, or saying that any of them repairs these machines out of warranty.",
+    "Any claim that most of these faults are cheap or quick to fix.",
+    "Spec tables, the history of the machine versions, and generic descaling or cleaning tips."
+  ],
+  "assets": [
+    "lelit-dual-boiler-fault-troubleshooter"
+  ],
+  "offerTouchpoints": [
+    {
+      "productId": "lelit-elizabeth",
+      "role": "dont-buy"
+    },
+    {
+      "productId": "lelit-bianca",
+      "role": "dont-buy"
+    }
+  ],
+  "claimIds": [
+    "lelit-elizabeth/guarantee-gb-claim-route",
+    "lelit-elizabeth/manual-steam-boiler-alarms",
+    "lelit-bianca/manual-steam-boiler-alarms",
+    "lelit-bianca/manual-steam-boiler-switch",
+    "lelit-elizabeth/manual-coffee-temp-range",
+    "lelit-bianca/owner-steam-boiler-no-power",
+    "lelit-elizabeth/merchant-clive-steam-safety-switches",
+    "lelit-elizabeth/owner-steam-into-tank-valve-fixed",
+    "lelit-elizabeth/owner-steam-into-tank-recurring",
+    "lelit-elizabeth/owner-water-under-tray-unresolved",
+    "lelit-elizabeth/manual-troubleshooting-scope",
+    "lelit-bianca/manual-troubleshooting-scope",
+    "lelit-elizabeth/owner-dead-after-wiring-error",
+    "lelit-elizabeth/manual-no-home-repairs",
+    "lelit-bianca/manual-no-home-repairs"
+  ],
+  "competitorsReviewed": [
+    {
+      "url": "https://support.clivecoffee.com/en/articles/16426795-lelit-elizabeth-testing-the-steam-boiler-safety-switches",
+      "summary": "Opened this run. A US retailer's help article for an Elizabeth steam boiler that won't heat: unplug, take off the top panel with a T20 Torx, press the two safety switches to reset them, then test continuity and 'replace as necessary'. What it misses for this reader: steam venting into the tank, leaks under the tray, a dead machine after a repair, Lelit's alarm codes, the steam-boiler-off setting, the manual's warning against home repairs, whether it applies to the Bianca, and any repair-or-sell judgement."
+    },
+    {
+      "url": "https://coffeetime.freeflarum.com/d/758-another-problem-with-my-lelit-elizabeth",
+      "summary": "Opened this run (the HTML page failed, so posts 1-20 of 34 were read through the forum's posts API). An owner's Elizabeth: the pump runs on, a solenoid clicks, an 'error code 3' appears in passing, and water returns to the tank. Members argue over whether the safety valve or the expansion valve is to blame, suggest isolating tubes and checking probe wiring, think the control box may need replacing, and suggest showing the videos to a dealer. What it misses: no fix in the posts read, no explanation of the alarm codes, no mention of the manual's warning against home repairs, and no rule for when to stop diagnosing and get a quote or sell."
+    },
+    {
+      "url": "https://coffeetime.freeflarum.com/d/1247-condensation-inside-lelit-elizabeth",
+      "summary": "Opened this run (23 posts read through the forum's posts API; later posts not loaded). Condensation, water at the casing corners and bubbles at the steam-boiler relief valve on an Elizabeth. Replies suspect the safety valve venting into the tank, a leaking vacuum breaker or the fill-sensor fitting, suggest re-sealing that fitting, and propose tests with the case open. What it misses: no confirmed cause, no simple first test with the steam boiler switched off, no warning that the manual rules out home repairs, and nothing on who repairs these machines out of warranty or whether a repair is worth it."
+    }
+  ],
+  "titleOptions": [
+    "Old {{product:lelit-elizabeth}} or Bianca faulty? Name the part before selling",
+    "{{product:lelit-elizabeth}} or Bianca out of warranty? Don't sell it yet"
+  ],
+  "slug": "lelit-elizabeth-bianca-fault-repair-or-sell",
+  "metaDescription": "Steam in the tank, water under the tray, no steam heat or dead after DIY? Find the failing side of your Elizabeth or Bianca before paying or selling."
+}

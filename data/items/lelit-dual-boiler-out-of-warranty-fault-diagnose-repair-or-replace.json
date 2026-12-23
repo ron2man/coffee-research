@@ -3,15 +3,16 @@
   "id": "lelit-dual-boiler-out-of-warranty-fault-diagnose-repair-or-replace",
   "type": "new-post",
   "niche": "coffee",
-  "status": "researched",
+  "status": "briefed",
   "attempts": 0,
   "revisions": 0,
   "createdAt": "2026-12-23T11:09:33.723Z",
-  "updatedAt": "2026-12-23T11:25:04.106Z",
+  "updatedAt": "2026-12-23T11:28:21.518Z",
   "artifacts": {
     "idea": "data/ideas/lelit-dual-boiler-out-of-warranty-fault-diagnose-repair-or-replace.json",
     "idea-judge": "data/idea-scores/lelit-dual-boiler-out-of-warranty-fault-diagnose-repair-or-replace.json",
-    "research": "data/research/lelit-dual-boiler-out-of-warranty-fault-diagnose-repair-or-replace.json"
+    "research": "data/research/lelit-dual-boiler-out-of-warranty-fault-diagnose-repair-or-replace.json",
+    "angle": "data/briefs/lelit-dual-boiler-out-of-warranty-fault-diagnose-repair-or-replace.json"
   },
   "history": [
     {
@@ -34,6 +35,13 @@
       "to": "researched",
       "by": "research",
       "reason": "The decision can be answered from supported claims. Both Lelit manuals (Elizabeth PL92T and Bianca PL162T) were opened this run, and their troubleshooting tables, steam-boiler alarms (03/04/05), the steam-boiler on/off setting and the 'no home repairs' safety notes are recorded. A US retailer guide covers the Elizabeth steam-boiler safety switches. Five Coffee Time threads are recorded with each owner's own symptoms. Only one of those threads was resolved: a ~£10 safety valve on an Elizabeth V3. The writer must not say that most of these faults are cheap fixes, and must not suggest home repairs in the manufacturer's voice, because both manuals say not to attempt them. Two gaps remain: no source states a GB out-of-warranty repair route or price, and no resale values were found. The writer has to frame repair-or-replace as 'get a quote, then compare' instead of using figures. GB and US product pages for both machines were re-checked today, so both can be named. No page prints a SKU, so no SKU is recorded. Only one readable editorial or retailer competitor was found."
+    },
+    {
+      "at": "2026-12-23T11:28:21.518Z",
+      "from": "researched",
+      "to": "briefed",
+      "by": "angle",
+      "reason": "There is a contribution only this post makes. The research has Lelit's own alarm codes and steam-boiler settings, the manual's warning against home repairs, one retailer procedure, and owner threads. Together these support a troubleshooter that goes from symptom to the failing side of the machine to a quote, with keeping the machine as the default. I ran two searches: the reader's question, and a forum-style search using site:coffeeforums.co.uk, which returned only Coffee Time and Home-Barista threads. Home-Barista ranked first and was not fetched (niche rule). Coffee Time thread 758 failed through the HTML page and loaded through the posts API, which returned posts 1-20 of 34. Thread 1247 loaded 23 posts through the API. I also opened the Clive Coffee Elizabeth safety-switch article. I opened Lelit's US warranty page as well. It is a manufacturer source that did not rank first, so it is not listed as a competitor. It says only that after the warranty ends, owners can buy parts or use authorised servicers. It gives no diagnosis and no rule for deciding. I opened Clive's Elizabeth collection page too, but it showed only collection names, so it is not listed. Gaps that stay out of the post: no part prices from a parts seller, no UK resale values, and no confirmed out-of-warranty repair route in GB. The repair-or-sell rule is therefore framed as 'get a written quote, then compare', with no figures. I dropped manual-no-descaler-in-tank because no branch uses it."
     }
   ]
 }
