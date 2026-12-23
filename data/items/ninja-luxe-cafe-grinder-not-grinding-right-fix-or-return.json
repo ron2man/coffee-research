@@ -3,11 +3,11 @@
   "id": "ninja-luxe-cafe-grinder-not-grinding-right-fix-or-return",
   "type": "new-post",
   "niche": "coffee",
-  "status": "briefed",
+  "status": "drafted",
   "attempts": 0,
   "revisions": 1,
   "createdAt": "2026-12-22T10:07:48.187Z",
-  "updatedAt": "2026-12-23T05:38:32.893Z",
+  "updatedAt": "2026-12-23T06:06:34.558Z",
   "artifacts": {
     "idea": "data/ideas/ninja-luxe-cafe-grinder-not-grinding-right-fix-or-return.json",
     "idea-judge": "data/idea-scores/ninja-luxe-cafe-grinder-not-grinding-right-fix-or-return.json",
@@ -80,6 +80,13 @@
       "to": "briefed",
       "by": "human:root",
       "reason": "Operator, from the post judge's one blocking issue: in test step 1, don't say 'medium or dark'. Coffee Kev's page (coffeeblog.co.uk/ninja-luxe-cafe-espresso-problems-solutions, opened 2026-12-23) recommends medium/dark roast blends, says some medium/dark to dark single origins are fine, and says to avoid light, light/medium and medium roasts and beans without a roasted-on date. Write it as 'medium/dark or dark roast, with a roasted-on date, not a light or medium roast'. Change nothing else; the judge called the rest the best answer it found."
+    },
+    {
+      "at": "2026-12-23T06:06:34.558Z",
+      "from": "briefed",
+      "to": "drafted",
+      "by": "writer",
+      "reason": "Revision for the human note, which repeats the post judge's one blocking issue (the bean advice in test step 1).\n\nThe card I opened in full with Read this run is knowledge/machines/ninja-luxe-cafe-premier.md. I read every claim on it, including the unknown one, us-guide-grinder-sections. That unknown is why every manufacturer step stays scoped to \"the one edition of the manual I could read\". I also read the previous draft (content/drafts/ninja-luxe-cafe-grinder-not-grinding-right-fix-or-return.json) so I could compare against it.\n\nThe only change I made, in test step 1:\n- Before: \"For this test, the reviewer Coffee Kev recommends medium or dark roasts with a roasted-on date, so I'd use one of those rather than a light roast.\"\n- After: \"For this test I'd use a medium/dark roast with a roasted-on date, not a light or medium roast, because the reviewer Coffee Kev recommends medium/dark roasts with a roasted-on date.\"\n\nHow this differs from the human note: the note asked for \"medium/dark or dark roast, with a roasted-on date, not a light or medium roast\". I applied that, but left out \"or dark\". The reviewer-add-beans-clogged-burrs claim on the card supports only \"recommends medium/dark roasts with a roasted-on date\". The card says nothing about dark single origins being fine, and nothing about Kev saying to avoid light, light/medium and medium roasts. So I kept the part attributed to Kev to the card's wording. \"Not a light or medium roast\" is my own recommendation in the sentence (\"I'd use\"), not something I attribute to him, and it is consistent with \"medium/dark\". Research: please update reviewer-add-beans-clogged-burrs with what the page says (some medium/dark to dark single origins are fine; avoid light, light/medium and medium roasts and beans without a roasted-on date). After that, \"or dark\" can go in.\n\nNothing else changed: the rest of the body, title, seoTitle, description, claims, productIds, tools and offerIds (empty) are the same. The existing reviewer claim statement already says \"medium/dark roasts with a roasted-on date\", which matches the new sentence.\n\nChecks:\n- Title is 65 characters and seoTitle 59, with the 23-character card name \"Ninja Luxe Café Premier\" filled in. The raw description is 153 characters.\n- No market name appears outside the sources section and the guarantee-page paragraph. The phrase \"hands-on review\" appears nowhere.\n- No unit pairs are needed.\n- offerIds is empty because the verdict is to keep it or return/claim it, and the brief's only touchpoint is dont-buy for the reader's own machine.\n\nOpen items carried over:\n- The gb-burr-clean-out claim still lacks the refit steps.\n- The US owner's guide is still unread.\n- Return windows and refurbished-unit terms are unverified; a shared Ninja warranty/returns card is needed.\n- The SKUs are unconfirmed, so the post uses no {{model:}} token."
     }
   ]
 }
