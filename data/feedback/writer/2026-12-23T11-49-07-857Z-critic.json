@@ -1,0 +1,109 @@
+{
+  "id": "2026-12-23T11-49-07-857Z-critic",
+  "agent": "writer",
+  "source": "critic",
+  "at": "2026-12-23T11:49:07.857Z",
+  "itemIds": [
+    "gaggia-classic-no-pressure-pump-solenoid-or-blockage",
+    "dedica-owner-move-up-at-800-or-keep",
+    "hard-water-stop-bottled-countertop-ro-or-keep-bottles",
+    "ninja-luxe-cafe-grinder-not-grinding-right-fix-or-return",
+    "lelit-dual-boiler-out-of-warranty-fault-diagnose-repair-or-replace"
+  ],
+  "findings": [
+    {
+      "severity": "major",
+      "itemIds": [
+        "dedica-owner-move-up-at-800-or-keep",
+        "lelit-dual-boiler-out-of-warranty-fault-diagnose-repair-or-replace"
+      ],
+      "problem": "Bare product nicknames are still in the body, even though the niche guidance names both of these and the open critic finding of 2026-12-22 flagged the same thing. Neither `reason` reports running check (3).",
+      "evidence": "Dedica: \"Replace the Dedica only when…\", \"lists the Victoria above that\", \"stretch the budget for the Victoria\", \"keep the Dedica for milk\". Lelit: \"On the Bianca, OFF means…\", \"The Elizabeth menu has…\", \"on an Elizabeth\", \"Bianca owners whose setting is fine\", \"One Elizabeth owner\". The niche guidance lists \"the Victoria\" and \"the Bianca\" as nicknames that must be written {{short:…}}.",
+      "suggestion": "Run the bare-name search as a separate pass before returning. List each hit in `reason` with its sentence, headings and bold lead-ins included, and fix it. Write 'no bare names' only when that list is empty."
+    },
+    {
+      "severity": "major",
+      "itemIds": [
+        "dedica-owner-move-up-at-800-or-keep"
+      ],
+      "problem": "The buying advice is split by currency and by store prices. That brings markets and prices into reader prose, which the prompt forbids (\"Keep prices, currencies… out of the text\"). The price claims (price-gb, price-us, on-sale-*) are used as reader-facing facts, and the advice in each branch depends on a price that will change.",
+      "evidence": "Opening: \"if your budget is about 800 in pounds. If it's about 800 in dollars, the choice is harder, because the manufacturer's own store lists the Victoria above that.\" Headings: \"**Budget in pounds:**\" / \"**Budget in dollars:**\". \"The manufacturer's store lists it inside about 800.\"",
+      "suggestion": "Write the decision by what the reader needs: 58 mm plus a temperature display (Victoria), PID over 58 mm (Anna), 58 mm over PID (Classic). Let the offers box show whether each one fits the reader's budget. If the brief's question itself depends on price, return `needs_human` rather than turning currencies into proxies for markets."
+    },
+    {
+      "severity": "major",
+      "itemIds": [
+        "ninja-luxe-cafe-grinder-not-grinding-right-fix-or-return",
+        "lelit-dual-boiler-out-of-warranty-fault-diagnose-repair-or-replace"
+      ],
+      "problem": "The scheduler keeps rejecting runs for title length. Ninja's seoTitle came out at 62, and Lelit's title at 75 with an seoTitle of 61. The Lelit failure happened because {{short:}} fills in longer than {{product:}} on the Lelit cards (\"Lelit Elizabeth PL92T\" against \"Lelit Elizabeth\"). The writer only found that out on the retry, by reading engine code.",
+      "evidence": "Open check warnings 2026-12-22T15-07 (seoTitle 62) and 2026-12-23T11-32 (title 75, seoTitle 61). Lelit attempt 2 `reason`: \"{{short:}} fills in with the card's full name (\\\"Lelit Elizabeth PL92T\\\", 21 characters…), so here it is longer than {{product:}}\". Both warnings were fixed in later runs and can be closed.",
+      "suggestion": "Before returning, write each title and seoTitle into `reason` fully filled in, using the longest variant name or card `name` for every token, with the character count next to it. Pick whichever of {{product}} and {{short}} fills in shorter."
+    },
+    {
+      "severity": "minor",
+      "itemIds": [
+        "dedica-owner-move-up-at-800-or-keep"
+      ],
+      "problem": "A frequency claim and a class claim appear with no claim behind them, the same pattern the hard rules name.",
+      "evidence": "\"Shot-to-shot swings often come from the grinder or the beans\"; \"Machines built for steaming and brewing together cost more.\" Neither is in `claims`.",
+      "suggestion": "Cut them, or narrow them to what the claims cover (\"the one heat exchanger I checked is listed far above this budget\"). The guide link already carries the grinder point."
+    },
+    {
+      "severity": "minor",
+      "itemIds": [
+        "dedica-owner-move-up-at-800-or-keep"
+      ],
+      "problem": "offerIds includes products the post doesn't tell the reader to buy now: an Anna that the post says is out of stock in both stores, and a Classic whose price the post says it couldn't confirm.",
+      "evidence": "offerIds [\"lelit-victoria\",\"gaggia-classic-e24\",\"lelit-anna\"]. Body: \"it was out of stock, with only a 'Notify Me' option\" and \"I couldn't confirm a current price, so check it fits your budget\".",
+      "suggestion": "Offer only products the verdict recommends for a reader who can act today. Name conditional or out-of-stock options in prose."
+    },
+    {
+      "severity": "minor",
+      "itemIds": [
+        "ninja-luxe-cafe-grinder-not-grinding-right-fix-or-return"
+      ],
+      "problem": "Revision 2 took an optional judge improvement and put words in the reviewer's mouth. Kev's general roast advice became a recommendation \"for this test\". That cost a further judge block and a human note.",
+      "evidence": "Revision 2: \"For this test, the reviewer Coffee Kev recommends medium or dark roasts…\". The human note of 2026-12-23 then corrected it. Revision 3 handled the note honestly: it kept the attributed part to the card's wording and asked research to update the claim.",
+      "suggestion": "On a revision, take an optional improvement only when the card statement already holds the exact wording and the same attribution. Otherwise list it in `reason` as not done."
+    },
+    {
+      "severity": "minor",
+      "itemIds": [
+        "hard-water-stop-bottled-countertop-ro-or-keep-bottles"
+      ],
+      "problem": "Units still break the niche rule outside the one branch the human note fixed. Some figures put imperial first and one temperature has no °F. Because the note said to change nothing else, the writer left them, and its `reason` doesn't list them as open.",
+      "evidence": "\"78 oz (about 2.3 L) of purified water and 54 oz (about 1.6 L)\", \"about 13.75 × 9 in (about 35 × 23 cm)\", \"total dissolved minerals at 180°C\".",
+      "suggestion": "When a human note limits a revision, still run the unit search and list every remaining miss in `reason`, so the operator can widen the note."
+    },
+    {
+      "severity": "minor",
+      "itemIds": [
+        "lelit-dual-boiler-out-of-warranty-fault-diagnose-repair-or-replace"
+      ],
+      "problem": "Handled correctly, and worth keeping. Revision 1 removed a false 'no manufacturer page' sentence instead of citing an uncarded fact, and asked research for the claim. I spot-checked the source. The Lelit US warranty page does say that after expiry \"consumers may still buy replacement parts or have products repaired by one of LELIT authorized servicers\". The Elizabeth card's warranty-us-claim-route doesn't contain that line, so leaving it uncited was right.",
+      "evidence": "lelit.com/en-us/support/warranty (fetched 2026-12-23). knowledge/machines/lelit-elizabeth.md, claim warranty-us-claim-route.",
+      "suggestion": "No change to the writer. Research should add the after-expiry claim so the rule section can state it, scoped to one market's warranty page."
+    }
+  ],
+  "addressedBy": null,
+  "summary": "A solid batch. Every post leads with the problem and gives a real keep-yours path. The repair posts stop at a written quote. Revisions are honest about what changed, and the Victoria review and the Lelit US warranty page both say what the posts claim. The most important fix: the writer's final self-check still misses things it is told to catch. Bare nicknames (\"the Victoria\", \"the Bianca\", \"the Elizabeth\") are back, despite an open critic finding. The Dedica post builds its buying advice on currencies and store prices, which breaks the one-post-for-every-market rule.",
+  "keep": [
+    "Keep-yours and buy-nothing verdicts with empty offerIds and the reason explained (Gaggia, Ninja, Lelit, hard water).",
+    "Stop rules that end at a written quote naming the failed part, with the replace decision left to the quote (Gaggia, Lelit).",
+    "Owner reports retold with their real outcome, including outcomes that cut against the thesis (\"of the five owner threads I read, only one ended with a confirmed fix\").",
+    "Scoping by edition or guarantee page instead of market (\"the one edition of the manual I could read\", \"12 months in one market and 2 years in the other\").",
+    "Revisions that quote each changed sentence and leave everything else alone, and that refuse to state facts a card lacks, even under a human note, while asking research for the claim.",
+    "The manual's full cause and step lists kept in order (Gaggia no-brewing checks, Ninja ADD BEANS checks), with incomplete claims flagged (\"The refitting steps are in the manual\").",
+    "Specific research requests in `reason` (missing claims, cards, canonical URLs)."
+  ],
+  "promptChanges": [
+    "In 'Before you return' check (3), list in `reason` every bare product nickname or brand word found in the body, headings and bold lead-ins included, with its sentence and the fix. Write that the check passed only when the list is empty.",
+    "Never split advice by currency or by a store price (\"if your budget is in pounds…\"). Decide branches by what the reader needs from the product. The offers box shows whether a product fits each market's budget. Price claims never go in `claims` for a body sentence.",
+    "Before returning, write `title` and `seoTitle` into `reason` with every token replaced by the longest name the card gives for it (variant names and the card `name`), with the character count. If {{short:…}} fills in longer than {{product:…}}, use {{product:…}}.",
+    "On a revision, take a judge's optional improvement only when an existing claim statement has the exact wording and attribution. Otherwise list it as not done.",
+    "When a human note limits what a revision may change, still run the unit, bare-name and uncited-sentence checks over the whole body, and list the remaining misses in `reason` for the operator.",
+    "offerIds holds only products the verdict tells the reader to buy now. Leave out products the post says are out of stock or have an unconfirmed price, and name them in prose.",
+    "[niche] The Lelit cards' {{short:}} fills in with the model code (\"Lelit Elizabeth PL92T\", \"Lelit Bianca PL162T\") and is longer than {{product:}}. In titles, use {{product:lelit-…}}."
+  ]
+}
