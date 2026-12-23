@@ -1,6 +1,7 @@
 {
-  "until": "2026-12-23T16:43:15.088Z",
-  "at": "2026-12-23T10:43:15.088Z",
+  "until": "2026-12-23T16:45:48.267Z",
+  "at": "2026-12-23T10:45:48.267Z",
   "by": "root",
-  "reason": "Ron 2026-12-23: use leftover weekly usage; 5 open seeds, idea agent hourly in a boost"
+  "reason": "Ron 2026-12-23: use leftover weekly usage; raised to 60 runs at his ask",
+  "maxRuns": 60
 }
