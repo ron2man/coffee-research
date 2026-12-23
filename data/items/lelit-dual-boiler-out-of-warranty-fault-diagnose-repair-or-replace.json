@@ -3,11 +3,11 @@
   "id": "lelit-dual-boiler-out-of-warranty-fault-diagnose-repair-or-replace",
   "type": "new-post",
   "niche": "coffee",
-  "status": "passed",
+  "status": "published",
   "attempts": 0,
   "revisions": 1,
   "createdAt": "2026-12-23T11:09:33.723Z",
-  "updatedAt": "2026-12-23T11:42:50.427Z",
+  "updatedAt": "2026-12-23T12:55:57.060Z",
   "artifacts": {
     "idea": "data/ideas/lelit-dual-boiler-out-of-warranty-fault-diagnose-repair-or-replace.json",
     "idea-judge": "data/idea-scores/lelit-dual-boiler-out-of-warranty-fault-diagnose-repair-or-replace.json",
@@ -74,6 +74,13 @@
       "to": "passed",
       "by": "post-judge",
       "reason": "Query: lelit elizabeth out of warranty fault repair or sell; pages opened: 3 (https://lelit.com/en-us/support/warranty with its regional copy https://www.lelit.com/en-gb/support/guarantee, counted as one; https://support.clivecoffee.com/en/lelit-elizabeth-fill-probe-leak; https://coffeetime.freeflarum.com/api/discussions/3470); links: 0 inline, 2 guide (budget 2 inline, 3 guide).\nPages dropped: home-barista.com results (niche rule). coffeetime.freeflarum.com/d/2164 and the HTML page for /d/3470 loaded only a \"Something went wrong\" shell, so I read 3470 through the forum's API. The tapatalk Vesuvius warranty thread is about a different machine. The primary query returned mostly warranty and retail listings, so I ran a second query, \"lelit elizabeth steam boiler not heating venting into tank reddit\". It returned no Reddit threads. The 1st-line.com Elizabeth steam-boiler page from that query returned 403, so I opened Clive's fill-probe article instead.\n\nThe revision fixed the one blocking issue from the last review. The incorrect \"I found no manufacturer page about paid repairs after the warranty ends\" is gone. The body now says \"Ask {{brand:lelit-elizabeth}} support which authorised service centre covers your area, and whether it takes machines that are out of warranty\". Nothing I opened contradicts that. The Lelit US page says out-of-warranty owners \"may still buy replacement parts or have products repaired by one of LELIT authorized servicers\". The GB guarantee page says nothing about repairs after the guarantee ends, so the sources section's \"no manufacturer page describing an out-of-warranty repair route in the UK\" is still accurate.\n\nEvery competitor I opened covers one piece: the warranty terms, a single probe-reseal procedure, or one owner's valve fix. None of them maps four symptoms to one side of the machine and then to a quote-or-sell rule. The draft does that, with the alarm codes, the free test of switching the steam boiler off, and a \"Nobody will take the job\" exit.\n\nThe title still makes one clear promise and reads well in both markets: \"Faulty Lelit Elizabeth or Lelit Bianca? Don't sell it yet\". Units in steps the reader acts on are fine: \"70 °C (158 °F)\". Both guide links point to published guides, and the tool exists. offerIds is empty, which matches a keep-your-machine verdict, and the post recommends no purchase that lacks a card. automatedChecks.blocking is empty. The opening (\"keep the machine unless the quote says otherwise\") and the repair-or-sell rule point the reader the same way."
+    },
+    {
+      "at": "2026-12-23T12:55:57.060Z",
+      "from": "passed",
+      "to": "published",
+      "by": "scheduler",
+      "reason": "content/published/lelit-elizabeth-bianca-fault-repair-or-sell.md is on main"
     }
   ]
 }
