@@ -6,343 +6,60 @@
   "id": "lelit-elizabeth",
   "name": "Lelit Elizabeth PL92T",
   "category": "machines",
-  "updatedAt": "2026-12-16",
+  "updatedAt": "2026-12-23",
   "variants": [
-    {
-      "id": "lelit-elizabeth-us",
-      "markets": [
-        "US"
-      ],
-      "name": "Lelit Elizabeth",
-      "brand": "Lelit"
-    },
-    {
-      "id": "lelit-elizabeth-gb",
-      "markets": [
-        "GB"
-      ],
-      "name": "Lelit Elizabeth",
-      "brand": "Lelit"
-    }
+    {"id": "lelit-elizabeth-us", "markets": ["US"], "name": "Lelit Elizabeth", "brand": "Lelit"},
+    {"id": "lelit-elizabeth-gb", "markets": ["GB"], "name": "Lelit Elizabeth", "brand": "Lelit"}
   ],
   "sources": [
-    {
-      "id": "manufacturer-product",
-      "url": "https://www.lelit.com/product/elizabeth-pl92t/",
-      "type": "manufacturer",
-      "accessedAt": "2026-11-21"
-    },
-    {
-      "id": "lelit-us",
-      "url": "https://www.lelit.com/en-us/product/pesel01",
-      "type": "manufacturer",
-      "accessedAt": "2026-12-14"
-    },
-    {
-      "id": "lelit-gb",
-      "url": "https://www.lelit.com/en-gb/product/pesel01",
-      "type": "manufacturer",
-      "accessedAt": "2026-12-16"
-    },
-    {
-      "id": "manual-pl92t",
-      "url": "https://cdn.shopify.com/s/files/1/0654/9015/7800/files/Elizabeth.pdf",
-      "type": "manufacturer",
-      "accessedAt": "2026-12-16"
-    },
-    {
-      "id": "guarantee-gb",
-      "url": "https://www.lelit.com/en-gb/support/guarantee",
-      "type": "manufacturer",
-      "accessedAt": "2026-12-16"
-    },
-    {
-      "id": "warranty-us",
-      "url": "https://www.lelit.com/en-us/support/warranty",
-      "type": "manufacturer",
-      "accessedAt": "2026-12-16"
-    },
-    {
-      "id": "coffeetime-3757",
-      "url": "https://coffeetime.freeflarum.com/d/3757",
-      "type": "owner-report",
-      "accessedAt": "2026-12-16"
-    },
-    {
-      "id": "coffeetime-3760",
-      "url": "https://coffeetime.freeflarum.com/d/3760",
-      "type": "owner-report",
-      "accessedAt": "2026-12-16"
-    },
-    {
-      "id": "coffeetime-3489",
-      "url": "https://coffeetime.freeflarum.com/d/3489",
-      "type": "owner-report",
-      "accessedAt": "2026-12-16"
-    },
-    {
-      "id": "coffeetime-143",
-      "url": "https://coffeetime.freeflarum.com/d/143",
-      "type": "owner-report",
-      "accessedAt": "2026-12-16"
-    },
-    {
-      "id": "scg-elizabeth-guide",
-      "url": "https://www.seattlecoffeegear.com/pages/product-resources/lelit-elizabeth-espresso-machine-product-guide",
-      "type": "merchant",
-      "accessedAt": "2026-12-16"
-    },
-    {
-      "id": "manualslib-pl92t",
-      "url": "https://www.manualslib.com/manual/3316004/Lelit-Pl92t.html?page=8",
-      "type": "manufacturer",
-      "accessedAt": "2026-12-16"
-    }
+    {"id": "manufacturer-product", "url": "https://www.lelit.com/product/elizabeth-pl92t/", "type": "manufacturer", "accessedAt": "2026-11-21"},
+    {"id": "lelit-us", "url": "https://www.lelit.com/en-us/product/pesel01", "type": "manufacturer", "accessedAt": "2026-12-23"},
+    {"id": "lelit-gb", "url": "https://www.lelit.com/en-gb/product/pesel01", "type": "manufacturer", "accessedAt": "2026-12-23"},
+    {"id": "manual-pl92t", "url": "https://cdn.shopify.com/s/files/1/0654/9015/7800/files/Elizabeth.pdf", "type": "manufacturer", "accessedAt": "2026-12-23"},
+    {"id": "guarantee-gb", "url": "https://www.lelit.com/en-gb/support/guarantee", "type": "manufacturer", "accessedAt": "2026-12-16"},
+    {"id": "warranty-us", "url": "https://www.lelit.com/en-us/support/warranty", "type": "manufacturer", "accessedAt": "2026-12-16"},
+    {"id": "coffeetime-3757", "url": "https://coffeetime.freeflarum.com/d/3757", "type": "owner-report", "accessedAt": "2026-12-16"},
+    {"id": "coffeetime-3760", "url": "https://coffeetime.freeflarum.com/d/3760", "type": "owner-report", "accessedAt": "2026-12-16"},
+    {"id": "coffeetime-3489", "url": "https://coffeetime.freeflarum.com/d/3489", "type": "owner-report", "accessedAt": "2026-12-16"},
+    {"id": "coffeetime-143", "url": "https://coffeetime.freeflarum.com/d/143", "type": "owner-report", "accessedAt": "2026-12-16"},
+    {"id": "scg-elizabeth-guide", "url": "https://www.seattlecoffeegear.com/pages/product-resources/lelit-elizabeth-espresso-machine-product-guide", "type": "merchant", "accessedAt": "2026-12-16"},
+    {"id": "manualslib-pl92t", "url": "https://www.manualslib.com/manual/3316004/Lelit-Pl92t.html?page=8", "type": "manufacturer", "accessedAt": "2026-12-16"},
+    {"id": "clive-elizabeth-steam-switches", "url": "https://support.clivecoffee.com/en/articles/16426795-lelit-elizabeth-testing-the-steam-boiler-safety-switches", "type": "merchant", "accessedAt": "2026-12-23"},
+    {"id": "coffeetime-3470", "url": "https://coffeetime.freeflarum.com/d/3470-elizabeth-v3-steam-boiler-leaking-steam-into-the-water-tank", "type": "owner-report", "accessedAt": "2026-12-23"},
+    {"id": "coffeetime-3592", "url": "https://coffeetime.freeflarum.com/d/3592", "type": "owner-report", "accessedAt": "2026-12-23"},
+    {"id": "coffeetime-3597", "url": "https://coffeetime.freeflarum.com/d/3597", "type": "owner-report", "accessedAt": "2026-12-23"},
+    {"id": "coffeetime-3563", "url": "https://coffeetime.freeflarum.com/d/3563", "type": "owner-report", "accessedAt": "2026-12-23"},
+    {"id": "lelit-gb-support", "url": "https://www.lelit.com/en-gb/support", "type": "manufacturer", "accessedAt": "2026-12-23"}
   ],
   "claims": [
-    {
-      "id": "group-compatibility",
-      "statement": "LELIT specifies a LELIT58 commercial group compatible with its LELIT58 barista tools.",
-      "status": "supported",
-      "verifiedAt": "2026-11-21",
-      "evidence": [
-        {
-          "sourceId": "manufacturer-product",
-          "locator": "technical features — LELIT58 commercial group"
-        }
-      ]
-    },
-    {
-      "id": "included-baskets",
-      "statement": "LELIT lists IMS single-dose (9–11 g), double-dose (14–18 g), and blind baskets.",
-      "status": "supported",
-      "verifiedAt": "2026-11-21",
-      "evidence": [
-        {
-          "sourceId": "manufacturer-product",
-          "locator": "delivered with — IMS filters"
-        }
-      ]
-    },
-    {
-      "id": "dual-boiler",
-      "statement": "LELIT specifies separate coffee and steam/hot-water boilers that allow brewing and steaming simultaneously.",
-      "status": "supported",
-      "verifiedAt": "2026-11-21",
-      "evidence": [
-        {
-          "sourceId": "manufacturer-product",
-          "locator": "DUAL BOILER"
-        }
-      ]
-    },
-    {
-      "id": "on-sale-us",
-      "variantId": "lelit-elizabeth-us",
-      "statement": "Lelit's US store lists the Elizabeth (code PESEL01 in the page address) at $1,799.95 with an Add to cart button.",
-      "status": "supported",
-      "verifiedAt": "2026-12-14",
-      "evidence": [
-        {
-          "sourceId": "lelit-us",
-          "locator": "H1 \"Elizabeth\", price block"
-        }
-      ]
-    },
-    {
-      "id": "on-sale-gb",
-      "variantId": "lelit-elizabeth-gb",
-      "statement": "Lelit's UK store lists the Elizabeth (code PESEL01 in the page address) at £1,079.96, reduced from £1,199.95, with an Add to cart button.",
-      "status": "supported",
-      "verifiedAt": "2026-12-14",
-      "evidence": [
-        {
-          "sourceId": "lelit-gb",
-          "locator": "H1 \"Elizabeth\", price block"
-        }
-      ]
-    },
-    {
-      "id": "manual-fast-shot-causes",
-      "statement": "Lelit's Elizabeth PL92T user manual lists four causes for 'The coffee is dispensed too quickly and without cream': the grind is too coarse, the quantity of coffee is insufficient, the coffee has not been pressed enough, and the coffee is old or unsuitable. The fixes are to grind finer, increase the amount of coffee, press more firmly and replace the coffee.",
-      "status": "supported",
-      "verifiedAt": "2026-12-16",
-      "evidence": [
-        {
-          "sourceId": "manual-pl92t",
-          "locator": "p. 26, '09. Solving the most common problems', item 2"
-        }
-      ],
-      "note": "Older manual edition: its cover lists 12 kg and 31x27x38 cm, while the current GB technical sheet (PL92T-2G82) lists 15.3 kg and 32x38x38 cm. The troubleshooting table has no entry for bitter taste."
-    },
-    {
-      "id": "manual-ideal-extraction",
-      "statement": "The PL92T manual gives as ideal parameters for espresso: 7 ± 0.5 g of ground coffee, 25 seconds to brew 30 ml, 88/92 °C when brewing and 80 °C in the cup, and 8/10 bar pressure during extraction.",
-      "status": "supported",
-      "verifiedAt": "2026-12-16",
-      "evidence": [
-        {
-          "sourceId": "manual-pl92t",
-          "locator": "p. 20, 'Coffee varieties', 'The ideal parameters to obtain this type of coffee are'"
-        }
-      ],
-      "note": "Per single espresso (about 30 ml). The same manual suggests 7 g for one cup and 14 g for two (p. 14, F.2 note). Older manual edition, see manual-fast-shot-causes."
-    },
-    {
-      "id": "manual-gauge-green-zone",
-      "statement": "The PL92T manual says that to prepare a good espresso the coffee pump pressure gauge must be in the green zone while dispensing is in progress.",
-      "status": "supported",
-      "verifiedAt": "2026-12-16",
-      "evidence": [
-        {
-          "sourceId": "manual-pl92t",
-          "locator": "p. 15, note after F.8"
-        }
-      ]
-    },
-    {
-      "id": "manual-coffee-temp-range",
-      "statement": "In the PL92T manual edition read, the coffee boiler temperature can be set from 80 °C to 110 °C. The programming menu lists seven parameters (coffee boiler temperature, steam boiler temperature, brewing time, pre-infusion, steam boiler on/off, Celsius/Fahrenheit, dose counter), and none of them is a temperature offset.",
-      "status": "supported",
-      "verifiedAt": "2026-12-16",
-      "evidence": [
-        {
-          "sourceId": "manual-pl92t",
-          "locator": "pp. 17-18, '06. Programming menu parameters', items 1-7"
-        }
-      ],
-      "note": "Older edition. Owners describe an advanced menu with an offset (EC) on current firmware, which this edition doesn't cover. See offset-default."
-    },
-    {
-      "id": "manual-probe-alarms",
-      "statement": "The PL92T manual lists coffee-boiler temperature probe faults as display alarms: 01 (probe in short circuit) and 02 (probe faulty or disconnected). Both disable all machine functions, and the manual says to contact the service center. It has no entry for a probe that reads incorrectly without an alarm.",
-      "status": "supported",
-      "verifiedAt": "2026-12-16",
-      "evidence": [
-        {
-          "sourceId": "manual-pl92t",
-          "locator": "p. 27, '7 Alarms shown on the display', alarms 01 and 02"
-        }
-      ]
-    },
-    {
-      "id": "offset-default",
-      "statement": "The factory value and meaning of the Elizabeth's brew temperature offset (EC) on current firmware are not confirmed by a manufacturer source.",
-      "status": "unknown",
-      "verifiedAt": "2026-12-16",
-      "evidence": [
-        {
-          "sourceId": "manualslib-pl92t",
-          "locator": "Not read: HTTP 403"
-        },
-        {
-          "sourceId": "coffeetime-143",
-          "locator": "post 14 (pierrox, 2024-04-08)"
-        }
-      ],
-      "note": "The manual edition read (manual-pl92t) has no offset parameter. The manualslib.com copy that a search snippet shows with a factory settings page returned 403. On Coffee Time, owners cite EC values of 10 (DaveC), 8 and 12 (a Lelit Insider video), and none reports a measured offset (thread 143, posts 14-18). In thread 3760 (post 6), delta76 says the boiler defaults to about 10 °C above the group target. That is owner hearsay only."
-    },
-    {
-      "id": "backflush-gauge-pressure",
-      "statement": "The correct pressure gauge reading during a backflush with the blind filter is not stated by Lelit.",
-      "status": "unknown",
-      "verifiedAt": "2026-12-16",
-      "evidence": [
-        {
-          "sourceId": "manual-pl92t",
-          "locator": "pp. 24-25, 'Backflushing' steps a-j"
-        },
-        {
-          "sourceId": "coffeetime-3489",
-          "locator": "post 8 (ADMIR089, 2025-09-16)"
-        }
-      ],
-      "note": "The manual's backflush steps give no gauge value. One owner asked whether 11 bar during a backflush is correct, and the thread holds no answer. The manual's 8/10 bar applies during extraction (manual-ideal-extraction). The catalog records pump pressure / OPV as unpublished in the technical sheets."
-    },
-    {
-      "id": "owner-fast-bitter-thread",
-      "variantId": "lelit-elizabeth-gb",
-      "statement": "A UK owner (dontrok1) four days into an Elizabeth after a Bambino Plus reported shots that were burnt and bitter rather than sour: 18 g in, 36 g out, set to 93 °C, 14 s total including 3 s pre-infusion, on a DF54 with stock burrs and a medium-roast blend, with a very dry puck. They suspected the machine ran near 110 °C. Replies from jhf, dfk41, Tal, dndrich and Clodius said to grind (much) finer toward roughly 30-35 s, and Tal and Clodius also questioned the beans (Tal: burnt flavour associated with stale coffee). delta76 said the boiler runs about 10 °C above the group target and suggested trying 90 °C. The owner did not report back.",
-      "status": "supported",
-      "verifiedAt": "2026-12-16",
-      "evidence": [
-        {
-          "sourceId": "coffeetime-3757",
-          "locator": "post 1 (dontrok1, 2026-05-17)"
-        },
-        {
-          "sourceId": "coffeetime-3760",
-          "locator": "posts 1-14 (2026-05-19 to 2026-05-25); grind replies in posts 2, 4, 5, 7, 13; offset in post 6"
-        }
-      ],
-      "note": "One owner, two copies of the same question. Post 3 of thread 3760 wasn't in the API output."
-    },
-    {
-      "id": "owner-bitter-after-good-days",
-      "variantId": "lelit-elizabeth-gb",
-      "statement": "A different owner (ADMIR089) of a new Elizabeth PL92T reported very good shots for 2-3 days at factory settings (LCC 94-95 °C, firmware TR1). From day 4-5 the shots turned very bitter with nothing changed, at 20, 25 and 30 s and at 85-93 °C, with no visible channelling on a bottomless portafilter. They used beans from a local roaster, a medium-to-dark 80/20 Arabica-Robusta blend, and asked whether a faulty sensor could be the cause. Replies asked about roast level, bean age (Clodius: 7-30 days from roast, try other medium single origins), storage, and resetting the machine. No reply diagnosed a sensor fault.",
-      "status": "supported",
-      "verifiedAt": "2026-12-16",
-      "evidence": [
-        {
-          "sourceId": "coffeetime-3489",
-          "locator": "posts 1-8 (2025-09-15 to 2025-09-16)"
-        }
-      ],
-      "note": "The owner never reported a resolution in the posts read."
-    },
-    {
-      "id": "owner-brew-boiler-swing-factory",
-      "statement": "One owner (JGW911) who enabled the TR01 setting to show actual boiler temperatures reported the brew boiler dropping to about 80 °C after drawing water and overshooting to about 97 °C before settling at the 90 °C target under factory settings. They said the machine 'seems much better behaved' after applying the advanced settings from the forum admin's videos.",
-      "status": "supported",
-      "verifiedAt": "2026-12-16",
-      "evidence": [
-        {
-          "sourceId": "coffeetime-143",
-          "locator": "post 20 (JGW911, 2025-07-25)"
-        }
-      ],
-      "note": "A single owner report of a display reading, not a measurement at the group."
-    },
-    {
-      "id": "guarantee-gb-claim-route",
-      "variantId": "lelit-elizabeth-gb",
-      "statement": "In Great Britain Lelit gives a voluntary 2-year manufacturer guarantee from original purchase. Claims go to Lelit Customer Support directly and are not available through retailers. Lelit repairs or replaces at its discretion and gives no refunds. A Dead on Arrival claim must be made within 30 calendar days of delivery. The guarantee doesn't affect the buyer's statutory remedies from the seller.",
-      "status": "supported",
-      "verifiedAt": "2026-12-16",
-      "evidence": [
-        {
-          "sourceId": "guarantee-gb",
-          "locator": "Sections 1, 3, 7 and 8 (catalog copy retrieved 2026-11-28, 'Updated: August 20, 2026')"
-        }
-      ]
-    },
-    {
-      "id": "warranty-us-claim-route",
-      "variantId": "lelit-elizabeth-us",
-      "statement": "In the US, LELIT gives a 12-month limited warranty from purchase. To claim, the owner contacts LELIT Consumer Support with proof of purchase (a retailer receipt showing model, payment and date).",
-      "status": "supported",
-      "verifiedAt": "2026-12-16",
-      "evidence": [
-        {
-          "sourceId": "warranty-us",
-          "locator": "Terms of Warranty Coverage, item 1; 'WARRANTY CLAIM PROCESS' (catalog copy retrieved 2026-11-28)"
-        }
-      ]
-    },
-    {
-      "id": "merchant-scg-dial-in",
-      "statement": "Seattle Coffee Gear's Elizabeth guide says a shot under 25 seconds will typically be under-extracted and taste sour or thin, a shot over 35 seconds calls for a coarser grind, and the manometer should be the primary dialling-in tool alongside shot time and taste.",
-      "status": "supported",
-      "verifiedAt": "2026-12-16",
-      "evidence": [
-        {
-          "sourceId": "scg-elizabeth-guide",
-          "locator": "Dialing in section"
-        }
-      ],
-      "note": "Retailer guide. It doesn't address bitterness or an offset."
-    }
+    {"id": "group-compatibility", "statement": "LELIT specifies a LELIT58 commercial group compatible with its LELIT58 barista tools.", "status": "supported", "verifiedAt": "2026-11-21", "evidence": [{"sourceId": "manufacturer-product", "locator": "technical features — LELIT58 commercial group"}]},
+    {"id": "included-baskets", "statement": "LELIT lists IMS single-dose (9–11 g), double-dose (14–18 g), and blind baskets.", "status": "supported", "verifiedAt": "2026-11-21", "evidence": [{"sourceId": "manufacturer-product", "locator": "delivered with — IMS filters"}]},
+    {"id": "dual-boiler", "statement": "LELIT specifies separate coffee and steam/hot-water boilers that allow brewing and steaming simultaneously.", "status": "supported", "verifiedAt": "2026-11-21", "evidence": [{"sourceId": "manufacturer-product", "locator": "DUAL BOILER"}]},
+    {"id": "on-sale-us", "variantId": "lelit-elizabeth-us", "statement": "Lelit's US store lists the Elizabeth (code PESEL01 in the page address) at $1,799.95 with an Add to cart button.", "status": "supported", "verifiedAt": "2026-12-23", "evidence": [{"sourceId": "lelit-us", "locator": "H1 \"Elizabeth\", price block"}]},
+    {"id": "on-sale-gb", "variantId": "lelit-elizabeth-gb", "statement": "Lelit's UK store lists the Elizabeth (code PESEL01 in the page address) at £1,199.95 with an Add to cart button.", "status": "supported", "verifiedAt": "2026-12-23", "evidence": [{"sourceId": "lelit-gb", "locator": "H1 \"Elizabeth\", price block"}], "note": "Re-checked 2026-12-23. On 2026-12-14 the page showed £1,079.96, reduced from £1,199.95. No SKU is printed on the page."},
+    {"id": "manual-fast-shot-causes", "statement": "Lelit's Elizabeth PL92T user manual lists four causes for 'The coffee is dispensed too quickly and without cream': the grind is too coarse, the quantity of coffee is insufficient, the coffee has not been pressed enough, and the coffee is old or unsuitable. The fixes are to grind finer, increase the amount of coffee, press more firmly and replace the coffee.", "status": "supported", "verifiedAt": "2026-12-16", "evidence": [{"sourceId": "manual-pl92t", "locator": "p. 26, '09. Solving the most common problems', item 2"}], "note": "Older manual edition: its cover lists 12 kg and 31x27x38 cm, while the current GB technical sheet (PL92T-2G82) lists 15.3 kg and 32x38x38 cm. The troubleshooting table has no entry for bitter taste."},
+    {"id": "manual-ideal-extraction", "statement": "The PL92T manual gives as ideal parameters for espresso: 7 ± 0.5 g of ground coffee, 25 seconds to brew 30 ml, 88/92 °C when brewing and 80 °C in the cup, and 8/10 bar pressure during extraction.", "status": "supported", "verifiedAt": "2026-12-16", "evidence": [{"sourceId": "manual-pl92t", "locator": "p. 20, 'Coffee varieties', 'The ideal parameters to obtain this type of coffee are'"}], "note": "Per single espresso (about 30 ml). The same manual suggests 7 g for one cup and 14 g for two (p. 14, F.2 note). Older manual edition, see manual-fast-shot-causes."},
+    {"id": "manual-gauge-green-zone", "statement": "The PL92T manual says that to prepare a good espresso the coffee pump pressure gauge must be in the green zone while dispensing is in progress.", "status": "supported", "verifiedAt": "2026-12-16", "evidence": [{"sourceId": "manual-pl92t", "locator": "p. 15, note after F.8"}]},
+    {"id": "manual-coffee-temp-range", "statement": "In the PL92T manual edition read, the coffee boiler temperature can be set from 80 °C to 110 °C. The programming menu lists seven parameters (coffee boiler temperature, steam boiler temperature, brewing time, pre-infusion, steam boiler on/off, Celsius/Fahrenheit, dose counter), and none of them is a temperature offset.", "status": "supported", "verifiedAt": "2026-12-16", "evidence": [{"sourceId": "manual-pl92t", "locator": "pp. 17-18, '06. Programming menu parameters', items 1-7"}], "note": "Older edition. Owners describe an advanced menu with an offset (EC) on current firmware, which this edition doesn't cover. See offset-default."},
+    {"id": "manual-probe-alarms", "statement": "The PL92T manual lists coffee-boiler temperature probe faults as display alarms: 01 (probe in short circuit) and 02 (probe faulty or disconnected). Both disable all machine functions, and the manual says to contact the service center. It has no entry for a probe that reads incorrectly without an alarm.", "status": "supported", "verifiedAt": "2026-12-16", "evidence": [{"sourceId": "manual-pl92t", "locator": "p. 27, '7 Alarms shown on the display', alarms 01 and 02"}]},
+    {"id": "offset-default", "statement": "The factory value and meaning of the Elizabeth's brew temperature offset (EC) on current firmware are not confirmed by a manufacturer source.", "status": "unknown", "verifiedAt": "2026-12-16", "evidence": [{"sourceId": "manualslib-pl92t", "locator": "Not read: HTTP 403"}, {"sourceId": "coffeetime-143", "locator": "post 14 (pierrox, 2024-04-08)"}], "note": "The manual edition read (manual-pl92t) has no offset parameter. The manualslib.com copy that a search snippet shows with a factory settings page returned 403. On Coffee Time, owners cite EC values of 10 (DaveC), 8 and 12 (a Lelit Insider video), and none reports a measured offset (thread 143, posts 14-18). In thread 3760 (post 6), delta76 says the boiler defaults to about 10 °C above the group target. That is owner hearsay only."},
+    {"id": "backflush-gauge-pressure", "statement": "The correct pressure gauge reading during a backflush with the blind filter is not stated by Lelit.", "status": "unknown", "verifiedAt": "2026-12-16", "evidence": [{"sourceId": "manual-pl92t", "locator": "pp. 24-25, 'Backflushing' steps a-j"}, {"sourceId": "coffeetime-3489", "locator": "post 8 (ADMIR089, 2025-09-16)"}], "note": "The manual's backflush steps give no gauge value. One owner asked whether 11 bar during a backflush is correct, and the thread holds no answer. The manual's 8/10 bar applies during extraction (manual-ideal-extraction). The catalog records pump pressure / OPV as unpublished in the technical sheets."},
+    {"id": "owner-fast-bitter-thread", "variantId": "lelit-elizabeth-gb", "statement": "A UK owner (dontrok1) four days into an Elizabeth after a Bambino Plus reported shots that were burnt and bitter rather than sour: 18 g in, 36 g out, set to 93 °C, 14 s total including 3 s pre-infusion, on a DF54 with stock burrs and a medium-roast blend, with a very dry puck. They suspected the machine ran near 110 °C. Replies from jhf, dfk41, Tal, dndrich and Clodius said to grind (much) finer toward roughly 30-35 s, and Tal and Clodius also questioned the beans (Tal: burnt flavour associated with stale coffee). delta76 said the boiler runs about 10 °C above the group target and suggested trying 90 °C. The owner did not report back.", "status": "supported", "verifiedAt": "2026-12-16", "evidence": [{"sourceId": "coffeetime-3757", "locator": "post 1 (dontrok1, 2026-05-17)"}, {"sourceId": "coffeetime-3760", "locator": "posts 1-14 (2026-05-19 to 2026-05-25); grind replies in posts 2, 4, 5, 7, 13; offset in post 6"}], "note": "One owner, two copies of the same question. Post 3 of thread 3760 wasn't in the API output."},
+    {"id": "owner-bitter-after-good-days", "variantId": "lelit-elizabeth-gb", "statement": "A different owner (ADMIR089) of a new Elizabeth PL92T reported very good shots for 2-3 days at factory settings (LCC 94-95 °C, firmware TR1). From day 4-5 the shots turned very bitter with nothing changed, at 20, 25 and 30 s and at 85-93 °C, with no visible channelling on a bottomless portafilter. They used beans from a local roaster, a medium-to-dark 80/20 Arabica-Robusta blend, and asked whether a faulty sensor could be the cause. Replies asked about roast level, bean age (Clodius: 7-30 days from roast, try other medium single origins), storage, and resetting the machine. No reply diagnosed a sensor fault.", "status": "supported", "verifiedAt": "2026-12-16", "evidence": [{"sourceId": "coffeetime-3489", "locator": "posts 1-8 (2025-09-15 to 2025-09-16)"}], "note": "The owner never reported a resolution in the posts read."},
+    {"id": "owner-brew-boiler-swing-factory", "statement": "One owner (JGW911) who enabled the TR01 setting to show actual boiler temperatures reported the brew boiler dropping to about 80 °C after drawing water and overshooting to about 97 °C before settling at the 90 °C target under factory settings. They said the machine 'seems much better behaved' after applying the advanced settings from the forum admin's videos.", "status": "supported", "verifiedAt": "2026-12-16", "evidence": [{"sourceId": "coffeetime-143", "locator": "post 20 (JGW911, 2025-07-25)"}], "note": "A single owner report of a display reading, not a measurement at the group."},
+    {"id": "guarantee-gb-claim-route", "variantId": "lelit-elizabeth-gb", "statement": "In Great Britain Lelit gives a voluntary 2-year manufacturer guarantee from original purchase. Claims go to Lelit Customer Support directly and are not available through retailers. Lelit repairs or replaces at its discretion and gives no refunds. A Dead on Arrival claim must be made within 30 calendar days of delivery. The guarantee doesn't affect the buyer's statutory remedies from the seller.", "status": "supported", "verifiedAt": "2026-12-16", "evidence": [{"sourceId": "guarantee-gb", "locator": "Sections 1, 3, 7 and 8 (catalog copy retrieved 2026-11-28, 'Updated: August 20, 2026')"}]},
+    {"id": "warranty-us-claim-route", "variantId": "lelit-elizabeth-us", "statement": "In the US, LELIT gives a 12-month limited warranty from purchase. To claim, the owner contacts LELIT Consumer Support with proof of purchase (a retailer receipt showing model, payment and date).", "status": "supported", "verifiedAt": "2026-12-16", "evidence": [{"sourceId": "warranty-us", "locator": "Terms of Warranty Coverage, item 1; 'WARRANTY CLAIM PROCESS' (catalog copy retrieved 2026-11-28)"}]},
+    {"id": "merchant-scg-dial-in", "statement": "Seattle Coffee Gear's Elizabeth guide says a shot under 25 seconds will typically be under-extracted and taste sour or thin, a shot over 35 seconds calls for a coarser grind, and the manometer should be the primary dialling-in tool alongside shot time and taste.", "status": "supported", "verifiedAt": "2026-12-16", "evidence": [{"sourceId": "scg-elizabeth-guide", "locator": "Dialing in section"}], "note": "Retailer guide. It doesn't address bitterness or an offset."},
+    {"id": "manual-troubleshooting-scope", "statement": "The PL92T manual's troubleshooting table covers six problems: coffee too cold, coffee dispensed too quickly, coffee not dispensed or only in drops, the LCC not lighting and the machine not working, the machine not dispensing steam, and the power on but the set temperature not reached. For no power, the home checks are only the power cord plugs; a damaged power cable goes to the service centre. For a set temperature not reached, an interrupted circuit breaker or an LCC that isn't working both go to the service centre. For no steam, the only listed fix is clearing the hole at the end of the steam wand with a needle. The table has no entry for steam venting into the water tank, water under the drip tray or a leak.", "status": "supported", "verifiedAt": "2026-12-23", "evidence": [{"sourceId": "manual-pl92t", "locator": "p. 26, '09. Solving the most common problems', items 1-6"}], "note": "Older manual edition, see manual-fast-shot-causes."},
+    {"id": "manual-steam-boiler-alarms", "statement": "The PL92T manual's display alarms include three for the steam boiler: 03 (the steam boiler filling phase has exceeded the maximum time of 150 seconds), 04 (steam boiler temperature probe in short circuit) and 05 (steam boiler temperature probe faulty or disconnected). With 04 or 05 the steam boiler functions are disabled and the machine can still dispense coffee and hot water. For all three the manual says to contact the service center. A separate missing-water alarm asks the owner to refill the tank with water at room temperature.", "status": "supported", "verifiedAt": "2026-12-23", "evidence": [{"sourceId": "manual-pl92t", "locator": "p. 27, '7 Alarms shown on the display', missing-water alarm and alarms 03, 04, 05"}]},
+    {"id": "manual-no-home-repairs", "statement": "The PL92T manual says: 'In the event of any fault or malfunction, do not attempt to carry out repairs. Switch the appliance off, remove the plug and contact the Service Centre.' It accepts no liability for repairs not carried out by authorised service centres or for tampering with any of the appliance components, and says the warranty will be void in those cases. It also says not to tamper with the appliance and to contact an authorised technician or the nearest service centre for any problem.", "status": "supported", "verifiedAt": "2026-12-23", "evidence": [{"sourceId": "manual-pl92t", "locator": "p. 6, 'Important safeguards' and 'Essential safety warnings'; p. 7, 'Do not tamper with the appliance'"}]},
+    {"id": "manual-no-descaler-in-tank", "statement": "The PL92T manual recommends Lelit's resin filter in the tank to reduce limescale, says the filter loses effectiveness and must be replaced periodically, and says 'NEVER, UNDER ANY CIRCUMSTANCES, ADD ANY DESCALING PRODUCTS TO THE WATER TANK'.", "status": "supported", "verifiedAt": "2026-12-23", "evidence": [{"sourceId": "manual-pl92t", "locator": "p. 24, water softener filter paragraph"}], "note": "Page 23 (start of Cleaning and maintenance) was not read this run."},
+    {"id": "merchant-clive-steam-safety-switches", "statement": "Clive Coffee's help article for an Elizabeth steam boiler that fails to heat says to unplug the machine and let it cool, remove the top panel (T20 Torx), and find the two safety switches on top of the steam boiler. Fully pressing each switch's centre button gives a slight click if it had tripped. If neither had tripped and the boiler still won't heat, test continuity across the two spade connectors of each switch: 'A lack of continuity, even when the center button is fully depressed, indicates a faulty safety switch', to be replaced.", "status": "supported", "verifiedAt": "2026-12-23", "evidence": [{"sourceId": "clive-elizabeth-steam-switches", "locator": "'Lelit Elizabeth: Testing the Steam Boiler Safety Switches' (dated August 19, 2026), steps 1-3"}], "note": "US retailer help article, not a manufacturer source. It doesn't say which Elizabeth version it applies to. Lelit's manual tells owners not to attempt repairs (manual-no-home-repairs)."},
+    {"id": "owner-steam-into-tank-valve-fixed", "statement": "An owner (jampe) of an Elizabeth V3, about four years old and two years out of warranty, reported the steam boiler 'leaking' or 'bubbling' steam into the water tank once at temperature, at every steam setpoint from 115 to 145. A reply (Clodius) identified the safety valve, part number 9700043, at about £10, plus an L joint (MC073) at about £7. The owner replaced the safety valve and reported that the hissing had stopped.", "status": "supported", "verifiedAt": "2026-12-23", "evidence": [{"sourceId": "coffeetime-3470", "locator": "posts 1-4 (jampe 2025-08-31; Clodius 2025-08-31; jampe 2025-09-02 and 2025-09-14); read via /api/posts?filter[discussion]=3470"}], "note": "One owner. No supplier was named for the part prices."},
+    {"id": "owner-steam-into-tank-recurring", "statement": "An owner (pdionne) of an Elizabeth v1, almost six years old, at about 26,000 coffees, probably never descaled, with an in-tank Lelit filter changed about every four months, reported steam going back through the return line into the tank. A safety valve replacement had fixed the same fault the year before. A reply (MediumRoastSteam) said steam to the tank 'is the safety valve', that replacing it this often is not normal, and that the Elizabeth's safety valve opens above 5.5 bar. The owner descaled and fitted a new valve ('So far so good'). By 2026-01-03 the new valve was still opening at start-up or when the boiler refilled, and with the cover off they saw steam leaving the safety valve into the tank. They suspected the temperature or fill probe. Another member (John_Yossarian) said a faulty thermal probe might let boiler pressure exceed the valve's threshold. No resolution was posted.", "status": "supported", "verifiedAt": "2026-12-23", "evidence": [{"sourceId": "coffeetime-3592", "locator": "posts 1-7 (2025-12-20 to 2026-01-03); read via /api/posts?filter[discussion]=3592"}], "note": "The 5.5 bar figure is an owner statement, not checked against a Lelit source. MediumRoastSteam suggested undoing the 4-way connector to see which valve discharges, and the owner says a v1 has a 3-way connector."},
+    {"id": "owner-water-under-tray-unresolved", "statement": "An owner (erkal) reported their Elizabeth hissing more often, condensation above the drip-tray vent and water under the drip tray, then a large amount of water on the counter. Following MediumRoastSteam's test (run with the steam boiler off; if the problem persists it can only be the group), they found the machine behaved normally with the steam boiler off. With it on they saw steam from the rear-left corner, steam into the tray and small drips at both rear corners. They had replaced the anti-vacuum valve about a year earlier. Replies suggested a perished seal, possibly the heating-element seal, to be confirmed first. The owner said it might be beyond their repair skills and mentioned possibly sending it to Bella Barista. No cause was confirmed.", "status": "supported", "verifiedAt": "2026-12-23", "evidence": [{"sourceId": "coffeetime-3597", "locator": "posts 1-18 (2025-12-22 to 2025-12-24); test in post 2, results in posts 8, 9 and 12, seal in posts 15-17; read via /api/posts?filter[discussion]=3597"}]},
+    {"id": "owner-dead-after-wiring-error", "statement": "An owner (polutropon) of a four-year-old Elizabeth replaced the brew boiler to group gasket for a drip behind the group, then connected a grey cable to the wrong prong of the brew boiler solenoid. On power-up it 'immediately shorted out and blew the circuit breaker in my house'. After moving the cable back, 'nothing happens at all'. They asked whether to repair it or sell it for parts. One reply (Uncletits) suggested cleaning and inspecting the solenoid and checking whether the machine powers on with the solenoid disconnected. Another reply asked whether the other connection was an earth and said it 'May have blown a PCB in that case'. No resolution was posted.", "status": "supported", "verifiedAt": "2026-12-23", "evidence": [{"sourceId": "coffeetime-3563", "locator": "posts 1-3 (2025-11-18 to 2025-11-21); read via /api/posts?filter[discussion]=3563 and /api/discussions/3563"}], "note": "The PCB reply (post 3, 2025-11-21 16:46) is attributed to MediumRoastSteam in the posts API output and to Uncletits in the discussion API output."},
+    {"id": "gb-out-of-warranty-repair-route", "variantId": "lelit-elizabeth-gb", "statement": "Whether Lelit offers paid out-of-warranty repairs in Great Britain, through which service centres and at what cost, is not established.", "status": "unknown", "verifiedAt": "2026-12-23", "evidence": [{"sourceId": "lelit-gb-support", "locator": "Not read: HTTP 404"}, {"sourceId": "guarantee-gb", "locator": "Sections 1, 3, 7 and 8 (catalog copy retrieved 2026-11-28)"}], "note": "The GB guarantee covers only 2 years (guarantee-gb-claim-route). No Lelit GB page on out-of-warranty service was found. In owner threads, one owner mentioned possibly sending a machine to Bella Barista (coffeetime-3597, post 8), and a Surrey shop declined a Bianca repair (see the lelit-bianca card). Neither confirms a repair route or price."}
   ]
 }
 ```

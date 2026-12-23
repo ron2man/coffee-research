@@ -3,14 +3,15 @@
   "id": "lelit-dual-boiler-out-of-warranty-fault-diagnose-repair-or-replace",
   "type": "new-post",
   "niche": "coffee",
-  "status": "idea_approved",
-  "attempts": 1,
+  "status": "researched",
+  "attempts": 0,
   "revisions": 0,
   "createdAt": "2026-12-23T11:09:33.723Z",
-  "updatedAt": "2026-12-23T11:17:43.008Z",
+  "updatedAt": "2026-12-23T11:25:04.106Z",
   "artifacts": {
     "idea": "data/ideas/lelit-dual-boiler-out-of-warranty-fault-diagnose-repair-or-replace.json",
-    "idea-judge": "data/idea-scores/lelit-dual-boiler-out-of-warranty-fault-diagnose-repair-or-replace.json"
+    "idea-judge": "data/idea-scores/lelit-dual-boiler-out-of-warranty-fault-diagnose-repair-or-replace.json",
+    "research": "data/research/lelit-dual-boiler-out-of-warranty-fault-diagnose-repair-or-replace.json"
   },
   "history": [
     {
@@ -26,7 +27,13 @@
       "to": "idea_approved",
       "by": "idea-judge",
       "reason": "Advanced at exactly 20/30: four recent verified Coffee Time threads on ageing Elizabeth/Bianca faults (one site, so demand stays at 3), and the Clive Coffee page I opened covers only switch testing for a steam boiler that won't heat. Feasibility for the venting and leak routes is unverified (the Lelit manual pages returned 403 or an unreadable PDF), so research must open the Lelit PL92T manual first and should not claim that most of these faults are cheap fixes."
+    },
+    {
+      "at": "2026-12-23T11:25:04.106Z",
+      "from": "idea_approved",
+      "to": "researched",
+      "by": "research",
+      "reason": "The decision can be answered from supported claims. Both Lelit manuals (Elizabeth PL92T and Bianca PL162T) were opened this run, and their troubleshooting tables, steam-boiler alarms (03/04/05), the steam-boiler on/off setting and the 'no home repairs' safety notes are recorded. A US retailer guide covers the Elizabeth steam-boiler safety switches. Five Coffee Time threads are recorded with each owner's own symptoms. Only one of those threads was resolved: a ~£10 safety valve on an Elizabeth V3. The writer must not say that most of these faults are cheap fixes, and must not suggest home repairs in the manufacturer's voice, because both manuals say not to attempt them. Two gaps remain: no source states a GB out-of-warranty repair route or price, and no resale values were found. The writer has to frame repair-or-replace as 'get a quote, then compare' instead of using figures. GB and US product pages for both machines were re-checked today, so both can be named. No page prints a SKU, so no SKU is recorded. Only one readable editorial or retailer competitor was found."
     }
-  ],
-  "lastError": "lelit-dual-boiler-out-of-warranty-fault-diagnose-repair-or-replace: invalid card knowledge/machines/lelit-bianca.md: Claim manual-not-read has an invalid status or evidence list"
+  ]
 }
