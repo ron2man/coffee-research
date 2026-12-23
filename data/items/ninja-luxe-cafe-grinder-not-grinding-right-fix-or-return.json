@@ -7,7 +7,7 @@
   "attempts": 0,
   "revisions": 1,
   "createdAt": "2026-12-22T10:07:48.187Z",
-  "updatedAt": "2026-12-23T07:06:35.687Z",
+  "updatedAt": "2026-12-23T09:05:48.717Z",
   "artifacts": {
     "idea": "data/ideas/ninja-luxe-cafe-grinder-not-grinding-right-fix-or-return.json",
     "idea-judge": "data/idea-scores/ninja-luxe-cafe-grinder-not-grinding-right-fix-or-return.json",
@@ -15,7 +15,8 @@
     "angle": "data/briefs/ninja-luxe-cafe-grinder-not-grinding-right-fix-or-return.json",
     "toolsmith": "data/tools/ninja-luxe-cafe-grinder-not-grinding-right-fix-or-return.json",
     "writer": "content/drafts/ninja-luxe-cafe-grinder-not-grinding-right-fix-or-return.json",
-    "post-judge": "data/reviews/ninja-luxe-cafe-grinder-not-grinding-right-fix-or-return.json"
+    "post-judge": "data/reviews/ninja-luxe-cafe-grinder-not-grinding-right-fix-or-return.json",
+    "illustrator": "data/illustrations/ninja-luxe-cafe-grinder-not-grinding-right-fix-or-return.json"
   },
   "history": [
     {
