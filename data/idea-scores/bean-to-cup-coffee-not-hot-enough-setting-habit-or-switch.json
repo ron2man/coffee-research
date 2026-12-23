@@ -1,0 +1,28 @@
+{
+  "scores": {
+    "demandEvidence": {
+      "score": 3,
+      "reason": "Two verified recent GB signals on one site (Mumsnet): https://www.mumsnet.com/talk/_chat/5433494-coffee-machines?page=2 (2025-11-22, the original poster says the coffee is not as hot as the Nespresso even set to high; the post does not name the machine, a De'Longhi Revelia is only implied in a later post) and https://www.mumsnet.com/index.php/talk/am_i_being_unreasonable/5500544-help-me-choose-a-coffee-machine-please (2026-03-08, a Ninja owner says the coffee is 'hot but not hot hot' on the highest setting, which matches the trigger; in the same thread a De'Longhi owner says it is not scalding hot, a weaker fit). Related, not counted: the 2025-08-09 and 2024-04-04 Mumsnet threads (not opened) and the Best Buy Ninja Luxe pre-purchase question (US, not an owner)."
+    },
+    "competitorGap": {
+      "score": 3,
+      "reason": "De'Longhi splits the answer across per-model pages: I opened the Magnifica Evo Next page b219 (rinse button only) and the UK FAQ 33609 (70-80C target, 20-minute warm-up, run hot water first). Neither covers milk drinks, the temperature menu or when to book a service. Generic guides from Coolblue (403 on .nl and .be, from the search snippet) and AEG rank for the query, so the gap is a diagnosis order with a service threshold, not a missing topic."
+    },
+    "valueAddWithoutExperience": {
+      "score": 4,
+      "reason": "An owner can follow a thermometer-based order without our own testing: warm up, rinse and pre-heat the cup, check the temperature and eco menu, measure at the spout against 70-80C, adjust milk, and book a service below the target. No current page puts these steps in order."
+    },
+    "evidenceFeasibility": {
+      "score": 4,
+      "reason": "The main decision rests on the stated spout temperature. I opened De'Longhi UK FAQ https://www.delonghi.com/en-gb/faqs/Coffee-temp/a/33609, which says 70-80C and gives the warm-up steps, and support page b219, which gives the rinse fix. Ninja's temperature settings and milk temperatures still need sources, for example the Ninja Luxe manual and the De'Longhi Malaysia FAQ on raising the temperature and turning off eco mode."
+    },
+    "commercialFit": {
+      "score": 3,
+      "reason": "Keeping the machine is the default answer. The purchases are minor (a thermometer, a standalone frother), and switching to a steam-wand machine only fits a few readers, so this is an honest decision with little revenue."
+    },
+    "overlap": {
+      "score": 4,
+      "reason": "The published 'barista-express-impress-or-automatic-machine-for-milk-drinks' helps readers choose a machine for milk drinks, while this card troubleshoots a bean-to-cup machine the reader already owns. The other listed id, 'barista-express-impress-or-more-automatic-machine-for-milk-drinks', is not in the input (status not in input)."
+    }
+  }
+}
