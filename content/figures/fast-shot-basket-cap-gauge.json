@@ -1,0 +1,31 @@
+{
+  "id": "fast-shot-basket-cap-gauge",
+  "alt": "Line drawing of a single-wall filter basket cut in half with a tamper resting on the tamped coffee, the tamper's metal cap in red level with a red dashed rim line, and beside it a pressure gauge with three zones, the middle zone in red.",
+  "caption": "Check these three things on tonight's test shot, in this order. Simplified, not to scale.",
+  "key": [
+    {
+      "text": "**Single-wall basket.** Use the 2-cup single-wall basket, not a dual-wall one, which regulates the pressure whatever you change.",
+      "claimIds": [
+        "barista-express/baskets-single-vs-dual-wall",
+        "barista-pro/baskets-single-vs-dual-wall",
+        "barista-pro/single-wall-2cup-installed"
+      ]
+    },
+    {
+      "text": "**Tamper cap and basket rim.** After tamping, the metal cap should sit level with the rim. If it sits below, turn GRIND AMOUNT up.",
+      "claimIds": [
+        "barista-express/grind-amount-dial-dosing"
+      ]
+    },
+    {
+      "text": "**Gauge zone.** Express: note if the needle is Under, Within or Over Espresso Range. The Pro has no gauge: note when flow starts on its shot clock.",
+      "claimIds": [
+        "barista-express/pressure-gauge-zones",
+        "barista-pro/no-pressure-gauge-lcd-shot-clock"
+      ]
+    }
+  ],
+  "itemId": "barista-express-pro-sour-bitter-what-to-change-first",
+  "by": "diagrammer",
+  "at": "2026-12-23T15:38:21.402Z"
+}
