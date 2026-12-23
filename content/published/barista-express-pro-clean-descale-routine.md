@@ -9,7 +9,7 @@ category: "machines"
 primaryQuery: "barista express clean descale light meaning"
 relatedQueries: ["barista express clean light stays on","barista express flashing vs solid light","barista pro flush alert","how often to descale barista express","barista express cleaning cycle not working"]
 publishedAt: "2026-11-25"
-updatedAt: "2026-12-10"
+updatedAt: "2026-12-23"
 productIds: ["barista-express","barista-pro"]
 setup: {"symptom":["maintenance-light"]}
 offerIds: ["breville-cleaning-tablets","breville-machine-descaler"]
@@ -33,6 +33,8 @@ This is a real source of confusion. In an April 2026 owner thread, one owner had
 {{tool barista-maintenance-alert-key}}
 
 ## Running the two cycles
+
+{{figure cleaning-cycle-setup}}
 
 **Cleaning cycle, {{product:barista-express}}:**
 1. Put the 1 CUP basket, the cleaning disc and one cleaning tablet in the portafilter and lock it in. Put a large container under the spouts.

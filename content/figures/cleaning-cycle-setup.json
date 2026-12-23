@@ -1,0 +1,46 @@
+{
+  "id": "cleaning-cycle-setup",
+  "alt": "Line drawing of a portafilter with its basket, cleaning disc and tablet drawn apart, beside a machine with the portafilter locked in, a container under the spouts, a side water tank and a drip tray. The tablet, tank water level and spout flow are red.",
+  "caption": "What goes where before a cleaning cycle, in step order. Simplified, not one model.",
+  "key": [
+    {
+      "text": "**1 CUP basket.** Put it in the portafilter for the cleaning cycle.",
+      "claimIds": [
+        "barista-express/cleaning-cycle-procedure-us"
+      ]
+    },
+    {
+      "text": "**Cleaning disc.** The supplied disc goes in with the basket, then lock the portafilter in.",
+      "claimIds": [
+        "barista-express/cleaning-cycle-procedure-us"
+      ]
+    },
+    {
+      "text": "**Cleaning tablet.** One tablet. If it hasn't fully dissolved when the cycle ends, run it again.",
+      "claimIds": [
+        "barista-express/cleaning-cycle-procedure-us"
+      ]
+    },
+    {
+      "text": "**Large container.** Under the spouts. Water flows from them on and off for about 5 minutes.",
+      "claimIds": [
+        "barista-express/cleaning-cycle-procedure-us"
+      ]
+    },
+    {
+      "text": "**Water tank.** Fill it with cold water.",
+      "claimIds": [
+        "barista-express/cleaning-cycle-procedure-us"
+      ]
+    },
+    {
+      "text": "**Drip tray.** Empty it before you start.",
+      "claimIds": [
+        "barista-express/cleaning-cycle-procedure-us"
+      ]
+    }
+  ],
+  "itemId": "barista-express-pro-clean-descale-routine",
+  "by": "diagrammer",
+  "at": "2026-12-23T15:35:08.445Z"
+}
