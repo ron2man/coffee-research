@@ -1,0 +1,60 @@
+{
+  "slug": "ninja-luxe-cafe-grinder-not-grinding-right-fix-or-return",
+  "itemId": "ninja-luxe-cafe-grinder-not-grinding-right-fix-or-return",
+  "claims": [
+    {
+      "statement": "The UK guide's 'No crema' entry says to use beans within 20 days of the roast date; the guide includes _h04 (Barista Assist Technology Reset), which restores the default grind recommendation without the separate _h05 factory reset.",
+      "claimIds": [
+        "ninja-luxe-cafe-premier/gb-barista-assist-reset-fresh-beans"
+      ]
+    },
+    {
+      "statement": "For 'no coffee grounds coming from the grinder', the UK guide says: check there are beans in the hopper and press START GRIND; if there are beans and ADD BEANS shows, unplug the machine and gently push the beans down toward the burrs; make sure the hopper is securely inserted; remove and reinsert the portafilter with the funnel in the grinding cradle; and clear the cradle with the cleaning brush. A hopper that won't lock may be blocked by beans or moisture in the grinder. A loud grinder 'could be due to unintended debris': use only whole beans and avoid cold or frozen beans. If water gets into the grinder, the owner should call Ninja.",
+      "claimIds": [
+        "ninja-luxe-cafe-premier/gb-no-grounds-add-beans"
+      ]
+    },
+    {
+      "statement": "The UK guide's burr cleaning steps: with the machine off and unplugged, remove all beans from the hopper, lift the hopper off, remove the upper burr by turning it anticlockwise until its orange arrow lines up with the ALIGN arrow and lift it out, brush the removed burr, brush the burr left in the machine and the inside of the grinding cradle. Burrs must not touch water, and only the cleaning brush is used on the burr in the machine. When switching beans, the guide says to empty the hopper, refit it, put the portafilter with funnel in the cradle and 'press and hold START GRIND button to clear any leftover beans'.",
+      "claimIds": [
+        "ninja-luxe-cafe-premier/gb-burr-clean-out"
+      ]
+    },
+    {
+      "statement": "The UK guide says the machine must be calibrated with 2-3 brews before the first espresso, and 'you will have to do this whenever you are switching the type of beans'. The recommended grind changes over time 'to account for aging beans'. The owner should let go of the portafilter as soon as it is in the cradle so the scale can weigh the dose.",
+      "claimIds": [
+        "ninja-luxe-cafe-premier/gb-calibration-new-beans"
+      ]
+    },
+    {
+      "statement": "The UK owner's guide says the grind numbers run from 25 (coarsest) to 1 (finest), with finer settings for espresso. Barista Assist recommends a grind and the owner turns the grind dial on the side of the machine to match it. When changing from very coarse to very fine (or back) with the portafilter in the grinding cradle, 'you may hear the grinder turn on. This is to help prevent jamming in the grinder.'",
+      "claimIds": [
+        "ninja-luxe-cafe-premier/gb-grind-scale"
+      ]
+    },
+    {
+      "statement": "Coffee Kev's Ninja Luxe Café problems page (updated 5 June 2026) says the ADD BEANS error is 'most of the time' clogged burrs, which cleaning 'will usually fix the problem. If not, it could be a fault.' He lists 'Can't Grind Fine Enough' as a symptom of the wrong beans, says the machine 'is only intended to be used with freshly roasted coffee beans', and recommends medium/dark roasts with a roasted-on date.",
+      "claimIds": [
+        "ninja-luxe-cafe-premier/reviewer-add-beans-clogged-burrs"
+      ]
+    },
+    {
+      "statement": "On Best Buy US, NinjaUser1 (about February 2026) reports an ADD BEANS error on a Luxe Café Premier: 'It's not grinding and I already took it apart to clean any beans coffee residue'. The only answer, from a SharkNinja Product Expert, gives no fix and asks the owner to call so a specialist can take a closer look at the unit. The outcome is not stated.",
+      "claimIds": [
+        "ninja-luxe-cafe-premier/owner-bestbuy-add-beans-after-clean"
+      ]
+    },
+    {
+      "statement": "In a Woot deal thread for refurbished Ninja ES601 Luxe Café units, US buyers reported in November 2026: that the grinder 'won't grind beans if set below 23' and that many different beans all had issues; that 'it is not grinding, it's more of a chopped bean'; that the original unit's grinder dial didn't click and 'just moved indefinitely', while the replacement's dial clicks and 'the replacement works perfectly'; and that ground beans were already in the burr. One buyer said they had waited over 72 hours without a reply on a replacement, and other buyers also reported slow Woot replies.",
+      "claimIds": [
+        "ninja-luxe-cafe-premier/owner-woot-refurb-grinder-faults"
+      ]
+    },
+    {
+      "statement": "Ninja lists a 1 year limited warranty for the US ES601. The UK guide gives a 1 year standard guarantee, extended to 2 years if the product is registered within 28 days of purchase (purchases made directly from Ninja UK are registered automatically).",
+      "claimIds": [
+        "ninja-luxe-cafe-premier/warranty-by-market"
+      ]
+    }
+  ]
+}
