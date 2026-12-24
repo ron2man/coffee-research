@@ -3,7 +3,9 @@
 //   tools         the toolsmith builds the interactive tools (pickers / troubleshooters) a brief or
 //                 draft asks for, before the writer writes (or rewrites) the post;
 //   illustration  the illustrator draws a passed guide its own line drawing before its publishing
-//                 pull request opens (engine/state/illustrations.mjs);
+//                 pull request opens (engine/state/illustrations.mjs). On idle ticks it also draws
+//                 one for a published guide that has no drawing of its own; that reaches readers
+//                 through its own PR (engine/state/illustration-retrofit.mjs);
 //   figure        the diagrammer draws a briefed guide's numbered diagram before the writer writes the
 //                 first draft, so the text and the judge see it (engine/state/figures.mjs). On idle
 //                 ticks it also draws one for a guide published before it existed, from that guide's
@@ -16,6 +18,7 @@ import { listTools, toolProblems, TOOLS_DIR } from '../state/tools.mjs';
 import { drawingProblems, exampleIllustrations, ILLUSTRATIONS_DIR, svgRoot, takenIllustrationIds } from '../state/illustrations.mjs';
 import { exampleFigures, figureIds, figureMarkers, figureProblems, FIGURES_DIR, styleForInput } from '../state/figures.mjs';
 import { anchorProblems, MAX_OPEN_RETROFITS, pendingRetrofits, publishedClaimIds, readPublished, retrofitRequests, RETROFITS_DIR, splitPublished } from '../state/figure-retrofit.mjs';
+import { hasOwnImage, illustrationRetrofitRequests, ILLUSTRATION_RETROFITS_DIR, MAX_OPEN_ILLUSTRATION_RETROFITS, pendingIllustrationRetrofits } from '../state/illustration-retrofit.mjs';
 import { guideImpressions } from '../report/traffic.mjs';
 
 const kind = (agent) => agent?.assists ?? 'tools';
@@ -133,7 +136,7 @@ const PUBLISH_REQUESTS = 'data/publish';
 /** Passed items with a draft and no drawing decision yet, whose publishing PR isn't open. */
 function illustrationCandidates({ agent, root, items, niche }) {
   if (!niche?.illustrations) return [];
-  return items
+  const passed = items
     .filter((item) => item.status === agent.inputStatus && item.artifacts.writer && !item.artifacts[agent.name])
     .filter((item) => !existsSync(join(root, PUBLISH_REQUESTS, `${item.id}.json`)))
     .filter((item) => {
@@ -142,22 +145,57 @@ function illustrationCandidates({ agent, root, items, niche }) {
     })
     .map((item) => ({ target: item.id, item }))
     .sort((a, b) => a.item.updatedAt.localeCompare(b.item.updatedAt));
+  return [...passed, ...illustrationRetrofitCandidates({ agent, root, items })];
+}
+
+/**
+ * Published guides without a drawing of their own (no frontmatter `image`) and no drawing decision
+ * yet, for idle ticks only. Guides Google already shows come first. None while
+ * MAX_OPEN_ILLUSTRATION_RETROFITS drawing PRs are waiting, and never a guide that had a request
+ * before (one closed by hand stays closed).
+ */
+export function illustrationRetrofitCandidates({ agent, root, items, now = new Date() }) {
+  if (pendingIllustrationRetrofits(root).length >= MAX_OPEN_ILLUSTRATION_RETROFITS) return [];
+  const asked = new Set(illustrationRetrofitRequests(root).map((r) => r.slug));
+  const impressions = guideImpressions(root, { now });
+  const out = [];
+  for (const item of items.filter((i) => i.status === 'published' && i.artifacts.writer && !i.artifacts[agent.name])) {
+    const slug = read(root, item, 'writer')?.slug;
+    if (!slug || asked.has(slug)) continue;
+    const markdown = readPublished(root, slug);
+    if (!markdown || hasOwnImage(markdown)) continue;
+    out.push({ target: item.id, item, idle: true, retrofit: { slug }, impressions: impressions.get(slug) ?? 0 });
+  }
+  return out.sort((a, b) => b.impressions - a.impressions || a.retrofit.slug.localeCompare(b.retrofit.slug));
 }
 
 function buildIllustrationInput({ root, niche, agent, candidate }) {
   const { item } = candidate;
   const style = niche.illustrations;
-  const draft = read(root, item, 'writer');
+  const guide = candidate.retrofit ? publishedGuide(root, candidate.retrofit.slug) : read(root, item, 'writer');
   return {
     today: new Date().toISOString().slice(0, 10),
     item: { id: item.id, status: item.status },
-    guide: { slug: draft.slug, title: draft.title, description: draft.description, body: draft.body.slice(0, 6000) },
+    ...(candidate.retrofit ? { retrofit: true } : {}),
+    guide: { slug: guide.slug, title: guide.title, description: guide.description, body: guide.body.slice(0, 6000) },
     artifacts: Object.fromEntries((agent.inputArtifacts ?? []).filter((name) => name !== 'writer').map((name) => [name, read(root, item, name)]).filter(([, v]) => v)),
     style: { ...style, root: svgRoot(style) },
     examples: exampleIllustrations(root, style),
     takenIds: [...takenIllustrationIds(root, style)].sort(),
     ...previousFailuresField(item, agent.name),
   };
+}
+
+/** A published guide's slug, title, description and body, from its file (what readers see). */
+function publishedGuide(root, slug) {
+  const { front, body } = splitPublished(readPublished(root, slug));
+  const field = (name) => {
+    const line = front.find((l) => l.startsWith(`${name}:`));
+    if (!line) return '';
+    const raw = line.slice(name.length + 1).trim();
+    try { return JSON.parse(raw); } catch { return raw; }
+  };
+  return { slug, title: field('title'), description: field('description'), body };
 }
 
 function checkIllustration(artifact, input) {
@@ -171,11 +209,17 @@ function applyIllustration({ root, agent, candidate, artifact, written }) {
   const at = new Date().toISOString();
   if (artifact.drawing) {
     const { id, alt, caption, svg } = artifact.drawing;
-    const draft = read(root, candidate.item, 'writer');
+    const slug = candidate.retrofit?.slug ?? read(root, candidate.item, 'writer')?.slug ?? null;
     writeTextAtomic(join(root, ILLUSTRATIONS_DIR, `${id}.svg`), `${svg.trim()}\n`);
-    writeJsonAtomic(join(root, ILLUSTRATIONS_DIR, `${id}.json`), { id, alt, caption, itemId: candidate.item.id, slug: draft?.slug ?? null, by: agent.name, at });
+    writeJsonAtomic(join(root, ILLUSTRATIONS_DIR, `${id}.json`), { id, alt, caption, itemId: candidate.item.id, slug, by: agent.name, at });
     writeJsonAtomic(join(root, path), { drawing: { id, alt, caption, svg: svg.trim() } });
     written.push(`${ILLUSTRATIONS_DIR}/${id}.svg`, `${ILLUSTRATIONS_DIR}/${id}.json`);
+    if (candidate.retrofit) {
+      // A published guide: the drawing goes out in its own PR (the tick's publishing step opens it).
+      const request = `${ILLUSTRATION_RETROFITS_DIR}/${candidate.retrofit.slug}.json`;
+      writeJsonAtomic(join(root, request), { slug: candidate.retrofit.slug, itemId: candidate.item.id, illustrationId: id, status: 'queued', at });
+      written.push(request);
+    }
   } else {
     writeJsonAtomic(join(root, path), { skipped: artifact.skipped });
   }
