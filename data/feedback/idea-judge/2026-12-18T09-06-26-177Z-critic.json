@@ -80,7 +80,7 @@
       "suggestion": "Engine: classify a WebFetch as failed only on an HTTP error or a bot-block body, not on WebFetch's summarised answer."
     }
   ],
-  "addressedBy": null,
+  "addressedBy": "idea-judge-2026-12-22T04-06-35-914Z",
   "summary": "Signal descriptions are accurate and better documented than before. I spot-checked Coffee Time 4030, 3614 and 3903, and each says what the judge reported. Feasibility caps now list the real attempts made, and focus is used correctly as a tiebreak only. The main problem is that every card in the batch advanced (5 of 5), each at or just above the 20/30 floor. Four of the five rest on demand from a single small forum (Coffee Time), and the one demandEvidence 4 was reached by counting a partial match. With one card per run the 3-cap never applies, so a lenient bar decides everything and research gets a stream of thinly evidenced, single-forum topics.",
   "keep": [
     "Accurate signal descriptions with URL, date, symptom and market. Spot-checks of 4030 (UK, 300+ ppm, Volvic, no under-sink RO, worried about filter cost), 3614 and 3903 matched apart from the 3614 'UK' label.",

@@ -1,7 +1,7 @@
 {
   "id": "idea-judge-2026-12-22T04-06-35-914Z",
   "agent": "idea-judge",
-  "status": "open",
+  "status": "applied",
   "at": "2026-12-22T04:06:35.914Z",
   "summary": "Tighten the idea judge where both critic reports agree. Partial signal matches no longer count, and a market label needs a marker in the text. A competitorGap judged only from search snippets is exactly 3. An evidenceFeasibility cap needs two named attempts. Borderline single-site cards face a stricter bar, so the bar works as a filter even when a run has one card. Overlap statuses must be stated consistently. The coffee notes now say Coffee Time counts as one site and which manufacturer pages to try before capping.",
   "changes": [
@@ -25,5 +25,7 @@
     "2026-12-18T09-06-26-177Z-critic"
   ],
   "notAddressed": [],
-  "niche": "coffee"
+  "niche": "coffee",
+  "appliedAt": "2026-12-24T05:05:30.156Z",
+  "appliedBy": "scheduler (no veto in 48h)"
 }

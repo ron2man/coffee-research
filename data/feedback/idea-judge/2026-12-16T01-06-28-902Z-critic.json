@@ -74,7 +74,7 @@
       "suggestion": "Tuner: close the 2026-12-13 human note on journeys (the judge now applies it) and the earlier focus-is-product-only finding as far as it concerns journeys. Keep this level of precision in signal descriptions."
     }
   ],
-  "addressedBy": null,
+  "addressedBy": "idea-judge-2026-12-22T04-06-35-914Z",
   "summary": "The decisions in this batch are sound, and the sources hold up. I spot-checked Coffee Time 3995, 4009 and 3306, and each says what the judge claimed, including the overstatements it flagged. The judge now applies the journeys focus correctly. The most important fix is still output reliability. StructuredOutput failed on its first call in all three runs that wrote decisions, twice in one of them. That makes four critic reports, so the fix should move into the engine. The second fix is that three of five cards were capped on evidenceFeasibility without a single attempt at the primary source.",
   "keep": [
     "Precise, verifiable signal descriptions with URL, date, symptom and market (all three spot-checks matched), plus overstatements flagged for research ('the post never says it is out of warranty', 'the UK claim is unproven in the text').",
