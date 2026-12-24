@@ -1,0 +1,39 @@
+{
+  "id": "lower-burr-refit-stack",
+  "alt": "Line drawing of the grinder parts that go back after the advanced cleaning, stacked from the bottom: felt washer in red, metal washer, grind fan, and the lower burr with its drive pin cavity in red. A red arrow points up the stack.",
+  "caption": "Refit from the bottom up, in this order. Simplified; work from your manual's page.",
+  "key": [
+    {
+      "text": "**Felt washer.** Goes back first. Check it's there: in one owner's repeat-jam case, a missing felt washer was named.",
+      "claimIds": [
+        "barista-express/advanced-grinder-cleaning-parts",
+        "breville-barista-touch/advanced-cleaning-felt-washer",
+        "breville-barista-touch/owner-bbb-jammed-twice-felt-washer"
+      ]
+    },
+    {
+      "text": "**Metal washer.** Goes on second, on top of the felt washer.",
+      "claimIds": [
+        "barista-express/advanced-grinder-cleaning-parts",
+        "breville-barista-touch/advanced-cleaning-felt-washer"
+      ]
+    },
+    {
+      "text": "**Grind fan.** Goes on third, after both washers.",
+      "claimIds": [
+        "barista-express/advanced-grinder-cleaning-parts",
+        "breville-barista-touch/advanced-cleaning-felt-washer"
+      ]
+    },
+    {
+      "text": "**Lower burr.** Goes in last, with its drive pin and cavity lined up. It's extremely sharp.",
+      "claimIds": [
+        "barista-express/advanced-grinder-cleaning-parts",
+        "breville-barista-touch/advanced-cleaning-felt-washer"
+      ]
+    }
+  ],
+  "itemId": "breville-sage-builtin-grinder-jammed-or-stopped",
+  "by": "diagrammer",
+  "at": "2026-12-24T08:31:07.409Z"
+}
