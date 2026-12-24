@@ -7,7 +7,7 @@
   "attempts": 0,
   "revisions": 1,
   "createdAt": "2026-11-23T15:58:57.537Z",
-  "updatedAt": "2026-12-24T08:27:23.661Z",
+  "updatedAt": "2026-12-24T08:32:56.438Z",
   "artifacts": {
     "idea": "data/ideas/standalone-grinder-for-barista-express-pro.json",
     "idea-judge": "data/idea-scores/standalone-grinder-for-barista-express-pro.json",
@@ -16,7 +16,8 @@
     "toolsmith": "data/tools/standalone-grinder-for-barista-express-pro.json",
     "writer": "content/drafts/standalone-grinder-for-barista-express-pro.json",
     "post-judge": "data/reviews/standalone-grinder-for-barista-express-pro.json",
-    "illustrator": "data/illustrations/standalone-grinder-for-barista-express-pro.json"
+    "illustrator": "data/illustrations/standalone-grinder-for-barista-express-pro.json",
+    "diagrammer": "data/figures/standalone-grinder-for-barista-express-pro.json"
   },
   "history": [
     {
