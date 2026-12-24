@@ -5,13 +5,18 @@
   "by": "root",
   "at": "2026-12-24T08:10:55.586Z",
   "status": "open",
-  "considered": 1,
+  "considered": 2,
   "itemIds": [],
   "attempts": [
     {
       "at": "2026-12-24T08:17:43.147Z",
       "cards": [],
       "why": "No card. I read Coffee Time /d/4003 through /api/posts: Waitforme opened it on 2026-11-27 (a Bianca at 93°C reading 86°C in the cup). The same day they retested with a smaller volume, got about 91°C and accepted it, so it is mostly self-resolved. Coffee Time /d/3520 (MuddyOne, 2025-10-19) asks about flash boiling with the probe already matching the setting, which is a different cause. No US or UK signal outside Coffee Time: searches of iFixit Answers, CoffeeGeek, coffeeforums.com, Woot, TexAgs and MSE turned up only threads older than 24 months and an Oscar II heating fault (iFixit 892590, no location). Home-Barista has many matching threads but returns 403 from here."
+    },
+    {
+      "at": "2026-12-24T09:22:45.626Z",
+      "cards": [],
+      "why": "No card this run: only one counting poster. Opened through the Coffee Time API (UK): https://coffeetime.freeflarum.com/api/posts?filter[discussion]=4003. Waitforme, 2026-11-27, Bianca set to 93 °C, 86 °C in a 150 ml cup. This counts. The same morning they got 91 °C with 80 ml, and after Rob1 explained the volume and heat-loss difference they said they were satisfied. Replies from MediumRoastSteam (pour into a polystyrene cup, or use a thermocouple basket or E61 gauge thermometer), John_Yossarian (group thermometer on a Crem: 96 °C dropping to 92 °C at a 94 °C setting) and Adrianmsmith (2026-12-02, polystyrene cup) are support only. Opened https://coffeetime.freeflarum.com/api/discussions/3520: MuddyOne, 2025-10-19, a Decent/dual boiler machine after a repair, measured 97 °C and asked whether flash boiling is normal. The opening post gives no set point and the problem runs the other way (too hot, steaming), so it falls in a different cause group. Coffee Time search 'temperature offset' found no other thread. Searches for a US owner ('PID set temperature but water at group head measures lower', a CoffeeGeek version, and a Bambino/iFixit/CoffeeGeek/TexAgs one) returned only Home-Barista threads (403 from here, not opened) and no CoffeeGeek, iFixit, Woot or TexAgs owner posts. Next run: try iFixit Answers and Woot with a specific model (Dual Boiler, Bambino, Gaggia PID) plus 'thermometer', not the generic PID phrasing."
     }
   ]
 }

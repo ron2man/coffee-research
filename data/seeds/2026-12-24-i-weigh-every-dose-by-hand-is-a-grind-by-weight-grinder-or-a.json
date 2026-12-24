@@ -5,13 +5,18 @@
   "by": "root",
   "at": "2026-12-24T08:10:58.186Z",
   "status": "open",
-  "considered": 1,
+  "considered": 2,
   "itemIds": [],
   "attempts": [
     {
       "at": "2026-12-24T08:17:43.147Z",
       "cards": [],
       "why": "No card. I read Coffee Time /d/4021 through /api/posts. Dazzer12 is the only poster weighing up buying a grind-by-weight grinder. thetravdog says what they'd buy but not that they're deciding, and nobody frames it against keeping a scale. One counting poster, and it falls in the area of the rejected single-dose-to-hopper-or-grind-by-weight-grinder card. Searching Coffee Time for 'weight grinder' found no second asker. I didn't find any US posts."
+    },
+    {
+      "at": "2026-12-24T09:22:45.627Z",
+      "cards": [],
+      "why": "No card this run. Opened https://coffeetime.freeflarum.com/api/posts?filter[discussion]=4021 (first 21 of 34 posts). Dazzer12, 2026-12-09, is weighing up grind-by-weight grinders (Mahlkönig W64, Eureka Stark W) and asks whether GBW suits brew-by-weight. He never says he weighs doses by hand now, and he is the only counting poster. dfk41 already owns an Atom 75 GBW (already decided, support only). Cuprajake (bean staling and purging with a full hopper) and thetravdog (hypothetical pick) are replies, support only. A Coffee Time search for 'grind by weight' found no other asker. Thread 3983 is a teaser reaction, not a question. The rejected card single-dose-to-hopper-or-grind-by-weight-grinder covers nearly the same decision, so a new card needs two new counting signals. No MSE, Mumsnet or US source was found this run. Next run: look for retailer Q&A on the Eureka Mignon Libra or Stark W, or Woot listings for GBW grinders."
     }
   ]
 }
