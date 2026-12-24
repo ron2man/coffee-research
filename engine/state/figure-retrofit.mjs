@@ -11,8 +11,8 @@ import { figureMarkers } from './figures.mjs';
 
 export const RETROFITS_DIR = 'data/figure-retrofits';
 export const PUBLISHED_DIR = 'content/published';
-/** At most this many figure PRs wait for the veto window at once, so the project lead isn't flooded. */
-export const MAX_OPEN_RETROFITS = 3;
+/** At most this many figure PRs wait for the veto window at once, so the project lead isn't flooded (3 until 2026-12-24; raised to 10 at his ask so the published guides get figures in days, not weeks). */
+export const MAX_OPEN_RETROFITS = 10;
 const SOURCES_HEADING = /^#+\s*How this guide was put together/i;
 
 /** Every retrofit request: [{ slug, itemId, figureId, anchor, status, ... }]. */
