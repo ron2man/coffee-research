@@ -9,11 +9,12 @@ category: "machines"
 primaryQuery: "barista express sour bitter fast shot pressure gauge not moving"
 relatedQueries: ["barista express shots too fast","barista express pressure gauge not moving","barista pro shot too fast sour","barista express grind finer more sour","barista express sour or bitter"]
 publishedAt: "2026-11-27"
-updatedAt: "2026-12-10"
+updatedAt: "2026-12-24"
 productIds: ["barista-express","barista-pro"]
 setup: {"symptom":["fast-sour"]}
 offerIds: []
 tools: ["barista-fast-shot-next-step","grind-fault-tree","barista-standalone-grinder-picker"]
+image: {"illustration":"tamper-cap-below-rim"}
 claimsFile: "content/published/barista-express-pro-sour-bitter-what-to-change-first.claims.json"
 disclosure: true
 ---
