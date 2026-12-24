@@ -1,7 +1,7 @@
 {
   "id": "idea-2026-12-22T01-07-04-665Z",
   "agent": "idea",
-  "status": "open",
+  "status": "rejected",
   "at": "2026-12-22T01:07:04.665Z",
   "summary": "Re-proposes the earlier change against the current prompt. A site's minimum from the niche guidance becomes a hard check before the agent returns, and the agent may no longer widen `audience`, `question` or `decision` so an off-situation signal counts. The no-repeat search rule and `competitorGap` sourcing get one sentence each. The niche guidance gets the repeated empty searches and two Coffee Time rules.",
   "changes": [
@@ -43,5 +43,8 @@
       "why": "Its only finding is an older iFixit signal, which is allowed as support with an 'Older:' prefix. The Oracle card was rejected by the judge, and the niche guidance already restricts Oracle cards."
     }
   ],
-  "niche": "coffee"
+  "niche": "coffee",
+  "rejectionReason": "Not applied automatically: engine/agents/idea/prompt.md changed after the proposal was written. Its feedback stays open, so the tuner proposes again from the current text.",
+  "rejectedBy": "scheduler",
+  "rejectedAt": "2026-12-24T02:05:27.297Z"
 }
