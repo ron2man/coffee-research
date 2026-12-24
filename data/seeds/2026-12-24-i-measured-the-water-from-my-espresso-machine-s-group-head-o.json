@@ -1,0 +1,10 @@
+{
+  "id": "2026-12-24-i-measured-the-water-from-my-espresso-machine-s-group-head-o",
+  "text": "I measured the water from my espresso machine's group head (or the shot in the cup) and it's several degrees cooler than the temperature I set: is the machine faulty, do I need an offset, or is that normal?",
+  "note": "Operator 2026-12-24. Lead read by the operator in the scheduler's own Coffee Time collection (data/demand/2026-12-23T12-28-33-335Z.json; the thread is readable through the forum's API): Waitforme, Coffee Time (UK forum), 2026-11-27, https://coffeetime.freeflarum.com/d/4003 'Water temperature from grouphead', 11 replies: 'I've got my Bianca set to 93c using the offset in the controller as advised by Dave. I heated a cup with boiling water, emptied it, then ran 150ml or so from the grouphead into it and the temperature is 86c. Does this sound right? I'd have expected it to be 2 or 3 degrees warmer.' Opened by the operator 2026-12-24 (no post dates on the copy read): Coffee Time https://coffeetime.freeflarum.com/d/3520-is-that-flash-boiling-at-97-degrees-normal?page=3 , MuddyOne: blind-basket probe read 97 with the setting at 97, yet the group was 'steaming, hissing, splashing'; set the offset to -3, asks why machines don't arrive calibrated; Adrianmsmith: calibrate the probe in a boiling kettle, measure flowing water. Read the dates of both through the API. This is a diagnosis for any machine with a temperature setting (Lelit, ECM/Profitec, Breville/Sage Dual Boiler and Bambino, Gaggia with PID): how to measure fairly, what a normal gap between the setting and the cup is, when an offset is right and when it's a fault for support. Keep path: nothing to buy if the gap is normal; a thermometer check before any part. Find a US owner asking the same (iFixit, Woot, TexAgs). Not the published lelit-elizabeth-bitter-shots-grind-or-sensor (bitter shots on an Elizabeth) or bean-to-cup-coffee-not-hot-enough-setting-habit-or-switch (drinks not hot enough on bean-to-cup machines).",
+  "by": "root",
+  "at": "2026-12-24T08:10:55.586Z",
+  "status": "open",
+  "considered": 0,
+  "itemIds": []
+}
