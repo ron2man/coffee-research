@@ -4,9 +4,11 @@
   "note": "Operator 2026-12-24. Lead read by the operator in the scheduler's own Coffee Time collection (data/demand/2026-12-23T12-28-33-335Z.json; the thread is readable through the forum's API): Waitforme, Coffee Time (UK forum), 2026-11-27, https://coffeetime.freeflarum.com/d/4003 'Water temperature from grouphead', 11 replies: 'I've got my Bianca set to 93c using the offset in the controller as advised by Dave. I heated a cup with boiling water, emptied it, then ran 150ml or so from the grouphead into it and the temperature is 86c. Does this sound right? I'd have expected it to be 2 or 3 degrees warmer.' Opened by the operator 2026-12-24 (no post dates on the copy read): Coffee Time https://coffeetime.freeflarum.com/d/3520-is-that-flash-boiling-at-97-degrees-normal?page=3 , MuddyOne: blind-basket probe read 97 with the setting at 97, yet the group was 'steaming, hissing, splashing'; set the offset to -3, asks why machines don't arrive calibrated; Adrianmsmith: calibrate the probe in a boiling kettle, measure flowing water. Read the dates of both through the API. This is a diagnosis for any machine with a temperature setting (Lelit, ECM/Profitec, Breville/Sage Dual Boiler and Bambino, Gaggia with PID): how to measure fairly, what a normal gap between the setting and the cup is, when an offset is right and when it's a fault for support. Keep path: nothing to buy if the gap is normal; a thermometer check before any part. Find a US owner asking the same (iFixit, Woot, TexAgs). Not the published lelit-elizabeth-bitter-shots-grind-or-sensor (bitter shots on an Elizabeth) or bean-to-cup-coffee-not-hot-enough-setting-habit-or-switch (drinks not hot enough on bean-to-cup machines).",
   "by": "root",
   "at": "2026-12-24T08:10:55.586Z",
-  "status": "open",
-  "considered": 2,
-  "itemIds": [],
+  "status": "used",
+  "considered": 3,
+  "itemIds": [
+    "measured-group-water-cooler-than-set-normal-offset-or-fault"
+  ],
   "attempts": [
     {
       "at": "2026-12-24T08:17:43.147Z",
@@ -17,6 +19,13 @@
       "at": "2026-12-24T09:22:45.626Z",
       "cards": [],
       "why": "No card this run: only one counting poster. Opened through the Coffee Time API (UK): https://coffeetime.freeflarum.com/api/posts?filter[discussion]=4003. Waitforme, 2026-11-27, Bianca set to 93 °C, 86 °C in a 150 ml cup. This counts. The same morning they got 91 °C with 80 ml, and after Rob1 explained the volume and heat-loss difference they said they were satisfied. Replies from MediumRoastSteam (pour into a polystyrene cup, or use a thermocouple basket or E61 gauge thermometer), John_Yossarian (group thermometer on a Crem: 96 °C dropping to 92 °C at a 94 °C setting) and Adrianmsmith (2026-12-02, polystyrene cup) are support only. Opened https://coffeetime.freeflarum.com/api/discussions/3520: MuddyOne, 2025-10-19, a Decent/dual boiler machine after a repair, measured 97 °C and asked whether flash boiling is normal. The opening post gives no set point and the problem runs the other way (too hot, steaming), so it falls in a different cause group. Coffee Time search 'temperature offset' found no other thread. Searches for a US owner ('PID set temperature but water at group head measures lower', a CoffeeGeek version, and a Bambino/iFixit/CoffeeGeek/TexAgs one) returned only Home-Barista threads (403 from here, not opened) and no CoffeeGeek, iFixit, Woot or TexAgs owner posts. Next run: try iFixit Answers and Woot with a specific model (Dual Boiler, Bambino, Gaggia PID) plus 'thermometer', not the generic PID phrasing."
+    },
+    {
+      "at": "2026-12-24T10:00:10.094Z",
+      "cards": [
+        "measured-group-water-cooler-than-set-normal-offset-or-fault"
+      ],
+      "why": "Became card measured-group-water-cooler-than-set-normal-offset-or-fault. I read Coffee Time through its API: thread 4003 (Waitforme, Bianca, 2026-11-27, all 12 posts), thread 3539 (Allbrews, Elizabeth, 2025-11-02, only the opening post and one reply readable) and thread 3520 (MuddyOne, OP 2025-10-19, follow-up 2025-12-28, posts 40+ read). That's three counting posters, all on Coffee Time. Web searches for the same question on CoffeeGeek and coffeeforums.com returned only Home-Barista threads, which are blocked (403). I didn't search MoneySavingExpert, Mumsnet, iFixit, Woot or TexAgs this run, and I found no US owner. A later run could look for a US signal."
     }
   ]
 }

@@ -5,6 +5,13 @@
   "by": "root",
   "at": "2026-12-24T09:52:59.589Z",
   "status": "open",
-  "considered": 0,
-  "itemIds": []
+  "considered": 1,
+  "itemIds": [],
+  "attempts": [
+    {
+      "at": "2026-12-24T10:00:10.093Z",
+      "cards": [],
+      "why": "No card. The leads are YouTube comments with no stated location. 'Sage' in one comment points to UK or Europe but doesn't show the UK, so none meets the US/UK market rule. An extended web search for Impress default shot volume and reset turned up only Breville/Sage manuals, JustAnswer (403 site, snippet only) and SEO guides, with no forum owner. The Coffee Time 'Barista Express Impress' query in demandSignals returned no Impress threads, and the iFixit Breville Answers feed has no Impress question. Next run: try Mumsnet or MoneySavingExpert for new Impress owners, or Best Buy questions for the Impress (US)."
+    }
+  ]
 }
