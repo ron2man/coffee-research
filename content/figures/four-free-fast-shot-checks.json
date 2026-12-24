@@ -1,0 +1,37 @@
+{
+  "id": "four-free-fast-shot-checks",
+  "alt": "Line drawing of four free checks in order: an airtight bean jar with its lid in red, a filter basket cut in half with its holed floor in red, a removed upper burr above the lower burr with a brush whose bristles are red, and the upper burr ring from above with a red number mark.",
+  "caption": "Do the checks in this order and stop at the first one that slows the shot.",
+  "key": [
+    {
+      "text": "**Fresh beans.** 5 to 20 days after the roast date, kept in an airtight container, not in the hopper.",
+      "claimIds": [
+        "breville-smart-grinder-pro/bean-freshness-us"
+      ]
+    },
+    {
+      "text": "**Single-wall basket.** Use it with freshly ground beans and the 1–30 espresso settings before you judge the grind.",
+      "claimIds": [
+        "breville-smart-grinder-pro/basket-guidance-us",
+        "sage-bambino/us-basket-use"
+      ]
+    },
+    {
+      "text": "**Burrs.** Take out the upper burr and brush both burrs and the grind outlet. If the dial is tight, run the grinder while turning it.",
+      "claimIds": [
+        "breville-smart-grinder-pro/clean-burrs-for-consistency",
+        "breville-smart-grinder-pro/tight-dial-run-while-turning"
+      ]
+    },
+    {
+      "text": "**Upper burr number.** Write down the number, move it one number finer (lower), refit, lock it and check the shot.",
+      "claimIds": [
+        "breville-smart-grinder-pro/upper-burr-extends-range",
+        "breville-smart-grinder-pro/upper-burr-ten-positions"
+      ]
+    }
+  ],
+  "itemId": "smart-grinder-pro-too-coarse-at-finest-setting",
+  "by": "diagrammer",
+  "at": "2026-12-24T08:37:57.868Z"
+}
