@@ -1,0 +1,94 @@
+{
+  "id": "2026-12-24T08-20-45-268Z-critic",
+  "agent": "idea",
+  "source": "critic",
+  "at": "2026-12-24T08:20:45.268Z",
+  "itemIds": [
+    "ninja-luxe-cafe-grinder-not-grinding-right-fix-or-return",
+    "broken-or-disappointing-pod-machine-what-replaces-it",
+    "lelit-dual-boiler-out-of-warranty-fault-diagnose-repair-or-replace",
+    "bean-to-cup-coffee-not-hot-enough-setting-habit-or-switch",
+    "built-in-grinder-owner-premium-grinder-for-milk-drinks"
+  ],
+  "findings": [
+    {
+      "severity": "major",
+      "itemIds": [
+        "ninja-luxe-cafe-grinder-not-grinding-right-fix-or-return"
+      ],
+      "problem": "The Woot thread counts posters who had already made the card's decision (check first, or return/claim). Both counted posters had already contacted Woot about a replacement or return. Under the 'already decided' rule they are support only. The only counting signal left is the Best Buy 'Add Beans' question, so the card falls below two signals and should not be `qualitative`. Its own note shows the agent saw this ('Woot hasn't answered their replacement request') and counted the posts anyway.",
+      "evidence": "I opened forums.woot.com/t/.../2636930.md?page=3. Wooter726901105 'has contacted Woot about a replacement, with no reply after about three days' and later wants 'a replacement before the deal sells out'. Wooter69716517 'sent a message to Woot and is waiting for a reply'. The card's note reads: 'says Woot hasn't answered their replacement request after 72 hours… is waiting for Woot to reply'.",
+      "suggestion": "If a post says the poster has asked for a replacement, refund or return, or opened a warranty claim, treat it as already decided on any fix-or-return card. Recount after removing those posts, and drop the card or mark it unmeasured."
+    },
+    {
+      "severity": "major",
+      "itemIds": [
+        "broken-or-disappointing-pod-machine-what-replaces-it"
+      ],
+      "problem": "A signal note misdescribes the page. It says both TexAgs posters 'still faced the decision when they posted'. Max Power's post actually says his wife had already ordered a Breville on a friend's advice. The card survives on htxag09 plus Mumsnet, but the false claim misleads the judge. The card also leans toward a roundup: it is 'open to every option', with four commercialPath kinds, which the journey rules warn against.",
+      "evidence": "texags.com/forums/67/topics/3582078/1, Max Power, 12/2/25: 'My wife has a Nespresso right now and is looking to upgrade', and the wife 'had ordered a Breville'. The card's note: 'Both still faced the decision when they posted.'",
+      "suggestion": "Read a counted post through to its end for 'ordered', 'bought' or 'went with' before writing that the poster still faces the decision. For journey cards, narrow to the decision the counting posters share, for example 'broken pod machine: same again or bean-to-cup'. Don't keep every option open."
+    },
+    {
+      "severity": "major",
+      "itemIds": [
+        "built-in-grinder-owner-premium-grinder-for-milk-drinks"
+      ],
+      "problem": "This card is `qualitative` with one counting forum poster and a YouTube comment with no location. The YouTube commenter also faces a different decision: whether a Niche would make any difference for milk drinks, not premium versus value tier. The card also sits on ground that is already covered heavily: it lists four overlapping items, including the published grinder-for-Barista-Express guide and the mid-range-grinder card. The judge rejected it. An earlier critic finding already says a YouTube comment with no location must not be used to lift a thin Coffee Time card.",
+      "evidence": "I opened coffeetime /api/posts?filter[discussion]=4047. woody_woodpecker's opening post matches the note: Sage Barista Express for about 6 years, lattes and cappuccinos, Philos or a used P64. All the replies come from people giving advice. The second signal is youtube.com/watch?v=9sPPnTy0uDI with 'No location given'. overlapsWith has four entries. Commit 679a90b: reject→rejected.",
+      "suggestion": "When the only counting poster is one forum opening post, look for a second poster who faces the same decision on another site. If none turns up, drop the card. Don't make a card whose overlapsWith already lists a published guide on the same reader unless there are at least two new counting signals."
+    },
+    {
+      "severity": "major",
+      "itemIds": [],
+      "problem": "Dead searches are still rerun in every run, after two critic reviews named them. 'Barista Express Impress red light flashing…' appears in all five recent runs and has never produced a card. 'Barista Touch grinder clicking', 'Barista Touch milk not hot enough' and the 'PID set 93 thermometer' query are also repeated. Within the last two runs (24T08:10 and 24T08:17), the Nespresso/Mumsnet replace searches were rerun with light rewording.",
+      "evidence": "recentRuns searches: 'Barista Express Impress red light flashing grind amount won't stop' (23T15), '…dose problem forum' (23T16), '…won't brew help' (23T12), '…won't brew' (24T08:10), '…won't grind' (24T08:17). 'PID set 93…thermometer' appears in 23T16 and twice in 24T08:17.",
+      "suggestion": "The empty-search list proposed earlier evidently hasn't reached the agent. Put the exact strings in niche guidance as banned, and add a pre-search step that compares each planned query with every query in recentRuns."
+    },
+    {
+      "severity": "minor",
+      "itemIds": [],
+      "problem": "URLs that failed get refetched across runs. MoneySavingExpert thread 6631543 returned 403 in run 24T08:10, and the next run fetched it again plus its /p2 page. Every MoneySavingExpert fetch in the recent runs returned 403 (6 of 6). The niche guidance still says 'Most threads load'.",
+      "evidence": "recentRuns failed: forums.moneysavingexpert.com/discussion/6631543 (403 in 24T08:10 and 24T08:17), 6313778, 6418935 and 6585829 (all 403).",
+      "suggestion": "Don't refetch a URL that failed in an earlier run shown in the input. Update the niche guidance on MoneySavingExpert to say it currently refuses most fetches."
+    },
+    {
+      "severity": "minor",
+      "itemIds": [
+        "bean-to-cup-coffee-not-hot-enough-setting-habit-or-switch"
+      ],
+      "problem": "The second counting signal is weak. Coconutter24 replies in a help-me-choose thread and mentions lukewarm coffee as their only complaint about a machine they are happy with. They don't ask a question and don't say they face a fix-or-switch decision. Both counting signals come from Mumsnet. The agent does name the other sites it checked, which the rules require.",
+      "evidence": "Note: 'Reply in a help-me-choose thread… Their only complaint is that even on the highest setting the coffee isn't hot enough… Counting as a replier's own problem.'",
+      "suggestion": "A reply that mentions a minor gripe the replier is living with is support only. Count a reply only when the replier says the problem is unresolved and asks what to do about it."
+    },
+    {
+      "severity": "minor",
+      "itemIds": [
+        "lelit-dual-boiler-out-of-warranty-fault-diagnose-repair-or-replace",
+        "bean-to-cup-coffee-not-hot-enough-setting-habit-or-switch"
+      ],
+      "problem": "Two open check warnings are harmless and can be closed. The Lelit card's 'all signals from one site' warning: it has four distinct Coffee Time posters, which meets the niche's three-poster gate, and one shows a UK marker (Hampshire). The bean-to-cup card's 'older than 24 months' warning: that Mumsnet signal is correctly prefixed 'Older:' and marked support only.",
+      "evidence": "Lelit counting signals: pdionne (3592), erkal (3597), polutropon (3563), Lewi (3639). Bean-to-cup: 'Older: Mumsnet (UK). Focalpoint… Support only because it is older than 24 months.'",
+      "suggestion": "Close both warnings."
+    }
+  ],
+  "addressedBy": null,
+  "summary": "Most cards in this batch have a specific reader, an honest keep-yours path and a modest or empty commercialPath, and the Lelit card meets the Coffee Time three-poster gate properly. The biggest problem is the 'already decided' rule. Two of my three spot-checks found posters counted as still facing the decision when the page shows they had already asked for a replacement or ordered a machine. That leaves the Ninja card with one counting signal. The agent also still reruns the same dead search in every run ('Barista Express Impress red light flashing', five runs in a row) and refetches MoneySavingExpert URLs that returned 403 in the run before.",
+  "keep": [
+    "Diagnostic cards (Ninja, Lelit) explain in `decision` why grouped causes lead to the same decision.",
+    "The Coffee Time three-poster gate held on the Lelit card, and the poster in Hampshire is the only one claimed as a UK market signal. Market evidence is written as the page shows it.",
+    "competitorGap names pages actually opened (Coffee Kev's Ninja article, Clive Coffee's Lelit page, De'Longhi's support page with its 70-80°C figure, CoffeeGeek's Nespresso piece) and labels anything snippet-only.",
+    "Keep-yours is the default, and commercialPath stays modest: [] on the Ninja card, a thermometer or frother on the bean-to-cup card, 'same pod machine again' as an honest option.",
+    "Approximate dates from relative ages are flagged in the note, and 'Older:' prefixes are applied correctly.",
+    "Paraphrases of Coffee Time opening posts are accurate. 4047 matched exactly when read through /api/posts."
+  ],
+  "promptChanges": [
+    "Add to 'Already decided is support only': 'Contacting the seller or maker for a replacement, refund or return, or opening a warranty claim, counts as already decided on any fix-or-return or repair-or-replace card. Read each counted post, and the poster's later posts on the same page, for \"ordered\", \"bought\", \"went with\" or \"asked for a replacement\" before writing that they still face the decision.'",
+    "Add to the evidence rules: 'A reply that mentions a problem the replier is living with, without asking what to do, is support only.'",
+    "Add to 'Before you return': 'For every counting signal, reread its note. If the note itself mentions a replacement request, an order or a settled workaround, move the signal to support and recount.'",
+    "Strengthen the no-repeat rule: 'Before each search, compare it with every query in the earlier runs shown in the input. If it shares the product and symptom with one of them, don't run it, whatever words change. Don't fetch a URL that failed in an earlier run shown in the input.'",
+    "[niche] Add to the banned empty-search list, exact strings and rewordings: 'Barista Express Impress red light flashing (won't brew / won't grind / dose problem / grind amount won't stop)', 'Barista Touch grinder clicking', 'Barista Touch / Touch Impress milk not hot enough', 'PID set 93 thermometer group head lower', 'Nespresso / Dolce Gusto / Tassimo broken replace (mumsnet / MSE / forum)'.",
+    "[niche] Replace the MoneySavingExpert line with: 'forums.moneysavingexpert.com has refused every fetch since 2026-12-23 (HTTP 403). Try at most one thread per run, and don't refetch one that failed.'",
+    "[niche] Add: 'The Barista Express grinder-tier question (which separate grinder, value or premium) is covered by the published standalone-grinder guide and the mid-range-grinder card, and the latest milk-drinks variant was rejected. Don't propose another without two new counting signals from US or UK owners.'"
+  ]
+}
