@@ -56,7 +56,7 @@ test('options can name the products and guides that mean them', () => {
   const problems = finderProblems(broken).join('\n');
   assert.match(problems, /"products" needs tagFrom "productIds"/);
   assert.match(problems, /"guides" must be a non-empty list of ids/);
-  assert.match(problems, /may only hold "products", "guides" and "all"/);
+  assert.match(problems, /may only hold "products", "guides", "all" and "hub"/);
 });
 
 // Coverage is reported (npm run finder), never a failing test: a new guide must not turn its own
