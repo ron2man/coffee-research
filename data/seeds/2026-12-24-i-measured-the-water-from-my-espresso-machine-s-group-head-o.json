@@ -5,6 +5,13 @@
   "by": "root",
   "at": "2026-12-24T08:10:55.586Z",
   "status": "open",
-  "considered": 0,
-  "itemIds": []
+  "considered": 1,
+  "itemIds": [],
+  "attempts": [
+    {
+      "at": "2026-12-24T08:17:43.147Z",
+      "cards": [],
+      "why": "No card. I read Coffee Time /d/4003 through /api/posts: Waitforme opened it on 2026-11-27 (a Bianca at 93°C reading 86°C in the cup). The same day they retested with a smaller volume, got about 91°C and accepted it, so it is mostly self-resolved. Coffee Time /d/3520 (MuddyOne, 2025-10-19) asks about flash boiling with the probe already matching the setting, which is a different cause. No US or UK signal outside Coffee Time: searches of iFixit Answers, CoffeeGeek, coffeeforums.com, Woot, TexAgs and MSE turned up only threads older than 24 months and an Oscar II heating fault (iFixit 892590, no location). Home-Barista has many matching threads but returns 403 from here."
+    }
+  ]
 }

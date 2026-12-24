@@ -5,13 +5,18 @@
   "by": "root",
   "at": "2026-12-24T05:48:40.839Z",
   "status": "open",
-  "considered": 1,
+  "considered": 2,
   "itemIds": [],
   "attempts": [
     {
       "at": "2026-12-24T08:10:23.686Z",
       "cards": [],
       "why": "No card this run. The seed revisits the rejected broken-or-disappointing-pod-machine-what-replaces-it idea, so it needs at least two new counting signals that the earlier card didn't use, and I found fewer than two. What I opened: (1) Mumsnet Highnone (2025-10-15, UK): their Sage-made Nespresso has a failed pump, and they ask what to buy. It counts, but it was read on 2026-12-23 for the rejected card, so it is probably not new. (2) MoneySavingExpert Jamieg85 (6631543) and 'leaky tassimo' (6418935) both returned HTTP 403, so I didn't count them. (3) Mumsnet 5609124 TigerInTheZoo (2026-12-12, UK): her machine broke after years, the maker no longer exists, and she weighs a repair cafe, a pod machine or a bean-to-cup. She never says the broken machine was a pod machine, so it is support only. In the same thread, Noeggsnobaskets says their Nespresso broke and they bought a refurbished Barista Touch, which is already decided and support only. (4) Mumsnet 5339559 (2025-05): the poster is a first-time buyer, and two repliers say their old Nespressos died. These are replies, so support only. (5) Too old to count: Singletrack 'my coffee machine just died' (2017, bean-to-cup), 'death of a coffee machine' (2019, Saeco bean-to-cup), 'leaking Nespresso' (2012) and AVForums 'need a replacement Tassimo' (2018). (6) Mumsnet 4896107 (2023): a boxed Dolce Gusto with no fault. (7) The YouTube comment on 'Nespresso vs Breville Barista Pro' (2025-06-03): their Nespresso stopped working and they are weighing an espresso machine against another Nespresso. That fits the card, but it gives no location and may have been seen before. I found no US owner: the iFixit Nespresso searches returned only RSS and listing pages and old threads. Next run: try page 2 of the MSE Dolce Gusto thread from another route, the iFixit Nespresso 'Newest' listing for an owner asking 'fix or replace' with a US marker, and Woot deal threads for refurbished Nespresso units, where owners often say their old machine died."
+    },
+    {
+      "at": "2026-12-24T08:17:43.148Z",
+      "cards": [],
+      "why": "No card. MoneySavingExpert /discussion/6631543 (and its p2) and /discussion/6313778 returned 403, so they can't be counted. Mumsnet /talk/_chat/5427871 loaded: Highnone, 2025-10-15, pump failed on a Sage Nespresso, asks what to buy for one latte a day. That is one counting signal, and it may already have been used on the rejected broken-or-disappointing-pod-machine card. Singletrack's Dolce Gusto replacement thread is from 2020 (too old). A Woot, TexAgs, iFixit and CoffeeGeek search for a US owner whose pod machine died and who asks what next found only repair guides."
     }
   ]
 }

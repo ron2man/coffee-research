@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "built-in-grinder-owner-premium-grinder-for-milk-drinks",
+  "type": "new-post",
+  "niche": "coffee",
+  "status": "idea",
+  "attempts": 0,
+  "revisions": 0,
+  "createdAt": "2026-12-24T08:17:43.150Z",
+  "updatedAt": "2026-12-24T08:17:43.150Z",
+  "artifacts": {
+    "idea": "data/ideas/built-in-grinder-owner-premium-grinder-for-milk-drinks.json"
+  },
+  "history": [
+    {
+      "at": "2026-12-24T08:17:43.150Z",
+      "from": null,
+      "to": "idea",
+      "by": "idea",
+      "reason": "generated"
+    }
+  ]
+}
