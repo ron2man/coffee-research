@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 400" width="480" height="400" fill="none" stroke="#111" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+<rect x="66" y="40" width="116" height="20" rx="4" stroke="#d92b22"/><path d="M74 60h100v110a10 10 0 0 1-10 10h-80a10 10 0 0 1-10-10z"/><path d="M98 130h4M128 118h4M148 146h4M108 156h4M136 162h4" stroke-width="9"/>
+<path d="M282 70h136M290 70v62a10 10 0 0 0 10 10h100a10 10 0 0 0 10-10v-62"/><path d="M302 142h96" stroke="#d92b22" stroke-dasharray="2 10"/><path d="M410 96h44" stroke-width="9"/>
+<ellipse cx="112" cy="262" rx="52" ry="14"/><ellipse cx="112" cy="262" rx="30" ry="8"/><path d="M112 286v10" stroke-dasharray="2 9"/><path d="M70 370l42-60 42 60"/><ellipse cx="112" cy="370" rx="42" ry="10"/><path d="M206 250l-30 56" stroke-width="7"/><path d="M166 306l20 10M164 312l-6 14M172 316l-4 14M180 320l-2 14" stroke="#d92b22" stroke-width="3"/>
+<circle cx="360" cy="322" r="56"/><circle cx="360" cy="322" r="32"/><path d="M360 266v10M381.4 270.3l-3.8 9.2M338.6 270.3l3.8 9.2M399.6 282.4l-7.1 7.1M320.4 282.4l7.1 7.1" stroke-width="3"/><polygon points="352,248 368,248 360,258" stroke="#d92b22" stroke-width="3"/>
+<circle cx="22" cy="34" r="16" fill="#111" stroke="none"/><text x="22" y="41" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="20" font-weight="700" fill="#fff" stroke="none">1</text>
+<circle cx="262" cy="34" r="16" fill="#111" stroke="none"/><text x="262" y="41" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="20" font-weight="700" fill="#fff" stroke="none">2</text>
+<circle cx="22" cy="244" r="16" fill="#111" stroke="none"/><text x="22" y="251" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="20" font-weight="700" fill="#fff" stroke="none">3</text>
+<circle cx="262" cy="244" r="16" fill="#111" stroke="none"/><text x="262" y="251" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="20" font-weight="700" fill="#fff" stroke="none">4</text>
+</svg>
