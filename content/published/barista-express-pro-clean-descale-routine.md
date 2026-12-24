@@ -9,11 +9,12 @@ category: "machines"
 primaryQuery: "barista express clean descale light meaning"
 relatedQueries: ["barista express clean light stays on","barista express flashing vs solid light","barista pro flush alert","how often to descale barista express","barista express cleaning cycle not working"]
 publishedAt: "2026-11-25"
-updatedAt: "2026-12-10"
+updatedAt: "2026-12-24"
 productIds: ["barista-express","barista-pro"]
 setup: {"symptom":["maintenance-light"]}
 offerIds: ["breville-cleaning-tablets","breville-machine-descaler"]
 tools: ["barista-maintenance-alert-key","grind-fault-tree"]
+image: {"illustration":"lit-clean-light-tablet-and-tank"}
 claimsFile: "content/published/barista-express-pro-clean-descale-routine.claims.json"
 disclosure: true
 ---
