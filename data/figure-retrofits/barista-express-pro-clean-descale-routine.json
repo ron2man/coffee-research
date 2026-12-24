@@ -3,10 +3,13 @@
   "itemId": "barista-express-pro-clean-descale-routine",
   "figureId": "cleaning-cycle-setup",
   "anchor": "Running the two cycles",
-  "status": "open",
+  "status": "merged",
   "at": "2026-12-23T15:35:08.445Z",
   "branch": "figure/barista-express-pro-clean-descale-routine",
   "sha": "7c3974da30130a8684821d7e461a2495c825cfed",
   "prUrl": "https://github.com/ron2man/coffee-research/pull/112",
-  "prOpenedAt": "2026-12-23T15:35:14.535Z"
+  "prOpenedAt": "2026-12-23T15:35:14.535Z",
+  "mergedAt": "2026-12-24T16:05:41.921Z",
+  "figureAddedAt": "2026-12-24",
+  "mergedBy": "scheduler (veto window passed)"
 }

@@ -3,10 +3,13 @@
   "itemId": "barista-pro-stops-after-seconds-three-beeps",
   "figureId": "hot-water-split-test",
   "anchor": "The test that splits the problem in two",
-  "status": "open",
+  "status": "merged",
   "at": "2026-12-23T15:36:39.270Z",
   "branch": "figure/barista-pro-stops-after-seconds-three-beeps",
   "sha": "0ddf72e8cb43060adab3ef84e024fa15c3c424b4",
   "prUrl": "https://github.com/ron2man/coffee-research/pull/113",
-  "prOpenedAt": "2026-12-23T15:36:46.143Z"
+  "prOpenedAt": "2026-12-23T15:36:46.143Z",
+  "mergedAt": "2026-12-24T16:05:41.921Z",
+  "figureAddedAt": "2026-12-24",
+  "mergedBy": "scheduler (veto window passed)"
 }

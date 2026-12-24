@@ -1,10 +1,12 @@
 {
   "itemId": "bean-to-cup-coffee-not-hot-enough-setting-habit-or-switch",
   "slug": "bean-to-cup-coffee-not-hot-enough-setting-habit-or-switch",
-  "status": "open",
+  "status": "merged",
   "branch": "publish/bean-to-cup-coffee-not-hot-enough-setting-habit-or-switch",
   "sha": "d0a2ad816500a1aaaad0a8178abd05cbdb5fc294",
   "prUrl": "https://github.com/ron2man/coffee-research/pull/111",
   "requestedBy": "scheduler (passed the judge)",
-  "at": "2026-12-23T15:27:49.420Z"
+  "at": "2026-12-23T15:27:49.420Z",
+  "mergedAt": "2026-12-24T16:05:31.536Z",
+  "mergedBy": "scheduler (veto window passed)"
 }
