@@ -28,7 +28,7 @@ import { libraryCatalog } from '../library/library.mjs';
 import { catalogListing, syncCatalog } from '../catalog/catalog.mjs';
 import { processPublishQueue, syncPublished } from '../publish/publish.mjs';
 import { autoPullRequests } from '../publish/autopr.mjs';
-import { autoFigurePullRequests, autoIllustrationPullRequests } from '../publish/figure-prs.mjs';
+import { autoFigurePullRequests, autoIllustrationPullRequests, autoSearchPullRequests } from '../publish/figure-prs.mjs';
 import { mergeOperatorPullRequests } from '../publish/operator-prs.mjs';
 import { autocomplete, collectDemand, demandUsage, reusableDemand } from '../demand/collect.mjs';
 import { collectedEvidence, collectedIndex } from '../demand/evidence.mjs';
@@ -786,8 +786,10 @@ if (process.argv[1] && resolve(process.argv[1]) === fileURLToPath(import.meta.ur
         const operator = mergeOperatorPullRequests(root); // the operations agent's PRs (docs/operator.md)
         const figures = autoFigurePullRequests(root, { policy }); // figures for already-published guides
         const drawings = autoIllustrationPullRequests(root, { policy }); // their own drawings for published guides
-        const more = [...new Set([...auto.written, ...queued, ...pr.written, ...figures.written, ...drawings.written])];
-        if (auto.events.length || pr.events.length || operator.events.length || figures.events.length || drawings.events.length) result.publishing = [...auto.events, ...pr.events, ...operator.events, ...figures.events, ...drawings.events];
+        const searchTitles = autoSearchPullRequests(root, { policy }); // search titles for guides on positions 4-20
+        const more = [...new Set([...auto.written, ...queued, ...pr.written, ...figures.written, ...drawings.written, ...searchTitles.written])];
+        const events = [...auto.events, ...pr.events, ...operator.events, ...figures.events, ...drawings.events, ...searchTitles.events];
+        if (events.length) result.publishing = events;
         if (more.length) result.changedFiles = [...(result.changedFiles ?? []), ...more];
       }
       if (freshness?.behind > 0) result.warning = `checkout is ${freshness.behind} commit(s) behind the remote; a real tick here would refuse to run`;

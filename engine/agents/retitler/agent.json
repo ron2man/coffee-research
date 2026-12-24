@@ -1,0 +1,13 @@
+{
+  "name": "retitler",
+  "description": "Rewrites a published guide's search title (seoTitle) and description when Google already shows the guide for searches on positions 4-20 but few people click: matches them to what searchers type, from the guide's own content. The guide's text is not touched; the change goes out in its own pull request. Does not change the item's status.",
+  "mode": "assist",
+  "assists": "search",
+  "priority": 40,
+  "inputStatus": "published",
+  "inputArtifacts": ["idea"],
+  "artifactDir": "data/retitles",
+  "runner": { "type": "claude", "tools": ["Read", "Glob", "Grep"], "maxTurns": 8 },
+  "nicheFiles": ["style.md"],
+  "status": "draft"
+}
