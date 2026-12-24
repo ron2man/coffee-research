@@ -15,6 +15,7 @@
     "schedule": "node ops/schedule.mjs",
     "boost": "node ops/boost.mjs",
     "site:build": "astro build --root site",
+    "finder": "node site/lib/finder-cli.mjs",
     "site:preview": "astro dev --root site --port 4321 --host 127.0.0.1",
     "dashboard": "node backoffice/server.mjs",
     "seed": "node engine/state/seed-cli.mjs",
