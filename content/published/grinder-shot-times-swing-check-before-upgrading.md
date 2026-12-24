@@ -9,7 +9,7 @@ category: "accessories"
 primaryQuery: "shot times inconsistent same grind setting"
 relatedQueries: ["espresso shot time varies same grind","is my grinder causing inconsistent shots","second shot faster than first niche zero","mazzer philos inconsistent shot times","should i upgrade to niche zero for consistency"]
 publishedAt: "2026-12-14"
-updatedAt: "2026-12-14"
+updatedAt: "2026-12-24"
 productIds: ["mazzer-philos","niche-zero","eureka-mignon-specialita","eureka-atom-75","wacaco-exagram"]
 offerIds: ["wacaco-exagram"]
 tools: ["grinder-shot-swing-troubleshooter"]
@@ -23,6 +23,8 @@ If your shots swing at the same grind setting, don't price a new grinder yet. Fi
 {{tool grinder-shot-swing-troubleshooter}}
 
 ## Start with the scale
+
+{{figure shot-swing-free-checks}}
 
 Before you blame the grind, make sure the grind is the only thing that changed. The {{short:mazzer-philos}} manual says a very fast shot means the coffee is too coarse and a very slow one means it's too fine. Then it adds that "multiple conditions" affect flow, "such as the weight of the dose and the cleaning of the filters". So weigh both the dose and the yield on every shot, with a clean basket, for a few days. If you only weigh the dose, you can't tell a grinder swing from a yield swing. If your scale doesn't read to a tenth of a gram, the {{product:wacaco-exagram}} reads in 0.1 g steps and has a built-in timer, which is all this check needs.
 
