@@ -3,11 +3,11 @@
   "id": "bean-to-cup-coffee-not-hot-enough-setting-habit-or-switch",
   "type": "new-post",
   "niche": "coffee",
-  "status": "passed",
+  "status": "published",
   "attempts": 0,
   "revisions": 1,
   "createdAt": "2026-12-23T12:31:59.281Z",
-  "updatedAt": "2026-12-23T15:27:47.947Z",
+  "updatedAt": "2026-12-24T17:05:33.195Z",
   "artifacts": {
     "idea": "data/ideas/bean-to-cup-coffee-not-hot-enough-setting-habit-or-switch.json",
     "idea-judge": "data/idea-scores/bean-to-cup-coffee-not-hot-enough-setting-habit-or-switch.json",
@@ -75,6 +75,13 @@
       "to": "passed",
       "by": "post-judge",
       "reason": "Query: bean to cup coffee not hot enough; pages opened: 3 (https://support.aeg.co.uk/support-articles/article/integrated-coffee-machine-the-coffee-isnt-hot-enough-video, https://support.delonghi.com/en/magnifica-evo-next-ecam31x.6y-ecam31x.8y/The-coffee-is-not-hot-enough-b219, https://www.which.co.uk/news/article/five-mistakes-you-could-be-making-with-your-espresso-machine-amuAw5V6eQIG); links: 0 inline, 1 guide (budget 2 inline, 3 guide).\nDropped pages and the second query. coolblue.nl returned 403, so I skipped its sister copies (.de, .be). The manualslib Miele CM 5200 page returned 403. electrolux.co.uk is a duplicate of the AEG article. I opened howtofixit.net, but it covers drip and pod brewers, so I left it out as off-topic. The second query, \"bean to cup machine coffee not hot enough reddit\", returned no Reddit threads. It did surface Which?, which I opened as the third page. Two of the opened pages fully answer the reader's question (AEG and De'Longhi). Which? covers only the cold cup.\n\nThis is a re-review after the revision. The previous blocking item was the figure's key line giving \"70-80 degrees\" with no unit. The writer resolved it by taking the figure out of the body. Both measurements in the body now give both units: \"4-5 °C (39-41 °F)\" and \"70-80 °C (158-176 °F)\". automatedChecks.blocking is empty.\n\nThe title, \"Bean-to-cup coffee not hot enough? Try the free fixes first\", makes a single clear promise and leads with the problem. It has no product tokens, so it reads the same in both markets.\n\nThe {{brand:…}} token is supported (site/lib/templates.mjs:32), and De'Longhi is the same brand in both markets. No market-specific retailer, price or phone number appears before the sources section.\n\nThe ending stands alone: contact the manufacturer or the shop with a reading and the list of steps tried. It agrees with the opening's \"keep it\" verdict. The one guide link points to a published guide.\n\nofferIds is empty, which is right: the post recommends no purchase. It mentions a kitchen thermometer only as \"if you have\" one, and no card exists for one.\n\nNothing on the pages I opened contradicts \"None of the manufacturer pages I read says which reading means a machine needs a service\". AEG says to call an engineer if the problem persists, but it gives no reading.\n\nThere is a Coolblue figure of 68-80 °C, but I saw it only in a search snippet (the page returned 403), so it doesn't count as counter-evidence.\n\nNothing blocking is left."
+    },
+    {
+      "at": "2026-12-24T17:05:33.195Z",
+      "from": "passed",
+      "to": "published",
+      "by": "scheduler",
+      "reason": "content/published/bean-to-cup-coffee-not-hot-enough-setting-habit-or-switch.md is on main"
     }
   ]
 }
