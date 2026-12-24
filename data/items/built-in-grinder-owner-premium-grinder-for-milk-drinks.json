@@ -3,13 +3,14 @@
   "id": "built-in-grinder-owner-premium-grinder-for-milk-drinks",
   "type": "new-post",
   "niche": "coffee",
-  "status": "idea",
+  "status": "rejected",
   "attempts": 0,
   "revisions": 0,
   "createdAt": "2026-12-24T08:17:43.150Z",
-  "updatedAt": "2026-12-24T08:17:43.150Z",
+  "updatedAt": "2026-12-24T08:18:55.938Z",
   "artifacts": {
-    "idea": "data/ideas/built-in-grinder-owner-premium-grinder-for-milk-drinks.json"
+    "idea": "data/ideas/built-in-grinder-owner-premium-grinder-for-milk-drinks.json",
+    "idea-judge": "data/idea-scores/built-in-grinder-owner-premium-grinder-for-milk-drinks.json"
   },
   "history": [
     {
@@ -18,6 +19,13 @@
       "to": "idea",
       "by": "idea",
       "reason": "generated"
+    },
+    {
+      "at": "2026-12-24T08:18:55.938Z",
+      "from": "idea",
+      "to": "rejected",
+      "by": "idea-judge",
+      "reason": "Rejected under the borderline rule: the only counted demand is one Coffee Time thread, the competitor gap is unverified, and the main claim (whether a premium grinder's advantage still shows in a latte) is a taste question no primary source covers. Needs a second venue or a readable primary source; re-score when the collector brings more, for example a Reddit post via the archive or a coffeeforums.com or CoffeeGeek thread from a Barista Express owner choosing a grinder tier for milk drinks."
     }
   ]
 }

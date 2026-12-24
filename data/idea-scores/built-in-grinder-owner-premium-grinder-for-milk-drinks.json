@@ -1,0 +1,28 @@
+{
+  "scores": {
+    "demandEvidence": {
+      "score": 3,
+      "reason": "1 counted signal on 1 site, recent: https://coffeetime.freeflarum.com/d/4047 (2026-12-22, UK/EU (Sage name); the collected excerpt matches the trigger: a Barista Express owner of about 6 years, frustrated by inconsistent shots, weighing a premium single-dose grinder before a later machine upgrade; the latte and medium-roast details come from the card's /api/posts reading and are not in the excerpt). Related, not counted: the 2026-05-07 comment on https://www.youtube.com/watch?v=9sPPnTy0uDI (market unknown) asks only whether a Niche upgrade would show in flat whites and lattes, with no stated built-in grinder, no inconsistency and no value-vs-premium choice, so the final count is 1."
+    },
+    "competitorGap": {
+      "score": 3,
+      "reason": "My search for the milk-drink grinder-tier question returned the Tom's Guide blind test of a 300-dollar Baratza against the Mazzer Philos; I opened it but only the headline rendered, so this rests on the search snippet (which says the Philos won the flat white round). A Whole Latte Love roundup, also seen only in the snippet, says budget grinders are fine for milk drinks, so the gap is unverified."
+    },
+    "valueAddWithoutExperience": {
+      "score": 3,
+      "reason": "A rule by drink, roast and planned machine upgrade, plus a first check of puck prep and burr wear, is possible without testing, but the core 'does it show in milk' answer leans on sensory claims we can't make ourselves."
+    },
+    "evidenceFeasibility": {
+      "score": 2,
+      "reason": "The decision rests on whether grinder-tier differences survive in milk drinks; neither a site-restricted search of nichecoffee.co.uk (only burr size, retention and speed specs) nor the Tom's Guide fetch (body unreadable) covered that, and no maker publishes it, so only owner opinion and taste reports are left."
+    },
+    "commercialFit": {
+      "score": 4,
+      "reason": "There is an honest choice between a value or premium grinder and a keep-and-fix-the-built-in path, and the evidence leans toward the cheaper option, so the money angle doesn't bend the advice."
+    },
+    "overlap": {
+      "score": 3,
+      "reason": "Overlaps the published grinder-for-barista-express-and-pro, upgrade-from-barista-express-worth-it and mid-range-grinder-pricier-upgrade-worth-it; the milk-only tier angle is narrower but would repeat their keep-or-add-a-grinder diagnosis. The card's standalone-grinder-for-barista-express-pro and mid-range-grinder-owner-pricier-grinder-worth-it ids: status not in input."
+    }
+  }
+}
