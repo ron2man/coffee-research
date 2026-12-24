@@ -3,7 +3,7 @@ import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import { join } from 'node:path';
 import vm from 'node:vm';
-import { fitsProfile, finderProblems, guideTags, loadFinder, questionVisible } from '../lib/finder.mjs';
+import { finderCoverage, fitsProfile, finderProblems, guideTags, loadFinder, questionVisible } from '../lib/finder.mjs';
 import { loadSiteData, repoRoot, siteDir } from '../lib/site-data.mjs';
 
 const finder = loadFinder(repoRoot);
@@ -41,6 +41,35 @@ test('guide tags: products tag the model question, and the model implies its ear
   assert.deepEqual(guideTags({ productIds: ['barista-pro'], setup: { symptom: ['fast-sour'] } }, finder), { symptom: ['fast-sour'], model: ['barista-pro'], brew: ['espresso'], goal: ['problem'] }, 'a symptom implies the goal it is asked under');
   assert.deepEqual(guideTags({ productIds: ['barista-pro'], setup: { brew: ['b2c'] } }, finder).brew, ['b2c'], 'a guide that says otherwise wins');
   assert.deepEqual(guideTags({ productIds: [] }, finder), {}, 'an untagged guide fits every setup');
+});
+
+test('options can name the products and guides that mean them', () => {
+  assert.deepEqual(guideTags({ slug: 'x', productIds: ['bambino-plus'] }, finder).model, ['bambino'], 'Bambino Plus means the Bambino option');
+  assert.deepEqual(guideTags({ slug: 'x', productIds: ['breville-oracle-jet', 'lelit-bianca'] }, finder).model, ['oracle', 'lelit']);
+  const tags = guideTags({ slug: 'gaggia-classic-no-pressure-pump-solenoid-or-blockage', productIds: ['gaggia-classic-e24'] }, finder);
+  assert.deepEqual(tags.symptom, ['no-water'], 'a guide named by an option gets that tag');
+  assert.deepEqual(tags.goal, ['problem'], 'and the answers it is asked under');
+  assert.deepEqual(guideTags({ slug: 'gaggia-classic-no-pressure-pump-solenoid-or-blockage', productIds: [], setup: { symptom: ['other'] } }, finder).symptom, ['other'], 'the guide\'s own setup still wins');
+  const broken = { questions: [
+    { key: 'brew', text: 'What?', use: 'filter', options: [['espresso', 'E', { products: ['a'] }], ['capsule', 'C', { guides: [] }], ['b2c', 'B', { colour: 'red' }]] },
+  ] };
+  const problems = finderProblems(broken).join('\n');
+  assert.match(problems, /"products" needs tagFrom "productIds"/);
+  assert.match(problems, /"guides" must be a non-empty list of ids/);
+  assert.match(problems, /may only hold "products" and "guides"/);
+});
+
+// Coverage is reported (npm run finder), never a failing test: a new guide must not turn its own
+// publishing PR red because the finder hasn't been updated for it yet.
+test('coverage lists guides no filter question places, and named guides that are not published', () => {
+  const posts = [
+    { slug: 'gaggia-classic-no-pressure-pump-solenoid-or-blockage', productIds: ['gaggia-classic-e24'] },
+    { slug: 'new-guide', productIds: ['some-grinder'] },
+  ];
+  const cover = finderCoverage(finder, posts);
+  assert.deepEqual(cover.untagged, ['new-guide']);
+  assert.ok(cover.unknown.includes('barista-express-pro-clean-descale-routine'));
+  assert.ok(!cover.unknown.includes('gaggia-classic-no-pressure-pump-solenoid-or-blockage'));
 });
 
 test('the browser filters and asks exactly as the build expects, for every answer combination', () => {

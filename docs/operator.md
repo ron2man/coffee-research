@@ -7,7 +7,7 @@ The pipeline itself already heals the common cases without the operator: assist 
 ## Each run
 
 1. `git pull`, `npm install`. Read `CLAUDE.md`, this file, and the last three operator logs in `data/reports/operator/`.
-2. Data, all from committed files: `npm run report -- day` and `--json`, `npm run item -- list`, `npm run prompt -- list`, `npm run focus -- show`, `git log --since="26 hours ago" --format="%ci %s" origin/main`, open PRs (`gh api repos/<owner>/<repo>/pulls?state=open`). The latest daily digest in `data/reports/daily/` and traffic snapshot in `data/reports/traffic/`.
+2. Data, all from committed files: `npm run report -- day` and `--json`, `npm run item -- list`, `npm run prompt -- list`, `npm run focus -- show`, `npm run finder`, `git log --since="26 hours ago" --format="%ci %s" origin/main`, open PRs (`gh api repos/<owner>/<repo>/pulls?state=open`). The latest daily digest in `data/reports/daily/` and traffic snapshot in `data/reports/traffic/`.
 3. Is the scheduler alive? Ticks come every hour (a `tick(...)` commit or a daily digest). No commit from the scheduler for more than 3 hours is an outage: say so first, with the last tick's time. The operator can't reach the scheduler's machine; that one is for the project lead (`npm run schedule -- doctor` there).
 4. Find what is stuck and why. Look for a cause, not a symptom: the same rejection reason three times, an agent failing the same check, an item waiting more than a day in one status, the judge approving nothing for two days, the runner hitting the usage limit.
 5. Act within the limits below. Prefer the smallest change that removes the cause. One cause, one change.
@@ -30,6 +30,7 @@ Directly on main, through the CLIs (they validate and log every change) with `--
 Through a pull request with the `operator` label (it merges itself after 24 hours with green checks unless it gets the `hold` label; engine/publish/operator-prs.mjs):
 
 - Engine code, agent prompts, niche guidance, knowledge cards, docs. Each PR fixes one cause, has tests for engine changes, passes `npm test` and `npm run validate` before it is opened, and its description says the cause, the evidence (item ids, run errors) and the expected effect.
+- The home page's setup finder (`content/finder.json`), when `npm run finder` lists 3 or more published guides it can't place, or a guide it names that isn't published (project lead, 2026-12-24). Only its options and their `products`/`guides` lists; a new question or a change to how the finder works is site design, for the project lead.
 
 ## What the operator must not do
 
