@@ -7,7 +7,7 @@
   "attempts": 0,
   "revisions": 0,
   "createdAt": "2026-12-24T11:07:02.557Z",
-  "updatedAt": "2026-12-24T11:35:21.575Z",
+  "updatedAt": "2026-12-24T11:36:17.471Z",
   "artifacts": {
     "idea": "data/ideas/barista-express-impress-new-owner-shots-thin-fast-grind-dose-or-volume.json",
     "idea-judge": "data/idea-scores/barista-express-impress-new-owner-shots-thin-fast-grind-dose-or-volume.json",
@@ -16,7 +16,8 @@
     "toolsmith": "data/tools/barista-express-impress-new-owner-shots-thin-fast-grind-dose-or-volume.json",
     "diagrammer": "data/figures/barista-express-impress-new-owner-shots-thin-fast-grind-dose-or-volume.json",
     "writer": "content/drafts/barista-express-impress-new-owner-shots-thin-fast-grind-dose-or-volume.json",
-    "post-judge": "data/reviews/barista-express-impress-new-owner-shots-thin-fast-grind-dose-or-volume.json"
+    "post-judge": "data/reviews/barista-express-impress-new-owner-shots-thin-fast-grind-dose-or-volume.json",
+    "illustrator": "data/illustrations/barista-express-impress-new-owner-shots-thin-fast-grind-dose-or-volume.json"
   },
   "history": [
     {
