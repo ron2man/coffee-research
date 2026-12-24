@@ -1,0 +1,28 @@
+{
+  "scores": {
+    "demandEvidence": {
+      "score": 4,
+      "reason": "Counted 3 on 2 sites, all recent: mumsnet.com/talk/_chat/5487226 opened, 2026-02-17 poster bought the Impress and says the shot seemed really thin, replies say grind finer and about 25 s (UK site, Sage name; matches new owner, thin shot, which control); youtube.com/watch?v=LZJN3SvjOW0 collected 2026-12-10, just installed a Sage Impress, 18 g, starts at 8-9 s and very watery (UK/EU Sage name; matches fast watery shot near factory settings); youtube.com/watch?v=P50NiA3-9U8 collected 2026-12-06, 42-51 g from 17-18 g on default 2 CUP, asks grind or reprogram volume (market unknown; matches oversized yield, which control); related, not counted: g7ETTFX8m1M 2026-12-06 108 g water-only question, aAIZAHGEuXs 2026-12-01 dose-line and 2026-07-31 overfill comments, LZJN3SvjOW0 2026-12-17 and 2026-07-16 comments; the card omits a Mumsnet reply suggesting shot length can be changed."
+    },
+    "competitorGap": {
+      "score": 4,
+      "reason": "The opened Sage UK tutorial (sageappliances.com en-gb how-to-adjust-the-shot-volume-and-temperature) has one line on automatic dosing and no volumes, steps or grind-vs-volume rule, and the opened Breville support article ka0QU000002koLdYAI on watery fast espresso is generic (grind, dose, tamp, one change at a time) with no Impress, dose bars or volume reprogramming."
+    },
+    "valueAddWithoutExperience": {
+      "score": 4,
+      "reason": "A decision rule (fast at middle dose bar means grind finer, normal speed with big yield means reprogram or reset the volume, plus an empty-run water check against 60-70 ml) beats current answers without hands-on testing."
+    },
+    "evidenceFeasibility": {
+      "score": 4,
+      "reason": "The main decision rests on the Impress being volumetric with known 2-cup defaults, which I confirmed on the opened Breville support article ka0QU000002kjqcYAA (BES876 listed as volumetric, 2 Cup about 60-70 ml water-only, reset or reprogram per user guide), and the grind side is in ka0QU000002koLdYAI; the exact Impress button steps are not yet read (manualshive.com BES876 blocked, notice-facile.com 403, assets.breville.com PDF unreadable), so research should open the breville.com producthub bes876 pages next."
+    },
+    "commercialFit": {
+      "score": 2,
+      "reason": "This is a setup fix with nothing to buy, so there is an honest keep-yours answer but little real buying decision."
+    },
+    "overlap": {
+      "score": 3,
+      "reason": "Partial overlap with published barista-express-pro-sour-bitter-what-to-change-first (Express/Pro fast sour shots), but the Impress dose bars and volumetric 2-cup volume set it apart; bambino-buttons-wrong-volume-reset-reprogram and breville-builtin-grinder-wont-grind-fine-enough are status not in input."
+    }
+  }
+}
