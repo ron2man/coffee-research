@@ -96,10 +96,13 @@ const siteLd = !market || isHome ? t.siteStructuredData({ site: siteInfo, siteUr
     <nav class="nav" aria-label="Main">
       {siteInfo.categories.map((c) => <a href={`/${market.locale}/${c.id}/`}>{navLabel(c)}</a>)}
       {hasGuides && <a href={`/${market.locale}/guides/`}>All guides</a>}
-      <span class="market" role="group" aria-label="Market">
-        {switcher.map(({ m, href }) => <a href={href} hreflang={`${m.language}-${m.id}`} data-market={m.locale} aria-current={m.id === market.id ? 'true' : undefined}>{shortLabel(m)}</a>)}
-      </span>
     </nav>
+    <details class="region">
+      <summary aria-label={`Country: ${t.marketLabel(market)}. Change country`}><svg class="region-globe" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.7 3.8 5.7 3.8 9s-1.3 6.3-3.8 9c-2.5-2.7-3.8-5.7-3.8-9S9.5 5.7 12 3z"/></svg><span>{shortLabel(market)}</span></summary>
+      <ul class="region-menu" aria-label="Country">
+        {switcher.map(({ m, href }) => <li><a href={href} hreflang={`${m.language}-${m.id}`} data-market={m.locale} aria-current={m.id === market.id ? 'true' : undefined}>{t.marketLabel(m)}</a></li>)}
+      </ul>
+    </details>
   </div>
 </header>
 )}

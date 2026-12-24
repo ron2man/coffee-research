@@ -365,9 +365,14 @@ export function postPage({ site, market, post: source, offers, now, preview, pos
   const keep = headings.find((h) => /already (own|have)|keep (yours|what you have)|try this first/i.test(h.text));
   const pick = pickCard({ site, market, productId: pickId, offers, now, keep });
   // Notes go right after the opening answer.
+  // On narrow screens the drawing and the contents follow the opening answer instead of preceding
+  // it (site.css hides the header drawing and the rail there). Same image URL: loaded once.
+  const art0 = post.illustration;
+  const inlineFigure = art0 ? `<figure class="post-art"><div class="post-art-tile"><img src="${drawingUrl(art0.id)}" alt="${escape(art0.alt)}" width="${ILLUSTRATION_SIZE.width}" height="${ILLUSTRATION_SIZE.height}" loading="lazy"></div><figcaption>Illustration. ${escape(art0.caption)}</figcaption></figure>` : '';
+  const inlineBlock = inlineFigure || toc ? `<div class="post-inline">${inlineFigure}${toc}</div>` : '';
   let placed = false;
-  const withNotes = html.replace(/<p class="lead">[\s\S]*?<\/p>/, (lead) => { placed = true; return lead + topNotes; });
-  const notesFirst = placed ? '' : topNotes;
+  const withNotes = html.replace(/<p class="lead">[\s\S]*?<\/p>/, (lead) => { placed = true; return lead + topNotes + inlineBlock; });
+  const notesFirst = placed ? '' : topNotes + inlineBlock;
   const crumbs = breadcrumbItems({ site, market, post });
   const breadcrumbNav = `<nav class="breadcrumbs" aria-label="Breadcrumb"><ol>${crumbs.map((c, i) => (i === crumbs.length - 1 ? `<li aria-current="page">${escape(c.name)}</li>` : `<li><a href="${c.path}">${escape(c.name)}</a></li>`)).join('')}</ol></nav>`;
   const summary = `<p class="post-summary">${escape(post.description)}</p>

@@ -31,9 +31,18 @@ a:focus-visible, button:focus-visible, summary:focus-visible { outline: 3px soli
 .nav { display: flex; align-items: center; gap: 1.75rem; font: 500 16px/1 var(--sans); flex-wrap: wrap; }
 .nav > a { padding: .7rem 0; }
 .nav > a { text-decoration: none; } .nav > a:hover { text-decoration: underline; }
-.market { display: inline-flex; border: 1px solid var(--fg); }
-.market a { display: inline-flex; align-items: center; min-height: 2.5rem; padding: 0 .8rem; font-weight: 600; font-size: 14px; text-decoration: none; color: var(--fg); }
-.market a[aria-current="true"] { background: var(--fg); color: var(--bg); }
+/* Country picker: the current country behind a globe; the list grows with niche.json markets. */
+.region { position: relative; }
+.region summary { list-style: none; display: inline-flex; align-items: center; gap: .4rem; min-height: 2.5rem; padding: 0 .75rem; border: 1px solid var(--line); font: 600 14px/1 var(--sans); cursor: pointer; }
+.region summary::-webkit-details-marker { display: none; }
+.region summary::after { content: "\25BE"; font-size: 11px; color: var(--mute); }
+.region summary:hover, .region[open] summary { border-color: var(--fg); }
+.region-menu { position: absolute; right: 0; top: calc(100% + 6px); z-index: 20; min-width: 14rem; margin: 0; padding: .35rem 0; list-style: none; background: var(--bg); border: 1px solid var(--fg); box-shadow: 0 6px 18px rgba(0, 0, 0, .08); }
+.region-menu a { display: flex; justify-content: space-between; gap: 1rem; padding: .65rem 1rem; color: var(--fg); text-decoration: none; font-size: 15px; }
+.region-menu a:hover { background: var(--surface); }
+.region-menu a[aria-current="true"] { font-weight: 700; }
+.region-menu a[aria-current="true"]::after { content: "\2713"; color: var(--acc-text); }
+.top-inner .nav { margin-left: auto; }
 
 /* Home */
 .kicker { margin: 0; font: 700 14px/1.4 var(--sans); color: var(--acc-text); }
@@ -204,9 +213,23 @@ figcaption, .photo-credit { margin-top: .5rem; font-size: 13px; color: var(--mut
 .post-rail .toc li { margin: 0; }
 .post-rail .toc a { display: block; padding: .35rem 0 .35rem .75rem; border-left: 2px solid var(--line); color: var(--ink-2); }
 .post-rail .toc a[aria-current="true"] { border-left-color: var(--acc); color: var(--fg); font-weight: 700; }
+/* Masthead on narrow screens: two short rows, logo and country, then the sections in one line. */
 @media (max-width: 56rem) {
+  .top-inner { gap: .25rem .75rem; min-height: 0; padding-top: .6rem; padding-bottom: .35rem; }
+  .top-inner .region { order: 2; margin-left: auto; }
+  .top-inner .nav { order: 3; flex-basis: 100%; margin-left: 0; flex-wrap: nowrap; overflow-x: auto; }
+  .nav > a { padding: .45rem 0; white-space: nowrap; }
+}
+/* Drawing and contents repeated after the opening paragraph, shown only on narrow screens. */
+.post-inline { display: none; }
+.post-inline .post-art { margin: 1.25rem 0; max-width: none; }
+.post-inline .toc { margin: 1.25rem 0; }
+@media (max-width: 56rem) {
+  .post-inline { display: block; }
+  .post-rail .toc { display: none; }
   .post-layout { grid-template-columns: minmax(0, 1fr); }
-  .post-rail { order: -1; margin-bottom: 1.5rem; }
+  .post-rail { display: none; }
+  .post-head > .post-art { display: none; }
   .rail-sticky { position: static; max-height: none; overflow: visible; }
   .post-rail .pick { display: none; }
   .post-rail .toc { background: var(--surface); padding: 1rem 1.2rem; border-top: 0; }
@@ -313,7 +336,16 @@ th { font-weight: 700; }
 @media (max-width: 40rem) {
   body { font-size: 17px; }
   .wrap, .wrap-narrow { padding-left: 1.25rem; padding-right: 1.25rem; }
-  .nav { gap: 1rem; }
+  .brand { font-size: 1.2rem; }
+  .region summary { min-height: 2.1rem; padding: 0 .55rem; font-size: 13px; }
+  .top-inner .nav { gap: 1.1rem; font-size: 14px; }
+  /* A guide's answer on the first screen: no breadcrumb row (it stays in the structured data), the
+     drawing and the contents are below the opening paragraph (.post-inline, from 56rem down). */
+  .post-head .breadcrumbs { display: none; }
+  .post-head h1 { font-size: 1.95rem; line-height: 1.05; margin-bottom: .6rem; }
+  .post-summary { font-size: 1.05rem; }
+  .post-head .meta { margin-top: .5rem; }
+  .prose { margin-top: 1.25rem; }
   .band-inner { padding: 2rem 1.5rem; }
   .prose .lead { font-size: 1.35rem; }
   .feature-photo img { height: auto; aspect-ratio: 4 / 3; }
