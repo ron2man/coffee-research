@@ -86,16 +86,51 @@
     var rule = tool.rules.filter(function (r) { return matches(r.when, answers); })[0];
     return rule ? rule.result : tool['default'];
   }
-  window.YCSPicker = { optionVisible: optionVisible, resultFor: resultFor };
+  // The result once the answers given settle it: every way of answering the remaining questions
+  // (with the options each would show) leads to the same result. null while it is still open.
+  // Tools are small (a few thousand answer sets at most), so this checks them all.
+  function decidedResult(tool, answers) {
+    var found = null;
+    var open = false;
+    (function walk(i, a) {
+      if (open) return;
+      if (i === tool.questions.length) {
+        // A completion that would hide an answer already given isn't one the reader can reach.
+        var valid = tool.questions.every(function (q) {
+          if (answers[q.key] === undefined) return true;
+          var opt = q.options.filter(function (o) { return o[0] === a[q.key]; })[0];
+          return !opt || optionVisible(opt, a);
+        });
+        if (!valid) return;
+        var r = resultFor(tool, a);
+        if (found === null) found = r; else if (r !== found) open = true;
+        return;
+      }
+      var q = tool.questions[i];
+      if (a[q.key] !== undefined) { walk(i + 1, a); return; }
+      q.options.forEach(function (o) {
+        if (open || !optionVisible(o, a)) return;
+        var next = {};
+        Object.keys(a).forEach(function (k) { next[k] = a[k]; });
+        next[q.key] = o[0];
+        walk(i + 1, next);
+      });
+    })(0, answers);
+    return open ? null : found;
+  }
+  window.YCSPicker = { optionVisible: optionVisible, resultFor: resultFor, decidedResult: decidedResult };
 
   var pickerCount = 0;
   // One fieldset of radio buttons per question, built once. Changing an answer hides the options it
-  // rules out (and clears them if chosen); the result appears once every question is answered.
+  // rules out (and clears them if chosen). The result appears as soon as the answers settle it; the
+  // questions that could no longer change it are folded away until an answer reopens them.
   function mountPicker(root) {
     var tool = JSON.parse(root.querySelector('.picker-data').textContent);
     var prefix = 'pk' + (++pickerCount) + '-';
     var answers = {};
     var lastResult = null;
+    var started = false;
+    var groups = {};
     var form = document.createElement('div');
     form.className = 'picker-questions';
     var result = document.createElement('div');
@@ -120,7 +155,12 @@
         input.type = 'radio';
         input.name = prefix + q.key;
         input.value = o[0];
-        input.addEventListener('change', function () { if (input.checked) { answers[q.key] = o[0]; update(); } });
+        input.addEventListener('change', function () {
+          if (!input.checked) return;
+          if (!started) { started = true; track('tool_start', { tool_id: tool.id }); }
+          answers[q.key] = o[0];
+          update();
+        });
         var text = document.createElement('span');
         text.textContent = o[1];
         label.appendChild(input);
@@ -129,6 +169,7 @@
         inputs.push({ q: q, o: o, input: input, label: label });
       });
       group.appendChild(opts);
+      groups[q.key] = group;
       form.appendChild(group);
     });
     root.appendChild(form);
@@ -141,9 +182,10 @@
         it.input.disabled = !visible;
         if (!visible && it.input.checked) { it.input.checked = false; delete answers[it.q.key]; }
       });
-      var done = tool.questions.every(function (q) { return answers[q.key]; });
-      if (!done) { result.hidden = true; result.innerHTML = ''; lastResult = null; return; }
-      var resultKey = resultFor(tool, answers);
+      var resultKey = decidedResult(tool, answers);
+      // Questions still unanswered once the result is settled can't change it: fold them away.
+      tool.questions.forEach(function (q) { groups[q.key].hidden = resultKey !== null && answers[q.key] === undefined; });
+      if (resultKey === null) { result.hidden = true; result.innerHTML = ''; lastResult = null; return; }
       result.hidden = false;
       if (resultKey === lastResult) return;
       lastResult = resultKey;
@@ -169,6 +211,7 @@
       reset.textContent = 'Start over';
       reset.addEventListener('click', function () {
         answers = {};
+        lastResult = null;
         inputs.forEach(function (it) { it.input.checked = false; });
         update();
         inputs[0].input.focus();
@@ -194,6 +237,21 @@
     }, { rootMargin: '0px 0px -70% 0px' });
     heads.forEach(function (h) { observer.observe(h); });
   }
+
+  // Country picker (<details class="region">): close it on a click outside or Escape.
+  document.addEventListener('click', function (event) {
+    Array.prototype.forEach.call(document.querySelectorAll('details.region[open]'), function (d) {
+      if (!d.contains(event.target)) d.removeAttribute('open');
+    });
+  });
+  document.addEventListener('keydown', function (event) {
+    if (event.key !== 'Escape') return;
+    Array.prototype.forEach.call(document.querySelectorAll('details.region[open]'), function (d) {
+      d.removeAttribute('open');
+      var s = d.querySelector('summary');
+      if (s) s.focus();
+    });
+  });
 
   document.addEventListener('DOMContentLoaded', function () {
     Array.prototype.forEach.call(document.querySelectorAll('.picker[data-tool]'), mountPicker);
