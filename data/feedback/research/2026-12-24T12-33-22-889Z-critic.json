@@ -1,0 +1,106 @@
+{
+  "id": "2026-12-24T12-33-22-889Z-critic",
+  "agent": "research",
+  "source": "critic",
+  "at": "2026-12-24T12:33:22.889Z",
+  "itemIds": [
+    "ninja-luxe-cafe-grinder-not-grinding-right-fix-or-return",
+    "lelit-dual-boiler-out-of-warranty-fault-diagnose-repair-or-replace",
+    "bean-to-cup-coffee-not-hot-enough-setting-habit-or-switch",
+    "barista-express-impress-new-owner-shots-thin-fast-grind-dose-or-volume"
+  ],
+  "findings": [
+    {
+      "severity": "major",
+      "itemIds": [
+        "barista-express-impress-new-owner-shots-thin-fast-grind-dose-or-volume"
+      ],
+      "problem": "The reason tells the writer to use a figure it can't cite. The note says 'Have the writer give 60-70 ml as the manufacturer's stated figure', but that figure exists only in a disputed claim, and claimIds can only hold supported claims. So the default-volume branch, which is the 'volume' part of this decision, has nothing behind it. An earlier critic finding (2026-12-22) asked for one supported claim per side of a dispute. That hasn't been done.",
+      "evidence": "claimIds leave out 'default-2cup-water-volume-disputed'. Its note: 'Have the writer give 60-70 ml as the manufacturer's stated figure for an empty run and mention the conflict.' I checked breville.com/en-us/support/article/ka0QU000002kjqcYAA: it lists the BES876 as volumetric, 2 Cup ≈60-70 mL, as the agent says.",
+      "suggestion": "When a disputed figure bears on the decision, keep the disputed claim and also add one supported claim per source (e.g. 'Breville US and Sage UK support give 60-70 ml'; 'Breville AU calls it time-based, 6-8 oz'). Put both in claimIds."
+    },
+    {
+      "severity": "major",
+      "itemIds": [
+        "bean-to-cup-coffee-not-hot-enough-setting-habit-or-switch",
+        "barista-express-impress-new-owner-shots-thin-fast-grind-dose-or-volume"
+      ],
+      "problem": "Claims are still parked on the wrong card instead of returning needs_human. Four range-wide De'Longhi bean-to-cup FAQs went on the Magnifica Evo card. The agent's own note says they belong on a shared card, and one of them (the 70-80 degree FAQ) reads as written for pump machines. The Impress card still holds Bambino Plus comparator claims 'because the Bambino Plus card is too large to rewrite'.",
+      "evidence": "Magnifica Evo card intro: 'range-wide bean-to-cup answers, recorded here because this is the only De'Longhi bean-to-cup card; move them to a shared card if more are added.' Impress card intro: 'Comparator claims about the Bambino Plus are kept here because the Bambino Plus card is too large to rewrite.'",
+      "suggestion": "Brand-wide guidance that doesn't name the model (FAQs, care advice, warranty) needs a shared brand card. If none exists, return needs_human and list the waiting claims. Do the same when the right card is too large: don't 'flag and park'."
+    },
+    {
+      "severity": "major",
+      "itemIds": [
+        "lelit-dual-boiler-out-of-warranty-fault-diagnose-repair-or-replace",
+        "ninja-luxe-cafe-grinder-not-grinding-right-fix-or-return"
+      ],
+      "problem": "The budget and output-size rules are still broken. The Lelit run made 18 fetches. An earlier run on the same day made 16 and hit Coffee Time API 503s and the same lelit.com/en-gb/support 404, so roughly 34 fetches went into one item. The Ninja run's first StructuredOutput call failed to parse at 26 KB because it re-emitted the whole Ninja card, about 20 claims. The bean-to-cup run then re-emitted the whole Ninja card again the next day to add four claims.",
+      "evidence": "recentRuns 2026-12-23T11:25: 'fetches: 18'; 11:17: 'fetches: 16', with the same lelit.com/en-gb/support 404 in both. 2026-12-22: StructuredOutput 'could not be parsed as JSON… 26040 bytes'.",
+      "suggestion": "Count fetches and stop at 15. Never re-fetch a URL that returned 404 or 403 in an earlier run on the same item (it is in the card's unknowns). Write card JSON compactly, and check the escaping before the first StructuredOutput call."
+    },
+    {
+      "severity": "major",
+      "itemIds": [
+        "lelit-dual-boiler-out-of-warranty-fault-diagnose-repair-or-replace"
+      ],
+      "problem": "The run returned done on a repair-or-replace decision without any evidence on the money side. It has no repair route, no part prices beyond one owner's £10 valve, and no resale values. Meanwhile, fetches went on five owner threads and a re-check of the product pages. The reason itself says the writer can only say 'get a quote, then compare'. That leaves the 'replace' branch with nothing behind it and the 'keep yours' branch half-built.",
+      "evidence": "unknowns: 'GB out-of-warranty repair route: no Lelit page…', 'Resale value… not researched', 'Part prices: only one owner figure'. There was one search on repair routes ('Lelit Elizabeth repair service UK out of warranty') and none on parts sellers' prices.",
+      "suggestion": "For a repair-or-replace decision, set aside fetches for at least one parts price (from a parts seller) and one repair route or price before collecting more owner threads. If neither can be found, return needs_human and say a human quote or price is needed."
+    },
+    {
+      "severity": "minor",
+      "itemIds": [
+        "ninja-luxe-cafe-grinder-not-grinding-right-fix-or-return",
+        "lelit-dual-boiler-out-of-warranty-fault-diagnose-repair-or-replace",
+        "bean-to-cup-coffee-not-hot-enough-setting-habit-or-switch",
+        "barista-express-impress-new-owner-shots-thin-fast-grind-dose-or-volume"
+      ],
+      "problem": "Competitor coverage is still thin in every run: 2, 1, 2 and 2 competitors. The Lelit run did only 3 searches, and none was phrased as the reader's question ('is it worth repairing my Lelit'). The Impress run also did 3. The earlier finding asking for two more reader-phrased searches before settling for fewer than three hasn't been acted on.",
+      "evidence": "recentRuns searches: Lelit 11:25 (3 searches, all about parts or the manual); Impress (3). The Lelit competitor list is only Clive Coffee, which is also cited as evidence.",
+      "suggestion": "Before listing fewer than three competitors, run two more searches phrased the way a reader asks, e.g. 'is it worth repairing an out of warranty dual boiler espresso machine'. Spend them instead of re-checking product pages."
+    },
+    {
+      "severity": "minor",
+      "itemIds": [
+        "bean-to-cup-coffee-not-hot-enough-setting-habit-or-switch"
+      ],
+      "problem": "The Ninja Luxe Café is a portafilter machine with a built-in grinder, not a push-button bean-to-cup. Its fixes (preheat the portafilter, water-only shot) don't apply to bean-to-cup readers, but the learned entries put it next to De'Longhi as one class. The writer may give bean-to-cup owners portafilter steps.",
+      "evidence": "learned[0]: 'rinse the portafilter under hot water' given as the Ninja answer for a 'bean-to-cup coffee not hot enough' idea. Nothing in the note scopes it as a different machine type.",
+      "suggestion": "When a product's machine type differs from the idea's (bean-to-cup vs portafilter), say so in learned and in reason, and say which steps apply only to that type."
+    },
+    {
+      "severity": "minor",
+      "itemIds": [
+        "ninja-luxe-cafe-grinder-not-grinding-right-fix-or-return",
+        "bean-to-cup-coffee-not-hot-enough-setting-habit-or-switch",
+        "lelit-dual-boiler-out-of-warranty-fault-diagnose-repair-or-replace"
+      ],
+      "problem": "Several open feedback items are now fixed and can be closed. Coffee Time and Woot sources use public URLs with the endpoint in the locator. Catalog claims carry the catalog retrieval date (Ninja 2026-12-18, Impress 2026-11-25). New Kev claims record the Cworks tie. Not fixed: budget overruns, oversized output, thin competitor lists, disputed figures with no supported per-source claims, and the 'flag and park' workaround.",
+      "evidence": "Lelit: 'coffeetime-3470' at /d/3470-…, with the API in the locator. Woot: the public thread URL, with the '.md endpoint' in the locator. Ninja gb-not-hot-enough verifiedAt '2026-12-18' with 'Catalog copy… retrieved 2026-12-18'. reviewer-add-beans-clogged-burrs note names The Coffeeworks.",
+      "suggestion": "Close the API-URL, catalog-date and Cworks findings. Keep the budget, size, competitor, disputed-claim and parked-claim findings open."
+    }
+  ],
+  "addressedBy": null,
+  "summary": "A careful, honest batch. All three spot-checks matched what the agent wrote: Clive Coffee's Elizabeth safety-switch article, Breville US listing the BES876 as volumetric at about 60-70 ml, and De'Longhi UK's five steps for hotter coffee. Several earlier findings are now fixed: /api/ URLs, catalog dates and the Cworks tie. Three problems keep coming back. A figure the writer is told to use sits in a disputed claim that claimIds can't carry. Brand-wide guidance is still parked on a product card instead of returning needs_human. Runs still go over the fetch budget or fail on oversized JSON. The most important fix is to give the writer a citable claim for every figure the reason tells it to use.",
+  "keep": [
+    "Unknown claims that say exactly what was checked (service-threshold, gb-out-of-warranty-repair-route, us-guide-grinder-sections), so the writer is told not to invent a cut-off.",
+    "Correcting the idea card from manufacturer pages: the De'Longhi b219/d048 page mix-up, with model ranges named.",
+    "Reading the same section in the booklets for both markets and citing both in one claim (Impress flow-start, troubleshooting, reset).",
+    "Owner claims that keep each owner's words, dates and replies, and say whether the thread was resolved (Lelit threads, Woot, Mumsnet).",
+    "Flagging the manufacturer's 'don't repair it yourself' warning, so DIY checks aren't presented in Lelit's voice.",
+    "Keeping brand-wide return terms off the product card and asking for a shared Ninja card (grinder run).",
+    "Dropping SKUs that appear only in URLs or image paths, and saying so in reason.",
+    "Competitor notes that name the gap for this reader. The Clive article checked out as covering only the steam-boiler-not-heating symptom, exactly as described."
+  ],
+  "promptChanges": [
+    "When a disputed figure bears on the decision, also add one supported claim per source stating what that source says, and put those in claimIds. Never tell the writer to use a figure that only a disputed claim holds.",
+    "Guidance from a brand that doesn't name the model (FAQs, care advice, warranty, returns) needs a shared brand card. If none exists, return needs_human and list the waiting claims. Don't place it on a product card with a note to move it later.",
+    "Count your fetches and stop at 15. Don't re-fetch a URL that an earlier run on this item recorded as 404 or 403 in unknowns.",
+    "For a repair-or-replace or fix-or-return decision, spend fetches on the cost side (a parts price, a repair route or quote, a resale or replacement price) before collecting more owner reports. If none can be found, return needs_human.",
+    "When a product's machine type differs from the idea's (e.g. portafilter vs push-button bean-to-cup), say so in learned and reason, and mark which steps apply only to that type.",
+    "[niche] support.clivecoffee.com (help articles) loads, even though clivecoffee.com returns 403. The clive-coffee.gorgias.help URLs return 404.",
+    "[niche] lelit.com/en-gb/support returns 404. For Lelit GB service, try the Lelit GB contact page or UK dealers (Bella Barista) instead.",
+    "[niche] old-support.ninjakitchen.com, sharkninja.com and sharkninja.co.uk return 403, and manuals.plus returns 403. Use the catalog's UK guide and Best Buy Q&A for Ninja, and list the US guide as a catalog gap."
+  ]
+}
