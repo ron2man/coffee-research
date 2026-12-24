@@ -3,18 +3,19 @@
   "id": "barista-express-impress-new-owner-shots-thin-fast-grind-dose-or-volume",
   "type": "new-post",
   "niche": "coffee",
-  "status": "briefed",
+  "status": "drafted",
   "attempts": 0,
   "revisions": 0,
   "createdAt": "2026-12-24T11:07:02.557Z",
-  "updatedAt": "2026-12-24T11:30:42.118Z",
+  "updatedAt": "2026-12-24T11:33:15.219Z",
   "artifacts": {
     "idea": "data/ideas/barista-express-impress-new-owner-shots-thin-fast-grind-dose-or-volume.json",
     "idea-judge": "data/idea-scores/barista-express-impress-new-owner-shots-thin-fast-grind-dose-or-volume.json",
     "research": "data/research/barista-express-impress-new-owner-shots-thin-fast-grind-dose-or-volume.json",
     "angle": "data/briefs/barista-express-impress-new-owner-shots-thin-fast-grind-dose-or-volume.json",
     "toolsmith": "data/tools/barista-express-impress-new-owner-shots-thin-fast-grind-dose-or-volume.json",
-    "diagrammer": "data/figures/barista-express-impress-new-owner-shots-thin-fast-grind-dose-or-volume.json"
+    "diagrammer": "data/figures/barista-express-impress-new-owner-shots-thin-fast-grind-dose-or-volume.json",
+    "writer": "content/drafts/barista-express-impress-new-owner-shots-thin-fast-grind-dose-or-volume.json"
   },
   "history": [
     {
@@ -44,6 +45,13 @@
       "to": "briefed",
       "by": "angle",
       "reason": "There is a distinct contribution: a decision rule for new Impress owners on which control to change first. Speed goes to the grind (with the Impress's dose follow-up and upper burr). Only a shot that runs at the right speed but comes out too big goes to the 2 CUP volume. Every branch rests on supported manufacturer claims from both markets' booklets. Searches run: the reader's question as written; site:reddit.com/r/espresso (returned no Reddit pages); site:coffeeforums.co.uk. The coffeeforums.co.uk Impress thread redirected to a host that didn't resolve, so I didn't review it. I skipped Home-Barista per niche guidance. I opened three pages this run: Seattle Coffee Gear's Impress guide (no 429), Complete HomeBarista's grind guide, and a Singletrack forum thread from the forum-style results. That thread asks the exact grind-or-reprogram question for the standard Express and has all posts visible. The default 2 CUP water volume is disputed, and it's unknown whether 'Reset Extraction Time' restores the volume. So the brief bans both from the post, and the disputed claim is not in claimIds. Nothing needs to be bought: the reader's own machine is the dont-buy touchpoint, and the ending is Breville/Sage support."
+    },
+    {
+      "at": "2026-12-24T11:33:15.219Z",
+      "from": "briefed",
+      "to": "drafted",
+      "by": "writer",
+      "reason": "I opened one card in full with Read in this run: knowledge/machines/breville-barista-express-impress.md. Every claim ID cited comes from that card and has status supported. I read its unknown and disputed claims too and kept them out of the body: default-2cup-water-volume-disputed (left out, as the brief asks; the body says only that the manual gives no factory volume), dimensions-disputed, grind-settings-count-reviewer and us-warranty-length.\n\nChoices and gaps:\n(1) The brief's mustInclude asks me to say that stopping a shot by hand also works while dialing in. No claim on the card says that pressing 2 CUP during a normal shot stops it. Only the programming procedure, where the second press stops and saves, is supported. So I left the sentence out. Research: please add a claim from the manual's extraction section if it says this.\n(2) The brief asks for print-free 'Breville/Sage support'. I wrote {{brand:breville-barista-express-impress}} support or the shop it came from, with no contact details and no model token. The card records no SKU, so {{model:…}} would fill in empty.\n(3) offerIds is empty. The verdict is to buy nothing, and the brief's only touchpoint is the reader's own machine (dont-buy). The weighing step uses a kitchen scale, which the reader very likely owns. I chose not to offer wacaco-exagram because the brief says nothing should be bought before the last step. I also did not open that card in this run, so it is not named in the body.\n(4) The guide link to barista-express-pro-sour-bitter-what-to-change-first uses link text with no product nicknames ('models without the assisted-tamp lever'), so that no bare 'Express'/'Pro' appears.\n(5) The Mumsnet thread is described as 'a forum thread' in the body, so that no market-specific site or brand appears there. It is named, with its market, only in the sources section. Its claim statement is trimmed to the parts the body uses, with brand and market words replaced by 'the manufacturer's website'. The dial-in claim statement is likewise attributed to 'the manufacturer's two dial-in guides (one per brand)' and not to the regional brand names. Both guides say the same thing, so the unscoped body sentence is backed by both markets.\n(6) The troubleshooting claim is supported by the earlier C23 edition of the US manual (the current F26 edition points online for troubleshooting) and by the E22 edition; both are cited in the sources.\n\nChecks done: the title 'New Barista Express Impress shots fast and thin? Grind before volume' is 68 characters filled in (the short name is 23 characters in both markets). The seoTitle 'Barista Express Impress shots too fast? Grind first' is 51 characters. The raw description is 156 characters. There are no inline links before the sources section. I searched the body for 'Impress', 'Express', 'Pro', 'Sage', 'Breville', 'UK' and 'US' outside tokens and the sources section: none. The body has no °C, °F, ml, cm, kg, oz or lb units; grams appear only for coffee. 'hands-on review' appears nowhere. All source links are human-readable pages or PDFs."
     }
   ]
 }
