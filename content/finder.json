@@ -72,7 +72,9 @@
           "{{product:barista-pro}}",
           {
             "guides": [
-              "fast-heat-up-machine-unplanned-coffee-real-ready-time"
+              "barista-express-pro-sour-bitter-what-to-change-first",
+              "fast-heat-up-machine-unplanned-coffee-real-ready-time",
+              "upgrade-from-barista-express-worth-it"
             ]
           }
         ],
@@ -83,7 +85,8 @@
             "products": [
               "breville-barista-express-impress",
               "breville-barista-touch"
-            ]
+            ],
+            "hub": "Barista Express Impress and Barista Touch"
           }
         ],
         [
@@ -98,7 +101,8 @@
               "grinder-shot-times-swing-check-before-upgrading",
               "mid-range-grinder-pricier-upgrade-worth-it",
               "hopper-grinder-under-wall-cabinet-clearance"
-            ]
+            ],
+            "hub": "Bambino and Bambino Plus"
           }
         ],
         [
@@ -111,7 +115,8 @@
               "breville-oracle-jet",
               "breville-oracle-dual-boiler",
               "sage-dual-boiler"
-            ]
+            ],
+            "hub": "Oracle, Oracle Jet and Dual Boiler"
           }
         ],
         [
@@ -129,7 +134,8 @@
               "grinder-shot-times-swing-check-before-upgrading",
               "mid-range-grinder-pricier-upgrade-worth-it",
               "hopper-grinder-under-wall-cabinet-clearance"
-            ]
+            ],
+            "hub": "Lelit machines"
           }
         ],
         [
@@ -143,7 +149,8 @@
               "grinder-shot-times-swing-check-before-upgrading",
               "mid-range-grinder-pricier-upgrade-worth-it",
               "hopper-grinder-under-wall-cabinet-clearance"
-            ]
+            ],
+            "hub": "Gaggia Classic"
           }
         ],
         [
@@ -157,7 +164,8 @@
               "grinder-shot-times-swing-check-before-upgrading",
               "mid-range-grinder-pricier-upgrade-worth-it",
               "hopper-grinder-under-wall-cabinet-clearance"
-            ]
+            ],
+            "hub": "De’Longhi Dedica"
           }
         ],
         [
@@ -166,7 +174,8 @@
           {
             "products": [
               "ninja-luxe-cafe-premier"
-            ]
+            ],
+            "hub": "Ninja Luxe Café"
           }
         ],
         [

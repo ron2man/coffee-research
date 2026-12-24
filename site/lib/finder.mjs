@@ -48,7 +48,7 @@ export function guideTags(post, finder) {
   return tags;
 }
 
-/** An option is [value, label] or [value, label, { products, guides, all }]. */
+/** An option is [value, label] or [value, label, { products, guides, all, hub }] (hub: its machine page's name, site/lib/hubs.mjs). */
 const optionExtra = (o) => (o[2] && typeof o[2] === 'object' ? o[2] : {});
 export const optionProducts = (o) => optionExtra(o).products ?? [o[0]];
 export const optionGuides = (o) => optionExtra(o).guides ?? [];
@@ -97,7 +97,8 @@ export function finderProblems(finder, posts = []) {
       if (!KEY.test(o[0] ?? '') || !o[1]) problems.push(`${at}: option ${JSON.stringify(o)} needs a value and a label`);
       const extra = o[2];
       if (extra === undefined) continue;
-      if (!extra || typeof extra !== 'object' || Object.keys(extra).some((k) => !['products', 'guides', 'all'].includes(k))) problems.push(`${at}: option ${o[0]}: the third entry may only hold "products", "guides" and "all"`);
+      if (!extra || typeof extra !== 'object' || Object.keys(extra).some((k) => !['products', 'guides', 'all', 'hub'].includes(k))) problems.push(`${at}: option ${o[0]}: the third entry may only hold "products", "guides", "all" and "hub"`);
+      else if ('hub' in extra && (typeof extra.hub !== 'string' || !extra.hub.trim())) problems.push(`${at}: option ${o[0]}: "hub" must be the machine page's name`);
       else if ('all' in extra && (extra.all !== true || Object.keys(extra).length > 1)) problems.push(`${at}: option ${o[0]}: "all" must be true and alone`);
       else {
         for (const k of ['products', 'guides']) if (k in extra && (!Array.isArray(extra[k]) || !extra[k].length || extra[k].some((v) => !KEY.test(v)))) problems.push(`${at}: option ${o[0]}: "${k}" must be a non-empty list of ids`);

@@ -422,3 +422,15 @@ th { font-weight: 700; }
 .list-empty { margin: 1.1rem 0 0; font-size: 17px; line-height: 1.45; color: var(--ink-2); }
 .list-empty[hidden], .list-toggle[hidden] { display: none; }
 .list-more { margin: 1.25rem 0 0; font-weight: 700; }
+
+/* Machine pages (site/lib/hubs.mjs) and the links to them */
+.hub-links { display: flex; flex-wrap: wrap; align-items: center; gap: .5rem; margin: 1.25rem 0 .5rem; }
+.hub-links-label { font-size: 14px; color: var(--mute); margin-right: .25rem; }
+.hub-links a { display: inline-block; padding: .45rem .8rem; border: 1px solid var(--line); text-decoration: none; color: var(--fg); font-size: 15px; font-weight: 600; }
+.hub-links a:hover { border-color: var(--fg); }
+.hub-page .breadcrumbs { margin-bottom: .75rem; }
+.hub-intro { margin: 1rem 0 0; max-width: 44rem; font-size: 1.1rem; color: var(--ink-2); }
+.hub-jump { display: flex; flex-wrap: wrap; gap: .5rem 1.25rem; margin: 1.25rem 0 0; font-size: 15px; }
+.hub-section { margin-top: 2.5rem; }
+.hub-section h2 { margin: 0 0 .25rem; font-size: 1.35rem; padding-bottom: .5rem; border-bottom: 2px solid var(--fg); }
+.hub-more { margin: .25rem 0 1rem; font-size: 16px; }
