@@ -19,6 +19,7 @@ import { FIGURES_DIR } from '../state/figures.mjs';
 import { insertFigure, PUBLISHED_DIR, readPublished, retrofitRequests } from '../state/figure-retrofit.mjs';
 import { ILLUSTRATIONS_DIR } from '../state/illustrations.mjs';
 import { illustrationRetrofitRequests, setIllustration } from '../state/illustration-retrofit.mjs';
+import { searchRefreshRequests, setSearchFields } from '../state/search-refresh.mjs';
 import { checksGreen, checksRed, ghCli, HOLD_LABEL, REFRESH_HOURS } from './autopr.mjs';
 
 export const branchFor = (slug) => `figure/${slug}`;
@@ -86,7 +87,37 @@ const ILLUSTRATION = {
   short: (r) => `Gives the published guide \`${r.slug}\` its own drawing, \`${r.illustrationId}\`.`,
 };
 
+export const searchBranchFor = (slug) => `search-title/${slug}`;
+
+/** The file a search-title PR changes: the guide with its seoTitle and description replaced. */
+export function searchRefreshFiles(root, request) {
+  const markdown = readPublished(root, request.slug);
+  if (!markdown) throw new Error(`${PUBLISHED_DIR}/${request.slug}.md is missing`);
+  return { [`${PUBLISHED_DIR}/${request.slug}.md`]: setSearchFields(markdown, { seoTitle: request.seoTitle, description: request.description }) };
+}
+
+const SEARCH = {
+  noun: 'search title',
+  title: (r) => `Search title: ${r.slug}`,
+  requests: searchRefreshRequests,
+  branchFor: searchBranchFor,
+  files: (root, r) => searchRefreshFiles(root, r),
+  addedAt: 'searchTitleAddedAt',
+  commit: (r) => `Search title: ${r.slug}\n\nNew seoTitle and description for searches the guide already shows for. The guide's text is unchanged.`,
+  describe: (r) => [
+    `New search title and description for \`${r.slug}\`, for searches Google already shows it for on positions 4–20:`,
+    '',
+    ...(r.queries ?? []).slice(0, 5).map((q) => `- "${q.query}": ${q.impressions} impressions, ${q.clicks} clicks, position ${q.position}`),
+    '',
+    `- seoTitle: ${JSON.stringify(r.before?.seoTitle ?? null)} → ${JSON.stringify(r.seoTitle)}`,
+    `- description: ${JSON.stringify(r.before?.description ?? null)} → ${JSON.stringify(r.description)}`,
+    "- Only these two frontmatter lines change. The guide's words, title and claims don't; `updatedAt` stays.",
+  ],
+  short: (r) => `New search title and description for \`${r.slug}\`.`,
+};
+
 export const autoFigurePullRequests = (root, options = {}) => autoGuidePullRequests(root, FIGURE, options);
+export const autoSearchPullRequests = (root, options = {}) => autoGuidePullRequests(root, SEARCH, options);
 export const autoIllustrationPullRequests = (root, options = {}) => autoGuidePullRequests(root, ILLUSTRATION, options);
 
 function autoGuidePullRequests(root, kind, { gh = ghCli, now = new Date(), policy = {}, push = pushFilesToBranch } = {}) {

@@ -6,6 +6,9 @@
 //                 pull request opens (engine/state/illustrations.mjs). On idle ticks it also draws
 //                 one for a published guide that has no drawing of its own; that reaches readers
 //                 through its own PR (engine/state/illustration-retrofit.mjs);
+//   search        the retitler rewrites a published guide's search title and description when Google
+//                 shows it on positions 4-20 but few click; the change goes out in its own PR
+//                 (engine/state/search-refresh.mjs). Idle ticks only.
 //   figure        the diagrammer draws a briefed guide's numbered diagram before the writer writes the
 //                 first draft, so the text and the judge see it (engine/state/figures.mjs). On idle
 //                 ticks it also draws one for a guide published before it existed, from that guide's
@@ -20,6 +23,9 @@ import { exampleFigures, figureIds, figureMarkers, figureProblems, FIGURES_DIR, 
 import { anchorProblems, MAX_OPEN_RETROFITS, pendingRetrofits, publishedClaimIds, readPublished, retrofitRequests, RETROFITS_DIR, splitPublished } from '../state/figure-retrofit.mjs';
 import { hasOwnImage, illustrationRetrofitRequests, ILLUSTRATION_RETROFITS_DIR, MAX_OPEN_ILLUSTRATION_RETROFITS, pendingIllustrationRetrofits } from '../state/illustration-retrofit.mjs';
 import { guideImpressions } from '../report/traffic.mjs';
+import { MAX_OPEN_SEARCH_REFRESH, MIN_IMPRESSIONS, pendingSearchRefresh, publishedFields, recentlyRefreshed, SEARCH_REFRESH_DIR, searchRefreshRequests, strikingQueries } from '../state/search-refresh.mjs';
+import { marketWords } from '../state/market-text.mjs';
+import { SEO_TITLE_MAX, DESCRIPTION_MAX, testingClaims, titleProblems } from '../feedback/checks.mjs';
 
 const kind = (agent) => agent?.assists ?? 'tools';
 
@@ -36,6 +42,7 @@ export function missingTools(root, item, { agentName = 'toolsmith', existing = n
 export function assistCandidates({ agent, root, items, niche = null }) {
   if (kind(agent) === 'illustration') return illustrationCandidates({ agent, root, items, niche });
   if (kind(agent) === 'figure') return figureCandidates({ agent, root, items, niche });
+  if (kind(agent) === 'search') return searchCandidates({ agent, root, items, niche });
   const existing = new Set(listTools(root).map((t) => t.id));
   return items
     .filter((item) => item.status === agent.inputStatus)
@@ -47,6 +54,7 @@ export function assistCandidates({ agent, root, items, niche = null }) {
 export function buildAssistInput({ root, niche, agent, candidate }) {
   if (kind(agent) === 'illustration') return buildIllustrationInput({ root, niche, agent, candidate });
   if (kind(agent) === 'figure') return buildFigureInput({ root, niche, agent, candidate });
+  if (kind(agent) === 'search') return buildSearchInput({ root, niche, agent, candidate });
   const { item } = candidate;
   return {
     niche,
@@ -81,6 +89,7 @@ export const previousFailuresField = (item, agentName) => {
 export function checkAssistArtifact(artifact, input, { agent = null, cards, markets }) {
   if (kind(agent) === 'illustration') return checkIllustration(artifact, input);
   if (kind(agent) === 'figure') return checkFigure(artifact, input, { cards, markets });
+  if (kind(agent) === 'search') return checkSearch(artifact, input, { cards, markets });
   const asked = new Set(input.missingTools);
   const answered = [...artifact.tools.map((t) => t.id), ...artifact.skipped.map((s) => s.id)];
   const unknown = answered.filter((id) => !asked.has(id));
@@ -97,6 +106,7 @@ export function checkAssistArtifact(artifact, input, { agent = null, cards, mark
 export function applyAssist({ root, agent, candidate, artifact, written }) {
   if (kind(agent) === 'illustration') return applyIllustration({ root, agent, candidate, artifact, written });
   if (kind(agent) === 'figure') return applyFigure({ root, agent, candidate, artifact, written });
+  if (kind(agent) === 'search') return applySearch({ root, agent, candidate, artifact, written });
   for (const tool of artifact.tools) {
     const path = `${TOOLS_DIR}/${tool.id}.json`;
     writeJsonAtomic(join(root, path), tool);
@@ -121,6 +131,7 @@ export function applyAssist({ root, agent, candidate, artifact, written }) {
 export function declineAfterFailures({ root, agentName, agent = null, item, error, attempts }) {
   if (kind(agent) === 'illustration') return declineIllustration({ root, agent, item, error, attempts });
   if (kind(agent) === 'figure') return declineFigure({ root, agent, item, error, attempts });
+  if (kind(agent) === 'search') return declineSearch({ root, agent, item, error, attempts });
   const missing = missingTools(root, item, { agentName });
   const path = item.artifacts[agentName] ?? `data/tools/${item.id}.json`;
   const previous = read(root, item, agentName);
@@ -355,4 +366,85 @@ function declineFigure({ root, agent, item, error, attempts }) {
   const skipped = `Not drawn: ${attempts} attempts failed the scheduler's checks (last: ${error.slice(0, 400)}). Write the guide without a figure.`;
   writeJsonAtomic(join(root, path), { skipped });
   return { path, declined: ['figure'], item: { ...item, artifacts: { ...item.artifacts, [agent.name]: path } } };
+}
+
+// ── Search: a published guide's search title and description, from what searchers type ─────────
+
+/**
+ * Published guides Google shows on positions 4-20 for at least MIN_IMPRESSIONS impressions in the
+ * last 28 days, not retitled recently, for idle ticks only; most impressions first. None while
+ * MAX_OPEN_SEARCH_REFRESH search-title PRs are waiting.
+ */
+export function searchCandidates({ agent, root, items, niche, now = new Date() }) {
+  if (pendingSearchRefresh(root).length >= MAX_OPEN_SEARCH_REFRESH) return [];
+  const requests = searchRefreshRequests(root);
+  const slugs = new Map();
+  for (const item of items.filter((i) => i.status === 'published' && i.artifacts.writer)) {
+    const slug = read(root, item, 'writer')?.slug;
+    if (slug && readPublished(root, slug)) slugs.set(slug, item);
+  }
+  const striking = strikingQueries(root, niche, { now, published: new Set(slugs.keys()) });
+  const out = [];
+  for (const [slug, queries] of striking) {
+    const impressions = queries.reduce((sum, q) => sum + q.impressions, 0);
+    if (impressions < MIN_IMPRESSIONS || recentlyRefreshed(requests, slug, now)) continue;
+    out.push({ target: slugs.get(slug).id, item: slugs.get(slug), idle: true, search: { slug, queries: queries.slice(0, 10) }, impressions });
+  }
+  return out.sort((a, b) => b.impressions - a.impressions || a.search.slug.localeCompare(b.search.slug));
+}
+
+function buildSearchInput({ root, agent, candidate }) {
+  const fields = publishedFields(readPublished(root, candidate.search.slug));
+  return {
+    today: new Date().toISOString().slice(0, 10),
+    item: { id: candidate.item.id, status: candidate.item.status },
+    guide: { slug: candidate.search.slug, ...fields, body: fields.body.slice(0, 8000) },
+    queries: candidate.search.queries,
+    limits: { seoTitle: SEO_TITLE_MAX, description: DESCRIPTION_MAX },
+    ...previousFailuresField(candidate.item, agent.name),
+  };
+}
+
+function checkSearch(artifact, input, { cards, markets }) {
+  if (artifact.skipped) return null;
+  const problems = [...titleProblems({ title: input.guide.title, seoTitle: artifact.seoTitle, description: artifact.description }, { cards, markets })];
+  const allowed = new Set(input.guide.productIds ?? []);
+  for (const [field, text] of [['seoTitle', artifact.seoTitle], ['description', artifact.description]]) {
+    for (const [, id] of String(text).matchAll(/\{\{(?:product|short|model|brand):([a-z0-9-]+)\}\}/g)) if (!allowed.has(id)) problems.push(`${field} names ${id}, which isn't one of the guide's productIds`);
+    for (const w of marketWords(text, { cards, productIds: [...allowed], markets })) problems.push(`${field} names the ${w.marketId ?? 'a'} market ("${w.word}")`);
+    if (testingClaims(text).length) problems.push(`${field} claims first-hand testing`);
+  }
+  const asked = new Set((input.queries ?? []).map((q) => q.query));
+  for (const q of artifact.queries ?? []) if (!asked.has(q)) problems.push(`"${q}" isn't one of the queries given; copy them exactly`);
+  if (artifact.seoTitle === input.guide.seoTitle && artifact.description === input.guide.description) problems.push('nothing changed: return skipped instead');
+  return problems.length ? `search title: ${problems.join('; ')}` : null;
+}
+
+function applySearch({ root, agent, candidate, artifact, written }) {
+  const path = `${agent.artifactDir}/${candidate.item.id}.json`;
+  const at = new Date().toISOString();
+  // The record matches the artifact schema (validate checks it); the request below keeps the rest.
+  writeJsonAtomic(join(root, path), artifact);
+  written.push(path);
+  // A skip is recorded as a request too, so the guide isn't asked again for REFRESH_AFTER_DAYS.
+  const request = `${SEARCH_REFRESH_DIR}/${candidate.search.slug}.json`;
+  const current = publishedFields(readPublished(root, candidate.search.slug));
+  writeJsonAtomic(join(root, request), artifact.skipped
+    ? { slug: candidate.search.slug, itemId: candidate.item.id, status: 'skipped', reason: artifact.skipped, at }
+    : { slug: candidate.search.slug, itemId: candidate.item.id, seoTitle: artifact.seoTitle, description: artifact.description, before: { seoTitle: current.seoTitle, description: current.description }, queries: candidate.search.queries, status: 'queued', at });
+  written.push(request);
+  const { lastError, ...rest } = candidate.item;
+  const item = { ...rest, attempts: 0, artifacts: { ...candidate.item.artifacts, [agent.name]: path }, updatedAt: at };
+  saveItem(root, item);
+  written.push(`data/items/${item.id}.json`);
+  return { target: item.id, built: artifact.skipped ? [] : [candidate.search.slug], skipped: artifact.skipped ? ['search title'] : [] };
+}
+
+/** After repeated failures the guide keeps its title; recorded so it isn't asked again soon. */
+function declineSearch({ root, agent, item, error, attempts }) {
+  const path = item.artifacts[agent.name] ?? `${agent.artifactDir}/${item.id}.json`;
+  const slug = read(root, item, 'writer')?.slug;
+  if (slug) writeJsonAtomic(join(root, `${SEARCH_REFRESH_DIR}/${slug}.json`), { slug, itemId: item.id, status: 'skipped', reason: `Not changed: ${attempts} attempts failed the scheduler's checks (last: ${error.slice(0, 300)}).`, at: new Date().toISOString() });
+  writeJsonAtomic(join(root, path), { skipped: `Not changed after ${attempts} failed attempts.` });
+  return { path, declined: ['search title'], item: { ...item, artifacts: { ...item.artifacts, [agent.name]: path } } };
 }
