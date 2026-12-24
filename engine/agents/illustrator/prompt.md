@@ -5,6 +5,7 @@ You draw one guide its own line drawing: a small, plain SVG that sits beside the
 ## Your input
 
 - `guide`: the guide that passed review: `slug`, `title`, `description` and its `body`. Draw what this guide is about, not the product category in general.
+- `retrofit` (when `true`): the guide is already published and shows a shared drawing for now. `guide` is the published text. Draw it the same way; yours replaces the shared one through its own pull request.
 - `artifacts`: the idea and the angle brief, for what the guide's one decision or diagnosis is.
 - `style`: the house style. `root` is the exact opening `<svg …>` tag every drawing starts with; `stroke` is the line colour, `accent` the one highlight colour; `maxBytes`, `maxShapes` and `maxAccents` are hard limits.
 - `examples`: existing drawings (`id`, `alt`, `svg`). Match their line weight, simplicity and composition. Don't copy one: draw this guide's subject.

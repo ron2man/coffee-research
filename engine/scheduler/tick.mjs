@@ -28,7 +28,7 @@ import { libraryCatalog } from '../library/library.mjs';
 import { catalogListing, syncCatalog } from '../catalog/catalog.mjs';
 import { processPublishQueue, syncPublished } from '../publish/publish.mjs';
 import { autoPullRequests } from '../publish/autopr.mjs';
-import { autoFigurePullRequests } from '../publish/figure-prs.mjs';
+import { autoFigurePullRequests, autoIllustrationPullRequests } from '../publish/figure-prs.mjs';
 import { mergeOperatorPullRequests } from '../publish/operator-prs.mjs';
 import { autocomplete, collectDemand, demandUsage, reusableDemand } from '../demand/collect.mjs';
 import { collectedEvidence, collectedIndex } from '../demand/evidence.mjs';
@@ -785,8 +785,9 @@ if (process.argv[1] && resolve(process.argv[1]) === fileURLToPath(import.meta.ur
         const pr = autoPullRequests(root, loadItems(root).items, { policy }); // a PR for what was just pushed
         const operator = mergeOperatorPullRequests(root); // the operations agent's PRs (docs/operator.md)
         const figures = autoFigurePullRequests(root, { policy }); // figures for already-published guides
-        const more = [...new Set([...auto.written, ...queued, ...pr.written, ...figures.written])];
-        if (auto.events.length || pr.events.length || operator.events.length || figures.events.length) result.publishing = [...auto.events, ...pr.events, ...operator.events, ...figures.events];
+        const drawings = autoIllustrationPullRequests(root, { policy }); // their own drawings for published guides
+        const more = [...new Set([...auto.written, ...queued, ...pr.written, ...figures.written, ...drawings.written])];
+        if (auto.events.length || pr.events.length || operator.events.length || figures.events.length || drawings.events.length) result.publishing = [...auto.events, ...pr.events, ...operator.events, ...figures.events, ...drawings.events];
         if (more.length) result.changedFiles = [...(result.changedFiles ?? []), ...more];
       }
       if (freshness?.behind > 0) result.warning = `checkout is ${freshness.behind} commit(s) behind the remote; a real tick here would refuse to run`;
