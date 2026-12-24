@@ -7,7 +7,7 @@
   "attempts": 0,
   "revisions": 0,
   "createdAt": "2026-11-23T15:58:57.541Z",
-  "updatedAt": "2026-12-23T15:35:08.445Z",
+  "updatedAt": "2026-12-24T08:24:28.868Z",
   "artifacts": {
     "idea": "data/ideas/barista-express-pro-clean-descale-routine.json",
     "idea-judge": "data/idea-scores/barista-express-pro-clean-descale-routine.json",
@@ -16,7 +16,8 @@
     "toolsmith": "data/tools/barista-express-pro-clean-descale-routine.json",
     "writer": "content/drafts/barista-express-pro-clean-descale-routine.json",
     "post-judge": "data/reviews/barista-express-pro-clean-descale-routine.json",
-    "diagrammer": "data/figures/barista-express-pro-clean-descale-routine.json"
+    "diagrammer": "data/figures/barista-express-pro-clean-descale-routine.json",
+    "illustrator": "data/illustrations/barista-express-pro-clean-descale-routine.json"
   },
   "history": [
     {
