@@ -1,0 +1,45 @@
+{
+  "figure": {
+    "id": "impress-speed-then-size-checks",
+    "alt": "Line drawing of five checks in order: a filter basket, a three-part dose gauge with the middle part and its pointer in red, a stopwatch with a red hand above a cup on a scale, a grind dial with a red turning arrow, and two round buttons with a red ring around the second.",
+    "caption": "Work through the numbers in order: fix the speed before you change the size of the shot.",
+    "key": [
+      {
+        "text": "**Basket.** Single-wall for fresh whole beans; dual-wall for pre-ground coffee or beans past 30 days from roast.",
+        "claimIds": [
+          "breville-barista-express-impress/baskets-dual-wall-preground"
+        ]
+      },
+      {
+        "text": "**Dose gauge.** After tamping it should read ideal. Under: press Dose for 'A Bit More'. Over: trim with the Razor tool.",
+        "claimIds": [
+          "breville-barista-express-impress/impress-puck-auto-dose-tamp"
+        ]
+      },
+      {
+        "text": "**Timer and scale.** First drips at 8-12 s, about 25-30 s in all, and roughly twice the dose in the cup.",
+        "claimIds": [
+          "breville-barista-express-impress/flow-start-and-extraction-guide",
+          "breville-barista-express-impress/maker-dial-in-ratio-grind-first"
+        ]
+      },
+      {
+        "text": "**Grind dial.** Fast shot: one step finer. After a big change, reset auto dose. Still fast at the finest setting: upper burr one number finer.",
+        "claimIds": [
+          "breville-barista-express-impress/troubleshoot-runs-fast-coarse",
+          "breville-barista-express-impress/reset-auto-dose-time",
+          "breville-barista-express-impress/upper-burr-adjustable",
+          "breville-barista-express-impress/grinder-25-settings-start-16"
+        ]
+      },
+      {
+        "text": "**1 CUP and 2 CUP buttons.** Right speed, too much in the cup: hold both for 3 s, press 2 CUP to start, press again at your target.",
+        "claimIds": [
+          "breville-barista-express-impress/program-shot-volume-and-reset",
+          "breville-barista-express-impress/maker-dial-in-ratio-grind-first"
+        ]
+      }
+    ],
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 480 340\" width=\"480\" height=\"340\" fill=\"none\" stroke=\"#111\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n<path d=\"M36 70h104M44 70v40a10 10 0 0 0 10 10h64a10 10 0 0 0 10-10V70\"/><path d=\"M62 136v8M86 136v8M110 136v8\" stroke-width=\"3\"/>\n<rect x=\"186\" y=\"74\" width=\"34\" height=\"26\" rx=\"3\"/><rect x=\"226\" y=\"74\" width=\"34\" height=\"26\" rx=\"3\" stroke=\"#d92b22\"/><rect x=\"266\" y=\"74\" width=\"34\" height=\"26\" rx=\"3\"/><polygon points=\"243,112 235,126 251,126\" fill=\"#d92b22\" stroke=\"#d92b22\"/>\n<circle cx=\"400\" cy=\"62\" r=\"26\"/><path d=\"M400 36v-8M392 28h16\"/><path d=\"M400 62l12-12\" stroke=\"#d92b22\"/><path d=\"M374 100h44v14a12 12 0 0 1-12 12h-20a12 12 0 0 1-12-12zM418 104h6a6 6 0 0 1 0 12h-6\"/><rect x=\"356\" y=\"132\" width=\"88\" height=\"14\" rx=\"3\"/>\n<circle cx=\"120\" cy=\"274\" r=\"46\"/><path d=\"M120 274v-34\"/><path d=\"M86 225A60 60 0 0 1 154 225M142 219l12 6-10 8\" stroke=\"#d92b22\"/>\n<circle cx=\"330\" cy=\"274\" r=\"26\"/><circle cx=\"400\" cy=\"274\" r=\"26\"/><circle cx=\"400\" cy=\"274\" r=\"36\" stroke=\"#d92b22\" stroke-width=\"3\"/>\n<circle cx=\"22\" cy=\"34\" r=\"16\" fill=\"#111\" stroke=\"none\"/><text x=\"22\" y=\"41\" text-anchor=\"middle\" font-family=\"Helvetica, Arial, sans-serif\" font-size=\"20\" font-weight=\"700\" fill=\"#fff\" stroke=\"none\">1</text>\n<circle cx=\"182\" cy=\"34\" r=\"16\" fill=\"#111\" stroke=\"none\"/><text x=\"182\" y=\"41\" text-anchor=\"middle\" font-family=\"Helvetica, Arial, sans-serif\" font-size=\"20\" font-weight=\"700\" fill=\"#fff\" stroke=\"none\">2</text>\n<circle cx=\"342\" cy=\"34\" r=\"16\" fill=\"#111\" stroke=\"none\"/><text x=\"342\" y=\"41\" text-anchor=\"middle\" font-family=\"Helvetica, Arial, sans-serif\" font-size=\"20\" font-weight=\"700\" fill=\"#fff\" stroke=\"none\">3</text>\n<circle cx=\"22\" cy=\"204\" r=\"16\" fill=\"#111\" stroke=\"none\"/><text x=\"22\" y=\"211\" text-anchor=\"middle\" font-family=\"Helvetica, Arial, sans-serif\" font-size=\"20\" font-weight=\"700\" fill=\"#fff\" stroke=\"none\">4</text>\n<circle cx=\"262\" cy=\"204\" r=\"16\" fill=\"#111\" stroke=\"none\"/><text x=\"262\" y=\"211\" text-anchor=\"middle\" font-family=\"Helvetica, Arial, sans-serif\" font-size=\"20\" font-weight=\"700\" fill=\"#fff\" stroke=\"none\">5</text>\n</svg>"
+  }
+}
