@@ -15,9 +15,7 @@
               "hopper-grinder-under-wall-cabinet-clearance",
               "mid-range-grinder-pricier-upgrade-worth-it",
               "hard-water-stop-bottled-countertop-ro-or-keep-bottles",
-              "barista-express-impress-or-automatic-machine-for-milk-drinks",
-              "pod-to-espresso-without-grinder-pre-ground",
-              "first-espresso-setup-bambino-plus-grinder-or-all-in-one"
+              "barista-express-impress-or-automatic-machine-for-milk-drinks"
             ]
           }
         ],
@@ -71,7 +69,12 @@
         ],
         [
           "barista-pro",
-          "{{product:barista-pro}}"
+          "{{product:barista-pro}}",
+          {
+            "guides": [
+              "fast-heat-up-machine-unplanned-coffee-real-ready-time"
+            ]
+          }
         ],
         [
           "impress-touch",
@@ -90,6 +93,11 @@
             "products": [
               "sage-bambino",
               "bambino-plus"
+            ],
+            "guides": [
+              "grinder-shot-times-swing-check-before-upgrading",
+              "mid-range-grinder-pricier-upgrade-worth-it",
+              "hopper-grinder-under-wall-cabinet-clearance"
             ]
           }
         ],
@@ -116,6 +124,11 @@
               "lelit-marax",
               "lelit-victoria",
               "lelit-anna"
+            ],
+            "guides": [
+              "grinder-shot-times-swing-check-before-upgrading",
+              "mid-range-grinder-pricier-upgrade-worth-it",
+              "hopper-grinder-under-wall-cabinet-clearance"
             ]
           }
         ],
@@ -125,6 +138,11 @@
           {
             "products": [
               "gaggia-classic-e24"
+            ],
+            "guides": [
+              "grinder-shot-times-swing-check-before-upgrading",
+              "mid-range-grinder-pricier-upgrade-worth-it",
+              "hopper-grinder-under-wall-cabinet-clearance"
             ]
           }
         ],
@@ -134,6 +152,11 @@
           {
             "products": [
               "delonghi-dedica"
+            ],
+            "guides": [
+              "grinder-shot-times-swing-check-before-upgrading",
+              "mid-range-grinder-pricier-upgrade-worth-it",
+              "hopper-grinder-under-wall-cabinet-clearance"
             ]
           }
         ],
@@ -148,7 +171,14 @@
         ],
         [
           "other",
-          "Another machine"
+          "Another machine",
+          {
+            "guides": [
+              "grinder-shot-times-swing-check-before-upgrading",
+              "mid-range-grinder-pricier-upgrade-worth-it",
+              "hopper-grinder-under-wall-cabinet-clearance"
+            ]
+          }
         ]
       ]
     },
@@ -266,7 +296,7 @@
     {
       "key": "goal",
       "text": "What brings you here today?",
-      "use": "rank",
+      "use": "filter",
       "options": [
         [
           "problem",
@@ -307,7 +337,10 @@
         ],
         [
           "looking",
-          "Just looking"
+          "Just looking",
+          {
+            "all": true
+          }
         ]
       ]
     },

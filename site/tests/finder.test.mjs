@@ -38,7 +38,7 @@ test('finder problems: what a broken question or tag looks like', () => {
 
 test('guide tags: products tag the model question, and the model implies its earlier answer', () => {
   assert.deepEqual(guideTags({ productIds: ['barista-express', 'baratza-encore'] }, finder), { model: ['barista-express'], brew: ['espresso'] });
-  assert.deepEqual(guideTags({ productIds: ['barista-pro'], setup: { symptom: ['fast-sour'] } }, finder), { symptom: ['fast-sour'], model: ['barista-pro'], brew: ['espresso'], goal: ['problem'] }, 'a symptom implies the goal it is asked under');
+  assert.deepEqual(guideTags({ productIds: ['barista-pro'], setup: { symptom: ['fast-sour'] } }, finder), { symptom: ['fast-sour'], model: ['barista-pro'], brew: ['espresso'], goal: ['problem', 'looking'] }, 'a symptom implies the goal it is asked under (and "just looking" fits it)');
   assert.deepEqual(guideTags({ productIds: ['barista-pro'], setup: { brew: ['b2c'] } }, finder).brew, ['b2c'], 'a guide that says otherwise wins');
   assert.deepEqual(guideTags({ productIds: [] }, finder), {}, 'an untagged guide fits every setup');
 });
@@ -48,7 +48,7 @@ test('options can name the products and guides that mean them', () => {
   assert.deepEqual(guideTags({ slug: 'x', productIds: ['breville-oracle-jet', 'lelit-bianca'] }, finder).model, ['oracle', 'lelit']);
   const tags = guideTags({ slug: 'gaggia-classic-no-pressure-pump-solenoid-or-blockage', productIds: ['gaggia-classic-e24'] }, finder);
   assert.deepEqual(tags.symptom, ['no-water'], 'a guide named by an option gets that tag');
-  assert.deepEqual(tags.goal, ['problem'], 'and the answers it is asked under');
+  assert.deepEqual(tags.goal, ['problem', 'looking'], 'and the answers it is asked under (and "just looking")');
   assert.deepEqual(guideTags({ slug: 'gaggia-classic-no-pressure-pump-solenoid-or-blockage', productIds: [], setup: { symptom: ['other'] } }, finder).symptom, ['other'], 'the guide\'s own setup still wins');
   const broken = { questions: [
     { key: 'brew', text: 'What?', use: 'filter', options: [['espresso', 'E', { products: ['a'] }], ['capsule', 'C', { guides: [] }], ['b2c', 'B', { colour: 'red' }]] },
@@ -56,7 +56,7 @@ test('options can name the products and guides that mean them', () => {
   const problems = finderProblems(broken).join('\n');
   assert.match(problems, /"products" needs tagFrom "productIds"/);
   assert.match(problems, /"guides" must be a non-empty list of ids/);
-  assert.match(problems, /may only hold "products" and "guides"/);
+  assert.match(problems, /may only hold "products", "guides" and "all"/);
 });
 
 // Coverage is reported (npm run finder), never a failing test: a new guide must not turn its own
@@ -70,6 +70,26 @@ test('coverage lists guides no filter question places, and named guides that are
   assert.deepEqual(cover.untagged, ['new-guide']);
   assert.ok(cover.unknown.includes('barista-express-pro-clean-descale-routine'));
   assert.ok(!cover.unknown.includes('gaggia-classic-no-pressure-pump-solenoid-or-blockage'));
+});
+
+test('the reported case: a Barista Pro owner thinking of upgrading gets only upgrade guides for that machine', () => {
+  const { posts } = loadSiteData({ mode: 'production' });
+  const profile = { brew: 'espresso', model: 'barista-pro', beans: 'medium', drink: 'straight', goal: 'upgrade' };
+  const fit = posts.filter((p) => fitsProfile(guideTags(p, finder), profile, finder));
+  for (const p of fit) {
+    const tags = guideTags(p, finder);
+    assert.ok(!tags.goal || tags.goal.includes('upgrade'), `${p.slug} is not an upgrade guide`);
+    assert.ok(!tags.model || tags.model.includes('barista-pro'), `${p.slug} is for another machine`);
+  }
+  assert.ok(!fit.some((p) => p.slug === 'mid-range-grinder-pricier-upgrade-worth-it'), 'a guide for separate-grinder owners is not for a built-in grinder');
+});
+
+test('an option marked all fits every guide the question tags, implied tags included', () => {
+  const tags = guideTags({ slug: 'gaggia-classic-no-pressure-pump-solenoid-or-blockage', productIds: ['gaggia-classic-e24'] }, finder);
+  assert.deepEqual(tags.goal, ['problem', 'looking']);
+  assert.ok(fitsProfile(tags, { goal: 'looking' }, finder));
+  assert.ok(!fitsProfile(tags, { goal: 'upgrade' }, finder));
+  assert.match(finderProblems({ questions: [{ key: 'goal', text: 'Why?', use: 'filter', options: [['a', 'A', { all: false }], ['b', 'B', { all: true, guides: ['x'] }]] }] }).join('\n'), /"all" must be true and alone/);
 });
 
 test('the browser filters and asks exactly as the build expects, for every answer combination', () => {
