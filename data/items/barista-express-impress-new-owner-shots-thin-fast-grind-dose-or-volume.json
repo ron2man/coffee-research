@@ -3,15 +3,16 @@
   "id": "barista-express-impress-new-owner-shots-thin-fast-grind-dose-or-volume",
   "type": "new-post",
   "niche": "coffee",
-  "status": "researched",
+  "status": "briefed",
   "attempts": 0,
   "revisions": 0,
   "createdAt": "2026-12-24T11:07:02.557Z",
-  "updatedAt": "2026-12-24T11:19:01.448Z",
+  "updatedAt": "2026-12-24T11:21:47.252Z",
   "artifacts": {
     "idea": "data/ideas/barista-express-impress-new-owner-shots-thin-fast-grind-dose-or-volume.json",
     "idea-judge": "data/idea-scores/barista-express-impress-new-owner-shots-thin-fast-grind-dose-or-volume.json",
-    "research": "data/research/barista-express-impress-new-owner-shots-thin-fast-grind-dose-or-volume.json"
+    "research": "data/research/barista-express-impress-new-owner-shots-thin-fast-grind-dose-or-volume.json",
+    "angle": "data/briefs/barista-express-impress-new-owner-shots-thin-fast-grind-dose-or-volume.json"
   },
   "history": [
     {
@@ -34,6 +35,13 @@
       "to": "researched",
       "by": "research",
       "reason": "The Impress decision can be answered from the manuals in both markets (US F26/C23 and UK E22) plus Breville US and Sage UK support pages. The booklets give the same flow-start rule (8-12 s; before 7 s means under-dose or too coarse), the troubleshooting answer ('runs out too quickly' means the grind is too coarse), the steps to program the shot volume, and two resets ('Reset Extraction Time' and 'Reset Auto Dose Time'). Breville US and Sage UK support both list the Impress as volumetric, with a 2 CUP button giving about 60-70 ml of water. A Breville AU article calls it time-based (6-8 oz), so that point is recorded as disputed. Both brands' dial-in guides say to change the grind first and aim for 1:2. Both market product pages were checked this run. Neither prints a SKU, so the card records none. The card now holds 21 claims, so it doesn't need splitting yet. Only two competitor pages were readable and fit the competitor rules."
+    },
+    {
+      "at": "2026-12-24T11:21:47.252Z",
+      "from": "researched",
+      "to": "briefed",
+      "by": "angle",
+      "reason": "There is a distinct contribution: a decision rule for new Impress owners on which control to change first. Speed goes to the grind (with the Impress's dose follow-up and upper burr). Only a shot that runs at the right speed but comes out too big goes to the 2 CUP volume. Every branch rests on supported manufacturer claims from both markets' booklets. Searches run: the reader's question as written; site:reddit.com/r/espresso (returned no Reddit pages); site:coffeeforums.co.uk. The coffeeforums.co.uk Impress thread redirected to a host that didn't resolve, so I didn't review it. I skipped Home-Barista per niche guidance. I opened three pages this run: Seattle Coffee Gear's Impress guide (no 429), Complete HomeBarista's grind guide, and a Singletrack forum thread from the forum-style results. That thread asks the exact grind-or-reprogram question for the standard Express and has all posts visible. The default 2 CUP water volume is disputed, and it's unknown whether 'Reset Extraction Time' restores the volume. So the brief bans both from the post, and the disputed claim is not in claimIds. Nothing needs to be bought: the reader's own machine is the dont-buy touchpoint, and the ending is Breville/Sage support."
     }
   ]
 }
