@@ -7,7 +7,7 @@
   "attempts": 0,
   "revisions": 0,
   "createdAt": "2026-12-17T18:09:33.022Z",
-  "updatedAt": "2026-12-18T22:05:28.600Z",
+  "updatedAt": "2026-12-24T11:50:37.857Z",
   "artifacts": {
     "idea": "data/ideas/mid-range-grinder-owner-pricier-grinder-worth-it.json",
     "idea-judge": "data/idea-scores/mid-range-grinder-owner-pricier-grinder-worth-it.json",
@@ -15,7 +15,8 @@
     "angle": "data/briefs/mid-range-grinder-owner-pricier-grinder-worth-it.json",
     "writer": "content/drafts/mid-range-grinder-owner-pricier-grinder-worth-it.json",
     "post-judge": "data/reviews/mid-range-grinder-owner-pricier-grinder-worth-it.json",
-    "illustrator": "data/illustrations/mid-range-grinder-owner-pricier-grinder-worth-it.json"
+    "illustrator": "data/illustrations/mid-range-grinder-owner-pricier-grinder-worth-it.json",
+    "diagrammer": "data/figures/mid-range-grinder-owner-pricier-grinder-worth-it.json"
   },
   "history": [
     {
