@@ -1,7 +1,7 @@
 {
-  "until": "2026-12-23T16:45:48.267Z",
-  "at": "2026-12-23T10:45:48.267Z",
+  "until": "2026-12-24T15:20:24.290Z",
+  "at": "2026-12-24T07:20:24.290Z",
   "by": "root",
-  "reason": "Ron 2026-12-23: use leftover weekly usage; raised to 60 runs at his ask",
+  "reason": "Ron 2026-12-24: plenty of weekly usage left, go fast; cap 60 like 12-23",
   "maxRuns": 60
 }
