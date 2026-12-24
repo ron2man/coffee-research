@@ -33,7 +33,7 @@ const fakeFetch = (calls = []) => async (url, options = {}) => {
   if (url.includes('commentThreads') && url.includes('videoId=v1')) {
     return ok({ items: [
       { snippet: { topLevelComment: { snippet: { textDisplay: 'Great video!', likeCount: 99 } } } },
-      { snippet: { topLevelComment: { snippet: { textDisplay: 'Why is my shot sour at grind 5?', likeCount: 3, publishedAt: '2026-03-01T00:00:00Z' } } } },
+      { id: 't2', snippet: { totalReplyCount: 2, topLevelComment: { id: 'c2', snippet: { textDisplay: 'Why is my shot sour at grind 5?', likeCount: 3, publishedAt: '2026-03-01T00:00:00Z', authorDisplayName: '@sourshots' } } } },
       { snippet: { topLevelComment: { snippet: { textDisplay: 'How often should I descale', likeCount: 8 } } } },
     ] });
   }
@@ -117,6 +117,11 @@ test('collects autocomplete, community threads through web search, and YouTube q
   assert.equal(result.sources.youtube.units, 102);
   const [v1, v2] = result.youtube[0].videos;
   assert.deepEqual(v1.questions.map((x) => x.text), ['How often should I descale', 'Why is my shot sour at grind 5?'], 'questions only, most liked first');
+  const sour = v1.questions.find((x) => x.text.startsWith('Why'));
+  assert.equal(sour.author, '@sourshots', 'the commenter is kept');
+  assert.equal(sour.url, 'https://www.youtube.com/watch?v=v1&lc=c2', 'a link to the comment itself');
+  assert.equal(sour.replies, 2);
+  assert.equal(v1.questions.find((x) => x.text.startsWith('How')).author, null, 'no name given: null');
   assert.match(v2.error, /403/, 'comments disabled is recorded, not fatal');
 });
 

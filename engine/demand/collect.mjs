@@ -242,9 +242,14 @@ export async function youtubeQuestions(fetchImpl, { q, key, videos = 3, comments
       units += YT_COMMENTS_UNITS;
       const threads = await getJson(fetchImpl, `${api}/commentThreads?part=snippet&videoId=${id}&order=relevance&maxResults=${comments}&textFormat=plainText&key=${key}`);
       video.questions = (threads?.items ?? [])
-        .map((t) => t.snippet?.topLevelComment?.snippet)
-        .filter((c) => c?.textDisplay && QUESTION.test(c.textDisplay.trim()))
-        .map((c) => ({ text: clip(c.textDisplay), likes: c.likeCount ?? 0, replies: 0, date: String(c.publishedAt ?? '').slice(0, 10) || null }))
+        .map((t) => ({ c: t.snippet?.topLevelComment?.snippet, commentId: t.snippet?.topLevelComment?.id ?? t.id ?? null, replies: t.snippet?.totalReplyCount ?? 0 }))
+        .filter(({ c }) => c?.textDisplay && QUESTION.test(c.textDisplay.trim()))
+        // The commenter's display name and a link to the comment itself, so a card can cite who asked
+        // and a judge can tell different people apart.
+        .map(({ c, commentId, replies }) => ({
+          text: clip(c.textDisplay), likes: c.likeCount ?? 0, replies, date: String(c.publishedAt ?? '').slice(0, 10) || null,
+          author: clip(c.authorDisplayName, 100) || null, url: commentId ? `${video.url}&lc=${commentId}` : null,
+        }))
         .sort((a, b) => b.likes - a.likes)
         .slice(0, keep);
     } catch (error) {

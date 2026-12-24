@@ -581,13 +581,13 @@ test('the idea judge gets what the demand collector read for each signal', async
   const { writeJsonAtomic } = await import('../state/store.mjs');
   const root = sandbox(t);
   const card = { ...ideaCard('slow-flow'), demand: { kind: 'qualitative', signals: [
-    { url: 'https://www.youtube.com/watch?v=abc123', date: '2026-10-10', note: 'No water after a reset.' },
+    { url: 'https://www.youtube.com/watch?v=abc123&lc=Ugx1', date: '2026-10-10', note: 'No water after a reset.' },
     { url: 'https://example.org/thread/1', date: '2026-09-01', note: 'Not collected.' },
   ] } };
   writeJsonAtomic(join(root, 'data/ideas/slow-flow.json'), card);
   saveItem(root, { ...newItem({ id: 'slow-flow', niche: 'coffee', status: 'idea', by: 'test' }), artifacts: { idea: 'data/ideas/slow-flow.json' } });
   const comments = Array.from({ length: 20 }, (_, i) => ({ text: `comment ${i}`, date: '2025-01-01', likes: 0 }));
-  comments.push({ text: 'Mine does not dispense water at all after resetting', date: '2026-10-10', likes: 0 });
+  comments.push({ text: 'Mine does not dispense water at all after resetting', date: '2026-10-10', likes: 0, author: '@dryshots', url: 'https://www.youtube.com/watch?v=abc123&lc=Ugx1' });
   writeJsonAtomic(join(root, 'data/demand/2026-11-30T04-06-19-310Z.json'), {
     date: '2026-11-30', youtube: [{ q: 'q', videos: [{ title: 'Reset video', url: 'https://youtube.com/watch?v=abc123&t=5', date: '2023-10-30', channel: 'C', questions: comments }] }],
   });
@@ -598,6 +598,9 @@ test('the idea judge gets what the demand collector read for each signal', async
   assert.equal(evidence.found.length, 1);
   assert.equal(evidence.found[0].source, 'youtube');
   assert.equal(evidence.found[0].comments[0].date, '2026-10-10', 'the cited comment comes first, whatever the cap');
+  assert.equal(evidence.found[0].comments[0].author, '@dryshots', 'with its commenter, when collected');
+  assert.equal(evidence.found[0].comments[0].url, 'https://www.youtube.com/watch?v=abc123&lc=Ugx1');
+  assert.equal(evidence.found[0].comments[1].author, undefined, 'older collections have no names');
   assert.ok(evidence.found[0].comments.length <= 12);
   assert.deepEqual(evidence.notCollected, ['https://example.org/thread/1']);
 });
