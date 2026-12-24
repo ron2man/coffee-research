@@ -1,0 +1,441 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-23",
+  "ticks": 85,
+  "agents": {
+    "idea": {
+      "runs": 8,
+      "failed": 0,
+      "minutes": 29.1,
+      "costUsd": 12.62
+    },
+    "tuner": {
+      "runs": 4,
+      "failed": 0,
+      "minutes": 6.6,
+      "costUsd": 1.86
+    },
+    "critic": {
+      "runs": 4,
+      "failed": 0,
+      "minutes": 5.5,
+      "costUsd": 2.54
+    },
+    "writer": {
+      "runs": 6,
+      "failed": 1,
+      "minutes": 10.2,
+      "costUsd": 4.25
+    },
+    "post-judge": {
+      "runs": 5,
+      "failed": 0,
+      "minutes": 7.1,
+      "costUsd": 2.74
+    },
+    "illustrator": {
+      "runs": 3,
+      "failed": 0,
+      "minutes": 0.9,
+      "costUsd": 0.64
+    },
+    "idea-judge": {
+      "runs": 2,
+      "failed": 0,
+      "minutes": 2.7,
+      "costUsd": 0.93
+    },
+    "research": {
+      "runs": 3,
+      "failed": 1,
+      "minutes": 18,
+      "costUsd": 5.86
+    },
+    "angle": {
+      "runs": 2,
+      "failed": 0,
+      "minutes": 5,
+      "costUsd": 1.38
+    },
+    "toolsmith": {
+      "runs": 2,
+      "failed": 0,
+      "minutes": 2.5,
+      "costUsd": 0.84
+    },
+    "diagrammer": {
+      "runs": 4,
+      "failed": 0,
+      "minutes": 4.4,
+      "costUsd": 2.02
+    }
+  },
+  "failures": [
+    {
+      "at": "2026-12-23T11:17:43.009Z",
+      "workflow": "agent:research",
+      "agent": "research",
+      "itemId": "lelit-dual-boiler-out-of-warranty-fault-diagnose-repair-or-replace",
+      "error": "lelit-dual-boiler-out-of-warranty-fault-diagnose-repair-or-replace: invalid card knowledge/machines/lelit-bianca.md: Claim manual-not-read has an invalid status or evidence list"
+    },
+    {
+      "at": "2026-12-23T11:32:41.789Z",
+      "workflow": "agent:writer",
+      "agent": "writer",
+      "itemId": "lelit-dual-boiler-out-of-warranty-fault-diagnose-repair-or-replace",
+      "error": "quality checks failed: lelit-dual-boiler-out-of-warranty-fault-diagnose-repair-or-replace: title is 75 characters with product names filled in (max 70); shorten it and move the detail to the description; lelit-dual-boiler-out-of-warranty-fault-diagnose-repair-or-replace: seoTitle is 61 characters (m"
+    },
+    {
+      "at": "2026-12-23T12:40:32.799Z",
+      "workflow": "agent:angle",
+      "agent": "angle",
+      "itemId": null,
+      "error": "Usage limit: You've hit your 5-hour limit · resets 5pm (Asia/Jerusalem)"
+    },
+    {
+      "at": "2026-12-23T12:56:00.498Z",
+      "workflow": "agent:angle",
+      "agent": "angle",
+      "itemId": null,
+      "error": "Usage limit: You've hit your 5-hour limit · resets 5pm (Asia/Jerusalem)"
+    },
+    {
+      "at": "2026-12-23T13:11:23.508Z",
+      "workflow": "agent:angle",
+      "agent": "angle",
+      "itemId": null,
+      "error": "Usage limit: You've hit your 5-hour limit · resets 5pm (Asia/Jerusalem)"
+    },
+    {
+      "at": "2026-12-23T13:26:43.439Z",
+      "workflow": "agent:angle",
+      "agent": "angle",
+      "itemId": null,
+      "error": "Usage limit: You've hit your 5-hour limit · resets 5pm (Asia/Jerusalem)"
+    },
+    {
+      "at": "2026-12-23T13:42:04.470Z",
+      "workflow": "agent:angle",
+      "agent": "angle",
+      "itemId": null,
+      "error": "Usage limit: You've hit your 5-hour limit · resets 5pm (Asia/Jerusalem)"
+    },
+    {
+      "at": "2026-12-23T13:57:25.136Z",
+      "workflow": "agent:angle",
+      "agent": "angle",
+      "itemId": null,
+      "error": "Usage limit: You've hit your 5-hour limit · resets 5pm (Asia/Jerusalem)"
+    },
+    {
+      "at": "2026-12-23T14:12:42.969Z",
+      "workflow": "agent:angle",
+      "agent": "angle",
+      "itemId": null,
+      "error": "Usage limit: You've hit your 5-hour limit · resets 5pm (Asia/Jerusalem)"
+    },
+    {
+      "at": "2026-12-23T14:28:04.084Z",
+      "workflow": "agent:angle",
+      "agent": "angle",
+      "itemId": null,
+      "error": "Usage limit: You've hit your 5-hour limit · resets 5pm (Asia/Jerusalem)"
+    },
+    {
+      "at": "2026-12-23T14:43:25.515Z",
+      "workflow": "agent:angle",
+      "agent": "angle",
+      "itemId": null,
+      "error": "Usage limit: You've hit your 5-hour limit · resets 5pm (Asia/Jerusalem)"
+    },
+    {
+      "at": "2026-12-23T14:58:47.742Z",
+      "workflow": "agent:angle",
+      "agent": "angle",
+      "itemId": null,
+      "error": "Usage limit: You've hit your 5-hour limit · resets 5pm (Asia/Jerusalem)"
+    }
+  ],
+  "runnerUnavailable": 10,
+  "transitions": [
+    {
+      "itemId": null,
+      "from": "aa52b921537405d0b57e17aae1f80eda5b83893f",
+      "to": "684f0480db8bf1f80415128113a8b4fae4b5194e",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": null,
+      "from": "684f0480db8bf1f80415128113a8b4fae4b5194e",
+      "to": "5d8ec6b12bb0a88cf90bec0ea855acb3502e69d9",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": null,
+      "from": "5d8ec6b12bb0a88cf90bec0ea855acb3502e69d9",
+      "to": "c68f413aaecc0d599e06bd2f59674fd205626213",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": null,
+      "from": "c68f413aaecc0d599e06bd2f59674fd205626213",
+      "to": "f03c32d144e7b049e72c6974268a94ee90ef06c2",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": null,
+      "from": "f03c32d144e7b049e72c6974268a94ee90ef06c2",
+      "to": "b9a46c9764780c2f720b37267512a4cf088dd929",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": null,
+      "from": "b9a46c9764780c2f720b37267512a4cf088dd929",
+      "to": "d7e7f6180adbff5cdff2a2d82771d229a157daa5",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": null,
+      "from": "d7e7f6180adbff5cdff2a2d82771d229a157daa5",
+      "to": "1973a4916a6e34abe6d8cc210f24c9b669c09f1d",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": "ninja-luxe-cafe-grinder-not-grinding-right-fix-or-return",
+      "from": "briefed",
+      "to": "drafted",
+      "by": "writer"
+    },
+    {
+      "itemId": null,
+      "from": "1973a4916a6e34abe6d8cc210f24c9b669c09f1d",
+      "to": "82ec8e87283fc7c9203e3a059256ce4c5a853963",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": "ninja-luxe-cafe-grinder-not-grinding-right-fix-or-return",
+      "from": "drafted",
+      "to": "passed",
+      "by": "post-judge"
+    },
+    {
+      "itemId": null,
+      "from": "82ec8e87283fc7c9203e3a059256ce4c5a853963",
+      "to": "e87bf0816544bd696c78d02eec844ca3a83dc262",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": null,
+      "from": "e87bf0816544bd696c78d02eec844ca3a83dc262",
+      "to": "1dd2c8696510f14f1a262c22a7487a3d9e35d0c8",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": null,
+      "from": "1dd2c8696510f14f1a262c22a7487a3d9e35d0c8",
+      "to": "3e8283cac2761b7cd615bebbaf5720b880a18819",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": null,
+      "from": "3e8283cac2761b7cd615bebbaf5720b880a18819",
+      "to": "d0ba6908ddeccfdcabf590e39ecbed16f0000be5",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": "broken-or-disappointing-pod-machine-what-replaces-it",
+      "from": null,
+      "to": "idea",
+      "by": "idea"
+    },
+    {
+      "itemId": "lelit-dual-boiler-out-of-warranty-fault-diagnose-repair-or-replace",
+      "from": null,
+      "to": "idea",
+      "by": "idea"
+    },
+    {
+      "itemId": "lelit-dual-boiler-out-of-warranty-fault-diagnose-repair-or-replace",
+      "from": "idea",
+      "to": "idea_approved",
+      "by": "idea-judge"
+    },
+    {
+      "itemId": "broken-or-disappointing-pod-machine-what-replaces-it",
+      "from": "idea",
+      "to": "rejected",
+      "by": "idea-judge"
+    },
+    {
+      "itemId": null,
+      "from": "d0ba6908ddeccfdcabf590e39ecbed16f0000be5",
+      "to": "42d50a1e0f2e40c59f74e44992c6fee9d25c72c5",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": "lelit-dual-boiler-out-of-warranty-fault-diagnose-repair-or-replace",
+      "from": "idea_approved",
+      "to": "researched",
+      "by": "research"
+    },
+    {
+      "itemId": "lelit-dual-boiler-out-of-warranty-fault-diagnose-repair-or-replace",
+      "from": "researched",
+      "to": "briefed",
+      "by": "angle"
+    },
+    {
+      "itemId": "lelit-dual-boiler-out-of-warranty-fault-diagnose-repair-or-replace",
+      "from": "briefed",
+      "to": "drafted",
+      "by": "writer"
+    },
+    {
+      "itemId": "lelit-dual-boiler-out-of-warranty-fault-diagnose-repair-or-replace",
+      "from": "drafted",
+      "to": "briefed",
+      "by": "post-judge"
+    },
+    {
+      "itemId": "lelit-dual-boiler-out-of-warranty-fault-diagnose-repair-or-replace",
+      "from": "briefed",
+      "to": "drafted",
+      "by": "writer"
+    },
+    {
+      "itemId": "lelit-dual-boiler-out-of-warranty-fault-diagnose-repair-or-replace",
+      "from": "drafted",
+      "to": "passed",
+      "by": "post-judge"
+    },
+    {
+      "itemId": null,
+      "from": "42d50a1e0f2e40c59f74e44992c6fee9d25c72c5",
+      "to": "20fd4065894eb8e2ebdb35959533ffa286363c71",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": "bean-to-cup-coffee-not-hot-enough-setting-habit-or-switch",
+      "from": null,
+      "to": "idea",
+      "by": "idea"
+    },
+    {
+      "itemId": "bean-to-cup-coffee-not-hot-enough-setting-habit-or-switch",
+      "from": "idea",
+      "to": "idea_approved",
+      "by": "idea-judge"
+    },
+    {
+      "itemId": "bean-to-cup-coffee-not-hot-enough-setting-habit-or-switch",
+      "from": "idea_approved",
+      "to": "researched",
+      "by": "research"
+    },
+    {
+      "itemId": "lelit-dual-boiler-out-of-warranty-fault-diagnose-repair-or-replace",
+      "from": null,
+      "to": "published",
+      "by": "publish-sync"
+    },
+    {
+      "itemId": null,
+      "from": "20fd4065894eb8e2ebdb35959533ffa286363c71",
+      "to": "48068434dd4df4c8b339ceefbbfb7df2ef5b3ec5",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": null,
+      "from": "48068434dd4df4c8b339ceefbbfb7df2ef5b3ec5",
+      "to": "e584d9e4dcec139cea6b2b4d36f24852265eb69c",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": "bean-to-cup-coffee-not-hot-enough-setting-habit-or-switch",
+      "from": "researched",
+      "to": "briefed",
+      "by": "angle"
+    },
+    {
+      "itemId": null,
+      "from": "e584d9e4dcec139cea6b2b4d36f24852265eb69c",
+      "to": "bdb34e481e46af34625def5c337d960e09de8556",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": "bean-to-cup-coffee-not-hot-enough-setting-habit-or-switch",
+      "from": "briefed",
+      "to": "drafted",
+      "by": "writer"
+    },
+    {
+      "itemId": "bean-to-cup-coffee-not-hot-enough-setting-habit-or-switch",
+      "from": "drafted",
+      "to": "briefed",
+      "by": "post-judge"
+    },
+    {
+      "itemId": "bean-to-cup-coffee-not-hot-enough-setting-habit-or-switch",
+      "from": "briefed",
+      "to": "drafted",
+      "by": "writer"
+    },
+    {
+      "itemId": "bean-to-cup-coffee-not-hot-enough-setting-habit-or-switch",
+      "from": "drafted",
+      "to": "passed",
+      "by": "post-judge"
+    },
+    {
+      "itemId": null,
+      "from": "bdb34e481e46af34625def5c337d960e09de8556",
+      "to": "2dbbeb89870e6ec97c3562b1f71629d10c2d55ca",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": null,
+      "from": "2dbbeb89870e6ec97c3562b1f71629d10c2d55ca",
+      "to": "1028d856b474caff57082e4589f4121f211fb574",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": null,
+      "from": "1028d856b474caff57082e4589f4121f211fb574",
+      "to": "b4fcf39c75a08c67f152ebdc095287ddc74e2c54",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": null,
+      "from": "b4fcf39c75a08c67f152ebdc095287ddc74e2c54",
+      "to": "e6ae7763bd95f6530f6bea9ac400d9f1288d58c8",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": null,
+      "from": "e6ae7763bd95f6530f6bea9ac400d9f1288d58c8",
+      "to": "f9b0658d1e016e6ccf61602ee74365efbb73f08f",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": null,
+      "from": "f9b0658d1e016e6ccf61602ee74365efbb73f08f",
+      "to": "c1145689cee431eefb799ecc18d48546b92cc731",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": null,
+      "from": "c1145689cee431eefb799ecc18d48546b92cc731",
+      "to": "f38a0dae4575428e20b15236459206d5451bfe5a",
+      "by": "catalog-sync"
+    }
+  ],
+  "focus": [
+    {
+      "status": "completed",
+      "trigger": "idea queue empty",
+      "added": [],
+      "removed": [],
+      "error": null
+    }
+  ]
+}
