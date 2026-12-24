@@ -23,6 +23,7 @@
     "report": "node engine/report/cli.mjs",
     "analytics": "node ops/analytics.mjs",
     "site:build:production": "SITE_MODE=production astro build --root site",
+    "site:audit": "node site/lib/audit-cli.mjs",
     "library": "node engine/library/cli.mjs"
   },
   "dependencies": {

@@ -13,6 +13,6 @@ const { data, t, SITE_URL } = await site();
 const name = t.hubName({ site: data.site, market, hub });
 const count = hub.guides.filter((p) => p.markets?.includes(market.id)).length;
 ---
-<Base title={`${name} guides: fixes, upgrades and when to keep it | ${data.site.name}`} description={`${count} guides for the ${name}: what to fix for free, when an upgrade is worth it, and when to keep what you have.`} path={t.hubPathFor(market, hub)} market={market}>
+<Base title={`${name} guides | ${data.site.name}`} description={`${count} guides for the ${name}: what to fix for free, when an upgrade is worth it, and when to keep what you have.`} path={t.hubPathFor(market, hub)} market={market}>
   <Fragment set:html={t.hubPage({ site: data.site, market, hub, siteUrl: SITE_URL })} />
 </Base>

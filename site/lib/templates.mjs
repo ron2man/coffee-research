@@ -124,6 +124,13 @@ function hubLinks({ site, market, category }) {
 
 export const hubName = ({ site, market, hub }) => resolveTokens(hub.label, { site, market, links: false });
 
+/** Search-result description for a category page or the all-guides page: what's there, in a line. */
+export function categoryDescription({ market, posts, category }) {
+  const n = posts.filter((p) => p.markets?.includes(market.id) && (!category || p.category === category.id)).length;
+  const subject = category ? category.label.toLowerCase() : 'home espresso machines, grinders and accessories';
+  return `${n} guides on ${subject}: what to fix for free, when an upgrade is worth it, and when to keep what you have.`;
+}
+
 export function guideListPage({ site, market, posts, category }) {
   const list = posts.filter((p) => p.markets.includes(market.id) && (!category || p.category === category.id)).sort(byDate);
   return `<section class="wrap list-page">
