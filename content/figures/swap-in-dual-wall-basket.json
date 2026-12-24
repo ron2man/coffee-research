@@ -1,0 +1,33 @@
+{
+  "id": "swap-in-dual-wall-basket",
+  "alt": "Line drawing of a portafilter with a basket already fitted, a second basket with a double wall in red beside it with a dashed arrow showing the swap, and a cup under the spouts with a red crema layer on top.",
+  "caption": "Swap the basket before your first pre-ground shot, then look for crema.",
+  "key": [
+    {
+      "text": "**Basket in the portafilter.** The 2-cup single-wall basket comes fitted here, and it's meant for freshly ground beans.",
+      "claimIds": [
+        "sage-bambino/us-single-wall-installed",
+        "bambino-plus/single-wall-installed",
+        "sage-bambino/us-basket-use"
+      ]
+    },
+    {
+      "text": "**Dual-wall basket.** Packed separately. Fit it for pre-ground coffee: the manuals say it regulates the pressure.",
+      "claimIds": [
+        "sage-bambino/us-single-wall-installed",
+        "bambino-plus/single-wall-installed",
+        "sage-bambino/gb-basket-use",
+        "bambino-plus/us-dose-tamp-basket-use"
+      ]
+    },
+    {
+      "text": "**Crema.** No crema? One manual edition lists a single-wall basket used with pre-ground as a cause. Use the dual-wall basket.",
+      "claimIds": [
+        "bambino-plus/gb-no-crema-single-wall-preground"
+      ]
+    }
+  ],
+  "itemId": "pod-to-espresso-without-grinder-pre-ground",
+  "by": "diagrammer",
+  "at": "2026-12-24T08:36:25.808Z"
+}
