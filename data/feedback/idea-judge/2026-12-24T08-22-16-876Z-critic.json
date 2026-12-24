@@ -1,0 +1,86 @@
+{
+  "id": "2026-12-24T08-22-16-876Z-critic",
+  "agent": "idea-judge",
+  "source": "critic",
+  "at": "2026-12-24T08:22:16.876Z",
+  "itemIds": [
+    "ninja-luxe-cafe-grinder-not-grinding-right-fix-or-return",
+    "lelit-dual-boiler-out-of-warranty-fault-diagnose-repair-or-replace",
+    "broken-or-disappointing-pod-machine-what-replaces-it",
+    "bean-to-cup-coffee-not-hot-enough-setting-habit-or-switch",
+    "built-in-grinder-owner-premium-grinder-for-milk-drinks"
+  ],
+  "findings": [
+    {
+      "severity": "major",
+      "itemIds": [
+        "lelit-dual-boiler-out-of-warranty-fault-diagnose-repair-or-replace"
+      ],
+      "problem": "The Lelit card advanced even though it fails the borderline rule. Its demand is 3, all from Coffee Time (one site). Its evidenceFeasibility is 3 and its total is 20, but the rule needs at least 22. The niche notes also say Coffee Time alone means the borderline rule applies. The next day the judge rejected built-in-grinder-owner-premium-grinder-for-milk-drinks under this exact rule. The advance also hands research a symptom-to-part mapping that has no source. I can't tell whether the rule was already in the prompt on 2026-12-23. Either way, under the current instructions this item should not be in idea_approved.",
+      "evidence": "Advance reason: 'Advanced at exactly 20/30: four recent verified Coffee Time threads ... (one site, so demand stays at 3)'. Scores: 3, 4, 3, 3, 3, 4. Grinder card on 2026-12-24: 'Rejected under the borderline rule: the only counted demand is one Coffee Time thread'.",
+      "suggestion": "Before you advance any card, run the borderline check explicitly: one site for demand plus feasibility 3 means the total must be at least 22 and competitorGap at least 4 on an opened page. Write in the reason that the check passed. A human may want to reopen or park the Lelit item."
+    },
+    {
+      "severity": "major",
+      "itemIds": [
+        "lelit-dual-boiler-out-of-warranty-fault-diagnose-repair-or-replace"
+      ],
+      "problem": "The feasibility attempts included a guessed URL, and the judge never ran the site-restricted manualslib.mx search the niche notes ask for. It then passed that search on to research as the next step instead of doing it itself.",
+      "evidence": "recentRuns 2026-12-23T11: a fetch of 'https://www.manualslib.mx/manual/' returned 404, and none of the three searches is site-restricted to manualslib. The feasibility reason says: 'research should open the Lelit PL92T manual and extended manual on manualslib next'.",
+      "suggestion": "Search with 'site:manualslib.mx <maker> <model>' before you fetch any manualslib URL. Never fetch a bare path you guessed. If the search finds the manual, open it before you cap the score."
+    },
+    {
+      "severity": "major",
+      "itemIds": [
+        "lelit-dual-boiler-out-of-warranty-fault-diagnose-repair-or-replace"
+      ],
+      "problem": "Signals that match the trigger only partly were counted. The card's trigger is an out-of-warranty fault with a repair-or-replace decision. The judge's own note says only one of the four threads asks that question, yet all four were counted.",
+      "evidence": "demandEvidence: 'only 3563 asks the repair-or-replace question, the rest ask for a diagnosis'. d/3639 asks for a repairer in Hampshire. My check confirmed that d/3563 does raise both options.",
+      "suggestion": "If your own note says a signal lacks part of the trigger, move it to 'related, not counted' and recount. You can count a diagnosis-only thread only when the card's trigger explicitly includes diagnosis without the repair-or-replace choice, and then the reason has to say so."
+    },
+    {
+      "severity": "minor",
+      "itemIds": [
+        "bean-to-cup-coffee-not-hot-enough-setting-habit-or-switch"
+      ],
+      "problem": "One of the two counted signals doesn't show that the asker owns a bean-to-cup machine. The other comes from a Ninja owner, and the Ninja Luxe-type machines are manual espresso machines with a built-in grinder, not strictly bean-to-cup. The outcome still holds, because feasibility 4 rests on the De'Longhi FAQ I verified. But research may inherit two owner reports where there is really one clear match.",
+      "evidence": "demandEvidence: 'the post does not name the machine, a De'Longhi Revelia is only implied in a later post' and 'a Ninja owner says ... hot but not hot hot'.",
+      "suggestion": "When the signal doesn't establish the asker's machine type, file it under 'related, not counted', or say in the count which card reader it matches."
+    },
+    {
+      "severity": "minor",
+      "itemIds": [
+        "built-in-grinder-owner-premium-grinder-for-milk-drinks"
+      ],
+      "problem": "The run was thin: 2 searches and 1 fetch. When the Tom's Guide body didn't render, the judge didn't open the Whole Latte Love roundup it had seen in the snippet, or any other competitor page. The rejection is still right, since the demand is single-site and feasibility is 2, but competitorGap stayed unverified when one more fetch could have settled it.",
+      "evidence": "recentRuns 2026-12-24T08: fetches 1. competitorGap: 'A Whole Latte Love roundup, also seen only in the snippet'.",
+      "suggestion": "If the competitor page you named turns out to be unreadable, open the next-ranked result before you settle on 'from the search snippet'."
+    },
+    {
+      "severity": "minor",
+      "itemIds": [],
+      "problem": "The open finding that StructuredOutput's first call arrives as a serialized string doesn't show up in this batch. All five recent runs returned with error null. The logging finding (successful fetches marked as failed) also looks mostly fixed: each failed entry in these runs is a real 403, 404 or 530, or a Tom's Guide page with no body.",
+      "evidence": "recentRuns 2026-12-21T17 to 2026-12-24T08: status 'returned', error null, and no __unparsedToolInput in any run.",
+      "suggestion": "Tuner: consider closing the string-serialization finding and the fetch-logging finding, or downgrade them to watch items."
+    }
+  ],
+  "addressedBy": null,
+  "summary": "Signal and source descriptions are accurate. I checked the De'Longhi UK FAQ 33609 (70-80C at the spout, a 20-minute warm-up, run hot water first) and Coffee Time d/3563 (2025-11-18, an Elizabeth dead after a wrong-prong repair, the owner asking whether to repair or sell). Both say what the judge said they say, and the rejections give re-score conditions that point to venues that work. The main problem is that the borderline rule isn't applied consistently: the Lelit card advanced at exactly 20 with single-site Coffee Time demand and feasibility 3. That is the profile the rule rejects, and the judge rejected the grinder card a day later for the same profile.",
+  "keep": [
+    "Accurate source descriptions. The De'Longhi UK FAQ 33609 gives 70-80C at the spout plus the 20-minute warm-up and the run-hot-water step, exactly as the judge wrote. Coffee Time d/3563 (2025-11-18) matches its description.",
+    "The judge flags card misattributions for research, for example 'the Magnifica Evo Next page blames cooled internal circuits ... it does not give 70-80C'.",
+    "Feasibility attempts listed one by one with their failure modes, as on the Ninja card (four named attempts and the next page to open).",
+    "Rejections that name re-score venues that work (a Reddit post via the archive, coffeeforums.com, CoffeeGeek) and never ask for Home-Barista or Coffee Forums UK.",
+    "Overlap rejections that suggest a narrower rework ('Rework it around the new trigger only ... and link the milk guide').",
+    "Market labels taken from markers in the text ('UK/EU (Sage name)', 'Woot ships only to the US', 'prices in GBP').",
+    "Focus used only as a tiebreak and never as a reason to reject."
+  ],
+  "promptChanges": [
+    "In Choosing: Before you set outcome to advance, write one line in the reason that states the borderline check: 'demand sites: N; feasibility: X; total: T'. If N is 1, X is 3 and T is under 22, the outcome must be reject.",
+    "In step 3: Search with a site-restricted query before you fetch any manual or support URL. A URL you guessed (or a bare site path) doesn't count as an attempt toward the cap.",
+    "In step 3: If you know which page research should open next, try to open it yourself first, since it is usually the attempt that decides the cap.",
+    "In step 1: A thread that asks for a diagnosis or a repairer but not the card's decision counts only if the card's trigger names that need. Otherwise it goes under 'related, not counted'.",
+    "In step 1: If a signal doesn't show the asker owns the card's kind of setup, don't count it.",
+    "In step 2: If the competitor page you named doesn't render, open the next-ranked result before you fall back to 'from the search snippet'."
+  ]
+}
