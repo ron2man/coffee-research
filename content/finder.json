@@ -1,37 +1,467 @@
 {
-  "description": "Setup finder on the home page: one optional question at a time. Answers form a profile that guide lists filter (use: filter) or sort (use: rank) by. Guides say which setups they fit in their frontmatter `setup` (and, for questions with tagFrom: productIds, from their productIds). Labels may use {{product:id}} tokens; they resolve per market.",
+  "description": "Setup finder on the home page: one optional question at a time. Answers form a profile that guide lists filter (use: filter) or sort (use: rank) by. Guides say which setups they fit in their frontmatter `setup` (and, for questions with tagFrom: productIds, from their productIds). Labels may use {{product:id}} tokens; they resolve per market. An option may add a third entry, {\"products\": [...], \"guides\": [...]}: under tagFrom productIds, the products that mean that option (default: its value); and guides (slugs) that get that option as a tag, so guides are placed here without touching their files. Keep it current as guides are published: `npm run finder` lists guides the finder can't place.",
   "questions": [
     {
-      "key": "brew", "text": "What do you make coffee with?", "use": "filter",
-      "options": [["espresso", "An espresso machine"], ["b2c", "A bean-to-cup machine"], ["capsule", "A capsule machine"], ["none", "Nothing yet, I’m shopping"]]
+      "key": "brew",
+      "text": "What do you make coffee with?",
+      "use": "filter",
+      "options": [
+        [
+          "espresso",
+          "An espresso machine",
+          {
+            "guides": [
+              "grinder-shot-times-swing-check-before-upgrading",
+              "hopper-grinder-under-wall-cabinet-clearance",
+              "mid-range-grinder-pricier-upgrade-worth-it",
+              "hard-water-stop-bottled-countertop-ro-or-keep-bottles",
+              "barista-express-impress-or-automatic-machine-for-milk-drinks"
+            ]
+          }
+        ],
+        [
+          "b2c",
+          "A bean-to-cup machine",
+          {
+            "guides": [
+              "hard-water-stop-bottled-countertop-ro-or-keep-bottles",
+              "barista-express-impress-or-automatic-machine-for-milk-drinks"
+            ]
+          }
+        ],
+        [
+          "capsule",
+          "A capsule machine",
+          {
+            "guides": [
+              "hard-water-stop-bottled-countertop-ro-or-keep-bottles",
+              "pod-to-espresso-without-grinder-pre-ground"
+            ]
+          }
+        ],
+        [
+          "none",
+          "Nothing yet, I’m shopping",
+          {
+            "guides": [
+              "first-espresso-setup-bambino-plus-grinder-or-all-in-one",
+              "pod-to-espresso-without-grinder-pre-ground",
+              "barista-express-impress-or-automatic-machine-for-milk-drinks"
+            ]
+          }
+        ]
+      ]
     },
     {
-      "key": "model", "text": "Which espresso machine?", "use": "filter", "tagFrom": "productIds", "showIf": { "brew": ["espresso"] },
-      "options": [["barista-express", "{{product:barista-express}}"], ["barista-pro", "{{product:barista-pro}}"], ["bambino", "Bambino or Bambino Plus"], ["other", "Another machine"]]
+      "key": "model",
+      "text": "Which espresso machine?",
+      "use": "filter",
+      "tagFrom": "productIds",
+      "showIf": {
+        "brew": [
+          "espresso"
+        ]
+      },
+      "options": [
+        [
+          "barista-express",
+          "{{product:barista-express}}"
+        ],
+        [
+          "barista-pro",
+          "{{product:barista-pro}}",
+          {
+            "guides": [
+              "barista-express-pro-sour-bitter-what-to-change-first",
+              "fast-heat-up-machine-unplanned-coffee-real-ready-time",
+              "upgrade-from-barista-express-worth-it"
+            ]
+          }
+        ],
+        [
+          "impress-touch",
+          "Barista Express Impress or Barista Touch",
+          {
+            "products": [
+              "breville-barista-express-impress",
+              "breville-barista-touch"
+            ],
+            "hub": "Barista Express Impress and Barista Touch"
+          }
+        ],
+        [
+          "bambino",
+          "Bambino or Bambino Plus",
+          {
+            "products": [
+              "sage-bambino",
+              "bambino-plus"
+            ],
+            "guides": [
+              "grinder-shot-times-swing-check-before-upgrading",
+              "mid-range-grinder-pricier-upgrade-worth-it",
+              "hopper-grinder-under-wall-cabinet-clearance"
+            ],
+            "hub": "Bambino and Bambino Plus"
+          }
+        ],
+        [
+          "oracle",
+          "Oracle, Oracle Jet or Dual Boiler",
+          {
+            "products": [
+              "breville-oracle",
+              "breville-oracle-touch",
+              "breville-oracle-jet",
+              "breville-oracle-dual-boiler",
+              "sage-dual-boiler"
+            ],
+            "hub": "Oracle, Oracle Jet and Dual Boiler"
+          }
+        ],
+        [
+          "lelit",
+          "A Lelit (Elizabeth, Bianca, Mara X, Victoria, Anna)",
+          {
+            "products": [
+              "lelit-elizabeth",
+              "lelit-bianca",
+              "lelit-marax",
+              "lelit-victoria",
+              "lelit-anna"
+            ],
+            "guides": [
+              "grinder-shot-times-swing-check-before-upgrading",
+              "mid-range-grinder-pricier-upgrade-worth-it",
+              "hopper-grinder-under-wall-cabinet-clearance"
+            ],
+            "hub": "Lelit machines"
+          }
+        ],
+        [
+          "gaggia",
+          "Gaggia Classic",
+          {
+            "products": [
+              "gaggia-classic-e24"
+            ],
+            "guides": [
+              "grinder-shot-times-swing-check-before-upgrading",
+              "mid-range-grinder-pricier-upgrade-worth-it",
+              "hopper-grinder-under-wall-cabinet-clearance"
+            ],
+            "hub": "Gaggia Classic"
+          }
+        ],
+        [
+          "dedica",
+          "De’Longhi Dedica",
+          {
+            "products": [
+              "delonghi-dedica"
+            ],
+            "guides": [
+              "grinder-shot-times-swing-check-before-upgrading",
+              "mid-range-grinder-pricier-upgrade-worth-it",
+              "hopper-grinder-under-wall-cabinet-clearance"
+            ],
+            "hub": "De’Longhi Dedica"
+          }
+        ],
+        [
+          "ninja",
+          "Ninja Luxe Café",
+          {
+            "products": [
+              "ninja-luxe-cafe-premier"
+            ],
+            "hub": "Ninja Luxe Café"
+          }
+        ],
+        [
+          "other",
+          "Another machine",
+          {
+            "guides": [
+              "grinder-shot-times-swing-check-before-upgrading",
+              "mid-range-grinder-pricier-upgrade-worth-it",
+              "hopper-grinder-under-wall-cabinet-clearance"
+            ]
+          }
+        ]
+      ]
     },
     {
-      "key": "pods", "text": "Which capsule system?", "use": "filter", "showIf": { "brew": ["capsule"] },
-      "options": [["nespresso-original", "Nespresso Original"], ["nespresso-vertuo", "Nespresso Vertuo"], ["dolce-gusto", "Dolce Gusto"], ["other", "Another system"]]
+      "key": "pods",
+      "text": "Which capsule system?",
+      "use": "filter",
+      "showIf": {
+        "brew": [
+          "capsule"
+        ]
+      },
+      "options": [
+        [
+          "nespresso-original",
+          "Nespresso Original"
+        ],
+        [
+          "nespresso-vertuo",
+          "Nespresso Vertuo"
+        ],
+        [
+          "dolce-gusto",
+          "Dolce Gusto"
+        ],
+        [
+          "other",
+          "Another system"
+        ]
+      ]
     },
     {
-      "key": "grinder", "text": "Do you grind your own beans?", "use": "filter", "showIf": { "model": ["bambino", "other"] },
-      "options": [["separate", "Yes, with a separate grinder"], ["preground", "I buy pre-ground"], ["thinking", "Not yet, thinking about one"]]
+      "key": "grinder",
+      "text": "Do you grind your own beans?",
+      "use": "filter",
+      "showIf": {
+        "model": [
+          "bambino",
+          "lelit",
+          "gaggia",
+          "dedica",
+          "other"
+        ]
+      },
+      "options": [
+        [
+          "separate",
+          "Yes, with a separate grinder"
+        ],
+        [
+          "preground",
+          "I buy pre-ground"
+        ],
+        [
+          "thinking",
+          "Not yet, thinking about one"
+        ]
+      ]
     },
     {
-      "key": "beans", "text": "What beans do you like?", "use": "rank", "showIf": { "brew": ["espresso", "b2c", "none"] },
-      "options": [["light", "Light and fruity"], ["medium", "Medium and balanced"], ["dark", "Dark and chocolatey"], ["unsure", "No idea yet"]]
+      "key": "beans",
+      "text": "What beans do you like?",
+      "use": "rank",
+      "showIf": {
+        "brew": [
+          "espresso",
+          "b2c",
+          "none"
+        ]
+      },
+      "options": [
+        [
+          "light",
+          "Light and fruity"
+        ],
+        [
+          "medium",
+          "Medium and balanced"
+        ],
+        [
+          "dark",
+          "Dark and chocolatey"
+        ],
+        [
+          "unsure",
+          "No idea yet"
+        ]
+      ]
     },
     {
-      "key": "drink", "text": "What do you drink most?", "use": "rank",
-      "options": [["straight", "Espresso, straight"], ["milk", "Milk drinks"], ["both", "Both"]]
+      "key": "drink",
+      "text": "What do you drink most?",
+      "use": "rank",
+      "options": [
+        [
+          "straight",
+          "Espresso, straight"
+        ],
+        [
+          "milk",
+          "Milk drinks",
+          {
+            "guides": [
+              "barista-express-impress-or-automatic-machine-for-milk-drinks",
+              "bambino-plus-auto-steam-failing-fix-or-replace"
+            ]
+          }
+        ],
+        [
+          "both",
+          "Both"
+        ]
+      ]
     },
     {
-      "key": "goal", "text": "What brings you here today?", "use": "rank",
-      "options": [["problem", "Something isn’t right"], ["upgrade", "Thinking of upgrading"], ["better", "I want better coffee"], ["looking", "Just looking"]]
+      "key": "goal",
+      "text": "What brings you here today?",
+      "use": "filter",
+      "options": [
+        [
+          "problem",
+          "Something isn’t right"
+        ],
+        [
+          "upgrade",
+          "Thinking of upgrading",
+          {
+            "guides": [
+              "upgrade-from-barista-express-worth-it",
+              "working-oracle-or-dual-boiler-upgrade-worth-it",
+              "dedica-owner-move-up-at-800-or-keep",
+              "mid-range-grinder-pricier-upgrade-worth-it",
+              "grinder-for-barista-express-and-pro",
+              "built-in-grinder-idle-keep-machine-or-switch",
+              "grinder-shot-times-swing-check-before-upgrading",
+              "fast-heat-up-machine-unplanned-coffee-real-ready-time"
+            ]
+          }
+        ],
+        [
+          "better",
+          "I want better coffee",
+          {
+            "guides": [
+              "bambino-leave-pressurized-basket-for-your-grinder",
+              "pod-to-espresso-without-grinder-pre-ground",
+              "first-espresso-setup-bambino-plus-grinder-or-all-in-one",
+              "hard-water-stop-bottled-countertop-ro-or-keep-bottles",
+              "smart-grinder-pro-dosing-funnel-fit",
+              "oracle-aftermarket-shower-screen-portafilter-fit",
+              "oracle-jet-single-basket-dial-in",
+              "barista-express-impress-or-automatic-machine-for-milk-drinks",
+              "hopper-grinder-under-wall-cabinet-clearance"
+            ]
+          }
+        ],
+        [
+          "looking",
+          "Just looking",
+          {
+            "all": true
+          }
+        ]
+      ]
     },
     {
-      "key": "symptom", "text": "What’s going on?", "use": "rank", "showIf": { "goal": ["problem"], "brew": ["espresso"] },
-      "options": [["fast-sour", "Shots run fast and sour"], ["maintenance-light", "The clean or descale light is on"], ["grinder-too-coarse", "Grinder won’t go any finer"], ["other", "Something else"]]
+      "key": "symptom",
+      "text": "What’s going on?",
+      "use": "rank",
+      "showIf": {
+        "goal": [
+          "problem"
+        ],
+        "brew": [
+          "espresso"
+        ]
+      },
+      "options": [
+        [
+          "fast-sour",
+          "Shots run fast and sour",
+          {
+            "guides": [
+              "barista-express-pro-sour-bitter-what-to-change-first",
+              "barista-express-pro-grinder-too-fast-at-setting-1",
+              "oracle-jet-single-basket-dial-in"
+            ]
+          }
+        ],
+        [
+          "bitter",
+          "Shots taste bitter",
+          {
+            "guides": [
+              "lelit-elizabeth-bitter-shots-grind-or-sensor",
+              "barista-express-pro-sour-bitter-what-to-change-first"
+            ]
+          }
+        ],
+        [
+          "no-water",
+          "Little or no water through the coffee",
+          {
+            "guides": [
+              "bambino-little-or-no-water-through-coffee",
+              "gaggia-classic-no-pressure-pump-solenoid-or-blockage"
+            ]
+          }
+        ],
+        [
+          "shot-timing",
+          "The shot starts late or stops early",
+          {
+            "guides": [
+              "barista-pro-stops-after-seconds-three-beeps",
+              "bambino-shot-start-time-normal-grind-or-reprogram"
+            ]
+          }
+        ],
+        [
+          "maintenance-light",
+          "The clean or descale light is on",
+          {
+            "guides": [
+              "barista-express-pro-clean-descale-routine"
+            ]
+          }
+        ],
+        [
+          "grinder-too-coarse",
+          "Grinder won’t go any finer",
+          {
+            "guides": [
+              "barista-express-pro-grinder-too-fast-at-setting-1",
+              "smart-grinder-pro-too-coarse-at-finest-setting"
+            ]
+          }
+        ],
+        [
+          "grinder-stopped",
+          "The grinder stopped, jams or grinds oddly",
+          {
+            "guides": [
+              "builtin-grinder-stopped-clear-it-or-call-support",
+              "ninja-luxe-cafe-grinder-not-grinding-right-fix-or-return"
+            ]
+          }
+        ],
+        [
+          "steam",
+          "Steam or milk isn’t right",
+          {
+            "guides": [
+              "bambino-plus-auto-steam-failing-fix-or-replace"
+            ]
+          }
+        ],
+        [
+          "ageing",
+          "An older machine is slow to heat or faulty",
+          {
+            "guides": [
+              "ageing-mara-x-slow-heat-up-which-part-first",
+              "ageing-oracle-touch-repair-or-replace",
+              "lelit-elizabeth-bianca-fault-repair-or-sell",
+              "breville-sage-warranty-repair-same-fault-refund-or-replace"
+            ]
+          }
+        ],
+        [
+          "other",
+          "Something else"
+        ]
+      ]
     }
   ]
 }

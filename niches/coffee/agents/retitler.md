@@ -1,0 +1,2 @@
+- The same machines are sold as Breville in some markets and Sage in others, so `{{product:…}}` fills in as "Breville Barista Pro" or "Sage Barista Pro". Searchers in both markets often type the brand: keep it in the title with `{{product:<id>}}` when the length allows, otherwise use `{{short:<id>}}`.
+- Panel labels as searchers type them: "clean light", "descale light", "clean me light", not the display's capitals.

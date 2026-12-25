@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 1,
+  "id": "measured-group-water-cooler-than-set-normal-offset-or-fault",
+  "type": "new-post",
+  "niche": "coffee",
+  "status": "rejected",
+  "attempts": 0,
+  "revisions": 0,
+  "createdAt": "2026-12-24T10:00:10.096Z",
+  "updatedAt": "2026-12-24T10:01:39.768Z",
+  "artifacts": {
+    "idea": "data/ideas/measured-group-water-cooler-than-set-normal-offset-or-fault.json",
+    "idea-judge": "data/idea-scores/measured-group-water-cooler-than-set-normal-offset-or-fault.json"
+  },
+  "history": [
+    {
+      "at": "2026-12-24T10:00:10.096Z",
+      "from": null,
+      "to": "idea",
+      "by": "idea",
+      "reason": "generated"
+    },
+    {
+      "at": "2026-12-24T10:01:39.768Z",
+      "from": "idea",
+      "to": "rejected",
+      "by": "idea-judge",
+      "reason": "Needs a second venue or a readable primary source; re-score when the collector brings more. Demand is two Coffee Time threads (one site), and no Lelit page I opened explains the offset or a normal set-versus-measured gap, so the total of 20 is under the 22 the borderline rule needs."
+    }
+  ]
+}

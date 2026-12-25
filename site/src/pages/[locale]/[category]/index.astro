@@ -10,6 +10,6 @@ export async function getStaticPaths() {
 const { market, category } = Astro.props;
 const { data, t } = await site();
 ---
-<Base title={`${category.label} | ${data.site.name}`} description={`Every ${data.site.name} guide about ${category.label.toLowerCase()}.`} path={`/${market.locale}/${category.id}/`} market={market}>
+<Base title={`${category.label} | ${data.site.name}`} description={t.categoryDescription({ site: data.site, market, posts: data.listedPosts, category })} path={`/${market.locale}/${category.id}/`} market={market}>
   <Fragment set:html={t.guideListPage({ site: data.site, market, posts: data.listedPosts, category })} />
 </Base>

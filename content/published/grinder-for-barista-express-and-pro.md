@@ -9,10 +9,11 @@ category: "grinders"
 primaryQuery: "best standalone grinder for barista express"
 relatedQueries: ["do I need a separate grinder for barista express","barista pro built in grinder not fine enough","smart grinder pro vs barista express grinder","grinder upgrade for barista express","barista express upper burr replacement"]
 publishedAt: "2026-11-28"
-updatedAt: "2026-11-28"
+updatedAt: "2026-12-24"
 productIds: ["barista-express","barista-pro","breville-smart-grinder-pro","baratza-encore-esp","turin-df54"]
 offerIds: ["turin-df54","baratza-encore-esp"]
 tools: ["grind-fault-tree","barista-standalone-grinder-picker"]
+image: {"illustration":"four-ticks-before-grinder"}
 claimsFile: "content/published/grinder-for-barista-express-and-pro.claims.json"
 disclosure: true
 ---
@@ -20,6 +21,8 @@ disclosure: true
 If the built-in grinder on your {{product:barista-express}} or {{product:barista-pro}} seems to have given up, don't buy anything yet. Four free checks come first, and a new upper burr is the cheapest fix after that. If the grinder still can't keep up, skip {{product:breville-smart-grinder-pro}} and decide on one question: should the new grinder outlive this machine? If yes, get {{product:turin-df54}}. If you're keeping this machine and want something simple, get {{product:baratza-encore-esp}}.
 
 ## The four free checks
+
+{{figure four-free-grinder-checks}}
 
 The manual's troubleshooting table lists three causes for "espresso runs out too quickly": the grind is too coarse, there's too little coffee in the basket, or the tamp is too light. The burrs aren't on that list. So go through these in order and pull a shot after each one:
 

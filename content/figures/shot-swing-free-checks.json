@@ -1,0 +1,36 @@
+{
+  "id": "shot-swing-free-checks",
+  "alt": "Line drawing of a generic grinder with a cup under its outlet, next to a cup on a scale. In red: the scale's display, the zero mark on the grind dial, a few grounds falling from the outlet, and the bean level in the hopper.",
+  "caption": "The four free checks, in the order the guide runs them.",
+  "key": [
+    {
+      "text": "**Scale.** Weigh dose and yield on every shot: the manual says dose weight and clean filters affect flow, not just the grind.",
+      "claimIds": [
+        "mazzer-philos/percolation-conditions"
+      ]
+    },
+    {
+      "text": "**Grind dial and its zero.** Recalibrate after a grind change, deep clean or burr work. If your manual has no procedure, ask the dealer.",
+      "claimIds": [
+        "niche-zero/calibration-when",
+        "niche-zero/calibration-zero-point",
+        "eureka-mignon-specialita/no-user-calibration-procedure"
+      ]
+    },
+    {
+      "text": "**Grind outlet.** If the second back-to-back shot runs faster, purge 2 or 3 g before the first, as one owner suggests, then compare.",
+      "claimIds": [
+        "niche-zero/owner-second-shot-faster"
+      ]
+    },
+    {
+      "text": "**Hopper.** If times change as the beans run down, keep it topped up or weigh out single doses.",
+      "claimIds": [
+        "eureka-atom-75/owner-hopper-level"
+      ]
+    }
+  ],
+  "itemId": "grinder-shot-times-swing-check-before-upgrading",
+  "by": "diagrammer",
+  "at": "2026-12-24T11:54:03.205Z"
+}

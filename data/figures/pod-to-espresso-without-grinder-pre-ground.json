@@ -1,0 +1,34 @@
+{
+  "figure": {
+    "id": "swap-in-dual-wall-basket",
+    "alt": "Line drawing of a portafilter with a basket already fitted, a second basket with a double wall in red beside it with a dashed arrow showing the swap, and a cup under the spouts with a red crema layer on top.",
+    "caption": "Swap the basket before your first pre-ground shot, then look for crema.",
+    "key": [
+      {
+        "text": "**Basket in the portafilter.** The 2-cup single-wall basket comes fitted here, and it's meant for freshly ground beans.",
+        "claimIds": [
+          "sage-bambino/us-single-wall-installed",
+          "bambino-plus/single-wall-installed",
+          "sage-bambino/us-basket-use"
+        ]
+      },
+      {
+        "text": "**Dual-wall basket.** Packed separately. Fit it for pre-ground coffee: the manuals say it regulates the pressure.",
+        "claimIds": [
+          "sage-bambino/us-single-wall-installed",
+          "bambino-plus/single-wall-installed",
+          "sage-bambino/gb-basket-use",
+          "bambino-plus/us-dose-tamp-basket-use"
+        ]
+      },
+      {
+        "text": "**Crema.** No crema? One manual edition lists a single-wall basket used with pre-ground as a cause. Use the dual-wall basket.",
+        "claimIds": [
+          "bambino-plus/gb-no-crema-single-wall-preground"
+        ]
+      }
+    ],
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 480 290\" width=\"480\" height=\"290\" fill=\"none\" stroke=\"#111\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n<path d=\"M140 80h140v40a20 20 0 0 1-20 20h-100a20 20 0 0 1-20-20z\"/><path d=\"M140 94H40a12 12 0 0 0 0 24h100\"/><path d=\"M200 140v14M188 154h24\"/>\n<path d=\"M152 76v34a10 10 0 0 0 10 10h96a10 10 0 0 0 10-10V76\" fill=\"#f5f2ec\"/><path d=\"M134 76h152\"/>\n<path d=\"M320 64h140\" stroke=\"#d92b22\"/><path d=\"M336 64v36a10 10 0 0 0 10 10h88a10 10 0 0 0 10-10V64\" stroke=\"#d92b22\"/><path d=\"M348 64v28a8 8 0 0 0 8 8h64a8 8 0 0 0 8-8V64\" stroke=\"#d92b22\" stroke-width=\"3\"/>\n<path d=\"M390 52C390 18 210 18 210 60\" stroke-width=\"2\" stroke-dasharray=\"4 8\"/><path d=\"M202 52l8 10 8-10\" stroke-width=\"3\"/>\n<path d=\"M200 164v24\" stroke-width=\"3\" stroke-dasharray=\"2 8\"/>\n<path d=\"M160 200h80l-8 60h-64z\"/><path d=\"M238 214h10a10 10 0 0 1 0 20h-12\"/><path d=\"M164 212h72\" stroke=\"#d92b22\" stroke-width=\"7\"/>\n<path d=\"M140 76L124 62\" stroke-width=\"2\"/>\n<circle cx=\"110\" cy=\"50\" r=\"16\" fill=\"#111\" stroke=\"none\"/><text x=\"110\" y=\"57\" text-anchor=\"middle\" font-family=\"Helvetica, Arial, sans-serif\" font-size=\"20\" font-weight=\"700\" fill=\"#fff\" stroke=\"none\">1</text>\n<path d=\"M390 114L390 134\" stroke-width=\"2\"/>\n<circle cx=\"390\" cy=\"150\" r=\"16\" fill=\"#111\" stroke=\"none\"/><text x=\"390\" y=\"157\" text-anchor=\"middle\" font-family=\"Helvetica, Arial, sans-serif\" font-size=\"20\" font-weight=\"700\" fill=\"#fff\" stroke=\"none\">2</text>\n<path d=\"M158 212L116 212\" stroke-width=\"2\"/>\n<circle cx=\"100\" cy=\"212\" r=\"16\" fill=\"#111\" stroke=\"none\"/><text x=\"100\" y=\"219\" text-anchor=\"middle\" font-family=\"Helvetica, Arial, sans-serif\" font-size=\"20\" font-weight=\"700\" fill=\"#fff\" stroke=\"none\">3</text>\n</svg>",
+    "anchor": "The catch comes on day one."
+  }
+}

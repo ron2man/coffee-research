@@ -9,7 +9,7 @@ category: "grinders"
 primaryQuery: "smart grinder pro not grinding fine enough for espresso"
 relatedQueries: ["smart grinder pro finest setting still too fast","smart grinder pro upper burr adjustment","smart grinder pro shots too fast setting 1","smart grinder pro worn burrs or replace","smart grinder pro bambino pressurized basket grind setting"]
 publishedAt: "2026-12-02"
-updatedAt: "2026-12-02"
+updatedAt: "2026-12-24"
 productIds: ["breville-smart-grinder-pro","sage-bambino","bambino-plus","turin-df54","baratza-encore-esp"]
 offerIds: ["turin-df54","baratza-encore-esp"]
 tools: ["smart-grinder-pro-too-coarse-troubleshooter"]
@@ -27,6 +27,8 @@ The troubleshooter below asks five questions and gives you one next step. The re
 {{tool smart-grinder-pro-too-coarse-troubleshooter}}
 
 ## The test you can run tonight
+
+{{figure four-free-fast-shot-checks}}
 
 You need nothing new. Pull one shot, time it, and keep three things fixed.
 

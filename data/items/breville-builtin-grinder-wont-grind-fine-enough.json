@@ -7,7 +7,7 @@
   "attempts": 0,
   "revisions": 1,
   "createdAt": "2026-11-21T17:35:36.159Z",
-  "updatedAt": "2026-11-27T18:13:14.783Z",
+  "updatedAt": "2026-12-24T08:26:27.016Z",
   "artifacts": {
     "idea": "data/ideas/breville-builtin-grinder-wont-grind-fine-enough.json",
     "idea-judge": "data/idea-scores/breville-builtin-grinder-wont-grind-fine-enough.json",
@@ -15,7 +15,8 @@
     "angle": "data/briefs/breville-builtin-grinder-wont-grind-fine-enough.json",
     "writer": "content/drafts/breville-builtin-grinder-wont-grind-fine-enough.json",
     "post-judge": "data/reviews/breville-builtin-grinder-wont-grind-fine-enough.json",
-    "toolsmith": "data/tools/breville-builtin-grinder-wont-grind-fine-enough.json"
+    "toolsmith": "data/tools/breville-builtin-grinder-wont-grind-fine-enough.json",
+    "illustrator": "data/illustrations/breville-builtin-grinder-wont-grind-fine-enough.json"
   },
   "history": [
     {

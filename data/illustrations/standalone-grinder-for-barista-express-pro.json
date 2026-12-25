@@ -1,0 +1,8 @@
+{
+  "drawing": {
+    "id": "four-ticks-before-grinder",
+    "alt": "Line drawing of a clipboard checklist with four boxes, all ticked in red, and an arrow to a separate single-dose grinder with a dosing cup.",
+    "caption": "Tick off the four free checks before a new grinder comes into it.",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 180\" width=\"240\" height=\"180\" fill=\"none\" stroke=\"#111\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n<rect x=\"22\" y=\"24\" width=\"98\" height=\"140\" rx=\"6\"/>\n<rect x=\"51\" y=\"14\" width=\"40\" height=\"16\" rx=\"3\"/>\n<path d=\"M34 46h14v14h-14zM34 74h14v14h-14zM34 102h14v14h-14zM34 130h14v14h-14z\"/>\n<path d=\"M60 53h46M60 81h46M60 109h46M60 137h46\"/>\n<path d=\"M37 53l4 4l8-9M37 81l4 4l8-9M37 109l4 4l8-9M37 137l4 4l8-9\" stroke=\"#d92b22\"/>\n<path d=\"M128 96h16M138 90l6 6l-6 6\"/>\n<path d=\"M170 56v-16h28v16M164 40h40\"/>\n<rect x=\"154\" y=\"56\" width=\"60\" height=\"56\" rx=\"8\"/>\n<circle cx=\"184\" cy=\"82\" r=\"11\"/>\n<path d=\"M184 82v-8\"/>\n<path d=\"M184 112v10\"/>\n<path d=\"M170 128h28l-3 18h-22z\"/>\n<rect x=\"150\" y=\"150\" width=\"68\" height=\"10\" rx=\"3\"/>\n</svg>"
+  }
+}

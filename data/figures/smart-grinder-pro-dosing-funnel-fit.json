@@ -1,0 +1,36 @@
+{
+  "figure": {
+    "id": "pause-or-grind-into-container",
+    "alt": "Line drawing of the same grinder twice from the front. On the left a portafilter sits in the cradle under the grind outlet with a tall mound of coffee in red. On the right the cradle is slid out below and the open grinds container, in red, sits under the outlet.",
+    "caption": "Left: grinding into the portafilter. Right: the cradle out and the container under the outlet.",
+    "key": [
+      {
+        "text": "**Mound in the basket.** It's normal for the right dose to look overfilled, because untamped coffee takes up about three times the volume of tamped coffee.",
+        "claimIds": [
+          "breville-smart-grinder-pro/overfill-is-normal"
+        ]
+      },
+      {
+        "text": "**Portafilter in the cradle.** Press START|PAUSE|CANCEL partway, settle the coffee, then press again within 10 seconds to finish the dose.",
+        "claimIds": [
+          "breville-smart-grinder-pro/pause-to-settle",
+          "breville-smart-grinder-pro/portafilter-cradles"
+        ]
+      },
+      {
+        "text": "**Cradle slid out.** Slide it out from under the grind outlet.",
+        "claimIds": [
+          "breville-smart-grinder-pro/grind-into-container"
+        ]
+      },
+      {
+        "text": "**Grinds container, cap open.** Slide it in under the grind outlet, grind, then pour the coffee into your basket.",
+        "claimIds": [
+          "breville-smart-grinder-pro/grind-into-container"
+        ]
+      }
+    ],
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 480 340\" width=\"480\" height=\"340\" fill=\"none\" stroke=\"#111\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n<path d=\"M60 20h100l-14 46h-72z\"/><path d=\"M40 66h140v214h-140z\"/><rect x=\"60\" y=\"120\" width=\"100\" height=\"130\" rx=\"6\"/><path d=\"M98 120h24v14h-24z\"/>\n<path d=\"M70 196v44h80v-44\"/><path d=\"M76 196h68l-6 24h-56z\"/><path d=\"M110 220v26\" stroke-width=\"8\"/><path d=\"M78 196c8-30 56-30 64 0\" stroke=\"#d92b22\"/>\n<path d=\"M300 20h100l-14 46h-72z\"/><path d=\"M280 66h140v214h-140z\"/><rect x=\"300\" y=\"120\" width=\"100\" height=\"130\" rx=\"6\"/><path d=\"M338 120h24v14h-24z\"/>\n<rect x=\"320\" y=\"160\" width=\"60\" height=\"86\" rx=\"6\" stroke=\"#d92b22\"/><path d=\"M320 156L300 134\" stroke=\"#d92b22\" stroke-width=\"6\"/>\n<path d=\"M310 292v30h80v-30\" stroke-dasharray=\"2 9\"/>\n<path d=\"M140 180L214 150\" stroke-width=\"2\"/>\n<circle cx=\"230\" cy=\"150\" r=\"16\" fill=\"#111\" stroke=\"none\"/><text x=\"230\" y=\"157\" text-anchor=\"middle\" font-family=\"Helvetica, Arial, sans-serif\" font-size=\"20\" font-weight=\"700\" fill=\"#fff\" stroke=\"none\">1</text>\n<path d=\"M152 230L214 230\" stroke-width=\"2\"/>\n<circle cx=\"230\" cy=\"230\" r=\"16\" fill=\"#111\" stroke=\"none\"/><text x=\"230\" y=\"237\" text-anchor=\"middle\" font-family=\"Helvetica, Arial, sans-serif\" font-size=\"20\" font-weight=\"700\" fill=\"#fff\" stroke=\"none\">2</text>\n<path d=\"M392 306L446 306\" stroke-width=\"2\"/>\n<circle cx=\"462\" cy=\"306\" r=\"16\" fill=\"#111\" stroke=\"none\"/><text x=\"462\" y=\"313\" text-anchor=\"middle\" font-family=\"Helvetica, Arial, sans-serif\" font-size=\"20\" font-weight=\"700\" fill=\"#fff\" stroke=\"none\">3</text>\n<path d=\"M382 200L446 200\" stroke-width=\"2\"/>\n<circle cx=\"462\" cy=\"200\" r=\"16\" fill=\"#111\" stroke=\"none\"/><text x=\"462\" y=\"207\" text-anchor=\"middle\" font-family=\"Helvetica, Arial, sans-serif\" font-size=\"20\" font-weight=\"700\" fill=\"#fff\" stroke=\"none\">4</text>\n</svg>",
+    "anchor": "First, check that it's really a spill"
+  }
+}

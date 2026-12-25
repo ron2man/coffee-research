@@ -1,0 +1,289 @@
+{
+  "id": "impress-fast-shot-next-step",
+  "title": "Fast, thin or oversized shots: what to change first",
+  "questions": [
+    {
+      "key": "beans",
+      "text": "Which coffee are you using?",
+      "options": [
+        [
+          "fresh",
+          "Whole beans roasted within the last 30 days"
+        ],
+        [
+          "old",
+          "Pre-ground, or beans past 30 days from roast or with no roast date"
+        ]
+      ]
+    },
+    {
+      "key": "basket",
+      "text": "Which 2 CUP basket is in the portafilter?",
+      "options": [
+        [
+          "single",
+          "Single-wall (lots of holes in the bottom)"
+        ],
+        [
+          "dual",
+          "Dual-wall (pressurised, a single small hole underneath)"
+        ]
+      ]
+    },
+    {
+      "key": "dose",
+      "text": "Where did the dose gauge read after the tamp?",
+      "options": [
+        [
+          "ideal",
+          "The ideal (middle) zone"
+        ],
+        [
+          "under",
+          "Under-dose"
+        ],
+        [
+          "over",
+          "Over-dose"
+        ],
+        [
+          "notsure",
+          "I didn't look, or I'm not sure"
+        ]
+      ]
+    },
+    {
+      "key": "flow",
+      "text": "After pressing 2 CUP, when did the first drips appear?",
+      "options": [
+        [
+          "early",
+          "Before 7 seconds"
+        ],
+        [
+          "normal",
+          "Between 7 and 12 seconds"
+        ],
+        [
+          "late",
+          "After 12 seconds, or it only drips"
+        ]
+      ]
+    },
+    {
+      "key": "total",
+      "text": "How long did the whole shot take?",
+      "options": [
+        [
+          "under20",
+          "Under 20 seconds"
+        ],
+        [
+          "mid",
+          "About 20 to 35 seconds"
+        ],
+        [
+          "over35",
+          "Over 35 seconds"
+        ]
+      ]
+    },
+    {
+      "key": "yield",
+      "text": "How much is in the cup compared with the dose?",
+      "options": [
+        [
+          "double",
+          "About twice the dose, or less"
+        ],
+        [
+          "more",
+          "Far more than twice the dose"
+        ],
+        [
+          "unknown",
+          "I didn't weigh it"
+        ]
+      ]
+    },
+    {
+      "key": "finest",
+      "text": "Is the grind dial already at its finest setting?",
+      "options": [
+        [
+          "no",
+          "No"
+        ],
+        [
+          "yes",
+          "Yes, it's at the finest number"
+        ]
+      ]
+    },
+    {
+      "key": "burr",
+      "text": "Have you already moved the upper burr finer?",
+      "options": [
+        [
+          "no",
+          "No, not yet"
+        ],
+        [
+          "yes",
+          "Yes, and the shot is still fast"
+        ]
+      ]
+    }
+  ],
+  "results": {
+    "use-dual": {
+      "title": "Move to the dual-wall basket for these beans",
+      "text": "Both booklets say pre-ground coffee and beans past 30 days from roast belong in the dual-wall basket; the single-wall baskets are for fresh whole beans. Switch baskets, pull one shot at the ideal dose reading, then run this check again before changing the grind or the 2 CUP volume."
+    },
+    "use-single": {
+      "title": "Use the single-wall basket with fresh beans",
+      "text": "Both booklets keep the dual-wall baskets for pre-ground coffee and beans past 30 days from roast; fresh whole beans go in the single-wall 2 CUP basket. Swap it in, pull one shot at the ideal dose reading and run this check again before touching the grind or the volume."
+    },
+    "a-bit-more": {
+      "title": "Top up the dose with 'A Bit More' first",
+      "text": "An under-dosed basket runs fast on its own, so don't judge the grind yet. Press Dose for 'A Bit More' to bring the gauge to the ideal middle zone, then tamp and pull again. Your machine also adjusts its next auto dose from the gauge reading. Then run this check again."
+    },
+    "trim": {
+      "title": "Trim the over-dose with the Razor tool",
+      "text": "An over-dosed basket can slow or choke the shot, so fix the dose before anything else. Trim the excess with the Razor tool, as the booklet says, so the next shot starts from the ideal dose. Then pull one shot and run this check again."
+    },
+    "read-gauge": {
+      "title": "Pull one shot with the dose gauge in the ideal zone",
+      "text": "Shot speed only tells you something at the right dose. After the assisted tamp, check the gauge: under means press 'A Bit More', over means trim with the Razor tool. Once it reads the ideal middle zone, time and weigh one 2 CUP shot and run this check again."
+    },
+    "slow": {
+      "title": "Running slow: grind one step coarser",
+      "text": "The booklets say drips that don't flow after 12 seconds mean an over-dosed basket and/or too fine a grind, and over 35 seconds is over-extracted. Your dose reads ideal, so turn the grind dial one step coarser, pull again, and change one thing at a time."
+    },
+    "grind-finer": {
+      "title": "Grind one step finer before touching the volume",
+      "text": "The booklets give one cause for coffee that runs out too quickly: a grind that's too coarse. Turn the dial one step finer. Finer can under-dose, so expect to press 'A Bit More'. After a big grind change, reset auto dose: in STANDBY, hold Manual Dose + Filter for 3 s. Change one thing at a time."
+    },
+    "upper-burr": {
+      "title": "Move the upper burr one number finer",
+      "text": "At the finest dial setting with the ideal dose and the right basket, the booklets' next step is the adjustable upper burr. Empty the hopper, run the grinder empty, then move the burr one number finer as your booklet shows. Make one adjustment, pull a shot and run this check again."
+    },
+    "support": {
+      "title": "Stop adjusting and contact the manufacturer",
+      "text": "Still fast with the upper burr moved finer, the dial at its finest, the ideal dose and the right basket for your beans: in our judgement, settings have stopped helping. Contact the manufacturer's support and tell them what you've tried. Don't buy anything to fix it first."
+    },
+    "reprogram": {
+      "title": "Right speed, big cup: reprogram the 2 CUP volume",
+      "text": "Your shot runs at a good speed, so the grind isn't the problem; the volume is. Hold 1 CUP + 2 CUP for 3 s until they flash, press 2 CUP, and press it again when the scale reads about twice your dose. The new volume is saved. While dialing in, stopping a shot by hand works too."
+    },
+    "weigh": {
+      "title": "Weigh the cup before changing the volume",
+      "text": "Your speed looks right, so the only open question is size. Put the cup on a kitchen scale and pull one 2 CUP shot at the ideal dose. About twice the dose is the brands' general 1:2 target. Far more means reprogram 2 CUP; about double means leave the volume alone."
+    },
+    "keep": {
+      "title": "Keep your settings: this shot is in range",
+      "text": "First drips by 12 s, a shot of roughly 25-30 s and about twice the dose in the cup match the booklets and the brands' dial-in guides. This is setup, not a fault, and nothing needs buying. If the taste is off, change one thing at a time, starting with the grind."
+    }
+  },
+  "rules": [
+    {
+      "when": {
+        "beans": "old",
+        "basket": "single"
+      },
+      "result": "use-dual"
+    },
+    {
+      "when": {
+        "beans": "fresh",
+        "basket": "dual"
+      },
+      "result": "use-single"
+    },
+    {
+      "when": {
+        "dose": "under"
+      },
+      "result": "a-bit-more"
+    },
+    {
+      "when": {
+        "dose": "over"
+      },
+      "result": "trim"
+    },
+    {
+      "when": {
+        "dose": "notsure"
+      },
+      "result": "read-gauge"
+    },
+    {
+      "when": {
+        "flow": "late"
+      },
+      "result": "slow"
+    },
+    {
+      "when": {
+        "flow": "early",
+        "finest": "no"
+      },
+      "result": "grind-finer"
+    },
+    {
+      "when": {
+        "total": "under20",
+        "finest": "no"
+      },
+      "result": "grind-finer"
+    },
+    {
+      "when": {
+        "flow": "early",
+        "burr": "no"
+      },
+      "result": "upper-burr"
+    },
+    {
+      "when": {
+        "total": "under20",
+        "burr": "no"
+      },
+      "result": "upper-burr"
+    },
+    {
+      "when": {
+        "flow": "early",
+        "burr": "yes"
+      },
+      "result": "support"
+    },
+    {
+      "when": {
+        "total": "under20",
+        "burr": "yes"
+      },
+      "result": "support"
+    },
+    {
+      "when": {
+        "total": "over35"
+      },
+      "result": "slow"
+    },
+    {
+      "when": {
+        "yield": "more"
+      },
+      "result": "reprogram"
+    },
+    {
+      "when": {
+        "yield": "unknown"
+      },
+      "result": "weigh"
+    }
+  ],
+  "default": "keep"
+}

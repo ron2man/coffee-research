@@ -5,7 +5,11 @@
 //     "Figure: <slug>";
 //  2. an open PR merges itself like a publishing PR (niche.json publishing.autoMerge): after
 //     vetoHours, with green checks, unless it has the "hold" label. A red PR gets its branch
-//     brought up to date with main at most every REFRESH_HOURS;
+//     brought up to date with main at most every REFRESH_HOURS. A PR that conflicts with main
+//     (another PR for the same guide merged first, and both set `updatedAt`) can't merge and
+//     can't be brought up to date, so its branch is rebuilt on main: the same change made again to
+//     the guide as main has it now, at most every REFRESH_HOURS. It merges once its checks pass
+//     on the new branch; its veto window still counts from when the PR opened;
 //  3. merged or closed PRs are recorded. `figureAddedAt` (the merge date) is what traffic is
 //     compared against. A closed request is never retried.
 // Drawings for published guides without one of their own (engine/state/illustration-retrofit.mjs)
@@ -19,6 +23,7 @@ import { FIGURES_DIR } from '../state/figures.mjs';
 import { insertFigure, PUBLISHED_DIR, readPublished, retrofitRequests } from '../state/figure-retrofit.mjs';
 import { ILLUSTRATIONS_DIR } from '../state/illustrations.mjs';
 import { illustrationRetrofitRequests, setIllustration } from '../state/illustration-retrofit.mjs';
+import { searchRefreshRequests, setSearchFields } from '../state/search-refresh.mjs';
 import { checksGreen, checksRed, ghCli, HOLD_LABEL, REFRESH_HOURS } from './autopr.mjs';
 
 export const branchFor = (slug) => `figure/${slug}`;
@@ -86,7 +91,37 @@ const ILLUSTRATION = {
   short: (r) => `Gives the published guide \`${r.slug}\` its own drawing, \`${r.illustrationId}\`.`,
 };
 
+export const searchBranchFor = (slug) => `search-title/${slug}`;
+
+/** The file a search-title PR changes: the guide with its seoTitle and description replaced. */
+export function searchRefreshFiles(root, request) {
+  const markdown = readPublished(root, request.slug);
+  if (!markdown) throw new Error(`${PUBLISHED_DIR}/${request.slug}.md is missing`);
+  return { [`${PUBLISHED_DIR}/${request.slug}.md`]: setSearchFields(markdown, { seoTitle: request.seoTitle, description: request.description }) };
+}
+
+const SEARCH = {
+  noun: 'search title',
+  title: (r) => `Search title: ${r.slug}`,
+  requests: searchRefreshRequests,
+  branchFor: searchBranchFor,
+  files: (root, r) => searchRefreshFiles(root, r),
+  addedAt: 'searchTitleAddedAt',
+  commit: (r) => `Search title: ${r.slug}\n\nNew seoTitle and description for searches the guide already shows for. The guide's text is unchanged.`,
+  describe: (r) => [
+    `New search title and description for \`${r.slug}\`, for searches Google already shows it for on positions 4–20:`,
+    '',
+    ...(r.queries ?? []).slice(0, 5).map((q) => `- "${q.query}": ${q.impressions} impressions, ${q.clicks} clicks, position ${q.position}`),
+    '',
+    `- seoTitle: ${JSON.stringify(r.before?.seoTitle ?? null)} → ${JSON.stringify(r.seoTitle)}`,
+    `- description: ${JSON.stringify(r.before?.description ?? null)} → ${JSON.stringify(r.description)}`,
+    "- Only these two frontmatter lines change. The guide's words, title and claims don't; `updatedAt` stays.",
+  ],
+  short: (r) => `New search title and description for \`${r.slug}\`.`,
+};
+
 export const autoFigurePullRequests = (root, options = {}) => autoGuidePullRequests(root, FIGURE, options);
+export const autoSearchPullRequests = (root, options = {}) => autoGuidePullRequests(root, SEARCH, options);
 export const autoIllustrationPullRequests = (root, options = {}) => autoGuidePullRequests(root, ILLUSTRATION, options);
 
 function autoGuidePullRequests(root, kind, { gh = ghCli, now = new Date(), policy = {}, push = pushFilesToBranch } = {}) {
@@ -118,7 +153,7 @@ function autoGuidePullRequests(root, kind, { gh = ghCli, now = new Date(), polic
       }
       continue;
     }
-    const view = gh(root, ['pr', 'view', branch, '--json', 'number,url,state,labels,statusCheckRollup,createdAt,mergedAt']);
+    const view = gh(root, ['pr', 'view', branch, '--json', 'number,url,state,labels,statusCheckRollup,createdAt,mergedAt,mergeable']);
     if (!view.ok) {
       // The branch is pushed but no PR exists (the first create failed): try again.
       const created = gh(root, ['pr', 'create', '--head', branch, '--base', 'main', '--title', kind.title(request), '--body', kind.short(request)]);
@@ -136,6 +171,20 @@ function autoGuidePullRequests(root, kind, { gh = ghCli, now = new Date(), polic
       continue;
     }
     const held = pr.labels?.some((l) => l.name === HOLD_LABEL);
+    if (!held && pr.mergeable === 'CONFLICTING') {
+      const lastRebuild = Date.parse(request.branchRebuiltAt ?? '') || 0;
+      if (now.getTime() - lastRebuild < REFRESH_HOURS * 3_600_000) continue;
+      try {
+        const files = kind.files(root, request, { date: now.toISOString().slice(0, 10) });
+        const sha = push(root, files, branch, kind.commit(request));
+        save(request, { prUrl: pr.url, sha, branchRebuiltAt: now.toISOString(), rebuildError: null });
+        events.push(`rebuilt ${kind.noun} branch ${request.slug} on main: it conflicted with main`);
+      } catch (error) {
+        save(request, { prUrl: pr.url, branchRebuiltAt: now.toISOString(), rebuildError: error.message.slice(0, 500) });
+        events.push(`could not rebuild conflicting ${kind.noun} branch ${request.slug}: ${error.message.slice(0, 120)}`);
+      }
+      continue;
+    }
     const age = now.getTime() - Date.parse(pr.createdAt ?? request.prOpenedAt ?? now.toISOString());
     if (policy.autoMerge && !held && age >= (policy.vetoHours ?? 24) * 3_600_000 && checksGreen(pr.statusCheckRollup)) {
       const merged = gh(root, ['pr', 'merge', String(pr.number), '--squash', '--delete-branch']);

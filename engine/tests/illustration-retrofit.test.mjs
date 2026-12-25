@@ -129,3 +129,58 @@ test('drawing PRs: queued opens a branch with the guide and the drawing; it merg
   assert.equal(done.status, 'merged');
   assert.equal(done.illustrationAddedAt, '2026-12-26');
 });
+
+test('a drawing PR that conflicts with main is rebuilt on main, not merged, and merges once it is clean', (t) => {
+  const root = sandbox(t);
+  publish(root, 'guide-a');
+  mkdirSync(join(root, 'content/illustrations'), { recursive: true });
+  writeFileSync(join(root, `content/illustrations/${drawing.id}.svg`), `${drawing.svg}\n`);
+  writeJsonAtomic(join(root, `content/illustrations/${drawing.id}.json`), { id: drawing.id, alt: drawing.alt, caption: drawing.caption });
+  writeJsonAtomic(join(root, 'data/illustration-retrofits/guide-a.json'), { slug: 'guide-a', itemId: 'guide-a', illustrationId: drawing.id, status: 'open', branch: 'illustration/guide-a', prUrl: 'https://github.com/o/r/pull/8', prOpenedAt: '2026-12-24T10:00:00Z' });
+  // A figure PR for the same guide merged first: main's file has a new line and a newer updatedAt.
+  const path = join(root, 'content/published/guide-a.md');
+  const onMain = readFileSync(path, 'utf8').replace(/^updatedAt: .*$/m, 'updatedAt: "2026-12-23"').replace('## The test that tells you where to look', '## The test that tells you where to look\n\n{{figure some-figure}}');
+  writeFileSync(path, onMain);
+  const merges = [];
+  let pushed = [];
+  let state = { number: 8, url: 'https://github.com/o/r/pull/8', state: 'OPEN', labels: [], statusCheckRollup: [{ conclusion: 'SUCCESS' }], createdAt: '2026-12-24T10:00:00Z', mergeable: 'CONFLICTING' };
+  const gh = (_r, args) => {
+    if (args[0] === 'auth') return { ok: true, out: '', err: '' };
+    if (args[1] === 'view') return { ok: true, out: JSON.stringify(state), err: '' };
+    if (args[1] === 'merge') { merges.push(args[2]); return { ok: true, out: '', err: '' }; }
+    return { ok: false, out: '', err: 'unexpected' };
+  };
+  const push = (_r, files, branch) => { pushed.push({ files, branch }); return 'def456'; };
+  const policy = { autoMerge: true, vetoHours: 24 };
+  const rebuilt = autoIllustrationPullRequests(root, { gh, push, policy, now: new Date('2026-12-25T10:00:00Z') });
+  assert.deepEqual(rebuilt.events, ['rebuilt drawing branch guide-a on main: it conflicted with main']);
+  assert.deepEqual(merges, [], 'a conflicting PR is not merged');
+  assert.equal(pushed[0].branch, 'illustration/guide-a');
+  const file = splitPublished(pushed[0].files['content/published/guide-a.md']);
+  assert.ok(file.front.includes(`image: {"illustration":"${drawing.id}"}`));
+  assert.ok(file.front.includes('updatedAt: "2026-12-25"'));
+  assert.match(file.body, /\{\{figure some-figure\}\}/, "main's own change is kept");
+  const record = illustrationRetrofitRequests(root)[0];
+  assert.deepEqual([record.status, record.sha, record.branchRebuiltAt], ['open', 'def456', '2026-12-25T10:00:00.000Z']);
+  // Still conflicting an hour later: not rebuilt again before REFRESH_HOURS.
+  assert.deepEqual(autoIllustrationPullRequests(root, { gh, push, policy, now: new Date('2026-12-25T11:00:00Z') }).events, []);
+  assert.equal(pushed.length, 1);
+  // Clean, checks green on the new branch: it merges (the veto window counts from when it opened).
+  state = { ...state, mergeable: 'MERGEABLE' };
+  const merged = autoIllustrationPullRequests(root, { gh, push, policy, now: new Date('2026-12-25T11:05:00Z') });
+  assert.deepEqual(merged.events, ['merged drawing for guide-a after the veto window']);
+  assert.deepEqual(merges, ['8']);
+});
+
+test('a conflicting drawing PR that cannot be rebuilt stays open with the error recorded', (t) => {
+  const root = sandbox(t);
+  publish(root, 'guide-a', { image: 'filter-baskets' });
+  writeJsonAtomic(join(root, 'data/illustration-retrofits/guide-a.json'), { slug: 'guide-a', itemId: 'guide-a', illustrationId: drawing.id, status: 'open', branch: 'illustration/guide-a' });
+  const state = { number: 8, url: 'https://github.com/o/r/pull/8', state: 'OPEN', labels: [], statusCheckRollup: [{ conclusion: 'SUCCESS' }], createdAt: '2026-12-24T10:00:00Z', mergeable: 'CONFLICTING' };
+  const gh = (_r, args) => (args[0] === 'auth' || args[1] === 'view' ? { ok: true, out: JSON.stringify(state), err: '' } : { ok: false, out: '', err: 'unexpected' });
+  const out = autoIllustrationPullRequests(root, { gh, push: () => { throw new Error('should not push'); }, policy: { autoMerge: true }, now: new Date('2026-12-25T10:00:00Z') });
+  assert.match(out.events[0], /could not rebuild conflicting drawing branch guide-a: .*already has its own image/);
+  const record = illustrationRetrofitRequests(root)[0];
+  assert.equal(record.status, 'open');
+  assert.match(record.rebuildError, /already has its own image/);
+});

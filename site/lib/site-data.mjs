@@ -12,6 +12,7 @@ import { defaultNicheId, loadNiche, categoryIds } from '../../engine/state/niche
 import { loadCardsSync } from '../../engine/state/knowledge.mjs';
 import { guideAliases } from '../../engine/state/content.mjs';
 import { categoryCounts, collectPosts, listed, loadTools } from './content.mjs';
+import { hubPath, machineHubs } from './hubs.mjs';
 import { loadOffers, mockOffers } from './offers.mjs';
 
 /** Footer disclosure used until a market has its own text in niche.json `disclosures`. */
@@ -87,6 +88,8 @@ export function loadSiteData({ root = repoRoot, mode = siteMode(), now = Date.no
     guideAliases: guideAliases(root),
     illustrationFile: (id) => illustrationFile(id, { siteDir, root }),
   };
+  // A page per machine with enough guides (site/lib/hubs.mjs).
+  site.hubs = machineHubs({ finder, posts: posts.filter(listed), cards });
   // Every path the build will produce, so the market switcher only links to pages that exist.
   for (const market of markets) {
     site.pages.add(`/${market.locale}/`);
@@ -94,6 +97,7 @@ export function loadSiteData({ root = repoRoot, mode = siteMode(), now = Date.no
     if (posts.length) site.pages.add(`/${market.locale}/guides/`);
     for (const category of categories) site.pages.add(`/${market.locale}/${category.id}/`);
     for (const post of posts) site.pages.add(`/${market.locale}/guides/${post.slug}/`);
+    for (const hub of site.hubs) site.pages.add(hubPath(market, hub));
   }
   return { mode, preview, production, niche, markets, posts, listedPosts: posts.filter(listed), offers, site, now };
 }

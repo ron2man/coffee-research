@@ -1,0 +1,45 @@
+{
+  "scores": {
+    "readerValueVsCompetitors": {
+      "score": 5,
+      "reason": "Seattle Coffee Gear and the Breville support article both stop at the shot's timing. The draft adds a cup-weight check ('about twice the dose') and a branch the others lack: 'Right speed, big cup: go to the 2 CUP button'. It also explains why the dose gauge moves after a grind change, which neither page does, and the free path ends at support. The NZ tutorial page just points to a video."
+    },
+    "distinctivenessVoice": {
+      "score": 4,
+      "reason": "It holds one clear opinion with a reason behind it: 'Reprogramming the volume on a fast shot just gives you a smaller fast shot.' The voice is human ('here's the order I'd follow', 'In my judgement, settings have stopped being the answer'). The basket advice in 'When I'd choose differently' repeats step (1) almost word for word, which reads a little templated."
+    },
+    "honestyAboutLimits": {
+      "score": 5,
+      "reason": "It says what wasn't done once and plainly: 'I did not test this machine, pull shots on it or measure its shot volume.' It flags the gaps where the reader needs them: 'I found no burr number range or factory burr position', and the manual 'doesn't state the factory shot volume… or say whether this reset restores it'. It also notes the 1:2 guides 'aren't written for this machine'."
+    },
+    "evidenceIntegrity": {
+      "score": 5,
+      "reason": "Every factual statement maps to a supported claim: 8–12 s first flow, 25–30 s with 16–19 g, flow before 7 s, 'Coffee runs out too quickly' meaning too coarse, the reset key combinations, the upper-burr steps, and the forum quotes. The disputed default volume is kept out, as the brief asks. Seattle Coffee Gear confirms the same reprogramming and reset button combinations."
+    },
+    "topicFit": {
+      "score": 5,
+      "reason": "It answers the brief's thesis directly, 'fix shot speed with the grind before you touch the 2 CUP volume', for a new Impress owner. It covers each branch in the brief: basket, dose, time and weigh, grind and auto-dose reset, upper burr, reprogram, and support."
+    }
+  },
+  "wouldForward": true,
+  "competitorComparison": [
+    {
+      "url": "https://www.seattlecoffeegear.com/pages/product-resources/breville-barista-express-impress-espresso-machines-product-guide",
+      "weGiveThatTheyDont": "A target cup weight and a rule for when to reprogram 2 CUP rather than grind (they present volume programming as a preference setting). We also cover the upper-burr adjustment, which their guide mentions only for cleaning, and why a finer grind triggers 'A Bit More'."
+    },
+    {
+      "url": "https://www.breville.com/en-us/support/article/ka0QU000002koLdYAI",
+      "weGiveThatTheyDont": "Steps specific to the Impress: the dose-gauge check, the auto dose reset after a grind change, the upper burr, and the 2 CUP reprogramming steps. We also give a yield check and a next step (support) once the settings run out. Theirs is a generic list for any model with no yield or programming guidance."
+    },
+    {
+      "url": "https://www.breville.com/inspiration/en-nz/tutorials/the-barista-express-impress/latte-art/how-to-adjust-the-shot-volume-and-temperature",
+      "weGiveThatTheyDont": "Written reprogramming steps and a diagnosis order. Their page has no written steps or figures, just a pointer to a two-minute video."
+    }
+  ],
+  "blockingActions": [],
+  "optionalImprovements": [
+    "Trim the duplicate basket advice in 'When I'd choose differently' ('If you're on pre-ground coffee or older beans, swap to the dual-wall basket…'). It repeats step (1) of the test. Replace it with a genuinely different case, or cut it.",
+    "Say in one line what a shot between the thresholds means, for example first drips at 7–8 s or a total of 20–25 s. The prose defines 'fast' only as flow before 7 s or a shot under 20 s, and leaves readers in that gap to the tool.",
+    "If research adds a manual claim that pressing 2 CUP during a normal shot stops it, add the line from the brief's mustInclude about stopping shots by hand while dialing in."
+  ]
+}

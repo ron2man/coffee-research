@@ -14,10 +14,12 @@ CONFIG="$HOME/.config/yourcoffeesetup"
 #  - $CONFIG/env: KEY=value lines. Loaded first, so bws values win where both have a key, and the
 #    tick still has these if Bitwarden can't be reached.
 if [ -f "$CONFIG/env" ]; then set -a; . "$CONFIG/env"; set +a; fi
-# The weekly sprint (ops/sprint.sh) runs ticks back to back before the usage reset, above the daily cap.
-if [ -n "${TICK_SPRINT:-}" ]; then export TICK_MAX_RUNS_PER_DAY="${TICK_SPRINT_MAX_RUNS:-40}"; fi
-# A boost (data/scheduler/boost.json) sets its own cap, which wins over the env file.
-if [ -n "${TICK_SPRINT:-}" ] && [ -n "${TICK_BOOST_MAX_RUNS:-}" ]; then export TICK_MAX_RUNS_PER_DAY="$TICK_BOOST_MAX_RUNS"; fi
+# The weekly sprint (ops/sprint.sh) runs ticks back to back before the usage reset with no run cap,
+# whatever the env file says: the week's leftover usage is lost at the reset, so only the usage
+# window stops it (the project lead's call, 2026-12-25).
+if [ -n "${TICK_SPRINT:-}" ] && [ -z "${TICK_BOOST:-}" ]; then export TICK_MAX_RUNS_PER_DAY=Infinity; fi
+# A boost (data/scheduler/boost.json) keeps a cap: its own, or the default 40.
+if [ -n "${TICK_SPRINT:-}" ] && [ -n "${TICK_BOOST:-}" ]; then export TICK_MAX_RUNS_PER_DAY="${TICK_BOOST_MAX_RUNS:-40}"; fi
 # Read without exporting: only bws itself gets the token, never the tick or the agents.
 BWS_ACCESS_TOKEN="" BWS_PROJECT_ID=""
 if [ -f "$CONFIG/bws" ]; then . "$CONFIG/bws"; fi

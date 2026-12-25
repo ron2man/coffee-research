@@ -1,0 +1,8 @@
+{
+  "artifact": {
+    "seoTitle": "{{short:barista-pro}} descale light on after descaling? Fix it",
+    "description": "Descale light still on after descaling your {{short:barista-pro}}? Why it stays lit, how to clear it, and when the alert means a clean, not a descale.",
+    "queries": ["breville descale light on after descaling", "clean descale light on breville"],
+    "reason": "The guide shows for 'breville descale light on after descaling' at about position 9 with no clicks; its title talks about a routine, not the light. The new title names the light, which the guide's alert section answers."
+  }
+}

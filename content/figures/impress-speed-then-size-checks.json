@@ -1,0 +1,45 @@
+{
+  "id": "impress-speed-then-size-checks",
+  "alt": "Line drawing of five checks in order: a filter basket, a three-part dose gauge with the middle part and its pointer in red, a stopwatch with a red hand above a cup on a scale, a grind dial with a red turning arrow, and two round buttons with a red ring around the second.",
+  "caption": "Work through the numbers in order: fix the speed before you change the size of the shot.",
+  "key": [
+    {
+      "text": "**Basket.** Single-wall for fresh whole beans; dual-wall for pre-ground coffee or beans past 30 days from roast.",
+      "claimIds": [
+        "breville-barista-express-impress/baskets-dual-wall-preground"
+      ]
+    },
+    {
+      "text": "**Dose gauge.** After tamping it should read ideal. Under: press Dose for 'A Bit More'. Over: trim with the Razor tool.",
+      "claimIds": [
+        "breville-barista-express-impress/impress-puck-auto-dose-tamp"
+      ]
+    },
+    {
+      "text": "**Timer and scale.** First drips at 8-12 s, about 25-30 s in all, and roughly twice the dose in the cup.",
+      "claimIds": [
+        "breville-barista-express-impress/flow-start-and-extraction-guide",
+        "breville-barista-express-impress/maker-dial-in-ratio-grind-first"
+      ]
+    },
+    {
+      "text": "**Grind dial.** Fast shot: one step finer. After a big change, reset auto dose. Still fast at the finest setting: upper burr one number finer.",
+      "claimIds": [
+        "breville-barista-express-impress/troubleshoot-runs-fast-coarse",
+        "breville-barista-express-impress/reset-auto-dose-time",
+        "breville-barista-express-impress/upper-burr-adjustable",
+        "breville-barista-express-impress/grinder-25-settings-start-16"
+      ]
+    },
+    {
+      "text": "**1 CUP and 2 CUP buttons.** Right speed, too much in the cup: hold both for 3 s, press 2 CUP to start, press again at your target.",
+      "claimIds": [
+        "breville-barista-express-impress/program-shot-volume-and-reset",
+        "breville-barista-express-impress/maker-dial-in-ratio-grind-first"
+      ]
+    }
+  ],
+  "itemId": "barista-express-impress-new-owner-shots-thin-fast-grind-dose-or-volume",
+  "by": "diagrammer",
+  "at": "2026-12-24T11:30:42.118Z"
+}

@@ -1,0 +1,28 @@
+{
+  "scores": {
+    "demandEvidence": {
+      "score": 3,
+      "reason": "Counted 2 signals, both recent, both from one site (Coffee Time). https://coffeetime.freeflarum.com/d/4003 (2026-11-27, collected): Bianca set to 93C read 86C in a preheated cup, matching the trigger of a measured gap from the setting; market GB (Coffee Time, and the card cites a GBP offer by the same poster, which I did not check). https://coffeetime.freeflarum.com/d/3539 (2025-11-02, opened through the Flarum API): Elizabeth read 84C at the group against a 94C display, asks if that is normal, matching the trigger; market unknown. Related, not counted: https://coffeetime.freeflarum.com/d/3520, whose opening post (2025-10-19) asks whether flash-boil steam at 97C is normal with a wired thermometer reading 97C, so there is no measured gap from the setting. I could not find the card's claimed 2025-12-28 post about a blind-basket thermocouple at 97 and a -3 offset in the API text, so that claim is unverified. Final count: 2 signals on 1 site."
+    },
+    "competitorGap": {
+      "score": 4,
+      "reason": "The top results for this question are Home-Barista threads I only saw as search titles (the site returns 403 here), so I can't treat them as strong competitors. I opened Seattle Coffee Gear's 'PID Espresso Machines Explained': it gives no home measurement method, no offset or calibration advice and no point at which a gap means a fault, only touching the portafilter and tasting the shot."
+    },
+    "valueAddWithoutExperience": {
+      "score": 4,
+      "reason": "A measure-fairly-then-decide order needs no hands-on testing: check the thermometer in boiling water, measure flowing water the same way each time, expect a cup reading below the setting, and know what points to a fault (readings that change between identical tests). Taste is the final check, and the keep path is to change nothing."
+    },
+    "evidenceFeasibility": {
+      "score": 3,
+      "reason": "The main decision rests on what gap between the setting and a home reading is normal, and what the offset does. Attempt 1, the Lelit BiancaV3 updates PDF on lelit.com: 404. Attempt 2, Clive Coffee's Bianca user-manual page: covers setting the PID temperature but not offset or calibration. Attempt 3, a site search for the Elizabeth manual on manualslib.mx: no offset section in the results. Capped at 3. Research should open the Lelit PL162T V3 extended guide (maxicoffee PDF) next."
+    },
+    "commercialFit": {
+      "score": 2,
+      "reason": "The answer is mostly informational: the honest outcome is usually to change nothing or adjust a free setting, and the only purchase is a thermometer or a Scace, so there is little real buy-or-keep decision."
+    },
+    "overlap": {
+      "score": 4,
+      "reason": "Related to lelit-elizabeth-bitter-shots-grind-or-sensor (published), which deals with bitter taste on one model, not a measured gap from the setting, and to bean-to-cup-coffee-not-hot-enough-setting-habit-or-switch (status not in input). The card also lists lelit-elizabeth-new-owner-bitter-shots-temperature-or-dial-in (status not in input)."
+    }
+  }
+}

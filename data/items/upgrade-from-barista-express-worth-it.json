@@ -7,7 +7,7 @@
   "attempts": 0,
   "revisions": 0,
   "createdAt": "2026-11-23T15:58:57.539Z",
-  "updatedAt": "2026-11-29T05:05:51.448Z",
+  "updatedAt": "2026-12-24T08:28:55.645Z",
   "artifacts": {
     "idea": "data/ideas/upgrade-from-barista-express-worth-it.json",
     "idea-judge": "data/idea-scores/upgrade-from-barista-express-worth-it.json",
@@ -15,7 +15,8 @@
     "angle": "data/briefs/upgrade-from-barista-express-worth-it.json",
     "toolsmith": "data/tools/upgrade-from-barista-express-worth-it.json",
     "writer": "content/drafts/upgrade-from-barista-express-worth-it.json",
-    "post-judge": "data/reviews/upgrade-from-barista-express-worth-it.json"
+    "post-judge": "data/reviews/upgrade-from-barista-express-worth-it.json",
+    "diagrammer": "data/figures/upgrade-from-barista-express-worth-it.json"
   },
   "history": [
     {

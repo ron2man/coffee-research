@@ -103,6 +103,11 @@
         "max": {
           "type": "integer",
           "minimum": 1
+        },
+        "sprintMax": {
+          "type": "integer",
+          "minimum": 1,
+          "description": "Cap during a sprint or boost tick (TICK_SPRINT), which has spare runs to turn more waiting items into work. Defaults to max."
         }
       }
     },
@@ -268,11 +273,12 @@
       }
     },
     "assists": {
-      "description": "assist mode: what the agent adds to an item. tools (default): builds the interactive tools a brief or draft asks for (content/tools). illustration: draws the guide's own line drawing (content/illustrations) before its publishing PR opens. figure: draws the guide's numbered diagram (content/figures) before the writer writes the first draft.",
+      "description": "assist mode: what the agent adds to an item. tools (default): builds the interactive tools a brief or draft asks for (content/tools). illustration: draws the guide's own line drawing (content/illustrations) before its publishing PR opens. figure: draws the guide's numbered diagram (content/figures) before the writer writes the first draft. search: rewrites a published guide's search title and description when Google shows it on positions 4-20 (engine/state/search-refresh.mjs); the change goes out in its own PR.",
       "enum": [
         "tools",
         "illustration",
-        "figure"
+        "figure",
+        "search"
       ]
     },
     "catalog": {

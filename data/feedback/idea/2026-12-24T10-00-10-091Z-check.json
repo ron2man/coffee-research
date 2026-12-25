@@ -1,0 +1,18 @@
+{
+  "id": "2026-12-24T10-00-10-091Z-check",
+  "agent": "idea",
+  "source": "check",
+  "at": "2026-12-24T10:00:10.091Z",
+  "itemIds": [
+    "measured-group-water-cooler-than-set-normal-offset-or-fault"
+  ],
+  "findings": [
+    {
+      "severity": "minor",
+      "problem": "measured-group-water-cooler-than-set-normal-offset-or-fault: all signals come from one site (coffeetime.freeflarum.com)",
+      "evidence": "deterministic check",
+      "suggestion": "Address in the prompt if it recurs."
+    }
+  ],
+  "addressedBy": null
+}

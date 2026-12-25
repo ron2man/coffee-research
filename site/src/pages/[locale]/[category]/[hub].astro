@@ -1,0 +1,18 @@
+---
+// A machine's page: every guide for it, by what brought the reader there (site/lib/hubs.mjs).
+// Only machines with enough guides get one.
+import Base from '../../../layouts/Base.astro';
+import { site } from '../../../data/load.mjs';
+
+export async function getStaticPaths() {
+  const { data } = await site();
+  return data.markets.flatMap((market) => (data.site.hubs ?? []).map((hub) => ({ params: { locale: market.locale, category: hub.category, hub: hub.id }, props: { market, hub } })));
+}
+const { market, hub } = Astro.props;
+const { data, t, SITE_URL } = await site();
+const name = t.hubName({ site: data.site, market, hub });
+const count = hub.guides.filter((p) => p.markets?.includes(market.id)).length;
+---
+<Base title={`${name} guides | ${data.site.name}`} description={`${count} guides for the ${name}: what to fix for free, when an upgrade is worth it, and when to keep what you have.`} path={t.hubPathFor(market, hub)} market={market}>
+  <Fragment set:html={t.hubPage({ site: data.site, market, hub, siteUrl: SITE_URL })} />
+</Base>

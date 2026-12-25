@@ -9,7 +9,7 @@ category: "machines"
 primaryQuery: "espresso machine without a grinder pre-ground coffee"
 relatedQueries: ["can you use pre-ground coffee in an espresso machine","ESE pods vs pre-ground espresso","upgrade from pod machine without grinder","pressurised basket pre-ground coffee","bean to cup or espresso machine without grinder"]
 publishedAt: "2026-12-13"
-updatedAt: "2026-12-13"
+updatedAt: "2026-12-24"
 productIds: ["sage-bambino","bambino-plus","delonghi-dedica"]
 offerIds: ["sage-bambino","bambino-plus"]
 tools: ["no-grinder-espresso-picker"]
@@ -27,6 +27,8 @@ If you've ruled out a grinder, an espresso machine can still be worth buying, on
 Pre-ground coffee works because of the dual-wall basket, not the machine. The manuals for the {{product:sage-bambino}} and the {{product:bambino-plus}} say to use single-wall baskets with freshly ground beans and dual-wall baskets with pre-ground coffee. They say the dual-wall baskets "regulate the pressure" and help the extraction regardless of the grind, dose, tamp pressure or freshness. That's the manufacturer making the case for exactly what you want: espresso that doesn't depend on you owning a grinder.
 
 The catch comes on day one. Both editions of the Bambino Plus manual, and one edition of the Bambino manual, say the 2-cup single-wall basket comes installed in the portafilter, with the dual-wall baskets packed separately. So the basket in the box may be the wrong one for pre-ground. Fit the dual-wall basket before your first shot.
+
+{{figure swap-in-dual-wall-basket}}
 
 One edition of the Bambino Plus manual spells out what happens if you don't. Its troubleshooting row for "No crema" lists single-wall baskets used with pre-ground coffee as a cause, and the fix is to use the dual-wall baskets with pre-ground. The other causes in that row are too light a tamp, too coarse a grind, stale beans or pre-ground coffee, and a blocked basket. The other edition's table leaves out the basket cause, but its basket advice is the same.
 

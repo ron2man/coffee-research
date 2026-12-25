@@ -1,0 +1,39 @@
+{
+  "id": "measured-group-water-cooler-than-set-normal-offset-or-fault",
+  "seedId": "2026-12-24-i-measured-the-water-from-my-espresso-machine-s-group-head-o",
+  "question": "I measured the water coming out of my espresso machine's group head and it doesn't match the temperature I set (several degrees cooler, or it steams and spits as if it's hotter): is that normal, should I change the offset, or is the machine faulty?",
+  "audience": "Owners of espresso machines with a temperature setting or PID offset (seen on a Lelit Bianca, a Lelit Elizabeth and a high-end E61-style machine) who have checked the group water with a kitchen thermometer or thermocouple and got a number that doesn't match the display; UK enthusiasts on Coffee Time, and the question applies to any market.",
+  "market": "GB",
+  "language": "en",
+  "pain": "A home thermometer reading at the group (86°C against a 93°C setting, 84°C against 94°C, or steaming at a setting that should be below boiling) makes the owner think the machine or its sensor is wrong, and they don't know whether to change the offset, call the seller or ignore it.",
+  "decision": "Whether the gap they measured is a normal measurement artefact to ignore, a reason to adjust the temperature setting or offset, or a fault to report. The posters' gaps go in opposite directions (cooler in the cup, or steaming as if hotter), but the decision steps are the same either way: measure fairly first (flowing water, preheated insulated cup or thermocouple in a blind basket, thermometer checked in boiling water), compare with what's normal for the machine type, then decide whether to offset or report a fault. That's why both directions sit on one card.",
+  "contentType": "troubleshooter-tool",
+  "demand": {
+    "kind": "qualitative",
+    "signals": [
+      {
+        "url": "https://coffeetime.freeflarum.com/d/4003",
+        "date": "2026-11-27",
+        "note": "Waitforme, owner of a Lelit Bianca set to 93°C via the controller offset, ran about 150 ml from the group into a preheated cup, read 86°C and asked whether that sounds right, since they expected 2-3 degrees more. In a retest with about 80 ml in an espresso cup they read about 91°C. Replies: dfk41 says the cup number matters little. Rob1 says the two tests differed in volume and cup, neither reading sounds wrong, and the PID setting is what to change for a hotter brew. Adrianmsmith says only a thick polystyrene cup gives a reading close to the real temperature. Market: Coffee Time is a UK forum, and the same poster shared a £10-off coffee offer in thread 4044 (GBP). Counting."
+      },
+      {
+        "url": "https://coffeetime.freeflarum.com/d/3539",
+        "date": "2025-11-02",
+        "note": "Allbrews, a Lelit Elizabeth owner, measured water straight from the group without the portafilter and got about 10°C below the display (84°C against 94°C). They ask whether that's normal. Reply from delta76: don't worry about the group water temperature unless the coffee tastes clearly wrong, because an instant-read thermometer is inaccurate without a device like a Scace. Coffee Time is a UK forum, but this post shows no location marker. Counting (same question, different poster and thread). It may overlap evidence used for the published Elizabeth bitter-shots card."
+      },
+      {
+        "url": "https://coffeetime.freeflarum.com/d/3520",
+        "date": "2025-12-28",
+        "note": "MuddyOne opened the thread (2025-10-19) asking whether the steam at the group at a 97°C setting is normal on a machine that had been repaired for unstable, high temperature. On 2025-12-28 they say a thermocouple in a blind basket read 97 at a 97 setting, yet the group still steamed and spat. They set a -3 offset with better results, are unsure of the real temperature, and ask why new machines don't come calibrated. In the same thread, crimson89 says a Synchronika II flashes above 94 and that a reviewer set the offsets to -3 (reply, support only). Adrianmsmith suggests calibrating the probe in boiling water and measuring flowing water. Opposite direction to the other two signals, but the same measure-then-offset-or-fault decision. Coffee Time is a UK forum, with no location marker in these posts. Counting. Checked: MoneySavingExpert and Mumsnet weren't searched, and a CoffeeGeek/coffeeforums.com web search returned only Home-Barista threads (403 from here), so no US/UK signal outside Coffee Time was found."
+      }
+    ]
+  },
+  "competitorGap": "Seattle Coffee Gear's 'PID Espresso Machines Explained' (opened) says the display often shows boiler temperature, not the water reaching the coffee. It gives no home measurement method, says nothing about offsets or calibration, and sets no threshold for when a gap means a fault. Its only checks are touching the portafilter and tasting the shot. The Coffee Time threads show owners getting contradictory advice (ignore it, buy a Scace, use a polystyrene cup, offset -3). The rest of the search results were Home-Barista threads (snippet only, site returns 403) and a vendor blog (papelespresso, snippet only) quoting boiler-to-group drops of 10-14°C. This is not the published lelit-elizabeth-bitter-shots-grind-or-sensor (bitter taste on one model) or bean-to-cup-coffee-not-hot-enough-setting-habit-or-switch (drinks not hot enough).",
+  "valueAdd": "A machine-agnostic diagnosis order: how to measure fairly at home (calibrate the thermometer in boiling water, measure flowing water, preheated insulated cup or blind-basket thermocouple, same volume each time), why a cup reading runs below the setting, how the gap differs between dual boilers, single boilers with PID and heat exchangers, when to offset and when to report a fault (unstable readings, a gap that changes between identical tests, steaming well below boiling). Taste is the final check. Keep path: if the gap is a measurement artefact and the shots taste right, change nothing and buy nothing.",
+  "commercialPath": [],
+  "overlapsWith": [
+    "lelit-elizabeth-new-owner-bitter-shots-temperature-or-dial-in",
+    "lelit-elizabeth-bitter-shots-grind-or-sensor",
+    "bean-to-cup-coffee-not-hot-enough-setting-habit-or-switch"
+  ]
+}

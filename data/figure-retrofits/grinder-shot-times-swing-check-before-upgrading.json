@@ -1,0 +1,12 @@
+{
+  "slug": "grinder-shot-times-swing-check-before-upgrading",
+  "itemId": "grinder-shot-times-swing-check-before-upgrading",
+  "figureId": "shot-swing-free-checks",
+  "anchor": "Start with the scale",
+  "status": "open",
+  "at": "2026-12-24T11:54:03.205Z",
+  "branch": "figure/grinder-shot-times-swing-check-before-upgrading",
+  "sha": "939e42d5c762c753fc167e8b112717092466d3d1",
+  "prUrl": "https://github.com/ron2man/coffee-research/pull/130",
+  "prOpenedAt": "2026-12-24T11:54:09.373Z"
+}

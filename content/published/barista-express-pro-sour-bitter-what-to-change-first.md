@@ -9,7 +9,7 @@ category: "machines"
 primaryQuery: "barista express sour bitter fast shot pressure gauge not moving"
 relatedQueries: ["barista express shots too fast","barista express pressure gauge not moving","barista pro shot too fast sour","barista express grind finer more sour","barista express sour or bitter"]
 publishedAt: "2026-11-27"
-updatedAt: "2026-12-24"
+updatedAt: "2026-12-25"
 productIds: ["barista-express","barista-pro"]
 setup: {"symptom":["fast-sour"]}
 offerIds: []
@@ -31,6 +31,8 @@ This is the trap that sends people the wrong way. The manufacturer's Extraction 
 If the shot is fast, the gauge is low or the flow starts early, the shot is under-extracted. The fix is a fuller basket and a finer grind, whatever word you'd use for the taste.
 
 ## The test to run tonight
+
+{{figure fast-shot-basket-cap-gauge}}
 
 Pull one shot set up like this:
 

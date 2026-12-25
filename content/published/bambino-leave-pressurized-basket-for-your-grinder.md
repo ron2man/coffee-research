@@ -9,7 +9,7 @@ category: "machines"
 primaryQuery: "should I remove the pressurized basket on my Bambino"
 relatedQueries: ["bambino single wall vs dual wall basket","bambino plus bottomless portafilter worth it","smart grinder pro bambino single wall basket","encore esp bambino plus single wall shots too fast","bambino plus remove plastic insert portafilter"]
 publishedAt: "2026-12-03"
-updatedAt: "2026-12-03"
+updatedAt: "2026-12-24"
 productIds: ["sage-bambino","bambino-plus","breville-smart-grinder-pro","baratza-encore-esp","breville-naked-portafilter"]
 offerIds: []
 tools: ["bambino-basket-grinder-check","bambino-grinder"]
@@ -37,6 +37,8 @@ The manuals put pre-ground coffee in the dual-wall basket, and most editions add
 If that's your coffee, stop here and keep the dual-wall basket. No grinder setting fixes stale beans.
 
 ## Step 3: the flow-start test
+
+{{figure flow-start-test-steps}}
 
 Run this on the single-wall basket, with the grinder and beans you already have.
 

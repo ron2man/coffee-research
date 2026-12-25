@@ -1,0 +1,39 @@
+{
+  "id": "flow-start-test-steps",
+  "alt": "Line drawing of the flow-start test. On the left, a portafilter with the coffee dose in red in its basket and a tamper above it. On the right, a generic machine with two buttons, the portafilter locked in, and the first coffee from the spouts in red.",
+  "caption": "Follow the numbers for one test shot. Count from 3 to 4, not to the end of the shot.",
+  "key": [
+    {
+      "text": "**Single-wall basket.** The 2-cup one comes installed in the portafilter on most editions. Dose it with 16–19 g.",
+      "claimIds": [
+        "sage-bambino/us-single-wall-installed",
+        "bambino-plus/single-wall-installed",
+        "sage-bambino/us-dose-and-tamp"
+      ]
+    },
+    {
+      "text": "**Tamper.** Tamp firmly, at the pressure your manual gives.",
+      "claimIds": [
+        "sage-bambino/us-dose-and-tamp",
+        "bambino-plus/us-flow-timing"
+      ]
+    },
+    {
+      "text": "**2 CUP button.** Press it and start counting. It stops on volume, about 60 ml, so the total time tells you little.",
+      "claimIds": [
+        "bambino-plus/us-volumetric-presets",
+        "sage-bambino/pro-review-volumetric-not-timed"
+      ]
+    },
+    {
+      "text": "**Spouts.** Stop counting when coffee starts to flow. 8–12 seconds is the window; drips but no flow after 12 seconds means too fine.",
+      "claimIds": [
+        "sage-bambino/us-flow-timing",
+        "bambino-plus/us-flow-timing"
+      ]
+    }
+  ],
+  "itemId": "bambino-leave-pressurized-basket-for-your-grinder",
+  "by": "diagrammer",
+  "at": "2026-12-24T09:07:08.421Z"
+}

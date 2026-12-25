@@ -7,7 +7,7 @@
   "attempts": 0,
   "revisions": 0,
   "createdAt": "2026-11-28T20:34:50.096Z",
-  "updatedAt": "2026-12-02T10:05:51.520Z",
+  "updatedAt": "2026-12-24T08:37:57.868Z",
   "artifacts": {
     "idea": "data/ideas/smart-grinder-pro-too-coarse-at-finest-setting.json",
     "idea-judge": "data/idea-scores/smart-grinder-pro-too-coarse-at-finest-setting.json",
@@ -15,7 +15,8 @@
     "angle": "data/briefs/smart-grinder-pro-too-coarse-at-finest-setting.json",
     "toolsmith": "data/tools/smart-grinder-pro-too-coarse-at-finest-setting.json",
     "writer": "content/drafts/smart-grinder-pro-too-coarse-at-finest-setting.json",
-    "post-judge": "data/reviews/smart-grinder-pro-too-coarse-at-finest-setting.json"
+    "post-judge": "data/reviews/smart-grinder-pro-too-coarse-at-finest-setting.json",
+    "diagrammer": "data/figures/smart-grinder-pro-too-coarse-at-finest-setting.json"
   },
   "history": [
     {

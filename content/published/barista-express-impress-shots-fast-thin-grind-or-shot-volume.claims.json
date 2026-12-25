@@ -1,0 +1,66 @@
+{
+  "slug": "barista-express-impress-shots-fast-thin-grind-or-shot-volume",
+  "itemId": "barista-express-impress-new-owner-shots-thin-fast-grind-dose-or-volume",
+  "claims": [
+    {
+      "statement": "On a forum thread (17 Feb 2026), new Impress owner 'Dup' said of their first shot 'We tried it and it seemed really thin', and that the 'full walk through' video on the manufacturer's website 'isn't actually a full walk through when you compare it to the instructions'. Replies differed: 'PickleSarnie' said the grind probably needed to be finer and 'A double espresso should take about 25 seconds'; 'Dbank' suggested 'you can change the duration of the shot'; 'nodogz' suggested fresh beans from a roastery, changing the basket for supermarket beans, and adjusting the inner burr for a finer grind.",
+      "claimIds": [
+        "breville-barista-express-impress/owner-mumsnet-thin-first-shot"
+      ]
+    },
+    {
+      "statement": "Both booklets say single-wall baskets are for grinding fresh whole beans, and dual-wall baskets 'should be used when using pre-ground coffee and older beans that are past the 30-day roast date'.",
+      "claimIds": [
+        "breville-barista-express-impress/baskets-dual-wall-preground"
+      ]
+    },
+    {
+      "statement": "A dose-level gauge shows under-dose, ideal or over-dose, and the machine adjusts the next auto-dose time from that reading. For an under-dose the owner presses Dose for 'A Bit More'; for an over-dose they trim with the Razor tool. Changing the grind size affects the dose: finer can under-dose.",
+      "claimIds": [
+        "breville-barista-express-impress/impress-puck-auto-dose-tamp"
+      ]
+    },
+    {
+      "statement": "Both booklets say the espresso starts to flow after 8-12 seconds and should look like dripping honey. Flow before 7 seconds means the basket is under-dosed and/or the grind is too coarse. Drips that don't flow after 12 seconds mean over-dosed and/or too fine. A balanced shot is 25-30 seconds with 16-19 g in the 2 CUP basket; under 20 seconds is under-extracted (underdeveloped, sour) and over 35 seconds is over-extracted (bitter, astringent). Adjust factors 'just one at a time'. Neither booklet gives a target yield in grams or a brew ratio.",
+      "claimIds": [
+        "breville-barista-express-impress/flow-start-and-extraction-guide"
+      ]
+    },
+    {
+      "statement": "The manufacturer's two dial-in guides (one per brand) use a 1:2 brew ratio (for example an 18 g dose yielding about 36 g), aim for 25-30 seconds, and treat a sour, thin or watery shot as something to fix with a finer grind. One calls grind size 'the most important variable'; the other says grind size 'is the first place to make a change'. Both are general guides, not written for the Impress.",
+      "claimIds": [
+        "breville-barista-express-impress/maker-dial-in-ratio-grind-first"
+      ]
+    },
+    {
+      "statement": "The troubleshooting tables give one cause for 'Coffee runs out too quickly': 'The coffee grind is too coarse'. For 'Underdosed' the cause is 'Grind adjusted to finer grind' and the fix is 'A Bit More'. For a 'Severe underdose', the double basket was used in single filter mode: select the correct filter size, then 'Reset Auto Dose Time'.",
+      "claimIds": [
+        "breville-barista-express-impress/troubleshoot-runs-fast-coarse"
+      ]
+    },
+    {
+      "statement": "There are 25 settings on the GRIND SIZE dial; the smaller the number, the finer the grind; turn the dial towards the back of the machine to go finer.",
+      "claimIds": [
+        "breville-barista-express-impress/grinder-25-settings-start-16"
+      ]
+    },
+    {
+      "statement": "Both booklets recommend resetting the auto dose time if there is a significant change to the grind size. With the machine in STANDBY, press and hold 'Manual Dose' and 'Filter' for 3 seconds. The filter, grind mode and dial lights flash 3 times with beeps, and the machine returns to STANDBY.",
+      "claimIds": [
+        "breville-barista-express-impress/reset-auto-dose-time"
+      ]
+    },
+    {
+      "statement": "Both booklets say the Impress can extend its grind range with an adjustable upper burr, moved one number coarser or finer per adjustment. The steps are: empty the hopper, run the grinder empty, remove the upper burr and its wire handle, move the burr one number, refit, then check the extraction. Make only one adjustment at a time.",
+      "claimIds": [
+        "breville-barista-express-impress/upper-burr-adjustable"
+      ]
+    },
+    {
+      "statement": "To program shot volume, press and hold the 1 CUP and 2 CUP buttons together for 3 seconds until they light up and flash, then press 2 CUP to start the extraction and press it again to stop. 'The modified volume will be saved.' 1 CUP is set the same way. 'Reset Extraction Time' works in STANDBY: press and hold Filter, 1 CUP and 2 CUP for 3 seconds; the machine beeps 3 times and goes into ready mode.",
+      "claimIds": [
+        "breville-barista-express-impress/program-shot-volume-and-reset"
+      ]
+    }
+  ]
+}

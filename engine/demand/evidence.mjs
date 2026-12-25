@@ -58,7 +58,7 @@ export function collectedIndex(root, { dir = DEMAND_DIR } = {}) {
         add(video.url, {
           source: 'youtube', via: 'YouTube Data API', collectedOn, url: video.url, title: video.title ?? null,
           date: video.date ?? null, channel: video.channel ?? null,
-          comments: (video.questions ?? []).map((c) => ({ text: c.text, date: c.date ?? null, likes: c.likes ?? 0 })),
+          comments: (video.questions ?? []).map((c) => ({ text: c.text, date: c.date ?? null, likes: c.likes ?? 0, ...(c.author ? { author: c.author } : {}), ...(c.url ? { url: c.url } : {}) })),
         });
       }
     }

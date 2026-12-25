@@ -1,0 +1,35 @@
+{
+  "id": "pause-or-grind-into-container",
+  "alt": "Line drawing of the same grinder twice from the front. On the left a portafilter sits in the cradle under the grind outlet with a tall mound of coffee in red. On the right the cradle is slid out below and the open grinds container, in red, sits under the outlet.",
+  "caption": "Left: grinding into the portafilter. Right: the cradle out and the container under the outlet.",
+  "key": [
+    {
+      "text": "**Mound in the basket.** It's normal for the right dose to look overfilled, because untamped coffee takes up about three times the volume of tamped coffee.",
+      "claimIds": [
+        "breville-smart-grinder-pro/overfill-is-normal"
+      ]
+    },
+    {
+      "text": "**Portafilter in the cradle.** Press START|PAUSE|CANCEL partway, settle the coffee, then press again within 10 seconds to finish the dose.",
+      "claimIds": [
+        "breville-smart-grinder-pro/pause-to-settle",
+        "breville-smart-grinder-pro/portafilter-cradles"
+      ]
+    },
+    {
+      "text": "**Cradle slid out.** Slide it out from under the grind outlet.",
+      "claimIds": [
+        "breville-smart-grinder-pro/grind-into-container"
+      ]
+    },
+    {
+      "text": "**Grinds container, cap open.** Slide it in under the grind outlet, grind, then pour the coffee into your basket.",
+      "claimIds": [
+        "breville-smart-grinder-pro/grind-into-container"
+      ]
+    }
+  ],
+  "itemId": "smart-grinder-pro-dosing-funnel-fit",
+  "by": "diagrammer",
+  "at": "2026-12-24T08:34:25.257Z"
+}

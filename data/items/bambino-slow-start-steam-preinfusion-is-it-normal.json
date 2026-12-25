@@ -7,7 +7,7 @@
   "attempts": 0,
   "revisions": 0,
   "createdAt": "2026-12-01T04:08:35.112Z",
-  "updatedAt": "2026-12-04T05:05:46.792Z",
+  "updatedAt": "2026-12-24T08:28:19.186Z",
   "artifacts": {
     "idea": "data/ideas/bambino-slow-start-steam-preinfusion-is-it-normal.json",
     "idea-judge": "data/idea-scores/bambino-slow-start-steam-preinfusion-is-it-normal.json",
@@ -15,7 +15,8 @@
     "angle": "data/briefs/bambino-slow-start-steam-preinfusion-is-it-normal.json",
     "toolsmith": "data/tools/bambino-slow-start-steam-preinfusion-is-it-normal.json",
     "writer": "content/drafts/bambino-slow-start-steam-preinfusion-is-it-normal.json",
-    "post-judge": "data/reviews/bambino-slow-start-steam-preinfusion-is-it-normal.json"
+    "post-judge": "data/reviews/bambino-slow-start-steam-preinfusion-is-it-normal.json",
+    "diagrammer": "data/figures/bambino-slow-start-steam-preinfusion-is-it-normal.json"
   },
   "history": [
     {
