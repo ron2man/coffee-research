@@ -22,6 +22,8 @@ If the built-in grinder on your {{product:barista-express}} or {{product:barista
 
 ## The four free checks
 
+{{figure four-free-grinder-checks}}
+
 The manual's troubleshooting table lists three causes for "espresso runs out too quickly": the grind is too coarse, there's too little coffee in the basket, or the tamp is too light. The burrs aren't on that list. So go through these in order and pull a shot after each one:
 
 1. **Beans.** Look for a roasted-on date on the bag. The manufacturer says to use beans 5–20 days after roasting and warns that stale coffee pours too quickly and tastes bitter and watery. A bag with no roasted-on date can't be checked against that window, so use one that has a date for this test.
