@@ -7,7 +7,9 @@
 # and a new `start` extends it.
 # - Only one sprint or boost at a time (.backoffice/sprint.lock, holding the process id).
 # - Starts a new tick only while time is left, so a tick in progress may run a few minutes past.
-# - Raises the daily cap for its own ticks (TICK_SPRINT_MAX_RUNS, default 40; a boost's maxRuns; ops/tick.sh).
+# - The weekly sprint's ticks have no run cap; a boost's ticks have its maxRuns (default 40; ops/tick.sh).
+# - A boost still running when the weekly sprint starts is asked to stop after its tick in progress
+#   (it would hold the night to its cap); the sprint waits up to 20 minutes for it, then takes over.
 # - At the usage limit it waits and retries every 15 minutes (a limited run costs nothing:
 #   engine/runner/claude.mjs reports it as runner-unavailable).
 # - Stops after 3 failed ticks in a row; waits 5 minutes when there is nothing to do.
@@ -23,6 +25,11 @@ say() { echo "$(date '+%Y-%m-%d %H:%M') $*" | tee -a "$OUTLOG"; }
 # mkdir is atomic on every system (macOS has no flock). A lock whose process is gone is stale.
 if ! mkdir "$LOCK" 2>/dev/null; then
   OTHER=$(cat "$LOCK/pid" 2>/dev/null || true)
+  if [ "$MODE" = sprint ] && [ -n "$OTHER" ] && [ "$(cat "$LOCK/mode" 2>/dev/null)" = boost ] && kill -0 "$OTHER" 2>/dev/null; then
+    say "sprint: a boost is running (${OTHER}); asking it to stop after its tick so the sprint runs without a cap"
+    touch "$STOP"
+    for _ in $(seq 1 40); do kill -0 "$OTHER" 2>/dev/null || break; sleep "${SPRINT_TAKEOVER_POLL:-30}"; done
+  fi
   if [ -z "$OTHER" ] || kill -0 "$OTHER" 2>/dev/null; then
     say "$MODE: not started, another sprint or boost is running (${OTHER:-starting})"; exit 0
   fi
@@ -30,6 +37,7 @@ if ! mkdir "$LOCK" 2>/dev/null; then
   mkdir "$LOCK" 2>/dev/null || { say "$MODE: not started, lost the lock to another sprint or boost"; exit 0; }
 fi
 echo $$ > "$LOCK/pid"
+echo "$MODE" > "$LOCK/mode"
 trap 'rm -rf "$LOCK"' EXIT
 rm -f "$STOP"
 export TICK_SPRINT=1

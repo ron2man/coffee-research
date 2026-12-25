@@ -33,7 +33,18 @@ test('a sprint runs once a week for the hours before the reset, and is never cau
   assert.match(sprintPlist({ day: 'thu', from: '22:00', until: '01:40' }), /<key>Weekday<\/key><integer>4<\/integer><key>Hour<\/key><integer>22<\/integer>/);
 });
 
-test('ticks in a sprint get the sprint cap even when the env file sets a daily cap', () => {
+test('the weekly sprint has no run cap, even when the env file sets one; a boost keeps its cap', () => {
   const sh = readFileSync(join(repoRoot, 'ops', 'tick.sh'), 'utf8');
-  assert.ok(sh.indexOf('TICK_SPRINT_MAX_RUNS') > sh.indexOf('. "$CONFIG/env"'), 'the sprint cap is set after the env file is read');
+  const sprintLine = sh.split('\n').find((l) => l.includes('TICK_MAX_RUNS_PER_DAY=Infinity'));
+  assert.ok(sprintLine, 'the sprint sets no cap');
+  assert.match(sprintLine, /-z "\$\{TICK_BOOST:-\}"/, 'only the weekly sprint, not a boost');
+  assert.ok(sh.indexOf('TICK_MAX_RUNS_PER_DAY=Infinity') > sh.indexOf('. "$CONFIG/env"'), 'set after the env file is read');
+  assert.match(sh, /-n "\$\{TICK_BOOST:-\}" \]; then export TICK_MAX_RUNS_PER_DAY="\$\{TICK_BOOST_MAX_RUNS:-40\}"/);
+  assert.equal(Number('Infinity'), Infinity, 'the tick reads the value with Number()');
+});
+
+test('a boost running when the weekly sprint starts is asked to stop, so the night is not capped', () => {
+  const sh = readFileSync(join(repoRoot, 'ops', 'sprint.sh'), 'utf8');
+  assert.match(sh, /echo "\$MODE" > "\$LOCK\/mode"/, 'the lock says whether a sprint or a boost holds it');
+  assert.match(sh, /\[ "\$MODE" = sprint \].*= boost \].*\n\s+say .*\n\s+touch "\$STOP"/, 'the sprint stops a boost');
 });

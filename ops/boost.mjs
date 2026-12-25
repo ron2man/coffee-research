@@ -18,7 +18,7 @@ import { fileURLToPath } from 'node:url';
 
 const root = resolve(fileURLToPath(new URL('..', import.meta.url)));
 export const MAX_HOURS = 8;
-export const DEFAULT_MAX_RUNS = 40; // the weekly sprint's cap (TICK_SPRINT_MAX_RUNS)
+export const DEFAULT_MAX_RUNS = 40; // a boost's cap unless its file sets maxRuns (the weekly sprint has none)
 export const MAX_RUNS_LIMIT = 80;
 const KEYS = new Set(['until', 'at', 'by', 'reason', 'maxRuns']);
 

@@ -95,7 +95,8 @@ bash ops/sprint.sh 120                                   # a sprint now, for 120
 touch .backoffice/sprint.stop                            # stop after the tick in progress
 ```
 
-- Its ticks may make up to 40 agent runs in 24 hours (`TICK_SPRINT_MAX_RUNS`), whatever the env file says. The hourly ticks keep their own cap, so on Friday the agents mostly rest until the sprint's runs are 24 hours old. Publishing and reports carry on.
+- Its ticks have no run cap, whatever the env file says (`ops/tick.sh`; the project lead's call on 2026-12-25, after the 2026-12-24 sprint ran nothing because a daytime boost had used the old 40-run cap). Only the usage window stops it. The hourly ticks keep their own cap, so on Friday the agents mostly rest until the sprint's runs are 24 hours old. Publishing and reports carry on.
+- A boost still running when the sprint starts is asked to stop after the tick in progress (`.backoffice/sprint.stop`); the sprint waits up to 20 minutes for it and then runs uncapped. Without that the boost would hold the night to its cap.
 - The 5-hour usage window still applies, and it is shared with anything else you run on the account. When it runs out, the sprint retries every 15 minutes. A run stopped by the limit costs an item no attempt (`engine/runner/claude.mjs` reports it as runner-unavailable). On 2026-12-10 the window ran out at 22:37, after a day of interactive work, so a sprint that starts earlier gets a second window, but it also takes the account's usage on Thursday evening.
 - A sprint missed while the machine is off is skipped, so it never starts after the reset. It stops after 3 failed ticks in a row, and waits 5 minutes when there is nothing to do.
 - The idea agent may run every hour during a sprint (`sprintMinIntervalHours`), so the sprint's spare runs make ideas that the same night can turn into guides.
@@ -115,8 +116,8 @@ npm run boost -- stop --commit                                             # end
 
 - After each hourly tick (which syncs main first), `ops/tick.sh` reads the file (`node ops/boost.mjs minutes`). If time is left and no sprint or boost is running, it starts `ops/sprint.sh` as a boost: under systemd in its own transient unit (`systemctl --user status <checkout>-boost`), because the hourly service has a 3-hour start timeout; under launchd or cron in the tick's own process. So a boost starts within an hour of the commit, and nothing needs installing on the machine.
 - The boost follows the file after every tick: `stop` ends it, and a new `start` extends it. At most 8 hours from `start`; a malformed, expired or longer file is ignored (`npm run validate` reports a malformed one).
-- Its ticks may make up to 40 agent runs in 24 hours, like the sprint, or the file's `maxRuns` (at most 80). Everything else is the sprint's: the usage-limit wait, the 3-failure stop, idea every hour, `.backoffice/sprint.log` (its lines say "boost").
-- Only one sprint or boost runs at a time (`.backoffice/sprint.lock` holds its process id; a lock whose process is gone is taken over). A boost still running on Thursday at 22:00 makes that night's sprint skip; it carries on until its own end.
+- Its ticks may make up to 40 agent runs in 24 hours, or the file's `maxRuns` (at most 80). The weekly sprint has no cap and stops a boost that is still running at its start. Everything else is the sprint's: the usage-limit wait, the 3-failure stop, idea every hour, `.backoffice/sprint.log` (its lines say "boost").
+- Only one sprint or boost runs at a time (`.backoffice/sprint.lock` holds its process id and mode; a lock whose process is gone is taken over). A boost still running on Thursday at 22:00 is stopped after its tick in progress so the sprint can run; a later hourly tick restarts it if the boost file still has time left after the sprint.
 - It needs work waiting, like the sprint: approved ideas or seeds with leads. Without them it mostly runs the critic, the tuner and empty idea runs.
 
 ## Focus: which products ideas start from

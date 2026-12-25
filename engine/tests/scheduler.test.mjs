@@ -643,6 +643,16 @@ test('daily budget: no agent run once the cap is reached in the last 24 hours', 
   assert.equal(called, false);
 });
 
+test('the weekly sprint\'s TICK_MAX_RUNS_PER_DAY=Infinity runs an agent however many runs the last 24 hours had', async (t) => {
+  const { appendRun } = await import('../state/store.mjs');
+  const root = sandbox(t);
+  saveItem(root, newItem({ id: 'x', niche: 'coffee', status: 'idea_approved', by: 'test' }));
+  for (let i = 0; i < 60; i += 1) appendRun(root, { agent: 'research', status: 'completed', durationMs: i, runLog: `log-${i}` });
+  const result = await tick({ root, agents, sprint: true, maxRunsPerDay: Number('Infinity'), runner: fakeRunner(handlers({ research: () => fixture('research') })) });
+  assert.equal(result.error, undefined, result.error);
+  assert.equal(result.ran, 'research');
+});
+
 test('demand signals are collected for the idea agent and saved', async (t) => {
   const root = sandbox(t);
   let input;
