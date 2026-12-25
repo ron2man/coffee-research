@@ -1,9 +1,10 @@
 # Angle: coffee niche guidance
 
 - Don't fetch Home-Barista: it always returns 403. Don't count it as a reviewed competitor or summarise it from search snippets.
-- Forum-style searches: use a `site:` operator, e.g. `site:reddit.com/r/espresso`, `site:coffeegeek.com`, `site:coffeeforums.co.uk` or `site:coffeesnobs.com.au`. Writing "reddit" as a word in the query doesn't restrict results to the site. Fetch forum threads like any other page.
-- coffeetime.freeflarum.com threads often load only partly. Say which posts were read and look for a second forum source.
+- Forum-style searches: start with forums the search tool actually returns: `site:coffeetime.freeflarum.com`, `site:singletrackworld.com`, `site:ozbargain.com.au`, a retailer forum for appliance models (e.g. `site:forums.woot.com`), or `site:mumsnet.com` for household buying questions. Reddit (`site:reddit.com/r/espresso`), coffeegeek.com and coffeeforums.co.uk rarely return results; try them last, if at all. Writing "reddit" as a word in the query doesn't restrict results to the site. Fetch forum threads like any other page.
+- coffeeforums.co.uk threads redirect to a paywalled bot gate (tollbit). Don't follow the redirect; pick another forum.
+- Coffee Time (coffeetime.freeflarum.com): read a full thread with `https://coffeetime.freeflarum.com/api/posts?filter[discussion]=<id>&page[limit]=50`. `/api/discussions/<id>` returns only a few posts. In `competitorsReviewed`, list the public thread URL `https://coffeetime.freeflarum.com/d/<id>-<slug>`, never an API URL. If replies still don't load, say which posts were read and look for a second forum source.
 - Seattle Coffee Gear and Whole Latte Love product pages often return 429. If one does, skip that host for the rest of the run.
 - Breville's own support articles are sources, not competitors, unless they rank first for the reader's question.
 - The same machines are sold as Breville in some markets and Sage in the UK. Never write "Breville" or "Sage" in the thesis, titles or metaDescription. Use `{{product:<id>}}`, the bare model name ("Bambino", "Oracle Jet or Dual Boiler") or "your machine". "Breville or Sage" is acceptable only when the post is about the brand itself (e.g. its warranty).
-- For support contacts, write "Breville/Sage support". Don't print US or UK phone numbers.
+- For support contacts on a Breville/Sage machine, write "Breville/Sage support". Use that wording only when the reader's machine is Breville/Sage; otherwise write "your machine maker's support". Don't print US or UK phone numbers.

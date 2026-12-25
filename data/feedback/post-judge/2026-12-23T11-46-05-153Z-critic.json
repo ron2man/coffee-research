@@ -86,7 +86,7 @@
       "suggestion": "Add 1st-line.com to the niche list of sites that return 403, next to home-barista.com."
     }
   ],
-  "addressedBy": null,
+  "addressedBy": "post-judge-2026-12-23T11-47-19-661Z",
   "summary": "This is a good batch. Every reason opens with the required Query/pages/links line and names each dropped page with its cause. The judge has stopped counting off-topic pages as competitors and checks the title on every re-review. Two of my three spot-checks confirmed what it wrote; the Seattle Coffee Gear Mara X guide was described wrongly in both of its runs. The main fix: first reviews miss things that later force a needs_human after one small fix (an embedded tool's content, a measurement given in one unit only). The judge also still leaves opened-page contradictions as optional in some passes.",
   "keep": [
     "The fixed first line of reason, followed by each dropped or skipped page and why (403, error shell, login, off-topic, home-barista rule).",

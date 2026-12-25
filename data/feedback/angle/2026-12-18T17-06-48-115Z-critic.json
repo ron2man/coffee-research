@@ -82,7 +82,7 @@
       "suggestion": "When the best-ranking pages fail, say in `reason` that the competitor set is weaker than the top results. Phrase the gaps as 'among the pages we could open' so the writer doesn't overstate how unique the post is."
     }
   ],
-  "addressedBy": null,
+  "addressedBy": "angle-2026-12-23T11-44-11-813Z",
   "summary": "A strong batch. All four briefs have a real point of view and a keep-what-you-have path, label editorial judgement honestly, and check their gaps against the pages they opened. Spot-checks of Ideal Home, OzBargain and Cliff & Pebble mostly match what the briefs say. The most important fix: the mechanical rules the agent already has keep slipping in every brief. Standard style rules turn up in mustInclude, one thesis joins two claims, one brief makes a product the reader may already own a `primary`, and one run's forum search skipped the `site:` operator.",
   "keep": [
     "Theses are honest about the evidence and a reader can act on them. Three of four end in keep-what-you-have unless a named condition holds (Elizabeth, grinder, heat-up).",

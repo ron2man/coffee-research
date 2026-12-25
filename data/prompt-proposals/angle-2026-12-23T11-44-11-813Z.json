@@ -1,7 +1,7 @@
 {
   "id": "angle-2026-12-23T11-44-11-813Z",
   "agent": "angle",
-  "status": "open",
+  "status": "applied",
   "at": "2026-12-23T11:44:11.813Z",
   "summary": "Fix the forum search, which keeps failing: the niche guidance now starts with forums that actually return results, reads Coffee Time threads through its full posts API, and says to skip coffeeforums.co.uk. The shared prompt gets small rules for empty `site:` searches, threads that only partly load, public URLs, copying figures exactly, products that resolve in every market, units, and honest leaveOut reasons.",
   "changes": [
@@ -25,5 +25,7 @@
     "2026-12-23T05-06-58-817Z-critic"
   ],
   "notAddressed": [],
-  "niche": "coffee"
+  "niche": "coffee",
+  "appliedAt": "2026-12-25T12:05:31.293Z",
+  "appliedBy": "scheduler (no veto in 48h)"
 }

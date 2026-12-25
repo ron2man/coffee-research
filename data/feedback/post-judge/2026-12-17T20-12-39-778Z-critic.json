@@ -75,7 +75,7 @@
       "suggestion": "No change to the judge's prompt is needed. The run-log classifier should be fixed."
     }
   ],
-  "addressedBy": null,
+  "addressedBy": "post-judge-2026-12-23T11-47-19-661Z",
   "summary": "This is a solid batch. Every reason opens with the required Query/pages/links line, the three revise calls each gave one exact units fix, and all three competitor pages I spot-checked say what the judge claimed. The weak spot is the same one the last two critiques raised, and it is still open: the judge passes posts while leaving reader-facing gaps as optional. In the heat-up post, a page the judge opened contradicts the draft and holds the key figure for the machine the reader is most likely to buy. The judge also keeps off-topic pages in its competitor set and still scores 5 against them. The most important fix is to make 'an opened competitor contradicts or fills a gap in the draft' a blocking action, or a stated human hold, never only an optional improvement.",
   "keep": [
     "The fixed first line of reason (Query; pages opened with URLs; links X inline, Y guide, budget B), followed by named dropped pages and the reason for each (403, snippet only, off-topic, home-barista skip).",

@@ -1,7 +1,7 @@
 {
   "id": "post-judge-2026-12-23T11-47-19-661Z",
   "agent": "post-judge",
-  "status": "open",
+  "status": "applied",
   "at": "2026-12-23T11:47:19.661Z",
   "summary": "Tighten the post-judge so that first reviews are complete and fixes a reader would trip over are never left optional. A first review now reads embedded tools and checks every measurement in one pass. A contradiction from an opened page, a misattribution or a missing decisive figure is now blocking. A step that could lead to the wrong diagnosis or purchase is blocking, which settles the clash between the score-cap rule and the Outcome rule. Re-reviews account for earlier optional items. The niche guidance adds length units and 1st-line.com to the 403 list.",
   "changes": [
@@ -25,5 +25,7 @@
     "2026-12-23T11-46-05-153Z-critic"
   ],
   "notAddressed": [],
-  "niche": "coffee"
+  "niche": "coffee",
+  "appliedAt": "2026-12-25T12:05:33.111Z",
+  "appliedBy": "scheduler (no veto in 48h)"
 }
