@@ -9,7 +9,7 @@ category: "accessories"
 primaryQuery: "dosing funnel for breville smart grinder pro"
 relatedQueries: ["does the breville dosing funnel fit the smart grinder pro","smart grinder pro grounds spilling portafilter","smart grinder pro funnel not activating","sage smart grinder pro dosing funnel"]
 publishedAt: "2026-12-12"
-updatedAt: "2026-12-12"
+updatedAt: "2026-12-24"
 productIds: ["breville-smart-grinder-pro","breville-dosing-funnel","sage-bambino","bambino-plus"]
 offerIds: ["breville-dosing-funnel"]
 tools: ["smart-grinder-pro-funnel-picker"]
@@ -21,6 +21,8 @@ disclosure: true
 Don't buy a funnel yet. Your {{product:breville-smart-grinder-pro}} already has two ways to deal with grounds over the rim: pause the grind partway to let the coffee settle, or slide the cradle out and grind into the grinds container. Try both first. The manufacturer's support says its own {{product:breville-dosing-funnel}} isn't compatible with standalone grinders, and owner reports on whether it works in this grinder's cradle are split. If neither free fix suits you and your portafilter is 54 mm, the funnel is a reasonable gamble, not a sure fit.
 
 ## First, check that it's really a spill
+
+{{figure pause-or-grind-into-container}}
 
 The manual says the correct amount of coffee normally looks overfilled in the portafilter, because untamped coffee takes up about three times the volume of tamped coffee. A tall mound on the basket isn't a fault. My own rule of thumb: if the mound stays on the basket and only a few grounds drop onto the cradle, there's nothing to fix. If a real heap lands on the cradle every time, read on.
 
