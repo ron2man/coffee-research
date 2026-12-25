@@ -9,10 +9,11 @@ category: "grinders"
 primaryQuery: "best standalone grinder for barista express"
 relatedQueries: ["do I need a separate grinder for barista express","barista pro built in grinder not fine enough","smart grinder pro vs barista express grinder","grinder upgrade for barista express","barista express upper burr replacement"]
 publishedAt: "2026-11-28"
-updatedAt: "2026-11-28"
+updatedAt: "2026-12-24"
 productIds: ["barista-express","barista-pro","breville-smart-grinder-pro","baratza-encore-esp","turin-df54"]
 offerIds: ["turin-df54","baratza-encore-esp"]
 tools: ["grind-fault-tree","barista-standalone-grinder-picker"]
+image: {"illustration":"four-ticks-before-grinder"}
 claimsFile: "content/published/grinder-for-barista-express-and-pro.claims.json"
 disclosure: true
 ---
