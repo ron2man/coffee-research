@@ -38,3 +38,42 @@ test('maintenance key: Express readers see light signals, Pro readers see screen
   assert.deepEqual(shown('express-cm'), ['flash', 'solid', 'none']);
   assert.deepEqual(shown('pro'), ['flush', 'descale', 'new', 'none']);
 });
+
+// Every full answer set a reader can reach (each answer visible given the earlier ones).
+function reachable(tool) {
+  return tool.questions.reduce((sets, q) => sets.flatMap((a) => q.options.filter((o) => optionVisible(o, a)).map(([v]) => ({ ...a, [q.key]: v }))), [{}]);
+}
+
+test('the result shows as soon as the answers settle it, and only then, for every tool', () => {
+  for (const tool of listTools(repoRoot)) {
+    const full = reachable(tool).map((a) => ({ a, r: picker.resultFor(tool, a) }));
+    // Partial answers a reader can have: the first k questions answered, and any one question alone.
+    const partials = [{}];
+    for (const { a } of full) for (let k = 1; k <= tool.questions.length; k += 1) partials.push(Object.fromEntries(tool.questions.slice(0, k).map((q) => [q.key, a[q.key]])));
+    for (const q of tool.questions) for (const [v] of q.options) partials.push({ [q.key]: v });
+    const seen = new Set();
+    for (const p of partials) {
+      const key = JSON.stringify(p);
+      if (seen.has(key)) continue;
+      seen.add(key);
+      const results = new Set(full.filter(({ a }) => Object.entries(p).every(([k, v]) => a[k] === v)).map(({ r }) => r));
+      if (!results.size) continue; // not reachable
+      const expected = results.size === 1 ? [...results][0] : null;
+      assert.equal(picker.decidedResult(tool, p), expected, `${tool.id} ${key}`);
+    }
+    for (const { a, r } of full) assert.equal(picker.decidedResult(tool, a), r, `${tool.id} all answered`);
+  }
+});
+
+test('a fast shot on a dual-wall basket is settled after two answers', () => {
+  const tool = listTools(repoRoot).find((t) => t.id === 'barista-fast-shot-next-step');
+  assert.equal(picker.decidedResult(tool, {}), null, 'nothing answered: still open');
+  const answers = {};
+  let n = 0;
+  for (const q of tool.questions) {
+    if (picker.decidedResult(tool, answers) !== null) break;
+    answers[q.key] = q.options.find((o) => picker.optionVisible(o, answers))[0];
+    n += 1;
+  }
+  assert.ok(n < tool.questions.length, `settled after ${n} of ${tool.questions.length} answers`);
+});

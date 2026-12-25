@@ -9,7 +9,7 @@ category: "machines"
 primaryQuery: "barista express grinder stopped working"
 relatedQueries: ["barista touch grinder jammed","barista express grinder not grinding","barista express grinder making loud noise","barista express filter size lights flashing","breville grinder stopped mid grind"]
 publishedAt: "2026-12-11"
-updatedAt: "2026-12-11"
+updatedAt: "2026-12-24"
 productIds: ["barista-express","breville-barista-touch"]
 offerIds: []
 tools: ["builtin-grinder-stopped-troubleshooter","warranty-repeat-fault-next-step"]
@@ -37,6 +37,8 @@ One thing up front: don't try to diagnose it by the noise. None of the manuals o
 **5. Did it stop mid-use and won't start again?** That's the "Machine is on but ceases to operate" row: the safety thermal cut-out may have tripped because the pump or grinder overheated. Press POWER, unplug it and leave it for 30–60 minutes. The manufacturer's general support article on grinder blockages mentions a 5-minute rest for "some models", but it doesn't name any. The manuals for these two machines say 30–60 minutes, so go by those. If it still won't run after cooling down, the manuals tell you to call support. In one edition of the Express manual, this is the only troubleshooting row that sends you to support.
 
 **6. Still nothing after steps 3 and 4? Do the advanced cleaning, if your manual has it.** The general support article ends with "try the advanced grinder cleaning" but never explains it. The manuals do. They say it's only needed if there's a blockage between the burrs and the grinder outlet. You'll need a 10 mm socket and long-nose pliers. The lower burr comes out, then the grind fan and washers, and you clear the exit chute with the brush or a pipe cleaner. The burrs are extremely sharp. Work from your manual's page, not from memory. When you put it back together, refit the felt washer, the metal washer and the grind fan, in that order, then the lower burr with its drive pin lined up with the cavity. Afterwards, set the grind size back to 5 on the Express, or to 15 on the Touch, per the Touch manual edition that includes this section. Both Express editions I read have it. If your manual has no advanced cleaning section for the grinder, stop after step 4 and call.
+
+{{figure lower-burr-refit-stack}}
 
 **7. Did the jams come back after a proper clean?** First, check against your manual's page that the felt washer, metal washer and grind fan are all there and in order. I found one owner report on this: a Touch owner's grinder jammed twice, on different beans, then stopped completely, and cleaning helped only for a while. On a video call, the manufacturer said a felt washer was missing from the grinder and offered to post the part. The complaint doesn't say whether that fixed it, and it's one account, not a pattern. Whatever you find, if jams keep coming back after a full clean, call support. That's my judgement, not a rule from the manual.
 

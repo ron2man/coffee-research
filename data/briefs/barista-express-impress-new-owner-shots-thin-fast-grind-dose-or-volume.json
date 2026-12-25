@@ -1,0 +1,73 @@
+{
+  "thesis": "On a new {{product:breville-barista-express-impress}}, fix shot speed with the grind before you touch the 2 CUP volume.",
+  "reader": "A new owner of the {{product:breville-barista-express-impress}}, in their first weeks and on factory settings or close to them, often new to espresso. Their shots come out thin, watery and fast, or much bigger than they expected from the 2 CUP button, and the official video skipped steps.",
+  "readerDecision": "Which control to change first: the grind (dial, then upper burr), the dose the Impress reads, or the programmed 2 CUP shot volume. Or call support if none of these fixes it.",
+  "whatCompetitorsMiss": [
+    "Neither Impress guide (Seattle Coffee Gear, Complete HomeBarista) gives a target yield or brew ratio. Both judge the shot only by time, so a shot that runs at the right speed but is far too big gets no diagnosis.",
+    "Seattle Coffee Gear lists the steps to program 1 CUP/2 CUP and to restore 'factory extraction time', but as a separate feature. It never says when the volume, rather than the grind, is the thing to change. Complete HomeBarista doesn't cover programming the shot volume at all.",
+    "The forum thread that asks the exact question ('18 g in, 52 g out: reprogram the double or grind finer?') is about the standard Express. The answers come from Bambino and Bambino Plus owners, and none gives Impress steps.",
+    "No reviewed page turns time and yield into one rule that sends a fast shot to the grind and a big shot at the right speed to the 2 CUP button."
+  ],
+  "ourContribution": "decision-rule",
+  "contributionDetail": "Rule: speed first, size second. All branches are from both markets' booklets unless marked as editorial judgement.\n0. Basket check: fresh whole beans go in the single-wall 2 CUP basket. Pre-ground coffee or beans past 30 days from roast go in the dual-wall basket (baskets-dual-wall-preground). Do this first if you're on supermarket or pre-ground coffee.\n1. Dose: after the assisted tamp, the dose gauge should read the ideal (middle) zone. If it reads under, press Dose for 'A Bit More'. If it reads over, trim with the Razor tool (impress-puck-auto-dose-tamp). Don't judge speed on a shot that wasn't at the ideal dose.\n2. Time and weigh one shot (the test in mustInclude). Espresso should start to flow at 8-12 s. Flow before 7 s means an under-dosed basket and/or too coarse a grind. A balanced shot takes 25-30 s with 16-19 g in the 2 CUP basket (flow-start-and-extraction-guide).\n3. Fast branch (flow before 7 s, or the shot finishes in under 20 s): turn the grind dial one step finer. The booklets' only cause for 'Coffee runs out too quickly' is a grind that's too coarse (troubleshoot-runs-fast-coarse), and both brands' dial-in guides say grind is the first change (maker-dial-in-ratio-grind-first). Grinding finer can under-dose, so expect to press 'A Bit More' on the next shot. After a big grind change, reset the auto dose time: in STANDBY, hold Manual Dose + Filter for 3 s (reset-auto-dose-time). Change one thing at a time.\n4. Still fast at the finest dial setting with the ideal dose and fresh beans: move the upper burr one number finer, following the booklet's steps (upper-burr-adjustable, grinder-25-settings-start-16). Give this one line and don't reprint all the illustrated steps.\n5. Size branch (flow starts at 8-12 s and the shot runs about 25-30 s, but the cup weighs far more than about twice the dose): reprogram 2 CUP. Hold 1 CUP + 2 CUP for 3 s until they flash, press 2 CUP to start, and press it again when the scale reads your target; the volume is saved (program-shot-volume-and-reset). The 1:2 target comes from the brands' general dial-in guides, which aren't Impress-specific (maker-dial-in-ratio-grind-first). Editorial judgement: reprogramming a fast shot only makes a smaller fast shot, which is why speed comes first.\n6. If none of these works (still fast at the finest burr position with the ideal dose, fresh beans and the right basket): editorial judgement says stop changing settings and contact Breville/Sage support. Nothing needs buying.\nThe owner thread (owner-mumsnet-thin-first-shot) opens the post: a UK new owner's thin first shot, with replies split between grinding finer and changing the shot duration. That split is exactly why order matters.\nThe troubleshooter impress-fast-shot-next-step asks: (a) Which basket, and are the beans fresh or pre-ground? (b) Where did the dose gauge read? (c) When did the first drips appear: before 7 s, 8-12 s, or after 12 s? (d) Roughly how much is in the cup compared with the dose: about double, or much more? (e) Is the grind dial already at its finest setting? It returns one next step: switch basket, correct the dose, grind one step finer and reset auto dose, adjust the upper burr, reprogram 2 CUP, or contact support. For drips after 12 s it points the other way (coarser, or check for an over-dose), per the booklet.",
+  "mustInclude": [
+    "A test the reader runs on their own machine today: pull one 2 CUP shot at the ideal dose reading. Count the seconds from pressing 2 CUP to the first drips and to the end, and weigh the cup on a kitchen scale (or note the dose and the cup's weight). Compare with 8-12 s to first flow, 25-30 s in total, and about twice the dose in the cup.",
+    "The keep-yours path: this is setup, not a faulty machine. Every fix here is free, and the reader shouldn't buy anything before the last step.",
+    "Why dose and grind are linked on the Impress, in one plain paragraph: it doses by grind time, so grinding finer can leave the basket under-dosed. That's why 'A Bit More' and the auto dose reset follow a grind change.",
+    "The reprogramming steps written out in full (hold 1 CUP + 2 CUP for 3 s, press 2 CUP to start, press again to stop at the target weight). Note that stopping a shot by hand also works while dialing in.",
+    "The button names and steps are the same in the US and UK booklets, so the advice holds in every market. For anything else, write 'Breville/Sage support' and print no contact details.",
+    "One optional link, only for readers who turn out to own the standard machine: {{guide:barista-express-pro-sour-bitter-what-to-change-first|fast, sour shots on the standard Express or Pro}}."
+  ],
+  "leaveOut": [
+    "Any factory figure for the default 2 CUP or 1 CUP water volume, and any empty-run water check against a stated figure. The manufacturer's pages disagree on whether the shot is volumetric or time-based.",
+    "Any claim that 'Reset Extraction Time' restores the factory shot volume. The booklets don't say what it restores. Advise reprogramming instead.",
+    "The YouTube owner reports (42-51 g yields, a 108 g empty run, 8-9 s flow at specific burr and dial settings). We couldn't open those comments.",
+    "Prices, discounts, warranty length, dimensions and temperature adjustment.",
+    "The disputed count of grind settings from a reviewer. Use only the manufacturer's 25.",
+    "Grinder upgrades, separate grinders and replacement machines.",
+    "Spec tables, the history of the Impress, generic espresso tips (distribution tools, water, milk) and bean recommendations beyond the basket rule.",
+    "Any 'we tested' or measured language. No human data exists."
+  ],
+  "assets": [
+    "impress-fast-shot-next-step"
+  ],
+  "offerTouchpoints": [
+    {
+      "productId": "breville-barista-express-impress",
+      "role": "dont-buy"
+    }
+  ],
+  "claimIds": [
+    "breville-barista-express-impress/flow-start-and-extraction-guide",
+    "breville-barista-express-impress/troubleshoot-runs-fast-coarse",
+    "breville-barista-express-impress/program-shot-volume-and-reset",
+    "breville-barista-express-impress/reset-auto-dose-time",
+    "breville-barista-express-impress/maker-dial-in-ratio-grind-first",
+    "breville-barista-express-impress/owner-mumsnet-thin-first-shot",
+    "breville-barista-express-impress/impress-puck-auto-dose-tamp",
+    "breville-barista-express-impress/grinder-25-settings-start-16",
+    "breville-barista-express-impress/upper-burr-adjustable",
+    "breville-barista-express-impress/baskets-dual-wall-preground"
+  ],
+  "competitorsReviewed": [
+    {
+      "url": "https://www.seattlecoffeegear.com/pages/product-resources/breville-barista-express-impress-espresso-machines-product-guide",
+      "summary": "Opened this run. A retailer's Impress guide that restates the manual: flow before 7 s means one step finer or more coffee, aim for 25-30 s, check the middle dose bar, change one variable at a time. It gives the steps to program 1 CUP/2 CUP, restore 'factory extraction time' and reset auto dose. It misses any target yield or ratio. It presents volume programming as a feature, never as the fix for a shot that runs at the right speed but is too big, so it can't tell this reader which control to touch first."
+    },
+    {
+      "url": "https://completehomebarista.com/guides/breville-barista-express-impress-grind-settings/",
+      "summary": "Opened this run. An unsigned grind-settings guide compiled from Breville documents. It covers starting at 16, the upper burr, how finer grinding under-doses, the auto dose reset, 8-12 s first flow and 25-30 s, and an order of checking the dose, then grind, then one change at a time. It misses shot volume and 2 CUP programming entirely, gives no target yield or ratio, and never says 'watery'. A reader with a big shot at the right speed gets no answer."
+    },
+    {
+      "url": "https://singletrackworld.com/forum/off-topic/sage-barista-coffee-machine-tips/",
+      "summary": "Opened this run (forum thread, all visible posts read). A second-hand standard Express owner has fast, sour shots and wet pucks. Replies say grind finer, dose more, tamp harder, use fresh beans and the inner burr. The poster then asks the exact question: 18 g in, 52 g out against a 36 g target, so reprogram the double or grind finer? The answers draw on Bambino and Bambino Plus button behaviour. The Impress is never mentioned, nothing covers its auto-dose interaction or its programming and reset steps, and no one gives a clear order of changes."
+    }
+  ],
+  "titleOptions": [
+    "{{product:breville-barista-express-impress}} shots fast and thin? Grind before volume",
+    "Impress shots running fast? Change the grind before the 2 CUP button",
+    "New Barista Express Impress: grind finer or reprogram the 2 CUP?"
+  ],
+  "slug": "barista-express-impress-shots-fast-thin-grind-or-shot-volume",
+  "metaDescription": "Thin, fast or oversized shots on a new Barista Express Impress? Time and weigh one shot to see whether to grind finer or reprogram the 2 CUP button."
+}

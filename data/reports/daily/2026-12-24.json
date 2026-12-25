@@ -1,0 +1,316 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-24",
+  "ticks": 172,
+  "agents": {
+    "idea": {
+      "runs": 8,
+      "failed": 0,
+      "minutes": 24,
+      "costUsd": 12.25
+    },
+    "tuner": {
+      "runs": 2,
+      "failed": 0,
+      "minutes": 2.8,
+      "costUsd": 0.89
+    },
+    "idea-judge": {
+      "runs": 3,
+      "failed": 0,
+      "minutes": 2.9,
+      "costUsd": 1.32
+    },
+    "critic": {
+      "runs": 3,
+      "failed": 0,
+      "minutes": 3.5,
+      "costUsd": 1.78
+    },
+    "illustrator": {
+      "runs": 5,
+      "failed": 0,
+      "minutes": 1.5,
+      "costUsd": 0.91
+    },
+    "diagrammer": {
+      "runs": 17,
+      "failed": 0,
+      "minutes": 7.6,
+      "costUsd": 5.58
+    },
+    "research": {
+      "runs": 1,
+      "failed": 0,
+      "minutes": 4,
+      "costUsd": 1.67
+    },
+    "angle": {
+      "runs": 1,
+      "failed": 0,
+      "minutes": 2.2,
+      "costUsd": 0.72
+    },
+    "toolsmith": {
+      "runs": 1,
+      "failed": 0,
+      "minutes": 1.1,
+      "costUsd": 0.46
+    },
+    "writer": {
+      "runs": 1,
+      "failed": 0,
+      "minutes": 1.9,
+      "costUsd": 0.71
+    },
+    "post-judge": {
+      "runs": 1,
+      "failed": 0,
+      "minutes": 1.5,
+      "costUsd": 0.57
+    }
+  },
+  "failures": [
+    {
+      "at": "2026-12-24T02:05:27.298Z",
+      "workflow": "prompt-auto-apply",
+      "agent": null,
+      "itemId": null,
+      "error": "engine/agents/idea/prompt.md changed after the proposal was written"
+    }
+  ],
+  "runnerUnavailable": 0,
+  "transitions": [
+    {
+      "itemId": null,
+      "from": "f38a0dae4575428e20b15236459206d5451bfe5a",
+      "to": "537499000d680b8dfe26f4918d78b928c988c1c8",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": null,
+      "from": "537499000d680b8dfe26f4918d78b928c988c1c8",
+      "to": "c5a37f2fb39ee018fb7a9164d59500efc8a750d6",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": null,
+      "from": "c5a37f2fb39ee018fb7a9164d59500efc8a750d6",
+      "to": "ffd7114fdf5c50eb3295c8e245a0a77a15acb9fc",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": null,
+      "from": "ffd7114fdf5c50eb3295c8e245a0a77a15acb9fc",
+      "to": "4c49588c79b06cbf437dec0d188d22572850c6ac",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": null,
+      "from": "4c49588c79b06cbf437dec0d188d22572850c6ac",
+      "to": "92586d91b907398c11f8009ddc2e81c5feb456f9",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": null,
+      "from": "92586d91b907398c11f8009ddc2e81c5feb456f9",
+      "to": "4ea3b487332fe8d20b97004d4b735c8e4d3fe163",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": null,
+      "from": "4ea3b487332fe8d20b97004d4b735c8e4d3fe163",
+      "to": "6eff78b4201543f6520f6178d693b430b33353a1",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": null,
+      "from": "6eff78b4201543f6520f6178d693b430b33353a1",
+      "to": "077751f1fc1a0437a86c8d0ce42464bb5d9fd5df",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": null,
+      "from": "077751f1fc1a0437a86c8d0ce42464bb5d9fd5df",
+      "to": "8db44d66f26fc9deb9e0a0783d1ed4ea3c41605b",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": "built-in-grinder-owner-premium-grinder-for-milk-drinks",
+      "from": null,
+      "to": "idea",
+      "by": "idea"
+    },
+    {
+      "itemId": null,
+      "from": "8db44d66f26fc9deb9e0a0783d1ed4ea3c41605b",
+      "to": "636494fb10d85a7a76461492b89eba8880efa7ab",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": "built-in-grinder-owner-premium-grinder-for-milk-drinks",
+      "from": "idea",
+      "to": "rejected",
+      "by": "idea-judge"
+    },
+    {
+      "itemId": "ninja-luxe-cafe-grinder-not-grinding-right-fix-or-return",
+      "from": null,
+      "to": "published",
+      "by": "publish-sync"
+    },
+    {
+      "itemId": null,
+      "from": "636494fb10d85a7a76461492b89eba8880efa7ab",
+      "to": "21fa870868852d6648889f1fb9a016ce811f8a58",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": "measured-group-water-cooler-than-set-normal-offset-or-fault",
+      "from": null,
+      "to": "idea",
+      "by": "idea"
+    },
+    {
+      "itemId": "measured-group-water-cooler-than-set-normal-offset-or-fault",
+      "from": "idea",
+      "to": "rejected",
+      "by": "idea-judge"
+    },
+    {
+      "itemId": null,
+      "from": "21fa870868852d6648889f1fb9a016ce811f8a58",
+      "to": "9b86696a65263527f60876b7f703b91ee4902a56",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": "barista-express-impress-new-owner-shots-thin-fast-grind-dose-or-volume",
+      "from": null,
+      "to": "idea",
+      "by": "idea"
+    },
+    {
+      "itemId": "barista-express-impress-new-owner-shots-thin-fast-grind-dose-or-volume",
+      "from": "idea",
+      "to": "idea_approved",
+      "by": "idea-judge"
+    },
+    {
+      "itemId": null,
+      "from": "9b86696a65263527f60876b7f703b91ee4902a56",
+      "to": "136567aacd8f7292aae36bd61d8f68a143507e16",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": "barista-express-impress-new-owner-shots-thin-fast-grind-dose-or-volume",
+      "from": "idea_approved",
+      "to": "researched",
+      "by": "research"
+    },
+    {
+      "itemId": "barista-express-impress-new-owner-shots-thin-fast-grind-dose-or-volume",
+      "from": "researched",
+      "to": "briefed",
+      "by": "angle"
+    },
+    {
+      "itemId": "barista-express-impress-new-owner-shots-thin-fast-grind-dose-or-volume",
+      "from": "briefed",
+      "to": "drafted",
+      "by": "writer"
+    },
+    {
+      "itemId": "barista-express-impress-new-owner-shots-thin-fast-grind-dose-or-volume",
+      "from": "drafted",
+      "to": "passed",
+      "by": "post-judge"
+    },
+    {
+      "itemId": null,
+      "from": "136567aacd8f7292aae36bd61d8f68a143507e16",
+      "to": "89e33ec8effe2790c22d3b3a2b5b476fee3671c8",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": null,
+      "from": "89e33ec8effe2790c22d3b3a2b5b476fee3671c8",
+      "to": "415763c66ae2ef150d9db576bb0eb7b923fe285e",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": null,
+      "from": "415763c66ae2ef150d9db576bb0eb7b923fe285e",
+      "to": "95a5bcfe0de8e4c08eecde53e4cbef7f4c9f784b",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": null,
+      "from": "95a5bcfe0de8e4c08eecde53e4cbef7f4c9f784b",
+      "to": "f0e5d6ea8f4613d4a873e83ebed8da80b54c5c44",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": null,
+      "from": "f0e5d6ea8f4613d4a873e83ebed8da80b54c5c44",
+      "to": "f0adc1921858e544e935f3552c3197526e9b4161",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": "bean-to-cup-coffee-not-hot-enough-setting-habit-or-switch",
+      "from": null,
+      "to": "published",
+      "by": "publish-sync"
+    },
+    {
+      "itemId": null,
+      "from": "f0adc1921858e544e935f3552c3197526e9b4161",
+      "to": "bb12d3ac7096aa8bd2556aafd98f2bb56161049f",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": null,
+      "from": "bb12d3ac7096aa8bd2556aafd98f2bb56161049f",
+      "to": "43320fb2348fc066b8923ad98de422dfbe528dc2",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": null,
+      "from": "43320fb2348fc066b8923ad98de422dfbe528dc2",
+      "to": "e09b49880175f282cef92f4f92f10892f8f168a0",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": null,
+      "from": "e09b49880175f282cef92f4f92f10892f8f168a0",
+      "to": "c3670c61f7731d4b76bf9d4437464fa0a41b6c58",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": null,
+      "from": "c3670c61f7731d4b76bf9d4437464fa0a41b6c58",
+      "to": "707ffb0a2e0e74ab4f38cdc2543e504a13537451",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": null,
+      "from": "707ffb0a2e0e74ab4f38cdc2543e504a13537451",
+      "to": "f661cad595179a25c7f73e25fff6006a8969855b",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": null,
+      "from": "f661cad595179a25c7f73e25fff6006a8969855b",
+      "to": "b32d8b2ce04bf0bb364f5247dae946f7b8655050",
+      "by": "catalog-sync"
+    }
+  ],
+  "focus": [
+    {
+      "status": "completed",
+      "trigger": "idea queue empty",
+      "added": [],
+      "removed": [],
+      "error": null
+    }
+  ]
+}

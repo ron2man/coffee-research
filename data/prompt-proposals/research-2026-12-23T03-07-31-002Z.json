@@ -1,7 +1,7 @@
 {
   "id": "research-2026-12-23T03-07-31-002Z",
   "agent": "research",
-  "status": "open",
+  "status": "rejected",
   "at": "2026-12-23T03:07:31.002Z",
   "summary": "Tightens the research prompt where both critic batches point: return needs_human instead of putting claims on another product's card, write compact card JSON and drop nice-to-have card changes to stay under about 40 KB, never refetch a 429/403 domain, quote competitors in full, keep claimIds free of internal-only claims and consistent with reason, use the catalog's last successful retrieval date, and add rules for disputed figures, keep-yours evidence and competitor searches. Niche guidance gains the Cworks note wording, the Waterdrop 429s and the Coffee Time /api/ to /d/ conversion.",
   "changes": [
@@ -25,5 +25,8 @@
     "2026-12-22T09-06-39-790Z-critic"
   ],
   "notAddressed": [],
-  "niche": "coffee"
+  "niche": "coffee",
+  "rejectionReason": "Not applied automatically: niches/coffee/agents/research.md changed after the proposal was written. Its feedback stays open, so the tuner proposes again from the current text.",
+  "rejectedBy": "scheduler",
+  "rejectedAt": "2026-12-25T04:05:29.615Z"
 }

@@ -1,0 +1,37 @@
+{
+  "figure": {
+    "id": "shot-swing-free-checks",
+    "alt": "Line drawing of a generic grinder with a cup under its outlet, next to a cup on a scale. In red: the scale's display, the zero mark on the grind dial, a few grounds falling from the outlet, and the bean level in the hopper.",
+    "caption": "The four free checks, in the order the guide runs them.",
+    "key": [
+      {
+        "text": "**Scale.** Weigh dose and yield on every shot: the manual says dose weight and clean filters affect flow, not just the grind.",
+        "claimIds": [
+          "mazzer-philos/percolation-conditions"
+        ]
+      },
+      {
+        "text": "**Grind dial and its zero.** Recalibrate after a grind change, deep clean or burr work. If your manual has no procedure, ask the dealer.",
+        "claimIds": [
+          "niche-zero/calibration-when",
+          "niche-zero/calibration-zero-point",
+          "eureka-mignon-specialita/no-user-calibration-procedure"
+        ]
+      },
+      {
+        "text": "**Grind outlet.** If the second back-to-back shot runs faster, purge 2 or 3 g before the first, as one owner suggests, then compare.",
+        "claimIds": [
+          "niche-zero/owner-second-shot-faster"
+        ]
+      },
+      {
+        "text": "**Hopper.** If times change as the beans run down, keep it topped up or weigh out single doses.",
+        "claimIds": [
+          "eureka-atom-75/owner-hopper-level"
+        ]
+      }
+    ],
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 480 400\" width=\"480\" height=\"400\" fill=\"none\" stroke=\"#111\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n<path d=\"M90 20h140l-20 70h-100z\"/><path d=\"M104 60h112\" stroke=\"#d92b22\"/>\n<rect x=\"100\" y=\"96\" width=\"120\" height=\"26\" rx=\"6\"/><path d=\"M124 112v6M142 112v6M178 112v6M196 112v6\" stroke-width=\"3\"/><path d=\"M160 100v16\" stroke=\"#d92b22\" stroke-width=\"5\"/>\n<path d=\"M110 122h100v108h-100z\"/><path d=\"M148 230h24l-4 18h-16z\"/><path d=\"M118 230v90M202 230v90\"/>\n<path d=\"M160 256v16\" stroke=\"#d92b22\" stroke-dasharray=\"2 8\"/>\n<path d=\"M140 280h40v30a6 6 0 0 1-6 6h-28a6 6 0 0 1-6-6z\"/><path d=\"M80 320h160v18h-160z\"/>\n<path d=\"M330 250h60v44a6 6 0 0 1-6 6h-48a6 6 0 0 1-6-6z\"/><rect x=\"290\" y=\"300\" width=\"150\" height=\"36\" rx=\"6\"/><rect x=\"300\" y=\"312\" width=\"40\" height=\"14\" rx=\"2\" stroke=\"#d92b22\" stroke-width=\"3\"/>\n<path d=\"M365 338L365 358\" stroke-width=\"2\"/>\n<circle cx=\"365\" cy=\"374\" r=\"16\" fill=\"#111\" stroke=\"none\"/><text x=\"365\" y=\"381\" text-anchor=\"middle\" font-family=\"Helvetica, Arial, sans-serif\" font-size=\"20\" font-weight=\"700\" fill=\"#fff\" stroke=\"none\">1</text>\n<path d=\"M222 109L300 109\" stroke-width=\"2\"/>\n<circle cx=\"316\" cy=\"109\" r=\"16\" fill=\"#111\" stroke=\"none\"/><text x=\"316\" y=\"116\" text-anchor=\"middle\" font-family=\"Helvetica, Arial, sans-serif\" font-size=\"20\" font-weight=\"700\" fill=\"#fff\" stroke=\"none\">2</text>\n<path d=\"M172 262L258 262\" stroke-width=\"2\"/>\n<circle cx=\"274\" cy=\"262\" r=\"16\" fill=\"#111\" stroke=\"none\"/><text x=\"274\" y=\"269\" text-anchor=\"middle\" font-family=\"Helvetica, Arial, sans-serif\" font-size=\"20\" font-weight=\"700\" fill=\"#fff\" stroke=\"none\">3</text>\n<path d=\"M224 40L300 40\" stroke-width=\"2\"/>\n<circle cx=\"316\" cy=\"40\" r=\"16\" fill=\"#111\" stroke=\"none\"/><text x=\"316\" y=\"47\" text-anchor=\"middle\" font-family=\"Helvetica, Arial, sans-serif\" font-size=\"20\" font-weight=\"700\" fill=\"#fff\" stroke=\"none\">4</text>\n</svg>",
+    "anchor": "Start with the scale"
+  }
+}

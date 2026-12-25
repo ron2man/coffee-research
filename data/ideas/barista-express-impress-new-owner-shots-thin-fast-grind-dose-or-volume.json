@@ -1,0 +1,49 @@
+{
+  "id": "barista-express-impress-new-owner-shots-thin-fast-grind-dose-or-volume",
+  "seedId": "2026-12-24-i-just-got-a-barista-express-impress-and-the-default-2-cup-s",
+  "question": "I've just got a Barista Express Impress and the shots come out thin, watery and fast (or far bigger than a 1:2 ratio on the default 2-cup button): should I change the grind, the dose or the shot volume first?",
+  "audience": "New owners of the Breville Barista Express Impress (sold as the Sage Barista Express Impress in the UK) in their first weeks of use, still on factory settings or close to them, often new to espresso and finding Sage's official video skips steps.",
+  "market": "GB",
+  "language": "en",
+  "pain": "Their first shots are thin and watery, start running very early, or yield much more than they expected from an 18 g dose, and they don't know which of the machine's controls is causing it.",
+  "decision": "Which control to change first on the Impress: the grind setting (outer dial or inner burr), the dose the assisted tamp is reading, or the programmed 2-cup shot volume. The posters describe slightly different symptoms (thin shot, fast watery shot, oversized yield), but each faces the same choice of which control to touch first, so they are grouped by that decision, not by one cause.",
+  "contentType": "troubleshooter-tool",
+  "demand": {
+    "kind": "qualitative",
+    "signals": [
+      {
+        "url": "https://www.mumsnet.com/talk/_chat/5487226-if-you-have-the-sage-barista-express-impress",
+        "date": "2026-02-17",
+        "note": "UK market (Mumsnet, a UK site; the poster talks about Sage, the UK brand name). Poster 'Dup' first asked about fit and refilling before buying (7 Feb), then on 17 Feb said they had bought the Impress, that the one-shot drink seemed really thin, and that Sage's video skips steps, so they want a proper step-by-step guide. Reply from PickleSarnie: thin espresso probably means the grind should be finer, and a double should take about 25 s. Reply from nodogz (25 Feb) suggests fresh beans, a different basket and a finer grind. Counts: the poster owns the machine and still has the setup problem."
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=LZJN3SvjOW0",
+        "date": "2026-12-10",
+        "note": "YouTube comments on an Impress dial-in video (Tom's Coffee Corner), from the scheduler's own comment collection as quoted in the seed. I could not open the comments myself. A commenter who had just installed a 'Sage Barista Express Impress' set the inner burr to 3 and the side dial to 3 and weighs 18 g, but the coffee starts coming out at about 8-9 s and is very watery. 'Sage' is the European brand name, not a stated location, so this is not a market signal. A second commenter on the same video (2026-12-17) has just bought the machine and has no idea where to start. This is one thread, counted once."
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=P50NiA3-9U8",
+        "date": "2026-12-06",
+        "note": "YouTube comment from the scheduler's own collection, as quoted in the seed; I could not open it myself. An owner says their Barista Express Impress yields 42-51 g from 17-18 g on the default 2 CUP setting, and asks whether to adjust the grind or reprogram the shot volume to get a 1:2 ratio. No location stated. Same site as the comment above (YouTube); the UK signal is the Mumsnet thread."
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=g7ETTFX8m1M",
+        "date": "2026-12-06",
+        "note": "Support only (from the scheduler's collection, as quoted in the seed; no location): a 'Sage' Impress owner says their brand-new machine dispenses 108 g of water at factory settings with no portafilter fitted, against Sage's stated 60-70 ml, and asks whether that's normal. This is the shot-volume side of the question rather than a thin or fast shot, so it doesn't count toward the minimum."
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=aAIZAHGEuXs",
+        "date": "2026-12-01",
+        "note": "Support only (from the scheduler's collection, as quoted in the seed; no location): a commenter asks what it means when the 'happy face' dose line is lit but not green. It's a question about reading the dose and tamp indicator, not a fast or thin shot, so it doesn't count. A second comment on the same video (2026-07-31) says 14 g overfills the basket and a finer grind chokes the machine."
+      }
+    ]
+  },
+  "competitorGap": "Sage's UK tutorial page for adjusting shot volume and temperature on the Impress (opened) gives one line on automatic dosing and points to a video. It lists no default volumes and doesn't say when to change the volume rather than the grind. Complete HomeBarista's Impress dose-lights guide (opened) explains the under, ideal and over dose bars and the FILTER trim, but has nothing on fast, watery or oversized 2-cup shots, no order of changes, and nothing on reprogramming or resetting the 2-cup volume. Its only 'factory settings' reset returns the grind time. Our own published barista-express-pro-sour-bitter-what-to-change-first is written for the Express and Pro, and per the seed it says the Impress doses differently, so some of its steps may not apply (I did not reread the draft). Search results also showed conflicting Breville support snippets on whether the Impress shot is time-based (6-8 oz with no coffee) or volumetric (about 60-70 ml); snippet only, not opened.",
+  "valueAdd": "An Impress-specific diagnosis order: (1) confirm the dose bars read the middle and what that does and doesn't guarantee; (2) time the shot and weigh the yield, then decide whether the problem is speed (grind or inner burr) or size (2-cup volume); (3) only then reprogram or reset the 2-cup volume, with the manual's steps; and a quick empty-run water check to compare against Sage/Breville's stated volume. It ends with a decision rule: a fast shot at the middle dose bar means grind finer, a correct speed with a large yield means reprogram the volume. The keep-what-you-have path is explicit: this is setup, not a faulty machine, and nothing needs buying (beans aside, which are out of scope).",
+  "commercialPath": [],
+  "overlapsWith": [
+    "barista-express-pro-sour-bitter-what-to-change-first",
+    "bambino-buttons-wrong-volume-reset-reprogram",
+    "breville-builtin-grinder-wont-grind-fine-enough"
+  ]
+}

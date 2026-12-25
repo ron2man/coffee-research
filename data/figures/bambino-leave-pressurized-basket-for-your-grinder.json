@@ -1,0 +1,40 @@
+{
+  "figure": {
+    "id": "flow-start-test-steps",
+    "alt": "Line drawing of the flow-start test. On the left, a portafilter with the coffee dose in red in its basket and a tamper above it. On the right, a generic machine with two buttons, the portafilter locked in, and the first coffee from the spouts in red.",
+    "caption": "Follow the numbers for one test shot. Count from 3 to 4, not to the end of the shot.",
+    "key": [
+      {
+        "text": "**Single-wall basket.** The 2-cup one comes installed in the portafilter on most editions. Dose it with 16–19 g.",
+        "claimIds": [
+          "sage-bambino/us-single-wall-installed",
+          "bambino-plus/single-wall-installed",
+          "sage-bambino/us-dose-and-tamp"
+        ]
+      },
+      {
+        "text": "**Tamper.** Tamp firmly, at the pressure your manual gives.",
+        "claimIds": [
+          "sage-bambino/us-dose-and-tamp",
+          "bambino-plus/us-flow-timing"
+        ]
+      },
+      {
+        "text": "**2 CUP button.** Press it and start counting. It stops on volume, about 60 ml, so the total time tells you little.",
+        "claimIds": [
+          "bambino-plus/us-volumetric-presets",
+          "sage-bambino/pro-review-volumetric-not-timed"
+        ]
+      },
+      {
+        "text": "**Spouts.** Stop counting when coffee starts to flow. 8–12 seconds is the window; drips but no flow after 12 seconds means too fine.",
+        "claimIds": [
+          "sage-bambino/us-flow-timing",
+          "bambino-plus/us-flow-timing"
+        ]
+      }
+    ],
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 480 330\" width=\"480\" height=\"330\" fill=\"none\" stroke=\"#111\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n<path d=\"M100 82v38M70 120h60v12h-60z\"/><circle cx=\"100\" cy=\"70\" r=\"12\"/><path d=\"M100 140v8\" stroke-dasharray=\"2 9\"/>\n<path d=\"M40 160h120M50 160v40a8 8 0 0 0 8 8h84a8 8 0 0 0 8-8v-40\"/><path d=\"M58 178h84v20h-84z\" fill=\"#d92b22\" stroke=\"#d92b22\"/><path d=\"M160 180h44\" stroke-width=\"10\"/><path d=\"M90 208v12M110 208v12\"/>\n<path d=\"M270 20h180v110h-180z\"/><path d=\"M430 130v166M260 296h200v14h-200z\"/>\n<circle cx=\"330\" cy=\"70\" r=\"14\"/><circle cx=\"390\" cy=\"70\" r=\"14\"/><circle cx=\"384\" cy=\"70\" r=\"2\" fill=\"#111\"/><circle cx=\"396\" cy=\"70\" r=\"2\" fill=\"#111\"/>\n<path d=\"M320 130h80v14h-80z\"/><path d=\"M314 150h92M320 150v20a6 6 0 0 0 6 6h68a6 6 0 0 0 6-6v-20\"/><path d=\"M314 160h-50\" stroke-width=\"10\"/><path d=\"M346 176v10M374 176v10\"/>\n<path d=\"M346 194v24M374 194v24\" stroke=\"#d92b22\"/>\n<path d=\"M330 236h60v30a14 14 0 0 1-14 14h-32a14 14 0 0 1-14-14z\"/>\n<path d=\"M54 188L38 188\" stroke-width=\"2\"/>\n<circle cx=\"22\" cy=\"188\" r=\"16\" fill=\"#111\" stroke=\"none\"/><text x=\"22\" y=\"195\" text-anchor=\"middle\" font-family=\"Helvetica, Arial, sans-serif\" font-size=\"20\" font-weight=\"700\" fill=\"#fff\" stroke=\"none\">1</text>\n<path d=\"M114 70L144 70\" stroke-width=\"2\"/>\n<circle cx=\"160\" cy=\"70\" r=\"16\" fill=\"#111\" stroke=\"none\"/><text x=\"160\" y=\"77\" text-anchor=\"middle\" font-family=\"Helvetica, Arial, sans-serif\" font-size=\"20\" font-weight=\"700\" fill=\"#fff\" stroke=\"none\">2</text>\n<path d=\"M406 70L444 70\" stroke-width=\"2\"/>\n<circle cx=\"460\" cy=\"70\" r=\"16\" fill=\"#111\" stroke=\"none\"/><text x=\"460\" y=\"77\" text-anchor=\"middle\" font-family=\"Helvetica, Arial, sans-serif\" font-size=\"20\" font-weight=\"700\" fill=\"#fff\" stroke=\"none\">3</text>\n<path d=\"M380 206L444 206\" stroke-width=\"2\"/>\n<circle cx=\"460\" cy=\"206\" r=\"16\" fill=\"#111\" stroke=\"none\"/><text x=\"460\" y=\"213\" text-anchor=\"middle\" font-family=\"Helvetica, Arial, sans-serif\" font-size=\"20\" font-weight=\"700\" fill=\"#fff\" stroke=\"none\">4</text>\n</svg>",
+    "anchor": "Step 3: the flow-start test"
+  }
+}

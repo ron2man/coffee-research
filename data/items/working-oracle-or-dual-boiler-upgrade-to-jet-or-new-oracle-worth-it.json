@@ -7,7 +7,7 @@
   "attempts": 0,
   "revisions": 1,
   "createdAt": "2026-12-08T04:10:05.774Z",
-  "updatedAt": "2026-12-09T20:05:49.077Z",
+  "updatedAt": "2026-12-24T11:48:15.853Z",
   "artifacts": {
     "idea": "data/ideas/working-oracle-or-dual-boiler-upgrade-to-jet-or-new-oracle-worth-it.json",
     "idea-judge": "data/idea-scores/working-oracle-or-dual-boiler-upgrade-to-jet-or-new-oracle-worth-it.json",
@@ -16,7 +16,8 @@
     "toolsmith": "data/tools/working-oracle-or-dual-boiler-upgrade-to-jet-or-new-oracle-worth-it.json",
     "writer": "content/drafts/working-oracle-or-dual-boiler-upgrade-to-jet-or-new-oracle-worth-it.json",
     "post-judge": "data/reviews/working-oracle-or-dual-boiler-upgrade-to-jet-or-new-oracle-worth-it.json",
-    "illustrator": "data/illustrations/working-oracle-or-dual-boiler-upgrade-to-jet-or-new-oracle-worth-it.json"
+    "illustrator": "data/illustrations/working-oracle-or-dual-boiler-upgrade-to-jet-or-new-oracle-worth-it.json",
+    "diagrammer": "data/figures/working-oracle-or-dual-boiler-upgrade-to-jet-or-new-oracle-worth-it.json"
   },
   "history": [
     {

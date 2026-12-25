@@ -1,0 +1,40 @@
+{
+  "figure": {
+    "id": "four-free-grinder-checks",
+    "alt": "Line drawing of four free checks in order: a coffee bag with its date label in red, a tamper in a basket with its metal cap in red level with the rim, an upper burr lifted off the lower burr with a red brush, and the upper burr ring from above with its handle opening and a one-step arrow in red.",
+    "caption": "Do the checks in this order and pull a shot after each one. Red marks what to look at.",
+    "key": [
+      {
+        "text": "**Beans.** Look for a roasted-on date on the bag, and use beans 5–20 days after that date.",
+        "claimIds": [
+          "barista-express/beans-roasted-on-5-20-days",
+          "barista-pro/beans-roasted-on-5-20-days"
+        ]
+      },
+      {
+        "text": "**Single-wall basket and tamper cap.** Dose until the tamper's metal cap sits level with the basket rim after tamping.",
+        "claimIds": [
+          "barista-express/baskets-single-vs-dual-wall",
+          "barista-pro/baskets-single-vs-dual-wall",
+          "barista-express/dose-and-extraction-targets"
+        ]
+      },
+      {
+        "text": "**Both burrs.** Run the grinder empty, lift out the top burr, then brush both burrs and the chute.",
+        "claimIds": [
+          "barista-express/burr-cleaning-cycle",
+          "barista-pro/burr-cleaning-cycle"
+        ]
+      },
+      {
+        "text": "**Upper burr ring.** Move it one number finer at the handle opening, lock it back in and pull a shot. Make one adjustment at a time.",
+        "claimIds": [
+          "barista-express/upper-burr-adjustment-documented",
+          "barista-pro/upper-burr-adjustment-documented"
+        ]
+      }
+    ],
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 480 420\" width=\"480\" height=\"420\" fill=\"none\" stroke=\"#111\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n<path d=\"M76 30h112v20h-112zM72 50h120l12 140h-144z\"/><path d=\"M98 110h68v30h-68zM108 125h48\" stroke=\"#d92b22\"/>\n<path d=\"M276 110h168M290 110v62a10 10 0 0 0 10 10h120a10 10 0 0 0 10-10v-62\"/><path d=\"M290 130h140\"/><path d=\"M310 150h2M340 162h2M372 148h2M404 160h2M326 172h2M390 172h2\" stroke-width=\"5\"/>\n<path d=\"M350 110v-40h20v40\"/><ellipse cx=\"360\" cy=\"56\" rx=\"26\" ry=\"14\"/><rect x=\"296\" y=\"110\" width=\"128\" height=\"20\" rx=\"3\" stroke=\"#d92b22\"/>\n<path d=\"M80 278c0-30 80-30 80 0\" stroke-width=\"3\"/><ellipse cx=\"120\" cy=\"282\" rx=\"56\" ry=\"16\"/><path d=\"M64 282v12c0 20 112 20 112 0v-12\"/>\n<path d=\"M120 318v18\" stroke-dasharray=\"2 9\"/><path d=\"M66 396h108l-22-46h-64z\"/><path d=\"M100 352l-10 42M120 350v44M140 352l10 42\" stroke-width=\"3\"/>\n<path d=\"M214 318l-34 34M172 344l20 20l-14 14l-20-20z\" stroke=\"#d92b22\"/>\n<circle cx=\"360\" cy=\"330\" r=\"66\"/><circle cx=\"360\" cy=\"330\" r=\"40\"/><path d=\"M328 292l-5-6M343 283l-3-8M377 283l3-8M392 292l5-6\" stroke-width=\"3\"/>\n<rect x=\"352\" y=\"258\" width=\"16\" height=\"14\" rx=\"3\" stroke=\"#d92b22\"/><path d=\"M311 260A86 86 0 0 1 350 245M350 245l-9-6M350 245l-7 8\" stroke=\"#d92b22\" stroke-width=\"3\"/>\n<circle cx=\"22\" cy=\"34\" r=\"16\" fill=\"#111\" stroke=\"none\"/><text x=\"22\" y=\"41\" text-anchor=\"middle\" font-family=\"Helvetica, Arial, sans-serif\" font-size=\"20\" font-weight=\"700\" fill=\"#fff\" stroke=\"none\">1</text>\n<circle cx=\"262\" cy=\"34\" r=\"16\" fill=\"#111\" stroke=\"none\"/><text x=\"262\" y=\"41\" text-anchor=\"middle\" font-family=\"Helvetica, Arial, sans-serif\" font-size=\"20\" font-weight=\"700\" fill=\"#fff\" stroke=\"none\">2</text>\n<circle cx=\"22\" cy=\"244\" r=\"16\" fill=\"#111\" stroke=\"none\"/><text x=\"22\" y=\"251\" text-anchor=\"middle\" font-family=\"Helvetica, Arial, sans-serif\" font-size=\"20\" font-weight=\"700\" fill=\"#fff\" stroke=\"none\">3</text>\n<circle cx=\"262\" cy=\"244\" r=\"16\" fill=\"#111\" stroke=\"none\"/><text x=\"262\" y=\"251\" text-anchor=\"middle\" font-family=\"Helvetica, Arial, sans-serif\" font-size=\"20\" font-weight=\"700\" fill=\"#fff\" stroke=\"none\">4</text>\n</svg>",
+    "anchor": "The four free checks"
+  }
+}

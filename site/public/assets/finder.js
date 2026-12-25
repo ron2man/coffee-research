@@ -60,11 +60,13 @@
     var data = JSON.parse(root.querySelector('.finder-data').textContent);
     var Q = data.questions;
     var stored = load();
-    // First visit: open. Later visits: folded, with the answers in the bar.
+    // First visit: open on wide screens; folded to one line on phones, so the guides show on the
+    // first screen. Later visits: folded, with the answers in the bar.
+    var narrow = !!(window.matchMedia && window.matchMedia('(max-width: 40rem)').matches);
     var state = {
       answers: (stored && stored.answers) || {},
       skipped: (stored && stored.skipped) || {},
-      folded: !!stored,
+      folded: !!stored || narrow,
       cur: null
     };
     state.cur = nextFrom(Q, -1, state.answers, state.skipped);

@@ -7,7 +7,7 @@
   "attempts": 0,
   "revisions": 1,
   "createdAt": "2026-12-05T12:10:19.544Z",
-  "updatedAt": "2026-12-07T13:05:48.063Z",
+  "updatedAt": "2026-12-24T11:49:40.997Z",
   "artifacts": {
     "idea": "data/ideas/ageing-oracle-touch-repair-quote-or-replace.json",
     "idea-judge": "data/idea-scores/ageing-oracle-touch-repair-quote-or-replace.json",
@@ -16,7 +16,8 @@
     "toolsmith": "data/tools/ageing-oracle-touch-repair-quote-or-replace.json",
     "writer": "content/drafts/ageing-oracle-touch-repair-quote-or-replace.json",
     "post-judge": "data/reviews/ageing-oracle-touch-repair-quote-or-replace.json",
-    "illustrator": "data/illustrations/ageing-oracle-touch-repair-quote-or-replace.json"
+    "illustrator": "data/illustrations/ageing-oracle-touch-repair-quote-or-replace.json",
+    "diagrammer": "data/figures/ageing-oracle-touch-repair-quote-or-replace.json"
   },
   "history": [
     {

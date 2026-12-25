@@ -1,0 +1,8 @@
+{
+  "drawing": {
+    "id": "thin-stream-and-finer-dial",
+    "alt": "Line drawing of a thin, fast espresso stream falling into a cup on a scale, beside a grind dial; the stream, the dial's pointer and an arrow turning it finer are red.",
+    "caption": "A shot that runs fast is a job for the grind dial, not the 2 CUP button.",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 180\" width=\"240\" height=\"180\" fill=\"none\" stroke=\"#111\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n<path d=\"M20 30h80v14a10 10 0 0 1-10 10h-60a10 10 0 0 1-10-10z\"/>\n<path d=\"M60 54v8\"/>\n<path d=\"M60 68v48\" stroke=\"#d92b22\"/>\n<path d=\"M34 120h52v12a16 16 0 0 1-16 16h-20a16 16 0 0 1-16-16z\"/>\n<path d=\"M86 124h6a8 8 0 0 1 0 16h-4\"/>\n<rect x=\"22\" y=\"152\" width=\"76\" height=\"12\" rx=\"3\"/>\n<circle cx=\"170\" cy=\"96\" r=\"44\"/>\n<path d=\"M170 60v-6M138.8 78l-5.2-3M201.2 78l5.2-3M201.2 114l5.2 3M138.8 114l-5.2 3\"/>\n<circle cx=\"170\" cy=\"96\" r=\"4\" fill=\"#111\"/>\n<path d=\"M170 96L152.8 71.4\" stroke=\"#d92b22\"/>\n<path d=\"M199 45.8A58 58 0 0 0 141 45.8M151 46L141 46L146 37\" stroke=\"#d92b22\"/>\n</svg>"
+  }
+}

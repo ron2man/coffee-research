@@ -3,11 +3,11 @@
   "id": "ninja-luxe-cafe-grinder-not-grinding-right-fix-or-return",
   "type": "new-post",
   "niche": "coffee",
-  "status": "passed",
+  "status": "published",
   "attempts": 0,
   "revisions": 1,
   "createdAt": "2026-12-22T10:07:48.187Z",
-  "updatedAt": "2026-12-23T09:05:48.717Z",
+  "updatedAt": "2026-12-24T09:08:07.997Z",
   "artifacts": {
     "idea": "data/ideas/ninja-luxe-cafe-grinder-not-grinding-right-fix-or-return.json",
     "idea-judge": "data/idea-scores/ninja-luxe-cafe-grinder-not-grinding-right-fix-or-return.json",
@@ -95,6 +95,13 @@
       "to": "passed",
       "by": "post-judge",
       "reason": "Query: ninja luxe cafe grinder not grinding; pages opened: 4 (https://www.bestbuy.com/site/questions/ninja-luxe-caf-premier-series-3-in-1-espresso-coffee-and-cold-brew-machine-with-grinder-and-scale-and-hands-free-frother-stainless-steel/6582908/question/60093589-24bd-30d8-bd76-d05f351d16b4, https://coffeeblog.co.uk/ninja-luxe-cafe-espresso-problems-solutions/, https://www.ifixit.com/Answers/View/836503/The+grinder+turns+on+but+it+does+not+grind,, https://www.seattlecoffeegear.com/blogs/learning-center/why-is-my-grinder-not-grinding); links: 0 inline, 0 guide (budget 2 inline, 3 guide).\nSearch notes: I skipped the Dailymotion results because they are video pages that earlier runs found load with only a header. The two Best Buy results are colour variants of the same Q&A, so I counted them as one competitor. I dropped the iFixit answer from the comparison: it is about a Cuisinart DGB-850 and has no answers, so it's off-topic. Seattle Coffee Gear covers standalone grinders in general and never mentions Ninja. I keep it in the comparison only because it's the highest-ranked loaded page about a grinder that won't grind. I opened Coffee Kev's page directly because it's the one page that actually answers this reader. Two of the pages in competitorComparison try to answer the question: Best Buy (only \"call support\") and Coffee Kev. I didn't count the URLs in the sources section as inline links, the same as in earlier reviews.\n\nRe-review: the title still makes one clear promise. Filled in, it reads \"Ninja Luxe Café Premier grinder chopping beans? When to return it\", which leads with a symptom and reads well in both markets.\n\nThe blocking issue from the last review is fixed. Test step 1 now reads \"I'd use a medium/dark roast with a roasted-on date, not a light or medium roast, because the reviewer Coffee Kev recommends medium/dark roasts with a roasted-on date.\" The Coffee Kev page I opened this run recommends medium/dark blends and advises against light, light/medium and medium roasts, so the step now agrees with the source.\n\nChecks:\n- Units: the only figure is \"20 days\", so no unit pairs are needed.\n- Markets: no market-specific brand or retailer appears in the reader layer, and support is named through the {{brand:}} token.\n- Offers: offerIds is empty, which is right for a keep-or-return verdict. The post recommends no purchase.\n- Ending: it stands alone (seller, then warranty, then a written repair quote).\n- Tool: luxe-cafe-grinder-fix-or-return exists.\n- Automated checks: nothing blocking.\n\nThe draft beats every page I opened. Each symptom gets its own branch that ends in keep or return, it separates normal behaviour from faults, it warns against modifying the grinder before a claim, and it lists what to record before contacting anyone.\n\nNothing is blocking. Optional items: the warranty paragraph makes the reader work out which manual edition they have, and the hopper gate in the video results isn't addressed (see optionalImprovements)."
+    },
+    {
+      "at": "2026-12-24T09:08:07.997Z",
+      "from": "passed",
+      "to": "published",
+      "by": "scheduler",
+      "reason": "content/published/ninja-luxe-cafe-grinder-not-grinding-right-fix-or-return.md is on main"
     }
   ]
 }

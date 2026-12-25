@@ -4,6 +4,8 @@ import { escape, inline, parseMarkdown } from './markdown.mjs';
 import { formatPrice, offersFor } from './offers.mjs';
 import { figurePath } from './figures.mjs';
 import { localizeFinder } from './finder.mjs';
+import { hubPath, hubSections, hubsForPost } from './hubs.mjs';
+export { hubPath as hubPathFor };
 import { ILLUSTRATION_SIZE, illustrationFile, illustrationPath } from './illustrations.mjs';
 import { productName as engineProductName, resolveTokens as engineResolveTokens } from '../../engine/state/tokens.mjs';
 import { createHash } from 'node:crypto';
@@ -113,10 +115,27 @@ ${art(post)}${tag(post)}
 </a></li>`).join('')}</ol>`;
 }
 
+/** The machine pages in a category, as a row of links ("By machine: …"). */
+function hubLinks({ site, market, category }) {
+  const hubs = (site.hubs ?? []).filter((h) => !category || h.category === category.id);
+  if (!hubs.length) return '';
+  return `<nav class="hub-links" aria-label="Guides by machine"><span class="hub-links-label">By machine</span>${hubs.map((h) => `<a href="${hubPath(market, h)}">${escape(hubName({ site, market, hub: h }))}</a>`).join('')}</nav>`;
+}
+
+export const hubName = ({ site, market, hub }) => resolveTokens(hub.label, { site, market, links: false });
+
+/** Search-result description for a category page or the all-guides page: what's there, in a line. */
+export function categoryDescription({ market, posts, category }) {
+  const n = posts.filter((p) => p.markets?.includes(market.id) && (!category || p.category === category.id)).length;
+  const subject = category ? category.label.toLowerCase() : 'home espresso machines, grinders and accessories';
+  return `${n} guides on ${subject}: what to fix for free, when an upgrade is worth it, and when to keep what you have.`;
+}
+
 export function guideListPage({ site, market, posts, category }) {
   const list = posts.filter((p) => p.markets.includes(market.id) && (!category || p.category === category.id)).sort(byDate);
   return `<section class="wrap list-page">
 <h1 class="list-title">${escape(category ? navLabel(category) : 'All guides')}</h1>
+${category ? hubLinks({ site, market, category }) : ''}
 <p class="meta">${list.length} ${list.length === 1 ? 'guide' : 'guides'}, newest first</p>
 ${guideRows({ site, market, posts: list, showTag: !category })}
 </section>`;
@@ -365,9 +384,14 @@ export function postPage({ site, market, post: source, offers, now, preview, pos
   const keep = headings.find((h) => /already (own|have)|keep (yours|what you have)|try this first/i.test(h.text));
   const pick = pickCard({ site, market, productId: pickId, offers, now, keep });
   // Notes go right after the opening answer.
+  // On narrow screens the drawing and the contents follow the opening answer instead of preceding
+  // it (site.css hides the header drawing and the rail there). Same image URL: loaded once.
+  const art0 = post.illustration;
+  const inlineFigure = art0 ? `<figure class="post-art"><div class="post-art-tile"><img src="${drawingUrl(art0.id)}" alt="${escape(art0.alt)}" width="${ILLUSTRATION_SIZE.width}" height="${ILLUSTRATION_SIZE.height}" loading="lazy"></div><figcaption>Illustration. ${escape(art0.caption)}</figcaption></figure>` : '';
+  const inlineBlock = inlineFigure || toc ? `<div class="post-inline">${inlineFigure}${toc}</div>` : '';
   let placed = false;
-  const withNotes = html.replace(/<p class="lead">[\s\S]*?<\/p>/, (lead) => { placed = true; return lead + topNotes; });
-  const notesFirst = placed ? '' : topNotes;
+  const withNotes = html.replace(/<p class="lead">[\s\S]*?<\/p>/, (lead) => { placed = true; return lead + topNotes + inlineBlock; });
+  const notesFirst = placed ? '' : topNotes + inlineBlock;
   const crumbs = breadcrumbItems({ site, market, post });
   const breadcrumbNav = `<nav class="breadcrumbs" aria-label="Breadcrumb"><ol>${crumbs.map((c, i) => (i === crumbs.length - 1 ? `<li aria-current="page">${escape(c.name)}</li>` : `<li><a href="${c.path}">${escape(c.name)}</a></li>`)).join('')}</ol></nav>`;
   const summary = `<p class="post-summary">${escape(post.description)}</p>
@@ -377,7 +401,9 @@ ${pickId ? `<a class="jump-pick" href="#buy-${escape(pickId)}">Jump to the pick<
   const art = post.illustration;
   const figure = art ? `<figure class="post-art"><div class="post-art-tile"><img src="${drawingUrl(art.id)}" alt="${escape(art.alt)}" width="${ILLUSTRATION_SIZE.width}" height="${ILLUSTRATION_SIZE.height}" fetchpriority="high"></div><figcaption>Illustration. ${escape(art.caption)}</figcaption></figure>` : '';
   const related = relatedPosts({ post: source, posts, market });
-  const relatedSection = related.length ? `<section class="wrap related" aria-labelledby="related-title"><h2 id="related-title">Related guides</h2>${guideRows({ site, market, posts: related })}</section>` : '';
+  const hubs = hubsForPost(site.hubs, post).slice(0, 2);
+  const moreFor = hubs.length ? `<p class="hub-more">More for your ${hubs.map((h) => `<a href="${hubPath(market, h)}">${escape(hubName({ site, market, hub: h }))}</a>`).join(' or ')}: every guide, by what brought you here.</p>` : '';
+  const relatedSection = related.length || moreFor ? `<section class="wrap related" aria-labelledby="related-title"><h2 id="related-title">Related guides</h2>${moreFor}${related.length ? guideRows({ site, market, posts: related }) : ''}</section>` : '';
   return `<article class="post">
 ${postStructuredData({ site, market, post, siteUrl, crumbs })}
 ${figure ? `<header class="wrap post-head has-art">
@@ -503,4 +529,30 @@ export function howWeWorkPage({ site, market }) {
 <p>${escape(site.disclosure(market))}</p>
 </div>
 </article>`;
+}
+
+/** A machine's page: every guide for it, grouped by what brought the reader there (site/lib/hubs.mjs). */
+export function hubPage({ site, market, hub, siteUrl = '' }) {
+  const name = hubName({ site, market, hub });
+  const local = hub.guides.filter((p) => p.markets?.includes(market.id));
+  const sections = hubSections({ ...hub, guides: local });
+  const category = site.allCategories?.find((c) => c.id === hub.category);
+  const crumbs = [{ name: 'Home', path: `/${market.locale}/` }];
+  if (category && site.pages?.has(`/${market.locale}/${category.id}/`)) crumbs.push({ name: navLabel(category), path: `/${market.locale}/${category.id}/` });
+  crumbs.push({ name, path: hubPath(market, hub) });
+  const breadcrumbNav = `<nav class="breadcrumbs" aria-label="Breadcrumb"><ol>${crumbs.map((c, i) => (i === crumbs.length - 1 ? `<li aria-current="page">${escape(c.name)}</li>` : `<li><a href="${c.path}">${escape(c.name)}</a></li>`)).join('')}</ol></nav>`;
+  const data = jsonLd({
+    '@context': 'https://schema.org', '@type': 'BreadcrumbList',
+    itemListElement: crumbs.map((c, i) => ({ '@type': 'ListItem', position: i + 1, name: c.name, item: `${siteUrl}${c.path}` })),
+  }) + jsonLd({
+    '@context': 'https://schema.org', '@type': 'ItemList', name: `${name} guides`,
+    itemListElement: local.map((p, i) => ({ '@type': 'ListItem', position: i + 1, url: `${siteUrl}${postPath(market, p.slug)}` })),
+  });
+  return `${data}<section class="wrap list-page hub-page">
+${breadcrumbNav}
+<h1 class="list-title">${escape(name)}: fix it, upgrade it or keep it</h1>
+<p class="hub-intro">${local.length} guides for the ${escape(name)}, sorted by what brought you here. Each one starts with what you can check or change for free, and says when to keep what you have.</p>
+${sections.length > 1 ? `<nav class="hub-jump" aria-label="On this page">${sections.map((sec) => `<a href="#hub-${sec.goal}">${escape(sec.title)} (${sec.guides.length})</a>`).join('')}</nav>` : ''}
+${sections.map((sec) => `<section class="hub-section" id="hub-${sec.goal}" aria-labelledby="hub-${sec.goal}-title"><h2 id="hub-${sec.goal}-title">${escape(sec.title)}</h2>${guideRows({ site, market, posts: [...sec.guides].sort(byDate), showTag: false })}</section>`).join('\n')}
+</section>`;
 }

@@ -7,7 +7,7 @@
   "attempts": 0,
   "revisions": 1,
   "createdAt": "2026-11-30T21:09:35.111Z",
-  "updatedAt": "2026-12-04T13:05:47.297Z",
+  "updatedAt": "2026-12-24T09:07:08.421Z",
   "artifacts": {
     "idea": "data/ideas/bambino-leave-pressurized-basket-for-your-grinder.json",
     "idea-judge": "data/idea-scores/bambino-leave-pressurized-basket-for-your-grinder.json",
@@ -15,7 +15,8 @@
     "angle": "data/briefs/bambino-leave-pressurized-basket-for-your-grinder.json",
     "toolsmith": "data/tools/bambino-leave-pressurized-basket-for-your-grinder.json",
     "writer": "content/drafts/bambino-leave-pressurized-basket-for-your-grinder.json",
-    "post-judge": "data/reviews/bambino-leave-pressurized-basket-for-your-grinder.json"
+    "post-judge": "data/reviews/bambino-leave-pressurized-basket-for-your-grinder.json",
+    "diagrammer": "data/figures/bambino-leave-pressurized-basket-for-your-grinder.json"
   },
   "history": [
     {
