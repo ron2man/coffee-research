@@ -7,14 +7,14 @@
       "reason": "score 56.7: 18 problem searches, 151 troubleshooting rows, 7 documents, same brand as the cluster"
     },
     {
-      "productId": "breville-barista-express-impress",
-      "since": "2026-12-17T14:05:23.898Z",
-      "reason": "score 118.75: 38 problem searches, 140 troubleshooting rows, 7 documents, same brand as the cluster"
-    },
-    {
       "productId": "breville-barista-touch",
       "since": "2026-12-21T18:05:23.024Z",
       "reason": "score 92.25: 30 problem searches, 106 troubleshooting rows, 9 documents, same brand as the cluster"
+    },
+    {
+      "productId": "gaggia-classic-e24",
+      "since": "2026-12-25T19:05:24.887Z",
+      "reason": "score 37.57: 17 problem searches, 50 troubleshooting rows, 5 documents"
     }
   ],
   "covered": [
@@ -65,10 +65,16 @@
       "at": "2026-12-21T18:05:23.024Z",
       "guides": 2,
       "reason": "idea queue empty for 4 reviews in a row; most covered active product (2 guides)"
+    },
+    {
+      "productId": "breville-barista-express-impress",
+      "at": "2026-12-25T19:05:24.887Z",
+      "guides": 2,
+      "reason": "idea queue empty for 4 reviews in a row; most covered active product (2 guides)"
     }
   ],
   "excluded": [],
-  "lastReviewAt": "2026-12-24T18:05:27.529Z",
+  "lastReviewAt": "2026-12-25T19:05:24.887Z",
   "history": [
     {
       "at": "2026-11-28T17:05:14.718Z",
@@ -884,6 +890,111 @@
       "scores": [],
       "probe": null,
       "note": "no change"
+    },
+    {
+      "at": "2026-12-25T19:05:24.887Z",
+      "trigger": "idea queue empty",
+      "added": [
+        "gaggia-classic-e24"
+      ],
+      "removed": [
+        {
+          "productId": "breville-barista-express-impress",
+          "guides": 2,
+          "reason": "idea queue empty for 4 reviews in a row; most covered active product (2 guides)"
+        }
+      ],
+      "scores": [
+        {
+          "productId": "gaggia-classic-e24",
+          "category": "machines",
+          "brand": "gaggia",
+          "troubleshooting": 50,
+          "documents": 5,
+          "material": 2.21,
+          "adjacent": false,
+          "demand": 17,
+          "examples": [
+            "is the gaggia classic pro e24 worth it",
+            "is the gaggia classic pro e24 a good espresso machine",
+            "the gaggia classic pro e24",
+            "gaggia classic pro troubleshooting",
+            "how to clean gaggia classic pro"
+          ],
+          "score": 37.57
+        },
+        {
+          "productId": "ninja-luxe-cafe-premier",
+          "category": "machines",
+          "brand": "ninja",
+          "troubleshooting": 67,
+          "documents": 8,
+          "material": 2.33,
+          "adjacent": false,
+          "demand": 15,
+          "examples": [
+            "is the ninja luxe cafe premier worth it",
+            "is the ninja luxe cafe premier good",
+            "is the ninja luxe café premier espresso machine any good",
+            "is the ninja luxe cafe premier or pro better",
+            "the ninja luxe café premier series"
+          ],
+          "score": 34.95
+        },
+        {
+          "productId": "baratza-vario-plus",
+          "category": "grinders",
+          "brand": "baratza",
+          "troubleshooting": 9,
+          "documents": 8,
+          "material": 1.85,
+          "adjacent": false,
+          "demand": 5,
+          "examples": [
+            "baratza vario troubleshooting",
+            "baratza repair program",
+            "baratza customer support",
+            "how to clean baratza",
+            "baratza vario motor not running"
+          ],
+          "score": 9.25
+        },
+        {
+          "productId": "df64-gen-2",
+          "category": "grinders",
+          "brand": "turin",
+          "troubleshooting": 13,
+          "documents": 3,
+          "material": 1.83,
+          "adjacent": false,
+          "demand": 3,
+          "examples": [
+            "the solo df64 gen 2 grinder with red speed burrs",
+            "the solo df64 gen 2 grinder with dlc burrs",
+            "the solo df64 gen 2 grinder"
+          ],
+          "score": 5.49
+        },
+        {
+          "productId": "baratza-sette-270wi",
+          "category": "grinders",
+          "brand": "baratza",
+          "troubleshooting": 5,
+          "documents": 6,
+          "material": 1.69,
+          "adjacent": false,
+          "demand": 2,
+          "examples": [
+            "baratza sette 270wi troubleshooting",
+            "how to clean baratza sette 270wi"
+          ],
+          "score": 3.38
+        }
+      ],
+      "probe": {
+        "asked": 48,
+        "failed": 0
+      }
     }
   ]
 }
