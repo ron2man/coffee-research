@@ -1,0 +1,104 @@
+{
+  "id": "2026-12-25T16-07-05-355Z-critic",
+  "agent": "writer",
+  "source": "critic",
+  "at": "2026-12-25T16:07:05.355Z",
+  "itemIds": [
+    "bean-to-cup-coffee-not-hot-enough-setting-habit-or-switch",
+    "barista-express-impress-new-owner-shots-thin-fast-grind-dose-or-volume"
+  ],
+  "findings": [
+    {
+      "severity": "major",
+      "itemIds": [
+        "bean-to-cup-coffee-not-hot-enough-setting-habit-or-switch"
+      ],
+      "problem": "The opening states a class claim that only one manufacturer's FAQ supports. It tells every bean-to-cup owner that lukewarm lattes are partly deliberate. The only claim for that is a regional edition of the De'Longhi carafe FAQ. The other product's own guide treats froth that isn't hot as a fault to fix: a clogged steam wand, the wrong froth style, the froth temperature setting. The opening also extends the advice to \"another bean-to-cup\", and no claim covers that.",
+      "evidence": "First paragraph: \"Whether you have a {{product:ninja-luxe-cafe-premier}}, a {{product:delonghi-magnifica-evo}} or another bean-to-cup… If only your lattes are lukewarm, part of that is deliberate, and the fix is in the recipe\". The Ninja claim gb-froth-temp-and-eco lists a clogged wand and the _h07 setting under 'Milk froth is not hot enough'.",
+      "suggestion": "In the first paragraph and the decision branches, scope each 'why' statement to the product whose claim supports it (\"on the De'Longhi carafe, cooler milk is by design; on the Ninja, check the wand and froth setting\"). Don't extend advice to other makes unless a claim covers them."
+    },
+    {
+      "severity": "major",
+      "itemIds": [
+        "bean-to-cup-coffee-not-hot-enough-setting-habit-or-switch"
+      ],
+      "problem": "Research gaps sit in the reader prose, which the style guide forbids. The post tells the reader what the writer couldn't read or confirm, in the middle of the steps. Part of the cause is a conflict in the prompt: the negative-statement rule suggests writing \"I found no … in the sources I read\", but the style guide says to keep \"I couldn't confirm…\" out of the body. The Impress post shows the same pull (\"I found no burr number range or factory burr position in the manuals I read\").",
+      "evidence": "\"I couldn't read the other edition of the guide, so use whichever control your own panel and manual show\"; \"I couldn't confirm that the {{short:delonghi-magnifica-evo}} has a temperature menu or an eco setting, so check your own manual before you go hunting for one.\"",
+      "suggestion": "In the body, give only the instruction (\"Use the brew-temperature control your own panel shows and pick the top level\"; \"If your manual lists a temperature setting, set it to the highest\"). The gap goes in the sources section. Keep \"I found no…\" only for an unknown that changes the reader's decision."
+    },
+    {
+      "severity": "minor",
+      "itemIds": [
+        "bean-to-cup-coffee-not-hot-enough-setting-habit-or-switch"
+      ],
+      "problem": "The writer reads the rule against keeping only part of a manual's list as a duty to print each manual's checklist word for word. It then explains the same steps again in bold sub-sections. The post reads like a report: two five-step lists, then the cup, the rinse and the setting all over again. The judge called it report-like, and the writer kept it, citing the rule.",
+      "evidence": "Revision `reason`: \"I kept the two five-step lists the judge called report-like… the rule against keeping only part of a manual's list applies.\" The cup, rinse and temperature steps appear in both lists and again under **The cup.**, **Hot water through first.** and **The setting.**",
+      "suggestion": "Clarify that the full list can be merged into one ordered set of steps that keeps every item exactly once, each attributed to its manual. The rule forbids dropping causes, not merging them."
+    },
+    {
+      "severity": "minor",
+      "itemIds": [
+        "barista-express-impress-new-owner-shots-thin-fast-grind-dose-or-volume"
+      ],
+      "problem": "The writer reworded card statements in `claims` to remove brand and market words (\"the manufacturer's website\", \"the manufacturer's two dial-in guides (one per brand)\"). The prompt forbids any rewording except the 'hands-on review' replacement. The bean-to-cup post in the same batch kept \"UK owner's guide\" and \"Best Buy US\" in its claim statements. The two posts handle the same rule in opposite ways.",
+      "evidence": "Impress `reason`: \"Its claim statement is trimmed to the parts the body uses, with brand and market words replaced by 'the manufacturer's website'.\" Bean-to-cup claims: \"The UK owner's guide's troubleshooting entry…\"",
+      "suggestion": "Say outright that claim statements keep the card's wording, market and brand names included, because the market-neutral rule applies to the body only. A claim may be trimmed to the part the body uses, but never reworded."
+    },
+    {
+      "severity": "minor",
+      "itemIds": [
+        "barista-express-impress-new-owner-shots-thin-fast-grind-dose-or-volume"
+      ],
+      "problem": "The post asks the reader to weigh the shot in grams but offers nothing to weigh it with. The writer left out the gram-scale card the niche guidance lists for exactly this step. It gave two reasons: the brief said to buy nothing before the last step, and it hadn't opened the card. The prompt's 'what the steps need' rule and the brief pull in opposite directions, and nothing tells the writer which one wins.",
+      "evidence": "`reason` (3): \"I chose not to offer wacaco-exagram because the brief says nothing should be bought before the last step. I also did not open that card in this run\". Body: \"pull one 2 CUP shot into a cup sitting on a kitchen scale… Note the weight\".",
+      "suggestion": "Settle it in the prompt. A consumable or tool a step needs may be offered even when the verdict is buy nothing, unless the brief's leaveOut names it. When the writer offers it, it reads that card in full."
+    },
+    {
+      "severity": "minor",
+      "itemIds": [
+        "bean-to-cup-coffee-not-hot-enough-setting-habit-or-switch",
+        "barista-express-impress-new-owner-shots-thin-fast-grind-dose-or-volume"
+      ],
+      "problem": "The 'When I'd choose differently' sections are weak. In bean-to-cup, the first branch has a sentence with no clear referent (\"If they didn't get close\"). In Impress, the first branch only repeats the basket step from the test section rather than naming a reader for whom the recommendation is wrong. The Impress opening also states \"this is setup, not a faulty machine\" before the test has been run.",
+      "evidence": "Bean-to-cup: \"the recipe changes and the froth setting may not be enough. If they didn't get close, a machine with a steam wand…\". Impress: \"If you're on pre-ground coffee or older beans, swap to the dual-wall basket…\" (already the first step). Impress opening: \"Nothing here costs money: this is setup, not a faulty machine.\"",
+      "suggestion": "Each branch in 'When I'd choose differently' names a reader for whom the main verdict is wrong and says what changes for them. Don't repeat a step from the test. In the opening, say what the test will tell the reader rather than assert its result."
+    },
+    {
+      "severity": "minor",
+      "itemIds": [],
+      "problem": "Three open check warnings can be closed: seoTitle 62 (Ninja), title 75 and seoTitle 61 (Lelit). The earlier bare-nickname finding looks fixed in this batch too. Both posts count their titles with tokens filled in, and their bodies have no bare product or brand names outside tokens and the sources section.",
+      "evidence": "Impress `reason`: \"the title… is 68 characters filled in… The seoTitle… is 51 characters.\" I searched both bodies for Impress, Express, Ninja, De'Longhi and Magnifica outside tokens before the sources section: none. Bean-to-cup title: 59 characters, no tokens.",
+      "suggestion": "Close warnings 2026-12-22T15-07-17-136Z-check and 2026-12-23T11-32-41-787Z-check. Keep the filled-in title count in `reason`."
+    },
+    {
+      "severity": "minor",
+      "itemIds": [
+        "bean-to-cup-coffee-not-hot-enough-setting-habit-or-switch",
+        "barista-express-impress-new-owner-shots-thin-fast-grind-dose-or-volume"
+      ],
+      "problem": "Spot-check passed, with one source unreachable. The De'Longhi 'Coffee temp' FAQ and the Magnifica Evo ECAM29X.2Y/3Y help page both say \"between 70-80 degrees when it is coming out of the coffee spouts\". The help page gives cups not preheated as the cause, with a hot tap or a rinse cycle as the fix. Breville's dial-in guide uses 1:2 and 25–30 seconds and says grind size \"is the first place to make a change\". Its own example is 20 g to 40 g, so the post's 18 g to 36 g example must come from the Sage guide. The post doesn't say which guide gave it, but nothing is misstated. The Mumsnet thread returned 403 to me.",
+      "evidence": "delonghi.com/en-gb/faqs/Coffee-temp/a/33609; support.delonghi.com/en/magnifica-evo-ecam29X.2Y-ecam29X.3Y/The-coffee-is-not-hot-enough-d048; breville.com/en-us/blog/coffee-and-espresso/how-to-dial-in-espresso; mumsnet.com thread (403).",
+      "suggestion": "No change needed. Leave the Mumsnet claim to research, which can re-check it from a fetcher that isn't blocked."
+    }
+  ],
+  "addressedBy": null,
+  "summary": "A good batch. Both posts lead with the problem and recommend buying nothing. Unknowns are stated, owner stories are retold with their real outcome, and the bare-name and title-length failures from earlier batches are gone. Three of the four sources I checked say what the posts claim, and the fourth (Mumsnet) blocked me. The most important fix: the bean-to-cup opening takes one manufacturer's milk FAQ and turns it into a rule for every bean-to-cup, and its body is padded with research gaps (\"I couldn't read…\", \"I couldn't confirm…\") and checklists printed twice.",
+  "keep": [
+    "Buy-nothing verdicts with empty offerIds and the reason spelled out in `reason`, plus specific research requests (a US Ninja guide, the full Magnifica Evo manual, the en-us FAQs, a manual claim for stopping a shot by hand).",
+    "A mustInclude point dropped when no supported claim backed it, and reported, rather than written from memory (stopping a shot by hand on the Impress).",
+    "Owner stories retold honestly: \"The thread doesn't say which advice they took.\"",
+    "Scoping by edition, model code and panel label (\"versions labelled ECAM29X.2Y or ECAM29X.3Y\", \"one edition of the owner's guide\") instead of by market, with the market named only in the sources section.",
+    "Attribution that matches the claim: \"a manufacturer representative answering a shopper on a retailer's Q&A page\", and the 1:2 ratio credited to the general dial-in guides, with a note that they aren't written for this machine.",
+    "A stop rule that sends the reader to support with their readings and the list of steps they tried, and no purchase before that conversation.",
+    "The revision handled a diagram fault outside the writer's control well. It left out the figure rather than ship a key with no units, asked the diagrammer for the exact fix, and quoted every changed sentence.",
+    "Bare names and filled-in title counts were checked properly this time, and the results reported in `reason`."
+  ],
+  "promptChanges": [
+    "A statement in the first paragraph or a decision branch about why something happens, or whether it is normal, must be scoped to the product whose claim supports it. Never extend one manufacturer's explanation to other products or to 'any' machine of the type.",
+    "Resolve the conflict between rules. In the body, never write what you couldn't read, confirm or find (\"I couldn't confirm…\", \"I couldn't read the other edition\"). Give the instruction the reader can follow on their own product, and put the gap in the sources section. Use \"I found no … in the sources I read\" only for an unknown that changes the reader's decision.",
+    "Keeping every cause or step from a manual's list does not mean printing the list word for word. Merge lists from several manuals into one ordered set of steps that names each item once, and don't explain a step again after listing it.",
+    "Claim statements keep the card's own wording, market and brand names included. The market-neutral rule applies to `body`, `title` and `description` only. You may trim a statement to the part the body uses, but never reword it.",
+    "'What the steps need' applies even when the verdict is buy nothing or the brief says not to buy yet: offer the one item a step uses, unless the brief's leaveOut names it. If you offer it, read its card in full.",
+    "Each branch of 'When I'd choose differently' names a reader for whom the main verdict is wrong and what they should do instead. Don't repeat a step the reader has already been given."
+  ]
+}
