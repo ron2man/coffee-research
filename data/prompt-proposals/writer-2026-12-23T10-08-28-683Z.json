@@ -1,7 +1,7 @@
 {
   "id": "writer-2026-12-23T10-08-28-683Z",
   "agent": "writer",
-  "status": "open",
+  "status": "rejected",
   "at": "2026-12-23T10:08:28.683Z",
   "summary": "Makes the writer's self-checks mechanical: bare-name hits (headings included), filled-in title counts and unit conversions are listed in `reason` before a check is called passed. On revisions, a judge's or human's request never allows a sentence with no supported claim. Also adds a rule that retailers and review sites tied to one market are named only in the sources section, and lets the writer leave out a tool whose logic contradicts the body.",
   "changes": [
@@ -30,5 +30,8 @@
       "why": "This is a one-off revision instruction for one post (roast wording in test step 1 of the Ninja grinder post). The writer gets it through `humanNotes` on that item. Existing rules already cover the general point: keep the source's full list, and attribute no more strongly than the claim does. No prompt change is needed."
     }
   ],
-  "niche": "coffee"
+  "niche": "coffee",
+  "rejectionReason": "Not applied automatically: engine/agents/writer/prompt.md changed after the proposal was written. Its feedback stays open, so the tuner proposes again from the current text.",
+  "rejectedBy": "scheduler",
+  "rejectedAt": "2026-12-25T11:05:29.775Z"
 }
