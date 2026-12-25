@@ -1,0 +1,18 @@
+{
+  "id": "2026-12-25T21-11-19-193Z-check",
+  "agent": "idea",
+  "source": "check",
+  "at": "2026-12-25T21:11:19.193Z",
+  "itemIds": [
+    "dual-boiler-low-pressure-after-service-machine-or-puck"
+  ],
+  "findings": [
+    {
+      "severity": "minor",
+      "problem": "dual-boiler-low-pressure-after-service-machine-or-puck: signal from 2024-04-21 is older than 24 months (https://www.youtube.com/watch?v=JeHBmjdWqhk&lc=Ugx9fJ_lKV3wxblv6aF4AaABAg)",
+      "evidence": "deterministic check",
+      "suggestion": "Address in the prompt if it recurs."
+    }
+  ],
+  "addressedBy": null
+}

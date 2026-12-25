@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "dual-boiler-low-pressure-after-service-machine-or-puck",
+  "type": "new-post",
+  "niche": "coffee",
+  "status": "idea",
+  "attempts": 0,
+  "revisions": 0,
+  "createdAt": "2026-12-25T21:11:19.198Z",
+  "updatedAt": "2026-12-25T21:11:19.198Z",
+  "artifacts": {
+    "idea": "data/ideas/dual-boiler-low-pressure-after-service-machine-or-puck.json"
+  },
+  "history": [
+    {
+      "at": "2026-12-25T21:11:19.198Z",
+      "from": null,
+      "to": "idea",
+      "by": "idea",
+      "reason": "generated"
+    }
+  ]
+}

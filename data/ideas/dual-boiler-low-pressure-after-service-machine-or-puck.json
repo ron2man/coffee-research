@@ -1,0 +1,33 @@
+{
+  "id": "dual-boiler-low-pressure-after-service-machine-or-puck",
+  "question": "My Breville Dual Boiler's pressure gauge only reaches about 3 bar during a shot, even with the finest grind and a hard tamp, and Breville's repair (new solenoid and group seal) changed nothing. Is it the machine or my coffee, and should I keep dialling in or push for a replacement or refund?",
+  "audience": "US owner of a Breville Dual Boiler (sold as the Sage Dual Boiler in the UK) whose shots stay at low pressure after trying several grinders and beans and after a Breville service visit.",
+  "market": "US",
+  "language": "en",
+  "pain": "Every shot tastes bad, with no crema and the gauge reading about 3 bar. Different grinders, many beans, Breville's suggested dial-in routine and a factory repair haven't helped, and Breville hasn't answered a refund request.",
+  "decision": "Run a test that separates the machine from the puck. If the machine builds pressure against a blind basket, the fix is the grind, dose or beans and the machine stays. If it doesn't, the reader stops dialling in and documents a machine fault to push for a replacement or refund.",
+  "contentType": "troubleshooter-tool",
+  "demand": {
+    "kind": "unmeasured",
+    "signals": [
+      {
+        "url": "https://www.coffeeforums.com/threads/breville-dual-boiler-low-pressure.24405/",
+        "date": "2026-09-23",
+        "note": "US owner (cadshop, says they are in Albuquerque, NM) bought a new Breville Dual Boiler for $1000 after Breville declined to repair their 10-year-old one. They say it has never made a good espresso: the gauge peaks around 3 bar, or briefly hits 9 bar and then falls back. Three grinders, many beans, a bottomless portafilter showing no channeling, and a Breville repair (solenoid and group seal replaced) changed nothing. A refund request has gone unanswered. The only reply (shadow745) guesses at the pump, the OPV or a solenoid sticking open, but doesn't have the problem. Counting signal, US market."
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=JeHBmjdWqhk&lc=Ugx9fJ_lKV3wxblv6aF4AaABAg",
+        "date": "2024-04-21",
+        "note": "Older: A Dual Boiler owner on a BrevTech leak video says their roughly 4-year-old machine now needs a coarser grind so the pump doesn't stop right after preinfusion. A related pressure symptom with no stated location, and older than 24 months, so support only."
+      }
+    ]
+  },
+  "competitorGap": "I found only one counting signal, so this card is unmeasured. I searched for more Dual Boiler low-pressure posts on coffeegeek.com, coffeeforums.com and iFixit. The iFixit Dual Boiler forum (opened) has only older or unrelated threads, a 2018 gauge-not-moving question and a 2022 no-water question. The CoffeeGeek threads surfaced only as 2012–2018 snippets. The Breville BBB complaints page 1 (opened) has no Dual Boiler complaint. Home-Barista threads on BES920 low pressure exist but can't be opened from here. Sage's BES920 quick guide reportedly says a gauge reading above 5 bar with an empty dual-wall basket means the machine is fine (snippet only; I didn't open it). No page I found turns that into a decision order: a blind-basket reading, then a grind/dose check, then what to record before going back to Breville or the retailer.",
+  "valueAdd": "A short diagnosis order an owner can do at home without parts: a blind-basket reading, an empty dual-wall basket reading against Breville's own threshold, then a dose and grind check. Each result leads to a clear next step: keep the machine and fix the puck, or stop dialling in and take a documented fault to Breville or the seller. The keep path is real, because many low-pressure shots turn out to be the puck rather than the machine.",
+  "commercialPath": [],
+  "overlapsWith": [
+    "breville-sage-warranty-repair-same-fault-accept-or-push-refund",
+    "breville-sage-warranty-repair-same-fault-refund-or-replace",
+    "dual-boiler-bes920-temperature-fault-triac-probe-or-replace"
+  ]
+}
