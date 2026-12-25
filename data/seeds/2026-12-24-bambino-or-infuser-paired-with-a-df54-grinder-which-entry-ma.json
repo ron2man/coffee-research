@@ -5,13 +5,18 @@
   "by": "root",
   "at": "2026-12-24T19:32:10.227Z",
   "status": "open",
-  "considered": 1,
+  "considered": 2,
   "itemIds": [],
   "attempts": [
     {
       "at": "2026-12-25T09:08:28.313Z",
       "cards": [],
       "why": "No card this run. The only Bambino-vs-Infuser asker is still the operator's YouTube comment, and it has no location. A search for CoffeeGeek Bambino-or-Infuser threads found only retailer and review comparisons, Home-Barista threads (403 from here, not opened) and an OzBargain thread (Australia, support only). I searched Coffee Time for 'bambino' (85 matches; the 20 newest read). 3614 (2026-01-05) asks for a first machine: Bambino Plus with a DF54, or the Impress or Barista Pro. That decision is already covered by the published first-espresso-setup and first-machine cards. 3995 (2026-11-18) is a Barista Pro owner with a DF54 who wants a non-integrated machine, Bambino Plus or Lelit Victoria 3, under £1,000. That overlaps the published sage-barista-owner-with-separate-grinder card. Neither post weighs the Bambino against the Infuser with the same grinder. Mumsnet search results were general 'which coffee machine' threads, seen as snippets only and not opened."
+    },
+    {
+      "at": "2026-12-25T13:07:59.479Z",
+      "cards": [],
+      "why": "No card. I found no US or UK forum poster comparing the Bambino or Bambino Plus with the Infuser. Coffee Time searches for 'Bambino' and 'Infuser' found no Infuser threads. The closest was /d/3614 (Hunts777, 2026-01-05, GBP-forum), a first-machine buyer choosing between a Bambino Plus with a DF54, an Express Impress and a Barista Pro. That is the published first-machine-bambino-plus-grinder-or-barista-express-impress decision, not machine against machine with the same grinder. A web search of Mumsnet for 'Bambino Plus or Infuser' returned only general coffee-machine threads, and none weighs the two. The only Infuser comparison was a third-party review site (coffeedant), seen as a snippet only. The YouTube leads have no stated location. I didn't check whether the Infuser is still sold in the UK, since there was no card. The seed stays open."
     }
   ]
 }

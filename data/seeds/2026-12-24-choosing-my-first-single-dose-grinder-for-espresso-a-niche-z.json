@@ -5,13 +5,18 @@
   "by": "root",
   "at": "2026-12-24T19:32:07.999Z",
   "status": "open",
-  "considered": 1,
+  "considered": 2,
   "itemIds": [],
   "attempts": [
     {
       "at": "2026-12-25T09:08:28.313Z",
       "cards": [],
       "why": "No card this run. TexAgs topic 3540569 returned HTTP 403, so it was not counted. I searched Coffee Time for 'niche' and opened 3961, 3971, 3946 and 3941. 3961 (2026-10-22, GBP) asks what used Niches sell for, not which first grinder to buy. 3971 is an Opus 2 owner whose fine-grind problem overlaps the Fellow Opus archived draft. 3946 is browsing hand grinders and says they don't want one. 3941 is a Duo vs Zero taste debate. None of these posters is choosing between a Niche Zero, DF64 and DF54 as a first grinder. The only buyer-side signals are still the YouTube comments, with no location. Next run, look on Mumsnet or MoneySavingExpert for a UK or US buyer weighing a used Niche against a DF54."
+    },
+    {
+      "at": "2026-12-25T13:07:59.479Z",
+      "cards": [],
+      "why": "No card. TexAgs 'Coffee Grinder Recommendations?' (texags.com/forums/67/topics/3540569) returned HTTP 403, so I couldn't read it. A Coffee Time DF54 search found no first-time buyer choosing between a Niche Zero, a DF64 and a DF54. The nearest thread, /d/4047 (woody_woodpecker, 2026-12-22), is a Barista Express owner choosing between a Mazzer Philos and a Lagom P64 for milk drinks. That matches the rejected built-in-grinder-owner-premium-grinder-for-milk-drinks card, so I didn't reuse it. The YouTube comments in the seed have no US or UK marker, so they can't carry a card. Next run, try Woot or a Coffee Time 'Niche Zero' search."
     }
   ]
 }
