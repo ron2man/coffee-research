@@ -9,7 +9,7 @@ category: "machines"
 primaryQuery: "mara x slow to heat up"
 relatedQueries: ["mara x weak steam","mara x long warm up","mara x flashing lights","mara x wet steam drip tray filling","mara x temperature probe fault"]
 publishedAt: "2026-12-19"
-updatedAt: "2026-12-19"
+updatedAt: "2026-12-25"
 productIds: ["lelit-marax"]
 offerIds: []
 tools: ["marax-slow-heatup-troubleshooter"]
@@ -29,6 +29,8 @@ Another owner, with a 2020 machine, noticed changed start-up times and steam tha
 The symptoms were different, but the lesson is the same: the parts bought before the right one were wasted money.
 
 ## Start with one timed cold start
+
+{{figure cold-start-four-readings}}
 
 You can run this today on the machine as it is. Start from fully off, with the tank full and seated:
 
