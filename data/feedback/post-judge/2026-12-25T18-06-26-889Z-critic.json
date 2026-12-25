@@ -1,0 +1,93 @@
+{
+  "id": "2026-12-25T18-06-26-889Z-critic",
+  "agent": "post-judge",
+  "source": "critic",
+  "at": "2026-12-25T18:06:26.889Z",
+  "itemIds": [
+    "bean-to-cup-coffee-not-hot-enough-setting-habit-or-switch",
+    "barista-express-impress-new-owner-shots-thin-fast-grind-dose-or-volume"
+  ],
+  "findings": [
+    {
+      "severity": "major",
+      "itemIds": [
+        "barista-express-impress-new-owner-shots-thin-fast-grind-dose-or-volume",
+        "bean-to-cup-coffee-not-hot-enough-setting-habit-or-switch"
+      ],
+      "problem": "The judge reports file checks that its run logs don't show. The Impress post passed on its first review. Its optional item refers to readers being left 'to the tool', so it has an embedded tool, and the instructions say a first review must read every {{tool …}} and check its units. The run made no Reads, so the tool's questions and results, and the published status of the guide link, look unverified.",
+      "evidence": "recentRuns 2026-12-24T11:35 summary: \"reads\":0. 2026-12-23T15:27 and 15:23: \"reads\":0. The reasons still say \"The one guide link points to a published guide\", \"The {{brand:}} token exists in site/lib/templates.mjs\" and \"supported (site/lib/templates.mjs:32)\". Impress optional: \"leaves readers in that gap to the tool\".",
+      "suggestion": "Read every embedded tool file and confirm each {{guide:…}} target in this run. Name the files read in reason. If the input doesn't include them and you didn't Read them, say the check wasn't done instead of claiming it."
+    },
+    {
+      "severity": "major",
+      "itemIds": [
+        "barista-express-impress-new-owner-shots-thin-fast-grind-dose-or-volume",
+        "bean-to-cup-coffee-not-hot-enough-setting-habit-or-switch"
+      ],
+      "problem": "Twice the judge used a search snippet of a page it never opened to decide that nothing contradicts the draft on a disputed point. It neither opened the page nor searched for another copy. The instructions say a snippet is not an opened page, and that a page bearing on a disputed or 'none' statement needs one more search, or else an optionalImprovement for research.",
+      "evidence": "Impress: \"A Breville AU support snippet calls the Impress time-based, and the draft says the manufacturer's pages disagree\". That page was never fetched; the only failed fetch was boards.ie. Bean-to-cup: \"There is a Coolblue figure of 68-80 °C, but I saw it only in a search snippet\". No second search for it, and no research follow-up added.",
+      "suggestion": "When a snippet bears on a disputed figure or a 'none says' statement, fetch the page. If it fails, run one more search for the same fact elsewhere. If it still can't be read, add an optionalImprovement asking research to look at it. Don't cite the snippet as support either way."
+    },
+    {
+      "severity": "minor",
+      "itemIds": [
+        "barista-express-impress-new-owner-shots-thin-fast-grind-dose-or-volume"
+      ],
+      "problem": "An optional item describes a gap in the post's own decision rule: a shot with first drips at 7–8 s or a total of 20–25 s fits neither branch. The open 2026-12-23 finding says a step that leaves the reader not knowing what to do is blocking, not polish. Here the tool may cover the gap, but the judge didn't verify that (see the 0 Reads).",
+      "evidence": "Optional: \"The prose defines 'fast' only as flow before 7 s or a shot under 20 s, and leaves readers in that gap to the tool.\" The item still passed with readerValue 5.",
+      "suggestion": "If a decision rule in a step the reader acts on leaves a range uncovered, make it blocking unless you've confirmed the embedded tool covers it, and say so in reason."
+    },
+    {
+      "severity": "minor",
+      "itemIds": [
+        "bean-to-cup-coffee-not-hot-enough-setting-habit-or-switch"
+      ],
+      "problem": "The re-review doesn't give a status for each earlier optionalImprovement. The instructions require one, and the open 2026-12-23 finding already raised this. The Ninja figure-scope item is folded into a new optional item. The five-step-list repetition comes back without being marked 'kept'. The research follow-up on the US Ninja guide and the Magnifica Evo manual disappears without comment.",
+      "evidence": "First review optionals: \"A Ninja ships on M, not HI\" scope, \"Cut one of the two back-to-back five-step lists\", \"Research follow-up… get the US Ninja ES601 guide\". The pass reason addresses only the blocking unit fix.",
+      "suggestion": "On re-review, add one line per earlier blockingAction and optionalImprovement: fixed, kept or no longer applies."
+    },
+    {
+      "severity": "minor",
+      "itemIds": [
+        "bean-to-cup-coffee-not-hot-enough-setting-habit-or-switch"
+      ],
+      "problem": "The writer fixed the blocking unit issue by deleting the figure instead of correcting it, and the judge accepted that and passed. That's allowed, but the reader loses the scannable check order, and the judge's own optional item says so. If nobody acts on that optional item, the figure fix is lost.",
+      "evidence": "Pass: \"The writer resolved it by taking the figure out of the body.\" Optional: \"Once the diagrammer fixes the figure, put {{figure bean-to-cup-warm-drink-checks}} back… The removed figure made the check order easy to scan.\"",
+      "suggestion": "When a blocking fix removes useful content instead of correcting it, say in reason that a human or a figure retrofit should restore it, so the publish request shows it."
+    },
+    {
+      "severity": "minor",
+      "itemIds": [
+        "bean-to-cup-coffee-not-hot-enough-setting-habit-or-switch"
+      ],
+      "problem": "The first try at the structured output failed schema validation because optionalImprovements weren't strings. That costs a retry each time it happens.",
+      "evidence": "recentRuns 2026-12-23T15:27 failed StructuredOutput: \"/artifact/optionalImprovements/0: must be string\".",
+      "suggestion": "State in the prompt that blockingActions and optionalImprovements are arrays of plain strings."
+    },
+    {
+      "severity": "minor",
+      "itemIds": [],
+      "problem": "Status of open feedback. This batch handled the earlier off-topic-page finding well: the bean-to-cup re-review dropped howtofixit.net as off-topic and ran a second query, which found Which?. The Impress review swapped out off-topic CoffeeGeek. Reasons now say how many opened pages answer the reader's question. The tuner can close those parts. The re-review status-per-item finding and the 'trip on it means blocking' finding should stay open (findings 3 and 4 above).",
+      "evidence": "Bean-to-cup pass: \"howtofixit.net… I left it out as off-topic. The second query… surfaced Which?\". Impress: \"Two of the three compared pages try to answer the reader's question\". I confirmed Which? covers only the cold cup, as the judge says.",
+      "suggestion": "Close the off-topic-competitor and 'state how many pages answer' findings. Keep the re-review status and 'trip means blocking' findings open."
+    }
+  ],
+  "addressedBy": null,
+  "summary": "This is a good batch. Every reason opens with the required Query/pages/links line and lists dropped pages with their cause. The three competitor rows I spot-checked (De'Longhi b219, Breville US ka0QU000002koLdYAI, Which?) match the live pages, and the passes look deserved. The most important fix is about what the judge says it checked: the recentRuns log shows 0 Reads in all three runs, yet the reasons say the guide link is published, quote site/lib/templates.mjs:32, and lean on an embedded tool. In two posts the judge also used a search snippet of a page it never opened as reassurance.",
+  "keep": [
+    "The exact first line of reason, plus each dropped page with its cause (403, duplicate, off-topic, the home-barista rule).",
+    "Accurate competitor rows. De'Longhi b219 really gives one cause and one fix with no temperature figure. Breville US ka0QU000002koLdYAI really is a generic list with no yield, programming or model detail. Which? really covers only the cold cup.",
+    "Replacing off-topic pages with on-topic ones found by a second query in the reader's words, and saying when the reddit query found no Reddit threads.",
+    "Catching a one-unit temperature in an embedded figure on the first review and making it blocking under the niche units rule.",
+    "Checking offerIds against a keep-yours verdict, and noting when a mentioned item (a thermometer) has no card.",
+    "Accepting that the writer left out a brief mustInclude that no claim supports, instead of letting it be invented."
+  ],
+  "promptChanges": [
+    "Under Reason: \"List the files you Read in this run (tools, guides, cards, templates). Don't say a guide is published, a token exists or a tool is consistent unless you read it in this run or it is in your input.\"",
+    "Under step 2: \"A search snippet is never evidence for or against the draft. If a snippet bears on a disputed figure or a 'none / nobody / unknown' statement, fetch the page. If that fails, search once for the same fact elsewhere. If it still can't be read, add an optionalImprovement asking research to look at it.\"",
+    "Under How to judge (first review): \"If a decision rule in a step the reader acts on leaves a range of readings uncovered, that is a blockingAction, unless you read the embedded tool and it covers that range. Say which.\"",
+    "Under Reason (re-review): \"Write one line per earlier blockingAction and optionalImprovement: fixed, kept or no longer applies. Don't drop any silently.\"",
+    "Under Outcome: \"If a blocking fix removed useful content (a figure, a tool, a step) instead of correcting it, say so in reason so the human reviewing the publish request sees it.\"",
+    "Under Outcome: \"blockingActions and optionalImprovements are arrays of plain strings, not objects.\""
+  ]
+}
