@@ -1,0 +1,90 @@
+{
+  "id": "2026-12-25T15-06-23-924Z-critic",
+  "agent": "angle",
+  "source": "critic",
+  "at": "2026-12-25T15:06:23.924Z",
+  "itemIds": [
+    "lelit-dual-boiler-out-of-warranty-fault-diagnose-repair-or-replace",
+    "bean-to-cup-coffee-not-hot-enough-setting-habit-or-switch",
+    "barista-express-impress-new-owner-shots-thin-fast-grind-dose-or-volume"
+  ],
+  "findings": [
+    {
+      "severity": "major",
+      "itemIds": [
+        "lelit-dual-boiler-out-of-warranty-fault-diagnose-repair-or-replace"
+      ],
+      "problem": "For the Bianca, the brief calls the safety-switch check 'not confirmed for the Bianca' and sends Bianca owners with no steam heat straight to a paid quote. But the Clive article it opened links to a Bianca version of the same check. So the brief may send readers to pay for a quote when a free check exists, because the agent didn't follow a link on a page it had already opened.",
+      "evidence": "I opened support.clivecoffee.com/.../lelit-elizabeth-testing-the-steam-boiler-safety-switches. Its Related Articles list includes 'Lelit Bianca: Checking the Safety Switches'. The brief's mustInclude says: 'The safety-switch reset ... is not confirmed for the Bianca. Bianca owners with no steam heat check the steam-boiler setting, then get a quote.' I didn't open the Bianca article.",
+      "suggestion": "When a page you opened links to the same procedure for another model the post covers, open that link before you call the step unconfirmed for that model. If you can't open it, say in leaveOut that a page exists but couldn't be read. Don't call the step unconfirmed."
+    },
+    {
+      "severity": "major",
+      "itemIds": [
+        "lelit-dual-boiler-out-of-warranty-fault-diagnose-repair-or-replace",
+        "bean-to-cup-coffee-not-hot-enough-setting-habit-or-switch",
+        "barista-express-impress-new-owner-shots-thin-fast-grind-dose-or-volume"
+      ],
+      "problem": "Forum-style searches ignore the niche guidance. Every run in recentRuns starts with site:reddit.com or site:coffeeforums.co.uk, the two sources the guidance says rarely return results and should be tried last. The Impress run also followed the coffeeforums.co.uk tollbit redirect, which the guidance says not to follow. A search was used up and a fetch failed in nearly every run.",
+      "evidence": "recentRuns searches: 'site:coffeeforums.co.uk Lelit Elizabeth steam into water tank safety valve', 'site:reddit.com bean to cup coffee not hot enough delonghi', 'site:reddit.com/r/espresso barista express impress ...', 'site:coffeeforums.co.uk Barista Express Impress ...'. Failed fetch: 'https://tollbit.coffeeforums.co.uk/posts/912582 ENOTFOUND'. The Lelit run's only forum search (coffeeforums.co.uk) came back with Coffee Time threads, so the agent got usable threads by luck.",
+      "suggestion": "Run the first forum-style search on one of the listed working forums, picked to suit the topic (Coffee Time for prosumer machines, Mumsnet for household appliances, Singletrack for Sage/Breville, woot for appliance models). Never fetch a coffeeforums.co.uk or tollbit URL."
+    },
+    {
+      "severity": "minor",
+      "itemIds": [
+        "bean-to-cup-coffee-not-hot-enough-setting-habit-or-switch"
+      ],
+      "problem": "The temperature target appears as '70-80 degree' with no unit, in contributionDetail and mustInclude. The post goes to every market, and the instructions ask for both units on market-specific measures. A US reader who checks against Fahrenheit will misread it.",
+      "evidence": "mustInclude: 'measure at the spout against De'Longhi's stated 70-80 degree target'. contributionDetail step 7: 'compare with De'Longhi's stated 70-80 degree target'.",
+      "suggestion": "Give temperatures with their unit and both scales in mustInclude (70-80 °C / 158-176 °F), and keep them out of the titles and metaDescription."
+    },
+    {
+      "severity": "minor",
+      "itemIds": [
+        "lelit-dual-boiler-out-of-warranty-fault-diagnose-repair-or-replace"
+      ],
+      "problem": "The brief describes the Clive procedure a little more strongly than the page does. The page treats pressing the switches as a check for a tripped switch, not as a reset. The thesis also has two verbs joined by 'and' inside its clause ('named the failing part and priced that one repair'), which the thesis rule is meant to catch.",
+      "evidence": "Brief: 'press the two safety switches to reset them'. The page: press each switch fully, and a click suggests it had tripped. Then test continuity and replace if faulty. Thesis: '...until you've named the failing part and priced that one repair.'",
+      "suggestion": "Paraphrase procedures the way the source puts them ('press each switch; a click means it had tripped'). Apply the thesis 'and' check to subordinate clauses as well, e.g. 'until you've priced the one failing part'."
+    },
+    {
+      "severity": "minor",
+      "itemIds": [
+        "bean-to-cup-coffee-not-hot-enough-setting-habit-or-switch"
+      ],
+      "problem": "mustInclude repeats contributionDetail branches (Ninja M default with menu path, the carafe-milk fix, De'Longhi model differences) instead of adding elements the post needs. That breaks the 'none restating a contributionDetail branch' check and makes the brief longer without telling the writer anything new.",
+      "evidence": "mustInclude entries 2-4 repeat contributionDetail steps 4, 6 and 2-3 almost word for word.",
+      "suggestion": "Before returning, delete any mustInclude entry whose content already sits in a contributionDetail step. mustInclude should hold only the reader's own test, framing such as the keep-yours path or honesty notes, and links."
+    },
+    {
+      "severity": "minor",
+      "itemIds": [
+        "barista-express-impress-new-owner-shots-thin-fast-grind-dose-or-volume"
+      ],
+      "problem": "A title may go over 70 characters once the product name is filled in. In some markets the card name is longer than the bare model name.",
+      "evidence": "Title: '{{product:breville-barista-express-impress}} shots fast and thin? Grind before volume'. Filled in as 'the Barista Express Impress' or with a brand prefix, it comes to about 70-75 characters.",
+      "suggestion": "Count titles with the longest market variant name. If you can't tell how long that is, use the bare model name in titles."
+    }
+  ],
+  "addressedBy": null,
+  "summary": "A strong batch. All three briefs have a real thesis you can act on, make the keep-yours path the default, record failed fetches honestly, and pick out gaps that hold up when the pages are opened. Two of the three summaries I spot-checked match their pages closely. The main fix is that agents keep ignoring the niche forum order: every run starts with site:reddit.com or site:coffeeforums.co.uk, one run followed the tollbit redirect the guidance warns about, and in another a source page linked to a fix for the second machine and the brief still called that fix unconfirmed.",
+  "keep": [
+    "Theses are single, opinionated and actionable, and keeping what you have is the default ('fix shot speed with the grind before you touch the 2 CUP volume').",
+    "Fetch failures are reported honestly in reason, with partial threads stated ('posts 1-20 of 34 were read'), and the agent avoided hosts after a 403.",
+    "Every competitor summary begins with 'Opened this run'. The ones I checked (the Singletrack thread and the Which? cold-cup tip) match their pages closely.",
+    "whatCompetitorsMiss entries are worded precisely ('Only one forum thread mentions an error code 3, in passing'; 'Only the Mumsnet thread notes...'), not as blanket 'none' claims.",
+    "Disputed or unconfirmed figures are kept out of the post and listed in leaveOut with their real reason (default 2 CUP volume, Ninja LO/M/HI degrees, resale prices).",
+    "Steps that rest on editorial judgement or owner reports are labelled as such inside contributionDetail.",
+    "offerTouchpoints use only dont-buy for products the reader owns, and no purchase is invented when no card fits."
+  ],
+  "promptChanges": [
+    "When a page you opened links to the same procedure or fix for another model the post covers, open that link before you call the step unconfirmed for that model.",
+    "Paraphrase each source's procedure the way the source states it. Don't upgrade a check ('a click means it had tripped') into a different action ('reset it').",
+    "The thesis 'and' rule applies to every clause, including 'until …' and 'before …' clauses: two verbs joined by 'and' anywhere in the thesis count as two claims.",
+    "Give any temperature, weight or size in mustInclude or contributionDetail with its unit, and with both scales where markets differ (°C/°F, mm/inches).",
+    "Count titles using the longest market variant of each product name. If unsure, use the bare model name.",
+    "[niche] Your first forum-style search must use one of: site:coffeetime.freeflarum.com (prosumer machines), site:mumsnet.com (household and bean-to-cup), site:singletrackworld.com (Sage/Breville), site:forums.woot.com (appliance models). Don't start with site:reddit.com or site:coffeeforums.co.uk.",
+    "[niche] Never fetch a tollbit.coffeeforums.co.uk URL or follow a coffeeforums.co.uk redirect. It fails every time (ENOTFOUND or paywall).",
+    "[niche] Clive Coffee support articles often have model-specific versions (Elizabeth and Bianca). Check their Related Articles list for the other model."
+  ]
+}
