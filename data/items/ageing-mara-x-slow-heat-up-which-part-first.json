@@ -7,7 +7,7 @@
   "attempts": 0,
   "revisions": 1,
   "createdAt": "2026-12-18T20:09:28.865Z",
-  "updatedAt": "2026-12-20T07:05:31.269Z",
+  "updatedAt": "2026-12-25T20:06:26.596Z",
   "artifacts": {
     "idea": "data/ideas/ageing-mara-x-slow-heat-up-which-part-first.json",
     "idea-judge": "data/idea-scores/ageing-mara-x-slow-heat-up-which-part-first.json",
@@ -16,7 +16,8 @@
     "toolsmith": "data/tools/ageing-mara-x-slow-heat-up-which-part-first.json",
     "writer": "content/drafts/ageing-mara-x-slow-heat-up-which-part-first.json",
     "post-judge": "data/reviews/ageing-mara-x-slow-heat-up-which-part-first.json",
-    "illustrator": "data/illustrations/ageing-mara-x-slow-heat-up-which-part-first.json"
+    "illustrator": "data/illustrations/ageing-mara-x-slow-heat-up-which-part-first.json",
+    "diagrammer": "data/figures/ageing-mara-x-slow-heat-up-which-part-first.json"
   },
   "history": [
     {

@@ -1,0 +1,36 @@
+{
+  "id": "cold-start-four-readings",
+  "alt": "Line drawing of four checks in order: a power button with its blinking ring in red, a pressure gauge beside a clock at 10 minutes, the same gauge and clock at 24 minutes, and three pilot lights lit in red. Both gauge needles are red.",
+  "caption": "The cold start in order. Note what each one shows, then compare it with the manual's figures.",
+  "key": [
+    {
+      "text": "**Power button LED.** Watch it at switch-on. In the 2022 manual a blink means Xmode Coffee, which turns the element off while you brew.",
+      "claimIds": [
+        "lelit-marax/xmode-heating-behaviour"
+      ]
+    },
+    {
+      "text": "**Gauge at 10 minutes.** If it still shows no pressure, the manual's no-heat checklist says to contact the reseller.",
+      "claimIds": [
+        "lelit-marax/no-heat-checklist"
+      ]
+    },
+    {
+      "text": "**Gauge at 24 minutes.** The manufacturer says warm-up takes at most 24 minutes, with the boiler at 1–3 bar on its chart.",
+      "claimIds": [
+        "lelit-marax/warmup-time",
+        "lelit-marax/warmup-pressure-profile"
+      ]
+    },
+    {
+      "text": "**Pilot lights.** Ready is the machine-ready light, the water light and the switch frame all steady. Flashing patterns are faults in the manual's table.",
+      "claimIds": [
+        "lelit-marax/warmup-time",
+        "lelit-marax/pilot-light-sensor-faults"
+      ]
+    }
+  ],
+  "itemId": "ageing-mara-x-slow-heat-up-which-part-first",
+  "by": "diagrammer",
+  "at": "2026-12-25T20:06:26.596Z"
+}
