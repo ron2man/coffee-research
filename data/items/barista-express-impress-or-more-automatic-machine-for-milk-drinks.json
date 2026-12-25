@@ -7,7 +7,7 @@
   "attempts": 0,
   "revisions": 0,
   "createdAt": "2026-12-20T06:13:32.773Z",
-  "updatedAt": "2026-12-22T01:05:26.272Z",
+  "updatedAt": "2026-12-25T23:05:35.903Z",
   "artifacts": {
     "idea": "data/ideas/barista-express-impress-or-more-automatic-machine-for-milk-drinks.json",
     "idea-judge": "data/idea-scores/barista-express-impress-or-more-automatic-machine-for-milk-drinks.json",
@@ -16,7 +16,8 @@
     "toolsmith": "data/tools/barista-express-impress-or-more-automatic-machine-for-milk-drinks.json",
     "writer": "content/drafts/barista-express-impress-or-more-automatic-machine-for-milk-drinks.json",
     "post-judge": "data/reviews/barista-express-impress-or-more-automatic-machine-for-milk-drinks.json",
-    "illustrator": "data/illustrations/barista-express-impress-or-more-automatic-machine-for-milk-drinks.json"
+    "illustrator": "data/illustrations/barista-express-impress-or-more-automatic-machine-for-milk-drinks.json",
+    "diagrammer": "data/figures/barista-express-impress-or-more-automatic-machine-for-milk-drinks.json"
   },
   "history": [
     {
