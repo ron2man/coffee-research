@@ -9,11 +9,12 @@ category: "machines"
 primaryQuery: "barista express grinder won't grind fine enough"
 relatedQueries: ["barista express shots too fast on setting 1","barista pro grind finer than 1","barista express upper burr adjustment which way","barista express sour espresso finest grind","should I buy a separate grinder for barista express"]
 publishedAt: "2026-11-23"
-updatedAt: "2026-11-23"
+updatedAt: "2026-12-24"
 productIds: ["barista-express","barista-pro"]
 setup: {"symptom":["grinder-too-coarse","fast-sour"]}
 offerIds: []
 tools: ["grind-fault-tree"]
+image: {"illustration":"upper-burr-ring-one-step-fine"}
 claimsFile: "content/published/barista-express-pro-grinder-too-fast-at-setting-1.claims.json"
 disclosure: true
 ---
