@@ -3,11 +3,11 @@
   "id": "barista-express-impress-new-owner-shots-thin-fast-grind-dose-or-volume",
   "type": "new-post",
   "niche": "coffee",
-  "status": "passed",
+  "status": "published",
   "attempts": 0,
   "revisions": 0,
   "createdAt": "2026-12-24T11:07:02.557Z",
-  "updatedAt": "2026-12-24T11:36:17.471Z",
+  "updatedAt": "2026-12-25T07:05:33.324Z",
   "artifacts": {
     "idea": "data/ideas/barista-express-impress-new-owner-shots-thin-fast-grind-dose-or-volume.json",
     "idea-judge": "data/idea-scores/barista-express-impress-new-owner-shots-thin-fast-grind-dose-or-volume.json",
@@ -61,6 +61,13 @@
       "to": "passed",
       "by": "post-judge",
       "reason": "Query: barista express impress shots thin and fast grind or shot volume; pages opened: 3 (https://www.seattlecoffeegear.com/pages/product-resources/breville-barista-express-impress-espresso-machines-product-guide, https://www.breville.com/en-us/support/article/ka0QU000002koLdYAI, https://www.breville.com/inspiration/en-nz/tutorials/the-barista-express-impress/latte-art/how-to-adjust-the-shot-volume-and-temperature); links: 0 inline, 1 guide (budget 2 inline, 3 guide).\nMost top results for the primary query were home-barista.com threads, which I skipped as the niche guidance says. The boards.ie thread returned 403, so I dropped it. I also opened CoffeeGeek's 'dialing in espresso in three shots'. It is a general method with no Impress content, so I replaced it with the Breville US support article on fast, thin espresso, which came from a second query in the reader's own words (with 'reddit' added; it returned no Reddit pages). Two of the three compared pages try to answer the reader's question: Seattle Coffee Gear and the Breville US support article.\n\nThe post is ready to ship. The recommendation is in the first sentence: 'change the grind before you touch the 2 CUP button.' The reader gets a test to run today (time and weigh one shot) and a speed-first, size-second rule. Neither of those pages has the size branch ('Right speed, big cup') or a target yield. Seattle Coffee Gear presents volume programming only as a preference setting. The title makes a single clear promise ('New Barista Express Impress shots fast and thin? Grind before volume') and reads the same in both markets, because the short name is identical. The ending stands alone: contact the {{brand:…}} support or the shop, with what you tried, and buy nothing first. The {{brand:}} token exists in site/lib/templates.mjs. The one guide link points to a published guide.\n\nEvery step the reader acts on uses only seconds and coffee grams, so the units rule doesn't apply. No market-specific brand appears in the prose. offerIds is empty, which matches the 'buy nothing' verdict, and no purchase is recommended. A Breville AU support snippet calls the Impress time-based, and the draft says the manufacturer's pages disagree, so nothing I opened contradicts the post. The brief asked for a line saying a shot can be stopped by hand. The writer left it out because no claim supports it. That is correct and doesn't hurt the reader."
+    },
+    {
+      "at": "2026-12-25T07:05:33.324Z",
+      "from": "passed",
+      "to": "published",
+      "by": "scheduler",
+      "reason": "content/published/barista-express-impress-shots-fast-thin-grind-or-shot-volume.md is on main"
     }
   ]
 }

@@ -2,10 +2,11 @@
   "slug": "grinder-for-barista-express-and-pro",
   "itemId": "standalone-grinder-for-barista-express-pro",
   "illustrationId": "four-ticks-before-grinder",
-  "status": "open",
+  "status": "merged",
   "at": "2026-12-24T08:27:23.661Z",
   "branch": "illustration/grinder-for-barista-express-and-pro",
   "sha": "7d872fb76c4007929c2c4f61168a852a9d4a3660",
   "prUrl": "https://github.com/ron2man/coffee-research/pull/120",
-  "prOpenedAt": "2026-12-24T08:27:33.304Z"
+  "prOpenedAt": "2026-12-24T08:27:33.304Z",
+  "illustrationAddedAt": "2026-12-25"
 }

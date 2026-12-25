@@ -3,10 +3,11 @@
   "itemId": "bambino-leave-pressurized-basket-for-your-grinder",
   "figureId": "flow-start-test-steps",
   "anchor": "Step 3: the flow-start test",
-  "status": "open",
+  "status": "merged",
   "at": "2026-12-24T09:07:08.421Z",
   "branch": "figure/bambino-leave-pressurized-basket-for-your-grinder",
   "sha": "b46e19e4015b458937221ce9f96a71adefbc21ac",
   "prUrl": "https://github.com/ron2man/coffee-research/pull/126",
-  "prOpenedAt": "2026-12-24T09:07:19.581Z"
+  "prOpenedAt": "2026-12-24T09:07:19.581Z",
+  "figureAddedAt": "2026-12-25"
 }

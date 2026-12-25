@@ -3,10 +3,11 @@
   "itemId": "smart-grinder-pro-too-coarse-at-finest-setting",
   "figureId": "four-free-fast-shot-checks",
   "anchor": "The test you can run tonight",
-  "status": "open",
+  "status": "merged",
   "at": "2026-12-24T08:37:57.868Z",
   "branch": "figure/smart-grinder-pro-too-coarse-at-finest-setting",
   "sha": "2cff90ff4bf5616cef0408bcd9a8aaed3e2238a5",
   "prUrl": "https://github.com/ron2man/coffee-research/pull/125",
-  "prOpenedAt": "2026-12-24T08:38:03.756Z"
+  "prOpenedAt": "2026-12-24T08:38:03.756Z",
+  "figureAddedAt": "2026-12-25"
 }

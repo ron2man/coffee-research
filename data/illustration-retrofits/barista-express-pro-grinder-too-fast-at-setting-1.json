@@ -2,10 +2,11 @@
   "slug": "barista-express-pro-grinder-too-fast-at-setting-1",
   "itemId": "breville-builtin-grinder-wont-grind-fine-enough",
   "illustrationId": "upper-burr-ring-one-step-fine",
-  "status": "open",
+  "status": "merged",
   "at": "2026-12-24T08:26:27.016Z",
   "branch": "illustration/barista-express-pro-grinder-too-fast-at-setting-1",
   "sha": "fa03878ec7e2bccae6ee7da9f45be0078d324fee",
   "prUrl": "https://github.com/ron2man/coffee-research/pull/119",
-  "prOpenedAt": "2026-12-24T08:26:36.052Z"
+  "prOpenedAt": "2026-12-24T08:26:36.052Z",
+  "illustrationAddedAt": "2026-12-25"
 }

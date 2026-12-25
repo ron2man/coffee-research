@@ -3,10 +3,11 @@
   "itemId": "pod-to-espresso-without-grinder-pre-ground",
   "figureId": "swap-in-dual-wall-basket",
   "anchor": "The catch comes on day one.",
-  "status": "open",
+  "status": "merged",
   "at": "2026-12-24T08:36:25.808Z",
   "branch": "figure/pod-to-espresso-without-grinder-pre-ground",
   "sha": "2ee2382ac5da2748cb11c56b5eeacb333fe339af",
   "prUrl": "https://github.com/ron2man/coffee-research/pull/124",
-  "prOpenedAt": "2026-12-24T08:36:32.379Z"
+  "prOpenedAt": "2026-12-24T08:36:32.379Z",
+  "figureAddedAt": "2026-12-25"
 }

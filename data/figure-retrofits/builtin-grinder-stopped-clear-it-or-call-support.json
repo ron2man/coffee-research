@@ -3,10 +3,11 @@
   "itemId": "breville-sage-builtin-grinder-jammed-or-stopped",
   "figureId": "lower-burr-refit-stack",
   "anchor": "**6. Still nothing after steps 3 and 4? Do the advanced cleaning",
-  "status": "open",
+  "status": "merged",
   "at": "2026-12-24T08:31:07.409Z",
   "branch": "figure/builtin-grinder-stopped-clear-it-or-call-support",
   "sha": "cb73570316bee0cbed956856432e687ea170cffa",
   "prUrl": "https://github.com/ron2man/coffee-research/pull/121",
-  "prOpenedAt": "2026-12-24T08:31:13.381Z"
+  "prOpenedAt": "2026-12-24T08:31:13.381Z",
+  "figureAddedAt": "2026-12-25"
 }
