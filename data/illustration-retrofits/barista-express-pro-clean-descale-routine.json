@@ -2,10 +2,11 @@
   "slug": "barista-express-pro-clean-descale-routine",
   "itemId": "barista-express-pro-clean-descale-routine",
   "illustrationId": "lit-clean-light-tablet-and-tank",
-  "status": "open",
+  "status": "merged",
   "at": "2026-12-24T08:24:28.868Z",
   "branch": "illustration/barista-express-pro-clean-descale-routine",
   "sha": "567358eb5c4574f5df8a3df78191f82dc9b06759",
   "prUrl": "https://github.com/ron2man/coffee-research/pull/117",
-  "prOpenedAt": "2026-12-24T08:24:37.835Z"
+  "prOpenedAt": "2026-12-24T08:24:37.835Z",
+  "illustrationAddedAt": "2026-12-25"
 }
