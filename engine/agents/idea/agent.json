@@ -10,7 +10,8 @@
       "idea",
       "idea_approved"
     ],
-    "max": 4
+    "max": 4,
+    "sprintMax": 10
   },
   "schedule": {
     "minIntervalHours": 3,
