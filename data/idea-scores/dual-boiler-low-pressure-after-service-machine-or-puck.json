@@ -1,0 +1,28 @@
+{
+  "scores": {
+    "demandEvidence": {
+      "score": 3,
+      "reason": "Counted 1: https://www.coffeeforums.com/threads/breville-dual-boiler-low-pressure.24405/ (2026-09-23, opened, US from Albuquerque NM and a 1000 dollar price) matches the trigger, low pressure after a repair: gauge about 3 bar, solenoid and group seal replaced with no change, refund unanswered. Related, not counted: the collected BrevTech comment (2024-04-21, market unknown), where the owner coarsens the grind so the pump does not stop; that is a different trigger and old. Final count 1 recent in-market signal, one site."
+    },
+    "competitorGap": {
+      "score": 3,
+      "reason": "I opened the Seattle Coffee Gear guide 'What Your Brew Pressure Gauge Is Telling You'. Its blind-basket test separates the machine from the puck and gives the puck steps. It is generic and does not cover the Dual Boiler, Breville's 5 bar threshold or escalating after a failed repair."
+    },
+    "valueAddWithoutExperience": {
+      "score": 3,
+      "reason": "The diagnosis already exists in Breville's manual and in generic guides. What we would add is mostly putting the steps in order and linking them to escalation, which partly repeats the published warranty guide."
+    },
+    "evidenceFeasibility": {
+      "score": 4,
+      "reason": "The main claim, the empty dual-wall basket test, is covered by a page I opened: the Sage BES920 manual on manualslib.mx (manual 661343, page 22). It says over 5 bar means the machine is OK and below 5 bar means contact support. A site:breville.com support search found no HTML support page."
+    },
+    "commercialFit": {
+      "score": 3,
+      "reason": "The decision is keep the machine and fix the puck, or push for a replacement or refund. That is honest, but there is little buying decision beyond a replacement."
+    },
+    "overlap": {
+      "score": 3,
+      "reason": "It partly overlaps breville-sage-warranty-repair-same-fault-refund-or-replace (published), which covers the repeat-fault refund path. breville-sage-warranty-repair-same-fault-accept-or-push-refund and dual-boiler-bes920-temperature-fault-triac-probe-or-replace: status not in input."
+    }
+  }
+}

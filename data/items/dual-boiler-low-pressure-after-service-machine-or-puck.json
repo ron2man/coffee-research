@@ -3,13 +3,14 @@
   "id": "dual-boiler-low-pressure-after-service-machine-or-puck",
   "type": "new-post",
   "niche": "coffee",
-  "status": "idea",
+  "status": "rejected",
   "attempts": 0,
   "revisions": 0,
   "createdAt": "2026-12-25T21:11:19.198Z",
-  "updatedAt": "2026-12-25T21:11:19.198Z",
+  "updatedAt": "2026-12-25T22:06:47.113Z",
   "artifacts": {
-    "idea": "data/ideas/dual-boiler-low-pressure-after-service-machine-or-puck.json"
+    "idea": "data/ideas/dual-boiler-low-pressure-after-service-machine-or-puck.json",
+    "idea-judge": "data/idea-scores/dual-boiler-low-pressure-after-service-machine-or-puck.json"
   },
   "history": [
     {
@@ -18,6 +19,13 @@
       "to": "idea",
       "by": "idea",
       "reason": "generated"
+    },
+    {
+      "at": "2026-12-25T22:06:47.113Z",
+      "from": "idea",
+      "to": "rejected",
+      "by": "idea-judge",
+      "reason": "Demand rests on one US thread (coffeeforums.com, 2026-09-23). The test that settles it is already in the Sage BES920 manual (empty dual-wall basket, over 5 bar means the machine is OK) and in the Seattle Coffee Gear blind-basket guide, so the total is 19. Re-score when a second venue shows Dual Boiler owners still at low pressure after a service."
     }
   ]
 }
