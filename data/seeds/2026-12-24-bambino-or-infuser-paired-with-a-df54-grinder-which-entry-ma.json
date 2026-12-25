@@ -4,8 +4,8 @@
   "note": "Operator 2026-12-24, a comparison for a buyer (project lead's direction). Leads, YouTube comments in the scheduler's own collection (read by the operator 2026-12-24): (1) 2026-11-17, https://www.youtube.com/watch?v=PMYc8mbvyi8 (Breville Barista Express vs Bambino Plus + DF54): 'I've been tossing up between the Bambino and the infuser both paired with the DF54. What are your thoughts on the Infuser vs the Bambino?' (2) 2026-11-19, same video: a drip-coffee owner (Moccamaster and Fellow Opus 2) asks whether adding the Bambino Plus would get decent espresso (support). (3) 2026-10-12, https://www.youtube.com/watch?v=PsBfZucLMK4 (Sage/Breville Bambino: what should you upgrade to?) has owner questions under it. Find a second venue and the commenters' markets. Cards exist for sage-bambino, bambino-plus and turin-df54; research adds the Infuser card if the manufacturer still lists it in our markets (if it's discontinued in a market, say so and compare what replaced it). Not the published first-espresso-setup-bambino-plus-grinder-or-all-in-one (Bambino Plus and a grinder vs an all-in-one): this is machine vs machine with the same grinder; link it. Decide by milk drinks (auto-frothing vs a manual wand), warm-up and counter space, not spec tables. No prices in the text.",
   "by": "root",
   "at": "2026-12-24T19:32:10.227Z",
-  "status": "open",
-  "considered": 2,
+  "status": "no-demand",
+  "considered": 3,
   "itemIds": [],
   "attempts": [
     {
@@ -17,6 +17,11 @@
       "at": "2026-12-25T13:07:59.479Z",
       "cards": [],
       "why": "No card. I found no US or UK forum poster comparing the Bambino or Bambino Plus with the Infuser. Coffee Time searches for 'Bambino' and 'Infuser' found no Infuser threads. The closest was /d/3614 (Hunts777, 2026-01-05, GBP-forum), a first-machine buyer choosing between a Bambino Plus with a DF54, an Express Impress and a Barista Pro. That is the published first-machine-bambino-plus-grinder-or-barista-express-impress decision, not machine against machine with the same grinder. A web search of Mumsnet for 'Bambino Plus or Infuser' returned only general coffee-machine threads, and none weighs the two. The only Infuser comparison was a third-party review site (coffeedant), seen as a snippet only. The YouTube leads have no stated location. I didn't check whether the Infuser is still sold in the UK, since there was no card. The seed stays open."
+    },
+    {
+      "at": "2026-12-25T17:08:54.922Z",
+      "cards": [],
+      "why": "No card. The only phrasing of the Bambino-vs-Infuser-with-a-DF54 question is the YouTube comment (2026-11-17) in the operator's lead, and it gives no location. Coffee Time: searched 'bambino' through the API. 3995 (Sargan, 2026-11-18, GBP prices) is a Barista Pro owner who already has a DF54 and is choosing between a Bambino Plus and a Lelit Victoria 3. That is a different decision, and the published sage-barista-owner-with-separate-grinder-next-machine-or-keep already covers it. 3614 (2026-01-05) asks Bambino Plus + DF54 vs Impress or Pro, which the published first-espresso-setup guide covers. Singletrack 'espresso-machines-not-bean-to-cup-pod' (dashed, 2025-03-26) is a Bambino owner moving on, mostly to a Gaggia or Silvia; neither the Infuser nor the Bambino-vs-Plus choice is their question. Search snippets pointed to Mumsnet threads ('I am STILL confused by coffee machines', 'Coffee machine recommendations'), but both returned 403 this run, so nothing from them was read or counted. A web search for a DF54-plus-Bambino/Infuser forum thread found only comparison blogs. Worth retrying Mumsnet in a later run."
     }
   ]
 }

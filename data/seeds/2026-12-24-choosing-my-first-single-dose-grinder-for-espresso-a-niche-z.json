@@ -4,8 +4,8 @@
   "note": "Operator 2026-12-24, a comparison for a buyer (project lead's direction: comparisons with buying intent, always with a keep-or-cheaper path). Leads, YouTube comments in the scheduler's own collection (data/demand, read by the operator 2026-12-24; no names stored before PR #128): (1) 2026-10-30, https://www.youtube.com/watch?v=U38sCfij9a0 (Niche Zero long-term review): 'For the same price, would you pick a second hand Niche or a new DF54?' (2) 2026-10-21, https://www.youtube.com/watch?v=Lvr-fnZVBQI (The Niche Zero trap): 'I'm still split between Niche Zero and DF64V Gen 3 ... I'm the tinkering type and I do like the fact that DF64V has standard size burrs so ideally I can keep it for the longest of time.' (3) 2026-11-20, same Niche review: 'Niche Zero vs Mahlkonig X64 SD?' (4) 2026-11-04, https://www.youtube.com/watch?v=Pm4pgdFwq6A (DF64 vs Eureka Zero 65): 'I've got the Eureka Mignon Zero 55. Would you say the Zero 65 is worth the upgrade?' (support, an owner). Look for a second venue (Coffee Time, TexAgs 'Coffee Grinder Recommendations?' https://texags.com/forums/67/topics/3540569, Woot). Cards exist: niche-zero, df64-gen-2, turin-df54, eureka-mignon-specialita. Decide by what the buyer does (espresso only or also filter, one dose at a time or several, tinkering vs plug and play, used-market risk), not by spec tables. Not the published mid-range-grinder-pricier-upgrade-worth-it (for owners of a good grinder already) or grinder-for-barista-express-and-pro (DF54 vs Encore ESP for a built-in-grinder machine): link both. No prices in the text.",
   "by": "root",
   "at": "2026-12-24T19:32:07.999Z",
-  "status": "open",
-  "considered": 2,
+  "status": "no-demand",
+  "considered": 3,
   "itemIds": [],
   "attempts": [
     {
@@ -17,6 +17,11 @@
       "at": "2026-12-25T13:07:59.479Z",
       "cards": [],
       "why": "No card. TexAgs 'Coffee Grinder Recommendations?' (texags.com/forums/67/topics/3540569) returned HTTP 403, so I couldn't read it. A Coffee Time DF54 search found no first-time buyer choosing between a Niche Zero, a DF64 and a DF54. The nearest thread, /d/4047 (woody_woodpecker, 2026-12-22), is a Barista Express owner choosing between a Mazzer Philos and a Lagom P64 for milk drinks. That matches the rejected built-in-grinder-owner-premium-grinder-for-milk-drinks card, so I didn't reuse it. The YouTube comments in the seed have no US or UK marker, so they can't carry a card. Next run, try Woot or a Coffee Time 'Niche Zero' search."
+    },
+    {
+      "at": "2026-12-25T17:08:54.922Z",
+      "cards": [],
+      "why": "No card. Singletrack off-topic 'Grinder dilemma. Niche Zero or DF64?' (blokeuptheroad) matches exactly: a Wilfa Svart owner moving into espresso, choosing between a new DF64 Gen 2 and a used Niche. But it was posted 2024-02-20, outside the 24-month window, so it is support only. Coffee Time 3961 (Dazzer12, 2026-10-22) asks what used Niche grinders are worth, but never says they are buying or names a DF54 or DF64, and Dazzer12 later says in 4047 that they bought a Mazzer Philos, so it doesn't count. Coffee Time 4047 (Barista Express owner, P64 vs Philos) is an upgrade from a built-in grinder, not a first single-dose grinder, and the rejected built-in-grinder-owner-premium-grinder-for-milk-drinks card covers it. The TexAgs 'Coffee Grinder Recommendations?' thread returned 403. The YouTube comments in the lead give no US or UK location."
     }
   ]
 }

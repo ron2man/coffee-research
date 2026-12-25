@@ -4,8 +4,8 @@
   "note": "Operator 2026-12-24. Leads: YouTube comments in the scheduler's own collection (data/demand, read by the operator 2026-12-24; no commenter names were stored before PR #128, so cite video URL, date and text): (1) 2026-12-16, https://www.youtube.com/watch?v=TqqNrkZvSE0 (How to deep clean the grinder | Sage Barista Express; Sage = UK/EU): 'I am not able to unwind the top bucket like part. Is there any trick to gently remove it without breaking the part?' (2) 2026-10-24, same video: 'My lower burr won't sit down far enough to reach the grind fan and I can't figure out why! I've followed all the steps.' (3) 2026-09-22, same video: 'What is the little soft ring part number and is it really important. Mine is now in two pieces.' (4) 2026-10-29, https://www.youtube.com/watch?v=sz1WqoV_Y4k (every breville barista express has this flaw): 'Any tips on how to remove the burr, mine seems stuck.' (5) 2026-10-29, https://www.youtube.com/watch?v=YWNvfNpS5IA (Breville Barista titanium burr replacement): 'Any tips on how to remove the lower burr, it's driving me nuts, I removed everything but it's stuck.' (6) 2026-10-12, https://www.youtube.com/watch?v=IXvcgq3PCeM (Oracle Jet cleaning): 'I can't get the grinder out of the burr. You literally twisted it left and lifted it up. I can't!' Six owners, four videos, four channels; look for a second venue (Coffee Time, Mumsnet, iFixit Breville answers) and a commenter's market. Answer from the manuals' grinder-cleaning and advanced-cleaning pages (upper burr removal, felt washer, metal washer, grind fan, lower burr drive pin) and the manufacturer's spare-part listings. Overlap: the published builtin-grinder-stopped-clear-it-or-call-support covers a grinder that stops or jams during use, and its step 6 summarises the advanced cleaning; this reader is stuck mid-clean (a seized upper burr, a lower burr that won't seat, a torn felt washer). Start from that trigger and link the jam guide, don't repeat it. Keep path: nothing to buy unless a washer is torn.",
   "by": "root",
   "at": "2026-12-24T18:37:22.124Z",
-  "status": "open",
-  "considered": 2,
+  "status": "no-demand",
+  "considered": 3,
   "itemIds": [],
   "attempts": [
     {
@@ -17,6 +17,11 @@
       "at": "2026-12-25T13:07:59.480Z",
       "cards": [],
       "why": "No card, because I found no counting signal from a US or UK owner. Every owner question I found is a YouTube comment with no stated location. A Sage-branded video title doesn't show where the commenter lives. Searches: iFixit (site-restricted) for a stuck Barista Express burr found only a 2020 BCG800XL felt-washer question (Older, Smart Grinder Pro, not this machine). The iFixit Answers device pages for the Barista Express returned 'No results'. Home-Barista threads came up in results, but the site returns 403 and Coffee Forums UK can't be read from here, so I didn't open either. Coffee Time ('Barista Express burr') had nothing on cleaning. Singletrack's Sage PSA thread page 2 had one grinder fault, from 2024-11 (Older, a whirring motor, not stuck mid-clean). Competitor pages seen, all as snippets only: Breville US support says to move to a coarser setting before removing the upper burr, and a Sage UK support article (BCG820) covers a stuck upper burr with grip and wiggle advice. Next run, try Mumsnet or MoneySavingExpert with 'Sage grinder burr stuck' phrasing, or Best Buy questions on the Barista Express."
+    },
+    {
+      "at": "2026-12-25T17:08:54.923Z",
+      "cards": [],
+      "why": "No card. All six leads are YouTube comments with no stated location; that the video is a Sage one is not a market marker. iFixit (site-restricted search): nothing on a stuck upper or lower burr for the BES870 or Barista Pro. The nearest hit is a Smart Grinder felt-washer question on the BCG800XL, a different product. Coffee Time search 'burr stuck': no Sage owner threads, only a 3D-printed burr tool for an Option-O P100. An extended web search ('upper burr stuck Barista Express/Pro') turned up several JustAnswer pages: titles show US owners asking exactly this, for both the BES870 and the Barista Pro. JustAnswer refuses this scheduler (403), so none of them were opened or counted. Home-Barista threads ('Breville 870xl Grinder Won't Unlock') are also blocked. The demand looks real, but where it sits is unreadable from here. Next run: try a Best Buy questions page or CoffeeGeek."
     }
   ]
 }
