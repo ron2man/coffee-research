@@ -103,6 +103,11 @@
         "max": {
           "type": "integer",
           "minimum": 1
+        },
+        "sprintMax": {
+          "type": "integer",
+          "minimum": 1,
+          "description": "Cap during a sprint or boost tick (TICK_SPRINT), which has spare runs to turn more waiting items into work. Defaults to max."
         }
       }
     },

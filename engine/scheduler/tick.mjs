@@ -100,6 +100,9 @@ function byAge(a, b) {
   return a.updatedAt.localeCompare(b.updatedAt) || a.id.localeCompare(b.id);
 }
 
+/** A queue cap, raised during a sprint or boost when the agent asks for it (`sprintMax`). */
+const capFor = (queueCap, loop) => (loop.sprint && queueCap.sprintMax ? queueCap.sprintMax : queueCap.max);
+
 /** Decide what runs this tick. Pure: no I/O. */
 export function planTick({ agents, items, runs, schedule = null, now = new Date(), ignoreSchedule = false, loop = {} }) {
   const skipped = [];
@@ -108,7 +111,7 @@ export function planTick({ agents, items, runs, schedule = null, now = new Date(
   const seedAgent = agents.find((agent) => agent.acceptsSeeds);
   if (seedAgent && loop.oldestFreshSeedAt && now.getTime() - Date.parse(loop.oldestFreshSeedAt) >= SEED_WAIT_HOURS * hourMs) {
     const queued = seedAgent.queueCap ? items.filter((item) => seedAgent.queueCap.statuses.includes(item.status)).length : 0;
-    if (!seedAgent.queueCap || queued < seedAgent.queueCap.max) return { chosen: { agent: seedAgent, items: [] }, skipped: [{ agent: '*', reason: `a seed has waited over ${SEED_WAIT_HOURS}h` }] };
+    if (!seedAgent.queueCap || queued < capFor(seedAgent.queueCap, loop)) return { chosen: { agent: seedAgent, items: [] }, skipped: [{ agent: '*', reason: `a seed has waited over ${SEED_WAIT_HOURS}h` }] };
   }
   // Idle work (an assist candidate marked `idle`, e.g. a figure for an already-published guide)
   // runs only when nothing else can, and like the critic it stops at the loop budget.
@@ -135,8 +138,9 @@ export function planTick({ agents, items, runs, schedule = null, now = new Date(
     if (agent.mode === 'generate') {
       if (agent.queueCap) {
         const queued = items.filter((item) => agent.queueCap.statuses.includes(item.status)).length;
-        if (queued >= agent.queueCap.max) {
-          skipped.push({ agent: agent.name, reason: `queue cap: ${queued} items in ${agent.queueCap.statuses.join('/')} (max ${agent.queueCap.max})` });
+        const max = capFor(agent.queueCap, loop);
+        if (queued >= max) {
+          skipped.push({ agent: agent.name, reason: `queue cap: ${queued} items in ${agent.queueCap.statuses.join('/')} (max ${max}${max !== agent.queueCap.max ? ', sprint' : ''})` });
           continue;
         }
       }

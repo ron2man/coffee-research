@@ -139,6 +139,19 @@ test('queue cap stops the idea agent at 4 waiting items', () => {
   assert.equal(planTick({ agents: ideaOnly, items: items.slice(1), runs: [] }).chosen.agent.name, 'idea');
 });
 
+test('during a sprint the idea agent may keep up to 10 ideas waiting', () => {
+  const items = Array.from({ length: 4 }, (_, i) => newItem({ id: `idea-${i}`, niche: 'coffee', status: i % 2 ? 'idea' : 'idea_approved', by: 'test' }));
+  const ideaOnly = agents.filter((agent) => agent.name === 'idea');
+  assert.equal(planTick({ agents: ideaOnly, items, runs: [], loop: { sprint: true } }).chosen.agent.name, 'idea');
+  const ten = Array.from({ length: 10 }, (_, i) => newItem({ id: `idea-${i}`, niche: 'coffee', status: 'idea_approved', by: 'test' }));
+  const capped = planTick({ agents: ideaOnly, items: ten, runs: [], loop: { sprint: true } });
+  assert.equal(capped.chosen, null);
+  assert.match(capped.skipped[0].reason, /queue cap: 10 items .*\(max 10, sprint\)/);
+  // A seed that waited still brings the run forward in a sprint while the queue is under the sprint cap.
+  const seeded = planTick({ agents: ideaOnly, items, runs: [], now: new Date('2026-12-31T22:00:00Z'), loop: { sprint: true, oldestFreshSeedAt: '2026-12-30T00:00:00Z', freshSeeds: 1 } });
+  assert.equal(seeded.chosen.agent.name, 'idea');
+});
+
 test('the idea agent respects its daily schedule', () => {
   const ideaOnly = agents.filter((agent) => agent.name === 'idea');
   const runs = [{ timestamp: new Date().toISOString(), agent: 'idea', status: 'completed' }];
