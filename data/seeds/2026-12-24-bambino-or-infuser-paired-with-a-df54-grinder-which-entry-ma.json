@@ -5,6 +5,13 @@
   "by": "root",
   "at": "2026-12-24T19:32:10.227Z",
   "status": "open",
-  "considered": 0,
-  "itemIds": []
+  "considered": 1,
+  "itemIds": [],
+  "attempts": [
+    {
+      "at": "2026-12-25T09:08:28.313Z",
+      "cards": [],
+      "why": "No card this run. The only Bambino-vs-Infuser asker is still the operator's YouTube comment, and it has no location. A search for CoffeeGeek Bambino-or-Infuser threads found only retailer and review comparisons, Home-Barista threads (403 from here, not opened) and an OzBargain thread (Australia, support only). I searched Coffee Time for 'bambino' (85 matches; the 20 newest read). 3614 (2026-01-05) asks for a first machine: Bambino Plus with a DF54, or the Impress or Barista Pro. That decision is already covered by the published first-espresso-setup and first-machine cards. 3995 (2026-11-18) is a Barista Pro owner with a DF54 who wants a non-integrated machine, Bambino Plus or Lelit Victoria 3, under £1,000. That overlaps the published sage-barista-owner-with-separate-grinder card. Neither post weighs the Bambino against the Infuser with the same grinder. Mumsnet search results were general 'which coffee machine' threads, seen as snippets only and not opened."
+    }
+  ]
 }

@@ -5,6 +5,13 @@
   "by": "root",
   "at": "2026-12-24T19:02:31.792Z",
   "status": "open",
-  "considered": 0,
-  "itemIds": []
+  "considered": 1,
+  "itemIds": [],
+  "attempts": [
+    {
+      "at": "2026-12-25T09:08:28.314Z",
+      "cards": [],
+      "why": "No card this run. A search for Barista Pro accessory advice (puck screen, WDT, scale) found only retailer blog guides (Clive, Seattle Coffee Gear, Whole Latte Love), seen as snippets only, and no owner question on a US or UK forum. Coffee Time search 'puck screen': 4020 (2026-12-08) is a puck-prep experiment report, not a question. No thread there has a Sage owner asking what to buy first. Mumsnet, Woot and TexAgs accessory threads were not found this run. The seed's YouTube leads have no location. Next run, search Woot deal threads for Breville accessories, or MoneySavingExpert."
+    }
+  ]
 }

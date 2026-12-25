@@ -5,6 +5,13 @@
   "by": "root",
   "at": "2026-12-24T18:37:22.124Z",
   "status": "open",
-  "considered": 0,
-  "itemIds": []
+  "considered": 1,
+  "itemIds": [],
+  "attempts": [
+    {
+      "at": "2026-12-25T09:08:28.314Z",
+      "cards": [],
+      "why": "No card this run. Searches for a stuck upper burr, a lower burr that won't come out, and problems after cleaning on the Barista Express or Pro returned only Breville support articles and Home-Barista threads (403, not opened). The Coffee Forums UK results can't be read from here, and the Home-Barista result from May 2026 (low pressure after a grinder strip) was seen as a snippet only. The iFixit Answers device page for Breville_Barista_Express shows no questions. Coffee Time search 'burr' had no Sage built-in grinder threads. The six YouTube comments in the seed have no US or UK marker, so they can't carry a card. Next run, try iFixit Answers under the Barista Pro or Sage device names, or MoneySavingExpert."
+    }
+  ]
 }
