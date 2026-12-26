@@ -9,7 +9,7 @@ category: "machines"
 primaryQuery: "lelit elizabeth bitter espresso faulty temperature sensor"
 relatedQueries: ["lelit elizabeth bitter shots","lelit elizabeth running too hot","lelit elizabeth burnt taste espresso","lelit elizabeth alarm 01 02","new lelit elizabeth dial in bitter"]
 publishedAt: "2026-12-16"
-updatedAt: "2026-12-16"
+updatedAt: "2026-12-26"
 productIds: ["lelit-elizabeth","bambino-plus"]
 offerIds: []
 tools: ["elizabeth-bitter-shot-troubleshooter"]
@@ -21,6 +21,8 @@ disclosure: true
 If your new {{product:lelit-elizabeth}} isn't showing alarm 01 or 02, I'd treat bitter shots as a grind and beans problem, not a sensor fault, and keep dialling in. That's my judgement from the manual and two owner threads, not something I measured. The manual's only documented sign of a failed coffee-boiler probe is one of those two alarms, and either one stops the machine. In the owner threads I read, the replies went to the grind and the beans, not the boiler.
 
 ## The test you can run now
+
+{{figure bitter-shot-five-checks}}
 
 Pull one shot, time it from the moment you start it, and watch the pressure gauge while coffee is flowing. The manual's target for a single espresso is 7 g of ground coffee, about 30 ml (1 fl oz) in 25 seconds, with 8 to 10 bar during extraction. It also says the needle must sit in the green zone while the coffee runs. Those figures are for a single; if you pull a double, don't chase an exact number. The question is whether the shot is *well under* that 25 seconds, or whether the needle sits below green.
 
