@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 360" width="480" height="360" fill="none" stroke="#111" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+<path d="M20 10h360v50h-360z"/><path d="M340 60v10h40v-10"/><path d="M20 60V320"/><path d="M10 320h460v24H10z"/>
+<rect x="22" y="103" width="24" height="6" stroke="#d92b22"/>
+<path d="M150 320v-14h150v14"/><path d="M170 306V180h110v126"/><path d="M280 240h18v12h-18"/>
+<path d="M190 166h70v14h-70z"/><path d="M260 170h10v6h-10" stroke-width="3"/>
+<path d="M190 166L170 118h110l-20 48z"/><rect x="164" y="106" width="122" height="12" rx="4" stroke="#d92b22"/>
+<path d="M178 173h12" stroke-width="3"/><circle cx="175" cy="173" r="4" stroke-width="3"/>
+<path d="M225 100v-24M219 82l6-6 6 6M219 94l6 6 6-6" stroke="#d92b22" stroke-width="3"/>
+<path d="M330 106v214M322 106h16M322 320h16" stroke-width="2"/>
+<path d="M232 88L404 88" stroke-width="2"/>
+<circle cx="420" cy="88" r="16" fill="#111" stroke="none"/><text x="420" y="95" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="20" font-weight="700" fill="#fff" stroke="none">1</text>
+<path d="M332 260L404 260" stroke-width="2"/>
+<circle cx="420" cy="260" r="16" fill="#111" stroke="none"/><text x="420" y="267" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="20" font-weight="700" fill="#fff" stroke="none">2</text>
+<path d="M272 173L404 173" stroke-width="2"/>
+<circle cx="420" cy="173" r="16" fill="#111" stroke="none"/><text x="420" y="180" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="20" font-weight="700" fill="#fff" stroke="none">3</text>
+<path d="M288 114L404 128" stroke-width="2"/>
+<circle cx="420" cy="130" r="16" fill="#111" stroke="none"/><text x="420" y="137" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="20" font-weight="700" fill="#fff" stroke="none">4</text>
+<path d="M170 173L100 173" stroke-width="2"/>
+<circle cx="84" cy="173" r="16" fill="#111" stroke="none"/><text x="84" y="180" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="20" font-weight="700" fill="#fff" stroke="none">5</text>
+</svg>
