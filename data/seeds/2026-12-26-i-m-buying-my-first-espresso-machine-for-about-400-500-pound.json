@@ -5,6 +5,13 @@
   "by": "root",
   "at": "2026-12-26T05:43:55.389Z",
   "status": "open",
-  "considered": 0,
-  "itemIds": []
+  "considered": 1,
+  "itemIds": [],
+  "attempts": [
+    {
+      "at": "2026-12-26T06:08:11.170Z",
+      "cards": [],
+      "why": "No card this run. I couldn't find two counting signals from different people, with at least one from a US or UK owner, all asking Gaggia Classic E24 vs Bambino or Bambino Plus for a first machine. What I opened and read: (1) The Singletrack off-topic thread 'Expresso Machine' (https://singletrackworld.com/forum/off-topic/expresso-machine/). On 2026-08-14 dakuan (UK) asked whether a Gaggia Classic 'or something else' would do. dakuan won't buy a grinder and plans to use cafe-ground coffee, so the real decision is which machine works on pre-ground, not Gaggia vs Bambino. That is the published pod-to-espresso-without-grinder-pre-ground card, which may even have used this thread. In replies, beej moved from a Gaggia Classic to a Bambino for heat-up time, temperature control and less noise. jp-t853 and ajantom back a Gaggia with ground coffee. blokeuptheroad and others say buy a grinder first or keep the AeroPress. All of these replies are support only. (2) The demandSignals YouTube comments ask the seed question directly. @davidr___ (2026-04-07, on 'How I Make a Coffee on the Gaggia Classic E24') is choosing between the E24 and the Bambino and asks whether the Bambino suits a beginner better. @tomwright22 (2026-08-14, on 'The New Gaggia Classic E24 Explained') asks whether the E24 is beginner-friendly next to an all-in-one or a bean-to-cup. @DirectorLJ, from the operator's note, is on that same video, so the two are one thread. None of these commenters gives a location. A '$500' alone doesn't show the US, because dollars are also used in Canada and Australia. (3) Coffee Time: a 'Bambino' search found 3614 'decisions' (Hunts777, 2026-01-05). That poster weighs a Bambino Plus with a DF54 against the Barista Express Impress or Pro, with no Gaggia, so it's already covered by the published first-machine-bambino-plus-grinder-or-barista-express-impress. Thread 3717 'Sage Bambino' is a water-damage repair question. A 'Gaggia Classic' search found no buyer questions. What failed: Mumsnet returned HTTP 403 on all three threads I tried (5449924 'buying first coffee machine', 5478070 'expresso coffee machine', 5609124 'coffee machine recommendations'), so I couldn't count them. Mumsnet 5333488 is from 2025-05 and only offers the Bambino or the Gaggia in a reply, so it's support only. Searches for CoffeeGeek, coffeeforums.com, Woot and TexAgs threads returned only affiliate and review blogs. Next time, try the Mumsnet threads above again if Mumsnet loads, or look on MoneySavingExpert for a UK buyer who names both machines."
+    }
+  ]
 }
