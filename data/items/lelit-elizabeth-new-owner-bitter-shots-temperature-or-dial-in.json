@@ -7,7 +7,7 @@
   "attempts": 0,
   "revisions": 1,
   "createdAt": "2026-12-16T03:09:01.547Z",
-  "updatedAt": "2026-12-17T14:05:29.184Z",
+  "updatedAt": "2026-12-26T04:06:38.346Z",
   "artifacts": {
     "idea": "data/ideas/lelit-elizabeth-new-owner-bitter-shots-temperature-or-dial-in.json",
     "idea-judge": "data/idea-scores/lelit-elizabeth-new-owner-bitter-shots-temperature-or-dial-in.json",
@@ -16,7 +16,8 @@
     "toolsmith": "data/tools/lelit-elizabeth-new-owner-bitter-shots-temperature-or-dial-in.json",
     "writer": "content/drafts/lelit-elizabeth-new-owner-bitter-shots-temperature-or-dial-in.json",
     "post-judge": "data/reviews/lelit-elizabeth-new-owner-bitter-shots-temperature-or-dial-in.json",
-    "illustrator": "data/illustrations/lelit-elizabeth-new-owner-bitter-shots-temperature-or-dial-in.json"
+    "illustrator": "data/illustrations/lelit-elizabeth-new-owner-bitter-shots-temperature-or-dial-in.json",
+    "diagrammer": "data/figures/lelit-elizabeth-new-owner-bitter-shots-temperature-or-dial-in.json"
   },
   "history": [
     {

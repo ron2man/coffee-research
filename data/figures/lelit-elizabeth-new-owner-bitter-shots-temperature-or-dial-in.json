@@ -1,0 +1,42 @@
+{
+  "figure": {
+    "id": "bitter-shot-five-checks",
+    "alt": "Line drawing of five things to check: a display panel with its screen in red, a cup under a stream next to a stopwatch, a pressure gauge with its green zone in red, a basket of coffee in red under a tamper, and a bag of beans in red.",
+    "caption": "The checks in the guide's order. Start with the display, then time a shot and watch the gauge.",
+    "key": [
+      {
+        "text": "**Display.** Alarm 01 or 02 means a coffee-boiler probe fault. The machine stops and the manual says to contact the service centre.",
+        "claimIds": [
+          "lelit-elizabeth/manual-probe-alarms"
+        ]
+      },
+      {
+        "text": "**Cup and timer.** The manual's target for a single: 7 g of ground coffee, about 30 ml in 25 seconds.",
+        "claimIds": [
+          "lelit-elizabeth/manual-ideal-extraction"
+        ]
+      },
+      {
+        "text": "**Pressure gauge.** The needle must sit in the green zone while coffee is flowing, with 8 to 10 bar during extraction.",
+        "claimIds": [
+          "lelit-elizabeth/manual-gauge-green-zone",
+          "lelit-elizabeth/manual-ideal-extraction"
+        ]
+      },
+      {
+        "text": "**Basket.** For a fast shot the manual says: grind finer, use more coffee, tamp harder, or replace old or unsuitable coffee.",
+        "claimIds": [
+          "lelit-elizabeth/manual-fast-shot-causes"
+        ]
+      },
+      {
+        "text": "**Beans.** When shots turned bitter after good days, owners' replies asked about roast, bean age and storage, not the sensor.",
+        "claimIds": [
+          "lelit-elizabeth/owner-bitter-after-good-days"
+        ]
+      }
+    ],
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 480 410\" width=\"480\" height=\"410\" fill=\"none\" stroke=\"#111\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n<rect x=\"30\" y=\"70\" width=\"120\" height=\"70\" rx=\"8\"/><rect x=\"46\" y=\"84\" width=\"88\" height=\"42\" rx=\"4\" stroke=\"#d92b22\"/>\n<path d=\"M236 50v46\" stroke-width=\"3\"/><path d=\"M206 106h60v34a16 16 0 0 1-16 16h-28a16 16 0 0 1-16-16z\"/><path d=\"M266 116h8a10 10 0 0 1 0 20h-8\"/>\n<circle cx=\"300\" cy=\"70\" r=\"22\"/><path d=\"M294 44h12M300 70l8-10\" stroke-width=\"3\"/>\n<circle cx=\"405\" cy=\"96\" r=\"50\"/><path d=\"M383.2 64.9A38 38 0 0 1 426.8 64.9\" stroke=\"#d92b22\" stroke-width=\"8\"/><path d=\"M405 96L414 62\" stroke-width=\"3\"/><circle cx=\"405\" cy=\"96\" r=\"6\" fill=\"#111\" stroke=\"none\"/><path d=\"M362 96h8M440 96h8\" stroke-width=\"3\"/>\n<path d=\"M104 272v-24a11 11 0 0 1 22 0v24\"/><rect x=\"82\" y=\"272\" width=\"66\" height=\"12\" rx=\"3\"/>\n<path d=\"M50 300h130M56 300v34a10 10 0 0 0 10 10h98a10 10 0 0 0 10-10v-34\"/><path d=\"M180 310h56\" stroke-width=\"8\"/><rect x=\"64\" y=\"316\" width=\"102\" height=\"18\" fill=\"#d92b22\" stroke=\"#d92b22\"/>\n<path d=\"M300 250l10-20h90l10 20\"/><path d=\"M300 250h110l10 140h-130z\"/>\n<ellipse cx=\"335\" cy=\"322\" rx=\"12\" ry=\"8\" stroke=\"#d92b22\"/><ellipse cx=\"367\" cy=\"344\" rx=\"12\" ry=\"8\" stroke=\"#d92b22\"/><ellipse cx=\"388\" cy=\"310\" rx=\"12\" ry=\"8\" stroke=\"#d92b22\"/>\n<path d=\"M90 46L90 84\" stroke-width=\"2\"/>\n<circle cx=\"90\" cy=\"30\" r=\"16\" fill=\"#111\" stroke=\"none\"/><text x=\"90\" y=\"37\" text-anchor=\"middle\" font-family=\"Helvetica, Arial, sans-serif\" font-size=\"20\" font-weight=\"700\" fill=\"#fff\" stroke=\"none\">1</text>\n<path d=\"M192 130L206 130\" stroke-width=\"2\"/>\n<circle cx=\"176\" cy=\"130\" r=\"16\" fill=\"#111\" stroke=\"none\"/><text x=\"176\" y=\"137\" text-anchor=\"middle\" font-family=\"Helvetica, Arial, sans-serif\" font-size=\"20\" font-weight=\"700\" fill=\"#fff\" stroke=\"none\">2</text>\n<path d=\"M405 146L405 160\" stroke-width=\"2\"/>\n<circle cx=\"405\" cy=\"176\" r=\"16\" fill=\"#111\" stroke=\"none\"/><text x=\"405\" y=\"183\" text-anchor=\"middle\" font-family=\"Helvetica, Arial, sans-serif\" font-size=\"20\" font-weight=\"700\" fill=\"#fff\" stroke=\"none\">3</text>\n<path d=\"M46 325L64 325\" stroke-width=\"2\"/>\n<circle cx=\"30\" cy=\"325\" r=\"16\" fill=\"#111\" stroke=\"none\"/><text x=\"30\" y=\"332\" text-anchor=\"middle\" font-family=\"Helvetica, Arial, sans-serif\" font-size=\"20\" font-weight=\"700\" fill=\"#fff\" stroke=\"none\">4</text>\n<path d=\"M416 300L439 300\" stroke-width=\"2\"/>\n<circle cx=\"455\" cy=\"300\" r=\"16\" fill=\"#111\" stroke=\"none\"/><text x=\"455\" y=\"307\" text-anchor=\"middle\" font-family=\"Helvetica, Arial, sans-serif\" font-size=\"20\" font-weight=\"700\" fill=\"#fff\" stroke=\"none\">5</text>\n</svg>",
+    "anchor": "The test you can run now"
+  }
+}
