@@ -1,7 +1,7 @@
 {
   "id": "idea-2026-12-24T08-12-38-049Z",
   "agent": "idea",
-  "status": "open",
+  "status": "applied",
   "at": "2026-12-24T08:12:38.049Z",
   "summary": "Re-proposes the earlier changes against the current prompt. A site's minimum from the niche guidance becomes a hard check before returning, and an existing-card URL check is added. The agent may no longer stretch a card to fit a mismatched signal, count an unreadable post, list snippet-only pages as signals, or refetch URLs that failed in earlier runs. In the niche guidance, the Coffee Time poster count now uses /api/posts, the bullet gets the two critic rules, and the list of empty searches grows.",
   "changes": [
@@ -50,5 +50,7 @@
       "why": "This is a single older-signal warning. The existing 'Older:' rule already handles it: the signal can't count and can only be support. It's a one-off with no pattern to fix in the prompt."
     }
   ],
-  "niche": "coffee"
+  "niche": "coffee",
+  "appliedAt": "2026-12-26T09:05:30.312Z",
+  "appliedBy": "scheduler (no veto in 48h)"
 }

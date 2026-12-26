@@ -1,7 +1,7 @@
 {
   "id": "idea-judge-2026-12-24T08-23-46-171Z",
   "agent": "idea-judge",
-  "status": "open",
+  "status": "applied",
   "at": "2026-12-24T08:23:46.171Z",
   "summary": "Make the judge state an explicit borderline check (demand sites, feasibility, total, gap) in every advance reason, and make it reject when the check fails. Also tighten trigger and setup matching for counted signals, stop guessed URLs from counting as source attempts, require a fallback competitor fetch and a note on what the competitor already covers, and add niche notes on Arctic Shift outages and site-restricted manualslib.mx searches.",
   "changes": [
@@ -25,5 +25,7 @@
     "2026-12-24T08-22-16-876Z-critic"
   ],
   "notAddressed": [],
-  "niche": "coffee"
+  "niche": "coffee",
+  "appliedAt": "2026-12-26T09:05:32.143Z",
+  "appliedBy": "scheduler (no veto in 48h)"
 }

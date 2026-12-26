@@ -64,7 +64,7 @@
       "suggestion": "Engine-side: classify a fetch with content as ok. Agent-side: don't refetch a thread whose opening post you already have."
     }
   ],
-  "addressedBy": null,
+  "addressedBy": "idea-2026-12-24T08-12-38-049Z",
   "summary": "The cards are specific, each has a real reader and an honest keep-yours path, and the four Coffee Time posts I opened say what the cards claim. The main problem is that every card leans on Coffee Time and none meets the niche rule for that site (three counting posters, or a second counting signal from the Reddit posts in demandSignals, MSE or Mumsnet). One card filled the gap by widening its audience to fit a YouTube comment with no location. The single most important fix is a hard check before returning: when a card's counting signals all come from one forum, it either meets that forum's bar or is dropped or marked unmeasured. Searches are also repeated across runs, which wastes research.",
   "keep": [
     "Accurate, dated paraphrases of Coffee Time opening posts read through the /api/discussions endpoint. Spot-checks of 3614, 3489, 3903 and 3974 matched the notes, including the '30 min heat up' and three blank shots that a Lita owner reported.",

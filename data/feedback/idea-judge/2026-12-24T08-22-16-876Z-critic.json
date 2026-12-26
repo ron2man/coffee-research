@@ -64,7 +64,7 @@
       "suggestion": "Tuner: consider closing the string-serialization finding and the fetch-logging finding, or downgrade them to watch items."
     }
   ],
-  "addressedBy": null,
+  "addressedBy": "idea-judge-2026-12-24T08-23-46-171Z",
   "summary": "Signal and source descriptions are accurate. I checked the De'Longhi UK FAQ 33609 (70-80C at the spout, a 20-minute warm-up, run hot water first) and Coffee Time d/3563 (2025-11-18, an Elizabeth dead after a wrong-prong repair, the owner asking whether to repair or sell). Both say what the judge said they say, and the rejections give re-score conditions that point to venues that work. The main problem is that the borderline rule isn't applied consistently: the Lelit card advanced at exactly 20 with single-site Coffee Time demand and feasibility 3. That is the profile the rule rejects, and the judge rejected the grinder card a day later for the same profile.",
   "keep": [
     "Accurate source descriptions. The De'Longhi UK FAQ 33609 gives 70-80C at the spout plus the 20-minute warm-up and the run-hot-water step, exactly as the judge wrote. Coffee Time d/3563 (2025-11-18) matches its description.",

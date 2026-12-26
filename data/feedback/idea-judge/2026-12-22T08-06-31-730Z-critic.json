@@ -89,7 +89,7 @@
       "suggestion": "Engine: mark a WebFetch as failed only on an HTTP error or a bot-block body. Keep the open finding until that's fixed."
     }
   ],
-  "addressedBy": null,
+  "addressedBy": "idea-judge-2026-12-24T08-23-46-171Z",
   "summary": "Signal descriptions are still accurate, and the judge now rejects borderline cards (4 of 9) with useful re-score conditions. The Singletrack Gaggia thread checked out exactly, and the Complete Home Barista Dedica page mostly did. The main problem is that the judge still counts signals that don't match the card's trigger, and still advances single-site cards with feasibility 3 at 20 to 22 points, sometimes without trying the primary source at all (Dedica). StructuredOutput failed on the first call in 4 of 5 runs, so that fix belongs in the engine.",
   "keep": [
     "Accurate signal descriptions with URL, date, symptom, market and card overstatements. The Singletrack Gaggia thread (6 March 2026, under 4 bar with the OPV at 9, solenoid stripped, no confirmed fix, UK) matched exactly. The date corrections on the hopper and Impress Reddit posts are good too.",

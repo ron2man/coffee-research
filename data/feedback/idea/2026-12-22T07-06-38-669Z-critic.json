@@ -85,7 +85,7 @@
       "suggestion": "Close the older-signal warnings for these items, and the one-site warnings for hard-water and Mara X. Keep the single-dose warning open until the reuse is fixed."
     }
   ],
-  "addressedBy": null,
+  "addressedBy": "idea-2026-12-24T08-12-38-049Z",
   "summary": "The ten cards are better than the last batch. Most have a specific reader, one decision and an honest keep-yours path. Several fixes from the last review took hold: the Coffee Time gate held, so the Mara X card was correctly marked unmeasured, cards are paired with Reddit and Singletrack, and diagnostic cards say why their grouped causes lead to the same decision. Two things still need fixing. First, the agent reuses already-counted signals and counts posts it couldn't read. Second, and most important, it keeps rerunning dead searches and dead archive URLs: four runs in a row since 2026-12-21T08 returned no cards, and every one of them repeated 'Barista Express Impress red light flashing' and the failing arctic-shift title searches.",
   "keep": [
     "The Coffee Time three-poster gate now holds: the Mara X card has two Coffee Time posters and is marked `unmeasured` instead of `qualitative`.",

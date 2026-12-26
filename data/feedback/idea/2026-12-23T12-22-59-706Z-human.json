@@ -12,5 +12,5 @@
       "suggestion": "Coffee Time's /api/discussions/<id> returns only the opening post and one or two included replies; the other replies are ids without text. To count distinct posters in a thread, read /api/posts?filter[discussion]=<id> (cite the thread as /d/<id>). Found by the operator session 2026-12-23."
     }
   ],
-  "addressedBy": null
+  "addressedBy": "idea-2026-12-24T08-12-38-049Z"
 }
