@@ -7,7 +7,7 @@
   "attempts": 0,
   "revisions": 0,
   "createdAt": "2026-12-21T00:12:51.304Z",
-  "updatedAt": "2026-12-22T14:05:26.743Z",
+  "updatedAt": "2026-12-26T17:05:38.260Z",
   "artifacts": {
     "idea": "data/ideas/dedica-owner-move-up-at-800-or-keep.json",
     "idea-judge": "data/idea-scores/dedica-owner-move-up-at-800-or-keep.json",
@@ -16,7 +16,8 @@
     "toolsmith": "data/tools/dedica-owner-move-up-at-800-or-keep.json",
     "writer": "content/drafts/dedica-owner-move-up-at-800-or-keep.json",
     "post-judge": "data/reviews/dedica-owner-move-up-at-800-or-keep.json",
-    "illustrator": "data/illustrations/dedica-owner-move-up-at-800-or-keep.json"
+    "illustrator": "data/illustrations/dedica-owner-move-up-at-800-or-keep.json",
+    "diagrammer": "data/figures/dedica-owner-move-up-at-800-or-keep.json"
   },
   "history": [
     {
