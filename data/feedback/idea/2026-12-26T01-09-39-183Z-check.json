@@ -1,0 +1,18 @@
+{
+  "id": "2026-12-26T01-09-39-183Z-check",
+  "agent": "idea",
+  "source": "check",
+  "at": "2026-12-26T01:09:39.183Z",
+  "itemIds": [
+    "refurbished-sage-breville-outlet-buy-or-new"
+  ],
+  "findings": [
+    {
+      "severity": "minor",
+      "problem": "refurbished-sage-breville-outlet-buy-or-new: signal from 2024-11-27 is older than 24 months (https://singletrackworld.com/forum/topic/sage-coffee-machine-psa)",
+      "evidence": "deterministic check",
+      "suggestion": "Address in the prompt if it recurs."
+    }
+  ],
+  "addressedBy": null
+}

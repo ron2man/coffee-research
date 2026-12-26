@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "refurbished-sage-breville-outlet-buy-or-new",
+  "type": "new-post",
+  "niche": "coffee",
+  "status": "idea",
+  "attempts": 0,
+  "revisions": 0,
+  "createdAt": "2026-12-26T01:09:39.188Z",
+  "updatedAt": "2026-12-26T01:09:39.188Z",
+  "artifacts": {
+    "idea": "data/ideas/refurbished-sage-breville-outlet-buy-or-new.json"
+  },
+  "history": [
+    {
+      "at": "2026-12-26T01:09:39.188Z",
+      "from": null,
+      "to": "idea",
+      "by": "idea",
+      "reason": "generated"
+    }
+  ]
+}

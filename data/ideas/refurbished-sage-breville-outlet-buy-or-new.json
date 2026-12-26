@@ -1,0 +1,26 @@
+{
+  "id": "refurbished-sage-breville-outlet-buy-or-new",
+  "question": "Is a reconditioned Sage (Breville) espresso machine from the outlet worth the saving, or is it just secondhand, and what warranty do I actually get?",
+  "audience": "UK buyers looking at discounted reconditioned Sage machines (Barista Touch, Barista Express, Oracle, Oracle Touch) from Sage's eBay outlet. Breville in the US, where factory-reconditioned units are also sold.",
+  "market": "GB",
+  "language": "en",
+  "pain": "Reconditioned Sage machines sell for a fraction of the new price, but buyers can't tell whether 'refurbished' means properly reworked or just used, or what warranty comes with it.",
+  "decision": "Buy reconditioned from the outlet, pay more for a new machine with the full manufacturer guarantee, or keep the machine they have.",
+  "contentType": "buying-decision",
+  "demand": {
+    "kind": "unmeasured",
+    "signals": [
+      {
+        "url": "https://singletrackworld.com/forum/topic/sage-coffee-machine-psa",
+        "date": "2024-11-27",
+        "note": "UK general-interest forum (prices in GBP), off-topic board, used because no enthusiast-forum thread on this turned up. The opener, sharkbait (2024-11-26), already bought a reconditioned Barista Touch for £375 (already decided, support only). redmex (2024-11-26) asks whether reconditioned Sage machines are fragile, given how many are listed. winston (2024-11-27) asks whether the eBay reconditioned units are just secondhand and whether they come with a warranty. These two count as one signal because they are in one thread. Support only: oceanskipper (2024-11-28) says their 'refurbished' Oracle was clearly used, with a blocked grinder chute and corrosion (outcome report). On page 3, twonks (2024-12-04 to 2024-12-10) says a faulty unit was collected and the replacement tripped the consumer unit (outcome report). Also checked: Mumsnet, MoneySavingExpert, Woot and hotukdeals searches, and Coffee Time's search for 'refurbished'. None turned up a second thread where someone asks this question."
+      }
+    ]
+  },
+  "competitorGap": "I didn't open any competitor pages this run. In search snippets only: retailer and Back Market listings describe refurbished condition grades and warranties, and eBay reviews report mixed outcomes, but there's no decision guide on what to check in the listing (seller, warranty route, missing accessories) or what to test on arrival.",
+  "valueAdd": "A checklist to run before buying: who does the refurbishing and handles returns, how long the warranty is compared with a new machine's guarantee, and which accessories should be in the box. Then a test to run in the first week (grinder, steam, pressure, the RCD tripping) while returns are still open. It also gives a plain rule for when new is worth the extra money, plus a keep-your-current-machine path for readers who are only tempted by the discount.",
+  "commercialPath": [
+    "reconditioned espresso machine",
+    "new espresso machine"
+  ]
+}
