@@ -9,7 +9,7 @@ category: "grinders"
 primaryQuery: "espresso grinder under cabinet height"
 relatedQueries: ["eureka libra under cabinet","hopper grinder that fits under 17 inch cabinet","can you fill a hopper grinder under a cabinet","low profile espresso grinder for under cabinets","ceado life wam height"]
 publishedAt: "2026-12-20"
-updatedAt: "2026-12-20"
+updatedAt: "2026-12-26"
 productIds: ["eureka-mignon-libra","eureka-mignon-libra-65-all-purpose","ceado-life-wam","eureka-mignon-specialita","niche-zero"]
 offerIds: ["eureka-mignon-libra","eureka-mignon-specialita","niche-zero"]
 tools: ["cabinet-gap-grinder-fit-picker"]
@@ -21,6 +21,8 @@ disclosure: true
 If your cabinets sit 16¾ to 17 inches (425–432 mm) above the counter, a {{product:eureka-mignon-libra}} or a {{product:ceado-life-wam}} will physically fit. Both makers list them at 390 mm (15.4 in). Whether you can *fill* one where it stands is another matter, and no spec sheet answers it. Run the pour test below tonight. If the room you need to lift the lid and pour is less than what's left above the grinder, buy it. If it's more, you either slide the grinder forward for every refill or pick a lower one.
 
 ## The fit rule
+
+{{figure hopper-grinder-under-cabinet-fill-room}}
 
 The gap minus the grinder's listed height has to be at least your fill room. You need three numbers.
 
