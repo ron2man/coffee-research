@@ -1,0 +1,44 @@
+{
+  "id": "hopper-grinder-under-cabinet-fill-room",
+  "alt": "Line drawing of a hopper grinder from the side under a wall cabinet. In red: a tape mark on the backsplash at the grinder's height, the hopper lid, and an arrow for the room between the lid and the cabinet's front lip.",
+  "caption": "Side view: the red arrow is the room you need to lift the lid and pour.",
+  "key": [
+    {
+      "text": "**Room above the grinder.** Your gap minus the listed height. It has to cover taking the lid off upward and pouring beans in.",
+      "claimIds": [
+        "eureka-mignon-libra/fill-from-top",
+        "eureka-mignon-libra-65-all-purpose/fill-from-top"
+      ]
+    },
+    {
+      "text": "**Listed height.** 390 mm (15.4 in) for the Libra with its standard 300 g hopper, and the same for the Life WAM.",
+      "claimIds": [
+        "eureka-mignon-libra/height-standard-hopper",
+        "ceado-life-wam/height"
+      ]
+    },
+    {
+      "text": "**Tab at the base of the hopper.** Close it before you fill, and pull it afterwards to let the beans through.",
+      "claimIds": [
+        "eureka-mignon-libra/fill-from-top",
+        "eureka-mignon-libra-65-all-purpose/fill-from-top"
+      ]
+    },
+    {
+      "text": "**Lid.** Take it off, pour the beans in from the top, then put it back.",
+      "claimIds": [
+        "eureka-mignon-libra/fill-from-top",
+        "eureka-mignon-libra-65-all-purpose/fill-from-top"
+      ]
+    },
+    {
+      "text": "**Locking screw at the back.** It holds the hopper in its seat, so the hopper isn't meant to come off for each refill.",
+      "claimIds": [
+        "eureka-mignon-libra/hopper-screw-fixed"
+      ]
+    }
+  ],
+  "itemId": "hopper-grinder-under-wall-cabinet-clearance",
+  "by": "diagrammer",
+  "at": "2026-12-26T03:06:24.484Z"
+}

@@ -1,0 +1,45 @@
+{
+  "figure": {
+    "id": "hopper-grinder-under-cabinet-fill-room",
+    "alt": "Line drawing of a hopper grinder from the side under a wall cabinet. In red: a tape mark on the backsplash at the grinder's height, the hopper lid, and an arrow for the room between the lid and the cabinet's front lip.",
+    "caption": "Side view: the red arrow is the room you need to lift the lid and pour.",
+    "key": [
+      {
+        "text": "**Room above the grinder.** Your gap minus the listed height. It has to cover taking the lid off upward and pouring beans in.",
+        "claimIds": [
+          "eureka-mignon-libra/fill-from-top",
+          "eureka-mignon-libra-65-all-purpose/fill-from-top"
+        ]
+      },
+      {
+        "text": "**Listed height.** 390 mm (15.4 in) for the Libra with its standard 300 g hopper, and the same for the Life WAM.",
+        "claimIds": [
+          "eureka-mignon-libra/height-standard-hopper",
+          "ceado-life-wam/height"
+        ]
+      },
+      {
+        "text": "**Tab at the base of the hopper.** Close it before you fill, and pull it afterwards to let the beans through.",
+        "claimIds": [
+          "eureka-mignon-libra/fill-from-top",
+          "eureka-mignon-libra-65-all-purpose/fill-from-top"
+        ]
+      },
+      {
+        "text": "**Lid.** Take it off, pour the beans in from the top, then put it back.",
+        "claimIds": [
+          "eureka-mignon-libra/fill-from-top",
+          "eureka-mignon-libra-65-all-purpose/fill-from-top"
+        ]
+      },
+      {
+        "text": "**Locking screw at the back.** It holds the hopper in its seat, so the hopper isn't meant to come off for each refill.",
+        "claimIds": [
+          "eureka-mignon-libra/hopper-screw-fixed"
+        ]
+      }
+    ],
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 480 360\" width=\"480\" height=\"360\" fill=\"none\" stroke=\"#111\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n<path d=\"M20 10h360v50h-360z\"/><path d=\"M340 60v10h40v-10\"/><path d=\"M20 60V320\"/><path d=\"M10 320h460v24H10z\"/>\n<rect x=\"22\" y=\"103\" width=\"24\" height=\"6\" stroke=\"#d92b22\"/>\n<path d=\"M150 320v-14h150v14\"/><path d=\"M170 306V180h110v126\"/><path d=\"M280 240h18v12h-18\"/>\n<path d=\"M190 166h70v14h-70z\"/><path d=\"M260 170h10v6h-10\" stroke-width=\"3\"/>\n<path d=\"M190 166L170 118h110l-20 48z\"/><rect x=\"164\" y=\"106\" width=\"122\" height=\"12\" rx=\"4\" stroke=\"#d92b22\"/>\n<path d=\"M178 173h12\" stroke-width=\"3\"/><circle cx=\"175\" cy=\"173\" r=\"4\" stroke-width=\"3\"/>\n<path d=\"M225 100v-24M219 82l6-6 6 6M219 94l6 6 6-6\" stroke=\"#d92b22\" stroke-width=\"3\"/>\n<path d=\"M330 106v214M322 106h16M322 320h16\" stroke-width=\"2\"/>\n<path d=\"M232 88L404 88\" stroke-width=\"2\"/>\n<circle cx=\"420\" cy=\"88\" r=\"16\" fill=\"#111\" stroke=\"none\"/><text x=\"420\" y=\"95\" text-anchor=\"middle\" font-family=\"Helvetica, Arial, sans-serif\" font-size=\"20\" font-weight=\"700\" fill=\"#fff\" stroke=\"none\">1</text>\n<path d=\"M332 260L404 260\" stroke-width=\"2\"/>\n<circle cx=\"420\" cy=\"260\" r=\"16\" fill=\"#111\" stroke=\"none\"/><text x=\"420\" y=\"267\" text-anchor=\"middle\" font-family=\"Helvetica, Arial, sans-serif\" font-size=\"20\" font-weight=\"700\" fill=\"#fff\" stroke=\"none\">2</text>\n<path d=\"M272 173L404 173\" stroke-width=\"2\"/>\n<circle cx=\"420\" cy=\"173\" r=\"16\" fill=\"#111\" stroke=\"none\"/><text x=\"420\" y=\"180\" text-anchor=\"middle\" font-family=\"Helvetica, Arial, sans-serif\" font-size=\"20\" font-weight=\"700\" fill=\"#fff\" stroke=\"none\">3</text>\n<path d=\"M288 114L404 128\" stroke-width=\"2\"/>\n<circle cx=\"420\" cy=\"130\" r=\"16\" fill=\"#111\" stroke=\"none\"/><text x=\"420\" y=\"137\" text-anchor=\"middle\" font-family=\"Helvetica, Arial, sans-serif\" font-size=\"20\" font-weight=\"700\" fill=\"#fff\" stroke=\"none\">4</text>\n<path d=\"M170 173L100 173\" stroke-width=\"2\"/>\n<circle cx=\"84\" cy=\"173\" r=\"16\" fill=\"#111\" stroke=\"none\"/><text x=\"84\" y=\"180\" text-anchor=\"middle\" font-family=\"Helvetica, Arial, sans-serif\" font-size=\"20\" font-weight=\"700\" fill=\"#fff\" stroke=\"none\">5</text>\n</svg>",
+    "anchor": "The fit rule"
+  }
+}

@@ -4,10 +4,10 @@
   "type": "new-post",
   "niche": "coffee",
   "status": "published",
-  "attempts": 1,
+  "attempts": 0,
   "revisions": 1,
   "createdAt": "2026-12-19T17:11:20.139Z",
-  "updatedAt": "2026-12-26T00:06:23.984Z",
+  "updatedAt": "2026-12-26T03:06:24.484Z",
   "artifacts": {
     "idea": "data/ideas/hopper-grinder-under-wall-cabinet-clearance.json",
     "idea-judge": "data/idea-scores/hopper-grinder-under-wall-cabinet-clearance.json",
@@ -16,7 +16,8 @@
     "toolsmith": "data/tools/hopper-grinder-under-wall-cabinet-clearance.json",
     "writer": "content/drafts/hopper-grinder-under-wall-cabinet-clearance.json",
     "post-judge": "data/reviews/hopper-grinder-under-wall-cabinet-clearance.json",
-    "illustrator": "data/illustrations/hopper-grinder-under-wall-cabinet-clearance.json"
+    "illustrator": "data/illustrations/hopper-grinder-under-wall-cabinet-clearance.json",
+    "diagrammer": "data/figures/hopper-grinder-under-wall-cabinet-clearance.json"
   },
   "history": [
     {
@@ -82,6 +83,5 @@
       "by": "scheduler",
       "reason": "content/published/hopper-grinder-under-wall-cabinet-clearance.md is on main"
     }
-  ],
-  "lastError": "figure: anchor \"2. Your fill room: the pour test.\" doesn't start any line of the guide; copy the heading or the first words of the paragraph exactly"
+  ]
 }
