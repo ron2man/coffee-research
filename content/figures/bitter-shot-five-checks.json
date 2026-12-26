@@ -1,0 +1,41 @@
+{
+  "id": "bitter-shot-five-checks",
+  "alt": "Line drawing of five things to check: a display panel with its screen in red, a cup under a stream next to a stopwatch, a pressure gauge with its green zone in red, a basket of coffee in red under a tamper, and a bag of beans in red.",
+  "caption": "The checks in the guide's order. Start with the display, then time a shot and watch the gauge.",
+  "key": [
+    {
+      "text": "**Display.** Alarm 01 or 02 means a coffee-boiler probe fault. The machine stops and the manual says to contact the service centre.",
+      "claimIds": [
+        "lelit-elizabeth/manual-probe-alarms"
+      ]
+    },
+    {
+      "text": "**Cup and timer.** The manual's target for a single: 7 g of ground coffee, about 30 ml in 25 seconds.",
+      "claimIds": [
+        "lelit-elizabeth/manual-ideal-extraction"
+      ]
+    },
+    {
+      "text": "**Pressure gauge.** The needle must sit in the green zone while coffee is flowing, with 8 to 10 bar during extraction.",
+      "claimIds": [
+        "lelit-elizabeth/manual-gauge-green-zone",
+        "lelit-elizabeth/manual-ideal-extraction"
+      ]
+    },
+    {
+      "text": "**Basket.** For a fast shot the manual says: grind finer, use more coffee, tamp harder, or replace old or unsuitable coffee.",
+      "claimIds": [
+        "lelit-elizabeth/manual-fast-shot-causes"
+      ]
+    },
+    {
+      "text": "**Beans.** When shots turned bitter after good days, owners' replies asked about roast, bean age and storage, not the sensor.",
+      "claimIds": [
+        "lelit-elizabeth/owner-bitter-after-good-days"
+      ]
+    }
+  ],
+  "itemId": "lelit-elizabeth-new-owner-bitter-shots-temperature-or-dial-in",
+  "by": "diagrammer",
+  "at": "2026-12-26T04:06:38.346Z"
+}
