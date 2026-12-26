@@ -1,0 +1,135 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-25",
+  "ticks": 24,
+  "agents": {
+    "idea": {
+      "runs": 4,
+      "failed": 0,
+      "minutes": 12.8,
+      "costUsd": 7.28
+    },
+    "tuner": {
+      "runs": 3,
+      "failed": 0,
+      "minutes": 5.5,
+      "costUsd": 1.71
+    },
+    "critic": {
+      "runs": 3,
+      "failed": 0,
+      "minutes": 3.4,
+      "costUsd": 1.41
+    },
+    "diagrammer": {
+      "runs": 2,
+      "failed": 0,
+      "minutes": 1.1,
+      "costUsd": 0.78
+    },
+    "idea-judge": {
+      "runs": 1,
+      "failed": 0,
+      "minutes": 1.3,
+      "costUsd": 0.52
+    }
+  },
+  "failures": [
+    {
+      "at": "2026-12-25T04:05:29.616Z",
+      "workflow": "prompt-auto-apply",
+      "agent": null,
+      "itemId": null,
+      "error": "niches/coffee/agents/research.md changed after the proposal was written"
+    },
+    {
+      "at": "2026-12-25T11:05:29.776Z",
+      "workflow": "prompt-auto-apply",
+      "agent": null,
+      "itemId": null,
+      "error": "engine/agents/writer/prompt.md changed after the proposal was written"
+    }
+  ],
+  "runnerUnavailable": 0,
+  "transitions": [
+    {
+      "itemId": null,
+      "from": "b32d8b2ce04bf0bb364f5247dae946f7b8655050",
+      "to": "cae04563ca04b74be02de00f4b9a92937cf0ec6b",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": null,
+      "from": "cae04563ca04b74be02de00f4b9a92937cf0ec6b",
+      "to": "1df07cccbf466ee86f7a3278a3997b7b36b0a744",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": null,
+      "from": "1df07cccbf466ee86f7a3278a3997b7b36b0a744",
+      "to": "4b8153ebaa9de18cc2b9892b5f4fee3b6970326d",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": null,
+      "from": "4b8153ebaa9de18cc2b9892b5f4fee3b6970326d",
+      "to": "311707bf94ba09b86755d0f81d76a6128250a06c",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": null,
+      "from": "311707bf94ba09b86755d0f81d76a6128250a06c",
+      "to": "dab9411bb87447de7b598b0e472ef5bd8b4ad4b1",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": null,
+      "from": "dab9411bb87447de7b598b0e472ef5bd8b4ad4b1",
+      "to": "68fb665a29caae865f75680993d79cc730d822a1",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": null,
+      "from": "68fb665a29caae865f75680993d79cc730d822a1",
+      "to": "a09eacc453096a93ee7ba05889155adc62beb971",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": "barista-express-impress-new-owner-shots-thin-fast-grind-dose-or-volume",
+      "from": null,
+      "to": "published",
+      "by": "publish-sync"
+    },
+    {
+      "itemId": null,
+      "from": "a09eacc453096a93ee7ba05889155adc62beb971",
+      "to": "943a654e39c1fe6f707505e1e4ba373d07f8b06b",
+      "by": "catalog-sync"
+    },
+    {
+      "itemId": "dual-boiler-low-pressure-after-service-machine-or-puck",
+      "from": null,
+      "to": "idea",
+      "by": "idea"
+    },
+    {
+      "itemId": "dual-boiler-low-pressure-after-service-machine-or-puck",
+      "from": "idea",
+      "to": "rejected",
+      "by": "idea-judge"
+    }
+  ],
+  "focus": [
+    {
+      "status": "completed",
+      "trigger": "idea queue empty",
+      "added": [
+        "gaggia-classic-e24"
+      ],
+      "removed": [
+        "breville-barista-express-impress"
+      ],
+      "error": null
+    }
+  ]
+}

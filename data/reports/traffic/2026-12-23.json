@@ -1,0 +1,363 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-23",
+  "ga4": {
+    "pages": [
+      {
+        "path": "/",
+        "views": 8,
+        "users": 4,
+        "engagedSessions": 4,
+        "engagementSeconds": 1
+      },
+      {
+        "path": "/en-us/",
+        "views": 3,
+        "users": 3,
+        "engagedSessions": 3,
+        "engagementSeconds": 3
+      },
+      {
+        "path": "/en-gb/",
+        "views": 2,
+        "users": 1,
+        "engagedSessions": 1,
+        "engagementSeconds": 27
+      },
+      {
+        "path": "/en-gb/grinders/",
+        "views": 1,
+        "users": 1,
+        "engagedSessions": 1,
+        "engagementSeconds": 3
+      },
+      {
+        "path": "/en-gb/guides/",
+        "views": 1,
+        "users": 1,
+        "engagedSessions": 1,
+        "engagementSeconds": 7
+      },
+      {
+        "path": "/en-gb/guides/hard-water-stop-bottled-countertop-ro-or-keep-bottles/",
+        "views": 1,
+        "users": 1,
+        "engagedSessions": 1,
+        "engagementSeconds": 22
+      },
+      {
+        "path": "/en-gb/guides/hopper-grinder-under-wall-cabinet-clearance/",
+        "views": 1,
+        "users": 1,
+        "engagedSessions": 1,
+        "engagementSeconds": 6
+      },
+      {
+        "path": "/en-gb/guides/lelit-elizabeth-bianca-fault-repair-or-sell/",
+        "views": 1,
+        "users": 1,
+        "engagedSessions": 1,
+        "engagementSeconds": 4
+      }
+    ],
+    "channels": [
+      {
+        "channel": "Direct",
+        "sessions": 3,
+        "users": 3
+      },
+      {
+        "channel": "Referral",
+        "sessions": 1,
+        "users": 1
+      }
+    ],
+    "events": {
+      "page_view": 18,
+      "user_engagement": 9,
+      "first_visit": 8,
+      "scroll_depth": 8,
+      "session_start": 8,
+      "setup_fold": 6,
+      "setup_answer": 5,
+      "scroll": 4
+    }
+  },
+  "searchConsole": {
+    "pages": [
+      {
+        "page": "https://yourcoffeesetup.com/en-gb/guides/barista-express-pro-clean-descale-routine/",
+        "clicks": 1,
+        "impressions": 5,
+        "position": 7.2
+      },
+      {
+        "page": "https://yourcoffeesetup.com/en-gb/guides/bambino-leave-pressurized-basket-for-your-grinder/",
+        "clicks": 0,
+        "impressions": 5,
+        "position": 14.6
+      },
+      {
+        "page": "https://yourcoffeesetup.com/en-gb/guides/bambino-little-or-no-water-through-coffee/",
+        "clicks": 0,
+        "impressions": 3,
+        "position": 7
+      },
+      {
+        "page": "https://yourcoffeesetup.com/en-gb/guides/bambino-plus-auto-steam-failing-fix-or-replace/",
+        "clicks": 0,
+        "impressions": 6,
+        "position": 8.2
+      },
+      {
+        "page": "https://yourcoffeesetup.com/en-gb/guides/bambino-shot-start-time-normal-grind-or-reprogram/",
+        "clicks": 0,
+        "impressions": 5,
+        "position": 8.4
+      },
+      {
+        "page": "https://yourcoffeesetup.com/en-gb/guides/barista-express-impress-or-automatic-machine-for-milk-drinks/",
+        "clicks": 0,
+        "impressions": 1,
+        "position": 10
+      },
+      {
+        "page": "https://yourcoffeesetup.com/en-gb/guides/barista-express-pro-grinder-too-fast-at-setting-1/",
+        "clicks": 0,
+        "impressions": 3,
+        "position": 6.7
+      },
+      {
+        "page": "https://yourcoffeesetup.com/en-gb/guides/barista-express-pro-sour-bitter-what-to-change-first/",
+        "clicks": 0,
+        "impressions": 3,
+        "position": 10.7
+      },
+      {
+        "page": "https://yourcoffeesetup.com/en-gb/guides/barista-pro-stops-after-seconds-three-beeps/",
+        "clicks": 0,
+        "impressions": 3,
+        "position": 3.3
+      },
+      {
+        "page": "https://yourcoffeesetup.com/en-gb/guides/first-espresso-setup-bambino-plus-grinder-or-all-in-one/",
+        "clicks": 0,
+        "impressions": 5,
+        "position": 7.2
+      },
+      {
+        "page": "https://yourcoffeesetup.com/en-gb/guides/grinder-for-barista-express-and-pro/",
+        "clicks": 0,
+        "impressions": 2,
+        "position": 5
+      },
+      {
+        "page": "https://yourcoffeesetup.com/en-gb/guides/mid-range-grinder-pricier-upgrade-worth-it/",
+        "clicks": 0,
+        "impressions": 1,
+        "position": 1
+      },
+      {
+        "page": "https://yourcoffeesetup.com/en-gb/guides/smart-grinder-pro-dosing-funnel-fit/",
+        "clicks": 0,
+        "impressions": 3,
+        "position": 9.7
+      },
+      {
+        "page": "https://yourcoffeesetup.com/en-gb/guides/smart-grinder-pro-too-coarse-at-finest-setting/",
+        "clicks": 0,
+        "impressions": 4,
+        "position": 5.3
+      },
+      {
+        "page": "https://yourcoffeesetup.com/en-gb/guides/upgrade-from-barista-express-worth-it/",
+        "clicks": 0,
+        "impressions": 1,
+        "position": 9
+      },
+      {
+        "page": "https://yourcoffeesetup.com/en-gb/guides/working-oracle-or-dual-boiler-upgrade-worth-it/",
+        "clicks": 0,
+        "impressions": 1,
+        "position": 8
+      },
+      {
+        "page": "https://yourcoffeesetup.com/en-us/guides/ageing-mara-x-slow-heat-up-which-part-first/",
+        "clicks": 0,
+        "impressions": 4,
+        "position": 4.3
+      },
+      {
+        "page": "https://yourcoffeesetup.com/en-us/guides/bambino-plus-auto-steam-failing-fix-or-replace/",
+        "clicks": 0,
+        "impressions": 8,
+        "position": 10.6
+      },
+      {
+        "page": "https://yourcoffeesetup.com/en-us/guides/barista-express-pro-clean-descale-routine/",
+        "clicks": 0,
+        "impressions": 13,
+        "position": 45.1
+      },
+      {
+        "page": "https://yourcoffeesetup.com/en-us/guides/barista-express-pro-grinder-too-fast-at-setting-1/",
+        "clicks": 0,
+        "impressions": 1,
+        "position": 11
+      },
+      {
+        "page": "https://yourcoffeesetup.com/en-us/guides/barista-express-pro-sour-bitter-what-to-change-first/",
+        "clicks": 0,
+        "impressions": 1,
+        "position": 1
+      },
+      {
+        "page": "https://yourcoffeesetup.com/en-us/guides/barista-pro-stops-after-seconds-three-beeps/",
+        "clicks": 0,
+        "impressions": 12,
+        "position": 9
+      },
+      {
+        "page": "https://yourcoffeesetup.com/en-us/guides/breville-sage-warranty-repair-same-fault-refund-or-replace/",
+        "clicks": 0,
+        "impressions": 1,
+        "position": 64
+      },
+      {
+        "page": "https://yourcoffeesetup.com/en-us/guides/builtin-grinder-stopped-clear-it-or-call-support/",
+        "clicks": 0,
+        "impressions": 2,
+        "position": 6
+      },
+      {
+        "page": "https://yourcoffeesetup.com/en-us/guides/first-espresso-setup-bambino-plus-grinder-or-all-in-one/",
+        "clicks": 0,
+        "impressions": 15,
+        "position": 6.5
+      },
+      {
+        "page": "https://yourcoffeesetup.com/en-us/guides/grinder-shot-times-swing-check-before-upgrading/",
+        "clicks": 0,
+        "impressions": 1,
+        "position": 9
+      },
+      {
+        "page": "https://yourcoffeesetup.com/en-us/guides/mid-range-grinder-pricier-upgrade-worth-it/",
+        "clicks": 0,
+        "impressions": 3,
+        "position": 6.7
+      },
+      {
+        "page": "https://yourcoffeesetup.com/en-us/guides/pod-to-espresso-without-grinder-pre-ground/",
+        "clicks": 0,
+        "impressions": 1,
+        "position": 8
+      },
+      {
+        "page": "https://yourcoffeesetup.com/en-us/guides/smart-grinder-pro-dosing-funnel-fit/",
+        "clicks": 0,
+        "impressions": 5,
+        "position": 7.4
+      },
+      {
+        "page": "https://yourcoffeesetup.com/en-us/guides/upgrade-from-barista-express-worth-it/",
+        "clicks": 0,
+        "impressions": 2,
+        "position": 4
+      }
+    ],
+    "rows": [
+      {
+        "page": "https://yourcoffeesetup.com/en-us/guides/barista-express-pro-clean-descale-routine/",
+        "query": "breville barista express clean",
+        "clicks": 0,
+        "impressions": 1,
+        "position": 46
+      },
+      {
+        "page": "https://yourcoffeesetup.com/en-us/guides/barista-express-pro-clean-descale-routine/",
+        "query": "breville barista express clean cycle",
+        "clicks": 0,
+        "impressions": 1,
+        "position": 46
+      },
+      {
+        "page": "https://yourcoffeesetup.com/en-us/guides/barista-express-pro-clean-descale-routine/",
+        "query": "breville barista express cleaning",
+        "clicks": 0,
+        "impressions": 1,
+        "position": 59
+      },
+      {
+        "page": "https://yourcoffeesetup.com/en-us/guides/barista-express-pro-clean-descale-routine/",
+        "query": "breville barista express cleaning cycle",
+        "clicks": 0,
+        "impressions": 1,
+        "position": 57
+      },
+      {
+        "page": "https://yourcoffeesetup.com/en-us/guides/barista-express-pro-clean-descale-routine/",
+        "query": "breville barista express descale",
+        "clicks": 0,
+        "impressions": 1,
+        "position": 64
+      },
+      {
+        "page": "https://yourcoffeesetup.com/en-us/guides/barista-express-pro-clean-descale-routine/",
+        "query": "breville barista pro descale",
+        "clicks": 0,
+        "impressions": 1,
+        "position": 55
+      },
+      {
+        "page": "https://yourcoffeesetup.com/en-us/guides/barista-express-pro-clean-descale-routine/",
+        "query": "breville barista pro descaler",
+        "clicks": 0,
+        "impressions": 1,
+        "position": 54
+      },
+      {
+        "page": "https://yourcoffeesetup.com/en-us/guides/barista-express-pro-clean-descale-routine/",
+        "query": "breville barista pro descaling",
+        "clicks": 0,
+        "impressions": 1,
+        "position": 48
+      },
+      {
+        "page": "https://yourcoffeesetup.com/en-us/guides/barista-express-pro-clean-descale-routine/",
+        "query": "breville barista pro flush",
+        "clicks": 0,
+        "impressions": 1,
+        "position": 38
+      },
+      {
+        "page": "https://yourcoffeesetup.com/en-us/guides/barista-express-pro-clean-descale-routine/",
+        "query": "descale breville barista express",
+        "clicks": 0,
+        "impressions": 1,
+        "position": 60
+      },
+      {
+        "page": "https://yourcoffeesetup.com/en-us/guides/barista-express-pro-clean-descale-routine/",
+        "query": "descale breville barista pro",
+        "clicks": 0,
+        "impressions": 1,
+        "position": 51
+      },
+      {
+        "page": "https://yourcoffeesetup.com/en-us/guides/breville-sage-warranty-repair-same-fault-refund-or-replace/",
+        "query": "warranty breville",
+        "clicks": 0,
+        "impressions": 1,
+        "position": 64
+      },
+      {
+        "page": "https://yourcoffeesetup.com/en-us/guides/mid-range-grinder-pricier-upgrade-worth-it/",
+        "query": "should i prioritize grinder quality or steam power",
+        "clicks": 0,
+        "impressions": 1,
+        "position": 8
+      }
+    ]
+  }
+}
