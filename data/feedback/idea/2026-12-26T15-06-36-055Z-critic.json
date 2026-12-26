@@ -1,0 +1,94 @@
+{
+  "id": "2026-12-26T15-06-36-055Z-critic",
+  "agent": "idea",
+  "source": "critic",
+  "at": "2026-12-26T15:06:36.055Z",
+  "itemIds": [
+    "measured-group-water-cooler-than-set-normal-offset-or-fault",
+    "barista-express-impress-new-owner-shots-thin-fast-grind-dose-or-volume",
+    "dual-boiler-low-pressure-after-service-machine-or-puck",
+    "refurbished-sage-breville-outlet-buy-or-new"
+  ],
+  "findings": [
+    {
+      "severity": "major",
+      "itemIds": [],
+      "problem": "The agent ignores its own rules on repeated searches and failed URLs. Four runs in a row (26T05, 06, 10, 14) ran rewordings of one search: Gaggia Classic vs Bambino as a first machine, on Mumsnet, MSE, CoffeeGeek and coffeeforums.com. None produced a card. The same Mumsnet URLs that returned 403 were fetched again in later runs. Banned strings from the niche list ('Barista Touch milk not hot enough', 'Barista Touch Impress grinder clicking') were still run on 26T01 and 26T05. Mumsnet now refuses every fetch (8 of 8 returned 403 across these runs), but the niche guidance still says 'mumsnet.com loads'.",
+      "evidence": "recentRuns: 'mumsnet Gaggia Classic or Sage Bambino first espresso machine' (06:08), 'mumsnet Gaggia Classic or Sage Bambino which coffee machine' (05:07), 'Gaggia Classic or Sage Bambino first espresso machine mumsnet' (14:07). mumsnet.com/talk/food_and_recipes/5478070 returned 403 at 06:08, 10:07 and 14:07. 5609124 returned 403 at 01:09, 05:07 and 06:08. 5449924 returned 403 at 06:08 and 14:07.",
+      "suggestion": "Before the first search, write a plan that lists every query and URL from the earlier runs shown in the input, then drop any planned query that shares product and symptom with one of them, and any URL that failed. After two runs in a row with no card for a journey or product pairing, move to another one, as the prompt already says. Update the niche guidance: Mumsnet currently returns 403."
+    },
+    {
+      "severity": "major",
+      "itemIds": [
+        "refurbished-sage-breville-outlet-buy-or-new"
+      ],
+      "problem": "The card's only signal is more than 24 months old (2024-11-27 against today, 2026-12-26), but its note doesn't start with 'Older:' and treats the thread as the card's demand. That leaves zero counting signals. The card also opened no competitor page ('I didn't open any competitor pages this run'). It reads like a catalog or market idea (refurbished outlet) rather than a reader problem that turned up in this run's evidence. The open check warning on this card is valid.",
+      "evidence": "Signal date '2024-11-27', and the note begins 'UK general-interest forum…', not 'Older:'. competitorGap: 'I didn't open any competitor pages this run. In search snippets only…'",
+      "suggestion": "Compute the age of every signal against `today` before writing notes. A card whose only thread is older has no demand: return no card rather than an unmeasured one. Open at least one competing page before writing competitorGap, or drop the card."
+    },
+    {
+      "severity": "major",
+      "itemIds": [
+        "dual-boiler-low-pressure-after-service-machine-or-puck"
+      ],
+      "problem": "The single counting signal is someone who has already decided. The card's decision is 'keep dialling in or push for a replacement or refund', and the poster had already asked Breville for a replacement or refund. This repeats a finding from the last critic review that hasn't been fixed. The card also overlaps two existing warranty-repair refund cards, which it lists. I opened the page: the US location, the 3 bar reading and the solenoid and seal repair are all reported accurately.",
+      "evidence": "coffeeforums.com/threads/breville-dual-boiler-low-pressure.24405 (opened): the poster 'asked Breville to replace the machine or refund the money'. The card's own pain field: 'Breville hasn't answered a refund request.'",
+      "suggestion": "If the card's own pain or note says the poster has asked for a refund, replacement or return, that poster is support only on any fix-or-return card. Narrow the decision to one the poster still faces (here: is it the machine or the puck), or drop the card."
+    },
+    {
+      "severity": "major",
+      "itemIds": [
+        "measured-group-water-cooler-than-set-normal-offset-or-fault"
+      ],
+      "problem": "The card reaches the three-poster Coffee Time gate by counting a signal whose note argues around a mismatch. MuddyOne's thread asks about flash boiling and steam at 97°C after a repair for overheating: the opposite symptom, in a different situation. The prompt says a note that has to explain why a signal still counts despite a mismatch makes it support only. Without it, the card has two Coffee Time posters and no second site, which is below the niche gate. The agent also says it didn't search MSE or Mumsnet, which the niche asks it to do. The Allbrews note says it 'may overlap evidence used for the published Elizabeth bitter-shots card', but the reuse check was never done.",
+      "evidence": "coffeetime /api/discussions/3520 (opened): title 'Is that flash boiling at 97 degrees normal?', after a technician fixed temperature that was 'unstable and running too high'. Card note: 'Opposite direction to the other two signals, but the same measure-then-offset-or-fault decision… Counting.' Checked 4003: Bianca, 93°C, 86°C, 150 ml all match.",
+      "suggestion": "Don't use the cause-independent exception to bring an opposite-direction symptom onto a card just to reach a site's poster minimum. Finish the URL-reuse check against `existing` before counting; don't flag possible reuse and count it anyway."
+    },
+    {
+      "severity": "minor",
+      "itemIds": [
+        "barista-express-impress-new-owner-shots-thin-fast-grind-dose-or-volume"
+      ],
+      "problem": "The YouTube signals are cited 'as quoted in the seed', and the agent says 'I could not open the comments myself'. Seeds are hypotheses, not evidence. A comment counts only if it appears in `demandSignals.youtube`. The card does pass on Mumsnet (UK) plus one YouTube thread, and the decision-based grouping is explained.",
+      "evidence": "Notes: 'from the scheduler's own comment collection as quoted in the seed. I could not open the comments myself.'",
+      "suggestion": "Cite a comment only from `demandSignals.youtube` or a page you opened. If its only source is the seed's text, mark it as a lead and don't count it."
+    },
+    {
+      "severity": "minor",
+      "itemIds": [
+        "dual-boiler-low-pressure-after-service-machine-or-puck"
+      ],
+      "problem": "The open check warning about the 2024-04-21 YouTube signal is harmless. The note starts with 'Older:' and marks the signal as support only.",
+      "evidence": "'Older: A Dual Boiler owner on a BrevTech leak video… support only.'",
+      "suggestion": "Close warning 2026-12-25T21-11-19-193Z-check."
+    },
+    {
+      "severity": "minor",
+      "itemIds": [
+        "measured-group-water-cooler-than-set-normal-offset-or-fault"
+      ],
+      "problem": "The single-site check warning is valid, not just noise. See the major finding above: once the stretched signal is removed, the card has only two Coffee Time posters.",
+      "evidence": "Warning 2026-12-24T10-00-10-091Z-check; signals are all coffeetime.freeflarum.com.",
+      "suggestion": "Keep the warning open until the prompt change on mismatched signals lands."
+    }
+  ],
+  "addressedBy": null,
+  "summary": "This batch is weaker than the last one. Two of the four cards are `unmeasured` single-thread cards, and in each the only signal fails a rule the prompt already has: the refurbished card's only thread is more than 24 months old, and the Dual Boiler poster had already asked for a refund. The `qualitative` group-temperature card reaches three Coffee Time posters only by counting a post whose own note argues around a mismatch. The biggest fix is in the run logs: the last four runs reran the same 'Gaggia Classic vs Bambino first machine' search and refetched the same Mumsnet URLs that returned 403, and produced nothing. The no-repeat and failed-URL rules are still not being applied before searching.",
+  "keep": [
+    "The keep-yours path is explicit, and commercialPath is [] on three of the four cards.",
+    "Signal notes on readable pages are accurate. Coffee Time 4003 and the coffeeforums.com Dual Boiler thread both matched the paraphrases when I opened them, including the US location marker (Albuquerque).",
+    "competitorGap names pages actually opened (Seattle Coffee Gear PID page, Sage Impress tutorial, Complete HomeBarista) and labels snippets 'snippet only'.",
+    "Diagnostic `decision` fields explain why grouped symptoms lead to the same decision.",
+    "Unmeasured cards say honestly what was searched and what failed."
+  ],
+  "promptChanges": [
+    "Add to 'Before you search': 'List every query and failed URL from the earlier runs shown in the input. Drop any planned query that shares the product or journey pairing and the symptom with one of them, whatever the wording or site. Never fetch a URL that failed in an earlier run.'",
+    "Add to 'Before you return' step 1: 'Compute each signal's age as today minus its date. Anything over 730 days must start with \"Older:\" and is support only. A card with no counting signal left is dropped, not returned as unmeasured.'",
+    "Add to 'Already decided is support only': 'If the card's own pain, audience or note says the poster has requested a refund, replacement or return, that poster is already decided for any fix-or-return decision.'",
+    "Add to 'Same cause, not just the same symptom': 'The cause-independent exception may not be used to reach a site's poster minimum. A signal with the opposite symptom, or one in a different situation (for example after a repair), is support only.'",
+    "Add: 'A signal quoted in a seed is a lead. Count it only if it appears in `demandSignals` or you opened the page.'",
+    "Add to the URL-reuse rule: 'Don't write \"may overlap\" an existing card. Check `existing`, and either count the signal or mark it support only.'",
+    "[niche] Replace the Mumsnet line: 'mumsnet.com has returned HTTP 403 on every fetch since 2026-12-26. Use `demandSignals.web` snippets only as leads, and don't refetch threads.'",
+    "[niche] Add to the empty-search list: 'Gaggia Classic (Pro/E24/Evo) vs Bambino (Plus) first machine, on any site (mumsnet, MSE, coffeegeek, coffeeforums.com, texags, woot); empty in four runs on 2026-12-26.' and 'Sage/Breville refurbished outlet worth it (eBay, Woot, Mumsnet).'"
+  ]
+}
