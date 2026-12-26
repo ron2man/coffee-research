@@ -1,0 +1,28 @@
+{
+  "scores": {
+    "demandEvidence": {
+      "score": 2,
+      "reason": "I opened one signal, https://singletrackworld.com/forum/topic/sage-coffee-machine-psa (UK, GBP prices). Counted: a 2024-11-26 post asks whether reconditioned Sage units are fragile, and a 2024-11-27 post asks whether the eBay units are just secondhand and come with a warranty. That matches the trigger (outlet refurb: worth it, warranty), but both posts are in one thread, so the final count is 1 signal on 1 site, and it is about 25 months old, so 0 recent. Related, not counted: the 2024-11-28 post about a used-looking Oracle Touch and the buyer who had already bought, both outcome reports."
+    },
+    "competitorGap": {
+      "score": 3,
+      "reason": "From the search snippet only, for 'Sage reconditioned espresso machine eBay outlet worth it warranty': Back Market UK and refurbed listings show warranty grades, and a hotukdeals refurb deal thread ranks. I opened no competitor page, so the gap is unverified."
+    },
+    "valueAddWithoutExperience": {
+      "score": 3,
+      "reason": "A pre-purchase checklist (who refurbished it, warranty route, accessories) and a first-week test can be built from listings and owner reports, but the core worth-it judgement leans on refurb quality, which varies by seller and can't be checked without hands-on evidence."
+    },
+    "evidenceFeasibility": {
+      "score": 3,
+      "reason": "The guide's main decision rests on how refurbished warranty terms compare with new ones. One attempt so far: a site:sageappliances.com search found only the standard 24-month guarantee pages, no refurbished-warranty page, and the 1-year figure comes from Back Market and Reebelo snippets. I made no second attempt because the card is rejected on demand; research should open the Sage eBay outlet listing terms next."
+    },
+    "commercialFit": {
+      "score": 4,
+      "reason": "An honest choice between refurbished, new and keep-yours, with no pull toward one seller."
+    },
+    "overlap": {
+      "score": 4,
+      "reason": "Related only: breville-sage-warranty-repair-same-fault-refund-or-replace (published) covers repeat faults after a warranty repair, not whether to buy refurbished."
+    }
+  }
+}

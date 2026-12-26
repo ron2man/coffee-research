@@ -3,13 +3,14 @@
   "id": "refurbished-sage-breville-outlet-buy-or-new",
   "type": "new-post",
   "niche": "coffee",
-  "status": "idea",
+  "status": "rejected",
   "attempts": 0,
   "revisions": 0,
   "createdAt": "2026-12-26T01:09:39.188Z",
-  "updatedAt": "2026-12-26T01:09:39.188Z",
+  "updatedAt": "2026-12-26T02:06:07.546Z",
   "artifacts": {
-    "idea": "data/ideas/refurbished-sage-breville-outlet-buy-or-new.json"
+    "idea": "data/ideas/refurbished-sage-breville-outlet-buy-or-new.json",
+    "idea-judge": "data/idea-scores/refurbished-sage-breville-outlet-buy-or-new.json"
   },
   "history": [
     {
@@ -18,6 +19,13 @@
       "to": "idea",
       "by": "idea",
       "reason": "generated"
+    },
+    {
+      "at": "2026-12-26T02:06:07.546Z",
+      "from": "idea",
+      "to": "rejected",
+      "by": "idea-judge",
+      "reason": "Demand rests on one Singletrack thread from November 2024 (UK, GBP), now just over two years old, and the card found no second venue. Re-score when a recent Reddit post (via the archive), a Coffee Time or coffeeforums.com thread, a YouTube comment or a mumsnet thread asks whether outlet or refurbished Sage units are worth buying."
     }
   ]
 }
