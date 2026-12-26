@@ -1,0 +1,90 @@
+{
+  "id": "2026-12-26T16-06-10-515Z-critic",
+  "agent": "idea-judge",
+  "source": "critic",
+  "at": "2026-12-26T16:06:10.515Z",
+  "itemIds": [
+    "measured-group-water-cooler-than-set-normal-offset-or-fault",
+    "barista-express-impress-new-owner-shots-thin-fast-grind-dose-or-volume",
+    "dual-boiler-low-pressure-after-service-machine-or-puck",
+    "refurbished-sage-breville-outlet-buy-or-new"
+  ],
+  "findings": [
+    {
+      "severity": "major",
+      "itemIds": [
+        "measured-group-water-cooler-than-set-normal-offset-or-fault",
+        "barista-express-impress-new-owner-shots-thin-fast-grind-dose-or-volume",
+        "dual-boiler-low-pressure-after-service-machine-or-puck",
+        "refurbished-sage-breville-outlet-buy-or-new"
+      ],
+      "problem": "The StructuredOutput call kept failing in every run. Each of the 4 recent runs that produced these outputs had at least one failed StructuredOutput call (the dual-boiler run had two), and in each the payload arrived as a raw string under __unparsedToolInput. The output-check paragraph in the prompt is not stopping this.",
+      "evidence": "recentRuns: 'InputValidationError: StructuredOutput was called with input that could not be parsed as JSON. You sent (first 200 of 3559 bytes): {\"decisions\":' (2026-12-24T11:08), the same error twice at 2026-12-25T22:06, and again at 2026-12-26T02:06.",
+      "suggestion": "Make the output instruction shorter and more forceful, and move it to the very end of the prompt. Also tell the agent to keep reasons short. The longest payloads (3.5 KB) are the ones most likely to have a stray quote or line break inside a reason."
+    },
+    {
+      "severity": "major",
+      "itemIds": [
+        "barista-express-impress-new-owner-shots-thin-fast-grind-dose-or-volume"
+      ],
+      "problem": "The Impress card got evidenceFeasibility 4 even though the judge read only half of what the guide's decision rests on, and it never tried the page it named as research's next step. The decision is to grind finer or to reprogram/reset the 2-cup volume. The reprogram and reset steps were not read: manualshive was blocked, notice-facile returned 403 and the Breville PDF is unreadable. The judge then pointed research to the breville.com producthub bes876 pages without trying them. The prompt says to score 3 when the source covers only the easy half, and to try the next page yourself first.",
+      "evidence": "evidenceFeasibility reason: 'the exact Impress button steps are not yet read (manualshive.com BES876 blocked, notice-facile.com 403, assets.breville.com PDF unreadable), so research should open the breville.com producthub bes876 pages next.' The advance reason also says 'research must still find readable Impress reprogram and reset steps.'",
+      "suggestion": "If the judge names a page research should open next, it must have tried that page first. If the claim's actionable half is still unread, the score is 3. The card's total would then be 20, and the judge should re-check the advance against the bar."
+    },
+    {
+      "severity": "major",
+      "itemIds": [
+        "barista-express-impress-new-owner-shots-thin-fast-grind-dose-or-volume"
+      ],
+      "problem": "The advance reason leaves out the borderline-check line, which the prompt says must appear in every advance reason. The check would pass here (2 demand sites), but without the line no one can audit it and the rule is not applied the same way across runs.",
+      "evidence": "The advance reason has no 'borderline check: demand sites N; feasibility X; total T; gap G' clause.",
+      "suggestion": "Add the line to the pre-submit checklist: every advance reason ends with the borderline-check clause, even when the check obviously passes."
+    },
+    {
+      "severity": "minor",
+      "itemIds": [
+        "measured-group-water-cooler-than-set-normal-offset-or-fault"
+      ],
+      "problem": "The judge gave a signal a country from the site's location and from a card claim it had not checked, not from a marker in the signal's own text. It also named the maxicoffee PL162T PDF as research's next source without trying it.",
+      "evidence": "'market GB (Coffee Time, and the card cites a GBP offer by the same poster, which I did not check)' and 'Research should open the Lelit PL162T V3 extended guide (maxicoffee PDF) next.'",
+      "suggestion": "Label the market only from text you read in the signal itself, and otherwise write 'market unknown'. Try the page you recommend before handing it to research."
+    },
+    {
+      "severity": "minor",
+      "itemIds": [
+        "refurbished-sage-breville-outlet-buy-or-new"
+      ],
+      "problem": "evidenceFeasibility was capped at 3 after one attempt, justified by the card's rejection on demand. The prompt says a cap needs two named attempts and that not opening a source is never a valid reason. This does not change the outcome, but the score will mislead a later re-score.",
+      "evidence": "'One attempt so far... I made no second attempt because the card is rejected on demand.'",
+      "suggestion": "When the agent skips the second attempt on a card already rejected on demand, it should say in the reason that evidenceFeasibility is unscored or provisional, so a later re-score does not take the 3 as a verified cap. Alternatively, make the second attempt anyway."
+    },
+    {
+      "severity": "minor",
+      "itemIds": [
+        "barista-express-impress-new-owner-shots-thin-fast-grind-dose-or-volume"
+      ],
+      "problem": "Spot-check: mumsnet.com/talk/_chat/5487226 returned 403 when I fetched it, so I could not confirm the counted Mumsnet signal. The judge says it opened the thread. Mumsnet is in the niche notes' list of venues that work, so either access varies between fetches or the judge was working from a snippet. The Impress card's 4 depends on this second site.",
+      "evidence": "WebFetch https://www.mumsnet.com/talk/_chat/5487226 → HTTP 403 Forbidden. By contrast, coffeeforums.com thread 24405 (2026-09-23, Albuquerque, about 3 bar, solenoid and group seal replaced, refund unanswered) and Coffee Time discussion 3539 (2025-11-02, 84C measured against 94C set) both matched the outputs exactly.",
+      "suggestion": "[niche] Note that mumsnet can return 403. A judge that counts a Mumsnet signal should quote a detail it could only have read on the page, and if the fetch fails it should not count the signal."
+    }
+  ],
+  "addressedBy": null,
+  "summary": "A careful, well-evidenced batch: signals are named by URL, date and how they match the trigger, the related-not-counted split works, and the three rejections are well reasoned and point to venues that work. Two things need fixing: every recent run failed its first StructuredOutput call by sending the decisions as a serialized string, and the judge keeps handing research a source to open next instead of trying it itself, which in one case left a 4 on evidenceFeasibility that rests on steps nobody has read.",
+  "keep": [
+    "The per-signal format (URL, date, opened or collected, market, how it matches the trigger) and the separate 'related, not counted' clause with a stated final count.",
+    "Rejection reasons that name specific venues that work for a re-score (Reddit via the archive, coffeeforums.com, YouTube comments, mumsnet) and never ask for Home-Barista.",
+    "Noting where a card overstates its evidence (the Lelit card's unverified 2025-12-28 thermocouple post, and the Mumsnet reply the Impress card left out).",
+    "Honest snippet handling: in the refurbished card, competitorGap was held at 3 'from the search snippet only'.",
+    "Scores that add up to the stated totals, and outcomes consistent with the bar (dual boiler 19, Lelit 20 under the borderline rule).",
+    "Overlap reasons that state each related item's status, or 'status not in input'."
+  ],
+  "promptChanges": [
+    "Move the output instructions to the very end of the prompt and make them one rule: 'Your final action is one StructuredOutput call whose argument is an object with a decisions array. Never pass a string. If a call fails, rebuild the object from scratch with shorter reasons and no quote characters at all.'",
+    "Add: 'Keep each score reason under about 60 words. List at most two related-not-counted signals by URL and summarise the rest by count.'",
+    "Add to step 3: 'If your reason names a page research should open next, you must have tried that page yourself in this run, and the reason must name your attempt. A score of 4 or 5 is not allowed while the actionable half of the main claim (for example the steps a reader follows) is still unread.'",
+    "Add to the pre-submit checklist: 'Every advance reason ends with the borderline check clause (demand sites N; feasibility X; total T; gap G opened or snippet), even when it clearly passes.'",
+    "Add to step 3: 'For a card rejected on demand, you may skip the second source attempt, but then write evidenceFeasibility as provisional in its reason so a later re-score repeats the attempts.'",
+    "Add to step 1: 'Never label a market from the forum's location or from claims in the card. Use only a marker in the signal text you read.'",
+    "[niche] Add: 'mumsnet.com threads can return 403. Count a Mumsnet signal only if you read its text, and name one detail from it (a date and the claim).'"
+  ]
+}
